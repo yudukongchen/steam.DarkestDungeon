@@ -11,9 +11,9 @@ effect: .name "gele_bark" .target "performer" .chance 50% .bark ji_er_bark_1 .on
 
 
 //skill
-effect: .name "ji_er Daze CD" .target "performer" .curio_result_type "negative" .chance 0%  .daze 1 .duration 3 .on_hit true .on_miss false .can_apply_on_death true .has_description false
+effect: .name "ji_er Daze CD" .target "performer" .curio_result_type "negative" .chance 0%  .daze 1 .duration 3 .on_hit false .on_miss false .can_apply_on_death true .has_description false
 effect: .name "ji_er Dis Daze" .target "performer" .chance 100% .buff_ids "ji_er_DisDaze" .apply_once true .on_hit true .on_miss true .duration 3 .has_description false
-effect: .name "ji_er Bleed CD" .target "performer" .curio_result_type "negative" .chance 0%  .dotBleed 1 .duration 1 .on_hit true .on_miss false .can_apply_on_death true .has_description false
+effect: .name "ji_er Bleed CD" .target "performer" .curio_result_type "negative" .chance 0%  .dotBleed 1 .duration 1 .on_hit false .on_miss false .can_apply_on_death true .has_description false
 effect: .name "ji_er Dis Bleed" .target "performer" .chance 100% .buff_ids "ji_er_DisBleed" .apply_once true .on_hit true .on_miss true .duration 3.has_description false
 effect: .name "ji_er_Other_DotStress1" .target "performer_group_other"  .chance 100% .dotStress 3 .duration 3 .apply_once true .on_hit true .on_miss true .has_description false
 effect: .name "ji_er_other_Hpdmg1" .target "performer_group" .chance 100% .health_damage 4 .on_hit true .on_miss false.apply_once true

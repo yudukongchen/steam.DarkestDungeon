@@ -54,26 +54,26 @@ effect: .name "Astraljk Quirk Heal 1" .target "performer"  .chance 100% .heal_pe
 
 //--------------------------------------------------CD
 
-effect: .name "Astraljk Daze CD" .target "performer" .curio_result_type "negative" .chance 0%  .daze 1 .duration 1 .on_hit true .on_miss false .can_apply_on_death true .has_description false
+effect: .name "Astraljk Daze CD" .target "performer" .curio_result_type "negative" .chance 0%  .daze 1 .duration 1 .on_hit false .on_miss false .can_apply_on_death true .has_description false
 effect: .name "Astraljk Dis Daze" .target "performer" .chance 100% .buff_ids "Astraljk_DisDaze" .apply_once true .on_hit true .on_miss true .duration 6 .has_description false
 effect: .name "Astraljk Gain Daze" .target "performer" .chance 100% .buff_ids "Astraljk_GainDaze2" .apply_once true .on_hit true .on_miss true .duration 6 .has_description false
 
-effect: .name "Astraljk Stress CD" .target "performer" .curio_result_type "negative" .chance 0%  .stress 1 .on_hit true .on_miss false .can_apply_on_death true .has_description false
+effect: .name "Astraljk Stress CD" .target "performer" .curio_result_type "negative" .chance 0%  .stress 1 .on_hit false .on_miss false .can_apply_on_death true .has_description false
 effect: .name "Astraljk Dis Stress" .target "performer" .chance 100% .buff_ids "Astraljk_DisStress" .apply_once true .on_hit true .on_miss true .duration 5 .has_description false
 
-effect: .name "Astraljk Stun CD" .target "performer" .curio_result_type "negative" .chance 0%  .stun 1 .on_hit true .on_miss false .can_apply_on_death true .has_description false
+effect: .name "Astraljk Stun CD" .target "performer" .curio_result_type "negative" .chance 0%  .stun 1 .on_hit false .on_miss false .can_apply_on_death true .has_description false
 effect: .name "Astraljk Dis Stun 6" .target "performer" .chance 100% .buff_ids Astraljk_DisStun Astraljk_Des_3 .buff_source_type bsrc_companion .apply_once true .on_hit true .on_miss true .duration 7 .has_description false
 effect: .name "Astraljk Dis Stun 7" .target "performer" .chance 100% .buff_ids Astraljk_DisStun Astraljk_Des_3 .buff_source_type bsrc_companion .apply_once true .on_hit true .on_miss true .duration 8 .has_description false
 effect: .name "Astraljk Dis Stun 9" .target "performer" .chance 100% .buff_ids Astraljk_DisStun Astraljk_Des_3 .buff_source_type bsrc_companion .apply_once true .on_hit true .on_miss true .duration 10 .has_description false
 
-effect: .name "Astraljk Bleed CD" .target "performer" .curio_result_type "negative" .chance 0%  .dotBleed 1 .duration 1 .on_hit true .on_miss false .can_apply_on_death true .has_description false
+effect: .name "Astraljk Bleed CD" .target "performer" .curio_result_type "negative" .chance 0%  .dotBleed 1 .duration 1 .on_hit false .on_miss false .can_apply_on_death true .has_description false
 effect: .name "Astraljk Dis Bleed" .target "performer" .chance 100% .buff_ids "Astraljk_DisBleed" .apply_once true .on_hit true .on_miss true .duration 1 .has_description false
 
-effect: .name "Astraljk Poison CD" .target "performer" .curio_result_type "negative" .chance 0%  .dotPoison 1 .duration 1 .on_hit true .on_miss false .can_apply_on_death true .has_description false
+effect: .name "Astraljk Poison CD" .target "performer" .curio_result_type "negative" .chance 0%  .dotPoison 1 .duration 1 .on_hit false .on_miss false .can_apply_on_death true .has_description false
 effect: .name "Astraljk Dis Poison 1" .target "performer" .chance 100% .buff_ids Astraljk_DisPoison Astraljk_Des_2 .apply_once true .on_hit true .on_miss true .duration 6 .has_description false
 effect: .name "Astraljk Dis Poison 2" .target "performer" .chance 100% .buff_ids Astraljk_DisPoison Astraljk_Des_2 .apply_once true .on_hit true .on_miss true .duration 5 .has_description false
 
-effect: .name "Astraljk Guard CD" .target "performer" .curio_result_type "negative" .chance 0%  .guard 1 .duration 1 .on_hit true .on_miss false .can_apply_on_death true .has_description false
+effect: .name "Astraljk Guard CD" .target "performer" .curio_result_type "negative" .chance 0%  .guard 1 .duration 1 .on_hit false .on_miss false .can_apply_on_death true .has_description false
 effect: .name "Astraljk Dis Guard 1" .target "performer" .chance 100% .buff_ids Astraljk_DisGuard Astraljk_Des_1 .apply_once true .on_hit true .on_miss true .duration 6 .has_description false
 effect: .name "Astraljk Dis Guard 2" .target "performer" .chance 100% .buff_ids Astraljk_DisGuard Astraljk_Des_1 .apply_once true .on_hit true .on_miss true .duration 5 .has_description false
 

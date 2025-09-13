@@ -119,13 +119,13 @@ effect: .name "liulihuancai-2" .target "target_group"          .curio_result_typ
 //�Զ����ı�--ʧ���ˣ��޷��Զ�����ʾ�����滹�Ǽ��棬ȫ�Զ���̫�鷳д�ˡ���������-----�ֳ��ˣ��۵���ʾЧ������Ϸ�Զ���д������˧
 
 //�ՕN
-effect: .name "risheng-tooltips" .target "target" .curio_result_type "positive" .chance 100% .duration 1.buff_ids Skill_Buff_risheng_Tooltip .on_hit true .on_miss false .queue true    .has_description true
+effect: .name "risheng-tooltips" .target "target" .curio_result_type "positive" .chance 100% .duration 1.buff_ids Skill_Buff_risheng_Tooltip .on_hit false .on_miss false .queue true    .has_description true
 
 //�����ʿ-����
-effect: .name "lieri-tooltips" .target "target" .curio_result_type "negative" .chance 100% .duration 1.buff_ids Skill_Buff_lieri_Tooltip .on_hit true .on_miss false.queue true         .has_description true
+effect: .name "lieri-tooltips" .target "target" .curio_result_type "negative" .chance 100% .duration 1.buff_ids Skill_Buff_lieri_Tooltip .on_hit false .on_miss false.queue true         .has_description true
 
 //�����ʿ-��������������
-effect: .name "andan-tooltips" .target"performer" .curio_result_type "negative" .chance 100%.duration 1.buff_ids  Skill_andan_Tooltip .on_hit true .on_miss false.apply_once true                  .has_description true
+effect: .name "andan-tooltips" .target"performer" .curio_result_type "negative" .chance 100%.duration 1.buff_ids  Skill_andan_Tooltip .on_hit false .on_miss false.apply_once true                  .has_description true
 
 //�����ʿ-����������������
-effect: .name "jidang-tooltips" .target"performer" .curio_result_type "positive" .chance 100%.duration 1 .buff_ids  Skill_jidang_Tooltip .on_hit true .on_miss false .queue true.apply_once true   .has_description true
+effect: .name "jidang-tooltips" .target"performer" .curio_result_type "positive" .chance 100%.duration 1 .buff_ids  Skill_jidang_Tooltip .on_hit false .on_miss false .queue true.apply_once true   .has_description true

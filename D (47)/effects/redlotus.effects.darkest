@@ -75,10 +75,10 @@ effect: .name "redlotus TrueDamage 11" .target "target_enemy_group" .chance 100%
 
 effect: .name "redlotus TrueDamage Tri 5" .target "target_group" .chance 100% .health_damage 3 .on_hit true .on_miss true .apply_once true .has_description false
 
-effect: .name "redlotus Daze CD" .target "performer" .curio_result_type "negative" .chance 0%  .daze 1 .duration 1 .on_hit true .on_miss false .can_apply_on_death true .has_description false
+effect: .name "redlotus Daze CD" .target "performer" .curio_result_type "negative" .chance 0%  .daze 1 .duration 1 .on_hit false .on_miss false .can_apply_on_death true .has_description false
 effect: .name "redlotus Dis Daze" .target "performer" .chance 100% .buff_ids "redlotus_DisDaze" .apply_once true .on_hit true .on_miss true .duration 6 .has_description false
 
-effect: .name "redlotus Tag CD" .target "performer" .curio_result_type "negative" .chance 0%  .tag 1 .on_hit true .on_miss false .has_description false
+effect: .name "redlotus Tag CD" .target "performer" .curio_result_type "negative" .chance 0%  .tag 1 .on_hit false .on_miss false .has_description false
 
 effect: .name "redlotus Tri 1Turn 33A" .target "performer" .curio_result_type "positive" .chance 33% .initiative_change 1 .buff_ids DMGH25 DMGL25 .duration 2 .apply_once true .on_hit true .on_miss false .has_description false .crit_doesnt_apply_to_roll true
 effect: .name "redlotus Tri 1Turn 33B" .target "performer" .curio_result_type "positive" .chance 33% .initiative_change 1 .buff_ids DMGH-50 DMGL-50 .duration 2 .apply_once true .on_hit true .on_miss false .has_description false .crit_doesnt_apply_to_roll true

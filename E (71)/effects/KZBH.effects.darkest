@@ -1,12 +1,12 @@
 //--------------------------------------------------
 
-effect: .name "KZBH Daze CD" .target "performer" .curio_result_type "negative" .chance 0%  .daze 1 .duration 1 .on_hit true .on_miss false .can_apply_on_death true .has_description false
+effect: .name "KZBH Daze CD" .target "performer" .curio_result_type "negative" .chance 0%  .daze 1 .duration 1 .on_hit false .on_miss false .can_apply_on_death true .has_description false
 effect: .name "KZBH Dis Daze" .target "performer" .chance 100% .buff_ids "KZBH_DisDaze" .apply_once true .on_hit true .on_miss true .duration 4 .has_description false
 
-effect: .name "KZBH Bleed CD" .target "performer" .curio_result_type "negative" .chance 0%  .dotBleed 1 .duration 1 .on_hit true .on_miss false .can_apply_on_death true .has_description false
+effect: .name "KZBH Bleed CD" .target "performer" .curio_result_type "negative" .chance 0%  .dotBleed 1 .duration 1 .on_hit false .on_miss false .can_apply_on_death true .has_description false
 effect: .name "KZBH Dis Bleed" .target "performer" .chance 100% .buff_ids "KZBH_DisBleed" .apply_once true .on_hit true .on_miss true .duration 3 .buff_duration_type combat_end .has_description false
 
-effect: .name "KZBH Move CD" .target "performer" .curio_result_type "negative" .chance 0%  .push 1 .duration 1 .on_hit true .on_miss false .can_apply_on_death true .has_description false
+effect: .name "KZBH Move CD" .target "performer" .curio_result_type "negative" .chance 0%  .push 1 .duration 1 .on_hit false .on_miss false .can_apply_on_death true .has_description false
 effect: .name "KZBH Dis Move" .target "performer" .chance 100% .buff_ids "KZBH_DisMove" .apply_once true .on_hit true .on_miss true .duration 2 .has_description false
 
 effect: .name "KZBH_on_crit_dmgmarked"    .target "performer" .curio_result_type "positive" .chance 100% .buff_source_type bsrc_crit .buff_ids "KZBH_OnCritBuffDMGH50" "KZBH_OnCritBuffDMGL50" .duration 3	.on_hit true .on_miss false .apply_once true

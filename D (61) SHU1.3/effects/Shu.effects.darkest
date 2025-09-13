@@ -168,7 +168,7 @@ effect: .name "Shu ClearPTB" .target "performer_group_other" .chance 100% .steal
 effect: .name "Shu ClearPPB" .target "performer" .chance 100% .steal_buff_source_type bsrc_deathsdoor_recovery_heart_attack .on_hit true .on_miss true .has_description false .apply_once true
 
 //SK7CD
-effect: .name "Shu Daze CD" .target "performer" .curio_result_type "negative" .chance 0%  .daze 1 .duration 1 .on_hit true .on_miss false .can_apply_on_death true .has_description false
+effect: .name "Shu Daze CD" .target "performer" .curio_result_type "negative" .chance 0%  .daze 1 .duration 1 .on_hit false .on_miss false .can_apply_on_death true .has_description false
 effect: .name "Shu Dis Daze" .target "performer" .chance 100% .buff_ids "Shu_DisDaze" .apply_once true .on_hit true .on_miss true .duration 1 .buff_duration_type quest_end .has_description false
 
 //美德与折磨

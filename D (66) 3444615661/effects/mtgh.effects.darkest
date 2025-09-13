@@ -12,11 +12,11 @@ effect: .name "beidong_mh_2" .target "target" curio_result_type "negative" .chan
 effect: .name "beidong_mh_3" .target "target" curio_result_type "negative" .chance 160% .duration 5.buff_ids beidong_mh-1 beidong_mh-2   .on_hit true .on_miss false.queue true  .has_description false
 effect: .name "beidong_mh_4" .target "target" curio_result_type "negative" .chance 180% .duration 5.buff_ids beidong_mh-1 beidong_mh-2   .on_hit true .on_miss false.queue true  .has_description false
 
-effect: .name "beidong_mh_tooltip" .target "target" curio_result_type "negative"    .chance 100%.duration 1.buff_ids beidong_mh_tooltip    .on_hit true .on_miss false.queue true  .has_description true
-effect: .name "beidong_mh_tooltip_1" .target "target" curio_result_type "negative"  .chance 120%.duration 1.buff_ids beidong_mh_tooltip    .on_hit true .on_miss false.queue true  .has_description true
-effect: .name "beidong_mh_tooltip_2" .target "target" curio_result_type "negative"  .chance 140%.duration 1.buff_ids beidong_mh_tooltip    .on_hit true .on_miss false.queue true  .has_description true
-effect: .name "beidong_mh_tooltip_3" .target "target" curio_result_type "negative"  .chance 160%.duration 1.buff_ids beidong_mh_tooltip    .on_hit true .on_miss false.queue true  .has_description true
-effect: .name "beidong_mh_tooltip_4" .target "target" curio_result_type "negative"  .chance 180%.duration 1.buff_ids beidong_mh_tooltip    .on_hit true .on_miss false.queue true  .has_description true
+effect: .name "beidong_mh_tooltip" .target "target" curio_result_type "negative"    .chance 100%.duration 1.buff_ids beidong_mh_tooltip    .on_hit false .on_miss false.queue true  .has_description true
+effect: .name "beidong_mh_tooltip_1" .target "target" curio_result_type "negative"  .chance 120%.duration 1.buff_ids beidong_mh_tooltip    .on_hit false .on_miss false.queue true  .has_description true
+effect: .name "beidong_mh_tooltip_2" .target "target" curio_result_type "negative"  .chance 140%.duration 1.buff_ids beidong_mh_tooltip    .on_hit false .on_miss false.queue true  .has_description true
+effect: .name "beidong_mh_tooltip_3" .target "target" curio_result_type "negative"  .chance 160%.duration 1.buff_ids beidong_mh_tooltip    .on_hit false .on_miss false.queue true  .has_description true
+effect: .name "beidong_mh_tooltip_4" .target "target" curio_result_type "negative"  .chance 180%.duration 1.buff_ids beidong_mh_tooltip    .on_hit false .on_miss false.queue true  .has_description true
 
 
 //��Ѫ
@@ -27,11 +27,11 @@ effect: .name "beidong_sx_6" .target "performer" .chance 100% .health_damage 6 .
 effect: .name "beidong_sx_7" .target "performer" .chance 100% .health_damage 7 .on_hit true .on_miss true .apply_once true .has_description false .skill_instant true
 
 //��Ѫ����
-effect: .name "beidong_tooltip_sx_3" .target "performer" .chance 100% .buff_ids "beidong_tooltip_sx_3".on_hit true .on_miss false  .has_description true
-effect: .name "beidong_tooltip_sx_4" .target "performer" .chance 100% .buff_ids "beidong_tooltip_sx_4".on_hit true .on_miss false  .has_description true
-effect: .name "beidong_tooltip_sx_5" .target "performer" .chance 100% .buff_ids "beidong_tooltip_sx_5".on_hit true .on_miss false  .has_description true
-effect: .name "beidong_tooltip_sx_6" .target "performer" .chance 100% .buff_ids "beidong_tooltip_sx_6".on_hit true .on_miss false  .has_description true
-effect: .name "beidong_tooltip_sx_7" .target "performer" .chance 100% .buff_ids "beidong_tooltip_sx_7".on_hit true .on_miss false  .has_description true
+effect: .name "beidong_tooltip_sx_3" .target "performer" .chance 100% .buff_ids "beidong_tooltip_sx_3".on_hit false .on_miss false  .has_description true
+effect: .name "beidong_tooltip_sx_4" .target "performer" .chance 100% .buff_ids "beidong_tooltip_sx_4".on_hit false .on_miss false  .has_description true
+effect: .name "beidong_tooltip_sx_5" .target "performer" .chance 100% .buff_ids "beidong_tooltip_sx_5".on_hit false .on_miss false  .has_description true
+effect: .name "beidong_tooltip_sx_6" .target "performer" .chance 100% .buff_ids "beidong_tooltip_sx_6".on_hit false .on_miss false  .has_description true
+effect: .name "beidong_tooltip_sx_7" .target "performer" .chance 100% .buff_ids "beidong_tooltip_sx_7".on_hit false .on_miss false  .has_description true
 
 //���丳��-����buff ����------�ر�
 effect: .name "skill_jcfy_ef_cd" .target "performer"  .chance 1000% .duration 1.buff_ids skill_jcfy_ef_cd_buff .on_hit true .on_miss true.queue false  .has_description false
@@ -47,9 +47,9 @@ effect: .name "skill_hjpd_ef_cd" .target "performer"  .chance 1000% .duration 1.
 
 
 //����cd�Զ�������
-effect: .name "skill_tooltip_ef_cd_4" .target "performer" .chance 100% .buff_ids "skill_tooltip_ef_cd_4".on_hit true .on_miss false .skill_instant true
-effect: .name "skill_tooltip_ef_cd_3" .target "performer" .chance 100% .buff_ids "skill_tooltip_ef_cd_3".on_hit true .on_miss false .skill_instant true
-effect: .name "skill_tooltip_ef_cd_2" .target "performer" .chance 100% .buff_ids "skill_tooltip_ef_cd_2".on_hit true .on_miss false .skill_instant true
+effect: .name "skill_tooltip_ef_cd_4" .target "performer" .chance 100% .buff_ids "skill_tooltip_ef_cd_4".on_hit false .on_miss false .skill_instant true
+effect: .name "skill_tooltip_ef_cd_3" .target "performer" .chance 100% .buff_ids "skill_tooltip_ef_cd_3".on_hit false .on_miss false .skill_instant true
+effect: .name "skill_tooltip_ef_cd_2" .target "performer" .chance 100% .buff_ids "skill_tooltip_ef_cd_2".on_hit false .on_miss false .skill_instant true
 
 //ڤ������-����buff �ػ�
 effect: .name "skill_mlmx_ef_cd_4" .target "performer"  .chance 10000% .duration 4.buff_ids "skill_mlmx_ef_cd_buff" .on_hit true .on_miss true.queue false  .has_description false
@@ -146,7 +146,7 @@ effect: .name "kill_size0_gm_size0" .target "performer" .chance 1000% .kill 1 .o
 effect: .name "kill_size0_gmB_size0" .target "performer" .chance 1000% .kill 1 .on_hit true .on_miss true .apply_once true .queue true
 
 //��ڤ_tooltip
-effect: .name "beidong_gm_tooltip" .target "performer" .chance 100% .buff_ids "beidong_gm_tooltip".on_hit true .on_miss false .apply_once true .has_description true .skill_instant true
+effect: .name "beidong_gm_tooltip" .target "performer" .chance 100% .buff_ids "beidong_gm_tooltip".on_hit false .on_miss false .apply_once true .has_description true .skill_instant true
 
 
 
@@ -167,12 +167,12 @@ effect: .name "beidong_gm_tooltip" .target "performer" .chance 100% .buff_ids "b
 //���ʬ��
 effect: .name "beidong_gm_qcst" .target "target"  .chance 1000% .kill_enemy_types corpse .on_hit true .on_miss false.queue true  .has_description true
 effect: .name "beidong_gm_qcst_1" .target "target"  .chance 1000% .kill_enemy_types corpse .on_hit true .on_miss false.queue true  .has_description false
-effect: .name "beidong_gm_qcst_1_tooltip" .target "performer" .chance 100% .buff_ids "beidong_gm_qcst_tooltip".on_hit true .on_miss false .apply_once true .has_description true .skill_instant true
+effect: .name "beidong_gm_qcst_1_tooltip" .target "performer" .chance 100% .buff_ids "beidong_gm_qcst_tooltip".on_hit false .on_miss false .apply_once true .has_description true .skill_instant true
 
 //��������˵������������������������������������������
 
-effect: .name "skill_cjdc_paisheng_tooltip_1" .target "target" .chance 100% .buff_ids "skill_cjdc_paisheng_tooltip_1".on_hit true .on_miss false
-effect: .name "skill_xhqp_paisheng_tooltip_1" .target "target" .chance 100% .buff_ids "skill_xhqp_paisheng_tooltip_1".on_hit true .on_miss false
+effect: .name "skill_cjdc_paisheng_tooltip_1" .target "target" .chance 100% .buff_ids "skill_cjdc_paisheng_tooltip_1".on_hit false .on_miss false
+effect: .name "skill_xhqp_paisheng_tooltip_1" .target "target" .chance 100% .buff_ids "skill_xhqp_paisheng_tooltip_1".on_hit false .on_miss false
 
 //����Ч������������������������������������������
 
@@ -183,10 +183,10 @@ effect: .name "skill_cjdc_ef_yh_3" .target "performer"  .chance 100% .dotHpHeal 
 effect: .name "skill_cjdc_ef_yh_4" .target "performer"  .chance 100% .dotHpHeal 3  .duration 3                 .on_hit true .on_miss false .queue false
 effect: .name "skill_cjdc_ef_yh_5" .target "performer"  .chance 100% .dotHpHeal 4  .duration 3                 .on_hit true .on_miss false .queue false
 
-effect: .name "skill_cjdc_ShengJi_tooltip_1" .target "performer" .chance 100% .buff_ids "skill_cjdc_ShengJi_tooltip_1".on_hit true .on_miss false
-effect: .name "skill_cjdc_ShengJi_tooltip_2" .target "performer" .chance 100% .buff_ids "skill_cjdc_ShengJi_tooltip_2".on_hit true .on_miss false
-effect: .name "skill_cjdc_ShengJi_tooltip_3" .target "performer" .chance 100% .buff_ids "skill_cjdc_ShengJi_tooltip_3".on_hit true .on_miss false
-effect: .name "skill_cjdc_ShengJi_tooltip_4" .target "performer" .chance 100% .buff_ids "skill_cjdc_ShengJi_tooltip_4".on_hit true .on_miss false
+effect: .name "skill_cjdc_ShengJi_tooltip_1" .target "performer" .chance 100% .buff_ids "skill_cjdc_ShengJi_tooltip_1".on_hit false .on_miss false
+effect: .name "skill_cjdc_ShengJi_tooltip_2" .target "performer" .chance 100% .buff_ids "skill_cjdc_ShengJi_tooltip_2".on_hit false .on_miss false
+effect: .name "skill_cjdc_ShengJi_tooltip_3" .target "performer" .chance 100% .buff_ids "skill_cjdc_ShengJi_tooltip_3".on_hit false .on_miss false
+effect: .name "skill_cjdc_ShengJi_tooltip_4" .target "performer" .chance 100% .buff_ids "skill_cjdc_ShengJi_tooltip_4".on_hit false .on_miss false
 
 
 //effect: .name "skill_cjdc_ef_zs" .target "performer"  .chance 100% .duration 1.buff_ids "skill_cjdc_ef_zs-H" "skill_cjdc_ef_zs-L"    .on_hit true .on_miss true .queue true.skill_instant true
@@ -201,7 +201,7 @@ effect: .name "skill_jcfy_ef_huifu_4" .target "performer"  .chance 100% .duratio
 
 //���伤��    -���һ���ж�     -�����ٶȡ�����      -������
 effect: .name "skill_jcjf_ef_xingdong" .target "target"  .chance 100% .initiative_change 1	.has_description false	   .on_hit true .on_miss true .queue true
-effect: .name "skill_jcjf_ef_xingdong_tooltip" .target "target"  .chance 100% .buff_ids "skill_jcjf_ef_xingdong_tooltip"	.has_description true	   .on_hit true .on_miss false .queue true
+effect: .name "skill_jcjf_ef_xingdong_tooltip" .target "target"  .chance 100% .buff_ids "skill_jcjf_ef_xingdong_tooltip"	.has_description true	   .on_hit false .on_miss false .queue true
 
 
 effect: .name "skill_jcjf_ef_s_s_1" .target "target"  .chance 100% .duration 2.buff_ids "skill_jcjf_buff_3"  .on_hit true .on_miss false .queue true
@@ -209,7 +209,7 @@ effect: .name "skill_jcjf_ef_s_s_2" .target "target"  .chance 100% .duration 2.b
 effect: .name "skill_jcjf_ef_s_s_3" .target "target"  .chance 100% .duration 2.buff_ids "skill_jcjf_buff_4" "skill_jcjf_buff_1"  .on_hit true .on_miss false .queue true
 effect: .name "skill_jcjf_ef_s_s_4" .target "target"  .chance 100% .duration 2.buff_ids "skill_jcjf_buff_4" "skill_jcjf_buff_2"  .on_hit true .on_miss false .queue true
 
-effect: .name "skill_jcjf_ef_tool_JiaMiLuan" .target "target"  .chance 100% .daze 1 	 .on_hit true .on_miss false .queue true.has_description false
+effect: .name "skill_jcjf_ef_tool_JiaMiLuan" .target "target"  .chance 100% .daze 1 	 .on_hit false .on_miss false .queue true.has_description false
 
 //����ȡ��     -����ѣ�ο���-10%    -�Լ���ѹ   ����˵��
 effect: .name "skill_xhqp_ef_-xunyuan_0" .target "target"  .chance 100% .duration 2.buff_ids "skill_xhqp_ef_-xunyuan_0"	   .on_hit true .on_miss false .queue false
@@ -223,10 +223,10 @@ effect: .name "skill_xhqp_ef_jianya_2" .target "performer"  .chance 100%  .heals
 effect: .name "skill_xhqp_ef_jianya_3" .target "performer"  .chance 100%  .healstress 3	    .on_hit true .on_miss false .queue false
 effect: .name "skill_xhqp_ef_jianya_4" .target "performer"  .chance 100%  .healstress 4	    .on_hit true .on_miss false .queue false
 
-effect: .name "skill_xhqp_ShengJi_tooltip_1" .target "performer" .chance 100% .buff_ids "skill_xhqp_ShengJi_tooltip_1".on_hit true .on_miss false
-effect: .name "skill_xhqp_ShengJi_tooltip_2" .target "performer" .chance 100% .buff_ids "skill_xhqp_ShengJi_tooltip_2".on_hit true .on_miss false
-effect: .name "skill_xhqp_ShengJi_tooltip_3" .target "performer" .chance 100% .buff_ids "skill_xhqp_ShengJi_tooltip_3".on_hit true .on_miss false
-effect: .name "skill_xhqp_ShengJi_tooltip_4" .target "performer" .chance 100% .buff_ids "skill_xhqp_ShengJi_tooltip_4".on_hit true .on_miss false
+effect: .name "skill_xhqp_ShengJi_tooltip_1" .target "performer" .chance 100% .buff_ids "skill_xhqp_ShengJi_tooltip_1".on_hit false .on_miss false
+effect: .name "skill_xhqp_ShengJi_tooltip_2" .target "performer" .chance 100% .buff_ids "skill_xhqp_ShengJi_tooltip_2".on_hit false .on_miss false
+effect: .name "skill_xhqp_ShengJi_tooltip_3" .target "performer" .chance 100% .buff_ids "skill_xhqp_ShengJi_tooltip_3".on_hit false .on_miss false
+effect: .name "skill_xhqp_ShengJi_tooltip_4" .target "performer" .chance 100% .buff_ids "skill_xhqp_ShengJi_tooltip_4".on_hit false .on_miss false
 
 //ӯ�겹��    -+10%����      -��ѹ
 effect: .name "skill_yhbp_ef_1" .target "target"  .chance 100% .duration 3.buff_ids "skill_yhbp_ef_+meide_10"	                           .on_hit true .on_miss false .queue true
@@ -250,9 +250,9 @@ effect: .name "skill_hjpd_ef_stunlv_4" .target "performer"  .chance 100%   .dura
 //ڤ������    -��1��        �ٱ��
 effect: .name "skill_mlmx_ef_gd" .target "target"  .chance 100% .buff_source_type bsrc_item.health_damage_blocks 1                   .on_hit true .on_miss false .queue true
 
-effect: .name "skill_mlmx_ef_tool_JiaShouHu" .target "target"  .chance 0% .guard 1 	 .clearguarding 1.clearguarded 1 .on_hit true .on_miss false .queue true.has_description false
+effect: .name "skill_mlmx_ef_tool_JiaShouHu" .target "target"  .chance 0% .guard 1 	 .clearguarding 1.clearguarded 1 .on_hit false .on_miss false .queue true.has_description false
 //�ٱ��
-effect: .name "skill_ty_ef_JiaBiaoJi" .target "target"  .chance 0% .tag 1                                              .on_hit true .on_miss false .queue true
+effect: .name "skill_ty_ef_JiaBiaoJi" .target "target"  .chance 0% .tag 1                                              .on_hit false .on_miss false .queue true
 
 //��Ĭ����   -����  -��� -���Ȼ�   -ǿ��buff  -�����ѹ     -��ѹ��
 
@@ -272,7 +272,7 @@ effect: .name "skill_jmgy_ef_zy_2" .target "performer"  .chance 100% .stress 10 
 effect: .name "skill_jmgy_ef_zy_3" .target "performer"  .chance 100% .stress 13    .on_hit true .on_miss true .queue true.apply_once true
 effect: .name "skill_jmgy_ef_zy_4" .target "performer"  .chance 100% .stress 15    .on_hit true .on_miss true .queue true.apply_once true
 
-effect: .name "skill_jmgy_ef_tooltip" .target "target" .chance 100% .duration 1.buff_ids "skill_jmgy_ef_tooltip".on_hit true .on_miss false .apply_once true .has_description true
+effect: .name "skill_jmgy_ef_tooltip" .target "target" .chance 100% .duration 1.buff_ids "skill_jmgy_ef_tooltip".on_hit false .on_miss false .apply_once true .has_description true
 //ڤԴ����   -�Ա�Ǳ���+5%        ��Ѫ
 effect: .name "skill_mysl_ef_bj_lv1" .target "performer" .chance 100% .keyStatus "tagged"	.combat_stat_buff 1	.crit_chance_add 5%	 .queue false.on_hit true .on_miss false .skill_instant true
 effect: .name "skill_mysl_ef_bj_lv2" .target "performer" .chance 100% .keyStatus "tagged"	.combat_stat_buff 1	.crit_chance_add 10% .queue false.on_hit true .on_miss false .skill_instant true
@@ -288,11 +288,11 @@ effect: .name "skill_mysl_ef_LiuXue_lv4"    .target "target"     .chance 140%   
 
 //�����������    -ÿ����1ʬ��ȫ�ӻ������    -ÿ����1ʬ��ȫ�ӻ�û�ѹ
 
-effect: .name "skill_wuywgy_tooltip_0" .target "performer" curio_result_type "negative" .chance 100% .duration 1.buff_ids skill_wuywgy_tooltip_0    .on_hit true .on_miss false.queue true  .has_description true
-effect: .name "skill_wuywgy_tooltip_1" .target "performer" curio_result_type "negative" .chance 100% .duration 1.buff_ids skill_wuywgy_tooltip_1    .on_hit true .on_miss false.queue true  .has_description true
-effect: .name "skill_wuywgy_tooltip_2" .target "performer" curio_result_type "negative" .chance 100% .duration 1.buff_ids skill_wuywgy_tooltip_2    .on_hit true .on_miss false.queue true  .has_description true
-effect: .name "skill_wuywgy_tooltip_3" .target "performer" curio_result_type "negative" .chance 100% .duration 1.buff_ids skill_wuywgy_tooltip_3    .on_hit true .on_miss false.queue true  .has_description true
-effect: .name "skill_wuywgy_tooltip_4" .target "performer" curio_result_type "negative" .chance 100% .duration 1.buff_ids skill_wuywgy_tooltip_4    .on_hit true .on_miss false.queue true  .has_description true
+effect: .name "skill_wuywgy_tooltip_0" .target "performer" curio_result_type "negative" .chance 100% .duration 1.buff_ids skill_wuywgy_tooltip_0    .on_hit false .on_miss false.queue true  .has_description true
+effect: .name "skill_wuywgy_tooltip_1" .target "performer" curio_result_type "negative" .chance 100% .duration 1.buff_ids skill_wuywgy_tooltip_1    .on_hit false .on_miss false.queue true  .has_description true
+effect: .name "skill_wuywgy_tooltip_2" .target "performer" curio_result_type "negative" .chance 100% .duration 1.buff_ids skill_wuywgy_tooltip_2    .on_hit false .on_miss false.queue true  .has_description true
+effect: .name "skill_wuywgy_tooltip_3" .target "performer" curio_result_type "negative" .chance 100% .duration 1.buff_ids skill_wuywgy_tooltip_3    .on_hit false .on_miss false.queue true  .has_description true
+effect: .name "skill_wuywgy_tooltip_4" .target "performer" curio_result_type "negative" .chance 100% .duration 1.buff_ids skill_wuywgy_tooltip_4    .on_hit false .on_miss false.queue true  .has_description true
 
 
 
@@ -378,9 +378,3 @@ effect: .name "MingBao_WoFang" .target "performer_group_other" .chance 1000% .st
 
 //������Ч-���˷�
 effect: .name "MingBao_DiFang" .target "target_group" .chance 1000% .health_damage 50 .on_hit true .on_miss true .apply_once true .has_description false
-
-// 潜行（1 回合）
-buff: .name "mtgh_stealth_recovery" .buff_type "positive" .duration 1 .stealth true .has_description true .description_string "Stealth"
-
-// 加伤 25%（3 回合）
-buff: .name "mtgh_dmg_boost_recovery" .buff_type "positive" .duration 3 .damage_dealt_percent 25 .has_description true .description_string "Damage Boost"

@@ -76,7 +76,7 @@ effect: .name "Deo_tag_that_5_s"  .target "performer" .curio_result_type "negati
 effect: .name "Deo_cannot_guard"  .target "target" .curio_result_type "negative" .chance 500% .buff_ids "cannot_guarded" "cannot_guarding" .clear_guarding 1 .clearguarded 1 .duration 3 .apply_once true .on_hit true .on_miss false
 effect: .name "dawn_dis" .target "performer" .curio_result_type "positive" .chance 500% .buff_ids "dawn_disable_stun_5"  .on_hit true .on_miss true .duration 5 .has_description false
 effect: .name "dawn_des" .target "performer" .curio_result_type "positive" .chance 500% .buff_ids "dawn_cooldown" .on_hit true .on_miss true .skill instant true
-effect: .name "deo_stun" .target "target" .curio_result_type "negative" .chance 0% .stun 1 .skill instant true  .on_hit true .on_miss false .has_description false
+effect: .name "deo_stun" .target "target" .curio_result_type "negative" .chance 0% .stun 1 .skill instant true  .on_hit false .on_miss false .has_description false
 effect: .name "dawn_false_des" .target "performer" .curio_result_type "positive" .chance 500% .buff_ids "dawn_false_cooldawn" .on_hit true .on_miss true .duration 5 .has_description false
 //starfall
 effect: .name "Deo_star_bleed_1" .target "target" .curio_result_type "negative" .chance 100%  .dotBleed 2 .duration 3	.on_hit true .on_miss false .can_apply_on_death true
@@ -93,7 +93,7 @@ effect: .name "Deo_dmg_vs_bleed" .target "performer" .curio_result_type "positiv
 effect: .name "Deo_clear_body" .target "target_group" .curio_result_type "negative" .chance 100% .kill_enemy_types corpse	.on_hit true .on_miss false .can_apply_on_death true .queue true
 effect: .name "starfall_dis" .target "performer" .curio_result_type "positive" .chance 500% .buff_ids "starfall_disable_poison_3"  .on_hit true .on_miss true .duration 3 .has_description false
 effect: .name "starfall_des" .target "performer" .curio_result_type "positive" .chance 500% .buff_ids "starfall_cooldown" .on_hit true .on_miss true  .skill instant true
-effect: .name "deo_poison" .target "target" .curio_result_type "negative" .chance 0%  .dotPoison 1 .duration 1 .skill instant true .on_hit true .on_miss false .has_description false .queue true
+effect: .name "deo_poison" .target "target" .curio_result_type "negative" .chance 0%  .dotPoison 1 .duration 1 .skill instant true .on_hit false .on_miss false .has_description false .queue true
 effect: .name "starfall_false_des" .target "performer" .curio_result_type "positive" .chance 500% .buff_ids "starfall_false_cooldown" .on_hit true .on_miss true .duration 3 .has_description false
 //wine_of_arrogance
 effect: .name "Deo_self_heal_p" .target "performer" .chance 100%	.curio_result_type "positive" .heal_percent 75%  .healstress 10 .on_hit true .on_miss false

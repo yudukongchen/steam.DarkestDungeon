@@ -1,6 +1,6 @@
 //--------------------------------------------------
 
-effect: .name "KZAB Daze CD" .target "performer" .curio_result_type "negative" .chance 0%  .daze 1 .duration 1 .on_hit true .on_miss false .can_apply_on_death true .has_description false
+effect: .name "KZAB Daze CD" .target "performer" .curio_result_type "negative" .chance 0%  .daze 1 .duration 1 .on_hit false .on_miss false .can_apply_on_death true .has_description false
 effect: .name "KZAB Dis Daze" .target "performer" .chance 100% .buff_ids "KZAB_DisDaze" .apply_once true .on_hit true .on_miss true .duration 6 .has_description false
 
 //--------------------------------------------------
