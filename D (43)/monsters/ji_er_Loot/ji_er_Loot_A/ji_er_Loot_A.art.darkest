@@ -1,0 +1,3 @@
+commonfx: .deathfx death_medium
+health_bar: .type "corpse"
+display_modifier: .disable_halos true .show_spawn_fx false .disabled_popup_text_types resist

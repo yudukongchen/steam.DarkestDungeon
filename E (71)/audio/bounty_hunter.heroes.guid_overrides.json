@@ -1,0 +1,27 @@
+{
+    "event_guid_overrides":
+    [
+	
+        {"event_id": "event:/char/ally/bounty_hunter_collect_bounty_TianM1",                   "guid_override":"{4a80d4d3-48e6-405f-8db0-34cd86dc0185}"},
+		{"event_id": "event:/char/ally/bounty_hunter_collect_bounty_miss_TianM1",                   "guid_override":"{d5f5bd17-ee8c-45d3-8549-a1ba8fc1bf6f}"},
+		
+		{"event_id": "event:/char/ally/bounty_hunter_target_tag_TianM1",                   "guid_override":"{fb0fe162-7fa6-4afd-a207-8c9b45763826}"},
+		{"event_id": "event:/char/ally/bounty_hunter_target_tag_miss_TianM1",                   "guid_override":"{29829099-ac72-4138-a3d9-a8bc3fe783c0}"},
+		
+		{"event_id": "event:/char/ally/bounty_hunter_come_hither_TianM1",                   "guid_override":"{bad19932-f2cb-41f6-ae01-83c9301cbe46}"},
+		{"event_id": "event:/char/ally/bounty_hunter_come_hither_miss_TianM1",                   "guid_override":"{3a51f902-2308-46f1-a403-feecec57fd42}"},
+		
+		{"event_id": "event:/char/ally/bounty_hunter_uppercut_TianM1",                   "guid_override":"{fcf5b857-f95e-4db9-b157-9e5bca216b9a}"},
+		{"event_id": "event:/char/ally/bounty_hunter_uppercut_miss_TianM1",                   "guid_override":"{e0845e1c-4282-4c1c-8258-54baa56fdacb}"},
+		
+		{"event_id": "event:/char/ally/bounty_hunter_flashbang_TianM1",                   "guid_override":"{8f1079d0-73e1-4ee0-9018-44dd53fffdb7}"},
+		{"event_id": "event:/char/ally/bounty_hunter_flashbang_miss_TianM1",                   "guid_override":"{905245db-d18e-4f98-878b-486af5280279}"},
+		
+		{"event_id": "event:/char/ally/bounty_hunter_finish_him_TianM1",                   "guid_override":"{a4b11b99-762d-4818-96fe-857fa9eb16ff}"},
+		{"event_id": "event:/char/ally/bounty_hunter_finish_him_miss_TianM1",                   "guid_override":"{ff64dc54-7080-45bb-a355-62d8022f78b6}"},
+		
+		{"event_id": "event:/char/ally/bounty_hunter_hook_and_slice_TianM1",                   "guid_override":"{a08d89c3-3e74-4120-90f8-3b7f5c2e2dc7}"},
+		{"event_id": "event:/char/ally/bounty_hunter_hook_and_slice_miss_TianM1",                   "guid_override":"{86652390-988f-4fa6-a935-8a00137048c9}"}
+
+    ]
+}

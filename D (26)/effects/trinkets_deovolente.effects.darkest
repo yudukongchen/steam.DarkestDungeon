@@ -1,0 +1,15 @@
+effect: .name "Deo_bleed_damage" .chance 120% .target "target" .curio_result_type "negative" .dotBleed 2 .on_hit true .on_miss false .duration 3
+effect: .name "Deo_healstress" .chance 100% .target "target" .curio_result_type "positive" .healstress 4 .on_hit true .on_miss false
+
+effect: .name "Deo_save_block" .chance 100% .target "performer" .on_hit true .on_miss false .queue false .apply_once true .health_damage_blocks 1 .has_description false
+effect: .name "deovolente_party_heal" .chance 15%  .on_hit true .on_miss false .apply_once true .target "performer_group" .heal 2
+effect: .name "deovolente_party_heal2" .chance 7%  .on_hit true .on_miss false .apply_once true .target "performer_group" .heal 1
+effect: .name "deovolente_party_stress_heal" .chance 15%  .on_hit true .on_miss false  .apply_once true .target "performer_group" .healstress 3
+effect: .name Deo_refresh .chance 10% .on_hit true .on_miss false .apply_once true .queue true .refreshes_skill_uses true .target performer
+effect: .name "Deo_self_hurt" .target "performer" .chance 100%  .health_damage 100 .on_hit true .on_miss false .queue false .apply_once true .has_description false
+effect: .name "Deo_self_protect" .target "performer" .chance 100%  .buff_ids "self_protect" .on_hit true .on_miss false .queue false .buff_duration_type after_turn .duration 1 .has_description false
+effect: .name "Deo_save_block_des" .target "performer" .chance 100%  .buff_ids "self_protect_des" .on_hit true .on_miss false .queue true .skill instant true
+effect: .name "TRINKET_Deo_rip_new_turn" .target "performer" .chance 100%  .buff_ids "TRINKET_Deo_rip_new_turn" .on_hit true .on_miss false .queue true
+effect: .name "TRINKET_Deo_rip_disable" .target "performer" .chance 1000%  .buff_ids "TRINKET_Deo_rip_disableM"  .duration 1 .on_hit true .on_miss false .queue true .has_description false
+effect: .name "TRINKET_Deo_Tadd" .target "performer" .chance 100% .curio_result_type "positive" .initiative_change 1 .on_hit true .on_miss false .apply_once true .queue true
+effect: .name "TRINKET_Deo_ASMark" .target "performer" .curio_result_type "positive" .chance 100%	.tag 1 .duration 2	.on_hit true .on_miss true

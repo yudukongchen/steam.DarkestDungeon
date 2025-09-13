@@ -1,0 +1,33 @@
+display: .size 1
+enemy_type: .id "cosmic"
+enemy_type: .id "starnight"
+stats: .hp 800 .def 0% .prot 0 .spd 0 .stun_resist 0% .poison_resist 0% .bleed_resist 0% .debuff_resist 0% .move_resist 0%
+
+skill: .id "Nikesi_Mode2_SKA" .launch 1234 .target @~1234 .is_crit_valid false .self_target_valid true .effect "Nikesi Steal DeathDoor 1" "Nikesi Steal DeathDoor 2" "Nikesi Other 1Turn" "Nikesi Rip 1" "Nikesi OtherSPD999" "Nikesi RS Actor" "Nikesi Kill Actor"
+skill: .id "Nikesi_Mode2_SKB" .launch 1234 .target @ .is_crit_valid false .self_target_valid true .effect "Nikesi Darkness 100" "Nikesi DotStress 1" "Nikesi Dead Trans 2" "Nikesi Kill Other" "Nikesi Retreat" "Nikesi Clear Self DeBuff"
+
+skill: .id "Nikesi_Mode2_SKC" .launch 1234 .target @ .self_target_valid true .is_crit_valid false .effect "Nikesi TrueDamage Enemy 1" "Nikesi TrueDamage Enemy 2" "Nikesi TrueDamage Enemy 997"
+skill: .id "Nikesi_Mode2_SKC" .launch 1234 .target @ .self_target_valid true .is_crit_valid false .effect "Nikesi Rip 1" "Nikesi TrueDamageOther 1" "Nikesi Clear Self DeBuff" "Nikesi Bleed CD"
+
+skill: .id "Nikesi_Mode2_SKD" .launch 1234 .target @ .is_crit_valid false .self_target_valid true .effect "Nikesi TrueCure 1" "Nikesi TrueCure 2" "Nikesi TrueCure 3" "Nikesi TrueCure 4" "Nikesi TrueCure 4_1" "Nikesi TrueCure 5" "Nikesi TrueCure 6"
+skill: .id "Nikesi_Mode2_SKD" .launch 1234 .target @ .is_crit_valid false .self_target_valid true .effect "Nikesi TrueCure 7" "Nikesi TrueCure 8" "Nikesi TrueCure 8_1" "Nikesi TrueCure 9" "Nikesi TrueCure 10" "Nikesi TrueCure 11" "Nikesi TrueCure 12"
+skill: .id "Nikesi_Mode2_SKD" .launch 1234 .target @ .is_crit_valid false .self_target_valid true .effect "Nikesi TrueCure 12_1" "Nikesi SelfProtectDOT 2" "Nikesi SelfProtectDOT 3" "Nikesi Descript3" "Nikesi Mode A2"
+
+battle_backdrop: .background_name "Night_starfield1" .animation "Nikesi_animation" .isFlat True
+
+riposte_skill: .id "riposte1" .level 0 .type "melee" .atk 10000% .dmg 0 0 .crit 0% .launch 1234 .target 1234 .is_crit_valid false .can_miss false .effect "Nikesi TrueDamage 3_1" "Nikesi TrueDamage 3_2" "Nikesi TrueDamage 3_3" "Nikesi TrueDamage 3_4" "Nikesi TrueDamage 3_5" "Nikesi Steal DeathDoor 1" "Nikesi Steal DeathDoor 2" "Nikesi Clear Self DeBuff"
+
+skill_reaction: .was_hit_performer_effects "N_S1T" "N_SDD1"
+skill_reaction: .was_hit_performer_effects "N_SDD2" "N_CSS"
+skill_reaction: .was_hit_performer_effects "N_CSD" "N_C999"
+
+tag: .id "boss"
+loot: .code "NightAlpha_NikesiPX" .count 1
+loot: .code "NightAlpha_NikesiSY" .count 3
+personality: .prefskill -1
+initiative: .number_of_turns_per_round 1
+monster_brain: .id Nikesi_Light
+battle_modifier: .accelerate_stall_penalty True .disable_stall_penalty true .can_surprise True .can_be_surprised True .always_surprise False .always_be_surprised False .living_hero_buff_instance_ids Nikesi_ResStunL500 Nikesi_ResMoveL500 Nikesi_ResBleedL500 Nikesi_ResPoisonL500 Nikesi_ResDebuffL500 Nikesi_PROTL500 Nikesi_DEFL500
+battle_modifier: .accelerate_stall_penalty True .disable_stall_penalty true .can_surprise True .can_be_surprised True .always_surprise False .always_be_surprised False .living_hero_buff_instance_ids Nikesi_NoMeleeH Nikesi_NoMeleeL .living_other_enemy_buffs Nikesi_LightDes3
+
+wave_spawning: .prefers_front True

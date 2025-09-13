@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+	<language id="schinese">
+		<entry id="hero_class_name_fourth_daughter"><![CDATA[第四女儿[死亡]]]></entry>
+	
+
+	    <entry id="skill_performer_hp_max"><![CDATA[当生命值低于 %d%% 时可用]]></entry>
+		<entry id="skill_performer_hp_min"><![CDATA[当生命值高于 %d%% 时可用]]></entry>
+    	<entry id="skill_performer_hp_range"><![CDATA[当生命值在 %d%% 到 %d%% 时可用]]></entry>
+
+
+    	<entry id="buff_stat_tooltip_disable_combat_skill_attribute_stun"><![CDATA[%+d%% 几率眩晕技能被禁用]]></entry>
+    	<entry id="buff_stat_tooltip_disable_combat_skill_attribute_guard"><![CDATA[不能使用 {colour_start|guard}守护{colour_end} 技能]]></entry>
+    	<entry id="effect_tooltip_steal_bsrc_skill"><![CDATA[转移 {colour_start|buff}增益{colour_end} 和 {colour_start|debuff}减益{colour_end} 技能]]></entry>
+
+
+
+	    <entry id="effect_tooltip_steal_bsrc_riposte"><![CDATA[{colour_start|deathdoor}偷取{colour_end} 敌人 {colour_start|riposte}反击{colour_end}]]></entry>	
+	    <entry id="effect_tooltip_steal_bsrc_guard"><![CDATA[{colour_start|deathdoor}偷取{colour_end} 敌人 {colour_start|guard}守护{colour_end}]]></entry>	
+	    <entry id="effect_tooltip_steal_bsrc_trinket_set"><![CDATA[获得 {colour_start|notable}额外1回合{colour_end}]]></entry>
+	    <entry id="effect_tooltip_steal_bsrc_quirk"><![CDATA[移除 {colour_start|notable}1 回合{colour_end} 对目标]]></entry>
+
+		
+		<entry id="combat_skill_name_fourth_daughter_heal_riposte"><![CDATA[{colour_start|white}(1){colour_end} 共享诅咒]]></entry>
+
+		<entry id="combat_skill_name_fourth_daughter_last_guardian"><![CDATA[{colour_start|white}(4){colour_end} 最终守护]]></entry>
+		<entry id="combat_skill_name_fourth_daughter_life_gift"><![CDATA[{colour_start|white}(1){colour_end} 生命馈赠]]></entry>
+		<entry id="combat_skill_name_fourth_daughter_beyond_limits"><![CDATA[{colour_start|white}(2){colour_end} 突破极限]]></entry>
+        <entry id="combat_skill_name_fourth_daughter_deny_death"><![CDATA[{colour_start|white}(2+5){colour_end} 拥抱]]></entry>
+		<entry id="combat_skill_name_fourth_daughter_catalyst"><![CDATA[{colour_start|white}(0){colour_end} 自我催化]]></entry>
+		<entry id="combat_skill_name_fourth_daughter_debilitation"><![CDATA[{colour_start|white}(3){colour_end} 回归尘土]]></entry>
+		<entry id="combat_skill_name_fourth_daughter_move"><![CDATA[移动]]></entry>
+		
+		<entry id="upgrade_tree_name_fourth_daughter.heal_riposte"><![CDATA[共享生命]]></entry>
+		<entry id="upgrade_tree_name_fourth_daughter.last_guardian"><![CDATA[最终守护]]></entry>
+		<entry id="upgrade_tree_name_fourth_daughter.life_gift"><![CDATA[生命馈赠]]></entry>
+		<entry id="upgrade_tree_name_fourth_daughter.beyond_limits"><![CDATA[突破极限]]></entry>
+		<entry id="upgrade_tree_name_fourth_daughter.deny_death"><![CDATA[拥抱]]></entry>
+		<entry id="upgrade_tree_name_fourth_daughter.catalyst"><![CDATA[自我催化]]></entry>
+		<entry id="upgrade_tree_name_fourth_daughter.debilitation"><![CDATA[回归尘土]]></entry>
+
+		<entry id="fourth_daughter_weapon_0"><![CDATA[灭绝之狱]]></entry>
+   		<entry id="fourth_daughter_weapon_1"><![CDATA[灭绝至亲之狱]]></entry>
+		<entry id="fourth_daughter_weapon_2"><![CDATA[苍白之狱]]></entry>
+		<entry id="fourth_daughter_weapon_3"><![CDATA[死亡至亲之狱]]></entry>
+		<entry id="fourth_daughter_weapon_4"><![CDATA[死亡之狱]]></entry>
+
+		<entry id="upgrade_tree_name_fourth_daughter.weapon"><![CDATA[苍白冥府]]></entry>
+
+		<entry id="fourth_daughter_armour_0"><![CDATA[死亡传承]]></entry>
+		<entry id="fourth_daughter_armour_1"><![CDATA[死亡之血]]></entry>
+		<entry id="fourth_daughter_armour_2"><![CDATA[死亡血统]]></entry>
+		<entry id="fourth_daughter_armour_3"><![CDATA[死亡纽带]]></entry>
+		<entry id="fourth_daughter_armour_4"><![CDATA[第四天启]]></entry>
+
+		<entry id="upgrade_tree_name_fourth_daughter.armour"><![CDATA[死亡血统]]></entry>
+
+
+	
+
+	     <entry id="fourth_daughter+str_bark_deathsdoor"><![CDATA[我准备好了...]]></entry>
+	     <entry id="fourth_daughter+str_bark_deathsdoor"><![CDATA[我已经习惯了...]]></entry>
+	     <entry id="fourth_daughter+str_bark_deathsdoor"><![CDATA[没有人会死在我的手下.]]></entry>
+	     <entry id="fourth_daughter+str_bark_deathsdoor"><![CDATA[你和我被锁在这里了.]]></entry>
+	     <entry id="fourth_daughter+str_bark_deathsdoor"><![CDATA[英雄永不死.]]></entry>
+
+        <entry id="buff_stat_tooltip_activity_side_effect_chance_fourth_remove"><![CDATA[移除 {colour_start|notable}1 回合{colour_end}.]]></entry>
+        <entry id="buff_stat_tooltip_activity_side_effect_chance_fourth_add"><![CDATA[消耗{colour_start|notable}额外回合{colour_end}.]]></entry>
+        <entry id="buff_stat_tooltip_activity_side_effect_chance_fourth_self_backfire"><![CDATA[如果未命中: {colour_start|debuff}获得减益{colour_end}.]]></entry>
+        <entry id="buff_stat_tooltip_activity_side_effect_chance_fourth_self_stress"><![CDATA[{colour_start|stress}压力{colour_end} 治疗如果未命中.]]></entry>
+
+	</language>
+	</root>

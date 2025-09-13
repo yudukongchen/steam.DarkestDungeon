@@ -1,0 +1,1663 @@
+{
+	"buffs": 
+	[
+		{
+			"id": "unicorn_35HealP",
+			"stat_type": "hp_heal_percent",
+			"stat_sub_type": "",
+			"amount": 0.15,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "unicorn_35HealA",
+			"stat_type": "hp_heal_dot_amount_percent",
+			"stat_sub_type": "",
+			"amount": 0.15,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_HealPdown500_death_1",
+			"stat_type": "hp_heal_received_percent",
+			"stat_sub_type": "",
+			"amount": -10000.0,
+			"remove_if_not_active": false,
+			"rule_type": "at_deaths_door",
+			"is_false_rule": true,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_HealPdown500_death_2",
+			"stat_type": "hp_heal_received_percent",
+			"stat_sub_type": "",
+			"amount": 10000.0,
+			"remove_if_not_active": false,
+			"rule_type": "at_deaths_door",
+			"is_false_rule": true,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_def_20_no",
+			"stat_type": "combat_stat_add",
+			"stat_sub_type": "defense_rating",
+			"amount": -0.2,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_dmg_20_1",
+			"stat_type": "combat_stat_multiply",
+			"stat_sub_type": "damage_low",
+			"amount": -0.2,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "unicorn_ignore_stealth",
+			"stat_type": "ignore_stealth",
+			"stat_sub_type": "",
+			"amount": 1,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "unicorn_ignore_guard",
+			"stat_type": "ignore_guard",
+			"stat_sub_type": "",
+			"amount": 1,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_dmg_20_2",
+			"stat_type": "combat_stat_multiply",
+			"stat_sub_type": "damage_high",
+			"amount": -0.2,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_dmgrec_15",
+			"stat_type": "damage_received_percent",
+			"stat_sub_type": "",
+			"amount": 0.15,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_spd12_no_stun",
+			"stat_type": "combat_stat_add",
+			"stat_sub_type": "speed_rating",
+			"amount": -12,
+			"remove_if_not_active": true,
+			"rule_type": "is_actor_status",
+			"is_false_rule": true,
+			"rule_data": {
+				"float": 1,
+				"string": "stunned"
+			}
+		},
+		{
+			"id": "uni_dmg60_1",
+			"stat_type": "combat_stat_multiply",
+			"stat_sub_type": "damage_low",
+			"amount": 0.6,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_dmg60_2",
+			"stat_type": "combat_stat_multiply",
+			"stat_sub_type": "damage_high",
+			"amount": 0.6,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_bleedrec20",
+			"stat_type": "hp_dot_bleed_amount_received_percent",
+			"stat_sub_type": "",
+			"amount": 0.2,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_poisonrec20",
+			"stat_type": "hp_dot_poison_amount_received_percent",
+			"stat_sub_type": "",
+			"amount": 0.2,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_HEAL15",
+			"stat_type": "hp_heal_received_percent",
+			"stat_sub_type": "",
+			"amount": -0.15,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_spd2",
+			"stat_type": "combat_stat_add",
+			"stat_sub_type": "speed_rating",
+			"amount": 2,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_spd3",
+			"stat_type": "combat_stat_add",
+			"stat_sub_type": "speed_rating",
+			"amount": 3,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_def8",
+			"stat_type": "combat_stat_add",
+			"stat_sub_type": "defense_rating",
+			"amount": 0.08,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_def9",
+			"stat_type": "combat_stat_add",
+			"stat_sub_type": "defense_rating",
+			"amount": 0.09,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_def10",
+			"stat_type": "combat_stat_add",
+			"stat_sub_type": "defense_rating",
+			"amount": 0.10,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_def11",
+			"stat_type": "combat_stat_add",
+			"stat_sub_type": "defense_rating",
+			"amount": 0.11,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_def12",
+			"stat_type": "combat_stat_add",
+			"stat_sub_type": "defense_rating",
+			"amount": 0.12,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_pr6",
+			"stat_type": "combat_stat_add",
+			"stat_sub_type": "protection_rating",
+			"amount": 0.06,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_pr7",
+			"stat_type": "combat_stat_add",
+			"stat_sub_type": "protection_rating",
+			"amount": 0.07,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_pr8",
+			"stat_type": "combat_stat_add",
+			"stat_sub_type": "protection_rating",
+			"amount": 0.08,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_pr9",
+			"stat_type": "combat_stat_add",
+			"stat_sub_type": "protection_rating",
+			"amount": 0.09,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_stun24",
+			"stat_type": "resistance",
+			"stat_sub_type": "stun",
+			"amount": 0.24,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_stun27",
+			"stat_type": "resistance",
+			"stat_sub_type": "stun",
+			"amount": 0.27,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_stun30",
+			"stat_type": "resistance",
+			"stat_sub_type": "stun",
+			"amount": 0.30,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_stun33",
+			"stat_type": "resistance",
+			"stat_sub_type": "stun",
+			"amount": 0.33,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_stun36",
+			"stat_type": "resistance",
+			"stat_sub_type": "stun",
+			"amount": 0.36,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_dmg21_1",
+			"stat_type": "combat_stat_multiply",
+			"stat_sub_type": "damage_low",
+			"amount": 0.21,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_dmg21_2",
+			"stat_type": "combat_stat_multiply",
+			"stat_sub_type": "damage_high",
+			"amount": 0.21,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_ign16",
+			"stat_type": "ignore_protection",
+			"stat_sub_type": "",
+			"amount": 0.16,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_ign18",
+			"stat_type": "ignore_protection",
+			"stat_sub_type": "",
+			"amount": 0.18,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_ign20",
+			"stat_type": "ignore_protection",
+			"stat_sub_type": "",
+			"amount": 0.20,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_ign22",
+			"stat_type": "ignore_protection",
+			"stat_sub_type": "",
+			"amount": 0.22,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_ign24",
+			"stat_type": "ignore_protection",
+			"stat_sub_type": "",
+			"amount": 0.24,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_dmg18_1",
+			"stat_type": "combat_stat_multiply",
+			"stat_sub_type": "damage_low",
+			"amount": 0.18,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_dmg18_2",
+			"stat_type": "combat_stat_multiply",
+			"stat_sub_type": "damage_high",
+			"amount": 0.18,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_dmg20_1",
+			"stat_type": "combat_stat_multiply",
+			"stat_sub_type": "damage_low",
+			"amount": 0.20,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_dmg20_2",
+			"stat_type": "combat_stat_multiply",
+			"stat_sub_type": "damage_high",
+			"amount": 0.20,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_dmg22_1",
+			"stat_type": "combat_stat_multiply",
+			"stat_sub_type": "damage_low",
+			"amount": 0.22,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_dmg22_2",
+			"stat_type": "combat_stat_multiply",
+			"stat_sub_type": "damage_high",
+			"amount": 0.22,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_dmg24_1",
+			"stat_type": "combat_stat_multiply",
+			"stat_sub_type": "damage_low",
+			"amount": 0.24,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_dmg24_2",
+			"stat_type": "combat_stat_multiply",
+			"stat_sub_type": "damage_high",
+			"amount": 0.24,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_dmg27_1",
+			"stat_type": "combat_stat_multiply",
+			"stat_sub_type": "damage_low",
+			"amount": 0.27,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_dmg27_2",
+			"stat_type": "combat_stat_multiply",
+			"stat_sub_type": "damage_high",
+			"amount": 0.27,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_crt8",
+			"stat_type": "combat_stat_add",
+			"stat_sub_type": "crit_chance",
+			"amount": 0.08,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_crt9",
+			"stat_type": "combat_stat_add",
+			"stat_sub_type": "crit_chance",
+			"amount": 0.09,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_crt10",
+			"stat_type": "combat_stat_add",
+			"stat_sub_type": "crit_chance",
+			"amount": 0.10,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_crt11",
+			"stat_type": "combat_stat_add",
+			"stat_sub_type": "crit_chance",
+			"amount": 0.11,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_crt12",
+			"stat_type": "combat_stat_add",
+			"stat_sub_type": "crit_chance",
+			"amount": 0.12,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_spd_999_turn",
+			"stat_type": "combat_stat_add",
+			"stat_sub_type": "speed_rating",
+			"amount": 999,
+		    "has_description" : false,
+         	"duration_type" : "before_turn",
+         	"duration" : 1,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_dmg1_1",
+			"stat_type": "combat_stat_add",
+			"stat_sub_type": "damage_low",
+			"amount": 1,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_dmg2_1",
+			"stat_type": "combat_stat_add",
+			"stat_sub_type": "damage_low",
+			"amount": 2,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_dmg3_1",
+			"stat_type": "combat_stat_add",
+			"stat_sub_type": "damage_low",
+			"amount": 3,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_dmg4_1",
+			"stat_type": "combat_stat_add",
+			"stat_sub_type": "damage_low",
+			"amount": 4,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_dmg5_1",
+			"stat_type": "combat_stat_add",
+			"stat_sub_type": "damage_low",
+			"amount": 5,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_dmg6_1",
+			"stat_type": "combat_stat_add",
+			"stat_sub_type": "damage_low",
+			"amount": 6,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_dmg7_1",
+			"stat_type": "combat_stat_add",
+			"stat_sub_type": "damage_low",
+			"amount": 7,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_dmg1_2",
+			"stat_type": "combat_stat_add",
+			"stat_sub_type": "damage_high",
+			"amount": 1,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_dmg2_2",
+			"stat_type": "combat_stat_add",
+			"stat_sub_type": "damage_high",
+			"amount": 2,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_dmg3_2",
+			"stat_type": "combat_stat_add",
+			"stat_sub_type": "damage_high",
+			"amount": 3,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_dmg4_2",
+			"stat_type": "combat_stat_add",
+			"stat_sub_type": "damage_high",
+			"amount": 4,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_dmg5_2",
+			"stat_type": "combat_stat_add",
+			"stat_sub_type": "damage_high",
+			"amount": 5,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_dmg6_2",
+			"stat_type": "combat_stat_add",
+			"stat_sub_type": "damage_high",
+			"amount": 6,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_dmg7_2",
+			"stat_type": "combat_stat_add",
+			"stat_sub_type": "damage_high",
+			"amount": 7,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_atk10",
+			"stat_type": "combat_stat_add",
+			"stat_sub_type": "attack_rating",
+			"amount": 0.10,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_atk12",
+			"stat_type": "combat_stat_add",
+			"stat_sub_type": "attack_rating",
+			"amount": 0.12,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_atk15",
+			"stat_type": "combat_stat_add",
+			"stat_sub_type": "attack_rating",
+			"amount": 0.15,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_atk17",
+			"stat_type": "combat_stat_add",
+			"stat_sub_type": "attack_rating",
+			"amount": 0.17,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_atk20",
+			"stat_type": "combat_stat_add",
+			"stat_sub_type": "attack_rating",
+			"amount": 0.20,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_atk25",
+			"stat_type": "combat_stat_add",
+			"stat_sub_type": "attack_rating",
+			"amount": 0.25,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_atk30",
+			"stat_type": "combat_stat_add",
+			"stat_sub_type": "attack_rating",
+			"amount": 0.30,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_atk35",
+			"stat_type": "combat_stat_add",
+			"stat_sub_type": "attack_rating",
+			"amount": 0.35,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_atk40",
+			"stat_type": "combat_stat_add",
+			"stat_sub_type": "attack_rating",
+			"amount": 0.40,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_daze_NO",
+			"stat_type": "disable_combat_skill_attribute",
+			"stat_sub_type": "daze",
+			"amount": 1,
+		 	"has_description" : false,
+		 	"is_clear_debuff_valid" : false,
+			"remove_if_not_active": false,
+		 	"remove_on_battle_complete" : true,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_sese_heal",
+			"stat_type": "disable_combat_skill_attribute",
+			"stat_sub_type": "heal",
+			"amount": 1,
+		 	"has_description" : false,
+		 	"is_clear_debuff_valid" : false,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_sese_buff",
+			"stat_type": "disable_combat_skill_attribute",
+			"stat_sub_type": "buff",
+			"amount": 1,
+		 	"has_description" : false,
+		 	"is_clear_debuff_valid" : false,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_sese_debuff",
+			"stat_type": "disable_combat_skill_attribute",
+			"stat_sub_type": "debuff",
+			"amount": 1,
+		 	"has_description" : false,
+		 	"is_clear_debuff_valid" : false,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_sese_bleed",
+			"stat_type": "disable_combat_skill_attribute",
+			"stat_sub_type": "bleed",
+			"amount": 1,
+		 	"has_description" : false,
+		 	"is_clear_debuff_valid" : false,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_sese_poison",
+			"stat_type": "disable_combat_skill_attribute",
+			"stat_sub_type": "poison",
+			"amount": 1,
+		 	"has_description" : false,
+		 	"is_clear_debuff_valid" : false,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_sese_stun",
+			"stat_type": "disable_combat_skill_attribute",
+			"stat_sub_type": "stun",
+			"amount": 1,
+		 	"has_description" : false,
+		 	"is_clear_debuff_valid" : false,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_sese_tag",
+			"stat_type": "disable_combat_skill_attribute",
+			"stat_sub_type": "tag",
+			"amount": 1,
+		 	"has_description" : false,
+		 	"is_clear_debuff_valid" : false,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_sese_stress",
+			"stat_type": "disable_combat_skill_attribute",
+			"stat_sub_type": "stress",
+			"amount": 1,
+		 	"has_description" : false,
+		 	"is_clear_debuff_valid" : false,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_sese_move",
+			"stat_type": "disable_combat_skill_attribute",
+			"stat_sub_type": "move",
+			"amount": 1,
+		 	"has_description" : false,
+		 	"is_clear_debuff_valid" : false,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_sese_guard",
+			"stat_type": "disable_combat_skill_attribute",
+			"stat_sub_type": "guard",
+			"amount": 1,
+		 	"has_description" : false,
+		 	"is_clear_debuff_valid" : false,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_sese_daze",
+			"stat_type": "disable_combat_skill_attribute",
+			"stat_sub_type": "daze",
+			"amount": 1,
+		 	"has_description" : false,
+		 	"is_clear_debuff_valid" : false,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_def20",
+			"stat_type": "combat_stat_add",
+			"stat_sub_type": "protection_rating",
+			"amount": -0.2,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_res40_1",
+			"stat_type": "resistance",
+			"stat_sub_type": "stun",
+			"amount": -0.4,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_res40_2",
+			"stat_type": "resistance",
+			"stat_sub_type": "move",
+			"amount": -0.4,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_res40_3",
+			"stat_type": "resistance",
+			"stat_sub_type": "poison",
+			"amount": -0.4,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_res40_4",
+			"stat_type": "resistance",
+			"stat_sub_type": "bleed",
+			"amount": -0.4,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_res40_5",
+			"stat_type": "resistance",
+			"stat_sub_type": "disease",
+			"amount": -0.4,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_res40_6",
+			"stat_type": "resistance",
+			"stat_sub_type": "debuff",
+			"amount": -0.4,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_def15_1combat",
+			"stat_type": "combat_stat_add",
+			"stat_sub_type": "defense_rating",
+			"amount": 0.15,
+         	"duration_type" : "combat_end",
+         	"duration" : 1,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_crit30_1combat",
+			"stat_type": "combat_stat_add",
+			"stat_sub_type": "crit_chance",
+			"amount": 0.3,
+         	"duration_type" : "combat_end",
+         	"duration" : 1,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_HealPup300_hplow40_1",
+			"stat_type": "hp_heal_amount",
+			"stat_sub_type": "",
+			"amount": 3,
+			"remove_if_not_active": false,
+			"rule_type": "target_hpbelow",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0.4,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_HealPup300_hplow40_2",
+			"stat_type": "hp_heal_percent",
+			"stat_sub_type": "",
+			"amount": 6,
+			"remove_if_not_active": false,
+			"rule_type": "target_hpbelow",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0.4,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_HealPup300_hplow40_3",
+			"stat_type": "hp_heal_percent",
+			"stat_sub_type": "",
+			"amount": 9,
+			"remove_if_not_active": false,
+			"rule_type": "target_hpbelow",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0.4,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_HealAdowm80_hplow40",
+			"stat_type": "hp_heal_dot_amount_percent",
+			"stat_sub_type": "",
+			"amount": -0.8,
+			"remove_if_not_active": false,
+			"rule_type": "target_hpbelow",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0.4,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_bleedres40",
+			"stat_type": "resistance",
+			"stat_sub_type": "bleed",
+			"amount": 0.4,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_poisonres40",
+			"stat_type": "resistance",
+			"stat_sub_type": "poison",
+			"amount": 0.4,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_HealPup300",
+			"stat_type": "hp_heal_percent",
+			"stat_sub_type": "",
+			"amount": 3,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_dmg12_1",
+			"stat_type": "combat_stat_multiply",
+			"stat_sub_type": "damage_low",
+			"amount": 0.12,
+         	"duration_type" : "combat_end",
+         	"duration" : 1,
+		 	"has_description" : false,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_dmg12_2",
+			"stat_type": "combat_stat_multiply",
+			"stat_sub_type": "damage_high",
+			"amount": 0.12,
+         	"duration_type" : "combat_end",
+         	"duration" : 1,
+		 	"has_description" : false,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_DMGrec6",
+			"stat_type": "damage_received_percent",
+			"stat_sub_type": "",
+			"amount": -0.06,
+         	"duration_type" : "combat_end",
+         	"duration" : 1,
+		 	"has_description" : false,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_atk5",
+			"stat_type": "combat_stat_add",
+			"stat_sub_type": "attack_rating",
+			"amount": 0.05,
+         	"duration_type" : "combat_end",
+         	"duration" : 1,
+		 	"has_description" : false,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_dmg20_c_1",
+			"stat_type": "combat_stat_multiply",
+			"stat_sub_type": "damage_low",
+			"amount": 0.20,
+         	"duration_type" : "combat_end",
+         	"duration" : 1,
+		 	"has_description" : false,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_dmg20_c_2",
+			"stat_type": "combat_stat_multiply",
+			"stat_sub_type": "damage_high",
+			"amount": 0.20,
+         	"duration_type" : "combat_end",
+         	"duration" : 1,
+		 	"has_description" : false,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_DMGrec10",
+			"stat_type": "damage_received_percent",
+			"stat_sub_type": "",
+			"amount": -0.1,
+         	"duration_type" : "combat_end",
+         	"duration" : 1,
+		 	"has_description" : false,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_atk10",
+			"stat_type": "combat_stat_add",
+			"stat_sub_type": "attack_rating",
+			"amount": 0.1,
+         	"duration_type" : "combat_end",
+         	"duration" : 1,
+		 	"has_description" : false,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_atk12",
+			"stat_type": "combat_stat_add",
+			"stat_sub_type": "attack_rating",
+			"amount": 0.12,
+         	"duration_type" : "combat_end",
+         	"duration" : 3,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_spd4",
+			"stat_type": "combat_stat_add",
+			"stat_sub_type": "speed_rating",
+			"amount": 4,
+         	"duration_type" : "combat_end",
+         	"duration" : 3,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "unicorn_100exp",
+			"stat_type": "resolve_xp_bonus_percent",
+			"stat_sub_type": "",
+			"amount": 1,
+		 	"has_description" : false,
+         	"duration_type" : "quest_end",
+         	"duration" : 1,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "unicorn_100exp_tooltip",
+			"stat_type" : "upgrade_discount",
+			"stat_sub_type" : "unicorn_100exp_tooltip",
+			"amount": 1,
+         	"duration_type" : "quest_end",
+         	"duration" : 1,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "unicorn_50exp",
+			"stat_type": "resolve_xp_bonus_percent",
+			"stat_sub_type": "",
+			"amount": 0.5,
+		 	"has_description" : false,
+         	"duration_type" : "quest_end",
+         	"duration" : 1,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "unicorn_50exp_tooltip",
+			"stat_type" : "upgrade_discount",
+			"stat_sub_type" : "unicorn_50exp_tooltip",
+			"amount": 1,
+         	"duration_type" : "quest_end",
+         	"duration" : 1,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id" : "unicorn_town_event_xp",
+			"stat_type" : "resolve_xp_bonus_percent",
+			"stat_sub_type" : "",
+			"amount" : 1,
+			"duration_type" : "quest_end",
+			"duration" : 1,
+			"remove_if_not_active" : false,
+			"rule_type" : "always",
+			"is_false_rule" : false,
+			"rule_data" : {
+				"float" : 0,
+				"string" : ""
+			}
+		},
+		{
+			"id" : "unicorn_guard_blocked",
+			"stat_type" : "guard_blocked",
+			"stat_sub_type" : "",
+			"amount" : 1,
+			"remove_if_not_active" : false,
+			"rule_type" : "always",
+			"is_false_rule" : false,
+			"rule_data" : {
+				"float" : 0,
+				"string" : ""
+			}
+		}
+	]
+}

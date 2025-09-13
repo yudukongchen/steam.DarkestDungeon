@@ -1,0 +1,35 @@
+{
+   "buffs":
+   [
+	  {
+         "id" : "TOOL_EYE_BUFF",
+         "stat_type" : "scouting_chance",
+		 "stat_sub_type" : "",
+         "amount" : 1,
+		 "duration_type" : "quest_end",
+		 "duration" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+			}
+      },
+	  {
+         "id" : "TOOL_HAND_BUFF",
+         "stat_type" : "resistance",
+		 "stat_sub_type" : "trap",
+         "amount" : 1,
+		 "duration_type" : "quest_end",
+		 "duration" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+			}
+      }
+	]
+}

@@ -1,0 +1,148 @@
+{
+  "entries": [
+    {
+      "id": "YaoYianDeHuangJing",
+      "buffs": [
+        "yydhj-1",
+        "yydhj-2",
+        "yydhj-3low",
+        "yydhj-3high"
+      ],
+      "hero_class_requirements": [
+        "lyzm"
+      ],
+      "rarity": "common",
+      "price": 7500,
+      "limit": 4,
+      "origin_dungeon": ""
+    },
+
+
+
+    {
+      "id": "ZhuoMuTouJing",
+      "buffs": [
+        "zmtj-1"
+
+      ],
+      "hero_class_requirements": [
+        "lyzm"
+      ],
+      "rarity": "rare",
+      "price": 15000,
+      "limit": 2,
+      "origin_dungeon": ""
+    },
+    {
+      "id": "GuangHuaDouPeng",
+      "buffs": [
+        "ghdp-1",
+        "SP_GuangHuaDouPeng_Tooltip",
+        "risheng-1",
+        "risheng-2"
+      ],
+      "hero_class_requirements": [
+        "lyzm"
+      ],
+      "rarity": "uncommon",
+      "price": 10000,
+      "limit": 3,
+      "origin_dungeon": ""
+    },
+
+
+
+    {
+      "id": "ENieFanHuaZhiMou",
+      "buffs": [
+        "ENieFanHuaZhiMou",
+        "ENieFanHuaZhiMou-WSQX",
+        "SP_ENieFanHuaZhiMou_Tooltip"
+      ],
+      "hero_class_requirements": [
+        "lyzm"
+      ],
+      "rarity": "very_rare",
+      "visual_rarity": "ShengHua",
+      "price": 40000,
+      "limit": 1,
+      "origin_dungeon": "",
+      "kill_performer_additional_effects": [
+        "ENieFanHuaZhiMou-Kill",
+        "LRZM_quirk_recall_quirks_GaoTianLiSi"
+      ]
+    },
+
+    {
+      "id": "MiWangFenJinZhiXing",
+      "buffs": [
+        "MiWangFenJinZhiXing",
+        "SP_MiWangFenJinZhiXing_Tooltip"
+      ],
+      "hero_class_requirements": [
+        "lyzm"
+      ],
+      "rarity": "very_rare",
+      "visual_rarity": "ShengHua",
+      "price": 45000,
+      "limit": 1,
+      "origin_dungeon": "",
+      "kill_performer_additional_effects": [
+        "MiWangFenJinZhiXing-Kill"
+      ]
+    },
+
+    {
+      "id": "NZ-HuFu",
+      "buffs": [
+        "NZ-HuFu-1",
+        "NZ-HuFu-2",
+        "NZ-HuFu-ShouHu"
+      ],
+      "hero_class_requirements": [
+        "lyzm"
+      ],
+      "rarity": "comet",
+      "shard": 88,
+      "limit": 1,
+      "origin_dungeon": ""
+    },
+
+    {
+      "id": "LiuGuangJiBengJiaJing",
+      "buffs": [
+        "SP_LiuGuangJiBengJiaJing_Tooltip"
+      ],
+      "hero_class_requirements": [
+        "lyzm"
+      ],
+      "rarity": "very_rare",
+      "visual_rarity": "HeiYeLieSha",
+      "price": 50000,
+      "limit": 1,
+      "origin_dungeon": "",
+      "attack_skill_additional_effects": [
+        "LiuGuangJiBengJiaJing-MZ"
+      ]
+    },
+    {
+      "id": "MiJian",
+      "buffs": [
+        "MiJian-ZanSha",
+        "SP_MiJian_Tooltip"
+      ],
+      "hero_class_requirements": [
+        "lyzm"
+      ],
+      "rarity": "very_rare",
+      "visual_rarity": "HeiYeLieSha",
+      "price": 50000,
+      "limit": 1,
+      "origin_dungeon": "",
+      "kill_performer_additional_effects": [
+        "MiJian-Kill"
+      ]
+    }
+
+  ]
+}

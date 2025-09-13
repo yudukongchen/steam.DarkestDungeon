@@ -1,0 +1,55 @@
+
+deovolente.sprite.defend.png
+size: 2197,2066
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Body
+  rotate: false
+  xy: 1218, 28
+  size: 977, 1105
+  orig: 977, 1105
+  offset: 0, 0
+  index: -1
+Body_B
+  rotate: false
+  xy: 2, 100
+  size: 1214, 1033
+  orig: 1214, 1033
+  offset: 0, 0
+  index: -1
+Clothes
+  rotate: false
+  xy: 1824, 1659
+  size: 338, 405
+  orig: 338, 405
+  offset: 0, 0
+  index: -1
+Clothes_B
+  rotate: false
+  xy: 1824, 1318
+  size: 306, 339
+  orig: 306, 339
+  offset: 0, 0
+  index: -1
+Ground
+  rotate: false
+  xy: 2, 2
+  size: 537, 96
+  orig: 537, 96
+  offset: 0, 0
+  index: -1
+W
+  rotate: true
+  xy: 2, 1135
+  size: 929, 1269
+  orig: 929, 1269
+  offset: 0, 0
+  index: -1
+W_B
+  rotate: true
+  xy: 1273, 1175
+  size: 889, 549
+  orig: 889, 549
+  offset: 0, 0
+  index: -1

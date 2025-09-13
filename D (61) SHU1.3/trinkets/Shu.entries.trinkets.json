@@ -1,0 +1,44 @@
+{
+   "entries":
+   [
+      {
+         "id" : "Shu_er_1",
+         "buffs" : 
+         [
+            "Shu_er1_trinkrtbf_1",	
+            "Shu_er1_trinkrtbf_2"	
+         ],
+          "friendly_skill_additional_effects":
+         [
+			"Shu_er1_effect_1",
+            "Shu_er1_effect_2"
+         ],
+         "hero_class_requirements":
+         ["Shu"
+         ],
+         "rarity" : "very_rare",
+         "price" : 25000,
+         "limit" : 1,
+         "origin_dungeon" : ""
+      },
+      {
+         "id" : "Shu_er_2",
+         "buffs" : 
+         [
+	        "Shu_er2_trinkrtbf_1",	
+            "Shu_er2_trinkrtbf_2"	
+         ],
+         "friendly_skill_additional_effects":
+         [
+			"Shu_er2_effect_1"
+         ],
+         "hero_class_requirements":
+         ["Shu"
+         ],
+         "rarity" : "very_rare",
+         "price" : 25000,
+         "limit" : 1,
+         "origin_dungeon" : ""
+      }
+   ]
+}

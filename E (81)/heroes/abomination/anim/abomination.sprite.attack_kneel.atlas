@@ -1,0 +1,20 @@
+
+abomination.sprite.attack_kneel.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+8
+  rotate: false
+  xy: 1, 45
+  size: 330, 401
+  orig: 330, 401
+  offset: 0, 0
+  index: -1
+shadow
+  rotate: true
+  xy: 333, 1
+  size: 445, 47
+  orig: 445, 47
+  offset: 0, 0
+  index: -1

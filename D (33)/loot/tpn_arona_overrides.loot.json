@@ -1,0 +1,64 @@
+{
+   "loot_tables" :
+   [
+      {
+         "id" : "tpn_arona_amp_loot",
+         "difficulty" : 0,
+         "dungeon" : "",
+         "entries" :
+         [
+            { "type" : "nothing", "chances" : 0, "data" : { }},
+            { "type" : "trinket", "chances" : 5, "data" : { "rarity" : "uncommon" }},
+            { "type" : "trinket", "chances" : 2, "data" : { "rarity" : "rare" }},
+            { "type" : "trinket", "chances" : 1, "data" : { "rarity" : "very_rare" }}
+         ]
+      },{
+         "id" : "tpn_arona_ds_loot",
+         "difficulty" : 0,
+         "dungeon" : "",
+         "entries" :
+         [
+            { "type" : "nothing", "chances" : 0, "data" : { }},
+            { "type" : "item", "chances" : 7, "data" : { "type" : "gem", "id" : "tpn_arona_gem", "amount" : 1 }},
+            { "type" : "item", "chances" : 5, "data" : { "type" : "gem", "id" : "tpn_arona_gem", "amount" : 2 }},
+            { "type" : "item", "chances" : 2, "data" : { "type" : "gem", "id" : "tpn_arona_gem", "amount" : 3 }},
+            { "type" : "item", "chances" : 1, "data" : { "type" : "gem", "id" : "tpn_arona_gem", "amount" : 4 }}
+         ]
+      },{
+         "id" : "tpn_arona_camp_tt1",
+         "difficulty" : 0,
+         "dungeon" : "",
+         "entries" :
+         [
+            { "type" : "nothing", "chances" : 1, "data" : { }}
+         ]
+      },{
+         "id" : "tpn_arona_drink",
+         "difficulty" : 0,
+         "dungeon" : "",
+         "entries" :
+         [
+            { "type" : "nothing", "chances" : 0, "data" : { }},
+            { "type" : "item", "chances" : 7, "data" : { "type" : "supply", "id" : "tpn_strawberry_milk", "amount" : 1 }}
+         ]
+      },{
+         "id" : "tpn_arona_resupply",
+         "difficulty" : 0,
+         "dungeon" : "",
+         "entries" :
+         [
+            { "type" : "nothing", "chances" : 0, "data" : { }},
+            { "type" : "item", "chances" : 2, "data" : { "type" : "supply", "id" : "firewood", "amount" : 2 }},
+            { "type" : "item", "chances" : 2, "data" : { "type" : "provision", "id" : "", "amount" : 8 }},
+            { "type" : "item", "chances" : 2, "data" : { "type" : "supply", "id" : "shovel", "amount" : 2 }},
+            { "type" : "item", "chances" : 2, "data" : { "type" : "supply", "id" : "antivenom", "amount" : 2 }},
+            { "type" : "item", "chances" : 2, "data" : { "type" : "supply", "id" : "bandage", "amount" : 2 }},
+            { "type" : "item", "chances" : 2, "data" : { "type" : "supply", "id" : "medicinal_herbs", "amount" : 2 }},
+            { "type" : "item", "chances" : 2, "data" : { "type" : "supply", "id" : "skeleton_key", "amount" : 2 }},
+            { "type" : "item", "chances" : 2, "data" : { "type" : "supply", "id" : "holy_water", "amount" : 2 }},
+            { "type" : "item", "chances" : 2, "data" : { "type" : "supply", "id" : "torch", "amount" : 2 }}
+         ]
+      }
+	  
+   ]
+}

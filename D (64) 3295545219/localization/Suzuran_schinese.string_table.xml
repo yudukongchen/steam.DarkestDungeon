@@ -1,0 +1,951 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+	<language id="english">
+	</language>
+	<language id="schinese">
+
+	    <entry id="hero_class_name_Suzuran"><![CDATA[铃兰]]></entry>
+
+		<entry id="action_verbose_body_guild_Suzuran"><![CDATA[在东国担任神社的巫女时，铃兰学习过父亲传授的神祝法术，这些法术有的能牵制敌人、增加敌人受到的伤害，有的能治愈朋友、使人精神振奋。除此之外，她还从母亲那学到了一点简单的防身格斗技巧，用来应付被歹徒近身的情况。
+
+{colour_start|miko_p}[九尾血脉]{colour_end}
+铃兰有着从父亲那继承的特殊血脉，对大部分人而言有着强烈的…“诱惑力”，而且这种魅力是潜移默化的，不容易被意识到。这也并非完全都是好处，比如经常被人过度保护之类的事情往往令铃兰感到困扰。
+]]></entry>
+		<entry id="action_verbose_body_blacksmith_Suzuran"><![CDATA[父亲是东国的神官，母亲是叙拉古核心家族的成员，身世颇有传奇色彩的铃兰也拥有强大的源石技艺天赋。她擅长担任小队里的治疗师，为队友愈合肉体和心灵上的伤痛，利用法术牵制敌人、放大队友的力量。]]></entry>
+		<entry id="action_verbose_body_camping_trainer_Suzuran"><![CDATA[铃兰是一个努力的孩子，在矿石病比较稳定的时候，她即使在休息时间也会独自一人默默练习技艺或者学习知识。在罗德岛上，铃兰经常在医疗部帮忙照顾病人，她会烘焙一些简单的小点心，收到它们的人表现出来的开心程度总是远超这些点心的美味程度。]]></entry>
+
+		<entry id="combat_skill_name_Suzuran_Suzuran_jineng1"><![CDATA[全力以赴]]></entry>
+		<entry id="combat_skill_name_Suzuran_Suzuran_jineng2"><![CDATA[画地为牢]]></entry>
+		<entry id="combat_skill_name_Suzuran_Suzuran_jineng3"><![CDATA[儿时舞乐]]></entry>
+		<entry id="combat_skill_name_Suzuran_Suzuran_jineng4"><![CDATA[精神共振]]></entry>
+		<entry id="combat_skill_name_Suzuran_Suzuran_jineng5"><![CDATA[治愈祝祷]]></entry>
+		<entry id="combat_skill_name_Suzuran_Suzuran_jineng6"><![CDATA[叙拉古防身格斗术]]></entry>
+		<entry id="combat_skill_name_Suzuran_Suzuran_jineng7"><![CDATA[狐火渺然]]></entry>
+		<entry id="combat_skill_name_Suzuran_move"><![CDATA[移动]]></entry>
+		<entry id="upgrade_tree_name_Suzuran.Suzuran_jineng1"><![CDATA[全力以赴]]></entry>
+		<entry id="upgrade_tree_name_Suzuran.Suzuran_jineng2"><![CDATA[画地为牢]]></entry>
+		<entry id="upgrade_tree_name_Suzuran.Suzuran_jineng3"><![CDATA[儿时舞乐]]></entry>
+		<entry id="upgrade_tree_name_Suzuran.Suzuran_jineng4"><![CDATA[精神共振]]></entry>
+		<entry id="upgrade_tree_name_Suzuran.Suzuran_jineng5"><![CDATA[治愈祝祷]]></entry>
+		<entry id="upgrade_tree_name_Suzuran.Suzuran_jineng6"><![CDATA[叙拉古防身格斗术]]></entry>
+		<entry id="upgrade_tree_name_Suzuran.Suzuran_jineng7"><![CDATA[狐火渺然]]></entry>
+
+		<entry id="Suzuran_weapon_0"><![CDATA[练习用御币与祝铃]]></entry>
+		<entry id="Suzuran_weapon_1"><![CDATA[罗德岛制式杖]]></entry>
+		<entry id="Suzuran_weapon_2"><![CDATA[改良型罗德岛制式杖]]></entry>
+		<entry id="Suzuran_weapon_3"><![CDATA[试做型凝滞法杖]]></entry>
+		<entry id="Suzuran_weapon_4"><![CDATA[“神祝之杖”]]></entry>
+		<entry id="upgrade_tree_name_Suzuran.weapon"><![CDATA[法杖]]></entry>
+		<entry id="Suzuran_armour_0"><![CDATA[见习巫女服]]></entry>
+		<entry id="Suzuran_armour_1"><![CDATA[罗德岛制服]]></entry>
+		<entry id="Suzuran_armour_2"><![CDATA[功能化罗德岛制服]]></entry>
+		<entry id="Suzuran_armour_3"><![CDATA[医疗部精英干员制服]]></entry>
+		<entry id="Suzuran_armour_4"><![CDATA[“御狐守心”]]></entry>
+		<entry id="upgrade_tree_name_Suzuran.armour"><![CDATA[制服]]></entry>
+	
+	<!-- <组队名字>// -->
+	<entry id="party_name_899826558"><![CDATA[狐狐大冒险]]></entry>
+	<entry id="party_name_899826559"><![CDATA[狐狐大冒险]]></entry>
+	<entry id="party_name_899826560"><![CDATA[狐狐大冒险]]></entry>
+	<entry id="party_name_899826561"><![CDATA[狐狐大冒险]]></entry>
+	<entry id="party_name_899826562"><![CDATA[狐狐大冒险]]></entry>
+	<entry id="party_name_899826563"><![CDATA[狐狐大冒险]]></entry>
+	<entry id="party_name_899826564"><![CDATA[狐狐大冒险]]></entry>
+	<entry id="party_name_899826565"><![CDATA[狐狐大冒险]]></entry>
+	<entry id="party_name_899826566"><![CDATA[狐狐大冒险]]></entry>
+	<entry id="party_name_899826567"><![CDATA[狐狐大冒险]]></entry>
+	<entry id="party_name_899826568"><![CDATA[狐狐大冒险]]></entry>
+	<entry id="party_name_899826569"><![CDATA[狐狐大冒险]]></entry>
+	<entry id="party_name_899826570"><![CDATA[狐狐大冒险]]></entry>
+	<entry id="party_name_899826571"><![CDATA[狐狐大冒险]]></entry>
+	<entry id="party_name_899826572"><![CDATA[狐狐大冒险]]></entry>
+	<entry id="party_name_899826573"><![CDATA[狐狐大冒险]]></entry>
+	
+	
+	<!-- <技能buff自定义描述>// -->
+	<entry id="buff_stat_tooltip_upgrade_discount_Suzuran_Skilltips_1-1"><![CDATA[清除目标{colour_start|stun}眩晕{colour_end}
+	赋予目标1回合（40%%概率）
+	刷新自身与目标限制技能的使用次数]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Suzuran_Skilltips_1-2"><![CDATA[清除目标{colour_start|stun}眩晕{colour_end}
+	赋予目标1回合（50%%概率）
+	刷新自身与目标限制技能的使用次数]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Suzuran_Skilltips_1-3"><![CDATA[清除目标{colour_start|stun}眩晕{colour_end}
+	赋予目标1回合（60%%概率）
+	刷新自身与目标限制技能的使用次数]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Suzuran_Skilltips_1-4"><![CDATA[清除目标{colour_start|stun}眩晕{colour_end}
+	赋予目标1回合（70%%概率）
+	刷新自身与目标限制技能的使用次数]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Suzuran_Skilltips_1-5"><![CDATA[清除目标{colour_start|stun}眩晕{colour_end}
+	赋予目标1回合（80%%概率）
+	刷新自身与目标限制技能的使用次数]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_Suzuran_Skilltips_2"><![CDATA[不结束回合但每回合限一次]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_SZR_SKL6_cooldown"><![CDATA[叙拉古防身格斗术 冷却中]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_Suzuran_Skilltips_3"><![CDATA[{colour_start|debuff}减益目标：{colour_end}
+	-2速度 {colour_start|G1}（3回合）（200%%基础概率）{colour_end}]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_Suzuran_Skilltips_4"><![CDATA[+35%%承受伤害 {colour_start|G1}（2回合）（100%%基础概率）{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Suzuran_Skilltips_5"><![CDATA[+35%%承受伤害 {colour_start|G1}（2回合）（110%%基础概率）{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Suzuran_Skilltips_6"><![CDATA[+35%%承受伤害 {colour_start|G1}（2回合）（120%%基础概率）{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Suzuran_Skilltips_7"><![CDATA[+35%%承受伤害 {colour_start|G1}（2回合）（130%%基础概率）{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Suzuran_Skilltips_8"><![CDATA[+35%%承受伤害 {colour_start|G1}（2回合）（140%%基础概率）{colour_end}]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_Suzuran_Skilltips_9"><![CDATA[{colour_start|tag}标记{colour_end}目标 {colour_start|G1}（3回合）{colour_end}
+	{colour_start|debuff}减益目标：{colour_end}]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_Suzuran_Skilltips_10"><![CDATA[破守 {colour_start|G1}（3回合）{colour_end}]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_Suzuran_Skilltips_11"><![CDATA[{colour_start|stun}眩晕{colour_end}并{colour_start|buff}束缚{colour_end}敌人 {colour_start|G1}（1回合）（100%%基础概率）{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Suzuran_Skilltips_12"><![CDATA[{colour_start|stun}眩晕{colour_end}并{colour_start|buff}束缚{colour_end}敌人 {colour_start|G1}（1回合）（110%%基础概率）{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Suzuran_Skilltips_13"><![CDATA[{colour_start|stun}眩晕{colour_end}并{colour_start|buff}束缚{colour_end}敌人 {colour_start|G1}（1回合）（120%%基础概率）{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Suzuran_Skilltips_14"><![CDATA[{colour_start|stun}眩晕{colour_end}并{colour_start|buff}束缚{colour_end}敌人 {colour_start|G1}（1回合）（130%%基础概率）{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Suzuran_Skilltips_15"><![CDATA[{colour_start|stun}眩晕{colour_end}并{colour_start|buff}束缚{colour_end}敌人 {colour_start|G1}（1回合）（140%%基础概率）{colour_end}]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_Suzuran_Skilltips_16"><![CDATA[-2速度 {colour_start|G1}（3回合）（200%%基础概率）{colour_end}]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_Suzuran_Skilltips_17"><![CDATA[+35%%承受伤害 {colour_start|G1}（2回合）（100%%基础概率）{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Suzuran_Skilltips_18"><![CDATA[+35%%承受伤害 {colour_start|G1}（2回合）（110%%基础概率）{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Suzuran_Skilltips_19"><![CDATA[+35%%承受伤害 {colour_start|G1}（2回合）（120%%基础概率）{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Suzuran_Skilltips_20"><![CDATA[+35%%承受伤害 {colour_start|G1}（2回合）（130%%基础概率）{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Suzuran_Skilltips_21"><![CDATA[+35%%承受伤害 {colour_start|G1}（2回合）（140%%基础概率）{colour_end}]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_Suzuran_Skilltips_22"><![CDATA[自身与目标：-4 {colour_start|virtue}压力{colour_end} 清除{colour_start|virtue}惊恐{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Suzuran_Skilltips_23"><![CDATA[自身与目标：-5 {colour_start|virtue}压力{colour_end} 清除{colour_start|virtue}惊恐{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Suzuran_Skilltips_24"><![CDATA[自身与目标：-6 {colour_start|virtue}压力{colour_end} 清除{colour_start|virtue}惊恐{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Suzuran_Skilltips_25"><![CDATA[自身与目标：-7 {colour_start|virtue}压力{colour_end} 清除{colour_start|virtue}惊恐{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Suzuran_Skilltips_26"><![CDATA[自身与目标：-8 {colour_start|virtue}压力{colour_end} 清除{colour_start|virtue}惊恐{colour_end}]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_Suzuran_Skilltips_27"><![CDATA[治愈{colour_start|blight}腐蚀{colour_end}
+	{colour_start|buff}增益目标：{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Suzuran_Skilltips_28"><![CDATA[+23%% {colour_start|blight}腐蚀{colour_end}抗性（3回合）]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Suzuran_Skilltips_29"><![CDATA[+28%% {colour_start|blight}腐蚀{colour_end}抗性（3回合）]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Suzuran_Skilltips_30"><![CDATA[+33%% {colour_start|blight}腐蚀{colour_end}抗性（3回合）]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_Suzuran_Skilltips_31"><![CDATA[{colour_start|stun}眩晕{colour_end}目标 {colour_start|G1}（120%%基础概率）{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Suzuran_Skilltips_32"><![CDATA[{colour_start|stun}眩晕{colour_end}目标 {colour_start|G1}（130%%基础概率）{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Suzuran_Skilltips_33"><![CDATA[{colour_start|stun}眩晕{colour_end}目标 {colour_start|G1}（140%%基础概率）{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Suzuran_Skilltips_34"><![CDATA[{colour_start|stun}眩晕{colour_end}目标 {colour_start|G1}（150%%基础概率）{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Suzuran_Skilltips_35"><![CDATA[{colour_start|stun}眩晕{colour_end}目标 {colour_start|G1}（160%%基础概率）{colour_end}]]></entry>
+
+	<entry id="buff_stat_tooltip_upgrade_discount_Suzuran_Skilltips_36"><![CDATA[自身{colour_start|stun}眩晕{colour_end} {colour_start|G1}（140%%基础概率）{colour_end}
+	敌方全体{colour_start|stealth}显踪{colour_end}/清除遗骸]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_SZR_SKL7_unusable"><![CDATA[位于位置1时无法使用]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_Suzuran_Skilltips_37"><![CDATA[我方全体： 1 {colour_start|healhp}愈合{colour_end} {colour_start|G1}（2回合）{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Suzuran_Skilltips_38"><![CDATA[{colour_start|debuff}减益敌方群体：{colour_end}
+	-4速度 {colour_start|G1}（3回合）（200%%基础概率）{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Suzuran_Skilltips_39"><![CDATA[+70%%承受伤害 {colour_start|G1}（3回合）（180%%基础概率）{colour_end}]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_Suzuran_Skilltips_40"><![CDATA[我方全体：治疗1生命 1 {colour_start|healhp}愈合{colour_end} {colour_start|G1}（2回合）{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Suzuran_Skilltips_41"><![CDATA[{colour_start|debuff}减益敌方群体：{colour_end}
+	-4速度 {colour_start|G1}（3回合）（200%%基础概率）{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Suzuran_Skilltips_42"><![CDATA[+70%%承受伤害 {colour_start|G1}（3回合）（200%%基础概率）{colour_end}]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_Suzuran_Skilltips_43"><![CDATA[我方全体：治疗1生命 2 {colour_start|healhp}愈合{colour_end} {colour_start|G1}（2回合）{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Suzuran_Skilltips_44"><![CDATA[{colour_start|debuff}减益敌方群体：{colour_end}
+	-4速度 {colour_start|G1}（3回合）（200%%基础概率）{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Suzuran_Skilltips_45"><![CDATA[+70%%承受伤害 {colour_start|G1}（3回合）（220%%基础概率）{colour_end}]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_Suzuran_Skilltips_46"><![CDATA[我方全体：治疗2生命 2 {colour_start|healhp}愈合{colour_end} {colour_start|G1}（3回合）{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Suzuran_Skilltips_47"><![CDATA[{colour_start|debuff}减益敌方群体：{colour_end}
+	-4速度 {colour_start|G1}（3回合）（200%%基础概率）{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Suzuran_Skilltips_48"><![CDATA[+70%%承受伤害 {colour_start|G1}（3回合）（240%%基础概率）{colour_end}]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_Suzuran_Skilltips_49"><![CDATA[我方全体：治疗3生命 3 {colour_start|healhp}愈合{colour_end} {colour_start|G1}（3回合）{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Suzuran_Skilltips_50"><![CDATA[{colour_start|debuff}减益敌方群体：{colour_end}
+	-4速度 {colour_start|G1}（3回合）（200%%基础概率）{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Suzuran_Skilltips_51"><![CDATA[+70%%承受伤害 {colour_start|G1}（3回合）（260%%基础概率）{colour_end}]]></entry>
+	
+	
+	
+	<!-- <怪癖名>// -->
+	<entry id="str_quirk_name_Suzuran_Quirk1"><![CDATA[{colour_start|miko_p}九尾血脉{colour_end}]]></entry>
+	<!-- <怪癖注释>// -->
+	<entry id="str_quirk_description_Suzuran_Quirk1"><![CDATA[来自东国的一支神秘沃尔珀血脉的后裔，有九条尾巴。]]></entry>
+	<!-- <怪癖台词>// -->
+	<entry id="str_comment_self_hit_Suzuran_Quirk1"><![CDATA[我、我还好，不用帮我的...]]></entry>
+	<entry id="str_comment_self_missed_Suzuran_Quirk1"><![CDATA[我、我没受伤，不用帮我的...]]></entry>
+	<!-- <怪癖自定义buff注释>// -->
+	<entry id="buff_stat_tooltip_upgrade_discount_Suzuran_quirktips_1"><![CDATA[免疫{colour_start|miko_p}魅惑{colour_end}与{colour_start|bleed}猩红诅咒{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Suzuran_quirktips_2"><![CDATA[自身被攻击时，有概率激发队友的{colour_start|buff}保护{colour_end}欲]]></entry>
+	
+	
+	<!-- <扎营>// -->
+	<entry id="camping_skill_name_Suzuran_camping1"><![CDATA[烘焙点心]]></entry>
+	<entry id="camping_skill_name_Suzuran_camping2"><![CDATA[治愈心灵]]></entry>
+	<entry id="camping_skill_name_Suzuran_camping3"><![CDATA[狐火结界]]></entry>
+	<entry id="camping_skill_name_Suzuran_camping4"><![CDATA[努力学习]]></entry>
+	<!-- <扎营技能说话>// -->
+	<!-- <自定义扎营技能1>// -->
+    <entry id="Suzuran+str_bark_Suzuran_camping1"><![CDATA[我烤了一些小点心，大家一起吃吧]]></entry>
+    <entry id="Suzuran+str_bark_Suzuran_camping1"><![CDATA[博士，要吃小蛋糕吗？]]></entry>
+	<!-- <自定义扎营技能2>// -->
+    <entry id="Suzuran+str_bark_Suzuran_camping2"><![CDATA[没事的，你已经很努力了，现在好好休息吧，需要膝枕吗？]]></entry>
+    <entry id="Suzuran+str_bark_Suzuran_camping2"><![CDATA[额头靠过来一下下…嗯…用了这个法术，感觉应该好多了吧？]]></entry>
+	<!-- <自定义扎营技能3>// -->
+    <entry id="Suzuran+str_bark_Suzuran_camping3"><![CDATA[张开结界…嗯，大家安心睡觉吧，坏蛋已经进不来了！]]></entry>
+	<!-- <自定义扎营技能4>// -->
+    <entry id="Suzuran+str_bark_Suzuran_camping4"><![CDATA[源石技艺……好难理解呀……]]></entry>
+    <entry id="Suzuran+str_bark_Suzuran_camping4"><![CDATA[原来如此，这样做可以提高效果……]]></entry>
+    <entry id="Suzuran+str_bark_Suzuran_camping4"><![CDATA[唔…好困…不行不行，再背一页，再背一页！]]></entry>
+	<!-- <自定义扎营技能5>// -->
+    <entry id="Suzuran+str_bark_Suzuran_camping5"><![CDATA[神明大人，请保佑大家……]]></entry>
+    <entry id="Suzuran+str_bark_Suzuran_camping5"><![CDATA[*非常复杂的东国祷词*]]></entry>
+	<!-- <扎营技能描述>// -->
+	<entry id="camping_skill_effect_loot_Suzuran_loot_1"><![CDATA[随机获得0-4食物]]></entry>
+	<entry id="camping_skill_effect_loot_Suzuran_loot_2"><![CDATA[随机增加{colour_start|healhp}生命{colour_end}/{colour_start|virtue}压力{colour_end}治疗量和{colour_start|debuff}减益{colour_end}技能概率，]]></entry>
+	<entry id="camping_skill_effect_loot_Suzuran_loot_3"><![CDATA[最高+20%（持续4场战斗）]]></entry>
+	<entry id="camping_skill_effect_loot_Suzuran_loot_trinkets"><![CDATA[有5%概率获得一件专属饰品]]></entry>
+	
+	
+	<!-- <饰品名自定义描述>// -->
+	<entry id="str_inventory_title_trinketSuzuran_Tr_1"><![CDATA[怀中御守]]></entry>
+	<entry id="str_inventory_title_trinketSuzuran_Tr_2"><![CDATA[破损的玩偶]]></entry>
+	<entry id="str_inventory_title_trinketSuzuran_Tr_3"><![CDATA[铃兰证章]]></entry>
+	<entry id="str_inventory_title_trinketSuzuran_Tr_4"><![CDATA[支柱-勤奋]]></entry>
+	<entry id="str_inventory_title_trinketSuzuran_Tr_5"><![CDATA[一捧铃兰花]]></entry>
+	<entry id="str_inventory_title_trinketSuzuran_Tr_6"><![CDATA[家族三刃匕首]]></entry>
+	
+	<!-- <饰品套装效果自定义描述>// -->
+	<entry id="str_inventory_set_title_Suzuran_set_1"><![CDATA[“铃兰帮到大家了吗？太好了...”]]></entry>
+	
+	<!-- <饰品buff自定义描述>// -->
+	<entry id="buff_stat_tooltip_upgrade_discount_Suzuran_TRtips_1"><![CDATA[友军技能：{colour_start|buff}增益目标{colour_end}：+20%%攻击（1回合）]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Suzuran_TRtips_2"><![CDATA[{colour_start|stun}“等到御守里不再有滴答声，爸爸妈妈就回来了。”{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Suzuran_TRtips_3"><![CDATA[攻击命中：{colour_start|debuff}减益目标{colour_end}：-20%%攻击 {colour_start|G1}（120%%基础概率，1回合）{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Suzuran_TRtips_4"><![CDATA[{colour_start|afflicted}蓬松的玩偶上，源石结晶狰狞的贯穿而出...{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_SZR_Tri3_ranged"><![CDATA[远程攻击命中：{colour_start|debuff}减益目标{colour_end}：+9%%被暴击概率（130%%概率，3回合）]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Suzuran_TRtips_5"><![CDATA[{colour_start|G1}外勤部门颁发给辅助干员的专属证章{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Suzuran_TRtips_6"><![CDATA[友军技能：{colour_start|buff}增益自身{colour_end}：获得1回合 {colour_start|G1}（10%%概率）{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Suzuran_TRtips_6_1"><![CDATA[自身施加的法术+33%%持续时间]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Suzuran_TRtips_7"><![CDATA[{colour_start|G1}即使是看似最微小的工作，干员们也会全力以赴。{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Suzuran_TRtips_7_1"><![CDATA[{colour_start|G1}况且事实上，一点也不微小{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_SZR_Tri5_healBLD"><![CDATA[友方技能：治愈{colour_start|bleed}流血{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_SZR_Tri5_healBLD2"><![CDATA[友方技能：{colour_start|buff}增益目标{colour_end}：+33%%{colour_start|bleed}流血{colour_end}抗性（3回合）]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_SZR_Tri5_PSN"><![CDATA[攻击命中：目标：{colour_start|blight}2腐蚀{colour_end}/4回合（140%%概率）]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Suzuran_TRtips_8"><![CDATA[{colour_start|G1}问小丽萨的干员代号时，她正抱着这盆铃兰花。{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_SZR_Tri6_1"><![CDATA[{colour_start|bleed}—血债清算—{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_SZR_Tri6_2"><![CDATA[永久{colour_start|riposte}反击{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_SZR_Tri6_3"><![CDATA[近战攻击命中：{colour_start|debuff}减益目标{colour_end}：+16%%被暴击概率，]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_SZR_Tri6_4"><![CDATA[-33%%{colour_start|stun}眩晕{colour_end}/{colour_start|debuff}减益{colour_end}抗性（150%%概率，3回合）]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_SZR_Tri6_5"><![CDATA[近战攻击命中：目标：{colour_start|bleed}4流血{colour_end}/3回合（150%%概率）]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_SZR_Tri6_6"><![CDATA[{colour_start|G1}临别前妈妈留的防身用具{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_SZR_Reunion_buff1"><![CDATA[+30%%生命、攻击、精准、速度、治疗量和法术持续时间]]></entry>
+	<entry id="buff_rule_data_tooltip_Suzuran_Quirk1"><![CDATA[具有{colour_start|miko_p}九尾血脉{colour_end}]]></entry>
+	
+	<!-- <事件名字>// -->
+	<entry id="town_event_title_First_Suzuran"><![CDATA[罗德岛人员增援]]></entry>
+	<entry id="town_event_description_First_Suzuran"><![CDATA[博士敬启：罗德岛外勤部门向您致以诚挚的问候！得知您在此处的工作进展并不顺利，现临时增派干员铃兰前往援助您。此致敬礼！]]></entry>
+	<entry id="town_event_title_idle_resolve_level_Suzuran"><![CDATA[铃兰的外勤任务]]></entry>
+	<entry id="town_event_description_idle_resolve_level_Suzuran"><![CDATA[“难得的出战机会，我会好好努力的！”铃兰这样说着，坚定地出发了。]]></entry>
+	<entry id="town_event_title_Suzuran_Kaguramai"><![CDATA[铃兰的神楽舞]]></entry>
+	<entry id="town_event_description_Suzuran_Kaguramai"><![CDATA[今天似乎是东国的某个传统节日。应铃兰的要求，领地搭建了一个小小的舞台，她表演了一段向神灵祈祷的舞蹈。对大部分英雄来说，这很新鲜。]]></entry>
+	<entry id="town_event_title_Suzuran_Reunion"><![CDATA[重逢]]></entry>
+	<entry id="town_event_description_Suzuran_Reunion"><![CDATA[铃兰干员的一位至亲来领地看望她，这周的铃兰干员显得格外干劲十足。]]></entry>
+	
+	<!-- <信赖值怪癖名>// -->
+      <entry id="str_quirk_name_Suzuran_Trust_0"><![CDATA[信赖值：0%]]></entry>
+      <entry id="str_quirk_name_Suzuran_Trust_25"><![CDATA[信赖值：25%]]></entry>
+      <entry id="str_quirk_name_Suzuran_Trust_46"><![CDATA[信赖值：46%]]></entry>
+      <entry id="str_quirk_name_Suzuran_Trust_64"><![CDATA[信赖值：64%]]></entry>
+      <entry id="str_quirk_name_Suzuran_Trust_80"><![CDATA[信赖值：80%]]></entry>
+      <entry id="str_quirk_name_Suzuran_Trust_95"><![CDATA[信赖值：95%]]></entry>
+      <entry id="str_quirk_name_Suzuran_Trust_109"><![CDATA[信赖值：109%]]></entry>
+      <entry id="str_quirk_name_Suzuran_Trust_122"><![CDATA[信赖值：122%]]></entry>
+      <entry id="str_quirk_name_Suzuran_Trust_134"><![CDATA[信赖值：134%]]></entry>
+      <entry id="str_quirk_name_Suzuran_Trust_145"><![CDATA[信赖值：145%]]></entry>
+      <entry id="str_quirk_name_Suzuran_Trust_155"><![CDATA[信赖值：155%]]></entry>
+      <entry id="str_quirk_name_Suzuran_Trust_164"><![CDATA[信赖值：164%]]></entry>
+      <entry id="str_quirk_name_Suzuran_Trust_172"><![CDATA[信赖值：172%]]></entry>
+      <entry id="str_quirk_name_Suzuran_Trust_179"><![CDATA[信赖值：179%]]></entry>
+      <entry id="str_quirk_name_Suzuran_Trust_185"><![CDATA[信赖值：185%]]></entry>
+      <entry id="str_quirk_name_Suzuran_Trust_190"><![CDATA[信赖值：190%]]></entry>
+      <entry id="str_quirk_name_Suzuran_Trust_194"><![CDATA[信赖值：194%]]></entry>
+      <entry id="str_quirk_name_Suzuran_Trust_197"><![CDATA[信赖值：197%]]></entry>
+      <entry id="str_quirk_name_Suzuran_Trust_198"><![CDATA[信赖值：198%]]></entry>
+      <entry id="str_quirk_name_Suzuran_Trust_199"><![CDATA[信赖值：199%]]></entry>
+      <entry id="str_quirk_name_Suzuran_Trust_200"><![CDATA[信赖值：200%]]></entry>
+	<!-- <信赖值怪癖喊话>// -->
+      <entry id="quirk_transition_Suzuran_Trust_0_to_Suzuran_Trust_25"><![CDATA[博士，我觉得我们可以做得更好。我会努力的。]]></entry>
+      <entry id="quirk_transition_Suzuran_Trust_25_to_Suzuran_Trust_46"><![CDATA[博士，我觉得我们可以做得更好。我会努力的。]]></entry>
+      <entry id="quirk_transition_Suzuran_Trust_46_to_Suzuran_Trust_64"><![CDATA[博士，我觉得我们可以做得更好。我会努力的。]]></entry>
+      <entry id="quirk_transition_Suzuran_Trust_64_to_Suzuran_Trust_80"><![CDATA[博士，我觉得我们可以做得更好。我会努力的。]]></entry>
+      <entry id="quirk_transition_Suzuran_Trust_80_to_Suzuran_Trust_95"><![CDATA[博士，我觉得我们可以做得更好。我会努力的。]]></entry>
+      <entry id="quirk_transition_Suzuran_Trust_95_to_Suzuran_Trust_109"><![CDATA[博士，我觉得我们可以做得更好。我会努力的。]]></entry>
+      <entry id="quirk_transition_Suzuran_Trust_109_to_Suzuran_Trust_122"><![CDATA[博士，我觉得我们可以做得更好。我会努力的。]]></entry>
+      <entry id="quirk_transition_Suzuran_Trust_122_to_Suzuran_Trust_134"><![CDATA[博士，我觉得我们可以做得更好。我会努力的。]]></entry>
+      <entry id="quirk_transition_Suzuran_Trust_134_to_Suzuran_Trust_145"><![CDATA[博士，我觉得我们可以做得更好。我会努力的。]]></entry>
+      <entry id="quirk_transition_Suzuran_Trust_145_to_Suzuran_Trust_155"><![CDATA[博士，我觉得我们可以做得更好。我会努力的。]]></entry>
+      <entry id="quirk_transition_Suzuran_Trust_155_to_Suzuran_Trust_164"><![CDATA[博士，我觉得我们可以做得更好。我会努力的。]]></entry>
+      <entry id="quirk_transition_Suzuran_Trust_164_to_Suzuran_Trust_172"><![CDATA[博士，我觉得我们可以做得更好。我会努力的。]]></entry>
+      <entry id="quirk_transition_Suzuran_Trust_172_to_Suzuran_Trust_179"><![CDATA[博士，我觉得我们可以做得更好。我会努力的。]]></entry>
+      <entry id="quirk_transition_Suzuran_Trust_179_to_Suzuran_Trust_185"><![CDATA[博士，我觉得我们可以做得更好。我会努力的。]]></entry>
+      <entry id="quirk_transition_Suzuran_Trust_185_to_Suzuran_Trust_190"><![CDATA[博士，我觉得我们可以做得更好。我会努力的。]]></entry>
+      <entry id="quirk_transition_Suzuran_Trust_190_to_Suzuran_Trust_194"><![CDATA[博士，我觉得我们可以做得更好。我会努力的。]]></entry>
+      <entry id="quirk_transition_Suzuran_Trust_194_to_Suzuran_Trust_197"><![CDATA[博士，我觉得我们可以做得更好。我会努力的。]]></entry>
+      <entry id="quirk_transition_Suzuran_Trust_197_to_Suzuran_Trust_198"><![CDATA[博士，我觉得我们可以做得更好。我会努力的。]]></entry>
+      <entry id="quirk_transition_Suzuran_Trust_198_to_Suzuran_Trust_199"><![CDATA[博士，我觉得我们可以做得更好。我会努力的。]]></entry>
+      <entry id="quirk_transition_Suzuran_Trust_199_to_Suzuran_Trust_200"><![CDATA[博士，回望我们走过的漫漫长路，我感到很幸运能陪伴在您身边。我希望今后的道路我们也能携手并进，直到我们……直到罗德岛的理想实现的那一天。]]></entry>
+	<!-- <信赖值怪癖道具>// -->
+      <entry id="str_inventory_title_estateSZR_magicbone"><![CDATA[护魂灵骨]]></entry>
+      <entry id="str_inventory_description_estateSZR_magicbone"><![CDATA[使用：治愈{colour_start|bleed}流血{colour_end}/{colour_start|blight}腐蚀{colour_end}，-10%受到的压力伤害（4战斗），-15%被暴击概率（1任务）
+        {colour_start|yellow}铃兰使用时提升信赖等级{colour_end}
+        携带：铃兰获得10%生命/压力伤害减免，所有英雄{colour_start|Darkmagenta}妖刀附体{colour_end}的侵蚀速度减缓5回合]]></entry>
+      <entry id="str_inventory_title_estateSZR_omamori"><![CDATA[祛疾御守]]></entry>
+      <entry id="str_inventory_description_estateSZR_omamori"><![CDATA[使用：治愈疾病，+33%腐蚀抗性（4战斗），+95%疾病抗性（1任务）
+        {colour_start|yellow}铃兰使用时提升信赖等级{colour_end}
+        携带：铃兰提升10%生命上限]]></entry>
+      <entry id="str_inventory_title_estateSZR_sakura"><![CDATA[野樱花]]></entry>
+      <entry id="str_inventory_description_estateSZR_sakura"><![CDATA[使用：{colour_start|virtue}-10压力{colour_end}，-10%受到的伤害（4战斗），无法被标记（1任务）
+        {colour_start|yellow}铃兰使用时提升信赖等级{colour_end}
+        携带：铃兰的{colour_start|healhp}生命{colour_end}/{colour_start|virtue}压力{colour_end}治疗能力提高10%]]></entry>
+      <entry id="str_inventory_title_estateSZR_dryfish"><![CDATA[东国鱼干]]></entry>
+      <entry id="str_inventory_description_estateSZR_dryfish"><![CDATA[使用：{colour_start|healhp}+10HP{colour_end}，+33%流血抗性（4战斗），+30%穿甲（1任务）
+        {colour_start|yellow}铃兰使用时提升信赖等级{colour_end}
+        携带：铃兰提升10%防御]]></entry>
+      <entry id="str_inventory_title_estateSZR_crystal"><![CDATA[水晶大福]]></entry>
+      <entry id="str_inventory_description_estateSZR_crystal"><![CDATA[使用：{colour_start|healhp}+10HP{colour_end}，{colour_start|virtue}-10压力{colour_end}，无视{colour_start|stealth}隐匿{colour_end}（4战斗）
+        {colour_start|yellow}铃兰使用时提升信赖等级{colour_end}
+        携带：铃兰提升20%美德概率]]></entry>
+      <entry id="str_inventory_title_estateSZR_strawberry"><![CDATA[草莓大福]]></entry>
+      <entry id="str_inventory_description_estateSZR_strawberry"><![CDATA[使用：{colour_start|healhp}+10HP{colour_end}，{colour_start|virtue}-10压力{colour_end}，小幅延长{colour_start|bleed}渴血/血怒{colour_end}持续时间（1任务）
+        {colour_start|yellow}铃兰使用时提升信赖等级{colour_end}
+        携带：铃兰提升20%{colour_start|bleed}流血抗性{colour_end}]]></entry>
+	  <entry id="buff_stat_tooltip_upgrade_discount_SZR_vampire"><![CDATA[{colour_start|bleed}渴血/血怒{colour_end}持续时间延长]]></entry>
+      <entry id="str_inventory_title_estateSZR_daifuku"><![CDATA[大福]]></entry>
+      <entry id="str_inventory_description_estateSZR_daifuku"><![CDATA[使用：{colour_start|healhp}+10HP{colour_end}，{colour_start|virtue}-10压力{colour_end}，+33%流血抗性（4战斗）
+        {colour_start|yellow}铃兰使用时提升信赖等级{colour_end}]]></entry>
+
+
+	<!-- <夜袭台词0~3>// -->
+    <entry id="Suzuran+str_night_ambush_bark_0"><![CDATA[大家快醒醒，有坏蛋进来了！]]></entry>
+    <entry id="Suzuran+str_night_ambush_bark_1"><![CDATA[有坏蛋来了，大家小心！]]></entry>
+    <entry id="Suzuran+str_night_ambush_bark_2"><![CDATA[呜，早知道先张开结界了]]></entry>
+    <entry id="Suzuran+str_night_ambush_bark_3"><![CDATA[还好有博士在，要是没人察觉到就惨了！]]></entry>
+
+	<!-- <技能反馈台词：理论上所有怪物技能均可进行反馈，但目前官方仅包含以下部分>// -->
+	<!-- <技能反馈台词：死灵法师：基本技能>// -->
+    <entry id="Suzuran+str_monster_attack_unholy_smite"><![CDATA[呜，这种程度的邪术，我不会输的！]]></entry>
+    <entry id="Suzuran+str_monster_attack_unholy_judgement"><![CDATA[邪祟之物，胆敢狂妄！]]></entry>
+    <entry id="Suzuran+str_monster_attack_unholy_curse"><![CDATA[呜，邪术而已，没什么大不了的！]]></entry>
+	<!-- <技能反馈台词：塞壬：心控施展、心控返回>// -->
+    <entry id="Suzuran+str_control_before_turn_siren"><![CDATA[妈、妈妈？是你吗……！]]></entry>
+    <entry id="Suzuran+str_control_return_siren"><![CDATA[是幻术！可恶…看来我的修炼还远远不够！]]></entry>
+	<!-- <技能反 馈台词：溺水船员：勾锚生效中、美德阻挡勾锚>// -->
+	<!-- <注意！任何自定义美德均需要额外添加对应的美德阻挡勾锚台词>// -->
+    <entry id="Suzuran+str_prisoner_damage_drowned_anchored"><![CDATA[救命，救…咕嘟咕嘟咕嘟…]]></entry>
+    <entry id="Suzuran+str_block_effect_Suzuran_Virtue"><![CDATA[呼啊！得、得救了？！]]></entry>
+    <entry id="Suzuran+str_block_effect_powerful"><![CDATA[区区铁链而已，我还没发力就断了]]></entry>
+    <entry id="Suzuran+str_block_effect_focused"><![CDATA[噫！*灵巧地闪过*吓、吓死我了！]]></entry>
+    <entry id="Suzuran+str_block_effect_courageous"><![CDATA[我才不怕你呢！我早就看破你的幻术了！]]></entry>
+    <entry id="Suzuran+str_block_effect_stalwart"><![CDATA[雕虫小技，破不了我的护身狐火！]]></entry>
+	<!-- <技能反馈台词：先知：落石预标记>// -->
+    <entry id="Suzuran+str_monster_attack_prophet_mark"><![CDATA[落石？听起来好危险…]]></entry>
+	<!-- <技能反馈台词：大炮：点火成功>// -->
+    <entry id="Suzuran+str_monster_attack_light_fuse"><![CDATA[好危险啊！这是源石大炮吗？]]></entry>
+
+	<!-- <技能反馈台词：猪王：暴怒预警(攻击威尔伯时)>// -->
+    <entry id="Suzuran+str_monster_attack_obliterate_enraged"><![CDATA[我觉得…还是不要先打那个小的比较好…]]></entry>
+    <entry id="Suzuran+str_monster_attack_obliterate_enraged"><![CDATA[博、博士…那个大的好像在生气呀！]]></entry>
+	<!-- <技能反馈台词：巫婆：英雄处于锅中>// -->
+    <entry id="Suzuran+str_prisoner_damage_cauldron_full"><![CDATA[好烫！我的尾巴要烫掉毛了！！]]></entry>
+    <entry id="Suzuran+str_prisoner_damage_cauldron_full"><![CDATA[咕噜咕噜咕噜……咳咳……咕噜咕噜咕噜……]]></entry>
+    <entry id="Suzuran+str_prisoner_damage_cauldron_full"><![CDATA[*用力在锅里中扑腾的水声*]]></entry>
+	<!-- <技能反馈台词：先祖：点名剧情杀>// -->
+    <entry id="Suzuran+str_monster_user_selected_targets_kill_pill"><![CDATA[为家园大地……为万千生灵……]]></entry>
+
+	<!-- <以下为CC相关技能反馈台词>// -->
+	<!-- <CC猩红诅咒相关台词通常无需特别指定，此处不再赘述，如有需求详见文末CC模板>// -->
+	<!-- <CC技能反馈台词：被乱位(注意区分乱位和拉前/击退)>// -->
+    <entry id="Suzuran+str_bark_shuffled"><![CDATA[当心别被撞到！]]></entry>
+	<!-- <CC技能反馈台词：持续乱位(dot型每回合乱位)>// -->
+    <entry id="Suzuran+str_bark_shuffledot"><![CDATA[小、小心！]]></entry>
+    <entry id="Suzuran+str_bark_shuffledot"><![CDATA[当心别被撞到！]]></entry>
+	<!-- <CC技能反馈台词：女伯爵：寄生蛋ActorDot进入第一阶段>// -->
+    <entry id="Suzuran+egg_increment_bark_1"><![CDATA[这、这是什么？]]></entry>
+    <entry id="Suzuran+egg_increment_bark_1"><![CDATA[黏糊糊的，好讨厌……]]></entry>
+	<!-- <CC技能反馈台词：女伯爵：寄生蛋ActorDot进入第二阶段>// -->
+    <entry id="Suzuran+egg_increment_bark_2"><![CDATA[好痛！它咬人！]]></entry>
+    <entry id="Suzuran+egg_increment_bark_2"><![CDATA[博士，帮我把它弄掉…]]></entry>
+	<!-- <CC技能反馈台词：女伯爵：寄生蛋ActorDot进入第三阶段>// -->
+    <entry id="Suzuran+egg_increment_bark_3"><![CDATA[它在往里钻！好痛！好痛啊！]]></entry>
+    <entry id="Suzuran+egg_increment_bark_3"><![CDATA[为什么法术不起效果…我得把它拔掉…]]></entry>
+	<!-- <CC技能反馈台词：狂信者：英雄位于火刑柱>// -->
+    <entry id="Suzuran+str_prisoner_damage_pyre_full"><![CDATA[我是无辜的呀！快放开我！]]></entry>
+    <entry id="Suzuran+str_prisoner_damage_pyre_full"><![CDATA[*咬着牙沉默不语*]]></entry>
+	<!-- <CC新增机制台词：监狱进门呼救、监狱营救感谢>// -->
+    <entry id="Suzuran+str_prisoner_help_me"><![CDATA[博士！您终于来了！呜呜…]]></entry>
+    <entry id="Suzuran+str_prisoner_rescue_thanks"><![CDATA[太好了，我就知道博士会来救我的！]]></entry>
+
+	<!-- <以下为哈姆雷特小镇台词>// -->
+	<!-- <确认进入酒馆>// -->
+    <entry id="Suzuran+str_bar_committed"><![CDATA[有…热牛奶吗？]]></entry>
+    <entry id="Suzuran+str_bar_committed"><![CDATA[你好，我想要一杯热牛奶…]]></entry>
+	<!-- <确认进入赌场>// -->
+    <entry id="Suzuran+str_gambling_committed"><![CDATA[我会一点花札，是爸爸教的]]></entry>
+    <entry id="Suzuran+str_gambling_committed"><![CDATA[这些牌我没见过诶]]></entry>
+	<!-- <确认进入妓院>// -->
+    <entry id="Suzuran+str_brothel_committed"><![CDATA[好多好看的大姐姐…]]></entry>
+    <entry id="Suzuran+str_brothel_committed"><![CDATA[让大姐姐陪我？嗯…究竟是要做什么呢？]]></entry>
+	<!-- <确认进入冥想>// -->
+    <entry id="Suzuran+str_meditation_committed"><![CDATA[打坐也是修炼的一环]]></entry>
+    <entry id="Suzuran+str_meditation_committed"><![CDATA[博士要一起来吗？我的法术可以帮您安宁思绪]]></entry>
+	<!-- <确认进入祈祷>// -->
+    <entry id="Suzuran+str_prayer_committed"><![CDATA[神明大人，请保佑大家……]]></entry>
+    <entry id="Suzuran+str_prayer_committed"><![CDATA[神明大人，罗德岛的大家有一个很大、很远的理想…我希望每个人都好好的，直到理想实现的那一天]]></entry>
+	<!-- <确认进入鞭挞>// -->
+    <entry id="Suzuran+str_flagellation_committed"><![CDATA[不要！铃兰不是坏孩子，不要打铃兰！]]></entry>
+	<!-- <确认进入病房(怪癖治疗)>// -->
+    <entry id="Suzuran+str_treatment_committed"><![CDATA[这…这是医院？我不知道有这样的…]]></entry>
+	<!-- <确认进入病房(疾病治疗)>// -->
+    <entry id="Suzuran+str_disease_treatment_committed"><![CDATA[这、这样真的能治病吗？]]></entry>
+    <entry id="Suzuran+str_disease_treatment_committed"><![CDATA[好可怕，罗德岛不是这样治病的！]]></entry>
+
+
+<!-- <alcoholism怪癖：当自身仅能进入酒馆而尝试进入其他活动时>// -->
+    <entry id="Suzuran+str_alcoholism_gambling_rejection"><![CDATA[我想喝些那种苦苦的辣辣的饮料…]]></entry>
+    <entry id="Suzuran+str_alcoholism_brothel_rejection"><![CDATA[我们先喝点什么，再来找大姐姐玩吧？]]></entry>
+    <entry id="Suzuran+str_alcoholism_meditation_rejection"><![CDATA[好无聊，想喝点刺激的饮料]]></entry>
+    <entry id="Suzuran+str_alcoholism_prayer_rejection"><![CDATA[神明…？*眼神躲闪*我有点渴了，先离开这吧]]></entry>
+    <entry id="Suzuran+str_alcoholism_flagellation_rejection"><![CDATA[不要鞭子！我想去上次喝饮料的那个地方…]]></entry>
+<!-- <gambler怪癖：当自身仅能进入赌场而尝试进入其他活动时>// -->
+    <entry id="Suzuran+str_gambler_bar_rejection"><![CDATA[不要！那个好难喝…我想去玩会牌。]]></entry>
+    <entry id="Suzuran+str_gambler_brothel_rejection"><![CDATA[这里写着未满十八岁禁止进入诶，我们还是去赌场赚点金币吧]]></entry>
+    <entry id="Suzuran+str_gambler_meditation_rejection"><![CDATA[在这里发呆还不如去赚钱呢，打牌多刺激啊]]></entry>
+    <entry id="Suzuran+str_gambler_prayer_rejection"><![CDATA[神明大人能保佑我把把赢的话，我再来拜神]]></entry>
+    <entry id="Suzuran+str_gambler_flagellation_rejection"><![CDATA[我不赌了！我再也不赌了，别打我！…走，开两把？]]></entry>
+<!-- <love_interest怪癖：当自身仅能进入妓院而尝试进入其他活动时>// -->
+    <entry id="Suzuran+str_love_interest_gambling_rejection"><![CDATA[打什么牌啊，打牌哪有按摩舒服]]></entry>
+    <entry id="Suzuran+str_love_interest_bar_rejection"><![CDATA[比起那些马尿，只要大姐姐摸摸我的身子，我就哪里都好了]]></entry>
+    <entry id="Suzuran+str_love_interest_meditation_rejection"><![CDATA[一个人待着太无聊了，我们去上次那个有很多漂亮姐姐的地方吧！]]></entry>
+    <entry id="Suzuran+str_love_interest_prayer_rejection"><![CDATA[神明大人，喜欢女孩子不是什么错吧？我今天和大姐姐们约好了，下次再来]]></entry>
+    <entry id="Suzuran+str_love_interest_flagellation_rejection"><![CDATA[谁、谁要挨鞭子啊！神经病！我去找漂亮姐姐玩了！]]></entry>
+<!-- <enlightened怪癖：当自身仅能进入冥想而尝试进入其他活动时>// -->
+    <entry id="Suzuran+str_enlightened_bar_rejection"><![CDATA[喝了这个脑袋发晕，都不能好好冥想了]]></entry>
+    <entry id="Suzuran+str_enlightened_gambling_rejection"><![CDATA[好孩子不赌博！走，去冥想，我得帮博士好好净化一下心灵！]]></entry>
+    <entry id="Suzuran+str_enlightened_brothel_rejection"><![CDATA[这里好像不太好吧…我要去冥想修行了]]></entry>
+    <entry id="Suzuran+str_enlightened_prayer_rejection"><![CDATA[我现在还没有资格和神明对话，我得好好精进一番，先从冥想开始吧]]></entry>
+    <entry id="Suzuran+str_enlightened_flagellation_rejection"><![CDATA[这、这是什么…好可怕，我要去冥想了]]></entry>
+<!-- <god_fearing怪癖：当自身仅能进入祈祷而尝试进入其他活动时>// -->
+    <entry id="Suzuran+str_god_fearing_bar_rejection"><![CDATA[博士您没事吧，未成年人怎么能喝酒呢？我要去找神明大人告状。]]></entry>
+    <entry id="Suzuran+str_god_fearing_gambling_rejection"><![CDATA[好孩子不赌博！到祷告时间了，我先走啦！]]></entry>
+    <entry id="Suzuran+str_god_fearing_brothel_rejection"><![CDATA[*脸红*要去你自己去！我得去神明大人那里做祷告了。]]></entry>
+    <entry id="Suzuran+str_god_fearing_meditation_rejection"><![CDATA[我有些心事想对神明大人说，自己一个人想是想不通的]]></entry>
+    <entry id="Suzuran+str_god_fearing_flagellation_rejection"><![CDATA[这里也太可怕了！神明大人才不会打好孩子呢！]]></entry>
+<!-- <flagellant怪癖：当自身仅能进入鞭挞而尝试进入其他活动时>// -->
+    <entry id="Suzuran+str_flagellant_gambling_rejection"><![CDATA[如果赌输的话可以…可以用那个很痛的打我吗？]]></entry>
+    <entry id="Suzuran+str_flagellant_bar_rejection"><![CDATA[如果是喝酒的坏孩子的话，就可以挨打了吗？不喝酒能不能…也挨打呢？]]></entry>
+    <entry id="Suzuran+str_flagellant_meditation_rejection"><![CDATA[把铃兰放置在这里不管…也是博士玩法的一环吗？]]></entry>
+    <entry id="Suzuran+str_flagellant_prayer_rejection"><![CDATA[神明大人，铃兰是坏孩子，请让他们用力地打我吧！]]></entry>
+    <entry id="Suzuran+str_flagellant_brothel_rejection"><![CDATA[嗯…如果玩一些足够刺激的到我身上的话，我就愿意去了]]></entry>
+
+<!-- <resolution怪癖：当自身禁止进入酒馆而仍然尝试进入该活动时>// -->
+    <entry id="Suzuran+str_resolution_bar_rejection"><![CDATA[好孩子不喝酒！]]></entry>
+    <entry id="Suzuran+str_resolution_bar_rejection"><![CDATA[这个好苦，好难喝]]></entry>
+<!-- <known_cheat怪癖：当自身禁止进入赌场而仍然尝试进入该活动时>// -->
+    <entry id="Suzuran+str_known_cheat_gambling_rejection"><![CDATA[好孩子不赌博！什么出千？我才没有！我是技术高…不，我没打过！]]></entry>
+<!-- <deviant_tastes怪癖：当自身禁止进入妓院而仍然尝试进入该活动时>// -->
+    <entry id="Suzuran+str_deviant_tastes_brothel_rejection"><![CDATA[上次不是故意弄伤大姐姐的！再让我玩一次嘛！]]></entry>
+    <entry id="Suzuran+str_deviant_tastes_brothel_rejection"><![CDATA[我保证以后轻轻的！相信我一次嘛！]]></entry>
+<!-- <unquiet_mind怪癖：当自身禁止进入冥想而仍然尝试进入该活动时>// -->
+    <entry id="Suzuran+str_unquiet_mind_meditation_rejection"><![CDATA[我的内心不再安宁了，我无法在这种情况下修行]]></entry>
+<!-- <witness怪癖：当自身禁止进入祈祷而仍然尝试进入该活动时(注意！本条怪癖与下一条同为禁止祈祷，但怪癖及原由完全不同，本条为目击古神)>// -->
+    <entry id="Suzuran+str_witness_prayer_rejection"><![CDATA[这里的神明大人…和家乡的不是同一位…]]></entry>
+<!-- <faithless怪癖：当自身禁止进入祈祷而仍然尝试进入该活动时(注意！本条怪癖与上一条同为禁止祈祷，但怪癖及原由完全不同，本条为不信神明)>// -->
+    <entry id="Suzuran+str_faithless_prayer_rejection"><![CDATA[从来都没有什么救世主，也不靠神仙皇帝！]]></entry>
+<!-- <faithless怪癖：当自身禁止进入鞭挞而仍然尝试进入该活动时(注意！本条怪癖与上一条为同一怪癖，但针对的禁止活动不同)>// -->
+    <entry id="Suzuran+str_faithless_flagellation_rejection"><![CDATA[这只是单纯的暴力，才不是信仰！]]></entry>
+<!-- <通用活动受限拒绝台词(注意！当info下直接编写活动受限时需使用本条，否则部分受限台词会采用上述怪癖部分，导致文不对题)>// -->
+    <entry id="Suzuran+str_override_invalid_rejection"><![CDATA[这是小孩子可以来的地方吗，博士？]]></entry>
+    <entry id="Suzuran+str_override_invalid_rejection"><![CDATA[可能以我的身份，进去不太好吧。]]></entry>
+
+
+    <entry id="Suzuran+str_roster_list_Suzuran_Affliction_bark"><![CDATA[呜呜……]]></entry>
+    <entry id="Suzuran+str_roster_list_Suzuran_Affliction_bark"><![CDATA[这地方好可怕...我想回家...]]></entry>
+
+<!-- <下述内容为英雄于城镇界面右侧列表闲置时的弹出式台词>// -->
+<!-- <城镇闲置台词：自身在酒馆时>// -->
+    <entry id="Suzuran+str_roster_list_bar_bark"><![CDATA[再…再来一杯！嗝]]></entry>
+<!-- <城镇闲置台词：自身在赌场时>// -->
+    <entry id="Suzuran+str_roster_list_gambling_bark"><![CDATA[嘿嘿，我意外的还挺擅长这个呢]]></entry>
+<!-- <城镇闲置台词：自身在妓院时>// -->
+    <entry id="Suzuran+str_roster_list_brothel_bark"><![CDATA[姐、姐姐？！这样做真的没问题吗…呀！]]></entry>
+<!-- <城镇闲置台词：自身在冥想时>// -->
+    <entry id="Suzuran+str_roster_list_meditation_bark"><![CDATA[*喃喃自语*引导精神的力量…像这样…嗯，好像有一点进步了]]></entry>
+<!-- <城镇闲置台词：自身在祈祷时>// -->
+    <entry id="Suzuran+str_roster_list_prayer_bark"><![CDATA[神明大人，希望我们可以实现那个共同的理想。在那之前，我要用我的力量保护大家！]]></entry>
+<!-- <城镇闲置台词：自身在鞭挞时>// -->
+    <entry id="Suzuran+str_roster_list_flagellation_bark"><![CDATA[呀啊！好痛！为什么要这样做…呜呜…]]></entry>
+<!-- <城镇闲置台词：自身在病房时(怪癖治疗)>// -->
+    <entry id="Suzuran+str_roster_list_treatment_bark"><![CDATA[尾、尾巴不可以摸！]]></entry>
+    <entry id="Suzuran+str_roster_list_treatment_bark"><![CDATA[好烫！这真的是心理学疗法吗？！]]></entry>
+<!-- <城镇闲置台词：自身在病房时(疾病治疗)>// -->
+    <entry id="Suzuran+str_roster_list_disease_treatment_bark"><![CDATA[这…这不像治病的药吧？]]></entry>
+    <entry id="Suzuran+str_roster_list_disease_treatment_bark"><![CDATA[快松开我，我要去找凯尔希医生帮我治病！]]></entry>
+
+<!-- <城镇闲置台词：自身低压力>// -->
+    <entry id="Suzuran+str_roster_list_low_stress_bark"><![CDATA[爸爸教给我的火焰很漂亮，明明是火，却像是水晶一样。这份力量，我会用来好好保护大家]]></entry>
+    <entry id="Suzuran+str_roster_list_low_stress_bark"><![CDATA[妈妈在我手臂受伤之后就很少让我出门了。我想好好生活，不让妈妈这样担心我，妈妈没有负担的话，谁都打不赢她！]]></entry>
+<!-- <城镇闲置台词：自身中压力>// -->
+    <entry id="Suzuran+str_roster_list_medium_stress_bark"><![CDATA[罗德岛的大家有一个共同的理想，很大、很远，虽然现在的我还不能完全理解，但是大家一起努力，总有一天可以实现的吧？]]></entry>
+    <entry id="Suzuran+str_roster_list_medium_stress_bark"><![CDATA[听说博士您…失忆了？真的？今天您就好好休息吧，工作我来帮忙！]]></entry>
+<!-- <城镇闲置台词：自身高压力>// -->
+    <entry id="Suzuran+str_roster_list_high_stress_bark"><![CDATA[博士，我们什么时候才能回家…这次任务好漫长、好困难…]]></entry>
+    <entry id="Suzuran+str_roster_list_high_stress_bark"><![CDATA[我…有点想家*小声抽泣*…对不起…]]></entry>
+<!-- <城镇闲置台词：自身曾经前往过暗黑地牢区域(自DD本归来，该英雄已目睹真相，且不再计入兵营英雄数量上限)>// -->
+    <entry id="Suzuran+str_roster_list_darkest_dungeon_survivor_bark"><![CDATA[原来这片大地上还有那么恐怖的东西存在…]]></entry>
+    <entry id="Suzuran+str_roster_list_darkest_dungeon_survivor_bark"><![CDATA[清除那些古老的…邪恶，也能让世界变得更好，是这样吗？]]></entry>
+    <entry id="Suzuran+str_roster_list_darkest_dungeon_survivor_bark"><![CDATA[完成清剿那些恶魔之后，我们离理想确实更近了一步吧？]]></entry>
+
+<!-- <马车闲置台词(招募列表台词)>// -->
+    <entry id="Suzuran+str_stagecoach_idle"><![CDATA[博士，外勤干员丽萨…不对，是铃兰，前来增援！]]></entry>
+    <entry id="Suzuran+str_stagecoach_idle"><![CDATA[又见面啦博士，外勤干员铃兰来帮忙了哦！]]></entry>
+
+<!-- <兵营满员台词(招募列表台词)>// -->
+    <entry id="Suzuran+str_stagecoach_roster_full_rejection"><![CDATA[博士，是不是没房间了？我住在哪里都可以的，按您方便的安排就好]]></entry>
+<!-- <地图出发界面台词：选定的副本难度与英雄等级差距过大>// -->
+    <entry id="Suzuran+str_quest_too_hard"><![CDATA[不要紧张…不要紧张…我能做到的…*发抖*]]></entry>
+    <entry id="Suzuran+str_quest_too_easy"><![CDATA[博士！又把铃兰当小孩子啦？*嘟嘴* 请给铃兰安排更重要的任务！]]></entry>
+
+<!-- <地图出发界面台词：英雄互斥>// -->
+<!-- <注意！英雄互斥于info下定义，并非只能实现自身互斥，亦可实现已知不同英雄互斥，且可设定多种互斥，下述ainz_limit为互斥ID举例>// -->
+    <entry id="str_incompatible_party_Suzuran_limit"><![CDATA[诶？编队里已经有一名干员和我的代号一样了？]]></entry>
+    <entry id="str_incompatible_party_member_Suzuran_limit"><![CDATA[等等，我怎么感觉好像看到了一个和我长得一模一样的干员？]]></entry>
+
+<!-- <以下为副本台词(探索及战斗)>// -->
+<!-- <战斗台词：自身暴击>// -->
+    <entry id="Suzuran+str_critbyhero"><![CDATA[给我、停在原地！]]></entry>
+    <entry id="Suzuran+str_critbyhero"><![CDATA[不许乱动！]]></entry>
+    <entry id="Suzuran+str_critbyhero"><![CDATA[狐火之下，邪祟无处遁形！]]></entry>
+    <entry id="Suzuran+str_critbyhero"><![CDATA[博士，铃兰有进步吧！嘿嘿]]></entry>
+    <entry id="Suzuran+str_critbyhero"><![CDATA[坏蛋，动不了了吧！]]></entry>
+    <entry id="Suzuran+str_critbyhero"><![CDATA[请停下！不然——我就不客气了！]]></entry>
+
+<!-- <战斗台词：被击退(包括自身和友方造成的击退)>// -->
+    <entry id="Suzuran+str_combat_knockback"><![CDATA[小、小心！]]></entry>
+<!-- <探索台词：开始移动>// -->
+    <entry id="Suzuran+str_bark_startmoving"><![CDATA[大家小心脚下，谨慎移动]]></entry>
+    <entry id="Suzuran+str_bark_startmoving"><![CDATA[需要我点一个照明狐火吗？]]></entry>
+    <entry id="Suzuran+str_bark_startmoving"><![CDATA[大家小心前进，我会用法术保护大家]]></entry>
+<!-- <探索台词：停止移动>// -->
+    <entry id="Suzuran+str_bark_stopmoving"><![CDATA[博士？有敌人吗？]]></entry>
+    <entry id="Suzuran+str_bark_stopmoving"><![CDATA[大家稍事休息，我来警戒]]></entry>
+    <entry id="Suzuran+str_bark_stopmoving"><![CDATA[大家走得累不累？]]></entry>
+<!-- <探索台词：后退移动>// -->
+    <entry id="Suzuran+str_bark_backingup"><![CDATA[大家注意脚下，不要跌倒]]></entry>
+    <entry id="Suzuran+str_bark_backingup"><![CDATA[博士？方向不对吗？]]></entry>
+    <entry id="Suzuran+str_bark_backingup"><![CDATA[我们漏东西了，大家谨慎后退]]></entry>
+    <entry id="Suzuran+str_bark_backingup"><![CDATA[我是不是应该先释放一些狐火侦查一下背后？]]></entry>
+<!-- <探索台词：触发陷阱>// -->
+    <entry id="Suzuran+str_comment_trap_triggered"><![CDATA[呀啊！好痛…呜呜…]]></entry>
+    <entry id="Suzuran+str_comment_trap_triggered"><![CDATA[不、不小心的…]]></entry>
+    <entry id="Suzuran+str_comment_trap_triggered"><![CDATA[我…我还好…其他人有没有受伤？]]></entry>
+<!-- <探索及战斗台词：自身压力提升>// -->
+    <entry id="Suzuran+str_bark_increasingstress"><![CDATA[*尾巴炸毛* 咿呀！你吓到我了！]]></entry>
+    <entry id="Suzuran+str_bark_increasingstress"><![CDATA[我是不是有哪里做得还不够好…]]></entry>
+    <entry id="Suzuran+str_bark_increasingstress"><![CDATA[不要紧张…不要紧张*发抖*]]></entry>
+    <entry id="Suzuran+str_bark_increasingstress"><![CDATA[这、这些妖魔鬼怪还吓不到我！]]></entry>
+    <entry id="Suzuran+str_bark_increasingstress"><![CDATA[妈…妈妈…铃兰是坚强孩子…]]></entry>
+    <entry id="Suzuran+str_bark_increasingstress"><![CDATA[好可怕…好可怕呜呜呜……]]></entry>
+	<!-- <战斗台词：自身承受重伤>// -->
+    <entry id="Suzuran+str_bark_bigwound"><![CDATA[好、好痛…]]></entry>
+    <entry id="Suzuran+str_bark_bigwound"><![CDATA[*九条尾巴缩成一团*]]></entry>
+    <entry id="Suzuran+str_bark_bigwound"><![CDATA[呀！好痛！]]></entry>
+    <entry id="Suzuran+str_bark_bigwound"><![CDATA[我、我还好…大家都没事吧？还有没有其他人受伤？]]></entry>
+	<!-- <战斗台词：友方承受重伤>// -->
+    <entry id="Suzuran+str_bark_bigwound_ally"><![CDATA[坚持住！我来治疗！]]></entry>
+    <entry id="Suzuran+str_bark_bigwound_ally"><![CDATA[快来结界里面！]]></entry>
+    <entry id="Suzuran+str_bark_bigwound_ally"><![CDATA[快退后，我会拖住它们！]]></entry>
+    <entry id="Suzuran+str_bark_bigwound_ally"><![CDATA[我会治疗你的，千万别倒下！]]></entry>
+	<!-- <战斗台词：自身死门>// -->
+    <entry id="Suzuran+str_bark_deathsdoor"><![CDATA[我不能在这里倒下…大家的理想…还没实现…]]></entry>
+    <entry id="Suzuran+str_bark_deathsdoor"><![CDATA[我不能在这里倒下…我还有…要守护的东西…]]></entry>
+    <entry id="Suzuran+str_bark_deathsdoor"><![CDATA[如果我撑不住了，麻烦博士处理一下那些…源石…]]></entry>
+	<!-- <战斗台词：自身心衰(注意官方原版是存在单独且非折磨的心衰台词，意味不明)>// -->
+	<entry id="Suzuran+str_heart_attack"><![CDATA[我死后留下的感染性源石…麻烦博士了…]]></entry>
+	<entry id="Suzuran+str_heart_attack"><![CDATA[爸爸…妈妈…]]></entry>
+	<!-- <战斗台词：友方死门>// -->
+    <entry id="Suzuran+str_bark_deathsdoor_ally"><![CDATA[坚持住！我来治疗！]]></entry>
+	<!-- <战斗台词：自身脱离死门>// -->
+    <entry id="Suzuran+str_bark_deathsdoorsurvive"><![CDATA[呼——差、差点死掉！]]></entry>
+    <entry id="Suzuran+str_bark_deathsdoorsurvive"><![CDATA[感谢神明大人…]]></entry>
+    <entry id="Suzuran+str_bark_deathsdoorsurvive"><![CDATA[我…我好多了，谢谢！]]></entry>
+	<!-- <战斗台词：友方脱离死门>// -->
+    <entry id="Suzuran+str_bark_deathsdoorsurvive_ally"><![CDATA[前辈，好些了吗？太好了！]]></entry>
+    <entry id="Suzuran+str_bark_deathsdoorsurvive_ally"><![CDATA[加油！我们能克服！]]></entry>
+    <entry id="Suzuran+str_bark_deathsdoorsurvive_ally"><![CDATA[……呼…太好了]]></entry>
+	<!-- <战斗台词：自身腐蚀生效>// -->
+    <entry id="Suzuran+str_bark_poisondot"><![CDATA[这、这是毒液吗？我想想，我应该能…]]></entry>
+	<!-- <战斗台词：自身流血生效>// -->
+    <entry id="Suzuran+str_bark_bleeddot"><![CDATA[鲜血……有一种陌生有熟悉的感觉……]]></entry>
+	<!-- <战斗台词：自身愈合生效>// -->
+	<entry id="Suzuran+str_bark_hp_heal_dot"><![CDATA[神明大人正在保佑着我！]]></entry>
+	<!-- <战斗台词：拖延时间导致增援触发警告>// -->
+    <entry id="Suzuran+str_combat_wastingtime"><![CDATA[又有敌人来了！博士，我们应该速战速决！]]></entry>
+		
+	<!-- <亮度降低台词>// -->
+    <entry id="Suzuran+str_bark_torch_0"><![CDATA[我不怕黑的，真的！]]></entry>
+    <entry id="Suzuran+str_bark_torch_0"><![CDATA[*警惕地竖着耳朵*]]></entry>
+	
+    <entry id="Suzuran+str_bark_torch_1"><![CDATA[大家没关系吗？要小心……]]></entry>
+	
+    <entry id="Suzuran+str_bark_torch_2"><![CDATA[大家小心脚下，越是黑暗的地方，越是要谨慎前进]]></entry>
+	
+    <entry id="Suzuran+str_bark_torch0"><![CDATA[博士更喜欢无光作战吗…？]]></entry>
+    <entry id="Suzuran+str_bark_torch0"><![CDATA[就算是狐狸也不能夜视啦…]]></entry>
+		
+	<!-- <奇物互动台词>// -->
+	<!-- <奇物互动正面结果>// -->
+    <entry id="Suzuran+str_bark_curiogood"><![CDATA[感谢神明保佑！]]></entry>
+    <entry id="Suzuran+str_bark_curiogood"><![CDATA[要是妈妈看到这一幕就好了]]></entry>
+    <entry id="Suzuran+str_bark_curiogood"><![CDATA[我想把这些带回家给阿米娅姐姐，她太辛苦了应该好好休息休息]]></entry>
+    <entry id="Suzuran+str_bark_curiogood"><![CDATA[这样是不是就好啦，博士？]]></entry>
+	<!-- <奇物互动负面结果>// -->
+    <entry id="Suzuran+str_bark_curiobad"><![CDATA[*强装镇静，但是炸毛了*]]></entry>
+    <entry id="Suzuran+str_bark_curiobad"><![CDATA[诶诶诶，我哪里没有做对吗？]]></entry>
+    <entry id="Suzuran+str_bark_curiobad"><![CDATA[博士！这个真的是这样用的吗？！]]></entry>
+    <entry id="Suzuran+str_bark_curiobad"><![CDATA[哎呀！对不起…我不是故意的]]></entry>
+	<!-- <奇物互动无事发生>// -->
+    <entry id="Suzuran+str_bark_curiomeh"><![CDATA[这…这样就做好了？]]></entry>
+    <entry id="Suzuran+str_bark_curiomeh"><![CDATA[刚刚发生什么了吗？]]></entry>
+    <entry id="Suzuran+str_bark_curiomeh"><![CDATA[我是不是哪里没做对…]]></entry>
+    <entry id="Suzuran+str_bark_curiomeh"><![CDATA[它好像没有反应…博士？]]></entry>
+		
+	<!-- <以下为扎营台词>// -->
+	<!-- <队伍平均压力糟糕(压力高)>// -->
+    <entry id="Suzuran+str_bark_stress_partyhigh"><![CDATA[大家趁现在好好休息一下，我的法术能帮到大家…先来点小蛋糕吧？]]></entry>
+	<!-- <队伍平均压力良好(压力低)>// -->
+    <entry id="Suzuran+str_bark_stress_partylow"><![CDATA[大家心情都不错呢，要吃点心吗？]]></entry>
+    <entry id="Suzuran+str_bark_stress_partylow"><![CDATA[大家先休息吧，我张开结界之后再一个人看会书]]></entry>
+	<!-- <队伍平均血量糟糕(血量低)>// -->
+    <entry id="Suzuran+str_bark_hp_partylow"><![CDATA[有人受伤吗？我来治疗！]]></entry>
+    <entry id="Suzuran+str_bark_hp_partylow"><![CDATA[伤员快到这边来，吃点这个好好休息吧，我会照顾你的]]></entry>
+	<!-- <队伍平均血量良好(血量高)>// -->
+    <entry id="Suzuran+str_bark_hp_partyhigh"><![CDATA[我还好，没受什么伤，大家都还好吗？]]></entry>
+    <entry id="Suzuran+str_bark_hp_partyhigh"><![CDATA[多亏博士的指挥，大家都没怎么受重伤。博士也辛苦了，早点休息吧！]]></entry>
+
+	<!-- <自身压力糟糕(压力高)>// -->
+    <entry id="Suzuran+str_bark_stress_selfhigh"><![CDATA[*紧张地喃喃自语*]]></entry>
+    <entry id="Suzuran+str_bark_stress_selfhigh"><![CDATA[*抱紧尾巴**发抖*]]></entry>
+	<!-- <自身压力良好(压力低)>// -->
+    <entry id="Suzuran+str_bark_stress_selflow"><![CDATA[趁着今天状态不错，我想多学几页]]></entry>
+    <entry id="Suzuran+str_bark_stress_selflow"><![CDATA[有人要吃点心吗？今天烤了好多呢！]]></entry>
+	<!-- <自身血量糟糕(血量低)>// -->
+    <entry id="Suzuran+str_bark_hp_selflow"><![CDATA[对不起…这伤口是我自己大意了…]]></entry>
+    <entry id="Suzuran+str_bark_hp_selflow"><![CDATA[我还…撑得住。没事，我自己可以处理好]]></entry>
+	<!-- <自身血量良好(血量高)>// -->
+    <entry id="Suzuran+str_bark_hp_selfhigh"><![CDATA[我还好，没受什么伤，大家有受伤吗？]]></entry>
+    <entry id="Suzuran+str_bark_hp_selfhigh"><![CDATA[还好啦，只是弄脏点衣服~]]></entry>
+
+	<!-- <队伍状态糟糕>// -->
+    <entry id="Suzuran+str_bark_party_poor_condition"><![CDATA[这次任务有些困难，但是相信博士吧！]]></entry>
+    <entry id="Suzuran+str_bark_party_poor_condition"><![CDATA[大家齐心协力，我们能成功的！]]></entry>
+    <entry id="Suzuran+str_bark_party_poor_condition"><![CDATA[克服眼前的困境，我们才能迈向共同的理想！]]></entry>
+	<!-- <队伍状态良好>// -->
+    <entry id="Suzuran+str_bark_party_great_condition"><![CDATA[就像来野营了一样呢，嘿嘿]]></entry>
+    <entry id="Suzuran+str_bark_party_great_condition"><![CDATA[嗯嗯，大家都很努力了，我们一鼓作气攻克这次任务吧！]]></entry>
+	
+	<!-- <营火储备不足>// -->
+    <entry id="Suzuran+str_bark_firewood_low"><![CDATA[我还想看几页书，大家先睡吧]]></entry>
+    <entry id="Suzuran+str_bark_firewood_low"><![CDATA[好像快到睡觉时间了…不好，今天的学习任务还没完成呢]]></entry>
+	<!-- <营火储备富余>// -->
+    <entry id="Suzuran+str_bark_firewood_high"><![CDATA[大家，来点餐后甜点吗？今天做了很多，可以带走哦！]]></entry>
+	
+<!-- <食物储备不足>// -->
+    <entry id="Suzuran+str_bark_provisions_low"><![CDATA[我们带的干粮还够下次扎营吗？]]></entry>
+    <entry id="Suzuran+str_bark_provisions_low"><![CDATA[食物不足？没关系博士，铃兰忍耐一下就好]]></entry>
+<!-- <食物储备富余>// -->
+    <entry id="Suzuran+str_bark_provisions_high"><![CDATA[食材很充足呢！]]></entry>
+    <entry id="Suzuran+str_bark_provisions_high"><![CDATA[好丰盛的一餐，像古米姐姐野营时做的一样！]]></entry>
+    <entry id="Suzuran+str_bark_provisions_high"><![CDATA[还剩好多食材没有用到，下次再烤一些糕点吧！]]></entry>
+
+<!-- <扎营友谊聊天(扎营收尾时)>// -->
+    <entry id="Suzuran+str_bark_companionship"><![CDATA[唔…嗯…尾巴放不下…]]></entry>
+    <entry id="Suzuran+str_bark_companionship"><![CDATA[摸、摸尾巴？…好吧，如果你开心的话…]]></entry>
+    <entry id="Suzuran+str_bark_companionship"><![CDATA[大家晚安！明天继续加油哦！]]></entry>
+
+
+<!-- <以下为COM相关机制新增台词>// -->
+<!-- <无尽本：刷新波次>// -->
+    <entry id="Suzuran+str_wave_spawn_mash"><![CDATA[有、有敌人吗？]]></entry>
+    <entry id="Suzuran+str_wave_spawn_mash"><![CDATA[大家小心！敌人靠近了！]]></entry>
+<!-- <无尽本：抵达房间>// -->
+    <entry id="Suzuran+str_wave_curio_room"><![CDATA[报告博士，抵达稳定空间。]]></entry>
+<!-- <无尽本：时空转移：荒野>// -->
+    <entry id="Suzuran+str_wave_dungeon_weald"><![CDATA[农场里也会种蘑菇吗？]]></entry>
+<!-- <无尽本：时空转移：兽窟>// -->
+    <entry id="Suzuran+str_wave_dungeon_warrens"><![CDATA[农场里养了好多猪猪啊！]]></entry>
+<!-- <无尽本：时空转移：遗迹>// -->
+    <entry id="Suzuran+str_wave_dungeon_crypts"><![CDATA[这是不是我们刚到时探索的那个老宅？它原本是在农场里吗？]]></entry>
+<!-- <无尽本：时空转移：海湾>// -->
+    <entry id="Suzuran+str_wave_dungeon_cove"><![CDATA[农场里…还有鱼塘的吗？好多小鱼]]></entry>
+<!-- <无尽本：时空转移：极暗地牢>// -->
+    <entry id="Suzuran+str_wave_dungeon_darkestdungeon"><![CDATA[这是…老宅地下那个很吓人的地方…]]></entry>
+    <entry id="Suzuran+str_wave_dungeon_darkestdungeon"><![CDATA[这个地方的怪物长得都好可怕…]]></entry>
+<!-- <无尽本：时空转移：小镇>// -->
+    <entry id="Suzuran+str_wave_dungeon_town"><![CDATA[小镇、小镇又被土匪攻击了？！]]></entry>
+<!-- <无尽本：副本开始>// -->
+    <entry id="Suzuran+str_wave_dungeon_farm"><![CDATA[感染性的水晶…和源石是差不多的东西吗？]]></entry>
+    <entry id="Suzuran+str_wave_dungeon_farm"><![CDATA[清除这些害人得病的晶体，我会加油的，博士！]]></entry>
+<!-- <无尽本：农场主收割：英雄已装备米尔德里德的坠饰>// -->
+    <entry id="Suzuran+str_boss_miller_sadness"><![CDATA[安息吧…我会为你献上一首祝祷之歌]]></entry>
+    <entry id="Suzuran+str_boss_miller_sadness"><![CDATA[同样被晶体感染的可怜人…你的痛苦由我们来终结，愿你的灵魂旅向更美好的世界…]]></entry>
+
+
+	
+	<!-- <美德与折磨台词>// -->
+	<entry id="Suzuran+str_afflicted_fearful"><![CDATA[这就是...前辈们面对的战场...！]]></entry>
+	<entry id="Suzuran+str_afflicted_fearful"><![CDATA[不...不要！我做不到...]]></entry>
+	<entry id="Suzuran+str_afflicted_paranoid"><![CDATA[我才不按你说的做！]]></entry>
+	<entry id="Suzuran+str_afflicted_paranoid"><![CDATA[坏蛋！都是坏蛋！]]></entry>
+	<entry id="Suzuran+str_afflicted_masochistic"><![CDATA[这就是战场吗？疼痛...好棒！]]></entry>
+	<entry id="Suzuran+str_afflicted_masochistic"><![CDATA[伤痕和鲜血...令人着迷]]></entry>
+	<entry id="Suzuran+str_afflicted_abusive"><![CDATA[如果你听不懂教义，我也会点叙拉古拳脚]]></entry>
+	<entry id="Suzuran+str_afflicted_abusive"><![CDATA[别管那些神术了，看我上去咣咣给它两拳！]]></entry>
+	<entry id="Suzuran+str_afflicted_selfish"><![CDATA[我从一开始就不该来这……]]></entry>
+	<entry id="Suzuran+str_afflicted_depressed"><![CDATA[在这没有什么高尚的使命……]]></entry>
+	<entry id="Suzuran+str_afflicted_irrational"><![CDATA[我才不按你说的做！]]></entry>
+	<entry id="Suzuran+str_virtued_stalwart"><![CDATA[为了罗德岛的大家，我不能在这里退缩！]]></entry>
+	<entry id="Suzuran+str_virtued_stalwart"><![CDATA[前辈们，铃兰可以保护大家！]]></entry>
+	<entry id="Suzuran+str_virtued_courageous"><![CDATA[正义必胜！这是妈妈教给我的！]]></entry>
+	<entry id="Suzuran+str_virtued_courageous"><![CDATA[爸爸教我的狐火会烧尽邪恶！]]></entry>
+	<entry id="Suzuran+str_virtued_focused"><![CDATA[困境只会让我的法术愈发精准！]]></entry>
+	<entry id="Suzuran+str_virtued_focused"><![CDATA[我刚刚可能是有点走神了，但是现在不会了！]]></entry>
+	<entry id="Suzuran+str_virtued_powerful"><![CDATA[精神的力量在我的内心熊熊燃烧，我的火焰更旺了！]]></entry>
+	<entry id="Suzuran+str_virtued_powerful"><![CDATA[怎么可能倒在这，我的看家本事还没拿出来呢！]]></entry>
+	<entry id="Suzuran+str_virtued_prosperous"><![CDATA[［未做完］]]></entry>
+	<entry id="Suzuran+str_virtued_vigorous"><![CDATA[大家，加油！我会帮到所有人的！]]></entry>
+	<entry id="Suzuran+str_virtued_vigorous"><![CDATA[我还好，大家都没事吗？铃兰来帮忙了！]]></entry>
+	<entry id="Suzuran+str_stress_heal_self_stalwart"><![CDATA[我可不能拖大家后腿]]></entry>
+	<entry id="Suzuran+str_stress_heal_self_stalwart"><![CDATA[再、再坚持一下下！]]></entry>
+	<entry id="Suzuran+str_stress_heal_party_courageous"><![CDATA[大家受伤了吗？铃兰会帮大家治好的！]]></entry>
+	<entry id="Suzuran+str_buff_random_party_member_focused"><![CDATA[这是神明大人的恩赐，如果能帮到你就好了！]]></entry>
+	<entry id="Suzuran+str_buff_random_party_member_focused"><![CDATA[神明啊，请赐予我的朋友力量！]]></entry>
+	<entry id="Suzuran+str_buff_party_powerful"><![CDATA[大家靠近一点！这个法术肯定有用！]]></entry>
+	<entry id="Suzuran+str_heal_self_vigorous"><![CDATA[我可不能拖大家后腿]]></entry>
+	<entry id="Suzuran+str_heal_self_vigorous"><![CDATA[这点小伤不算什么！]]></entry>
+	<entry id="Suzuran+str_bark_stress_fearful"><![CDATA[博、博士...真的还不撤退吗？]]></entry>
+	<entry id="Suzuran+str_bark_stress_fearful"><![CDATA[没用的，我们打不过这么恐怖的怪物...]]></entry>
+	<entry id="Suzuran+str_bark_stress_paranoid"><![CDATA[...废物。]]></entry>
+	<entry id="Suzuran+str_bark_stress_masochistic"><![CDATA[战场，哈哈哈哈妈妈，这就是战场！]]></entry>
+	<entry id="Suzuran+str_bark_stress_masochistic"><![CDATA[好疼...好棒啊，鲜血！]]></entry>
+	<entry id="Suzuran+str_bark_stress_abusive"><![CDATA[上啊垃圾！等着我给你两下？]]></entry>
+	<entry id="Suzuran+str_bark_stress_abusive"><![CDATA[我现在打算扔了这根杖子，几拳给你们全都打爆！无论是那群怪物，还是你们这群猪！]]></entry>
+	<entry id="Suzuran+str_bark_stress_selfish"><![CDATA[闭嘴！打扰到我施法了！]]></entry>
+	<entry id="Suzuran+str_bark_stress_selfish"><![CDATA[你是呆子吗？不会帮我挡着！]]></entry>
+	<entry id="Suzuran+str_bark_stress_depressed"><![CDATA[打不、打不过了...我们打不过了...]]></entry>
+	<entry id="Suzuran+str_bark_stress_depressed"><![CDATA[是敌人...像潮水一样源源不断...]]></entry>
+	<entry id="Suzuran+str_bark_stress_irrational"><![CDATA[小松鼠...嘿嘿嘿小松鼠玩偶]]></entry>
+	<entry id="Suzuran+str_bark_stress_irrational"><![CDATA[那是，小蛋糕吗？]]></entry>
+	<entry id="Suzuran+str_change_pos_back_fearful"><![CDATA[不！不不！它们太强大了！]]></entry>
+	<entry id="Suzuran+str_change_pos_back_fearful"><![CDATA[快回去！它们的眼里全是杀意！]]></entry>
+	<entry id="Suzuran+str_change_pos_back_paranoid"><![CDATA[我受够了，我要上去给它两拳！]]></entry>
+	<entry id="Suzuran+str_change_pos_back_paranoid"><![CDATA[什么？我才不呆在这！]]></entry>
+	<entry id="Suzuran+str_change_pos_fwd_masochistic"><![CDATA[刺激，哈哈哈比叙拉古刺激！]]></entry>
+	<entry id="Suzuran+str_change_pos_fwd_masochistic"><![CDATA[来，试试拳脚！]]></entry>
+	<entry id="Suzuran+str_change_pos_fwd_irrational"><![CDATA[那是，小蛋糕吗？]]></entry>
+	<entry id="Suzuran+str_change_pos_fwd_irrational"><![CDATA[嘿嘿嘿小松鼠玩偶]]></entry>
+	<entry id="Suzuran+str_change_pos_back_irrational"><![CDATA[啊，都这个点了，该回家了]]></entry>
+	<entry id="Suzuran+str_change_pos_fwd_depressed"><![CDATA[我...我在那什么也做不了]]></entry>
+	<entry id="Suzuran+str_change_pos_back_depressed"><![CDATA[我...我在那什么也做不了]]></entry>
+	<entry id="Suzuran+str_change_pos_fwd_selfish"><![CDATA[我要上个视野更开阔的地方打点输出]]></entry>
+	<entry id="Suzuran+str_change_pos_fwd_selfish"><![CDATA[凭什么只有冲锋在前的干员才能受到表扬？我也要去前面！]]></entry>
+	<entry id="Suzuran+str_change_pos_back_selfish"><![CDATA[我觉得安全点的地方更好]]></entry>
+	<entry id="Suzuran+str_change_pos_back_selfish"><![CDATA[我、我才不要呆在这么前面！]]></entry>
+	<entry id="Suzuran+str_ignore_command_fearful"><![CDATA[不、不要！不行！]]></entry>
+	<entry id="Suzuran+str_ignore_command_fearful"><![CDATA[我做、做不到...]]></entry>
+	<entry id="Suzuran+str_ignore_command_paranoid"><![CDATA[哈？我觉得这样做没用]]></entry>
+	<entry id="Suzuran+str_ignore_command_selfish"><![CDATA[切，这样做对我有什么好处？]]></entry>
+	<entry id="Suzuran+str_ignore_command_selfish"><![CDATA[凭什么？你能给我什么？]]></entry>
+	<entry id="Suzuran+str_ignore_command_depressed"><![CDATA[没救了...用这个也没有任何帮助了...]]></entry>
+	<entry id="Suzuran+str_ignore_command_irrational"><![CDATA[嘘，别闹，我正在专心致志地看这群人演话剧呢]]></entry>
+	<entry id="Suzuran+str_ignore_command_irrational"><![CDATA[啊？你刚刚说了什么吗？]]></entry>
+	<entry id="Suzuran+str_random_command_paranoid"><![CDATA[你懂法术吗？就指挥我？这时候应该用这个！]]></entry>
+	<entry id="Suzuran+str_random_command_paranoid"><![CDATA[我觉得博士今天的指挥格外愚蠢]]></entry>
+	<entry id="Suzuran+str_random_command_masochistic"><![CDATA[不，我想换个更能享受战争的打法！]]></entry>
+	<entry id="Suzuran+str_random_command_masochistic"><![CDATA[妈妈在叙拉古那时让我用的是这招！]]></entry>
+	<entry id="Suzuran+str_random_command_abusive"><![CDATA[哼，我看还不如这样打人更疼]]></entry>
+	<entry id="Suzuran+str_random_command_abusive"><![CDATA[我看还不如像这样把你的耳朵狠狠拧一圈]]></entry>
+	<entry id="Suzuran+str_random_command_selfish"><![CDATA[...这是请求，还是命令？]]></entry>
+	<entry id="Suzuran+str_random_command_selfish"><![CDATA[我！偏！不！！]]></entry>
+	<entry id="Suzuran+str_random_command_depressed"><![CDATA[博士又在提出一些无理的要求了...]]></entry>
+	<entry id="Suzuran+str_random_command_depressed"><![CDATA[大人总是自说自话...]]></entry>
+	<entry id="Suzuran+str_random_command_irrational"><![CDATA[...呼嗯...诶？轮到我了？！]]></entry>
+	<entry id="Suzuran+str_random_command_irrational"><![CDATA[不是这个？到底是哪个？]]></entry>
+	<entry id="Suzuran+str_bark_stress_camp_fearful"><![CDATA[爸爸...妈妈...救救我...]]></entry>
+	<entry id="Suzuran+str_bark_stress_camp_fearful"><![CDATA[我想回家，呜呜...]]></entry>
+	<entry id="Suzuran+str_bark_stress_camp_paranoid"><![CDATA[这种宁静说不定是一种表象，有什么危险潜伏在阴影中]]></entry>
+	<entry id="Suzuran+str_bark_stress_camp_paranoid"><![CDATA[我渐渐开始觉得罗德岛派我们过来是不是个阴谋]]></entry>
+	<entry id="Suzuran+str_bark_stress_camp_masochistic"><![CDATA[太刺激了，我都不想回去啦！]]></entry>
+	<entry id="Suzuran+str_bark_stress_camp_masochistic"><![CDATA[为什么从来没人告诉过我打架这么好玩！]]></entry>
+	<entry id="Suzuran+str_bark_stress_camp_abusive"><![CDATA[有谁睡不着吗？我这有个好用的法术 *偷笑*]]></entry>
+	<entry id="Suzuran+str_bark_stress_camp_abusive"><![CDATA[一群蠢猪，喂饱你们纯属浪费粮食]]></entry>
+	<entry id="Suzuran+str_bark_stress_camp_selfish"><![CDATA[离我远点。把你脏手从我尾巴上拿开！]]></entry>
+	<entry id="Suzuran+str_bark_stress_camp_selfish"><![CDATA[仙狐的祝祷？*嗤笑* 那个早就不做了，洗洗睡吧]]></entry>
+	<entry id="Suzuran+str_bark_stress_camp_depressed"><![CDATA[我们回不了家了吗...]]></entry>
+	<entry id="Suzuran+str_bark_stress_camp_depressed"><![CDATA[没救了...我们趁早逃出去吧...]]></entry>
+	<entry id="Suzuran+str_bark_stress_camp_irrational"><![CDATA[野餐~♪野餐~♪]]></entry>
+	<entry id="Suzuran+str_bark_stress_camp_irrational"><![CDATA[小兔子~~小猫咪~~小狐狸~~*哼歌*]]></entry>
+	<entry id="Suzuran+str_mark_self_masochistic"><![CDATA[来啊，单挑啊！]]></entry>
+	<entry id="Suzuran+str_mark_self_masochistic"><![CDATA[敢不敢和叙拉古的狼一对一！]]></entry>
+	<entry id="Suzuran+str_mark_self_depressed"><![CDATA[把我当做诱饵留下吧，反正我活不到出去了...]]></entry>
+	<entry id="Suzuran+str_mark_self_depressed"><![CDATA[扔下我吧...放大家走...]]></entry>
+	<entry id="Suzuran+str_mark_self_irrational"><![CDATA[我是重装干员，负责抵抗攻击！]]></entry>
+	<entry id="Suzuran+str_mark_self_irrational"><![CDATA[我体内的狼血正在沸腾！我渴望一场战斗！]]></entry>
+	<entry id="Suzuran+str_attack_friendly_paranoid"><![CDATA[你懈怠了，打起精神！]]></entry>
+	<entry id="Suzuran+str_attack_friendly_paranoid"><![CDATA[在战场上还走神？集中注意力！]]></entry>
+	<entry id="Suzuran+str_attack_friendly_abusive"><![CDATA[我给你示范一下什么叫攻击！]]></entry>
+	<entry id="Suzuran+str_attack_friendly_abusive"><![CDATA[对不起，手痒！]]></entry>
+	<entry id="Suzuran+str_attack_friendly_irrational"><![CDATA[啊，不好意思，我没看到你站在那]]></entry>
+	<entry id="Suzuran+str_attack_friendly_irrational"><![CDATA[噢抱歉，手滑了]]></entry>
+	<entry id="Suzuran+str_attack_self_masochistic"><![CDATA[伤口、鲜血，使我战意更高！]]></entry>
+	<entry id="Suzuran+str_attack_self_masochistic"><![CDATA[痛楚使我头脑清醒！]]></entry>
+	<entry id="Suzuran+str_attack_self_depressed"><![CDATA[谁、谁敲了我脑袋！]]></entry>
+	<entry id="Suzuran+str_attack_self_depressed"><![CDATA[我、我的火焰灼到自己了！]]></entry>
+	<entry id="Suzuran+str_attack_self_irrational"><![CDATA[呀！好痛！]]></entry>
+	<entry id="Suzuran+str_attack_self_irrational"><![CDATA[我、我的火焰灼到自己了！]]></entry>
+	<entry id="Suzuran+str_block_combat_retreat_paranoid"><![CDATA[现在撤退？你有没有搞错，博士！]]></entry>
+	<entry id="Suzuran+str_block_combat_retreat_paranoid"><![CDATA[我拒绝撤退，我要将它们一网打尽！]]></entry>
+	<entry id="Suzuran+str_block_combat_retreat_depressed"><![CDATA[就算逃过了眼前的敌人...我们也早已无路可退了]]></entry>
+	<entry id="Suzuran+str_block_combat_retreat_depressed"><![CDATA[逃...又能逃到哪去呢...]]></entry>
+	<entry id="Suzuran+str_block_combat_retreat_masochistic"><![CDATA[叙拉古的战士词典里没有撤退！]]></entry>
+	<entry id="Suzuran+str_block_combat_retreat_masochistic"><![CDATA[我要——战斗——到死！]]></entry>
+	<entry id="Suzuran+str_block_combat_retreat_irrational"><![CDATA[撤退？博士，这不像你！]]></entry>
+	<entry id="Suzuran+str_block_combat_retreat_irrational"><![CDATA[诶——这就要走吗？]]></entry>
+	<entry id="Suzuran+str_comment_self_hit_fearful"><![CDATA[不、不要！它们打到我了，它们打到我了！]]></entry>
+	<entry id="Suzuran+str_comment_self_hit_fearful"><![CDATA[咿呀！好痛！我受伤了！]]></entry>
+	<entry id="Suzuran+str_comment_self_hit_paranoid"><![CDATA[…不小心的而已！下次不会了！]]></entry>
+	<entry id="Suzuran+str_comment_self_hit_paranoid"><![CDATA[我没事！别管我！]]></entry>
+	<entry id="Suzuran+str_comment_self_hit_selfish"><![CDATA[重装干员们在做什么！]]></entry>
+	<entry id="Suzuran+str_comment_self_hit_selfish"><![CDATA[博士！你的指挥害我受伤了！]]></entry>
+	<entry id="Suzuran+str_comment_self_hit_masochistic"><![CDATA[哈哈…哈哈哈哈！]]></entry>
+	<entry id="Suzuran+str_comment_self_hit_masochistic"><![CDATA[*攥紧双拳*再来！]]></entry>
+	<entry id="Suzuran+str_comment_self_hit_irrational"><![CDATA[漏怪了，博士，漏怪了！]]></entry>
+	<entry id="Suzuran+str_comment_self_hit_irrational"><![CDATA[有怪在偷高台啊！博士！]]></entry>
+	<entry id="Suzuran+str_comment_self_missed_fearful"><![CDATA[别、别过来！！]]></entry>
+	<entry id="Suzuran+str_comment_self_missed_fearful"><![CDATA[吓、吓死我了！]]></entry>
+	<entry id="Suzuran+str_comment_self_missed_paranoid"><![CDATA[离我远点，妖怪！]]></entry>
+	<entry id="Suzuran+str_comment_self_missed_paranoid"><![CDATA[你试图打中一只沃尔珀？]]></entry>
+	<entry id="Suzuran+str_comment_self_missed_masochistic"><![CDATA[慢了！]]></entry>
+	<entry id="Suzuran+str_comment_self_missed_masochistic"><![CDATA[真是迟钝！]]></entry>
+	<entry id="Suzuran+str_comment_self_missed_irrational"><![CDATA[嘻嘻嘻，没抓到没抓到！]]></entry>
+	<entry id="Suzuran+str_comment_self_missed_irrational"><![CDATA[笨蛋，往哪打呢！]]></entry>
+	<entry id="Suzuran+str_comment_ally_attack_hit_selfish"><![CDATA[还不快谢谢铃兰大人的帮助！]]></entry>
+	<entry id="Suzuran+str_comment_ally_attack_hit_selfish"><![CDATA[没有我的帮助，可没有这么大的战果]]></entry>
+	<entry id="Suzuran+str_comment_ally_attack_hit_abusive"><![CDATA[呵，绵软无力]]></entry>
+	<entry id="Suzuran+str_comment_ally_attack_hit_abusive"><![CDATA[我的攻击绝对比这更强力]]></entry>
+	<entry id="Suzuran+str_comment_ally_attack_hit_irrational"><![CDATA[打得漂亮！哈哈哈！]]></entry>
+	<entry id="Suzuran+str_comment_ally_attack_hit_irrational"><![CDATA[诶，这就是你的强力击？一点也不强…]]></entry>
+	<entry id="Suzuran+str_comment_ally_attack_missed_fearful"><![CDATA[哦不！]]></entry>
+	<entry id="Suzuran+str_comment_ally_attack_missed_fearful"><![CDATA[完蛋了…快阻止它们，快阻止它们！]]></entry>
+	<entry id="Suzuran+str_comment_ally_attack_missed_paranoid"><![CDATA[这也能空？你个演员！]]></entry>
+	<entry id="Suzuran+str_comment_ally_attack_missed_paranoid"><![CDATA[这是对我辛苦付出的浪费]]></entry>
+	<entry id="Suzuran+str_comment_ally_attack_missed_abusive"><![CDATA[还不如让我去打！你会害死我们的！]]></entry>
+	<entry id="Suzuran+str_comment_ally_attack_missed_abusive"><![CDATA[我给你来两下能否使你清醒一点？]]></entry>
+	<entry id="Suzuran+str_comment_ally_attack_missed_selfish"><![CDATA[废物，我都做了这么多了你却打空？]]></entry>
+	<entry id="Suzuran+str_comment_ally_attack_missed_selfish"><![CDATA[降低闪避的法术？没有这种法术哦*轻笑*]]></entry>
+	<entry id="Suzuran+str_comment_ally_attack_missed_irrational"><![CDATA[它们…它们太灵活了…]]></entry>
+	<entry id="Suzuran+str_comment_ally_attack_missed_irrational"><![CDATA[哦不…一切都白费了…]]></entry>
+	<entry id="Suzuran+str_comment_ally_hit_fearful"><![CDATA[不…不…下一个就轮到我了…]]></entry>
+	<entry id="Suzuran+str_comment_ally_hit_fearful"><![CDATA[撑住…求求你了…]]></entry>
+	<entry id="Suzuran+str_comment_ally_hit_paranoid"><![CDATA[老天…我才刚刚把你治好！]]></entry>
+	<entry id="Suzuran+str_comment_ally_hit_paranoid"><![CDATA[你就不能小心一点吗！]]></entry>
+	<entry id="Suzuran+str_comment_ally_hit_masochistic"><![CDATA[战斗…伤痛…以血相搏！令人羡慕…]]></entry>
+	<entry id="Suzuran+str_comment_ally_hit_masochistic"><![CDATA[哈！这一击…这一击应当由我来]]></entry>
+	<entry id="Suzuran+str_comment_ally_hit_abusive"><![CDATA[不得不说，作为一个沙包你倒是挺够格的]]></entry>
+	<entry id="Suzuran+str_comment_ally_hit_abusive"><![CDATA[业余人士不如闪到一边去，战斗交给嗜血的叙拉古战士来！]]></entry>
+	<entry id="Suzuran+str_comment_ally_hit_irrational"><![CDATA[哦天哪，那看起来很疼]]></entry>
+	<entry id="Suzuran+str_comment_ally_hit_irrational"><![CDATA[这是手慢了没撤到，还是城防炮那种必须挨一下的机制？]]></entry>
+	<entry id="Suzuran+str_comment_ally_missed_fearful"><![CDATA[太可怕了…太可怕了…*发抖*]]></entry>
+	<entry id="Suzuran+str_comment_ally_missed_fearful"><![CDATA[呜呜…*轻声啜泣*]]></entry>
+	<entry id="Suzuran+str_comment_ally_missed_paranoid"><![CDATA[笨拙的身法，是我的话能做得更好]]></entry>
+	<entry id="Suzuran+str_comment_ally_missed_paranoid"><![CDATA[呵，运气好罢了]]></entry>
+	<entry id="Suzuran+str_comment_ally_missed_irrational"><![CDATA[哇，刚刚那一下可以再表演一遍吗？]]></entry>
+	<entry id="Suzuran+str_comment_ally_missed_irrational"><![CDATA[你们在跳舞吗？好有趣！]]></entry>
+	<entry id="Suzuran+str_block_move_fearful"><![CDATA[呜呜…呜呜呜…*哭泣*]]></entry>
+	<entry id="Suzuran+str_block_move_fearful"><![CDATA[我…我害怕得走不动…]]></entry>
+	<entry id="Suzuran+str_block_move_paranoid"><![CDATA[博士，你的部署糟糕透了！]]></entry>
+	<entry id="Suzuran+str_block_move_paranoid"><![CDATA[你让我去？那我不去了！]]></entry>
+	<entry id="Suzuran+str_block_move_masochistic"><![CDATA[不走！继续！]]></entry>
+	<entry id="Suzuran+str_block_move_masochistic"><![CDATA[安全？我不需要安全！]]></entry>
+	<entry id="Suzuran+str_block_move_abusive"><![CDATA[去哪？不！我正在享受战斗！]]></entry>
+	<entry id="Suzuran+str_block_move_abusive"><![CDATA[我觉得我待在这能更好地痛击敌人！]]></entry>
+	<entry id="Suzuran+str_block_move_irrational"><![CDATA[我不去那边！那边有妖怪！]]></entry>
+	<entry id="Suzuran+str_block_move_irrational"><![CDATA[我就待在这，哪也不去！]]></entry>
+	<entry id="Suzuran+str_block_item_paranoid"><![CDATA[不要，用不着！]]></entry>
+	<entry id="Suzuran+str_block_item_paranoid"><![CDATA[我偏不！]]></entry>
+	<entry id="Suzuran+str_block_item_masochistic"><![CDATA[不，我不用，留给有需要的人]]></entry>
+	<entry id="Suzuran+str_block_item_masochistic"><![CDATA[现在还不是用这个的时候，我想在搏斗中多流点血]]></entry>
+	<entry id="Suzuran+str_block_item_depressed"><![CDATA[神明大人早就抛弃我们了，用了这些也不能帮助我们活下去…]]></entry>
+	<entry id="Suzuran+str_block_item_depressed"><![CDATA[就算现在苟活下来，我们也回不去了…]]></entry>
+	<entry id="Suzuran+str_block_item_irrational"><![CDATA[小蛋糕？我还不饿！]]></entry>
+	<entry id="Suzuran+str_block_item_irrational"><![CDATA[这不是小刻姐姐采的蘑菇吗？怎么在在博士那里？]]></entry>
+	<entry id="Suzuran+str_block_heal_paranoid"><![CDATA[我自己会治！]]></entry>
+	<entry id="Suzuran+str_block_heal_paranoid"><![CDATA[不用麻烦了，待会我自己来]]></entry>
+	<entry id="Suzuran+str_block_heal_paranoid"><![CDATA[你的医术比凯尔希医生差远了]]></entry>
+	<entry id="Suzuran+str_block_heal_masochistic"><![CDATA[这才哪到哪！再让我打一会！]]></entry>
+	<entry id="Suzuran+str_block_heal_masochistic"><![CDATA[别碰！我正在享受战斗！]]></entry>
+	<entry id="Suzuran+str_block_heal_masochistic"><![CDATA[伤痛只会让我的招式更有力量]]></entry>
+	<entry id="Suzuran+str_block_heal_depressed"><![CDATA[没用的…这个治不好…]]></entry>
+	<entry id="Suzuran+str_block_heal_depressed"><![CDATA[博士和凯尔希医生都治不好这个，别试了…]]></entry>
+	<entry id="Suzuran+str_block_heal_depressed"><![CDATA[皮外伤治好了又能怎样…我的命运已定了…]]></entry>
+	<entry id="Suzuran+str_block_heal_irrational"><![CDATA[不要打针！铃兰没病！]]></entry>
+	<entry id="Suzuran+str_block_heal_irrational"><![CDATA[铃兰是勇敢孩子，铃兰不怕打针哦*不停往后缩*]]></entry>
+	<entry id="Suzuran+str_block_heal_irrational"><![CDATA[我觉得罗德岛应该增调几位真正的医疗干员来打输出，而不是像这样蹩脚的包扎]]></entry>
+	<entry id="Suzuran+str_block_buff_paranoid"><![CDATA[增益效果？你要和我比一比谁的技艺更强？]]></entry>
+	<entry id="Suzuran+str_block_buff_paranoid"><![CDATA[不要觉得这样我就欠你人情了！]]></entry>
+	<entry id="Suzuran+str_block_buff_paranoid"><![CDATA[我还没有完全信任你！]]></entry>
+	<entry id="Suzuran+str_block_buff_masochistic"><![CDATA[孤狼是不会接受施舍的！]]></entry>
+	<entry id="Suzuran+str_block_buff_masochistic"><![CDATA[不用这个我才能体会真正的战斗！]]></entry>
+	<entry id="Suzuran+str_block_buff_masochistic"><![CDATA[在叙拉古，阴谋与混战才是主流！]]></entry>
+	<entry id="Suzuran+str_block_buff_depressed"><![CDATA[给我做什么，我又无法歼灭敌人]]></entry>
+	<entry id="Suzuran+str_block_buff_depressed"><![CDATA[不用给我了，反正我很快就会死]]></entry>
+	<entry id="Suzuran+str_block_buff_depressed"><![CDATA[留给更需要的人吧…我就算了]]></entry>
+	<entry id="Suzuran+str_block_buff_irrational"><![CDATA[给错人了吧？]]></entry>
+	<entry id="Suzuran+str_block_buff_irrational"><![CDATA[嗯？你刚刚说什么？]]></entry>
+	<entry id="Suzuran+str_block_buff_irrational"><![CDATA[我…什么都没感受到…]]></entry>
+	<entry id="Suzuran+str_block_camping_skill_performer_fearful"><![CDATA[我...我做不到...对不起...]]></entry>
+	<entry id="Suzuran+str_block_camping_skill_performer_fearful"><![CDATA[*抱住尾巴缩成一团*]]></entry>
+	<entry id="Suzuran+str_block_camping_skill_performer_fearful"><![CDATA[呜呜...呜呜呜...*小声抽泣*]]></entry>
+	<entry id="Suzuran+str_block_camping_skill_performer_paranoid"><![CDATA[什么？求我啊！]]></entry>
+	<entry id="Suzuran+str_block_camping_skill_performer_paranoid"><![CDATA[等博士承认自己的错误了再说]]></entry>
+	<entry id="Suzuran+str_block_camping_skill_performer_paranoid"><![CDATA[哼，就不就不！]]></entry>
+	<entry id="Suzuran+str_block_camping_skill_performer_masochistic"><![CDATA[与其在这里浪费时间，我更想在战斗中流血]]></entry>
+	<entry id="Suzuran+str_block_camping_skill_performer_abusive"><![CDATA[我体内的狼血在不断催促我找点架打]]></entry>
+	<entry id="Suzuran+str_block_camping_skill_performer_abusive"><![CDATA[我已经对那些无聊的差事厌倦了，我想战斗]]></entry>
+	<entry id="Suzuran+str_block_camping_skill_performer_abusive"><![CDATA[没时间浪费了，我只想大开杀戒]]></entry>
+	<entry id="Suzuran+str_block_camping_skill_performer_selfish"><![CDATA[我已经帮你们够多了，让我歇会儿]]></entry>
+	<entry id="Suzuran+str_block_camping_skill_performer_selfish"><![CDATA[指使别人忙前忙后，你的良心不会痛吗，博士？]]></entry>
+	<entry id="Suzuran+str_block_camping_skill_performer_selfish"><![CDATA[…凭什么？我也有休息的权利]]></entry>
+	<entry id="Suzuran+str_block_camping_skill_performer_depressed"><![CDATA[这样做就能救赎我们吗？]]></entry>
+	<entry id="Suzuran+str_block_camping_skill_performer_depressed"><![CDATA[我已经没有动力做这个了]]></entry>
+	<entry id="Suzuran+str_block_camping_skill_performer_depressed"><![CDATA[博士，我们的理想，真的有实现的可能吗…]]></entry>
+	<entry id="Suzuran+str_block_camping_skill_performer_irrational"><![CDATA[下次吧，我正在忙着给调香师姐姐养的植物浇水呢！]]></entry>
+	<entry id="Suzuran+str_block_camping_skill_performer_irrational"><![CDATA[下次吧，我得先把给泡普卡的饼干做好]]></entry>
+	<entry id="Suzuran+str_block_camping_skill_performer_irrational"><![CDATA[下次吧，刚刚波登可姐姐在温室那边叫我了]]></entry>
+	<entry id="Suzuran+str_block_camping_skill_target_paranoid"><![CDATA[不不不，我才是辅助干员，反了]]></entry>
+	<entry id="Suzuran+str_block_camping_skill_target_paranoid"><![CDATA[拿开你的脏手，我只想一个人待着]]></entry>
+	<entry id="Suzuran+str_block_camping_skill_target_masochistic"><![CDATA[我可没求你帮我，我好着呢]]></entry>
+	<entry id="Suzuran+str_block_camping_skill_target_masochistic"><![CDATA[这不是什么大伤，在叙拉古，这很常见]]></entry>
+	<entry id="Suzuran+str_block_camping_skill_target_abusive"><![CDATA[高傲的狼不会接受施舍]]></entry>
+	<entry id="Suzuran+str_block_camping_skill_target_abusive"><![CDATA[比起这个，你跟我比划两下更能让我心情舒畅]]></entry>
+	<entry id="Suzuran+str_block_camping_skill_target_depressed"><![CDATA[没用的…没用的…已经全完了…]]></entry>
+	<entry id="Suzuran+str_block_camping_skill_target_depressed"><![CDATA[这…能治矿石病吗？]]></entry>
+	<entry id="Suzuran+str_block_camping_skill_target_irrational"><![CDATA[巫、巫恋…！还有别人在呢…]]></entry>
+	<entry id="Suzuran+str_block_camping_skill_target_irrational"><![CDATA[最好别靠我太近…你不想变成感染者吧]]></entry>
+	<entry id="Suzuran+str_block_camping_meal_paranoid"><![CDATA[我在减肥，今天不吃]]></entry>
+	<entry id="Suzuran+str_block_camping_meal_paranoid"><![CDATA[谁闹别扭，我才没有闹别扭！我吃好了！]]></entry>
+	<entry id="Suzuran+str_block_camping_meal_masochistic"><![CDATA[饥饿才是野狼保持凶猛的秘诀]]></entry>
+	<entry id="Suzuran+str_block_camping_meal_masochistic"><![CDATA[填饱肚子会让我的鼻子对鲜血不再敏锐]]></entry>
+	<entry id="Suzuran+str_block_camping_meal_depressed"><![CDATA[…不好吃…我怀念罗德岛食堂了…我想回家…]]></entry>
+	<entry id="Suzuran+str_block_camping_meal_depressed"><![CDATA[我们…只剩这样的食物了吗…我们是不是回不去了…]]></entry>
+	<entry id="Suzuran+str_block_camping_meal_irrational"><![CDATA[这个蘑菇…是小刻姐姐摘的吗？]]></entry>
+	<entry id="Suzuran+str_block_camping_meal_irrational"><![CDATA[啊，今天好像是斋戒日]]></entry>
+
+
+	<!-- <零宽空格>// -->
+	<entry id="camping_skill_effect_loot_Suzuran_loot_4"><![CDATA[{colour_start|U200BZWS}​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿ {colour_end}]]></entry>
+
+	</language>
+</root>

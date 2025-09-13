@@ -1,0 +1,27 @@
+
+man_at_arms.sprite.afflicted.png
+size: 3124,1218
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+background
+  rotate: false
+  xy: 1488, 89
+  size: 1339, 1127
+  orig: 1339, 1127
+  offset: 0, 0
+  index: -1
+connerafflicted
+  rotate: true
+  xy: 2, 2
+  size: 1214, 1484
+  orig: 1214, 1484
+  offset: 0, 0
+  index: -1
+crown
+  rotate: true
+  xy: 2829, 847
+  size: 369, 293
+  orig: 369, 293
+  offset: 0, 0
+  index: -1

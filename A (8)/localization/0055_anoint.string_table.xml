@@ -1,0 +1,699 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+  <language id="schinese">
+   <!-- Name, Bio, Ability Names -->
+	
+    <entry id="hero_class_name_anoint"><![CDATA[受膏者]]></entry>
+    <entry id="upgrade_tree_name_anoint.weapon"><![CDATA[短剑]]></entry>
+    <entry id="upgrade_tree_name_anoint.armour"><![CDATA[轻甲]]></entry>
+    <entry id="anoint_armour_0"><![CDATA[锈蚀轻甲]]></entry>
+    <entry id="anoint_armour_1"><![CDATA[磨损轻甲]]></entry>
+    <entry id="anoint_armour_2"><![CDATA[抛光轻甲]]></entry>
+    <entry id="anoint_armour_3"><![CDATA[涂油轻甲]]></entry>
+    <entry id="anoint_armour_4"><![CDATA["热诚圣焰"]]></entry>
+    <entry id="anoint_weapon_0"><![CDATA[劣质短剑]]></entry>
+    <entry id="anoint_weapon_1"><![CDATA[标准短剑]]></entry>
+    <entry id="anoint_weapon_2"><![CDATA[精良短剑]]></entry>
+    <entry id="anoint_weapon_3"><![CDATA[神圣短剑]]></entry>
+    <entry id="anoint_weapon_4"><![CDATA[“神光之力”]]></entry>
+    <entry id="trinket_rarity_anoint"><![CDATA[受膏者]]></entry>
+	
+    <entry id="combat_skill_name_anoint_sacred_blade"><![CDATA[神圣剑刃]]></entry>
+    <entry id="combat_skill_name_anoint_zealous_ire"><![CDATA[神圣愤怒]]></entry>
+    <entry id="combat_skill_name_anoint_disruptive_decree"><![CDATA[神圣训诫]]></entry>
+    <entry id="combat_skill_name_anoint_condemning"><![CDATA[神圣谴责]]></entry>
+    <entry id="combat_skill_name_anoint_divine_relief"><![CDATA[神圣重申]]></entry>
+    <entry id="combat_skill_name_anoint_holy_obligation"><![CDATA[神圣契约]]></entry>
+    <entry id="combat_skill_name_anoint_safeguard"><![CDATA[神圣防护]]></entry>
+    <entry id="combat_skill_name_anoint_move"><![CDATA[移动]]></entry>
+    <entry id="upgrade_tree_name_anoint.sacred_blade"><![CDATA[神圣剑刃]]></entry>
+    <entry id="upgrade_tree_name_anoint.zealous_ire"><![CDATA[神圣愤怒]]></entry>
+    <entry id="upgrade_tree_name_anoint.disruptive_decree"><![CDATA[神圣训诫]]></entry>
+    <entry id="upgrade_tree_name_anoint.condemning"><![CDATA[神圣谴责]]></entry>
+    <entry id="upgrade_tree_name_anoint.divine_relief"><![CDATA[神圣重申]]></entry>
+    <entry id="upgrade_tree_name_anoint.holy_obligation"><![CDATA[神圣契约]]></entry>
+    <entry id="upgrade_tree_name_anoint.safeguard"><![CDATA[神圣防护]]></entry>
+    <entry id="camping_skill_name_holy_renewal"><![CDATA[复原]]></entry>
+    <entry id="camping_skill_name_hallowed_prophecy"><![CDATA[预言]]></entry>
+    <entry id="camping_skill_name_edifying_sermon"><![CDATA[布道]]></entry>
+    <entry id="camping_skill_name_duty_of_the_divine"><![CDATA[职责]]></entry>
+	
+    <entry id="action_verbose_body_guild_anoint"><![CDATA[轻盈，狂热，但最重要的是忠诚，受膏者利用强大的奇迹来活跃他的盟友和谴责他的敌人。然而，他并不讨厌近战，以一种只有在他的敌人对他进行刺激时才会变得更强大的狂热攻击。]]></entry>
+    <entry id="action_verbose_body_blacksmith_anoint"><![CDATA[圣光铠甲包裹着受膏者，因为他以炽热的热情和无尽的信念战斗。虽然他的剑很少被使用，但它散发着神圣的能量，无论是对朋友，还是对敌人。]]></entry>
+	<entry id="action_verbose_body_camping_trainer_anoint"><![CDATA[在营地中，这位受膏者异常平静，他提供令人安心的布道和仪式，让他的同伴们放松。尽管有些人可能会怀疑他的预言，但没有人质疑他的信念，也没有人怀疑他的领导能力。]]></entry>
+	
+	<!-- Extra strings for some of the trinkets/moves -->
+	<entry id="trinket_attack_skill_additional_effects_hit"><![CDATA[攻击命中: ]]></entry>
+	<entry id="trinket_was_hit_all_heroes_additional_effects"><![CDATA[被击中时: 队伍: ]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Obligation"><![CDATA[{colour_start|bleed}标记{colour_end} 目标 (持续 3 回合)]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Obligation2"><![CDATA[在下一轮最先行动]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Condemn"><![CDATA[{colour_start|bleed}标记{colour_end} 目标 (持续 1 回合)]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_RenewThing"><![CDATA[{colour_start|healhp}治疗{colour_end}无法暴击]]></entry>
+	<entry id="buff_stat_tooltip_stress_heal_received_percent_hero_skill"><![CDATA[%+d%% 受到英雄技能的{colour_start|stress}压力{colour_end}治疗]]></entry>
+	
+	<!-- Camping Barks and HoD bark -->
+	
+    <entry id="anoint+str_monster_user_selected_targets_kill_pill"><![CDATA[吾早知大限将至，此吾之宿命，当坦然如烈士！]]></entry>
+    <entry id="str_bark_holy_renewal"><![CDATA[稍安勿躁，吾之圣火可疗伤愈折，化腐生肌。]]></entry>
+	<entry id="str_bark_holy_renewal"><![CDATA[心平气和， 感受温暖， 复原如初。]]></entry>
+    <entry id="str_bark_hallowed_prophecy"><![CDATA["..圣光选召者将至,神火照耀者当临.."]]></entry>
+	<entry id="str_bark_hallowed_prophecy"><![CDATA["..当圣子驾临,当牧其羊，使其得救.."]]></entry>
+    <entry id="str_bark_edifying_sermon"><![CDATA[...恶行虽可一时无咎,圣光自当永铭义举.]]></entry>
+	<entry id="str_bark_edifying_sermon"><![CDATA[...敌虽以恐惧为食，但若拒之，彼非无所依存? 	]]></entry>
+    <entry id="str_bark_duty_of_the_divine"><![CDATA[圣光护我！吾愿肉身投馁虎，以救吾民..]]></entry>
+	<entry id="str_bark_duty_of_the_divine"><![CDATA[..负吾重任，坚吾圣心..]]></entry>
+	<entry id="anoint+str_bark_encourage"><![CDATA[与君同颂圣歌，但宽君心。]]></entry>
+    <entry id="anoint+str_bark_encourage"><![CDATA[忆尔戎马岁月，当气吞万里如虎！]]></entry>
+    <entry id="anoint+str_bark_encourage"><![CDATA[愿以一羽赠君 - 盼君无忧.]]></entry>
+    <entry id="anoint+str_bark_first_aid"><![CDATA[但覆此物于疮上，有白骨生肌，肉身成圣之功。]]></entry>
+    <entry id="anoint+str_bark_first_aid"><![CDATA[圣光助我！借尔神力，救吾友于厄难！]]></entry>
+    <entry id="anoint+str_bark_first_aid"><![CDATA[此绷带圣光加持,可净汝血脉.]]></entry>
+    <entry id="anoint+str_bark_pep_talk"><![CDATA[君有神力而尚未自治，需坚毅前行！]]></entry>
+    <entry id="anoint+str_bark_pep_talk"><![CDATA[圣光永铭汝等善举!]]></entry>
+    <entry id="anoint+str_bark_pep_talk"><![CDATA[与我共同打坐冥思，以坚汝心！]]></entry>
+	
+	<!-- Affliction and Virtue Barks, sorry they're a bit messy -->
+
+    <entry id="anoint+str_afflicted_fearful"><![CDATA[我……吾心甚坚!不惧生死……不惧……]]></entry>
+    <entry id="anoint+str_afflicted_fearful"><![CDATA[前途不见天日..圣光亦晦暗..]]></entry>
+    <entry id="anoint+str_afflicted_fearful"><![CDATA[吾有心朝圣..奈何惊悌乱我心，忧悲伤我志..]]></entry>
+    <entry id="anoint+str_afflicted_fearful"><![CDATA[多疑...使吾苦心...毁于一旦啊..]]></entry>
+    <entry id="anoint+str_afflicted_paranoid"><![CDATA[暗无天日!是非不明！善恶难分啊！]]></entry>
+    <entry id="anoint+str_afflicted_paranoid"><![CDATA[早料想..敌在本能寺啊！]]></entry>
+    <entry id="anoint+str_afflicted_paranoid"><![CDATA[弓影如蛇...或毒入我腹？吾命将休？]]></entry>
+    <entry id="anoint+str_afflicted_paranoid"><![CDATA[叛臣贼子?!还敢隐瞒，快如实招来!]]></entry>
+    <entry id="anoint+str_afflicted_paranoid"><![CDATA[尔等异端!雕虫小技，焉敢害我？]]></entry>
+    <entry id="anoint+str_afflicted_abusive"><![CDATA[尔粗鄙邪祟之徒，妄污我圣洁之羽翼!]]></entry>
+    <entry id="anoint+str_afflicted_abusive"><![CDATA[尔等可有一丝神念？一群邪魔乱道!]]></entry>
+    <entry id="anoint+str_afflicted_abusive"><![CDATA[悲夫，皆是昏庸怯懦之辈，跛羊而已。]]></entry>
+    <entry id="anoint+str_afflicted_abusive"><![CDATA[尔等如此行径，与邪魔禽兽何异啊!]]></entry>
+    <entry id="anoint+str_afflicted_abusive"><![CDATA[*窃窃私语* 此等蝼蚁也值得引导吗..?]]></entry>
+    <entry id="anoint+str_afflicted_masochistic"><![CDATA[吾向圣之心，赐我一死啊!]]></entry>
+    <entry id="anoint+str_afflicted_masochistic"><![CDATA[愿以吾血净化此地……]]></entry>
+    <entry id="anoint+str_afflicted_masochistic"><![CDATA[用这神圣的仪式鞭笞我吧（公瑾何在？）...]]></entry>
+    <entry id="anoint+str_afflicted_masochistic"><![CDATA[吾之神念当随吾之腐朽破土而生，茁壮成长!]]></entry>
+    <entry id="anoint+str_afflicted_masochistic"><![CDATA[尔等每每拳脚相向，皆是承认吾之公义!]]></entry>
+    <entry id="anoint+str_afflicted_selfish"><![CDATA[光之仆从，岂能是不洁之人..]]></entry>
+    <entry id="anoint+str_afflicted_selfish"><![CDATA[快护我周全，我赐福于你!]]></entry>
+    <entry id="anoint+str_afflicted_selfish"><![CDATA[吾所掠之辎财，皆属教会之财富。]]></entry>
+    <entry id="anoint+str_afflicted_selfish"><![CDATA[汝今身强体壮，皆仰赖吾圣光加持!]]></entry>
+    <entry id="anoint+str_afflicted_selfish"><![CDATA[汝慷慨解囊，可是能解百姓疾苦啊哈哈哈!]]></entry>
+    <entry id="anoint+str_afflicted_depressed"><![CDATA[..豺狼当道之地，公义天理何存呐?]]></entry>
+	<entry id="anoint+str_afflicted_depressed"><![CDATA[吾一意孤行，当有此败...可我生平恪守...难道只是虚无?]]></entry>
+    <entry id="anoint+str_afflicted_depressed"><![CDATA[吾之残躯，犹区区烛火，何以照亮瀚海之黑暗？]]></entry>
+    <entry id="anoint+str_afflicted_depressed"><![CDATA[难道吾之预言，尽是虚妄?]]></entry>
+    <entry id="anoint+str_afflicted_irrational"><![CDATA[何不像摘苹果一般拔光我的羽毛!]]></entry>
+    <entry id="anoint+str_afflicted_irrational"><![CDATA[一群乌合之众..]]></entry>
+    <entry id="anoint+str_afflicted_irrational"><![CDATA[吾死以后，将吾之利喙长埋地下！]]></entry>
+    <entry id="anoint+str_afflicted_irrational"><![CDATA[吾遍体圣光，岂不盲目如灿阳?]]></entry>
+    <entry id="anoint+str_afflicted_irrational"><![CDATA[*空洞的叫声*]]></entry>
+    <entry id="anoint+str_virtued_stalwart"><![CDATA[心有圣光坚如铁，勇往直前破万邪！]]></entry>
+    <entry id="anoint+str_virtued_stalwart"><![CDATA[区区邪魔，也想熄吾圣火!]]></entry>
+    <entry id="anoint+str_virtued_stalwart"><![CDATA["..圣火永不息，引我得凯旋！"]]></entry>
+    <entry id="anoint+str_virtued_stalwart"><![CDATA[正义之光，将随邪魔打击而愈发璀璨!]]></entry>
+    <entry id="anoint+str_virtued_courageous"><![CDATA[吾之圣光，无往不克!]]></entry>
+    <entry id="anoint+str_virtued_courageous"><![CDATA[邪秽虽顽强，骁勇如我等，破之不在话下!]]></entry>
+    <entry id="anoint+str_virtued_courageous"><![CDATA[邪秽乱眼，妖魔惑心，吾志如铁，万法不侵!]]></entry>
+    <entry id="anoint+str_virtued_courageous"><![CDATA[吾之羊群，切勿迷失，圣光在上，永远照耀!]]></entry>
+    <entry id="anoint+str_virtued_focused"><![CDATA["...光必揭露尔等恶行，使尔受公义的谴责！"]]></entry>
+    <entry id="anoint+str_virtued_focused"><![CDATA[坚守！圣光将照耀一切!]]></entry>
+    <entry id="anoint+str_virtued_focused"><![CDATA[邪恶在吾眼前无所遁形!]]></entry>
+    <entry id="anoint+str_virtued_focused"><![CDATA[圣光护我，助我破长夜，诛邪魔！]]></entry>
+    <entry id="anoint+str_virtued_powerful"><![CDATA[恶魔将必知烈火之怒！]]></entry>
+    <entry id="anoint+str_virtued_powerful"><![CDATA[尔等卑鄙之举，徒增我滔天怒火!]]></entry>
+    <entry id="anoint+str_virtued_powerful"><![CDATA[神圣之火必焚尽尔等罪孽!]]></entry>
+    <entry id="anoint+str_virtued_powerful"><![CDATA[邪恶虽苟且偷安，终难逃正义制裁!]]></entry>
+    <entry id="anoint+str_virtued_vigorous"><![CDATA[圣光护我！坚我残躯！稳我圣心!]]></entry>
+    <entry id="anoint+str_virtued_vigorous"><![CDATA[正义本身已是莫大奖赏!]]></entry>
+    <entry id="anoint+str_virtued_vigorous"><![CDATA[光之恩典，使我振奋!]]></entry>
+    <entry id="anoint+str_virtued_vigorous"><![CDATA[圣光使吾重获新生！]]></entry>
+    <entry id="anoint+str_stress_heal_self_stalwart"><![CDATA[吾已信仰充实，无所畏惧！]]></entry>
+    <entry id="anoint+str_stress_heal_self_stalwart"><![CDATA[恐惧随着信念的掌握而瓦解!]]></entry>
+    <entry id="anoint+str_stress_heal_party_courageous"><![CDATA[敌人之卑劣焉能抵御吾等正义制裁!]]></entry>
+    <entry id="anoint+str_stress_heal_party_courageous"><![CDATA[吾等能得圣光照耀，何其所幸!]]></entry>
+    <entry id="anoint+str_buff_random_party_member_focused"><![CDATA[集中力量，圣光已使你无坚不克!]]></entry>
+    <entry id="anoint+str_buff_random_party_member_focused"><![CDATA[圣光已知尔等虔诚，感受它的恩典!]]></entry>
+    <entry id="anoint+str_buff_party_powerful"><![CDATA[虔心体味会圣光之力!可令尔等身体强健！]]></entry>
+    <entry id="anoint+str_buff_party_powerful"><![CDATA[圣火熊熊，召尔等追随!]]></entry>
+    <entry id="anoint+str_heal_self_vigorous"><![CDATA[吾圣心坚毅，不畏邪魔滋扰!]]></entry>
+    <entry id="anoint+str_heal_self_vigorous"><![CDATA[吾有圣光佐助，焉能有失？]]></entry>
+    <entry id="anoint+str_bark_stress_fearful"><![CDATA[吾之圣心不稳，神火何故弃我?!]]></entry>
+    <entry id="anoint+str_bark_stress_fearful"><![CDATA[如此卑劣，我已无力..!]]></entry>
+    <entry id="anoint+str_bark_stress_fearful"><![CDATA[吾已无法感知圣光了!]]></entry>
+    <entry id="anoint+str_bark_stress_fearful"><![CDATA[无尽黑暗即将吞没你我！]]></entry>
+    <entry id="anoint+str_bark_stress_fearful"><![CDATA[*绝望的嚎叫* 主啊，请宽恕我的羔羊们!]]></entry>
+    <entry id="anoint+str_bark_stress_paranoid"><![CDATA[我们中的奸佞必遭审判！必遭审判!]]></entry>
+    <entry id="anoint+str_bark_stress_paranoid"><![CDATA[圣贤死渠沟，魑魅蹬高楼，权谋似毒钩，诡斗何时休!!]]></entry>
+    <entry id="anoint+str_bark_stress_paranoid"><![CDATA[黑暗已藏匿在吾等之中，不要被其蛊惑!]]></entry>
+    <entry id="anoint+str_bark_stress_paranoid"><![CDATA[吾必将找出尔等中藏匿的背叛者!]]></entry>
+    <entry id="anoint+str_bark_stress_paranoid"><![CDATA[暗影中低语的阴谋……又是谁的诡计?]]></entry>
+    <entry id="anoint+str_bark_stress_masochistic"><![CDATA[苦痛乃是成仁之道，当欣然受之.]]></entry>
+    <entry id="anoint+str_bark_stress_masochistic"><![CDATA[尔等快取我圣血，小心保存，教廷有大用。]]></entry>
+    <entry id="anoint+str_bark_stress_masochistic"><![CDATA[太好了！吾之圣血染汝衣襟，是汝无上荣耀!]]></entry>
+    <entry id="anoint+str_bark_stress_masochistic"><![CDATA[浴血乃是圣洁洗礼！]]></entry>
+    <entry id="anoint+str_bark_stress_masochistic"><![CDATA[享受光明赐我的鲜血洗礼!]]></entry>
+    <entry id="anoint+str_bark_stress_abusive"><![CDATA[尔等想来世遭到天谴?!]]></entry>
+    <entry id="anoint+str_bark_stress_abusive"><![CDATA[汝之恶行，与禽兽何异？令人作呕！]]></entry>
+    <entry id="anoint+str_bark_stress_abusive"><![CDATA[唯圣光之高洁，方能解此厄难。]]></entry>
+    <entry id="anoint+str_bark_stress_abusive"><![CDATA[尔等精神涣散，令人失望！]]></entry>
+    <entry id="anoint+str_bark_stress_abusive"><![CDATA[昏聩怯战，或奋勇杀敌？自己选吧。]]></entry>
+    <entry id="anoint+str_bark_stress_selfish"><![CDATA[吾之存在是主对尔等之恩赐，享受这福泽吧!]]></entry>
+    <entry id="anoint+str_bark_stress_selfish"><![CDATA[想必汝亦钦羡吾华美之羽翼...]]></entry>
+    <entry id="anoint+str_bark_stress_selfish"><![CDATA[哈哈，按需赦免尔等乃是吾之大乐..]]></entry>
+    <entry id="anoint+str_bark_stress_selfish"><![CDATA[吾乃圣光之臂膀，沐浴吾之圣洁!]]></entry>
+    <entry id="anoint+str_bark_stress_selfish"><![CDATA[不要忘记付出尔等奢靡所需的代价!]]></entry>
+    <entry id="anoint+str_bark_stress_depressed"><![CDATA[..毫无意义，不过是欺世盗名的虚言?]]></entry>
+    <entry id="anoint+str_bark_stress_depressed"><![CDATA[邪魔已玷污吾之灵魂，为何啊?]]></entry>
+    <entry id="anoint+str_bark_stress_depressed"><![CDATA[我圣心不稳，圣光恐已弃我而去了罢..]]></entry>
+    <entry id="anoint+str_bark_stress_depressed"><![CDATA[..吾之预言不过虚言而已，那吾本身呢的存在呢?]]></entry>
+    <entry id="anoint+str_bark_stress_irrational"><![CDATA[咕咕嘎! 咕咕嘎!]]></entry>
+    <entry id="anoint+str_bark_stress_irrational"><![CDATA[怀念从别人嘴里享用美食的日子...]]></entry>
+    <entry id="anoint+str_bark_stress_irrational"><![CDATA[快披上我的羽毛，敌人会以为有两个我!]]></entry>
+    <entry id="anoint+str_bark_stress_irrational"><![CDATA[你们可得好好表现!]]></entry>
+    <entry id="anoint+str_bark_stress_irrational"><![CDATA[为什么我长了手？我应该像鹰一样飞飞飞飞啊!!]]></entry>
+    <entry id="anoint+str_change_pos_back_fearful"><![CDATA[想我怯懦如此，才会想要飞罢..]]></entry>
+    <entry id="anoint+str_change_pos_back_fearful"><![CDATA[敌人险恶如斯，不如先行退却!]]></entry>
+    <entry id="anoint+str_change_pos_back_fearful"><![CDATA[那眼中的恶念，令人毛骨悚然..]]></entry>
+    <entry id="anoint+str_change_pos_back_fearful"><![CDATA[我怎能怯懦如此，不过此地也无公义可言。]]></entry>
+    <entry id="anoint+str_change_pos_back_fearful"><![CDATA[*惊恐大呼* 我……吾……快回来啊!]]></entry>
+    <entry id="anoint+str_change_pos_back_paranoid"><![CDATA[他们玷污了我的正义!]]></entry>
+    <entry id="anoint+str_change_pos_back_paranoid"><![CDATA[我当自此警醒，严防尔等腐朽!]]></entry>
+    <entry id="anoint+str_change_pos_back_paranoid"><![CDATA[只有昏聩老朽才会分不清叛徒..]]></entry>
+    <entry id="anoint+str_change_pos_fwd_masochistic"><![CDATA[恰恰证明吾信仰之坚定，邪魔们!]]></entry>
+    <entry id="anoint+str_change_pos_fwd_masochistic"><![CDATA[好牧人为了他的羔羊们以身犯险..]]></entry>
+    <entry id="anoint+str_change_pos_fwd_masochistic"><![CDATA[让我来，杀身证道，此吾命也！]]></entry>
+    <entry id="anoint+str_change_pos_fwd_masochistic"><![CDATA[吾不愿在后方苟且偷安!]]></entry>
+    <entry id="anoint+str_change_pos_fwd_irrational"><![CDATA[吾虽不能翱翔天际，能跑跑跳跳也不错!]]></entry>
+    <entry id="anoint+str_change_pos_fwd_irrational"><![CDATA[吾之利爪无处安放了，再来!]]></entry>
+    <entry id="anoint+str_change_pos_fwd_irrational"><![CDATA[滚开，让吾来主持大局!]]></entry>
+    <entry id="anoint+str_change_pos_fwd_irrational"><![CDATA[..虫虫！谁也别抢！那是我的!!]]></entry>
+    <entry id="anoint+str_change_pos_back_irrational"><![CDATA[吾幽禽雅鸟，不愿舞刀弄枪!!]]></entry>
+    <entry id="anoint+str_change_pos_back_irrational"><![CDATA[步履何难艰，恨不能高飞?]]></entry>
+    <entry id="anoint+str_change_pos_back_irrational"><![CDATA[吾单禽独鸟，胜过身后千军万鸟!]]></entry>
+    <entry id="anoint+str_change_pos_back_irrational"><![CDATA[看来我不是缺了脚，就是少了爪..?]]></entry>
+    <entry id="anoint+str_change_pos_fwd_depressed"><![CDATA[滚开，我宁可壮烈而亡，好过受尔等怀疑折辱..]]></entry>
+    <entry id="anoint+str_change_pos_fwd_depressed"><![CDATA[奉天成仁亦好过如今浑浑噩噩的生活..]]></entry>
+    <entry id="anoint+str_change_pos_fwd_depressed"><![CDATA[找不到关心的理由.]]></entry>
+    <entry id="anoint+str_change_pos_fwd_depressed"><![CDATA[壮烈牺牲还是自我了断，在这烂地方没什么区别。]]></entry>
+    <entry id="anoint+str_change_pos_back_depressed"><![CDATA[..吾空作牧羊人，却无沃土供我布道..]]></entry>
+    <entry id="anoint+str_change_pos_back_depressed"><![CDATA[吾不过败军之将，汝尽可取而代之！]]></entry>
+    <entry id="anoint+str_change_pos_back_depressed"><![CDATA[无不熄之火，无不死之人，无不败之将，无不退之军。]]></entry>
+    <entry id="anoint+str_change_pos_back_depressed"><![CDATA[..吾……我不是受膏者，曾经……也不是?]]></entry>
+    <entry id="anoint+str_change_pos_fwd_selfish"><![CDATA[去别处另寻光的使者吧!]]></entry>
+    <entry id="anoint+str_change_pos_fwd_selfish"><![CDATA[请许我个人为教会争光!]]></entry>
+    <entry id="anoint+str_change_pos_fwd_selfish"><![CDATA[让吾之圣洁谴责这些恶魔!]]></entry>
+    <entry id="anoint+str_change_pos_fwd_selfish"><![CDATA[站一边去，吾必须独自毁掉它!]]></entry>
+    <entry id="anoint+str_change_pos_fwd_selfish"><![CDATA[辞职！吾与光同在，不是你!]]></entry>
+    <entry id="anoint+str_change_pos_back_selfish"><![CDATA[还未到殉道之时。]]></entry>
+    <entry id="anoint+str_change_pos_back_selfish"><![CDATA[冲锋在前会污我圣洁羽翼!]]></entry>
+    <entry id="anoint+str_change_pos_back_selfish"><![CDATA[吾绝非怯战，此为.嗯……退守....]]></entry>
+    <entry id="anoint+str_change_pos_back_selfish"><![CDATA[顶住，吾之存在可赐尔等神力!]]></entry>
+    <entry id="anoint+str_change_pos_back_selfish"><![CDATA[别怀疑！此乃光之旨意!]]></entry>
+    <entry id="anoint+str_ignore_command_fearful"><![CDATA[我有负于你们啊，我的羊群。]]></entry>
+    <entry id="anoint+str_ignore_command_fearful"><![CDATA[这些疑虑蛊惑了我，我的信仰已经离我而去了..]]></entry>
+    <entry id="anoint+str_ignore_command_fearful"><![CDATA[这些如饥似渴的邪魔，将我吞没..!]]></entry>
+    <entry id="anoint+str_ignore_command_fearful"><![CDATA[..见鬼，恐惧使我麻痹……]]></entry>
+    <entry id="anoint+str_ignore_command_paranoid"><![CDATA[邪魔虎视眈眈，我必要站稳脚跟!]]></entry>
+    <entry id="anoint+str_ignore_command_paranoid"><![CDATA[都在等我先动吗?!]]></entry>
+    <entry id="anoint+str_ignore_command_paranoid"><![CDATA[何等愚笨之人才会掉入这拙劣陷阱..]]></entry>
+    <entry id="anoint+str_ignore_command_paranoid"><![CDATA[黑暗已长驱直入，没有心思战斗!]]></entry>
+    <entry id="anoint+str_ignore_command_selfish"><![CDATA[等会，待我梳妆打扮再来。]]></entry>
+    <entry id="anoint+str_ignore_command_selfish"><![CDATA[污血弄脏了吾华美的羽翼！]]></entry>
+    <entry id="anoint+str_ignore_command_selfish"><![CDATA[不，圣光需要吾的追随！]]></entry>
+    <entry id="anoint+str_ignore_command_selfish"><![CDATA[祝福太多纯属浪费时间，对吧？]]></entry>
+    <entry id="anoint+str_ignore_command_selfish"><![CDATA[尔等眼瞎心盲，看不见吾羽翼凌乱？]]></entry>
+    <entry id="anoint+str_ignore_command_depressed"><![CDATA[圣火动摇纷乱，恰如吾心。]]></entry>
+    <entry id="anoint+str_ignore_command_depressed"><![CDATA[..这一切有何意义，吾不过假先知而已。]]></entry>
+    <entry id="anoint+str_ignore_command_depressed"><![CDATA[..吾没有激情去浪费了..]]></entry>
+    <entry id="anoint+str_ignore_command_depressed"><![CDATA[目的，意义，一切，皆是虚妄?]]></entry>
+    <entry id="anoint+str_ignore_command_irrational"><![CDATA[这正是梳理羽翼的大好时机!]]></entry>
+    <entry id="anoint+str_ignore_command_irrational"><![CDATA[我的利刃也需要经文熏陶。]]></entry>
+    <entry id="anoint+str_ignore_command_irrational"><![CDATA[我不会再跑进那扇窗了!]]></entry>
+    <entry id="anoint+str_ignore_command_irrational"><![CDATA[稍安勿躁，待我找到我的翅膀再说..]]></entry>
+    <entry id="anoint+str_random_command_paranoid"><![CDATA[这圣光灿烂，令吾圣心坚毅!]]></entry>
+    <entry id="anoint+str_random_command_paranoid"><![CDATA[吾不会堕入黑恶之手!]]></entry>
+    <entry id="anoint+str_random_command_paranoid"><![CDATA[汝邪恶意志奈我不得!]]></entry>
+    <entry id="anoint+str_random_command_paranoid"><![CDATA[唯有坚定信仰，方可渡此难关!]]></entry>
+    <entry id="anoint+str_random_command_masochistic"><![CDATA[唯有神火烈焰可以指引我!]]></entry>
+    <entry id="anoint+str_random_command_masochistic"><![CDATA[我们必要坚信圣光的指引!]]></entry>
+    <entry id="anoint+str_random_command_masochistic"><![CDATA[浴火重生绝非易事!]]></entry>
+    <entry id="anoint+str_random_command_masochistic"><![CDATA[我已在苦痛中荣获新生!]]></entry>
+    <entry id="anoint+str_random_command_abusive"><![CDATA[罪人绝不会妄言义士！]]></entry>
+    <entry id="anoint+str_random_command_abusive"><![CDATA[吾受命于圣光，绝非汝等堕落!]]></entry>
+    <entry id="anoint+str_random_command_abusive"><![CDATA[何以对我恶语相向?!]]></entry>
+    <entry id="anoint+str_random_command_abusive"><![CDATA[..异端焉知我圣光之意志！]]></entry>
+    <entry id="anoint+str_random_command_selfish"><![CDATA[圣光对我低语，我将独自上路！]]></entry>
+    <entry id="anoint+str_random_command_selfish"><![CDATA[吾之雄才远胜尔等庸碌之辈!]]></entry>
+    <entry id="anoint+str_random_command_selfish"><![CDATA[牧羊人岂会听命于羔羊!]]></entry>
+    <entry id="anoint+str_random_command_selfish"><![CDATA[尔等可是对吾之公义缺乏信心?!]]></entry>
+    <entry id="anoint+str_random_command_depressed"><![CDATA[既无天命，亦无决意，更乏恒心！]]></entry>
+    <entry id="anoint+str_random_command_depressed"><![CDATA[自卑懦弱令我智昏！]]></entry>
+    <entry id="anoint+str_random_command_depressed"><![CDATA[没有宽恕！没有正义，亦没有理由！]]></entry>
+    <entry id="anoint+str_random_command_depressed"><![CDATA[但求作燕雀，展翅能高飞..]]></entry>
+    <entry id="anoint+str_random_command_irrational"><![CDATA[我体内的羽翼在命令我！]]></entry>
+    <entry id="anoint+str_random_command_irrational"><![CDATA[哈，我轻跳过窗沿!]]></entry>
+    <entry id="anoint+str_random_command_irrational"><![CDATA[嘎嘎咕，嘎嘎嘎咕!!]]></entry>
+    <entry id="anoint+str_random_command_irrational"><![CDATA[嗯？我把行李扔了?]]></entry>
+    <entry id="anoint+str_bark_stress_camp_fearful"><![CDATA[我的信仰无处寻觅！]]></entry>
+    <entry id="anoint+str_bark_stress_camp_fearful"><![CDATA[..我需要牧师、神父、阿门，我需要帮助..]]></entry>
+    <entry id="anoint+str_bark_stress_camp_fearful"><![CDATA[阴影正在蔓延，此地不宜久留！!]]></entry>
+    <entry id="anoint+str_bark_stress_camp_paranoid"><![CDATA[黑暗入侵，只待我等堕落..]]></entry>
+    <entry id="anoint+str_bark_stress_camp_paranoid"><![CDATA[谁是叛徒，出卖忠诚之人?!]]></entry>
+    <entry id="anoint+str_bark_stress_camp_paranoid"><![CDATA[你满口的污言，只怕是邪魔的秽语?!]]></entry>
+    <entry id="anoint+str_bark_stress_camp_masochistic"><![CDATA[别弄倒杯子，里面是吾之圣血!]]></entry>
+    <entry id="anoint+str_bark_stress_camp_masochistic"><![CDATA[谁来给我的伤口上再添点鲜血?]]></entry>
+    <entry id="anoint+str_bark_stress_camp_masochistic"><![CDATA[我将开始关于鞭笞有益的布道...]]></entry>
+    <entry id="anoint+str_bark_stress_camp_abusive"><![CDATA[告诉我，你们中的谁该受到谴责?]]></entry>
+    <entry id="anoint+str_bark_stress_camp_abusive"><![CDATA[吃糠秕好过与尔等闲逛。]]></entry>
+    <entry id="anoint+str_bark_stress_camp_abusive"><![CDATA[在此等险地，亦有如家般舒适之所。]]></entry>
+    <entry id="anoint+str_bark_stress_camp_selfish"><![CDATA[要确保能白拿十分之一，你还有种子吗??]]></entry>
+    <entry id="anoint+str_bark_stress_camp_selfish"><![CDATA[让我来背金银细软，我可是唯一公正之人!]]></entry>
+    <entry id="anoint+str_bark_stress_camp_selfish"><![CDATA[*小声低语* 乱花迷我眼，财帛动我心呦..]]></entry>
+    <entry id="anoint+str_bark_stress_camp_depressed"><![CDATA[火焰……脆弱……一击既灭……]]></entry>
+    <entry id="anoint+str_bark_stress_camp_depressed"><![CDATA[吾早盼一切终结，即便身死。]]></entry>
+    <entry id="anoint+str_bark_stress_camp_depressed"><![CDATA[让您失望了，只愿我能如当初一样。]]></entry>
+    <entry id="anoint+str_bark_stress_camp_irrational"><![CDATA[柴火丢过来！我要啄一下。]]></entry>
+    <entry id="anoint+str_bark_stress_camp_irrational"><![CDATA[如果我早晨离开，说明我找到了翅膀!]]></entry>
+    <entry id="anoint+str_bark_stress_camp_irrational"><![CDATA[谁想用嘴来喂吗?]]></entry>
+    <entry id="anoint+str_mark_self_masochistic"><![CDATA[*大吼* 邪魔来打我吧，吾圣心坚毅，不可动摇!]]></entry>
+    <entry id="anoint+str_mark_self_masochistic"><![CDATA[来吧！异端们，我不还手!]]></entry>
+    <entry id="anoint+str_mark_self_depressed"><![CDATA[*大吼* 牺牲吾一人，成就神圣伟业吧!]]></entry>
+    <entry id="anoint+str_mark_self_depressed"><![CDATA[吾将死去，但吾之羊群，为我活下去吧！]]></entry>
+    <entry id="anoint+str_mark_self_irrational"><![CDATA[滴滴，滴滴，滴滴叭叭呜]]></entry>
+    <entry id="anoint+str_mark_self_irrational"><![CDATA[请维护大教堂的秩序，女士们先生们，安静!]]></entry>
+    <entry id="anoint+str_attack_friendly_paranoid"><![CDATA[圣光照耀，汝等阴谋无所遁形!]]></entry>
+    <entry id="anoint+str_attack_friendly_paranoid"><![CDATA[狡诈异端，面对审判吧!]]></entry>
+    <entry id="anoint+str_attack_friendly_abusive"><![CDATA[汝之苦痛，即是汝之忏悔！]]></entry>
+    <entry id="anoint+str_attack_friendly_abusive"><![CDATA[这不过是一小撮圣洁之火!]]></entry>
+    <entry id="anoint+str_attack_friendly_irrational"><![CDATA[你是猛禽吗？！离我远点!]]></entry>
+    <entry id="anoint+str_attack_friendly_irrational"><![CDATA[汝之创口需用吾之神兵洗礼!]]></entry>
+    <entry id="anoint+str_attack_self_masochistic"><![CDATA[..呸呸，快给我把毛拔光！]]></entry>
+    <entry id="anoint+str_attack_self_masochistic"><![CDATA[我的马甲上没有血迹！!]]></entry>
+    <entry id="anoint+str_attack_self_depressed"><![CDATA[看到这些羽毛了吗？他们从未得到祝福！]]></entry>
+    <entry id="anoint+str_attack_self_depressed"><![CDATA[我这样做是为了解脱。现在？结束。]]></entry>
+    <entry id="anoint+str_attack_self_irrational"><![CDATA[为什么血染吾羽时会痛彻心扉?]]></entry>
+    <entry id="anoint+str_attack_self_irrational"><![CDATA[我必须献血！但这是光明还是黑暗？还是月亮?]]></entry>
+    <entry id="anoint+str_block_combat_retreat_paranoid"><![CDATA[还能退却至更低贱的角落吗!]]></entry>
+    <entry id="anoint+str_block_combat_retreat_paranoid"><![CDATA[明智的决定-但这是他们的意愿吗..?]]></entry>
+    <entry id="anoint+str_block_combat_retreat_depressed"><![CDATA[不，吾虚假先知，死有余辜！]]></entry>
+    <entry id="anoint+str_block_combat_retreat_depressed"><![CDATA[再这样下去有何意义..]]></entry>
+    <entry id="anoint+str_block_combat_retreat_masochistic"><![CDATA[对战斗视而不见是最大的罪孽!]]></entry>
+    <entry id="anoint+str_block_combat_retreat_masochistic"><![CDATA[不！这就是圣光召我来此的原因!]]></entry>
+    <entry id="anoint+str_block_combat_retreat_irrational"><![CDATA[为什么，我家中还有小鸟需养育!]]></entry>
+    <entry id="anoint+str_block_combat_retreat_irrational"><![CDATA[羽毛抓住了我的脚踝，耶?眼花了！]]></entry>
+    <entry id="anoint+str_comment_self_hit_fearful"><![CDATA[吾之鲜血侵染土壤，喂饱了深藏地下的邪魔!]]></entry>
+    <entry id="anoint+str_comment_self_hit_fearful"><![CDATA[邪恶恐怖如斯，我等焉能送死!]]></entry>
+    <entry id="anoint+str_comment_self_hit_paranoid"><![CDATA[背叛…阴险的罪恶..]]></entry>
+    <entry id="anoint+str_comment_self_hit_paranoid"><![CDATA[他们只是在阻止更大的邪恶!]]></entry>
+    <entry id="anoint+str_comment_self_hit_selfish"><![CDATA[敢打我！去死吧，胆小鬼!]]></entry>
+    <entry id="anoint+str_comment_self_hit_selfish"><![CDATA[我刚整理好衣服，还不过来护我周全!]]></entry>
+    <entry id="anoint+str_comment_self_hit_masochistic"><![CDATA[用这种方式享受阳光的感觉真好..]]></entry>
+    <entry id="anoint+str_comment_self_hit_masochistic"><![CDATA[血流如注如诗般美好..]]></entry>
+    <entry id="anoint+str_comment_self_hit_irrational"><![CDATA[*无病呻吟* 生命有终点，起点在何处?]]></entry>
+    <entry id="anoint+str_comment_self_hit_irrational"><![CDATA[一个盆!盆里的红色液体是啥?]]></entry>
+    <entry id="anoint+str_comment_self_missed_fearful"><![CDATA[我们只是恶毒之物的玩具..]]></entry>
+    <entry id="anoint+str_comment_self_missed_fearful"><![CDATA[光明啊，你在哪里？何以如此考验我?]]></entry>
+    <entry id="anoint+str_comment_self_missed_paranoid"><![CDATA[即使是背叛也不会动摇我的信仰!]]></entry>
+    <entry id="anoint+str_comment_self_missed_paranoid"><![CDATA[..他们想让我安静下来！阻止他们!]]></entry>
+    <entry id="anoint+str_comment_self_missed_masochistic"><![CDATA[你挑逗的不仅仅是鞭笞的鞭子!]]></entry>
+    <entry id="anoint+str_comment_self_missed_masochistic"><![CDATA[..…嗯，这肯定是对我信仰的考验..?]]></entry>
+    <entry id="anoint+str_comment_self_missed_irrational"><![CDATA[咱们教会还能这么玩呢?]]></entry>
+    <entry id="anoint+str_comment_self_missed_irrational"><![CDATA[我的羽毛至少43金币，不是17金币!]]></entry>
+    <entry id="anoint+str_comment_ally_attack_hit_selfish"><![CDATA[不要贪功冒进，朋友!]]></entry>
+    <entry id="anoint+str_comment_ally_attack_hit_selfish"><![CDATA[印象深刻！吾愿收汝为徒！]]></entry>
+    <entry id="anoint+str_comment_ally_attack_hit_abusive"><![CDATA[..汝可幸存. 其他人又何如?]]></entry>
+    <entry id="anoint+str_comment_ally_attack_hit_abusive"><![CDATA[吾利爪可不仅如此!]]></entry>
+    <entry id="anoint+str_comment_ally_attack_hit_irrational"><![CDATA[不！我正要把它变成光!]]></entry>
+    <entry id="anoint+str_comment_ally_attack_hit_irrational"><![CDATA[火焰是火炬还是蜡烛？我好想啄点什么..]]></entry>
+    <entry id="anoint+str_comment_ally_attack_missed_fearful"><![CDATA[躺平吧，他们要大开杀戒了!]]></entry>
+    <entry id="anoint+str_comment_ally_attack_missed_fearful"><![CDATA[它们有黑暗庇护...圣光又在何处?!]]></entry>
+    <entry id="anoint+str_comment_ally_missed_paranoid"><![CDATA[你也一样?!你也背弃信仰了?!]]></entry>
+    <entry id="anoint+str_comment_ally_missed_paranoid"><![CDATA[演得不错!你与敌人卑劣的合作!]]></entry>
+	<entry id="anoint+str_comment_ally_missed_paranoid"><![CDATA[叛徒，这不过是你拙劣的表演!]]></entry>
+    <entry id="anoint+str_comment_ally_attack_missed_abusive"><![CDATA[真的吗？牧师可能会用比这更多的暴力来打击。]]></entry>
+    <entry id="anoint+str_comment_ally_attack_missed_abusive"><![CDATA[..真不该对尔等绵羊期待太多。]]></entry>
+    <entry id="anoint+str_comment_ally_attack_missed_selfish"><![CDATA[无妨，弱小如你方显我圣光之威!]]></entry>
+    <entry id="anoint+str_comment_ally_attack_missed_selfish"><![CDATA[嗯……所以才需要我我来坚守！]]></entry>
+    <entry id="anoint+str_comment_ally_attack_missed_irrational"><![CDATA[唱的不错，再演一个?]]></entry>
+    <entry id="anoint+str_comment_ally_attack_missed_irrational"><![CDATA[你忏悔的方式……很别致……]]></entry>
+    <entry id="anoint+str_comment_ally_hit_fearful"><![CDATA[杀了它也不过徒增邪魔的力量!]]></entry>
+    <entry id="anoint+str_comment_ally_hit_fearful"><![CDATA[..这是陷阱?或者你们故意示弱?]]></entry>
+    <entry id="anoint+str_comment_ally_hit_paranoid"><![CDATA[..汝是敌酋的内奸..?我的视线模糊了?]]></entry>
+    <entry id="anoint+str_comment_ally_hit_paranoid"><![CDATA[你看，邪魔得到回报了?!]]></entry>
+    <entry id="anoint+str_comment_ally_hit_masochistic"><![CDATA[不要退缩！这不过是对信仰的考验!]]></entry>
+    <entry id="anoint+str_comment_ally_hit_masochistic"><![CDATA[血液很容易喷射，没有羽毛污渍..]]></entry>
+    <entry id="anoint+str_comment_ally_hit_abusive"><![CDATA[恶魔知道糠秕来自小麦.]]></entry>
+    <entry id="anoint+str_comment_ally_hit_abusive"><![CDATA[现在我必须把圣光浪费在你身上...]]></entry>
+    <entry id="anoint+str_comment_ally_hit_irrational"><![CDATA[啊，我明白了，这就是鞭刑仪式!]]></entry>
+    <entry id="anoint+str_comment_ally_hit_irrational"><![CDATA[我的祈祷书在哪里？！我必须把这个写下来!]]></entry>
+    <entry id="anoint+str_comment_ally_missed_fearful"><![CDATA[吾等必将因你的失误而亡!]]></entry>
+    <entry id="anoint+str_comment_ally_missed_fearful"><![CDATA[圣光何在，难道信仰动摇了?]]></entry>
+    <entry id="anoint+str_comment_ally_missed_irrational"><![CDATA[不想此间居然有如此好戏?!]]></entry>
+    <entry id="anoint+str_comment_ally_missed_irrational"><![CDATA[如此迷人的祈祷！多么活力的激情!]]></entry>
+    <entry id="anoint+str_block_move_fearful"><![CDATA[别动!它们就是在等这机会!]]></entry>
+    <entry id="anoint+str_block_move_fearful"><![CDATA[吾.. 吾不可在邪恶的监视下行动..]]></entry>
+    <entry id="anoint+str_block_move_paranoid"><![CDATA[尔等只是想蒙蔽我的视线!]]></entry>
+    <entry id="anoint+str_block_move_paranoid"><![CDATA[胡说八道!匆忙而动不是正中敌人下怀!]]></entry>
+    <entry id="anoint+str_block_move_masochistic"><![CDATA[不要阻碍吾朝圣的步伐!]]></entry>
+    <entry id="anoint+str_block_move_masochistic"><![CDATA[我比你更想流血!]]></entry>
+    <entry id="anoint+str_block_move_abusive"><![CDATA[别碰我！你的存在已经玷污了我!]]></entry>
+    <entry id="anoint+str_block_move_abusive"><![CDATA[你在质疑我的意志？！走开!]]></entry>
+    <entry id="anoint+str_block_move_irrational"><![CDATA[但我刚在这里筑巢完毕!]]></entry>
+    <entry id="anoint+str_block_move_irrational"><![CDATA[休想令我让位!]]></entry>
+    <entry id="anoint+str_block_move_irrational"><![CDATA[吾需碳水滋养,快拿来！]]></entry>
+    <entry id="anoint+str_block_item_paranoid"><![CDATA[我能看到那眼中的邪恶!]]></entry>
+    <entry id="anoint+str_block_item_paranoid"><![CDATA[走开，你将看到吾等毁灭!]]></entry>
+    <entry id="anoint+str_block_item_masochistic"><![CDATA[接受此物说明尔等缺乏信心]]></entry>
+    <entry id="anoint+str_block_item_masochistic"><![CDATA[我只接受连枷！你看我还有机会吗?]]></entry>
+    <entry id="anoint+str_block_item_depressed"><![CDATA[不要试图祝福我，那是浪费时间]]></entry>
+    <entry id="anoint+str_block_item_depressed"><![CDATA[为什么对一个假先知表示怜悯?]]></entry>
+    <entry id="anoint+str_block_item_irrational"><![CDATA[吾已接受涂油，无需再来一次!]]></entry>
+    <entry id="anoint+str_block_item_irrational"><![CDATA[你太友善了，我并不需要那十分之一.]]></entry>
+    <entry id="anoint+str_block_heal_paranoid"><![CDATA[吾已有圣光护体，为何仍来相助?]]></entry>
+    <entry id="anoint+str_block_heal_paranoid"><![CDATA[别打扰我!我已看到汝异教徒之诅咒!]]></entry>
+    <entry id="anoint+str_block_heal_paranoid"><![CDATA[我知道什么能带来生命，而你只会带来死亡!]]></entry>
+    <entry id="anoint+str_block_heal_masochistic"><![CDATA[离开我-我不会逃避信仰的考验!]]></entry>
+    <entry id="anoint+str_block_heal_masochistic"><![CDATA[吾纵身死，亦是圣光趋使！]]></entry>
+    <entry id="anoint+str_block_heal_masochistic"><![CDATA[你看不出我有以身殉道之心?]]></entry>
+    <entry id="anoint+str_block_heal_depressed"><![CDATA[吾身残志散，不必麻烦！]]></entry>
+    <entry id="anoint+str_block_heal_depressed"><![CDATA[吾一无是处，别在我身上妄费时间！]]></entry>
+    <entry id="anoint+str_block_heal_depressed"><![CDATA[继续这样漫无目的下去..不过是惩罚而已..]]></entry>
+    <entry id="anoint+str_block_heal_irrational"><![CDATA[这是一种肮脏的面包替代品..]]></entry>
+    <entry id="anoint+str_block_heal_irrational"><![CDATA[火焰会把它烧掉，我不能!]]></entry>
+    <entry id="anoint+str_block_heal_irrational"><![CDATA[我不相信..我不相信什么？]]></entry>
+    <entry id="anoint+str_block_buff_paranoid"><![CDATA[吾不屑与叛逆的异教徒交往。]]></entry>
+    <entry id="anoint+str_block_buff_paranoid"><![CDATA[我为什么要寻求恶人的帮助？]]></entry>
+    <entry id="anoint+str_block_buff_paranoid"><![CDATA[焉能用汝之黑暗仪式玷污吾之圣躯！]]></entry>
+    <entry id="anoint+str_block_buff_masochistic"><![CDATA[请收好您的好意 - 还有更需要它的人.]]></entry>
+    <entry id="anoint+str_block_buff_masochistic"><![CDATA[舒适即是罪孽!]]></entry>
+    <entry id="anoint+str_block_buff_masochistic"><![CDATA[吾受召命来此 - 不能轻受恩德!]]></entry>
+    <entry id="anoint+str_block_buff_depressed"><![CDATA[你怎么能强化我不存在的意志?]]></entry>
+    <entry id="anoint+str_block_buff_depressed"><![CDATA[帮助虚假先知亦是罪孽。请勿如此。]]></entry>
+    <entry id="anoint+str_block_buff_depressed"><![CDATA[戴罪之身，不值尔如此]]></entry>
+    <entry id="anoint+str_block_buff_irrational"><![CDATA[喂我巧克力，或者让我离开！还是我需要面包？]]></entry>
+    <entry id="anoint+str_block_buff_irrational"><![CDATA[雏鸟在孵化前不能进食!]]></entry>
+    <entry id="anoint+str_block_buff_irrational"><![CDATA[不要碰我。我的盔甲讨厌你。]]></entry>
+    <entry id="anoint+str_block_camping_skill_performer_fearful"><![CDATA[光离开了我不安的灵魂..]]></entry>
+    <entry id="anoint+str_block_camping_skill_performer_fearful"><![CDATA[..抱歉，在这样的状态下，我决不能当牧师..]]></entry>
+    <entry id="anoint+str_block_camping_skill_performer_fearful"><![CDATA[..但我没有信心了..]]></entry>
+    <entry id="anoint+str_block_camping_skill_performer_paranoid"><![CDATA[尔等想用异教徒仪式玷污吾之仪式吗?]]></entry>
+    <entry id="anoint+str_block_camping_skill_performer_paranoid"><![CDATA[别胡说八道！吾在观察潜伏的影子!]]></entry>
+    <entry id="anoint+str_block_camping_skill_performer_paranoid"><![CDATA[真是个奇怪的要求。除非...]]></entry>
+    <entry id="anoint+str_block_camping_skill_performer_masochistic"><![CDATA[我现在可以用连枷了..]]></entry>
+    <entry id="anoint+str_block_camping_skill_performer_masochistic"><![CDATA[吾不能在鞭笞中执事!]]></entry>
+    <entry id="anoint+str_block_camping_skill_performer_masochistic"><![CDATA[吾不会寻求减轻自己的痛苦!]]></entry>
+    <entry id="anoint+str_block_camping_skill_performer_abusive"><![CDATA[离我远点-我不能在愤怒中行事]]></entry>
+    <entry id="anoint+str_block_camping_skill_performer_abusive"><![CDATA[你让我生气，又来请求祝福?!]]></entry>
+    <entry id="anoint+str_block_camping_skill_performer_abusive"><![CDATA[首先祈祷我能有耐心和你打交道。]]></entry>
+    <entry id="anoint+str_block_camping_skill_performer_selfish"><![CDATA[安静！我正在数我的十分之一!]]></entry>
+    <entry id="anoint+str_block_camping_skill_performer_selfish"><![CDATA[你看不见吗？吾之辉羽需要照料!]]></entry>
+    <entry id="anoint+str_block_camping_skill_performer_selfish"><![CDATA[不！这有违圣火的意愿！]]></entry>
+    <entry id="anoint+str_block_camping_skill_performer_depressed"><![CDATA[吾不过虚假先知，汝竟向我寻求建议?]]></entry>
+    <entry id="anoint+str_block_camping_skill_performer_depressed"><![CDATA[圣心不坚，一切将皆是虚无。]]></entry>
+    <entry id="anoint+str_block_camping_skill_performer_depressed"><![CDATA[吾不作牧师，吾是教会之耻。]]></entry>
+    <entry id="anoint+str_block_camping_skill_performer_irrational"><![CDATA[我的祈祷书在向我嘶吼。我不能这样！]]></entry>
+    <entry id="anoint+str_block_camping_skill_performer_irrational"><![CDATA[*空洞的叫声* 我的水呢?!]]></entry>
+    <entry id="anoint+str_block_camping_skill_performer_irrational"><![CDATA[为何啊? 为何为何为何啊? ]]></entry>
+    <entry id="anoint+str_block_camping_skill_target_paranoid"><![CDATA[这不过是虚假的祝福!]]></entry>
+    <entry id="anoint+str_block_camping_skill_target_paranoid"><![CDATA[即便在此，也能洞穿尔等之邪恶。]]></entry>
+    <entry id="anoint+str_block_camping_skill_target_paranoid"><![CDATA[别妄图使我接受你变相的诅咒!]]></entry>
+    <entry id="anoint+str_block_camping_skill_target_masochistic"><![CDATA[别安慰我。这是光明的意志！]]></entry>
+    <entry id="anoint+str_block_camping_skill_target_masochistic"><![CDATA[别用小恩小惠蛊惑我的道心!]]></entry>
+    <entry id="anoint+str_block_camping_skill_target_masochistic"><![CDATA[离我远点，吾之苦难只需我一人承担。]]></entry>
+    <entry id="anoint+str_block_camping_skill_target_abusive"><![CDATA[开始吧。我不需要罪人。]]></entry>
+    <entry id="anoint+str_block_camping_skill_target_abusive"><![CDATA[正义之士岂会需要邪魔的帮助]]></entry>
+    <entry id="anoint+str_block_camping_skill_target_abusive"><![CDATA[你在考验我的耐心!]]></entry>
+    <entry id="anoint+str_block_camping_skill_target_depressed"><![CDATA[别因与我交往而亵渎自己]]></entry>
+    <entry id="anoint+str_block_camping_skill_target_depressed"><![CDATA[我是罪人，不要耽误时间。]]></entry>
+    <entry id="anoint+str_block_camping_skill_target_depressed"><![CDATA[现在什么都没有了，我真的有罪！]]></entry>
+    <entry id="anoint+str_block_camping_meal_paranoid"><![CDATA[即使没有中毒，我还是喜欢种子。]]></entry>
+    <entry id="anoint+str_block_camping_meal_paranoid"><![CDATA[我不会用你的异教徒食物玷污我的身体！]]></entry>
+    <entry id="anoint+str_block_camping_meal_masochistic"><![CDATA[世间受冻馁之苦者多矣，哀民生多艰！]]></entry>
+    <entry id="anoint+str_block_camping_meal_masochistic"><![CDATA[留着吧-教堂以后可能需要它。]]></entry>
+    <entry id="anoint+str_block_camping_meal_depressed"><![CDATA[接受此等奖赏，于我而言，是莫大罪孽！]]></entry>
+    <entry id="anoint+str_block_camping_meal_depressed"><![CDATA[它更适合穷人和无家的流民]]></entry>
+    <entry id="anoint+str_block_camping_meal_irrational"><![CDATA[除非你嘴对嘴喂我!]]></entry>
+    <entry id="anoint+str_block_camping_meal_irrational"><![CDATA[你这味儿不对啊，我要的是调味的!]]></entry>
+	
+	<entry id="anoint+str_heart_attack_fearful"><![CDATA[吾感知到了那个存在，它试图带走我!]]></entry>
+	<entry id="anoint+str_heart_attack_paranoid"><![CDATA[阴影……已经抓住了吾之圣心!]]></entry>
+	<entry id="anoint+str_heart_attack_masochistic"><![CDATA[吾……有诸君负所托...]]></entry>
+	<entry id="anoint+str_heart_attack_abusive"><![CDATA[异教徒！你们！所有人，都要记住今天！-]]></entry>
+	<entry id="anoint+str_heart_attack_selfish"><![CDATA[我怎能……如此……失仪?!]]></entry>
+	<entry id="anoint+str_heart_attack_depressed"><![CDATA[我……辜负了您的期许……圣光啊!]]></entry>
+	<entry id="anoint+str_heart_attack_irrational"><![CDATA[我……尼玛!]]></entry>
+	
+	<!-- CRIT, knockback, and barks relating to damage over time effects -->
+	
+	<entry id="anoint+str_critbyhero"><![CDATA[圣光指引我们攻无不克!]]></entry>
+    <entry id="anoint+str_critbyhero"><![CDATA[吾之正义，闪耀璀璨!]]></entry>
+    <entry id="anoint+str_critbyhero"><![CDATA[黑暗在我等面签幻灭!]]></entry>
+    <entry id="anoint+str_critbyhero"><![CDATA[看看火焰的狂暴!]]></entry>
+    <entry id="anoint+str_critbyhero"><![CDATA[休想伤害吾之羊群!]]></entry>
+    <entry id="anoint+str_critbyhero"><![CDATA[光明引导吾的打击!]]></entry>
+    <entry id="anoint+str_critbyhero"><![CDATA["所以……它们会逃离生羽翼之人，他们将力量尽失。"]]></entry>
+    <entry id="anoint+str_critbyhero"><![CDATA[一起上! 我们将夺取胜利!]]></entry>
+    <entry id="anoint+str_critbyhero"><![CDATA[熊熊圣火燃烧了吾等激情!]]></entry>
+    <entry id="anoint+str_critbyhero"><![CDATA[你无法阻挡吾等神圣使命!]]></entry>
+	
+	<entry id="anoint+str_combat_knockback"><![CDATA[无……无法站稳!]]></entry>
+	<entry id="anoint+str_combat_knockback"><![CDATA[这……绝非吾本意！]]></entry>
+	<entry id="anoint+str_combat_knockback"><![CDATA[放开我!]]></entry>
+	<entry id="anoint+str_combat_knockback"><![CDATA[可恶！卑鄙！]]></entry>
+	<entry id="anoint+str_combat_knockback"><![CDATA[邪魔乱道!]]></entry>
+	
+	<entry id="anoint+str_bark_poisondot"><![CDATA[解...解药...]]></entry>
+	<entry id="anoint+str_bark_poisondot"><![CDATA[它似乎灼伤了我的灵魂!]]></entry>
+	<entry id="anoint+str_bark_poisondot"><![CDATA[毒已入血；我能感到它!]]></entry>
+	<entry id="anoint+str_bark_poisondot"><![CDATA[它烧穿了吾之羽毛!]]></entry>
+	<entry id="anoint+str_bark_poisondot"><![CDATA[它腐蚀了吾之道心!]]></entry>
+	<entry id="anoint+str_bark_poisondot"><![CDATA[*痛苦的咳嗽*]]></entry>
+	
+	<entry id="anoint+str_bark_bleeddot"><![CDATA[会弄脏羽毛的...]]></entry>
+	<entry id="anoint+str_bark_bleeddot"><![CDATA[用鲜血赎罪...]]></entry>
+	<entry id="anoint+str_bark_bleeddot"><![CDATA[自由流动...]]></entry>
+	<entry id="anoint+str_bark_bleeddot"><![CDATA[我还有更多的血要奉献!]]></entry>
+	<entry id="anoint+str_bark_bleeddot"><![CDATA[呼..小小皮外伤..]]></entry>
+	<entry id="anoint+str_bark_bleeddot"><![CDATA[血液中有股力量...]]></entry>
+	
+	<!-- Curio barks -->
+
+	<entry id="anoint+str_bark_curiobad"><![CDATA[邪恶甚至渗透在平凡的事物中..]]></entry>
+	<entry id="anoint+str_bark_curiobad"><![CDATA[早该料到..]]></entry>
+	<entry id="anoint+str_bark_curiobad"><![CDATA[..我太傻了，竟然插手...]]></entry>
+	<entry id="anoint+str_bark_curiobad"><![CDATA[这深渊里没有好东西吗?!]]></entry>
+	<entry id="anoint+str_bark_curiogood"><![CDATA[公正的奖励。]]></entry>
+	<entry id="anoint+str_bark_curiogood"><![CDATA[正义的赏金。]]></entry>
+	<entry id="anoint+str_bark_curiogood"><![CDATA[阳光向我们微笑。]]></entry>
+	<entry id="anoint+str_bark_curiogood"><![CDATA[一个小小的祝福。]]></entry>
+	
+	<entry id="anoint+trigger_curio_quirk_plutomania"><![CDATA[太闪亮了……我们必须带上这个。]]></entry>
+	<entry id="anoint+trigger_curio_quirk_plutomania"><![CDATA[我们不应该把这些宝藏留给恶人！]]></entry>
+	<entry id="anoint+trigger_curio_quirk_hylomania"><![CDATA[我不能把这些资源留在邪恶的手中！]]></entry>
+	
+	<!-- Barks related to deaths door/losing HP/gaining stress -->
+	
+	<entry id="anoint+str_bark_increasingstress"><![CDATA[它在我的脑海中挥之不去..]]></entry>
+	<entry id="anoint+str_bark_increasingstress"><![CDATA[尽情享受....]]></entry>
+	<entry id="anoint+str_bark_increasingstress"><![CDATA[..我能承受这个负担吗？]]></entry>
+	<entry id="anoint+str_bark_increasingstress"><![CDATA[卑鄙无比..]]></entry>
+	<entry id="anoint+str_bark_increasingstress"><![CDATA[*焦急的叫声*]]></entry>
+	
+	<entry id="anoint+str_bark_bigwound"><![CDATA[肉体衰败，但精神弥坚!]]></entry>
+	<entry id="anoint+str_bark_bigwound"><![CDATA[圣光啊，帮助我...]]></entry>
+	<entry id="anoint+str_bark_bigwound"><![CDATA[吾绝不畏死!]]></entry>
+	<entry id="anoint+str_bark_bigwound"><![CDATA['小小擦伤而已。]]></entry>
+	<entry id="anoint+str_bark_bigwound_ally"><![CDATA[抵御它们!不要摔倒!]]></entry>
+	<entry id="anoint+str_bark_bigwound_ally"><![CDATA[锻炼你自己！我们会帮助你的!]]></entry>
+	<entry id="anoint+str_bark_bigwound_ally"><![CDATA[稳住！不要屈从于它们！]]></entry>
+	<entry id="anoint+str_bark_bigwound_ally"><![CDATA[振作起来！]]></entry>
+	
+	<entry id="anoint+str_bark_deathsdoor"><![CDATA[我感觉到光明的召唤..]]></entry>
+	<entry id="anoint+str_bark_deathsdoor"><![CDATA[吾将以身殉道]]></entry>
+	<entry id="anoint+str_bark_deathsdoor"><![CDATA[吾将战至最后一刻!]]></entry>
+	<entry id="anoint+str_bark_deathsdoor"><![CDATA[吾似乎听到丧钟..]]></entry>
+	<entry id="anoint+str_bark_deathsdoor"><![CDATA[吾看到了光，结束了吗?!]]></entry>
+	
+	<entry id="anoint+str_bark_deathsdoorsurvive"><![CDATA[我的生命还很有活力!]]></entry>
+	<entry id="anoint+str_bark_deathsdoorsurvive"><![CDATA[这不是我的终点...至少现在不是..]]></entry>
+	<entry id="anoint+str_bark_deathsdoorsurvive"><![CDATA[还未到殉道之时..]]></entry>
+	
+	<entry id="anoint+str_bark_deathsdoor_ally"><![CDATA[站好!不要让它带走你!]]></entry>
+	<entry id="anoint+str_bark_deathsdoor_ally"><![CDATA[不!还不能倒下！]]></entry>
+	<entry id="anoint+str_bark_deathsdoor_ally"><![CDATA[抓紧！我能帮助你！]]></entry>
+	
+	<!-- Barks related to other hero skills -->
+	
+	<entry id="anoint+React_To_Kill_By_Fan_Favourite"><![CDATA[看这大戏应该配上种子...]]></entry>
+	<entry id="anoint+React_To_Kill_By_Fan_Favourite"><![CDATA[汝之表现，令人目眩神迷!]]></entry>
+	<entry id="anoint+React_To_Kill_By_Fan_Favourite"><![CDATA[感谢光明，带来如此盛大的活动!]]></entry>
+	<entry id="anoint+React_To_Kill_By_Fan_Favourite"><![CDATA[*咯咯笑*哈哈哈，邪魔外道如同白痴!]]></entry>
+	
+	<entry id="anoint+Apo_Apoc_Texts"><![CDATA[你在传播什么样的能量?!]]></entry>
+	<entry id="anoint+Apo_Apoc_Texts"><![CDATA[...为何要背离圣光?]]></entry>
+	<entry id="anoint+Apo_Apoc_Texts"><![CDATA[尽早忏悔吧，你还能被宽恕!]]></entry>
+	<entry id="anoint+Apo_Apoc_Texts"><![CDATA[此等邪术不会带来任何好处..]]></entry>
+	<entry id="anoint+Apo_Apoc_Texts"><![CDATA[你知道这邪术的代价吗，知道吗?!]]></entry>
+	<entry id="anoint+Apo_Apoc_Texts"><![CDATA[这些都是亵渎之音，你从哪里学到的?!]]></entry>
+	
+	<!-- Barks in the Hamlet -->
+	
+	<entry id="anoint+str_stagecoach_roster_full_rejection"><![CDATA[十字军东征完成了？我迟到了?]]></entry>
+	
+	<entry id="anoint+str_stagecoach_idle"><![CDATA[邪恶腐烂滋生，吾受召命前来进化！]]></entry>
+	<entry id="anoint+str_stagecoach_idle"><![CDATA[这里经历了很多苦难……比预言中的更糟…]]></entry>
+	<entry id="anoint+str_stagecoach_idle"><![CDATA[此处邪恶已和光明分庭抗礼，故吾来此效命。]]></entry>
+	
+	<entry id="anoint+str_quest_too_easy"><![CDATA[不，我的时间应该留给更强大的邪魔！]]></entry>
+	<entry id="anoint+str_quest_too_easy"><![CDATA[还有更强大的敌人值得留意！]]></entry>
+	<entry id="anoint+str_quest_too_easy"><![CDATA[此等小事，不足为吾所虑！]]></entry>
+	
+	<entry id="anoint+str_quest_too_hard"><![CDATA[此等强大邪魔，恐不能担此重任?]]></entry>
+	<entry id="anoint+str_quest_too_hard"><![CDATA[这过于邪恶，我需要再准备一下!]]></entry>
+	<entry id="anoint+str_quest_too_hard"><![CDATA[殉道虽光荣，但这只是无谓的自掘坟墓!]]></entry>
+	
+	<entry id="anoint+str_treatment_committed"><![CDATA[感谢圣光赐予吾如此睿智的明医]]></entry>
+	<entry id="anoint+str_treatment_committed"><![CDATA[困我体肤，坚我道心！]]></entry>
+	<entry id="anoint+str_treatment_committed"><![CDATA[这是常规疗法吗?]]></entry>
+	<entry id="anoint+str_treatment_committed"><![CDATA[赐予我神力，让我可以引导众生..]]></entry>
+	<entry id="anoint+str_treatment_committed"><![CDATA[这秽臭之物……真的是药物么?]]></entry>
+
+	<entry id="anoint+str_disease_treatment_committed"><![CDATA[圣光将指引吾，或从祈祷，或从灵药..]]></entry>
+	<entry id="anoint+str_disease_treatment_committed"><![CDATA[吾已血脉纯净，无需水蛭祛毒!]]></entry>
+	<entry id="anoint+str_disease_treatment_committed"><![CDATA[吾绝非染疾之人，是吗?]]></entry>
+	<entry id="anoint+str_disease_treatment_committed"><![CDATA[嗯……关于禽流感么……这个……]]></entry>
+	<entry id="anoint+str_disease_treatment_committed"><![CDATA[嗯……必须要挑出那些羽毛吗?]]></entry>
+	
+	<entry id="anoint+str_flagellation_committed"><![CDATA[采集我的血液。牧师稍后会使用它。]]></entry>
+	<entry id="anoint+str_flagellation_committed"><![CDATA[今以吾血鉴天地，明携宝剑凯歌还。]]></entry>
+	<entry id="anoint+str_flagellation_committed"><![CDATA[随着每一次鞭打，吾之纯洁与日俱增!]]></entry>
+	
+	<entry id="anoint+str_prayer_committed"><![CDATA[焚尽吾之压力..火焰啊..]]></entry>
+	<entry id="anoint+str_prayer_committed"><![CDATA[圣光护我，引我新生，使我谦卑，再领众生..]]></entry>
+	<entry id="anoint+str_prayer_committed"><![CDATA[我在您这里寻求安慰，请宽恕我..]]></entry>
+	
+	<entry id="anoint+str_meditation_committed"><![CDATA[伸手不见五指……但却得到片刻安宁]]></entry>
+	<entry id="anoint+str_meditation_committed"><![CDATA[即便身为牧羊人，也需要偶尔与世隔绝..]]></entry>
+	<entry id="anoint+str_meditation_committed"><![CDATA[吾之冥思已在圣光的拥抱中飘荡..]]></entry>
+	
+	<entry id="anoint+str_gambling_committed"><![CDATA[赢下这局就去修道院...]]></entry>
+	<entry id="anoint+str_gambling_committed"><![CDATA[我想我刚才抓了一张牌..]]></entry>
+	<entry id="anoint+str_gambling_committed"><![CDATA[这个游戏怎么玩儿?]]></entry>
+	
+	<entry id="anoint+str_bar_committed"><![CDATA[你这有面包或者种子吗?]]></entry>
+	<entry id="anoint+str_bar_committed"><![CDATA[这么多的极品葡萄酒，都是精酿啊!]]></entry>
+	<entry id="anoint+str_bar_committed"><![CDATA[明天还要履行圣职，今天需要放纵一下!]]></entry>
+	
+	<entry id="anoint+str_override_invalid_rejection"><![CDATA[赌博和饮酒，都是纵欲啊，简直可耻!]]></entry>
+	<entry id="anoint+str_override_invalid_rejection"><![CDATA[不堪入目，我绝不会加入他们的狂欢！]]></entry>
+	<entry id="anoint+str_override_invalid_rejection"><![CDATA[吾不能玷污自己，但恐怕有其他人已经沉溺其中！]]></entry>	
+	
+	<!-- Barks related to the crimson curse -->
+	
+	<entry id="anoint+str_quirk_description_disease_vampire_crave"><![CDATA[该死，我又控制不住口渴了..]]></entry>
+	
+	<entry id="anoint+str_quirk_description_disease_vampire_wasting"><![CDATA[*绝望的嚎叫* 就给我几滴血，咕咕嘎嘎。]]></entry>
+	
+	<entry id="anoint+str_quirk_description_disease_vampire_blood_lust"><![CDATA[哈哈哈，所有人都会流血的，很快!]]></entry>
+	
+	<entry id="anoint+str_random_command_disease_vampire_blood_lust"><![CDATA[我是无义务的奴隶!]]></entry>
+	<entry id="anoint+str_random_command_disease_vampire_blood_lust"><![CDATA[这里只有血红色的薄雾!]]></entry>
+	<entry id="anoint+str_random_command_disease_vampire_blood_lust"><![CDATA[我是最自由的鸟！我想怎么飞就怎么飞!]]></entry>
+	
+	<entry id="anoint+str_attack_self_disease_vampire_wasting"><![CDATA[我……我活该领死。对血的渴望玷污了光明..]]></entry>
+	<entry id="anoint+str_attack_self_disease_vampire_wasting"><![CDATA[食人是异端，但只是饮血的话..]]></entry>
+	<entry id="anoint+str_attack_self_disease_vampire_wasting"><![CDATA[...吾罪孽深重..但这口渴..]]></entry>
+	
+	<entry id="anoint+str_stress_heal_self_disease_vampire_blood_lust"><![CDATA[现在吾的血液如此纯净...]]></entry>
+	<entry id="anoint+str_stress_heal_self_disease_vampire_blood_lust"><![CDATA[如此令人狂乱的愉悦，还有什么可担心的!]]></entry>
+	<entry id="anoint+str_stress_heal_self_disease_vampire_blood_lust"><![CDATA[我嘴上的血迹，我的羽毛……真好吃！]]></entry>
+	
+	<entry id="anoint+str_bark_stress_disease_vampire_blood_lust"><![CDATA[来吧，与吾痛饮恶人的血吧]]></entry>
+	<entry id="anoint+str_bark_stress_disease_vampire_blood_lust"><![CDATA[在这一刻，我只相信血！]]></entry>
+	<entry id="anoint+str_bark_stress_disease_vampire_blood_lust"><![CDATA[[我的门徒们，加入我的血洗吧！]]></entry>
+	
+	<entry id="anoint+str_bark_stress_disease_vampire_crave"><![CDATA[吾-我需要血液填补饥渴！我快抑制不住这种冲动了！]]></entry>
+	<entry id="anoint+str_bark_stress_disease_vampire_crave"><![CDATA[这该死的疾病折磨着我！我饥渴难耐!]]></entry>
+	<entry id="anoint+str_bark_stress_disease_vampire_crave"><![CDATA[我必须要饮血了..真希望我不用..]]></entry>
+	
+	<entry id="anoint+str_bark_stress_disease_vampire_wasting"><![CDATA[..不要像我一样凄凉死去，这只是诅咒而已!]]></entry>
+    <entry id="anoint+str_bark_stress_disease_vampire_wasting"><![CDATA[吾罪无可恕，应当受死，吾之渴望……是罪孽……]]></entry>
+    <entry id="anoint+str_bark_stress_disease_vampire_wasting"><![CDATA[我的四肢很空虚……我的心要停止了……]]></entry>
+	
+	<entry id="anoint+str_block_buff_disease_vampire_wasting"><![CDATA[让我渴死吧，我罪孽深重。]]></entry>
+    <entry id="anoint+str_block_buff_disease_vampire_wasting"><![CDATA[不要可怜我，我是异端，才会有如此渴望]]></entry>
+    <entry id="anoint+str_block_buff_disease_vampire_wasting"><![CDATA[如果想帮助我……血……血……]]></entry>
+	
+	<entry id="anoint+str_block_heal_disease_vampire_wasting"><![CDATA[..吾罪无可恕，吾之饥渴有辱圣光！]]></entry>
+	<entry id="anoint+str_block_heal_disease_vampire_wasting"><![CDATA[这都没有用，让我殉道吧，或者给我血..]]></entry>
+	<entry id="anoint+str_block_heal_disease_vampire_wasting"><![CDATA[现在一切都没有了，只有无尽的渴望...]]></entry>
+	
+	<!-- Barks related to boss mobs -->
+	
+	<entry id="anoint+str_prisoner_damage_pyre_full"><![CDATA[*哽咽声* 放开我!]]></entry>
+	<entry id="anoint+str_prisoner_damage_pyre_full"><![CDATA[*咳嗽* 这种惩罚是不公正的!]]></entry>
+	<entry id="anoint+str_prisoner_damage_pyre_full"><![CDATA[*尖叫声* 这些火焰肆意燃烧!]]></entry>
+	
+	<entry id="anoint+str_monster_attack_unholy_smite"><![CDATA[我拒绝你卑鄙恶毒的虚假预言!]]></entry>
+	<entry id="anoint+str_monster_attack_unholy_smite"><![CDATA[不仅你不怕死，吾亦有以身殉道之心!]]></entry>
+	<entry id="anoint+str_monster_attack_unholy_smite"><![CDATA[抵抗它的力量，它来自一个肮脏邪恶的存在!]]></entry>
+	
+	<entry id="anoint+str_control_before_turn_siren"><![CDATA[我觉得……有点眼花……]]></entry>
+	<entry id="anoint+str_control_before_turn_siren"><![CDATA[这温暖的感觉? 是爱么?]]></entry>
+	<entry id="anoint+str_control_before_turn_siren"><![CDATA[我在和那些人战斗，我的……女王?]]></entry>
+	<entry id="anoint+str_control_return_siren"><![CDATA[她的诡异邪术让我失去知觉!]]></entry>
+	<entry id="anoint+str_control_return_siren"><![CDATA[可恶的女巫，令我神魂颠倒!]]></entry>
+	<entry id="anoint+str_control_return_siren"><![CDATA[烧死这个女巫!焚尽她的污秽与肮脏！]]></entry>
+	
+	<!-- Misc Barks -->
+	
+	<entry id="anoint+str_bark_companionship"><![CDATA[感谢光明，赐我如你们般璀璨的挚友。]]></entry>
+	<entry id="anoint+str_bark_companionship"><![CDATA[圣光对我们感到满意，必将赐福于我等。]]></entry>
+	
+	<entry id="anoint+str_bark_startmoving"><![CDATA[最好在这肮脏的地方继续前进。]]></entry>
+	<entry id="anoint+str_bark_startmoving"><![CDATA[我们还要东征吗?]]></entry>
+	<entry id="anoint+str_bark_startmoving"><![CDATA[前进，圣光会指引我们！]]></entry>
+	
+	<entry id="str_incompatible_party_scarecrow_scared"><![CDATA[...我想他的不信任是有道理的...]]></entry>
+	<entry id="str_incompatible_party_scarecrow_scared"><![CDATA[如果他对我没有杀心，才值得称赞……]]></entry>
+	<entry id="str_incompatible_party_scarecrow_scared"><![CDATA[他已行将就木...我可不会如此..]]></entry>
+	<entry id="str_incompatible_party_scarecrow_scared"><![CDATA[如果我和他一样，可能也会讨厌鸟吧]]></entry>
+	<entry id="str_incompatible_party_member_scarecrow_scared"><![CDATA[你这个长羽毛的恶魔！我看穿了你的骗局！]]></entry>
+	<entry id="str_incompatible_party_member_scarecrow_scared"><![CDATA[你们这些白痴！他不过是个鸟间谍！]]></entry>
+	<entry id="str_incompatible_party_member_scarecrow_scared"><![CDATA[为什么他被允许站在这里？！他是敌人！]]></entry>
+	<entry id="str_incompatible_party_member_scarecrow_scared"><![CDATA[天哪，当他开始啄食我们所有人时，你会保护他？!]]></entry>
+	
+	<!-- Trinket Stuff -->
+	<entry id="str_inventory_title_trinketanoint_common_trinket"><![CDATA[磨损的神圣符号]]></entry>
+	<entry id="str_inventory_title_trinketanoint_uncommon_trinket_1"><![CDATA[珍爱的祈祷书]]></entry>
+	<entry id="str_inventory_title_trinketanoint_uncommon_trinket_2"><![CDATA[光明守则]]></entry>
+	<entry id="str_inventory_title_trinketanoint_rare_trinket"><![CDATA[判决誓词]]></entry>
+	<entry id="str_inventory_title_trinketanoint_veryrare_trinket_1"><![CDATA[利他主义誓言]]></entry>
+	<entry id="str_inventory_title_trinketanoint_veryrare_trinket_2"><![CDATA[复仇誓言]]></entry>
+	<entry id="str_inventory_title_trinketanoint_cc_trinket_1"><![CDATA[圣火恩典]]></entry>
+	<entry id="str_inventory_title_trinketanoint_cc_trinket_2"><![CDATA[光之祝福]]></entry>
+	<entry id="str_inventory_title_trinketanoint_com_trinket"><![CDATA[破损之羽]]></entry> 
+	<entry id="str_inventory_title_trinketanoint_feather_trinket"><![CDATA[忠贞之羽]]></entry>
+	
+	<entry id="str_inventory_set_title_anoint_common_flavour_set"><![CDATA[铭记吾之使命...]]></entry>
+	<entry id="str_inventory_set_title_anoint_uncommon_flavour_set_1"><![CDATA[吾视若珍宝的财富…]]></entry>
+	<entry id="str_inventory_set_title_anoint_uncommon_flavour_set_2"><![CDATA[吾将永远对抗邪魔]]></entry>
+	<entry id="str_inventory_set_title_anoint_rare_flavour_set"><![CDATA[正义得报偿，真理得昭彰.]]></entry>
+	<entry id="str_inventory_set_title_anoint_veryrare_flavour_set_1"><![CDATA[吾必引导他们，走向救赎。]]></entry>
+	<entry id="str_inventory_set_title_anoint_veryrare_flavour_set_2"><![CDATA[他们会为自己的罪责而燃烧]]></entry>
+	<entry id="str_inventory_set_title_anoint_com_flavour_set"><![CDATA[它似乎即将崩溃了..]]></entry>
+	<entry id="str_inventory_set_title_anoint_cc_set"><![CDATA[“光、火焰、羊群……我们是一体的。”]]></entry>
+	<entry id="str_inventory_set_title_anoint_universal_flavour_set"><![CDATA[它闪耀着令人安慰的光芒...]]></entry>
+    
+  <!-- Extra Barks -->
+  <entry id="anoint+str_monster_attack_shambler_howl"><![CDATA[嚎叫…他们听到的最后一句话……]]></entry>
+  <entry id="anoint+str_monster_attack_shambler_howl"><![CDATA[尖叫…它塑造了我的梦想，直到现在。]]></entry>
+  <entry id="anoint+str_monster_attack_shambler_howl"><![CDATA[…我太傻了，以为它的死亡就是事情的结局。]]></entry>
+  <entry id="anoint+str_monster_attack_shamble_fwd"><![CDATA[第一个被它刺穿，他的盔甲像纸一样…]]></entry>
+  <entry id="anoint+str_monster_attack_shamble_fwd"><![CDATA[…另一个被撕裂了。坚忍，坚强，即使在他生命的最后时刻…]]></entry>
+  <entry id="anoint+str_monster_attack_shamble_fwd"><![CDATA[…最后，它夺走了我最珍视的东西……]]></entry>
+  <entry id="anoint+str_monster_attack_shuffler_howl"><![CDATA[我想我看到了最卑鄙的……我是个傻瓜。]]></entry>
+  
+  </language>
+</root>
+

@@ -1,0 +1,41 @@
+
+twilight_knight.sprite.attack_low.png
+size: 3110,906
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Knight02
+  rotate: false
+  xy: 2606, 150
+  size: 502, 754
+  orig: 502, 754
+  offset: 0, 0
+  index: -1
+Knight02halo
+  rotate: false
+  xy: 958, 30
+  size: 822, 874
+  orig: 822, 874
+  offset: 0, 0
+  index: -1
+Knight02haloblur
+  rotate: false
+  xy: 1782, 30
+  size: 822, 874
+  orig: 822, 874
+  offset: 0, 0
+  index: -1
+estela
+  rotate: true
+  xy: 2, 2
+  size: 902, 954
+  orig: 902, 954
+  offset: 0, 0
+  index: -1
+impact
+  rotate: true
+  xy: 2606, 5
+  size: 143, 263
+  orig: 143, 263
+  offset: 0, 0
+  index: -1

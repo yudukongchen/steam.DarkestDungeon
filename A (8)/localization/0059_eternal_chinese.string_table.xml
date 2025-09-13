@@ -1,0 +1,973 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<root>
+  <language id="schinese">
+  
+<!--~~~~~~~~~~-->
+<!--Eternal -->
+<!--~~~~~~~~~~-->
+  
+  
+<!--Miscalenaus String -->
+<!--~~~~~~~~~~~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~--->
+<!--Miscalenaus String -->
+<!--~~~~~~~~~~~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~--->
+
+	<!--General-->
+	<entry id="tray_icon_tooltip_hp_heal_dot_format"><![CDATA[%d 回复下次行动(持续%d回合]]></entry>
+	<entry id="effect_tooltip_steal_hp_dot_heal"><![CDATA[偷取{colour_start|healhp}愈合{colour_end}]]></entry>	
+	
+	<!-- Stealth -->
+	<entry id="buff_rule_tooltip_target_is_stealthed"><![CDATA[%s 对 {colour_start|stealth}潜行{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_ignore_stealth"><![CDATA[无视{colour_start|stealth}潜行{colour_end}]]></entry>	
+	<entry id="effect_tooltip_steal_stealth"><![CDATA[偷取{colour_start|stealth}潜行{colour_end}]]></entry>	
+	
+	<!---Buff Rules--->
+	<entry id="buff_stat_tooltip_ambush_chance"><![CDATA[%+d%% 夜袭几率]]></entry>
+	<entry id="buff_stat_tooltip_torchlight_burn_percent"><![CDATA[%+d%% 火把燃烧速率]]></entry>
+	<entry id="buff_stat_tooltip_torch_decrease_percent"><![CDATA[%+d%% {colour_start|wos_rarity}火炬减少{colour_end}技能]]></entry>
+	<entry id="buff_stat_tooltip_torch_increase_percent"><![CDATA[%+d%% {colour_start|wos_rarity}火炬增加{colour_end}技能]]></entry>
+	<entry id="buff_rule_tooltip_has_item_id"><![CDATA[%s, 如果背包有%s]]></entry>
+    <entry id="buff_rule_tooltip_has_item_id_false"><![CDATA[%s, 如果背包没有%s]]></entry>
+	<entry id="buff_rule_tooltip_target_hpbelow"><![CDATA[{?string1}%s 目标生命低于{?percent1} %d%% 时]]></entry>
+	<entry id="buff_rule_tooltip_target_hpabove"><![CDATA[{?string1}%s 目标生命高于{?percent1} %d%% 时]]></entry>
+
+
+	<!---Durations and amount change--->
+    <entry id="buff_stat_tooltip_hp_dot_poison_duration_percent"><![CDATA[%+d%% {colour_start|blight}腐蚀{colour_end}持续时间]]></entry>
+    <entry id="buff_stat_tooltip_hp_dot_poison_duration_received_percent"><![CDATA[%+d%% 所受{colour_start|blight}腐蚀{colour_end}持续时间]]></entry>
+    <entry id="buff_stat_tooltip_hp_dot_poison_amount_percent"><![CDATA[%+d%% {colour_start|blight}腐蚀{colour_end}伤害]]></entry>
+    <entry id="buff_stat_tooltip_hp_dot_poison_amount_received_percent"><![CDATA[%+d%% 所受{colour_start|blight}腐蚀{colour_end}伤害]]></entry>
+    <entry id="buff_stat_tooltip_hp_heal_dot_duration_percent"><![CDATA[%+d%% {colour_start|healhp}愈合{colour_end}持续时间]]></entry>
+    <entry id="buff_stat_tooltip_hp_heal_dot_duration_received_percent"><![CDATA[%+d%% 所受{colour_start|healhp}愈合{colour_end}持续时间]]></entry>
+    <entry id="buff_stat_tooltip_hp_heal_dot_amount_percent"><![CDATA[%+d%% {colour_start|healhp}愈合{colour_end}效果]]></entry>
+    <entry id="buff_stat_tooltip_hp_heal_dot_amount_received_percent"><![CDATA[%+d%% 所受{colour_start|healhp}愈合{colour_end}效果]]></entry>
+    <entry id="buff_stat_tooltip_hp_heal_received_percent_dot"><![CDATA[%+d%% {colour_start|healhp}治疗{colour_end}从{colour_start|healhp}愈合{colour_end}]]></entry>
+
+
+	<!---Trinkets effect triggers--->
+    <entry id="trinket_was_killed_all_monsters_additional_effects"><![CDATA[英雄击杀: 所有敌人: ]]></entry>
+
+	<!--Skill tooltips -->
+	<entry id="effect_tooltip_target_group_other"><![CDATA[{colour_start|buff}其它敌人: {colour_end}]]></entry>
+	<entry id="tray_icon_tooltip_hp_heal_dot_format"><![CDATA[%d 回复下次行动(持续%d回合)]]></entry>
+
+
+<!--~~~~~~~~~~~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~--->
+<!--Skill Tooltips -->
+<!--~~~~~~~~~~~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~--->
+
+	<!--Eternal Skill Name tooltips -->
+	<entry id="buff_rule_data_tooltip_ET_Channel"><![CDATA[引导光明]]></entry>
+	<entry id="buff_rule_data_tooltip_ET_Mark"><![CDATA[烈焰炙灼]]></entry>
+	<entry id="buff_rule_data_tooltip_ET_Rejuvenate"><![CDATA[返老还童]]></entry>
+	<entry id="buff_rule_data_tooltip_ET_Aegis"><![CDATA[炫光护盾]]></entry>
+	<entry id="buff_rule_data_tooltip_ET_Drain"><![CDATA[枯萎凋零]]></entry>
+	<entry id="buff_rule_data_tooltip_ET_Scarabs"><![CDATA[{colour_start|notable}永生之疫{colour_end}]]></entry>
+	<entry id="buff_rule_data_tooltip_ET_Haruspex"><![CDATA[内脏占卜]]></entry>
+	<!--Eternal Item Name tooltips -->
+	<entry id="buff_rule_data_tooltip_ET_JAR_1"><![CDATA[{colour_start|notable}肝{colour_end}]]></entry>
+	<entry id="buff_rule_data_tooltip_ET_JAR_2"><![CDATA[{colour_start|notable}肺{colour_end}]]></entry>
+	<entry id="buff_rule_data_tooltip_ET_JAR_3"><![CDATA[{colour_start|notable}肠{colour_end}]]></entry>
+	<entry id="buff_rule_data_tooltip_ET_JAR_4"><![CDATA[{colour_start|notable}胃{colour_end}]]></entry>
+	
+<!--Custom Tooltips-->
+	
+	<!--Crit-->
+	<entry id="buff_stat_tooltip_upgrade_discount_ET_Crit_Torch_TT"><![CDATA[+25%% {colour_start|stun}火炬增加{colour_end}技能]]></entry>
+
+	<!--Channel-->
+	<entry id="buff_stat_tooltip_upgrade_discount_ET_Channel_TT_1"><![CDATA[+5%% 伤害 每 25 {colour_start|stun}亮度{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_ET_Channel_TT_2"><![CDATA[+6%% 伤害 每 25 {colour_start|stun}亮度{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_ET_Channel_TT_3"><![CDATA[+7%% 伤害 每 25 {colour_start|stun}亮度{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_ET_Channel_TT_4"><![CDATA[+8%% 伤害 每 25 {colour_start|stun}亮度{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_ET_Channel_TT_5"><![CDATA[+10%% 伤害 每 25 {colour_start|stun}亮度{colour_end}]]></entry>
+	
+	
+	<!--Scorch-->
+	<entry id="buff_stat_tooltip_upgrade_discount_ET_tooltip_dodge_scaling_A"><![CDATA[-5 闪避 每 25{colour_start|stun}亮度{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_ET_tooltip_dodge_scaling_B"><![CDATA[-6 闪避 每 25{colour_start|stun}亮度{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_ET_tooltip_dodge_scaling_C"><![CDATA[-7 闪避 每 25{colour_start|stun}亮度{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_ET_tooltip_dodge_scaling_D"><![CDATA[-8 闪避 每 25{colour_start|stun}亮度{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_ET_tooltip_dodge_scaling_E"><![CDATA[-9 闪避 每 25{colour_start|stun}亮度{colour_end}]]></entry>
+
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_ET_tooltip_scarabs_1"><![CDATA[{colour_start|harmful}承受{colour_end} 3 伤害]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_ET_tooltip_scarabs_2"><![CDATA[{colour_start|harmful}承受{colour_end} 3 伤害]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_ET_tooltip_scarabs_3"><![CDATA[{colour_start|harmful}承受{colour_end} 4 伤害]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_ET_tooltip_scarabs_4"><![CDATA[{colour_start|harmful}承受{colour_end} 4 伤害]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_ET_tooltip_scarabs_5"><![CDATA[{colour_start|harmful}承受{colour_end} 5 伤害]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_ET_tooltip_scarabs_P"><![CDATA[穿甲]]></entry>
+
+	<!--Rejuvenate-->
+	<entry id="buff_stat_tooltip_upgrade_discount_ET_Stressheal_TT_0"><![CDATA[目标生命全满时: ]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_ET_Stressheal_TT_1"><![CDATA[{colour_start|stress}压力{colour_end} -12]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_ET_Stressheal_TT_2"><![CDATA[{colour_start|stress}压力{colour_end} -14]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_ET_Stressheal_TT_3"><![CDATA[{colour_start|stress}压力{colour_end} -16]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_ET_Stressheal_TT_4"><![CDATA[{colour_start|stress}压力{colour_end} -18]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_ET_Stressheal_TT_5"><![CDATA[{colour_start|stress}压力{colour_end} -20]]></entry>
+	
+	
+	<!--Aegis-->
+	<entry id="buff_stat_tooltip_upgrade_discount_ET_tooltip_cooldownX"><![CDATA[炫光护盾{colour_start|notable}冷却中{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_ET_tooltip_cooldownA"><![CDATA[{colour_start|notable}冷却: 4 回合{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_ET_tooltip_cooldownB"><![CDATA[{colour_start|notable}冷却: 3 回合{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_ET_tooltip_cooldownC"><![CDATA[{colour_start|notable}冷却: 2 回合{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_ET_Aegis_TT_1"><![CDATA[+2 闪避 每 25 {colour_start|stun}亮度{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_ET_Aegis_TT_2"><![CDATA[+2 闪避 每 25 {colour_start|stun}亮度{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_ET_Aegis_TT_3"><![CDATA[+3 闪避 每 25 {colour_start|stun}亮度{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_ET_Aegis_TT_4"><![CDATA[+3 闪避 每 25 {colour_start|stun}亮度{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_ET_Aegis_TT_5"><![CDATA[+4 闪避 每 25 {colour_start|stun}亮度{colour_end}]]></entry>
+	
+	<!--Haruspex-->
+	<entry id="buff_stat_tooltip_upgrade_discount_et_tooltip_Haruspex_0"><![CDATA[如果{colour_start|notable}礼葬瓮{colour_end}在背包中:]]></entry>
+
+	<entry id="buff_stat_tooltip_upgrade_discount_et_tooltip_Haruspex_1S"><![CDATA[{colour_start|notable}胃: {colour_end}治愈{colour_start|bleed}流血{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_et_tooltip_Haruspex_1L"><![CDATA[{colour_start|notable}肝: {colour_end}治愈{colour_start|blight}腐蚀{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_et_tooltip_Haruspex_2L"><![CDATA[{colour_start|notable}肝: {colour_end}治愈{colour_start|blight}腐蚀{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_et_tooltip_Haruspex_3L"><![CDATA[{colour_start|notable}肝: {colour_end}治愈{colour_start|blight}腐蚀{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_et_tooltip_Haruspex_4L"><![CDATA[{colour_start|notable}肝: {colour_end}治愈{colour_start|blight}腐蚀{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_et_tooltip_Haruspex_5L"><![CDATA[{colour_start|notable}肝: {colour_end}治愈{colour_start|blight}腐蚀{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_et_tooltip_Haruspex_1P"><![CDATA[{colour_start|notable}肺: {colour_end}治疗 1 {colour_start|stress}压力{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_et_tooltip_Haruspex_2P"><![CDATA[{colour_start|notable}肺: {colour_end}治疗 2 {colour_start|stress}压力{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_et_tooltip_Haruspex_3P"><![CDATA[{colour_start|notable}肺: {colour_end}治疗 2 {colour_start|stress}压力{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_et_tooltip_Haruspex_4P"><![CDATA[{colour_start|notable}肺: {colour_end}治疗 3 {colour_start|stress}压力{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_et_tooltip_Haruspex_5P"><![CDATA[{colour_start|notable}肺: {colour_end}治疗 3 {colour_start|stress}压力{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_et_tooltip_Haruspex_1H"><![CDATA[{colour_start|notable}肠: {colour_end}{colour_start|healhp}治疗{colour_end} 1 生命]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_et_tooltip_Haruspex_2H"><![CDATA[{colour_start|notable}肠: {colour_end}{colour_start|healhp}治疗{colour_end} 1 生命]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_et_tooltip_Haruspex_3H"><![CDATA[{colour_start|notable}肠: {colour_end}{colour_start|healhp}治疗{colour_end} 2 生命]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_et_tooltip_Haruspex_4H"><![CDATA[{colour_start|notable}肠: {colour_end}{colour_start|healhp}治疗{colour_end} 2 生命]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_et_tooltip_Haruspex_5H"><![CDATA[{colour_start|notable}肠: {colour_end}{colour_start|healhp}治疗{colour_end} 3 生命]]></entry>
+	
+<!--~~~~~~~~~~~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~--->
+<!--Trinkets-->
+<!--~~~~~~~~~~~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~--->
+	
+	<!--Eternal trinkets and supplies -->
+	<entry id="str_inventory_set_title_cc_eternal"><![CDATA["我试过挽救他了..."]]></entry>
+	<entry id="trinket_rarity_sunrelic_rarity_modded"><![CDATA[太阳遗物]]></entry>
+
+	<entry id="str_inventory_title_trinketet_CC_1"><![CDATA[阿努比斯面具]]></entry>
+	<entry id="str_inventory_title_trinketet_CC_2"><![CDATA[瓦斯权杖]]></entry>
+	<entry id="str_inventory_title_trinketet_CoM"><![CDATA[阿米特神像]]></entry>
+	<entry id="str_inventory_title_trinketet_very_rare"><![CDATA[复活卷轴]]></entry>
+	<entry id="str_inventory_title_trinketet_rare_2"><![CDATA[Rare trinket 2 found in files, placeholder name to you.]]></entry>
+	<entry id="str_inventory_title_trinketet_rare"><![CDATA[防腐工具]]></entry>
+	<entry id="str_inventory_title_trinketet_common"><![CDATA[黄金圣甲虫]]></entry>
+	<entry id="str_inventory_title_trinketet_uncommon"><![CDATA[神圣安卡十字]]></entry>
+	<entry id="str_inventory_title_trinketet_very_common"><![CDATA[绷带油]]></entry>
+	<entry id="str_inventory_title_trinketet_remain_1"><![CDATA[手]]></entry>
+	<entry id="str_inventory_title_trinketet_remain_2"><![CDATA[脑]]></entry>
+	<entry id="str_inventory_title_trinketet_remain_3"><![CDATA[石棺]]></entry>
+	<entry id="str_inventory_title_trinketet_sunward"><![CDATA[枯萎遗骸]]></entry>
+	<entry id="str_inventory_title_trinketet_TOoS"><![CDATA[荷鲁斯之眼]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_ET_TRINKET_dagger_TT2"><![CDATA[+5%% 暴击 每个收集的{colour_start|notable}礼葬瓮{colour_end}类型
+	+5%%{colour_start|stress}压力{colour_end}每个缺失的{colour_start|notable}礼葬瓮{colour_end}类型]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_ET_TRINKET_dagger_TT"><![CDATA[击杀时: 掉落{colour_start|notable}礼葬瓮{colour_end}{colour_start|skill_unselectable}(20%% 概率){colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_ET_TRINKET_staff_TT_1"><![CDATA[+5%% {colour_start|debuff}减益{colour_end}概率 每 25{colour_start|stun}亮度{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_ET_TRINKET_staff_TT_2"><![CDATA[无视 5%% 护甲 每 25{colour_start|stun}亮度{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_ET_TRINKET_scroll_TT"><![CDATA[友方技能: 目标: 
+移除{colour_start|debuff}重创减益{colour_end}{colour_start|skill_unselectable}(5%% 概率){colour_end}]]></entry>
+
+	<entry id="buff_stat_tooltip_upgrade_discount_ET_TRINKET_CC1_TT"><![CDATA[+5%% {colour_start|stress}压力{colour_end}每个背包内的礼葬瓮]]></entry>
+
+	<entry id="buff_stat_tooltip_upgrade_discount_ET_CC1_Anubis_TT4"><![CDATA[+1 速度 每个收集的{colour_start|notable}礼葬瓮{colour_end}类型]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_ET_CC1_Anubis_TT"><![CDATA[+50%% {colour_start|blight}腐蚀{colour_end}伤害 每个尸骸]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_ET_CC1_Anubis_TT3"> <![CDATA[​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_ET_CC1_Anubis_TT2"> <![CDATA[英雄被杀: 队伍: 感染{colour_start|harmful}"永生之疫"{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_ET_CC2_Staff_TT"><![CDATA[+5 精准 每 25{colour_start|stun}亮度{colour_end}
+	{colour_start|notable}炫光护盾{colour_end}：-1 回合 冷却]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_ET_TRINKET_set_TT"><![CDATA[{colour_start|notable}内脏占卜{colour_end}: 解锁能力: {colour_start|healhp}治疗{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_ET_TRINKET_sunward_H_TT"><![CDATA[仅可从{colour_start|healhp}愈合{colour_end}获得{colour_start|healhp}治疗{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_ET_TRINKET_sunward_TT"><![CDATA[免疫{colour_start|bleed}流血{colour_end}和{colour_start|blight}腐蚀{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_ET_TRINKET_sunward_TT2"><![CDATA[{colour_start|notable}永生之疫{colour_end}：-50%% 所受伤害]]></entry>
+
+	<entry id="buff_stat_tooltip_upgrade_discount_ET_TRINKET_COM_TT2"> <![CDATA[​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_ET_TRINKET_COM_TT"> <![CDATA[               击杀时不留下尸骸              ]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_ET_TRINKET_COM_TT3"> <![CDATA[击杀时: {colour_start|buff}增益队伍: {colour_end}
++50%%从{colour_start|healhp}愈合{colour_end}获得的{colour_start|healhp}治疗{colour_end}]]></entry>
+
+	<entry id="buff_stat_tooltip_upgrade_discount_ET_TRINKET_TOoS_TT1"><![CDATA[+5%% {colour_start|stress}压力{colour_end}技能 每 25 {colour_start|stun}亮度{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_ET_TRINKET_TOoS_TT2"><![CDATA[+5%% {colour_start|stress}压力{colour_end}技能 每个收集的{colour_start|notable}礼葬瓮{colour_end}类型]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_ET_TRINKET_TOoS_TT3"><![CDATA[{colour_start|notable}内脏占卜: {colour_end}解锁能力: {colour_start|stress}压力{colour_end}治疗]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_ET_TRINKET_TOoS_TT4"><![CDATA[{colour_start|notable}内脏占卜: {colour_end}不再提供{colour_start|healhp}生命治疗{colour_end}]]></entry>
+
+<!--~~~~~~~~~~~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~--->
+<!--Class-->
+<!--~~~~~~~~~~~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~-~~~~~~~~~~--->
+	
+    <entry id="hero_class_name_eternal"><![CDATA[不朽者]]></entry>
+    <entry id="combat_skill_name_eternal_ET_Channel"><![CDATA[引导光明]]></entry>
+    <entry id="combat_skill_name_eternal_ET_Mark"><![CDATA[烈焰炙灼]]></entry>
+    <entry id="combat_skill_name_eternal_ET_Drain"><![CDATA[枯萎凋零]]></entry>
+    <entry id="combat_skill_name_eternal_ET_Rejuvenate"><![CDATA[{colour_start|ET_Target} ¤ ¤ ¤ ¤{colour_end}
+返老还童]]></entry>
+    <entry id="combat_skill_name_eternal_ET_Scarabs"><![CDATA[永生之疫]]></entry>
+	<entry id="combat_skill_name_eternal_ET_Aegis"><![CDATA[{colour_start|ET_Target} ¤¦¤{colour_end}{colour_start|ET_Target_not} ¤ ¤{colour_end}
+炫光护盾]]></entry>
+    <entry id="combat_skill_name_eternal_ET_Haruspex"><![CDATA[{colour_start|ET_Target} ¤¦¤¦¤¦¤{colour_end}
+内脏占卜]]></entry>
+	<entry id="combat_skill_name_eternal_move"><![CDATA[移动]]></entry>
+	
+
+    <entry id="upgrade_tree_name_eternal.ET_Channel"><![CDATA[引导光明]]></entry>
+    <entry id="upgrade_tree_name_eternal.ET_Mark"><![CDATA[烈焰炙灼]]></entry>
+    <entry id="upgrade_tree_name_eternal.ET_Drain"><![CDATA[枯萎凋零]]></entry>
+    <entry id="upgrade_tree_name_eternal.ET_Rejuvenate"><![CDATA[返老还童]]></entry>
+    <entry id="upgrade_tree_name_eternal.ET_Scarabs"><![CDATA[永生之疫]]></entry>
+	<entry id="upgrade_tree_name_eternal.ET_Aegis"><![CDATA[炫光护盾]]></entry>
+    <entry id="upgrade_tree_name_eternal.ET_Haruspex"><![CDATA[内脏占卜]]></entry>
+	
+
+<!--CAMPING -->	
+	
+    <entry id="camping_skill_name_eternal_camp_1"><![CDATA[清洁绷带]]></entry>
+    <entry id="camping_skill_name_eternal_camp_2"><![CDATA[遗物管理]]></entry>
+    <entry id="camping_skill_name_eternal_camp_3"><![CDATA[甲虫占卜]]></entry>
+    <entry id="camping_skill_name_eternal_camp_4"><![CDATA[荷鲁斯祝福]]></entry>    
+	<entry id="camping_skill_name_eternal_camp_5"><![CDATA[不朽仪式]]></entry>
+	
+	
+	<entry id="str_bark_eternal_camp_1"><![CDATA[我喜欢保持事物洁净。]]></entry>
+	<entry id="str_bark_eternal_camp_1"><![CDATA[绷带易碎，但是令我感到安心。]]></entry>
+	<entry id="str_bark_eternal_camp_1"><![CDATA[女祭司必须保持洁净，这是我们的规矩。]]></entry>
+	<entry id="str_bark_eternal_camp_2"><![CDATA[又找到一个罐子。]]></entry>
+	<entry id="str_bark_eternal_camp_2"><![CDATA[我的另一份收藏。]]></entry>
+	<entry id="str_bark_eternal_camp_2"><![CDATA[怎么是同一个？！]]></entry>
+	<entry id="str_bark_eternal_camp_3"><![CDATA[虫将会告诉我什么呢...]]></entry>
+	<entry id="str_bark_eternal_camp_3"><![CDATA[来吧我的朋友们，告诉我你们知道些什么。]]></entry>
+	<entry id="str_bark_eternal_camp_3"><![CDATA[虫无所不知...]]></entry>
+	<entry id="str_bark_eternal_camp_4"><![CDATA[别担心，它们会指引你的。]]></entry>
+	<entry id="str_bark_eternal_camp_4"><![CDATA[太阳在注视着我们.]]></entry>
+	<entry id="str_bark_eternal_camp_4"><![CDATA[我们是天选者。]]></entry>
+    <entry id="str_bark_eternal_camp_5"><![CDATA[你将踏入不朽，我保证。]]></entry>
+	<entry id="str_bark_eternal_camp_5"><![CDATA[无尽的生命等待着我们。]]></entry>
+	<entry id="str_bark_eternal_camp_5"><![CDATA[你确定要我这么做吗？]]></entry>
+    <entry id="str_bark_encourage"><![CDATA[喏，当你再次感到不舒服的时候就试试这个。]]></entry>
+	<entry id="str_bark_encourage"><![CDATA[我已确信我们的胜利，正如太阳升起一般必然。]]></entry>
+    <entry id="str_bark_pep_talk"><![CDATA[靠近点，我有一些能让你平静下来的东西。]]></entry>
+	<entry id="str_bark_pep_talk"><![CDATA[一切安然无恙，太阳之辉明亮。]]></entry>
+	
+	<!--loot tables -->	
+	<entry id="camping_skill_effect_loot_et_camp_reg_tooltip_1"><![CDATA[{colour_start|healhp}愈合{colour_end} 1 生命(持续10回合)]]></entry>
+	<entry id="camping_skill_effect_loot_et_camp_reg_tooltip_2"><![CDATA[{colour_start|healhp}愈合{colour_end} 1 生命(持续20回合)]]></entry>
+	<entry id="camping_skill_effect_loot_et_camp_produce_bandages"><![CDATA[制作{colour_start|notable}绷带{colour_end}]]></entry>
+	<entry id="camping_skill_effect_loot_et_camp_produce_jar"><![CDATA[制作{colour_start|notable}礼葬瓮{colour_end}]]></entry>
+  	<entry id="camping_skill_effect_loot_et_ento_TT1"><![CDATA[每有一个礼葬瓮: ]]></entry>
+  	<entry id="camping_skill_effect_loot_et_ento_TT2"><![CDATA[-8%% 夜袭几率]]></entry>
+	<entry id="camping_skill_effect_loot_ET_Camp_T"><![CDATA[  ]]></entry>
+
+
+ <!--Supply / Canopic Jars-->	
+	<entry id="str_inventory_title_supplyET_JAR_1"><![CDATA[礼葬瓮: 肝]]></entry>
+	<entry id="str_inventory_description_supplyET_JAR_1"><![CDATA[在背包中: {colour_start|notable}内脏占卜: {colour_end}
+解锁能力：治愈{colour_start|blight}腐蚀{colour_end}
+使用时: 治愈{colour_start|blight}腐蚀{colour_end}]]></entry>	
+	
+	<entry id="str_inventory_title_supplyET_JAR_2"><![CDATA[礼葬瓮: 肺]]></entry>
+	<entry id="str_inventory_description_supplyET_JAR_2"><![CDATA[在背包中: {colour_start|notable}内脏占卜: {colour_end} 
+解锁能力：{colour_start|stress}压力治疗{colour_end}
+使用时: 移除{colour_start|stress}恐惧{colour_end}]]></entry>	
+	
+	<entry id="str_inventory_title_supplyET_JAR_3"><![CDATA[礼葬瓮: 肠]]></entry>
+	<entry id="str_inventory_description_supplyET_JAR_3"><![CDATA[在背包中: {colour_start|notable}内脏占卜: {colour_end}
+解锁能力：{colour_start|healhp}生命治疗{colour_end}
+使用时: {colour_start|healhp}愈合{colour_end}]]></entry>	
+
+<entry id="str_inventory_title_supplyET_JAR_4"><![CDATA[礼葬瓮: 胃]]></entry>
+	<entry id="str_inventory_description_supplyET_JAR_4"><![CDATA[在背包中: {colour_start|notable}内脏占卜: {colour_end}
+解锁能力：治愈{colour_start|bleed}流血{colour_end}
+使用时: 移除{colour_start|debuff}减益{colour_end}]]></entry>	
+	
+	<entry id="str_inventory_title_estateET_KHA"><![CDATA["卡"]]></entry>
+	<entry id="str_inventory_description_estateET_KHA"><![CDATA[不朽者的永生精粹。
+使用时获得经验增益
+以及长时间{colour_start|healhp}愈合{colour_end}效果]]></entry>	
+	
+	 <!--Barks when consuming Jars-->
+	<entry id="et_jar_bark_1"><![CDATA[它将毒素从我体内清除了。]]></entry>
+	<entry id="et_jar_bark_2"><![CDATA[我现在可以轻松呼吸了。]]></entry>
+	<entry id="et_jar_bark_3"><![CDATA[我现在充满了活力。]]></entry>
+	<entry id="et_jar_bark_4"><![CDATA[我的伤口自行愈合了。]]></entry>
+
+<!--Blacksmith-->	
+	 <entry id="eternal_weapon_0"><![CDATA[遗忘权杖]]></entry>
+    <entry id="eternal_weapon_1"><![CDATA[焕新权杖]]></entry>
+    <entry id="eternal_weapon_2"><![CDATA[镜头权杖]]></entry>
+    <entry id="eternal_weapon_3"><![CDATA[远古权杖]]></entry>
+    <entry id="eternal_weapon_4"><![CDATA["众神之怒"]]></entry>
+    <entry id="upgrade_tree_name_eternal.weapon"><![CDATA[安卡十字杖]]></entry>
+	<entry id="upgrade_tree_name_eternal.armour"><![CDATA[木乃伊绷带]]></entry>
+    <entry id="eternal_armour_0"><![CDATA[廉价头饰]]></entry>
+    <entry id="eternal_armour_1"><![CDATA[缝补头饰]]></entry>
+    <entry id="eternal_armour_2"><![CDATA[黄金头饰]]></entry>
+    <entry id="eternal_armour_3"><![CDATA[远古头饰]]></entry>
+    <entry id="eternal_armour_4"><![CDATA["太阳女祭司"]]></entry>
+	
+	<entry id="action_verbose_body_guild_eternal"><![CDATA[一位太阳神的祭司，结契于执掌死亡的豺狼神。不朽者可以施展神圣的光明魔法，同样也能借助亡灵的力量。她通过引导光明来揭露和清除隐藏在阴影中的东西，因此她的力量直接与火把亮度挂钩。她的支援能力专注于缓解压力、恢复生命以及防止长期战斗中的死亡。]]></entry>
+   <entry id="action_verbose_body_blacksmith_eternal"><![CDATA[不朽者通过她神圣的安卡权杖引导光明，因此她的力量直接与火把亮度相关。作为一个不死者，她进入死门时不会承受减益，一旦踏入死亡的边缘，她就会开始再生，并且她从死门恢复之后受到的惩罚也更少。]]></entry>
+   <entry id="action_verbose_body_camping_trainer_eternal"><![CDATA[经由在被遗忘的时代所习得的秘术，不朽者可以在各种各样的领域帮助她的同伴。她可以接受太阳的祝福来延长火把的持续时间。向那些吞食堕落者的昆虫祈求，以占卜你无法用凡人之眼看到的威胁。或者准备那个曾经给予她永生的仪式，即便她的力量会在睡眠中消逝。]]></entry>
+	
+
+  <!--Events -->	
+    <entry id="town_event_title_bonus_eternal"><![CDATA[信仰的天平]]></entry>
+    <entry id="town_event_description_bonus_eternal"><![CDATA[“死而复生，生而繁荣。”
+一个古老的仪式将揭示我们的新勇士，或是复活一位死者，我们将如何选择？
+	   {colour_start|stress}选择一位英雄{colour_end}]]></entry>
+    <entry id="town_event_title_eternal_regeneration"><![CDATA[临别赠礼]]></entry>
+    <entry id="town_event_description_eternal_regeneration"><![CDATA[“女祭司赞颂她的远古神明。当她留在这里进行仪式时，她的灵魂将跟随我们进行下一次任务”]]></entry>
+	<entry id="town_event_title_first_eternal"><![CDATA[冥界使者]]></entry>
+    <entry id="town_event_description_first_eternal"><![CDATA[一位已故的盟友在一位神秘女祭司的陪同下再次出现。她声称已经跨越了死亡之门，我们被复活的盟友只是她声称的第一个证据。
+	   {colour_start|stress}选择一位英雄{colour_end}]]></entry>
+ 
+<!--quirk -->
+
+    <entry id="str_quirk_description_ET_quirk"><![CDATA[-20%% {colour_start|notable}所有抗性{colour_end}
+	+20%% 承受伤害]]></entry>
+    <entry id="str_quirk_name_ET_quirk"><![CDATA[永生之疫]]></entry>
+
+<entry id="eternal+str_override_invalid_rejection"><![CDATA[我不会因这种行为自取其辱。]]></entry>
+ 
+<entry id="eternal+str_override_invalid_rejection"><![CDATA[我还有更重要的事情要做……这个……]]></entry>
+   
+<entry id="eternal+str_override_invalid_rejection"><![CDATA[我是太阳神的女祭司，我拒绝玷污自己。]]></entry> 
+
+<entry id="str_incompatible_party_member_eternal_religion_limit"><![CDATA[滚开，卑鄙的骗子！]]></entry>
+<entry id="str_incompatible_party_member_eternal_religion_limit"><![CDATA[只不过是一具腐烂的尸体，滚开！]]></entry> 
+
+<entry id="str_incompatible_party_eternal_religion_limit"><![CDATA[她所追随的是伪神。]]></entry>
+ 
+<!--Barks -->	
+	
+
+    <entry id="eternal+str_afflicted_fearful"><![CDATA[我能听到她的笑声……]]></entry>
+    <entry id="eternal+str_afflicted_fearful"><![CDATA[他们把我生吞活剥了!]]></entry>
+    <entry id="eternal+str_afflicted_fearful"><![CDATA[怎么突然就黑了!?]]></entry>
+    <entry id="eternal+str_afflicted_fearful"><![CDATA[我是无辜的!]]></entry>
+
+    <entry id="eternal+str_comment_curio_interaction_selfish"><![CDATA[全世界的财宝都是我的!]]></entry>
+    <entry id="eternal+str_comment_curio_interaction_selfish"><![CDATA[那是属于我的，而且只属于我。]]></entry>
+    <entry id="eternal+str_comment_curio_interaction_masochistic"><![CDATA[如果它砰的一声关上就好了……]]></entry>
+    <entry id="eternal+str_comment_curio_interaction_fearful"><![CDATA[不...不...不要只打开它!]]></entry>
+    <entry id="eternal+str_comment_curio_interaction_irrational"><![CDATA[总是有陷阱，你这个傻瓜!]]></entry>
+
+    <entry id="eternal+str_heart_attack"><![CDATA[我想我的心脏还能工作吧?]]></entry>
+    <entry id="eternal+str_heart_attack_fearful"><![CDATA[但是…但是…我是永恒的!]]></entry>
+    <entry id="eternal+str_heart_attack_paranoid"><![CDATA[刺！客！来！了!]]></entry>
+    <entry id="eternal+str_heart_attack_masochistic"><![CDATA[幸福噢!]]></entry>
+    <entry id="eternal+str_heart_attack_abusive"><![CDATA[你们这些白痴，保护我!]]></entry>
+    <entry id="eternal+str_heart_attack_selfish"><![CDATA[很快我们就能见到他了!]]></entry>
+    <entry id="eternal+str_heart_attack_depressed"><![CDATA[我想这就是为什么要结束我的痛苦…]]></entry>
+    <entry id="eternal+str_heart_attack_irrational"><![CDATA[我要崩溃了！]]></entry>
+
+    <entry id="eternal+trigger_curio_affliction_fearful"><![CDATA[我在想什么……]]></entry>
+    <entry id="eternal+trigger_curio_affliction_paranoid"><![CDATA[永远不要相信这种事……]]></entry>
+    <entry id="eternal+trigger_curio_affliction_masochistic"><![CDATA[感觉好吗?]]></entry>
+    <entry id="eternal+trigger_curio_affliction_abusive"><![CDATA[为什么要给这个白痴派人!]]></entry>
+    <entry id="eternal+trigger_curio_affliction_selfish"><![CDATA[金子在哪里!?]]></entry>
+    <entry id="eternal+trigger_curio_affliction_depressed"><![CDATA[真可惜我没死…]]></entry>
+    <entry id="eternal+trigger_curio_affliction_irrational"><![CDATA[(圣甲虫爬出眼窝)]]></entry>
+
+    <entry id="eternal+str_afflicted_paranoid"><![CDATA[她的守卫在这里……]]></entry>
+    <entry id="eternal+str_afflicted_paranoid"><![CDATA[她怎么知道的?]]></entry>
+
+    <entry id="eternal+str_afflicted_masochistic"><![CDATA[…]]></entry>
+
+    <entry id="eternal+str_afflicted_abusive"><![CDATA[我为什么要帮助那些不如我的人?]]></entry>
+    <entry id="eternal+str_afflicted_abusive"><![CDATA[我希望你们都为他着迷……]]></entry>
+
+    <entry id="eternal+str_afflicted_selfish"><![CDATA[这愚蠢的游戏玩够了!]]></entry>
+    <entry id="eternal+str_afflicted_selfish"><![CDATA[你真的想让太阳发光吗?]]></entry>
+
+    <entry id="eternal+str_afflicted_depressed"><![CDATA[这是我应得的，不是吗?]]></entry>
+    <entry id="eternal+str_afflicted_depressed"><![CDATA[伊恩正在这个该死的世界里游荡……]]></entry>
+
+    <entry id="eternal+str_afflicted_irrational"><![CDATA[我的器官怎么了!]]></entry>
+    <entry id="eternal+str_afflicted_irrational"><![CDATA[不！好！意！思！]]></entry>
+
+    <entry id="eternal+str_virtued_stalwart"><![CDATA[我不会再犹豫了!]]></entry>
+    <entry id="eternal+str_virtued_stalwart"><![CDATA[千古的经验使我有所准备。]]></entry>
+
+    <entry id="eternal+str_virtued_courageous"><![CDATA[太阳保护!]]></entry>
+    <entry id="eternal+str_virtued_courageous"><![CDATA[我是太阳，我是黑暗中的光明!]]></entry>
+
+    <entry id="eternal+str_virtued_focused"><![CDATA[太阳照在阴影上]]></entry>
+    <entry id="eternal+str_virtued_focused"><![CDATA[愿我们得到指引!]]></entry>
+
+    <entry id="eternal+str_virtued_powerful"><![CDATA[他为我祝福，我要展示他的力量!]]></entry>
+    <entry id="eternal+str_virtued_powerful"><![CDATA[愿奥西里斯保佑我们。]]></entry>
+
+    <entry id="eternal+str_virtued_vigorous"><![CDATA[我没有看到什么使我害怕的东西……]]></entry>
+    <entry id="eternal+str_virtued_vigorous"><![CDATA[他让我看到死亡没有什么可怕的。]]></entry>
+
+    <entry id="eternal+str_stress_heal_self_stalwart"><![CDATA[无论如何，我都会继续。]]></entry>
+    <entry id="eternal+str_stress_heal_self_stalwart"><![CDATA[他命令我活下去!]]></entry>
+
+    <entry id="eternal+str_stress_heal_party_courageous"><![CDATA[跟我来，你将获得重生!]]></entry>
+    <entry id="eternal+str_stress_heal_party_courageous"><![CDATA[他们保护我们，我们被选中了!]]></entry>
+
+    <entry id="eternal+str_buff_random_party_member_focused"><![CDATA[愿上帝保佑你!]]></entry>
+    <entry id="eternal+str_buff_random_party_member_focused"><![CDATA[透特的智慧是你的!]]></entry>
+
+    <entry id="eternal+str_buff_party_powerful"><![CDATA[太阳戳瞎了他们。]]></entry>
+    <entry id="eternal+str_buff_party_powerful"><![CDATA[太阳揭示一切。]]></entry>
+
+    <entry id="eternal+str_heal_self_vigorous"><![CDATA[(肉体再生)]]></entry>
+    <entry id="eternal+str_heal_self_vigorous"><![CDATA[他们的生命，让我充满活力。]]></entry>
+
+    <entry id="eternal+str_block_effect_vigorous"><![CDATA[(把锚刷掉)]]></entry>
+    <entry id="eternal+str_block_effect_powerful"><![CDATA[(把锚刷掉)]]></entry>
+    <entry id="eternal+str_block_effect_focused"><![CDATA[(把锚刷掉)]]></entry>
+    <entry id="eternal+str_block_effect_courageous"><![CDATA[(把锚刷掉)]]></entry>
+    <entry id="eternal+str_block_effect_stalwart"><![CDATA[(把锚刷掉)]]></entry>
+
+    <entry id="eternal+str_bark_stress_fearful"><![CDATA[天平判断一切…]]></entry>
+    <entry id="eternal+str_bark_stress_fearful"><![CDATA[我能感觉到自己崩溃了。]]></entry>
+
+    <entry id="eternal+str_bark_stress_paranoid"><![CDATA[我应该确保没人跟踪他们的。]]></entry>
+    <entry id="eternal+str_bark_stress_paranoid"><![CDATA[嘘……你听到他们的抱怨了吗?]]></entry>
+
+    <entry id="eternal+str_bark_stress_masochistic"><![CDATA[是的,慢慢的!]]></entry>
+    <entry id="eternal+str_bark_stress_masochistic"><![CDATA[再一次!]]></entry>
+
+    <entry id="eternal+str_bark_stress_abusive"><![CDATA[你这个笨蛋，你一点风度都没有!]]></entry>
+    <entry id="eternal+str_bark_stress_abusive"><![CDATA[(把工作人员摔在地上)可悲!]]></entry>
+
+    <entry id="eternal+str_bark_stress_selfish"><![CDATA[我先走了!]]></entry>
+    <entry id="eternal+str_bark_stress_selfish"><![CDATA[别再轮到我了!]]></entry>
+
+    <entry id="eternal+str_bark_stress_depressed"><![CDATA[他爱的是我而不是她……]]></entry>
+    <entry id="eternal+str_bark_stress_depressed"><![CDATA[这不值得。]]></entry>
+
+    <entry id="eternal+str_bark_stress_irrational"><![CDATA[我不知道，有时会有树枝掉下来……]]></entry>
+    <entry id="eternal+str_bark_stress_irrational"><![CDATA[只有我觉得我们轮流来很奇怪吗?]]></entry>
+
+    <entry id="eternal+str_change_pos_back_fearful"><![CDATA[影子太近了!]]></entry>
+    <entry id="eternal+str_change_pos_back_fearful"><![CDATA[滚开!]]></entry>
+
+    <entry id="eternal+str_change_pos_back_paranoid"><![CDATA[别碰我。]]></entry>
+    <entry id="eternal+str_change_pos_back_paranoid"><![CDATA[卫兵们都听见了!]]></entry>
+
+    <entry id="eternal+str_change_pos_fwd_masochistic"><![CDATA[别挡我的路，我必须体验一下。]]></entry>
+    <entry id="eternal+str_change_pos_fwd_masochistic"><![CDATA[轮到我来体验这可爱的痛苦了。]]></entry>
+
+    <entry id="eternal+str_change_pos_fwd_irrational"><![CDATA[你知道他们把我舌头割了吗!]]></entry>
+    <entry id="eternal+str_change_pos_fwd_irrational"><![CDATA[猫!]]></entry>
+
+    <entry id="eternal+str_change_pos_back_irrational"><![CDATA[我现在就躲起来!]]></entry>
+    <entry id="eternal+str_change_pos_back_irrational"><![CDATA[(向后跳)]]></entry>
+
+    <entry id="eternal+str_change_pos_fwd_depressed"><![CDATA[结束我的折磨吧。]]></entry>
+    <entry id="eternal+str_change_pos_fwd_depressed"><![CDATA[请让我加入我的爱…]]></entry>
+
+    <entry id="eternal+str_change_pos_back_depressed"><![CDATA[我很抱歉……]]></entry>
+    <entry id="eternal+str_change_pos_back_depressed"><![CDATA[我太没用了，对不起……]]></entry>
+
+    <entry id="eternal+str_change_pos_fwd_selfish"><![CDATA[让开!]]></entry>
+    <entry id="eternal+str_change_pos_fwd_selfish"><![CDATA[我先走了。]]></entry>
+
+    <entry id="eternal+str_change_pos_back_selfish"><![CDATA[…]]></entry>
+    <entry id="eternal+str_change_pos_back_selfish"><![CDATA[…]]></entry>
+
+    <entry id="eternal+str_ignore_command_fearful"><![CDATA[不，这不是自然的!]]></entry>
+    <entry id="eternal+str_ignore_command_fearful"><![CDATA[我会崩溃的!]]></entry>
+
+    <entry id="eternal+str_ignore_command_paranoid"><![CDATA[我能听到嘲笑我的声音!]]></entry>
+    <entry id="eternal+str_ignore_command_paranoid"><![CDATA[走开!]]></entry>
+
+    <entry id="eternal+str_ignore_command_selfish"><![CDATA[这是最后一次了，你得听我的！]]></entry>
+    <entry id="eternal+str_ignore_command_selfish"><![CDATA[你服从我!]]></entry>
+
+    <entry id="eternal+str_ignore_command_depressed"><![CDATA[也许，我错了……]]></entry>
+    <entry id="eternal+str_ignore_command_depressed"><![CDATA[家庭意味着什么……]]></entry>
+
+    <entry id="eternal+str_ignore_command_irrational"><![CDATA[这甚至不是我的舌头!]]></entry>
+    <entry id="eternal+str_ignore_command_irrational"><![CDATA[(手臂脱落。)]]></entry>
+
+    <entry id="eternal+str_random_command_paranoid"><![CDATA[我不会上当的!]]></entry>
+    <entry id="eternal+str_random_command_paranoid"><![CDATA[你想害死我!]]></entry>
+
+    <entry id="eternal+str_random_command_masochistic"><![CDATA[我想感受这种痛苦!]]></entry>
+    <entry id="eternal+str_random_command_masochistic"><![CDATA[来吧!]]></entry>
+
+    <entry id="eternal+str_random_command_abusive"><![CDATA[我的人生经验不然就是白痴!]]></entry>
+    <entry id="eternal+str_random_command_abusive"><![CDATA[你以为像你这样的小虫子能告诉我该怎么做吗?哈!]]></entry>
+
+    <entry id="eternal+str_random_command_selfish"><![CDATA[这次行动是我的。]]></entry>
+    <entry id="eternal+str_random_command_selfish"><![CDATA[我为什么要听你的?]]></entry>
+
+    <entry id="eternal+str_random_command_depressed"><![CDATA[*叹息*]]></entry>
+    <entry id="eternal+str_random_command_depressed"><![CDATA[大门开了……]]></entry>
+
+    <entry id="eternal+str_random_command_irrational"><![CDATA[以太阳的名义！一、 …呃…去他妈的。]]></entry>
+    <entry id="eternal+str_random_command_irrational"><![CDATA[我是月亮!]]></entry>
+
+    <entry id="eternal+str_bark_stress_camp_fearful"><![CDATA[嘘，豺狼就在我们中间。]]></entry>
+    <entry id="eternal+str_bark_stress_camp_fearful"><![CDATA[黑夜将吞噬我们…]]></entry>
+
+    <entry id="eternal+str_bark_stress_camp_paranoid"><![CDATA[我们不能待在这里!]]></entry>
+    <entry id="eternal+str_bark_stress_camp_paranoid"><![CDATA[守卫，她的人来了!]]></entry>
+
+    <entry id="eternal+str_bark_stress_camp_masochistic"><![CDATA[在我休息之前，我想感受一下那种淡淡的痛苦。]]></entry>
+    <entry id="eternal+str_bark_stress_camp_masochistic"><![CDATA[我在想，如果我把手放在火里，我能感觉到吗?]]></entry>
+
+    <entry id="eternal+str_bark_stress_camp_abusive"><![CDATA[你们的女祭司要求肃静!]]></entry>
+    <entry id="eternal+str_bark_stress_camp_abusive"><![CDATA[你觉得你怎么样?]]></entry>
+
+    <entry id="eternal+str_bark_stress_camp_selfish"><![CDATA[我比你们更值得温暖。]]></entry>
+    <entry id="eternal+str_bark_stress_camp_selfish"><![CDATA[我要把木头扔进去！]]></entry>
+
+    <entry id="eternal+str_bark_stress_camp_depressed"><![CDATA[…]]></entry>
+    <entry id="eternal+str_bark_stress_camp_depressed"><![CDATA[…]]></entry>
+
+    <entry id="eternal+str_bark_stress_camp_irrational"><![CDATA[他们在跳沙舞，你不知道吗?]]></entry>
+    <entry id="eternal+str_bark_stress_camp_irrational"><![CDATA[把你的手臂移开，然后拉回来]]></entry>
+
+    <entry id="eternal+str_mark_self_masochistic"><![CDATA[我就在这里!]]></entry>
+    <entry id="eternal+str_mark_self_masochistic"><![CDATA[（把棍子摔在地上）]]></entry>
+
+    <entry id="eternal+str_mark_self_depressed"><![CDATA[结束它!]]></entry>
+    <entry id="eternal+str_mark_self_depressed"><![CDATA[请……]]></entry>
+
+    <entry id="eternal+str_mark_self_irrational"><![CDATA[噢,我转!]]></entry>
+    <entry id="eternal+str_mark_self_irrational"><![CDATA[你好!]]></entry>
+
+    <entry id="eternal+str_attack_self_masochistic"><![CDATA[我自己来!]]></entry>
+    <entry id="eternal+str_attack_self_masochistic"><![CDATA[（撕下肉）]]></entry>
+
+    <entry id="eternal+str_attack_self_depressed"><![CDATA[我无法结束我的痛苦…]]></entry>
+    <entry id="eternal+str_attack_self_depressed"><![CDATA[请让我死吧!]]></entry>
+
+    <entry id="eternal+str_attack_self_irrational"><![CDATA[(圣甲虫穿过她的胸膛)]]></entry>
+    <entry id="eternal+str_attack_self_irrational"><![CDATA[(她脖子发出令人作呕的嘎吱声)]]></entry>
+
+    <entry id="eternal+str_block_combat_retreat_paranoid"><![CDATA[不!这就是她想要的。]]></entry>
+    <entry id="eternal+str_block_combat_retreat_paranoid"><![CDATA[(震耳欲聋的依附和嘎嘎声)]]></entry>
+
+    <entry id="eternal+str_block_combat_retreat_depressed"><![CDATA[我现在不能失败，不是为了他。]]></entry>
+    <entry id="eternal+str_block_combat_retreat_depressed"><![CDATA[我们保持!即使要了我的命。]]></entry>
+
+    <entry id="eternal+str_block_combat_retreat_masochistic"><![CDATA[我必须流血!]]></entry>
+    <entry id="eternal+str_block_combat_retreat_masochistic"><![CDATA[我知道我是否有感觉!]]></entry>
+
+    <entry id="eternal+str_block_combat_retreat_irrational"><![CDATA[但是服务刚刚开始!]]></entry>
+    <entry id="eternal+str_block_combat_retreat_irrational"><![CDATA[来吧，我们跳舞!]]></entry>
+
+    <entry id="eternal+str_comment_self_hit_fearful"><![CDATA[他们被阴影影响了!]]></entry>
+
+    <entry id="eternal+str_comment_self_hit_paranoid"><![CDATA[是她派你来的，不是吗?]]></entry>
+
+    <entry id="eternal+str_comment_self_hit_selfish"><![CDATA[如果我再被打，我就诅咒你们所有人。]]></entry>
+
+    <entry id="eternal+str_comment_self_hit_masochistic"><![CDATA[是的!我能感觉到我身上的痕迹。]]></entry>
+
+    <entry id="eternal+str_comment_self_hit_irrational"><![CDATA[由……我忘了他的名字。]]></entry>
+
+    <entry id="eternal+str_comment_self_missed_fearful"><![CDATA[太阳守护!]]></entry>
+
+    <entry id="eternal+str_comment_self_missed_paranoid"><![CDATA[她的士兵在嘲笑我!]]></entry>
+
+    <entry id="eternal+str_comment_self_missed_masochistic"><![CDATA[来吧!那是一个干净的射击!]]></entry>
+
+    <entry id="eternal+str_comment_self_missed_irrational"><![CDATA[噢,交际技巧!]]></entry>
+
+    <entry id="eternal+str_comment_ally_attack_hit_selfish"><![CDATA[你竟敢夺走我的猎物?]]></entry>
+
+    <entry id="eternal+str_comment_ally_attack_hit_abusive"><![CDATA[太粗俗了。。。]]></entry>
+
+    <entry id="eternal+str_comment_ally_attack_hit_irrational"><![CDATA[轮到我了!]]></entry>
+
+    <entry id="eternal+str_comment_ally_attack_missed_fearful"><![CDATA[哦，伟大的太阳，指引我们吧!]]></entry>
+
+    <entry id="eternal+str_comment_ally_attack_missed_paranoid"><![CDATA[你是站在她这边的!]]></entry>
+
+    <entry id="eternal+str_comment_ally_attack_missed_abusive"><![CDATA[皇家卫队瞄得比你准!]]></entry>
+
+    <entry id="eternal+str_comment_ally_attack_missed_selfish"><![CDATA[它们是我的!]]></entry>
+
+    <entry id="eternal+str_comment_ally_attack_missed_irrational"><![CDATA[我在哪儿?]]></entry>
+
+    <entry id="eternal+str_comment_ally_hit_fearful"><![CDATA[不!他用我们的死亡来嘲弄我!]]></entry>
+
+    <entry id="eternal+str_comment_ally_hit_paranoid"><![CDATA[剩下谁来保护我不受她的伤害?]]></entry>
+
+    <entry id="eternal+str_comment_ally_hit_masochistic"><![CDATA[下一个我必须为他们流血!]]></entry>
+
+    <entry id="eternal+str_comment_ally_hit_abusive"><![CDATA[好，愿你的判断快些。]]></entry>
+
+    <entry id="eternal+str_comment_ally_hit_irrational"><![CDATA[确保他们用对了纱布!]]></entry>
+
+    <entry id="eternal+str_comment_ally_missed_fearful"><![CDATA[我可以向你保证会很快的。]]></entry>
+
+    <entry id="eternal+str_comment_ally_missed_paranoid"><![CDATA[你在为她工作，是吗!?]]></entry>
+
+    <entry id="eternal+str_comment_ally_missed_irrational"><![CDATA[你知道吗?我们需要九张塔娜的叶子来…我忘记了。]]></entry>
+
+    <entry id="eternal+str_block_move_fearful"><![CDATA[(转身离开)]]></entry>
+
+    <entry id="eternal+str_block_move_paranoid"><![CDATA[你想带我找到她的守卫!]]></entry>
+
+    <entry id="eternal+str_block_move_masochistic"><![CDATA[这是受伤的最佳地点。]]></entry>
+
+    <entry id="eternal+str_block_move_abusive"><![CDATA[你再告诉我怎么做，我就使瘟疫临到你们的家。]]></entry>
+
+    <entry id="eternal+str_block_move_irrational"><![CDATA[(两腿在膝盖处分离)]]></entry>
+
+    <entry id="eternal+str_block_item_paranoid"><![CDATA[来吧，先试试——这是你的工作。]]></entry>
+
+    <entry id="eternal+str_block_item_masochistic"><![CDATA[不，我必须感到流血!]]></entry>
+
+    <entry id="eternal+str_block_item_depressed"><![CDATA[不要浪费在我身上。]]></entry>
+
+    <entry id="eternal+str_block_item_irrational"><![CDATA[这是损失吗?]]></entry>
+
+    <entry id="eternal+str_block_heal_paranoid"><![CDATA[我知道你在为她工作!]]></entry>
+
+    <entry id="eternal+str_block_heal_masochistic"><![CDATA[我选择什么时候接受治疗。]]></entry>
+
+    <entry id="eternal+str_block_heal_depressed"><![CDATA[请不要在我身上浪费你的时间。]]></entry>
+
+    <entry id="eternal+str_block_heal_irrational"><![CDATA[这个号码是怎么回事?]]></entry>
+
+    <entry id="eternal+str_block_buff_paranoid"><![CDATA[我拒绝向你屈服!]]></entry>
+
+    <entry id="eternal+str_block_buff_masochistic"><![CDATA[我完全不觉得疼。]]></entry>
+
+    <entry id="eternal+str_block_buff_depressed"><![CDATA[我在这里没用……]]></entry>
+
+    <entry id="eternal+str_block_buff_irrational"><![CDATA[只有我看到蓝色箭头吗?]]></entry>
+
+    <entry id="eternal+str_bark_encourage"><![CDATA[我们有太阳的祝福与我们同在。]]></entry>
+    <entry id="eternal+str_bark_encourage"><![CDATA[和我呆在一起，太阳会护佑我们。]]></entry>
+    <entry id="eternal+str_bark_pep_talk"><![CDATA[很好，我们正如于我所预言的一样。]]></entry>
+    <entry id="eternal+str_bark_pep_talk"><![CDATA[别紧张，我们跟随太阳前行。]]></entry>
+    
+    <entry id="eternal+str_block_camping_skill_performer_fearful"><![CDATA[太阳在哪里?]]></entry>
+    <entry id="eternal+str_block_camping_skill_performer_fearful"><![CDATA[太阳不见了!]]></entry>
+    <entry id="eternal+str_block_camping_skill_performer_paranoid"><![CDATA[不!你们谁也不能看我的仪式。]]></entry>
+    <entry id="eternal+str_block_camping_skill_performer_paranoid"><![CDATA[她在这儿，我知道。]]></entry>
+    <entry id="eternal+str_block_camping_skill_performer_masochistic"><![CDATA[很好，我觉得自己还活着。]]></entry>
+    <entry id="eternal+str_block_camping_skill_performer_masochistic"><![CDATA[我已经忘记这是什么感觉了……]]></entry>
+    <entry id="eternal+str_block_camping_skill_performer_abusive"><![CDATA[我为什么要把太阳的祝福浪费在你身上?]]></entry>
+    <entry id="eternal+str_block_camping_skill_performer_abusive"><![CDATA[走开！]]></entry>
+    <entry id="eternal+str_block_camping_skill_performer_selfish"><![CDATA[我正忙着整理我的坛子收藏。]]></entry>
+    <entry id="eternal+str_block_camping_skill_performer_selfish"><![CDATA[我不会把时间浪费在你这种胆小鬼身上。]]></entry>
+    <entry id="eternal+str_block_camping_skill_performer_depressed"><![CDATA[他们因我的罪惩罚我。]]></entry>
+    <entry id="eternal+str_block_camping_skill_performer_depressed"><![CDATA[我不能，我是我教义的交易者。]]></entry>
+    <entry id="eternal+str_block_camping_skill_performer_irrational"><![CDATA[我打不开这盖子!]]></entry>
+    <entry id="eternal+str_block_camping_skill_performer_irrational"><![CDATA[救命，我卡住了!]]></entry>
+
+    <entry id="eternal+str_block_camping_skill_target_paranoid"><![CDATA[你敢碰神圣的女祭司?]]></entry>
+    <entry id="eternal+str_block_camping_skill_target_paranoid"><![CDATA[你要听她的命令!]]></entry>
+    <entry id="eternal+str_block_camping_skill_target_masochistic"><![CDATA[没什么好担心的。]]></entry>
+    <entry id="eternal+str_block_camping_skill_target_masochistic"><![CDATA[(推)]]></entry>
+    <entry id="eternal+str_block_camping_skill_target_abusive"><![CDATA[再碰我一下，看看会发生什么。]]></entry>
+    <entry id="eternal+str_block_camping_skill_target_abusive"><![CDATA[你觉得碰我是个好主意吗?]]></entry>
+    <entry id="eternal+str_block_camping_skill_target_depressed"><![CDATA[让我对我的回忆生闷气吧。]]></entry>
+    <entry id="eternal+str_block_camping_skill_target_depressed"><![CDATA[时间的流沙已经过去。]]></entry>
+    <entry id="eternal+str_block_camping_skill_target_irrational"><![CDATA[干净的纱布在哪里?]]></entry>
+    <entry id="eternal+str_block_camping_skill_target_irrational"><![CDATA[啊啊啊啊啊啊啊啊啊！]]></entry>
+    <entry id="eternal+str_block_camping_meal_paranoid"><![CDATA[它被她毒死了!]]></entry>
+    <entry id="eternal+str_block_camping_meal_paranoid"><![CDATA[这顿饭被人做了手脚!]]></entry>
+    <entry id="eternal+str_block_camping_meal_masochistic"><![CDATA[尝起来像铜。]]></entry>
+    <entry id="eternal+str_block_camping_meal_depressed"><![CDATA[它会在我嘴里化为灰烬。]]></entry>
+    <entry id="eternal+str_block_camping_meal_depressed"><![CDATA[我记得我们举办的那些宴会。]]></entry>
+    <entry id="eternal+str_block_camping_meal_irrational"><![CDATA[我还是没胃口!]]></entry>
+
+
+    <entry id="eternal+str_attack_friendly_paranoid"><![CDATA[所以你决定服从她的命令!]]></entry>
+    <entry id="eternal+str_attack_friendly_abusive"><![CDATA[加入他们的阴影!]]></entry>
+    <entry id="eternal+str_attack_friendly_irrational"><![CDATA[为什么这些字母会飘起来!]]></entry>
+    
+    <entry id="eternal+str_critbyhero"><![CDATA[愿太阳毁灭你！]]></entry>
+    <entry id="eternal+str_critbyhero"><![CDATA[你无法再玷污这个世界了！]]></entry>
+
+
+    <entry id="eternal+str_monster_attack_unholy_smite"><![CDATA[亵渎神明的生物!]]></entry>
+    <entry id="eternal+str_monster_attack_unholy_smite"><![CDATA[你在未知的力量中辛苦劳作。]]></entry>
+    <entry id="eternal+str_monster_attack_unholy_judgement"><![CDATA[你什么也判断不了，但天平在等你。]]></entry>
+    <entry id="eternal+str_monster_attack_unholy_curse"><![CDATA[我已经被诅咒了。]]></entry>
+
+    <entry id="eternal+str_bark_stressdot"><![CDATA[...]]></entry>
+    <entry id="eternal+str_bark_accelerated_stall"><![CDATA[...!]]></entry>
+    <entry id="eternal+bark_effective_difficulty"><![CDATA[!!!!!!!!!]]></entry>
+
+
+    <entry id="eternal+str_monster_user_selected_targets_kill_pill"><![CDATA[我是不朽的！]]></entry>
+
+    <entry id="eternal+str_bark_deathsdoor"><![CDATA[这对我而言毫无意义。]]></entry>
+    <entry id="eternal+str_bark_deathsdoor"><![CDATA[我已经体验过死亡了。我没什么好怕的！]]></entry>
+    <entry id="eternal+str_bark_deathsdoor"><![CDATA[死亡只不过是进入新生命的一种方式！]]></entry>
+    <entry id="eternal+str_bark_deathsdoor"><![CDATA[我的身体或许会崩溃，但我的灵魂是不朽的！]]></entry>
+	
+    <entry id="eternal+str_prisoner_damage_cauldron_full"><![CDATA[让我的肉沸腾起来!]]></entry>
+
+    <entry id="eternal+str_prisoner_damage_drowned_anchored"><![CDATA[我非常了解这种感觉。]]></entry>
+
+    <entry id="eternal+str_bark_hp_heal_dot"><![CDATA[…]]></entry>
+
+    <entry id="eternal+str_combat_knockback"><![CDATA[…!]]></entry>
+
+    <entry id="eternal+str_combat_wastingtime"><![CDATA[? ? ?]]></entry>
+
+    <entry id="eternal+str_monster_attack_obliterate_enraged"><![CDATA[! ! !]]></entry>
+
+    <entry id="eternal+str_monster_attack_light_fuse"><![CDATA[!..]]></entry>
+
+    <entry id="eternal+str_monster_attack_prophet_mark"><![CDATA[...!]]></entry>
+
+    <entry id="eternal+str_flashback_bark_shieldbreaker"><![CDATA[沙中的生物?怎样! ?]]></entry>
+    <entry id="eternal+str_flashback_bark_shieldbreaker"><![CDATA[啊，我能感觉到家乡的沙子!]]></entry>
+    <entry id="eternal+str_flashback_bark_shieldbreaker"><![CDATA[所有的巨型宫殿都被埋在沙子下面…]]></entry>
+
+    <entry id="eternal+egg_increment_bark_1"><![CDATA[不!让他们出去!]]></entry>
+    <entry id="eternal+egg_increment_bark_2"><![CDATA[我感觉到他们在内心挣扎!]]></entry>
+    <entry id="eternal+egg_increment_bark_3"><![CDATA[停止它!]]></entry>
+
+    <entry id="eternal+str_bark_shuffled"><![CDATA[沙尘暴来了!]]></entry>
+    <entry id="eternal+str_bark_shuffledot"><![CDATA[我控制不了自己!]]></entry>
+
+    <entry id="eternal+str_wave_spawn_mash"><![CDATA[他们是被诅咒要永世服务的外壳！]]></entry>
+    <entry id="eternal+str_wave_curio_room"><![CDATA[暴风雨前的宁静……]]></entry>
+    <entry id="eternal+str_wave_dungeon_weald"><![CDATA[可怜的真菌!]]></entry>
+    <entry id="eternal+str_wave_dungeon_warrens"><![CDATA[太好了，现在我们又得处理那些尖叫了…]]></entry>
+    <entry id="eternal+str_wave_dungeon_crypts"><![CDATA[连死人都不安全。]]></entry>
+    <entry id="eternal+str_wave_dungeon_cove"><![CDATA[这里连海洋都被诅咒了。]]></entry>
+    <entry id="eternal+str_wave_dungeon_farm"><![CDATA[青色无处不在。]]></entry>
+    <entry id="eternal+str_boss_miller_harvest"><![CDATA[他罢工了!]]></entry>
+    <entry id="eternal+str_boss_miller_grind"><![CDATA[…]]></entry>
+    <entry id="eternal+str_boss_miller_sadness"><![CDATA[我非常了解这种感觉。]]></entry>
+    <entry id="eternal+str_wave_dungeon_darkestdungeon"><![CDATA[不可能的!]]></entry>
+    <entry id="eternal+str_wave_dungeon_town"><![CDATA[如何? !]]></entry>
+    <entry id="eternal+str_stagecoach_roster_limit_quirk_full_rejection"><![CDATA[…]]></entry>
+    <entry id="eternal+str_ignore_command_imposter_syndrome"><![CDATA[我是个假先知……]]></entry>
+    <entry id="eternal+str_quest_quirk"><![CDATA[…]]></entry>
+    <entry id="eternal+str_afflicted_color_madness"><![CDATA[色彩萦绕在我的心头!]]></entry>
+    <entry id="eternal+str_bark_stress_camp_color_madness"><![CDATA[一切都会了…]]></entry>
+    <entry id="eternal+str_bark_stress_color_madness"><![CDATA[我听到那生物在呼吸……]]></entry>
+    <entry id="eternal+str_change_pos_back_color_madness"><![CDATA[碎片感染……]]></entry>
+    <entry id="eternal+str_change_pos_fwd_color_madness"><![CDATA[颜色的命令!]]></entry>
+    <entry id="eternal+str_ignore_command_color_madness"><![CDATA[…]]></entry>
+    <entry id="eternal+str_attack_friendly_color_madness"><![CDATA[…]]></entry>
+    <entry id="eternal+str_attack_self_color_madness"><![CDATA[…]]></entry>
+    <entry id="eternal+str_mark_self_color_madness"><![CDATA[…]]></entry>
+    <entry id="eternal+str_comment_self_hit_color_madness"><![CDATA[…]]></entry>
+    <entry id="eternal+str_comment_ally_hit_color_madness"><![CDATA[…]]></entry>
+    <entry id="eternal+str_comment_ally_attack_hit_color_madness"><![CDATA[…]]></entry>
+    <entry id="eternal+str_comment_move_color_madness"><![CDATA[…]]></entry>
+    <entry id="eternal+str_comment_curio_interaction_color_madness"><![CDATA[…]]></entry>
+    <entry id="eternal+str_comment_trap_triggered_color_madness"><![CDATA[…]]></entry>
+    <entry id="eternal+str_block_camping_meal_color_madness"><![CDATA[…]]></entry>
+    <entry id="eternal+str_heart_attack_color_madness"><![CDATA[…]]></entry>
+    <entry id="eternal+str_block_camping_skill_target_color_madness"><![CDATA[…]]></entry>
+    <entry id="eternal+str_block_camping_skill_performer_color_madness"><![CDATA[…]]></entry>
+    <entry id="eternal+str_block_heal_color_madness"><![CDATA[…]]></entry>
+    <entry id="eternal+str_block_buff_color_madness"><![CDATA[…]]></entry>
+    <entry id="eternal+str_block_effect_color_madness"><![CDATA[…]]></entry>
+    <entry id="eternal+str_consume_item_color_madness"><![CDATA[…]]></entry>
+    <entry id="eternal+str_roster_list_color_madness_bark"><![CDATA[…]]></entry>
+
+	
+    <entry id="eternal+str_bark_startmoving"><![CDATA[继续，我们必须完成任务。]]></entry>
+    <entry id="eternal+str_bark_stopmoving"><![CDATA[我们为什么停下？]]></entry>	
+    <entry id="eternal+str_bark_backingup"><![CDATA[别踩着绷带。]]></entry>
+    <entry id="eternal+str_bark_increasingstress"><![CDATA[我觉得他...他...他会希望我继续的。]]></entry>	
+    <entry id="eternal+str_bark_bigwound"><![CDATA[信仰不灭！]]></entry>
+    <entry id="eternal+str_bark_bigwound_ally"><![CDATA[快，谁来治疗他们！]]></entry>	
+    <entry id="eternal+str_bark_deathsdoor"><![CDATA[这不是我的终结之刻。]]></entry>
+    <entry id="eternal+str_bark_deathsdoor_ally"><![CDATA[*祂*选中你了。]]></entry>
+    <entry id="eternal+str_bark_deathsdoorsurvive"><![CDATA[冥府的天平可以再多等待一会儿。]]></entry>
+    <entry id="eternal+str_bark_deathsdoorsurvive_ally"><![CDATA[今天还不是你的死期！]]></entry>
+    <entry id="eternal+str_bark_poisondot"><![CDATA[又一次染疫。]]></entry>
+    <entry id="eternal+str_bark_bleeddot"><![CDATA[我流血了，怎么可能？]]></entry>
+    <entry id="eternal+str_bark_torch_0"><![CDATA[别担心，我将驱散阴影。]]></entry>
+    <entry id="eternal+str_bark_torch_1"><![CDATA[别让火把熄灭了。]]></entry>
+    <entry id="eternal+str_bark_torch_2"><![CDATA[...]]></entry>
+	
+    <entry id="eternal+str_bark_curiogood"><![CDATA[众神祝福了我们]]></entry>
+    <entry id="eternal+str_bark_curiobad"><![CDATA[...切]]></entry>
+    <entry id="eternal+str_bark_curiomeh"><![CDATA[我猜那个生效了...]]></entry>
+	
+    <entry id="eternal+str_bar_committed"><![CDATA[我只是喜欢有人陪伴。]]></entry>
+    <entry id="eternal+str_gambling_committed"><![CDATA[众神已经祝福了骰子。]]></entry>	
+	<entry id="eternal+str_brothel_committed"><![CDATA[我在这儿只是想告诉你你可以变得有多害羞。]]></entry>	
+	
+    <entry id="eternal+str_meditation_committed"><![CDATA[我需要一个安静的地方与众神沟通.]]></entry>
+    <entry id="eternal+str_prayer_committed"><![CDATA[我所祈祷的不是你的假神，而是我自己的真神。]]></entry>	
+    <entry id="eternal+str_flagellation_committed"><![CDATA[... 我的身体里没什么血可流了.]]></entry>
+    <entry id="eternal+str_treatment_committed"><![CDATA[我不认为你能检查出什么。]]></entry>
+    <entry id="eternal+str_disease_treatment_committed"><![CDATA[什么野蛮的工具！]]></entry>
+
+    <entry id="eternal+str_stagecoach_idle"><![CDATA[我已踏遍沙漠。]]></entry>
+   
+	
+    <entry id="eternal+str_roster_list_fearful_bark"><![CDATA[阴影蠕变!]]></entry>
+    <entry id="eternal+str_roster_list_paranoid_bark"><![CDATA[她就在这儿，我知道!]]></entry>
+    <entry id="eternal+str_roster_list_depressed_bark"><![CDATA[把我留在这里吧，我没用。]]></entry>
+    <entry id="eternal+str_roster_list_selfish_bark"><![CDATA[呸，你浪费我的时间。]]></entry>
+    <entry id="eternal+str_roster_list_abusive_bark"><![CDATA[你竟敢对我指手画脚。]]></entry>
+    <entry id="eternal+str_roster_list_masochistic_bark"><![CDATA[看看这些伤疤!]]></entry>
+    <entry id="eternal+str_roster_list_irrational_bark"><![CDATA[救命，我被困在这个小广场上了!]]></entry>
+	
+    <entry id="eternal+str_roster_list_low_stress_bark"><![CDATA[感觉有点累，但我还好。]]></entry>
+    <entry id="eternal+str_roster_list_medium_stress_bark"><![CDATA[这里有点不对劲。]]></entry>
+    <entry id="eternal+str_roster_list_high_stress_bark"><![CDATA[这地方被诅咒了！]]></entry>	
+    
+
+    <entry id="eternal+str_roster_list_bar_bark"><![CDATA[呕，一次苦涩的尝试。]]></entry>
+    <entry id="eternal+str_roster_list_gambling_bark"><![CDATA[我看见你作弊了！]]></entry>
+    <entry id="eternal+str_roster_list_brothel_bark"><![CDATA[我告诉过你滚出去离我远点了！]]></entry>
+    <entry id="eternal+str_roster_list_meditation_bark"><![CDATA[...]]></entry>	
+    <entry id="eternal+str_roster_list_prayer_bark"><![CDATA[...]]></entry>
+    <entry id="eternal+str_roster_list_flagellation_bark"><![CDATA[我仍然流不出血...]]></entry>	
+    <entry id="eternal+str_roster_list_treatment_bark"><![CDATA[我想这一切都是从我妹妹开始的。]]></entry>
+    <entry id="eternal+str_roster_list_disease_treatment_bark"><![CDATA[我告诉过你我的身体里什么也没有。]]></entry>
+	
+    
+    <entry id="eternal+str_quest_too_hard"><![CDATA[这已经超出了我的极限。 ]]></entry>	
+    <entry id="eternal+str_quest_too_easy"><![CDATA[别侮辱我。]]></entry>	
+
+    <entry id="eternal+str_bark_rest"><![CDATA[好好休息吧，我的朋友们。]]></entry>
+    <entry id="eternal+str_bark_stress_partyhigh"><![CDATA[这次任务比想象中更残酷。]]></entry>
+    <entry id="eternal+str_bark_stress_partylow"><![CDATA[太阳正向我们微笑。]]></entry>
+    <entry id="eternal+str_bark_hp_partylow"><![CDATA[我们不能再承受另一场战斗了。]]></entry>
+    <entry id="eternal+str_bark_hp_partyhigh"><![CDATA[我们强大而英勇！]]></entry>	
+    <entry id="eternal+str_bark_hp_selflow"><![CDATA[我已经能听到天平的声音了。]]></entry>
+    <entry id="eternal+str_bark_hp_selfhigh"><![CDATA[我准备好面对我们遇到的任何生物了。]]></entry>
+    <entry id="eternal+str_bark_stress_selflow"><![CDATA[一切都按计划进行。]]></entry>
+    <entry id="eternal+str_bark_stress_selfhigh"><![CDATA[对不起，我还不习惯这个地方。]]></entry>
+    <entry id="eternal+str_bark_party_great_condition"><![CDATA[太阳选择了我们！]]></entry>
+    <entry id="eternal+str_bark_party_poor_condition"><![CDATA[怎么搞的？]]></entry>
+    <entry id="eternal+str_bark_firewood_low"><![CDATA[我们最后的休憩机会...]]></entry>
+    <entry id="eternal+str_bark_provisions_low"><![CDATA[补给不够了，祈祷我们能找到更多。]]></entry>
+    <entry id="eternal+str_bark_provisions_high"><![CDATA[我们有足够的补给，但最好不要暴饮暴食。]]></entry>
+    <entry id="eternal+str_bark_firewood_high"><![CDATA[也许还能空余一根木头给火焰添柴。]]></entry>
+    <entry id="eternal+str_bark_companionship"><![CDATA[我很高兴认识大家。]]></entry>
+	
+    <entry id="eternal+str_roster_list_darkest_dungeon_survivor_bark"><![CDATA[...]]></entry>
+    <entry id="eternal+str_roster_list_darkest_dungeon_survivor_bark"><![CDATA[...]]></entry>
+    
+    
+    <entry id="eternal+str_quest_darkest_dungeon"><![CDATA[当然，他们无法保护我们远离那个...*东西*。]]></entry>
+    <entry id="eternal+str_quest_darkest_dungeon"><![CDATA[不，我知道它们是真实的！]]></entry>
+	
+	
+	<!--Mod Barks-->
+	<entry id="eternal+ph_bark_pocket_venom"><![CDATA[...]]></entry>
+	
+  <entry id="eternal+str_kcc_bats_sleep"><![CDATA[小心别吵醒那怪物。]]></entry>
+  <entry id="eternal+str_monster_user_selected_targets_eyeball_capture"><![CDATA[很难磨砺一颗钢铁般的心。]]></entry>
+  <entry id="eternal+str_kcc_shriekling_mourn_bark"><![CDATA[我看到你了!]]></entry>
+  <entry id="eternal+quirk_transition_watched_to_watched_evolved"><![CDATA[我看到你了!]]></entry>
+
+
+  <entry id="eternal+str_flashback_bark_bogatyr_tene"><![CDATA[这是什么可怕的恶魔?]]></entry>
+
+
+  <entry id="eternal+str_monster_user_selected_targets_prophet_prophecy"><![CDATA[我知道我的命运，傻瓜!]]></entry>
+
+  <entry id="eternal+blix_bad_bark"><![CDATA[邪恶的恶魔！愿太阳燃烧你的翅膀！]]></entry>
+  <entry id="eternal+blix_bad_bark_eye"><![CDATA[你要攻击我的眼睛吗?他们已经腐烂了好几个世纪了!]]></entry>
+  <entry id="eternal+blix_good_bonus"><![CDATA[向另一边的恶魔致意，我们已经相聚很久了。]]></entry>
+  <entry id="eternal+succ_bark_PYG_target"><![CDATA[在过去，像你这样的恶魔被当作神来对待!]]></entry>
+
+  <entry id="eternal+str_block_camping_meal_VV_quirk_1"><![CDATA[{colour_start|voivode_colour}我的饥饿是永恒的，但我的身体需要的不仅仅是凡人的营养!{colour_end}]]></entry>
+  <entry id="eternal+str_block_camping_meal_VV_quirk_2"><![CDATA[{colour_start|voivode_colour}只有饥饿才是永恒的!{colour_end}]]></entry>
+  <entry id="eternal+str_block_camping_meal_VV_quirk_Rage"><![CDATA[{colour_start|voivode_colour}我的饥饿是永恒的!这不能使我感到满足!{colour_end}]]></entry>
+  <entry id="eternal+str_bark_stress_VV_quirk_1"><![CDATA[{colour_start|voivode_colour}...{colour_end}]]></entry>
+  <entry id="eternal+str_bark_stress_VV_quirk_Rage"><![CDATA[{colour_start|voivode_colour}我会把你的心放在天秤座。然后像阿米特一样把它吞下去!{colour_end}]]></entry>
+  <entry id="eternal+str_bark_stress_VV_quirk_2"><![CDATA[{colour_start|voivode_colour}你那可怜的皮囊是骗人的。看着我，这就是我们所有人的下场!{colour_end}]]></entry>
+  <entry id="eternal+str_heal_self_VV_quirk_Rage"><![CDATA[{colour_start|voivode_colour}只有厄运是永恒的!!{colour_end}]]></entry>
+  <entry id="eternal+str_stress_heal_self_VV_quirk_Rage"><![CDATA[{colour_start|voivode_colour}...{colour_end}]]></entry>
+  <entry id="eternal+str_block_heal_VV_quirk_Rage"><![CDATA[{colour_start|voivode_colour}我再也感觉不到太阳了!让我灭亡!{colour_end}]]></entry>
+  <entry id="eternal+trigger_curio_VV_quirk_Rage"><![CDATA[{colour_start|voivode_colour}旧时代的遗物在它的力量中，我将找到永恒!{colour_end}]]></entry>
+  <entry id="eternal+Shadowplay_bark_target"><![CDATA[邪恶的生物!我不是来自阴影。我就是光!]]></entry>
+
+	<entry id="eternal+str_monster_attack_hungry_eyes"><![CDATA[...]]></entry>
+	
+    <entry id="eternal+str_control_before_turn_succubus"><![CDATA[...]]></entry>
+    <entry id="eternal+str_control_return_succubus"><![CDATA[...]]></entry>	
+	
+	<entry id="eternal+str_attack_friendly_spice_addiction"><![CDATA[...]]></entry>
+	<entry id="eternal+str_consume_item_spice_addiction"><![CDATA[...]]></entry>
+
+  <entry id="eternal+quirk_transition_wos_quirk_1_to_wos_quirk_2"><![CDATA[信徒?在这个秩序存在之前，我是太阳的女祭司!]]></entry>
+  <entry id="eternal+quirk_transition_wos_quirk_2_to_wos_quirk_3"><![CDATA[哦,太阳!欢迎你的女儿再次回来!]]></entry>
+  <entry id="eternal+quirk_transition_wos_quirk_2_to_wos_quirk_3"><![CDATA[哦，天空中强大的鸟，欢迎古老时代的选择者回来!]]></entry>
+  <entry id="eternal+quirk_transition_wos_quirk_3_to_wos_quirk_4"><![CDATA[我能感觉到我祖先的力量!]]></entry>
+  <entry id="eternal+quirk_transition_wos_quirk_4_to_wos_quirk_3"><![CDATA[]]></entry>
+  <entry id="eternal+comic_bark"><![CDATA[我是太阳真正的继承人!]]></entry>
+  <entry id="eternal+comic_bark_quirk"><![CDATA[这个命令在不知不觉中向我的上帝祈祷。]]></entry>
+  <entry id="eternal+comic_bark_quirk"><![CDATA[你管这叫太阳?你真该看看我出生的地方!]]></entry>
+  <entry id="eternal+comic_bark_quirk"><![CDATA[这个附近的社团仍然能感受到我曾经服务过的那个社团的力量]]></entry>
+  <entry id="eternal+bark_praise_sun"><![CDATA[为了守望者。 ]]></entry>
+  <entry id="eternal+bark_praise_sun"><![CDATA[我向你祈祷]]></entry>
+	
+	<entry id="eternal+str_monster_skill_roaming_cultist_bark_1"><![CDATA[...]]></entry>
+	
+	<entry id="eternal+quirk_transition_sels_mind_corruption_I_to_sels_mind_corruption_II"><![CDATA[...]]></entry>
+	<entry id="eternal+quirk_transition_sels_mind_corruption_II_to_sels_mind_corruption_III"><![CDATA[...]]></entry>	
+	<entry id="eternal+sels_clan_leader_insult_barks"><![CDATA[...]]></entry>
+	<entry id="eternal+str_control_before_turn_mind_collector"><![CDATA[...]]></entry>
+	<entry id="eternal+str_control_return_mind_collector"><![CDATA[...]]></entry>	
+	
+    <entry id="eternal+quirk_transition_disease_fungal_passive_to_fungal_active"><![CDATA[...]]></entry>
+
+	<entry id="eternal+str_attack_friendly_pet_cemetery_quirk_04"><![CDATA[...]]></entry>
+ 	<entry id="eternal+str_attack_friendly_pet_cemetery_quirk_08"><![CDATA[...]]></entry>
+   <entry id="eternal+str_bark_pets_estate_flower_bouquet"><![CDATA[...]]></entry>
+	<entry id="eternal+bark_pets_estate_flower_dead"><![CDATA[...]]></entry>
+	<entry id="eternal+bark_pets_estate_flower_burned"><![CDATA[...]]></entry>
+
+	<entry id="eternal+HARL_bark_love"><![CDATA[...]]></entry>
+	<entry id="eternal+HARL_bark_cooties"><![CDATA[...]]></entry>
+	<entry id="eternal+HARL_bark_warts"><![CDATA[...]]></entry>
+	<entry id="eternal+bark_pets_supply_crab_meat"><![CDATA[...]]></entry>
+	
+	<entry id="eternal+pica_bark_trigger_1"><![CDATA[...]]></entry>
+	<entry id="eternal+pica_bark_trigger_2"><![CDATA[...]]></entry>
+	
+	<entry id="eternal+bark_sw_smoke_bomb"><![CDATA[...]]></entry>
+	
+	<entry id="eternal+resc_drink_barrel_1"><![CDATA[...]]></entry>
+
+	<entry id="eternal+pets_bark_trigger_1"><![CDATA[...]]></entry>
+	<entry id="eternal+pets_bark_trigger_2"><![CDATA[...]]></entry>
+	<entry id="eternal+pets_bark_trigger_3"><![CDATA[...]]></entry>
+	<entry id="eternal+pets_bark_trigger_4"><![CDATA[...]]></entry>	
+	
+	<entry id="eternal+barb_ale_item_3"><![CDATA[...]]></entry>
+	<entry id="eternal+barb_ale_item_2"><![CDATA[...]]></entry>
+	<entry id="eternal+barb_ale_item_1"><![CDATA[...]]></entry>	
+	
+    <entry id="eternal+str_comment_ally_hit_flesh_tank"><![CDATA[...]]></entry>
+    <entry id="eternal+str_stress_heal_party_flesh_purity"><![CDATA[...]]></entry>
+    <entry id="eternal+str_stress_heal_self_flesh_joker"><![CDATA[...]]></entry>
+    <entry id="eternal+str_buff_random_party_member_flesh_soother"><![CDATA[...]]></entry>
+    <entry id="eternal+str_buff_random_party_member_flesh_vexing"><![CDATA[...]]></entry>
+
+    <entry id="eternal+str_attack_friendly_flesh_rot"><![CDATA[{colour_start|bleed}...{colour_end}]]></entry>
+    <entry id="eternal+str_random_command_flesh_rot"><![CDATA[...]]></entry>
+    <entry id="eternal+str_stress_heal_self_flesh_rot"><![CDATA[...]]></entry>
+    <entry id="eternal+str_stress_heal_self_flesh_rot"><![CDATA[...]]></entry>	
+    <entry id="eternal+str_heal_self_flesh_rot"><![CDATA[...]]></entry>
+    <entry id="eternal+str_comment_ally_attack_hit_flesh_rot"><![CDATA[{colour_start|set_title}...{colour_end}]]></entry>	
+    <entry id="eternal+str_comment_ally_attack_missed_flesh_rot"><![CDATA[{colour_start|set_title}...{colour_end}]]></entry>
+
+	
+	
+	<entry id="eternal+resc_drink_barrel_1"><![CDATA[那个。。。确实让我感到温暖。]]></entry>
+	
+	
+  <entry id="eternal+str_si_tofu_attack"><![CDATA[它的一个孩子!]]></entry>
+  <entry id="eternal+str_si_tofu_attack"><![CDATA[为什么有个孩子在这儿!?]]></entry>
+  <entry id="eternal+str_wave_dungeon_ship"><![CDATA[肮脏的生物]]></entry>
+  <entry id="eternal+str_wave_dungeon_town"><![CDATA[所以入侵开始了……]]></entry>
+  <entry id="eternal+str_wave_dungeon_town_wave"><![CDATA[不惜一切代价保护无辜者!]]></entry>
+	
+  <entry id="eternal+str_raiju_virtue"><![CDATA[!!]]></entry>
+  <entry id="eternal+str_raiju_affliction"><![CDATA[...]]></entry>
+  
+	 </language>
+</root>

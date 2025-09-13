@@ -1,0 +1,194 @@
+{
+   "loot_tables" :
+   [
+      {
+         "id" : "Astraljk_Loot",
+         "difficulty" : 0,
+         "dungeon" : "",
+         "entries" :
+         [
+            { "type" : "trinket", "chances" : 3, "data" : { "rarity" : "Astraljk_RarityA" }},
+			{ "type" : "table", "chances" : 12, "data" : { "table" : "COM_TREASURE_1" }},
+			{ "type" : "nothing", "chances" : 85, "data" : { }}
+         ]
+      },
+	  {
+         "id" : "Astraljk_LootOmega",
+         "difficulty" : 0,
+         "dungeon" : "",
+         "entries" :
+         [
+            { "type" : "trinket", "chances" : 0, "data" : { "rarity" : "Astraljk_omega" }},
+			{ "type" : "nothing", "chances" : 100, "data" : { }}
+         ]
+      },
+	  {
+         "id" : "Astraljk_LootOmega",
+         "difficulty" : 1,
+         "dungeon" : "",
+         "entries" :
+         [
+            { "type" : "trinket", "chances" : 0, "data" : { "rarity" : "Astraljk_omega" }},
+			{ "type" : "nothing", "chances" : 100, "data" : { }}
+         ]
+      },
+	  {
+         "id" : "Astraljk_LootOmega",
+         "difficulty" : 3,
+         "dungeon" : "",
+         "entries" :
+         [
+            { "type" : "trinket", "chances" : 0, "data" : { "rarity" : "Astraljk_omega" }},
+			{ "type" : "nothing", "chances" : 100, "data" : { }}
+         ]
+      },
+	  {
+         "id" : "Astraljk_LootOmega",
+         "difficulty" : 5,
+         "dungeon" : "",
+         "entries" :
+         [
+            { "type" : "trinket", "chances" : 2, "data" : { "rarity" : "Astraljk_omega" }},
+			{ "type" : "nothing", "chances" : 98, "data" : { }}
+         ]
+      },
+	  {
+         "id" : "Astraljk_LootOmega",
+         "difficulty" : 6,
+         "dungeon" : "",
+         "entries" :
+         [
+            { "type" : "trinket", "chances" : 20, "data" : { "rarity" : "Astraljk_omega" }},
+			{ "type" : "nothing", "chances" : 80, "data" : { }}
+         ]
+      },
+	  {
+         "id" : "Astraljk_OmegaAncestor",
+         "difficulty" : 6,
+         "dungeon" : "",
+         "entries" :
+         [
+            { "type" : "trinket", "chances" : 100, "data" : { "rarity" : "Astraljk_omega" }},
+			{ "type" : "nothing", "chances" : 0, "data" : { }}
+         ]
+      },
+	  {
+         "id" : "Astraljk_MemoryA",
+         "difficulty" : 0,
+         "dungeon" : "",
+         "entries" :
+         [
+            { "type" : "trinket", "chances" : 100, "data" : { "rarity" : "Astraljk_RarityX_M" }},
+			{ "type" : "nothing", "chances" : 1, "data" : { }}
+         ]
+      },
+	  {
+         "id" : "Astraljk_campskill_1_tooltip",
+         "difficulty" : 0,
+         "dungeon" : "",
+         "entries" :
+         [
+			{ "type" : "nothing", "chances" : 0, "data" : { }}
+         ]
+      },
+	  {
+         "id" : "Astraljk_campskill_2_tooltip",
+         "difficulty" : 0,
+         "dungeon" : "",
+         "entries" :
+         [
+            { "type" : "nothing", "chances" : 0, "data" : { }}
+         ]
+      },
+	  {
+         "id" : "Astraljk_campskill_3_tooltip",
+         "difficulty" : 0,
+         "dungeon" : "",
+         "entries" :
+         [
+            { "type" : "nothing", "chances" : 0, "data" : { }}
+         ]
+      },
+      {
+         "id" : "Astraljk_campskill_4_tooltip",
+         "difficulty" : 0,
+         "dungeon" : "",
+         "entries" :
+         [
+            { "type" : "nothing", "chances" : 0, "data" : { }}
+         ]
+      },
+	  {
+         "id" : "Astraljk_campskill_5_tooltip",
+         "difficulty" : 0,
+         "dungeon" : "",
+         "entries" :
+         [
+            { "type" : "nothing", "chances" : 0, "data" : { }}
+         ]
+      },
+	  {
+         "id" : "Astraljk_campskill_6_tooltip",
+         "difficulty" : 0,
+         "dungeon" : "",
+         "entries" :
+         [
+            { "type" : "nothing", "chances" : 0, "data" : { }}
+         ]
+      },
+	  {
+         "id" : "Astraljk_campskill_7_tooltip",
+         "difficulty" : 0,
+         "dungeon" : "",
+         "entries" :
+         [
+            { "type" : "nothing", "chances" : 0, "data" : { }}
+         ]
+      },
+	  {
+         "id" : "Astraljk_campskill_8_tooltip",
+         "difficulty" : 0,
+         "dungeon" : "",
+         "entries" :
+         [
+            { "type" : "nothing", "chances" : 0, "data" : { }}
+         ]
+      },
+	  {
+         "id" : "Astraljk_campskill_9_tooltip",
+         "difficulty" : 0,
+         "dungeon" : "",
+         "entries" :
+         [
+            { "type" : "nothing", "chances" : 0, "data" : { }}
+         ]
+      },
+	  {
+         "id" : "Astraljk_campskill_10_tooltip",
+         "difficulty" : 0,
+         "dungeon" : "",
+         "entries" :
+         [
+            { "type" : "nothing", "chances" : 0, "data" : { }}
+         ]
+      },
+	  {
+         "id" : "Astraljk_campskill_11_tooltip",
+         "difficulty" : 0,
+         "dungeon" : "",
+         "entries" :
+         [
+            { "type" : "nothing", "chances" : 0, "data" : { }}
+         ]
+      },
+	  {
+         "id" : "Astraljk_campskill_12_tooltip",
+         "difficulty" : 0,
+         "dungeon" : "",
+         "entries" :
+         [
+            { "type" : "nothing", "chances" : 0, "data" : { }}
+         ]
+      }
+   ]
+}

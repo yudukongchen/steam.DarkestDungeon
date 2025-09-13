@@ -1,0 +1,4210 @@
+	{
+   "buffs":
+   [
+	  {
+         "id" : "Scourge_DeathDisheal",
+         "stat_type" : "disable_combat_skill_attribute",
+         "stat_sub_type" : "heal",
+         "amount" : 10000,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_DeathDisbuff",
+         "stat_type" : "disable_combat_skill_attribute",
+         "stat_sub_type" : "buff",
+         "amount" : 10000,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_DeathDisdebuff",
+         "stat_type" : "disable_combat_skill_attribute",
+         "stat_sub_type" : "debuff",
+         "amount" : 10000,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_DeathDisbleed",
+         "stat_type" : "disable_combat_skill_attribute",
+         "stat_sub_type" : "bleed",
+         "amount" : 10000,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_DeathDispoison",
+         "stat_type" : "disable_combat_skill_attribute",
+         "stat_sub_type" : "poison",
+         "amount" : 10000,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_DeathDisstun",
+         "stat_type" : "disable_combat_skill_attribute",
+         "stat_sub_type" : "stun",
+         "amount" : 10000,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_DeathDistag",
+         "stat_type" : "disable_combat_skill_attribute",
+         "stat_sub_type" : "tag",
+         "amount" : 10000,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_DeathDisstress",
+         "stat_type" : "disable_combat_skill_attribute",
+         "stat_sub_type" : "stress",
+         "amount" : 10000,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_DeathDismove",
+         "stat_type" : "disable_combat_skill_attribute",
+         "stat_sub_type" : "move",
+         "amount" : 10000,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_DeathDisdisease",
+         "stat_type" : "disable_combat_skill_attribute",
+         "stat_sub_type" : "disease",
+         "amount" : 10000,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_DeathDisguard",
+         "stat_type" : "disable_combat_skill_attribute",
+         "stat_sub_type" : "guard",
+         "amount" : 10000,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  {
+         "id" : "Scourge_QUIRK_DODGE_SIREN",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "defense_rating",
+         "amount" : 300,
+         "remove_if_not_active" : false,
+         "rule_type" : "skill",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "siren_song"
+         }
+      },
+	  {
+         "id" : "Scourge_IMMFX",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "max_hp", 
+         "amount" : -0.01,
+		 "fx" : "buff_fx_g3",
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+			"id": "Scourge_Des_1",
+			"stat_type": "upgrade_discount",
+			"stat_sub_type": "ScourgeDes1",
+			"amount": 1,
+			"has_description" : true,
+			"remove_on_battle_complete" : false,
+			"remove_if_not_active": false,
+			"is_clear_debuff_valid" : false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+	  {
+			"id": "Scourge_Des_2",
+			"stat_type": "upgrade_discount",
+			"stat_sub_type": "ScourgeDes2",
+			"amount": 1,
+			"has_description" : true,
+			"remove_on_battle_complete" : false,
+			"remove_if_not_active": false,
+			"is_clear_debuff_valid" : false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "Scourge_Des_3",
+			"stat_type": "upgrade_discount",
+			"stat_sub_type": "ScourgeDes3",
+			"amount": 1,
+			"has_description" : true,
+			"remove_on_battle_complete" : false,
+			"remove_if_not_active": false,
+			"is_clear_debuff_valid" : false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "Scourge_Des_4",
+			"stat_type": "upgrade_discount",
+			"stat_sub_type": "ScourgeDes4",
+			"amount": 1,
+			"has_description" : true,
+			"remove_on_battle_complete" : false,
+			"remove_if_not_active": false,
+			"is_clear_debuff_valid" : false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "Scourge_Des_5",
+			"stat_type": "upgrade_discount",
+			"stat_sub_type": "ScourgeDes5",
+			"amount": 1,
+			"has_description" : true,
+			"remove_on_battle_complete" : false,
+			"remove_if_not_active": false,
+			"is_clear_debuff_valid" : false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "Scourge_Des_6",
+			"stat_type": "upgrade_discount",
+			"stat_sub_type": "ScourgeDes6",
+			"amount": 1,
+			"has_description" : true,
+			"remove_on_battle_complete" : false,
+			"remove_if_not_active": false,
+			"is_clear_debuff_valid" : false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "Scourge_Des_7",
+			"stat_type": "upgrade_discount",
+			"stat_sub_type": "ScourgeDes7",
+			"amount": 1,
+			"has_description" : true,
+			"remove_on_battle_complete" : false,
+			"remove_if_not_active": false,
+			"is_clear_debuff_valid" : false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "Scourge_Des_8",
+			"stat_type": "upgrade_discount",
+			"stat_sub_type": "ScourgeDes8",
+			"amount": 1,
+			"has_description" : true,
+			"remove_on_battle_complete" : false,
+			"remove_if_not_active": false,
+			"is_clear_debuff_valid" : false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "Scourge_Des_9",
+			"stat_type": "upgrade_discount",
+			"stat_sub_type": "ScourgeDes9",
+			"amount": 1,
+			"has_description" : true,
+			"remove_on_battle_complete" : false,
+			"remove_if_not_active": false,
+			"is_clear_debuff_valid" : false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "Scourge_Des_10",
+			"stat_type": "upgrade_discount",
+			"stat_sub_type": "ScourgeDes10",
+			"amount": 1,
+			"has_description" : true,
+			"remove_on_battle_complete" : false,
+			"remove_if_not_active": false,
+			"is_clear_debuff_valid" : false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "Scourge_Des_11",
+			"stat_type": "upgrade_discount",
+			"stat_sub_type": "ScourgeDes11",
+			"amount": 1,
+			"has_description" : true,
+			"remove_on_battle_complete" : false,
+			"remove_if_not_active": false,
+			"is_clear_debuff_valid" : false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "Scourge_Des_12",
+			"stat_type": "upgrade_discount",
+			"stat_sub_type": "ScourgeDes12",
+			"amount": 1,
+			"has_description" : true,
+			"remove_on_battle_complete" : false,
+			"remove_if_not_active": false,
+			"is_clear_debuff_valid" : false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+         "id" : "Scourge_Charge_Up_1_Tooltip",
+         "stat_type" : "quirk_tag_evolution_duration",
+         "stat_sub_type" : "SG_Charge",
+         "amount" : 33,
+		 "remove_on_battle_complete" : false,
+         "remove_if_not_active" : true,
+		 "is_clear_debuff_valid": false,
+		 "has_description": true,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "Scourge_Charge_Up_2_Tooltip",
+         "stat_type" : "quirk_tag_evolution_duration",
+         "stat_sub_type" : "SG_Charge",
+         "amount" : 66,
+		 "remove_on_battle_complete" : false,
+         "remove_if_not_active" : true,
+		 "is_clear_debuff_valid": false,
+		 "has_description": true,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "Scourge_Charge_Up_3_Tooltip",
+         "stat_type" : "quirk_tag_evolution_duration",
+         "stat_sub_type" : "SG_Charge",
+         "amount" : 99,
+		 "remove_on_battle_complete" : false,
+         "remove_if_not_active" : true,
+		 "is_clear_debuff_valid": false,
+		 "has_description": true,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "Scourge_Charge_Up_4_Tooltip",
+         "stat_type" : "quirk_tag_evolution_duration",
+         "stat_sub_type" : "SG_Charge",
+         "amount" : 4,
+		 "remove_on_battle_complete" : false,
+         "remove_if_not_active" : true,
+		 "is_clear_debuff_valid": false,
+		 "has_description": true,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "Scourge_Charge_Up_5_Tooltip",
+         "stat_type" : "quirk_tag_evolution_duration",
+         "stat_sub_type" : "SG_Charge",
+         "amount" : 5,
+		 "remove_on_battle_complete" : false,
+         "remove_if_not_active" : true,
+		 "is_clear_debuff_valid": false,
+		 "has_description": true,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "Scourge_Charge_Up_6_Tooltip",
+         "stat_type" : "quirk_tag_evolution_duration",
+         "stat_sub_type" : "SG_Charge",
+         "amount" : 6,
+		 "remove_on_battle_complete" : false,
+         "remove_if_not_active" : true,
+		 "is_clear_debuff_valid": false,
+		 "has_description": true,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "Scourge_DazeL1",
+         "stat_type" : "disable_combat_skill_attribute",
+         "stat_sub_type" : "daze",
+         "amount" : -1,
+		 "has_description": false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_DazeL2",
+         "stat_type" : "disable_combat_skill_attribute",
+         "stat_sub_type" : "daze",
+         "amount" : -2,
+		 "has_description": false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_DazeL3",
+         "stat_type" : "disable_combat_skill_attribute",
+         "stat_sub_type" : "daze",
+         "amount" : -3,
+		 "has_description": false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_DazeL4",
+         "stat_type" : "disable_combat_skill_attribute",
+         "stat_sub_type" : "daze",
+         "amount" : -4,
+		 "has_description": false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_DazeL5",
+         "stat_type" : "disable_combat_skill_attribute",
+         "stat_sub_type" : "daze",
+         "amount" : -5,
+		 "has_description": false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_DazeL6",
+         "stat_type" : "disable_combat_skill_attribute",
+         "stat_sub_type" : "daze",
+         "amount" : -6,
+		 "has_description": false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_DisDaze4",
+         "stat_type" : "disable_combat_skill_attribute",
+         "stat_sub_type" : "daze",
+         "amount" : 4,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_DisDaze",
+         "stat_type" : "disable_combat_skill_attribute",
+         "stat_sub_type" : "daze",
+         "amount" : 1,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_DisDaze10000",
+         "stat_type" : "disable_combat_skill_attribute",
+         "stat_sub_type" : "daze",
+         "amount" : 10000,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_GainDaze1",
+         "stat_type" : "disable_combat_skill_attribute",
+         "stat_sub_type" : "daze",
+         "amount" : -1,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_GainDaze2",
+         "stat_type" : "disable_combat_skill_attribute",
+         "stat_sub_type" : "daze",
+         "amount" : -2,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_DisDaze100",
+         "stat_type" : "disable_combat_skill_attribute",
+         "stat_sub_type" : "daze",
+         "amount" : 100,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_DisStress",
+         "stat_type" : "disable_combat_skill_attribute",
+         "stat_sub_type" : "stress",
+         "amount" : 1,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_DisStun",
+         "stat_type" : "disable_combat_skill_attribute",
+         "stat_sub_type" : "stun",
+         "amount" : 1,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_DisBleed",
+         "stat_type" : "disable_combat_skill_attribute",
+         "stat_sub_type" : "bleed",
+         "amount" : 10000,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_DisPoison",
+         "stat_type" : "disable_combat_skill_attribute",
+         "stat_sub_type" : "poison",
+         "amount" : 10000,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_DisGuard",
+         "stat_type" : "disable_combat_skill_attribute",
+         "stat_sub_type" : "guard",
+         "amount" : 10000,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_GainGuard",
+         "stat_type" : "disable_combat_skill_attribute",
+         "stat_sub_type" : "guard",
+         "amount" : -100000,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_IGNP",
+         "stat_type" : "ignore_protection",
+         "stat_sub_type" : "", 
+         "amount" : 1,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_IGNP50",
+         "stat_type" : "ignore_protection",
+         "stat_sub_type" : "", 
+         "amount" : 0.5,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_IGST",
+         "stat_type" : "ignore_stealth",
+         "stat_sub_type" : "", 
+         "amount" : 1,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  
+	  
+	  
+	  {
+         "id" : "Scourge_ACC5",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "attack_rating", 
+         "amount" : 0.05,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_SPD4",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "speed_rating", 
+         "amount" : 4,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_SPDL6",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "speed_rating", 
+         "amount" : -6,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_DamageHealL100",
+         "stat_type" : "hp_heal_received_percent",
+         "stat_sub_type" : "damage_heal", 
+         "amount" : -1,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_DMGRec10",
+         "stat_type" : "damage_received_percent",
+         "stat_sub_type" : "", 
+         "amount" : 0.1,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_DMGRec10C",
+         "stat_type" : "damage_received_percent",
+         "stat_sub_type" : "", 
+         "amount" : 0.1,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "in_mode",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Scourge_C"
+         }
+	  },
+	  {
+         "id" : "Scourge_DMGRec15",
+         "stat_type" : "damage_received_percent",
+         "stat_sub_type" : "", 
+         "amount" : 0.15,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_DMGRec15_C",
+         "stat_type" : "damage_received_percent",
+         "stat_sub_type" : "", 
+         "amount" : 0.15,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "in_mode",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Scourge_C"
+         }
+	  },
+	  {
+         "id" : "Scourge_DMGRec15A",
+         "stat_type" : "damage_received_percent",
+         "stat_sub_type" : "", 
+         "amount" : 0.15,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_DMGF25",
+         "stat_type" : "damage_reflect_percent",
+         "stat_sub_type" : "", 
+         "amount" : 0.25,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_DMGF25Tri",
+         "stat_type" : "damage_reflect_percent",
+         "stat_sub_type" : "", 
+         "amount" : 0.25,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_DMGF30",
+         "stat_type" : "damage_reflect_percent",
+         "stat_sub_type" : "", 
+         "amount" : 0.3,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_Heal50",
+         "stat_type" : "hp_heal_percent",
+         "stat_sub_type" : "", 
+         "amount" : 0.5,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_DamageHeal50",
+         "stat_type" : "hp_heal_received_percent",
+         "stat_sub_type" : "damage_heal", 
+         "amount" : 0.5,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_Crit4000",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "crit_chance", 
+         "amount" : 40,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_Bleed4000",
+         "stat_type" : "bleed_chance",
+         "stat_sub_type" : "", 
+         "amount" : 40,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_Poison4000",
+         "stat_type" : "poison_chance",
+         "stat_sub_type" : "", 
+         "amount" : 40,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_Stun4000",
+         "stat_type" : "stun_chance",
+         "stat_sub_type" : "", 
+         "amount" : 40,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_Debuff4000",
+         "stat_type" : "debuff_chance",
+         "stat_sub_type" : "", 
+         "amount" : 40,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  
+	  
+	  {
+         "id" : "Scourge_DMGRec30",
+         "stat_type" : "damage_received_percent",
+         "stat_sub_type" : "", 
+         "amount" : 0.30,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_DMGRec30A",
+         "stat_type" : "damage_received_percent",
+         "stat_sub_type" : "", 
+         "amount" : 0.30,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_DMGF50",
+         "stat_type" : "damage_reflect_percent",
+         "stat_sub_type" : "", 
+         "amount" : 0.5,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_DamageHeal100",
+         "stat_type" : "hp_heal_received_percent",
+         "stat_sub_type" : "damage_heal", 
+         "amount" : 1,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_DamageHeal150",
+         "stat_type" : "hp_heal_received_percent",
+         "stat_sub_type" : "damage_heal", 
+         "amount" : 1.5,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_Crit8000",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "crit_chance", 
+         "amount" : 80,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_Bleed8000",
+         "stat_type" : "bleed_chance",
+         "stat_sub_type" : "", 
+         "amount" : 80,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_Poison8000",
+         "stat_type" : "poison_chance",
+         "stat_sub_type" : "", 
+         "amount" : 80,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_Stun8000",
+         "stat_type" : "stun_chance",
+         "stat_sub_type" : "", 
+         "amount" : 80,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_Debuff8000",
+         "stat_type" : "debuff_chance",
+         "stat_sub_type" : "", 
+         "amount" : 80,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_Crit100000",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "crit_chance", 
+         "amount" : 10000,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  
+	  {
+         "id" : "Scourge_Quirk_PartySpL100",
+         "stat_type" : "party_surprise_chance",
+         "stat_sub_type" : "", 
+         "amount" : -1,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_Quirk_MonsterSp25",
+         "stat_type" : "monster_surprise_chance",
+         "stat_sub_type" : "", 
+         "amount" : 0.25,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_Quirk_PoisonRecL33",
+         "stat_type" : "hp_dot_poison_amount_received_percent",
+         "stat_sub_type" : "", 
+         "amount" : -0.33,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_Quirk_BleedRecL33",
+         "stat_type" : "hp_dot_bleed_amount_received_percent",
+         "stat_sub_type" : "", 
+         "amount" : -0.33,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_Quirk_DMGH10VsStealth",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high", 
+         "amount" : 0.1,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "target_is_stealthed",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_Quirk_DMGL10VsStealth",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low", 
+         "amount" : 0.1,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "target_is_stealthed",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_Quirk_ACC20VsStealth",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "attack_rating", 
+         "amount" : 0.2,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "target_is_stealthed",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_Quirk_StressRec50",
+         "stat_type" : "stress_dmg_received_percent",
+         "stat_sub_type" : "", 
+         "amount" : 0.5,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_Quirk_StressHealRec150",
+         "stat_type" : "stress_heal_received_percent",
+         "stat_sub_type" : "", 
+         "amount" : 1.5,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_PROTL33",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "protection_rating", 
+         "amount" : -0.33,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_DMGHL20",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high", 
+         "amount" : -0.2,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_DMGLL20",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low", 
+         "amount" : -0.2,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_AntiLifeSteal_33",
+         "stat_type" : "hp_heal_received_percent",
+         "stat_sub_type" : "damage_heal", 
+         "amount" : -1,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "Scourge_AntiLifeSteal_66",
+         "stat_type" : "hp_heal_received_percent",
+         "stat_sub_type" : "damage_heal", 
+         "amount" : -1.5,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "Scourge_AntiLifeSteal_99",
+         "stat_type" : "hp_heal_received_percent",
+         "stat_sub_type" : "damage_heal", 
+         "amount" : -2,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "Scourge_AntiLifeSteal_NO",
+         "stat_type" : "hp_heal_received_percent",
+         "stat_sub_type" : "damage_heal", 
+         "amount" : -10,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "Scourge_PROTL20",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "protection_rating", 
+         "amount" : -0.2,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_BleedRecL500",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "bleed", 
+         "amount" : -5,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_PoisonRecL500",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "poison", 
+         "amount" : -5,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_BleedRecL200",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "bleed", 
+         "amount" : -2,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_PoisonRecL200",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "poison", 
+         "amount" : -2,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_StunRecL200",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "stun", 
+         "amount" : -2,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_PoisonAmount20",
+         "stat_type" : "hp_dot_poison_amount_received_percent",
+         "stat_sub_type" : "", 
+         "amount" : 0.2,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_BleedAmount20",
+         "stat_type" : "hp_dot_bleed_amount_received_percent",
+         "stat_sub_type" : "", 
+         "amount" : 0.2,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_DMGHL10",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high", 
+         "amount" : -0.1,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_DMGLL10",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low", 
+         "amount" : -0.1,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_ACCL10",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "attack_rating", 
+         "amount" : -0.1,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_DEFL10",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "defense_rating", 
+         "amount" : -0.1,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_DMGHL15",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high", 
+         "amount" : -0.15,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_DMGLL15",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low", 
+         "amount" : -0.15,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_ACCL15",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "attack_rating", 
+         "amount" : -0.15,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_DEFL15",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "defense_rating", 
+         "amount" : -0.15,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_DMGH5",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high", 
+         "amount" : 0.05,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_DMGL5",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low", 
+         "amount" : 0.05,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_DMGH1",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "damage_high", 
+         "amount" : 1,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_DMGL1",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "damage_low", 
+         "amount" : 1,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_DMGH2",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "damage_high", 
+         "amount" : 2,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_DMGL2",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "damage_low", 
+         "amount" : 2,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_NOStress",
+         "stat_type" : "disable_combat_skill_attribute",
+         "stat_sub_type" : "stress", 
+         "amount" : 10,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_DMGRec5",
+         "stat_type" : "damage_received_percent",
+         "stat_sub_type" : "", 
+         "amount" : 0.05,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_PROT15",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "protection_rating", 
+         "amount" : 0.15,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_PROT50",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "protection_rating", 
+         "amount" : 0.5,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_PROTL35",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "protection_rating", 
+         "amount" : -0.35,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_PROTL50",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "protection_rating", 
+         "amount" : -0.5,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_StressL10",
+         "stat_type" : "stress_dmg_received_percent",
+         "stat_sub_type" : "", 
+         "amount" : -0.1,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_PoisonAmountL25",
+         "stat_type" : "hp_dot_poison_amount_percent",
+         "stat_sub_type" : "", 
+         "amount" : -0.25,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_BleedAmountL25",
+         "stat_type" : "hp_dot_bleed_amount_percent",
+         "stat_sub_type" : "", 
+         "amount" : -0.25,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_PoisonAmount25",
+         "stat_type" : "hp_dot_poison_amount_percent",
+         "stat_sub_type" : "", 
+         "amount" : 0.25,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_BleedAmount25",
+         "stat_type" : "hp_dot_bleed_amount_percent",
+         "stat_sub_type" : "", 
+         "amount" : 0.25,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_PoisonAmount33Des",
+         "stat_type" : "hp_dot_poison_amount_percent",
+         "stat_sub_type" : "", 
+         "amount" : 0.33,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_BleedAmount33Des",
+         "stat_type" : "hp_dot_bleed_amount_percent",
+         "stat_sub_type" : "", 
+         "amount" : 0.33,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_PoisonAmount33",
+         "stat_type" : "hp_dot_poison_amount_percent",
+         "stat_sub_type" : "", 
+         "amount" : 0.33,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_BleedAmount33",
+         "stat_type" : "hp_dot_bleed_amount_percent",
+         "stat_sub_type" : "", 
+         "amount" : 0.33,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_PoisonAmount50",
+         "stat_type" : "hp_dot_poison_amount_received_percent",
+         "stat_sub_type" : "", 
+         "amount" : 0.5,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_BleedAmount50",
+         "stat_type" : "hp_dot_bleed_amount_received_percent",
+         "stat_sub_type" : "", 
+         "amount" : 0.5,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_Heal15",
+         "stat_type" : "hp_heal_percent",
+         "stat_sub_type" : "", 
+         "amount" : 0.15,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_HealL33",
+         "stat_type" : "hp_heal_percent",
+         "stat_sub_type" : "", 
+         "amount" : -0.33,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_DMGRecL200",
+         "stat_type" : "damage_received_percent",
+         "stat_sub_type" : "", 
+         "amount" : -2,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_DMGRec20",
+         "stat_type" : "damage_received_percent",
+         "stat_sub_type" : "", 
+         "amount" : 0.2,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	 {
+         "id" : "Scourge_DMGRec25",
+         "stat_type" : "damage_received_percent",
+         "stat_sub_type" : "", 
+         "amount" : 0.25,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_Rec50Stun",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "stun", 
+         "amount" : 0.50,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_Rec50Move",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "move", 
+         "amount" : 0.50,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_Rec50Poison",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "poison", 
+         "amount" : 0.50,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_Rec50Bleed",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "bleed", 
+         "amount" : 0.50,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_Rec50Debuff",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "debuff", 
+         "amount" : 0.50,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  
+	  {
+         "id" : "Scourge_Rec70Stun",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "stun", 
+         "amount" : 0.70,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_Rec70Move",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "move", 
+         "amount" : 0.70,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_Rec70Poison",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "poison", 
+         "amount" : 0.70,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_Rec70Bleed",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "bleed", 
+         "amount" : 0.70,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_Rec70Debuff",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "debuff", 
+         "amount" : 0.70,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  
+	  {
+         "id" : "Scourge_Rec90Stun",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "stun", 
+         "amount" : 0.90,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_Rec90Move",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "move", 
+         "amount" : 0.90,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_Rec90Poison",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "poison", 
+         "amount" : 0.90,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_Rec90Bleed",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "bleed", 
+         "amount" : 0.90,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_Rec90Debuff",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "debuff", 
+         "amount" : 0.90,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  
+	  {
+         "id" : "Scourge_Rec110Stun",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "stun", 
+         "amount" : 0.110,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_Rec110Move",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "move", 
+         "amount" : 0.110,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_Rec110Poison",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "poison", 
+         "amount" : 0.110,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_Rec110Bleed",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "bleed", 
+         "amount" : 0.110,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_Rec110Debuff",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "debuff", 
+         "amount" : 0.110,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+
+	  {
+         "id" : "Scourge_Rec130Stun",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "stun", 
+         "amount" : 0.130,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_Rec130Move",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "move", 
+         "amount" : 0.130,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_Rec130Poison",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "poison", 
+         "amount" : 0.130,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_Rec130Bleed",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "bleed", 
+         "amount" : 0.130,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_Rec130Debuff",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "debuff", 
+         "amount" : 0.130,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  
+	  {
+         "id" : "Scourge_DMGH40VsTag",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high", 
+         "amount" : 0.4,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "actorStatus",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "tagged"
+         }
+	  },
+	  {
+         "id" : "Scourge_DMGL40VsTag",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low", 
+         "amount" : 0.4,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "actorStatus",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "tagged"
+         }
+	  },
+	  {
+         "id" : "Scourge_DMGH40VsBleed",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high", 
+         "amount" : 0.4,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "actorStatus",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "bleeding"
+         }
+	  },
+	  {
+         "id" : "Scourge_DMGL40VsBleed",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low", 
+         "amount" : 0.4,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "actorStatus",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "bleeding"
+         }
+	  },
+	  {
+         "id" : "Scourge_DMGH40VsPoison",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high", 
+         "amount" : 0.4,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "actorStatus",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "poisoned"
+         }
+	  },
+	  {
+         "id" : "Scourge_DMGL40VsPoison",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low", 
+         "amount" : 0.4,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "actorStatus",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "poisoned"
+         }
+	  },
+	  {
+         "id" : "Scourge_DMGH40VsStun",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high", 
+         "amount" : 0.4,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "actorStatus",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "stunned"
+         }
+	  },
+	  {
+         "id" : "Scourge_DMGL40VsStun",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low", 
+         "amount" : 0.4,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "actorStatus",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "stunned"
+         }
+	  },
+	  {
+         "id" : "Scourge_CRITRecL100",
+         "stat_type" : "crit_received_chance",
+         "stat_sub_type" : "", 
+         "amount" : -1,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_SPEED25",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "speed_rating", 
+         "amount" : 0.25,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_DEFL45",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "speed_rating", 
+         "amount" : -0.45,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_DMGHL50",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high", 
+         "amount" : -0.5,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_DMGLL50",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low", 
+         "amount" : -0.5,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_DMGH50",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high", 
+         "amount" : 0.5,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_DMGL50",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low", 
+         "amount" : 0.5,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_DMGHL85Rip",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high", 
+         "amount" : -0.85,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "riposte",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_DMGLL85Rip",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low", 
+         "amount" : -0.85,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "riposte",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_DMGHL500",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high", 
+         "amount" : -5,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_DMGLL500",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low", 
+         "amount" : -5,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_DMGRecL50",
+         "stat_type" : "damage_received_percent",
+         "stat_sub_type" : "", 
+         "amount" : -0.5,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_DMGRecL500",
+         "stat_type" : "damage_received_percent",
+         "stat_sub_type" : "", 
+         "amount" : -5,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "in_mode",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Scourge_C"
+         }
+	  },
+	  {
+         "id" : "Scourge_DMGRec500IfGuard",
+         "stat_type" : "damage_received_percent",
+         "stat_sub_type" : "", 
+         "amount" : 5,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "is_guarding",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_DMGFL500C",
+         "stat_type" : "damage_reflect_percent",
+         "stat_sub_type" : "", 
+         "amount" : -5,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "in_mode",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Scourge_C"
+         }
+	  },
+	  {
+         "id" : "Scourge_DMGFL500",
+         "stat_type" : "damage_reflect_percent",
+         "stat_sub_type" : "", 
+         "amount" : -5,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_NOGUARD",
+         "stat_type" : "guard_blocked",
+         "stat_sub_type" : "", 
+         "amount" : 1,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "in_mode",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Scourge_C"
+         }
+	  },
+	  {
+         "id" : "Scourge_GCH_brigand_barrel",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high", 
+         "amount" : 1,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "actor_base_class",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "brigand_barrel"
+         }
+	  },
+	  {
+         "id" : "Scourge_GCH_pew_small",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high", 
+         "amount" : 1,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "actor_base_class",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "pew_small"
+         }
+	  },
+	  {
+         "id" : "Scourge_GCH_pew_medium",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high", 
+         "amount" : 1,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "actor_base_class",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "pew_medium"
+         }
+	  },
+	  {
+         "id" : "Scourge_GCH_pew_large",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high", 
+         "amount" : 1,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "actor_base_class",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "pew_large"
+         }
+	  },
+	  {
+         "id" : "Scourge_GCH_cauldron_full",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high", 
+         "amount" : 1,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "actor_base_class",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "cauldron_full"
+         }
+	  },
+	  {
+         "id" : "Scourge_GCH_brigand_cannon",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high", 
+         "amount" : 1,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "actor_base_class",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "brigand_cannon"
+         }
+	  },
+	  {
+         "id" : "Scourge_GCH_pyre_full",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high", 
+         "amount" : 1,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "actor_base_class",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "pyre_full"
+         }
+	  },
+	  {
+         "id" : "Scourge_GCH_body_average",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high", 
+         "amount" : 1,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "actor_base_class",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "body_average"
+         }
+	  },
+	  {
+         "id" : "Scourge_GCH_body_bloated",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high", 
+         "amount" : 1,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "actor_base_class",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "body_bloated"
+         }
+	  },
+	  {
+         "id" : "Scourge_GCH_body_emaciated",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high", 
+         "amount" : 1,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "actor_base_class",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "body_emaciated"
+         }
+	  },
+	  {
+         "id" : "Scourge_GCH_STONEWORK",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high", 
+         "amount" : 1,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "monsterType",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "stonework"
+         }
+	  },
+	  {
+         "id" : "Scourge_GCH_HUSK",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high", 
+         "amount" : 1,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "monsterType",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "husk"
+         }
+	  },
+	  
+	  {
+         "id" : "Scourge_GCL_brigand_barrel",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low", 
+         "amount" : 1,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "actor_base_class",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "brigand_barrel"
+         }
+	  },
+	  {
+         "id" : "Scourge_GCL_pew_small",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low", 
+         "amount" : 1,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "actor_base_class",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "pew_small"
+         }
+	  },
+	  {
+         "id" : "Scourge_GCL_pew_medium",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low", 
+         "amount" : 1,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "actor_base_class",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "pew_medium"
+         }
+	  },
+	  {
+         "id" : "Scourge_GCL_pew_large",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low", 
+         "amount" : 1,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "actor_base_class",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "pew_large"
+         }
+	  },
+	  {
+         "id" : "Scourge_GCL_cauldron_full",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low", 
+         "amount" : 1,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "actor_base_class",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "cauldron_full"
+         }
+	  },
+	  {
+         "id" : "Scourge_GCL_brigand_cannon",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low", 
+         "amount" : 1,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "actor_base_class",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "brigand_cannon"
+         }
+	  },
+	  {
+         "id" : "Scourge_GCL_pyre_full",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low", 
+         "amount" : 1,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "actor_base_class",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "pyre_full"
+         }
+	  },
+	  {
+         "id" : "Scourge_GCL_body_average",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low", 
+         "amount" : 1,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "actor_base_class",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "body_average"
+         }
+	  },
+	  {
+         "id" : "Scourge_GCL_body_bloated",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low", 
+         "amount" : 1,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "actor_base_class",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "body_bloated"
+         }
+	  },
+	  {
+         "id" : "Scourge_GCL_body_emaciated",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low", 
+         "amount" : 1,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "actor_base_class",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "body_emaciated"
+         }
+	  },
+	  {
+         "id" : "Scourge_GCL_STONEWORK",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low", 
+         "amount" : 1,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "monsterType",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "stonework"
+         }
+	  },
+	  {
+         "id" : "Scourge_GCL_HUSK",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low", 
+         "amount" : 1,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "monsterType",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "husk"
+         }
+	  },
+	  {
+         "id" : "Scourge_DMGH75VsStun",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high", 
+         "amount" : 0.75,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "actorStatus",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "stunned"
+         }
+	  },
+	  {
+         "id" : "Scourge_DMGL75VsStun",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low", 
+         "amount" : 0.75,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "actorStatus",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "stunned"
+         }
+	  },
+	  {
+         "id" : "Scourge_DMGH25VsBleed",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high", 
+         "amount" : 0.25,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "actorStatus",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "bleeding"
+         }
+	  },
+	  {
+         "id" : "Scourge_DMGL25VsBleed",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low", 
+         "amount" : 0.25,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "actorStatus",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "bleeding"
+         }
+	  },
+	  {
+         "id" : "Scourge_DMGH25VsPoison",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high", 
+         "amount" : 0.25,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "actorStatus",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "poisoned"
+         }
+	  },
+	  {
+         "id" : "Scourge_DMGL25VsPoison",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low", 
+         "amount" : 0.25,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "actorStatus",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "poisoned"
+         }
+	  },
+	  {
+         "id" : "Scourge_DMGHL50SK10",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high", 
+         "amount" : -0.5,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "skill",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Scourge_Skill_10"
+         }
+	  },
+	  {
+         "id" : "Scourge_DMGLL50SK10",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low", 
+         "amount" : -0.5,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "skill",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Scourge_Skill_10"
+         }
+	  },
+	  {
+         "id" : "Scourge_DMGH15SK1",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high", 
+         "amount" : 0.15,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "skill",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Scourge_Skill_1"
+         }
+	  },
+	  {
+         "id" : "Scourge_DMGL15SK1",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low", 
+         "amount" : 0.15,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "skill",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Scourge_Skill_1"
+         }
+	  },
+	  {
+         "id" : "Scourge_DMGH15SK2",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high", 
+         "amount" : 0.15,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "skill",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Scourge_Skill_2"
+         }
+	  },
+	  {
+         "id" : "Scourge_DMGL15SK2",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low", 
+         "amount" : 0.15,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "skill",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Scourge_Skill_2"
+         }
+	  },
+	  {
+         "id" : "Scourge_DMGH15SK3",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high", 
+         "amount" : 0.15,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "skill",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Scourge_Skill_3"
+         }
+	  },
+	  {
+         "id" : "Scourge_DMGL15SK3",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low", 
+         "amount" : 0.15,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "skill",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Scourge_Skill_3"
+         }
+	  },
+	  {
+         "id" : "Scourge_DMGHL20SK4",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high", 
+         "amount" : -0.2,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "skill",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Scourge_Skill_4"
+         }
+	  },
+	  {
+         "id" : "Scourge_DMGLL20SK4",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low", 
+         "amount" : -0.2,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "skill",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Scourge_Skill_4"
+         }
+	  },
+	  {
+         "id" : "Scourge_DMGHL20SK5",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high", 
+         "amount" : -0.2,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "skill",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Scourge_Skill_5"
+         }
+	  },
+	  {
+         "id" : "Scourge_DMGLL20SK5",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low", 
+         "amount" : -0.2,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "skill",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Scourge_Skill_5"
+         }
+	  },
+	  {
+         "id" : "Scourge_DMGHL20SK6",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high", 
+         "amount" : -0.2,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "skill",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Scourge_Skill_6"
+         }
+	  },
+	  {
+         "id" : "Scourge_DMGLL20SK6",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low", 
+         "amount" : -0.2,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "skill",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Scourge_Skill_6"
+         }
+	  },
+	  {
+         "id" : "Scourge_ACCL30",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "attack_rating", 
+         "amount" : -0.3,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_ACC30",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "attack_rating", 
+         "amount" : 0.3,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Scourge_DMGHL25SK1",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high", 
+         "amount" : -0.25,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "skill",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Scourge_Skill_1"
+         }
+	  },
+	  {
+         "id" : "Scourge_DMGLL25SK1",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low", 
+         "amount" : -0.25,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "skill",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Scourge_Skill_1"
+         }
+	  },
+	  {
+         "id" : "Scourge_DMGHL25SK2",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high", 
+         "amount" : -0.25,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "skill",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Scourge_Skill_2"
+         }
+	  },
+	  {
+         "id" : "Scourge_DMGLL25SK2",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low", 
+         "amount" : -0.25,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "skill",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Scourge_Skill_2"
+         }
+	  },
+	  {
+         "id" : "Scourge_DMGHL25SK3",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high", 
+         "amount" : -0.25,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "skill",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Scourge_Skill_3"
+         }
+	  },
+	  {
+         "id" : "Scourge_DMGLL25SK3",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low", 
+         "amount" : -0.25,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "skill",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Scourge_Skill_3"
+         }
+	  },
+	  {
+         "id" : "Scourge_DMGH35SK4",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high", 
+         "amount" : 0.35,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "skill",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Scourge_Skill_4"
+         }
+	  },
+	  {
+         "id" : "Scourge_DMGL35SK4",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low", 
+         "amount" : 0.35,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "skill",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Scourge_Skill_4"
+         }
+	  },
+	  {
+         "id" : "Scourge_DMGH35SK5",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high", 
+         "amount" : 0.35,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "skill",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Scourge_Skill_5"
+         }
+	  },
+	  {
+         "id" : "Scourge_DMGL35SK5",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low", 
+         "amount" : 0.35,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "skill",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Scourge_Skill_5"
+         }
+	  },
+	  {
+         "id" : "Scourge_DMGH35SK6",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high", 
+         "amount" : 0.35,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "skill",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Scourge_Skill_6"
+         }
+	  },
+	  {
+         "id" : "Scourge_DMGL35SK6",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low", 
+         "amount" : 0.35,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "skill",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Scourge_Skill_6"
+         }
+	  },
+	  
+	  
+	  
+	  {
+         "id" : "Scourge_riposte",
+         "stat_type" : "riposte",
+         "stat_sub_type" : "",
+         "amount" : 1,
+		 "has_description": false,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+      {
+         "id": "Scourge_RiposteOnMiss",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "riposte_on_miss_chance",
+         "amount" : 1.0,
+         "has_description" : false,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id": "Scourge_RiposteOnHit",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "riposte_on_hit_chance",
+         "amount" : 1.0,
+         "has_description" : false,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "Scourge_DMGH10VsBleed",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "damage_high", 
+         "amount" : 10,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "actorStatus",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "bleeding"
+         }
+	  },
+	  {
+         "id" : "Scourge_DMGL10VsBleed",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "damage_low", 
+         "amount" : 10,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "actorStatus",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "bleeding"
+         }
+	  },
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  {
+         "id" : "Scourge_DotHpHeal10",
+         "stat_type" : "hp_dot_heal",
+         "stat_sub_type" : "",
+         "amount" : 10,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "Scourge_CAMP_IGNP20",
+         "stat_type" : "ignore_protection",
+         "stat_sub_type" : "",
+         "amount" : 0.2,
+		 "duration" : 4,
+         "duration_type" : "combat_end",
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "Scourge_CAMP_CRIT7",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "crit_chance",
+         "amount" : 0.07,
+		 "duration" : 4,
+         "duration_type" : "combat_end",
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "Scourge_CAMP_DEF10",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "defense_rating",
+         "amount" : 0.1,
+		 "duration" : 4,
+         "duration_type" : "combat_end",
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "Scourge_CAMP_PROT10",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "protection_rating",
+         "amount" : 0.1,
+		 "duration" : 4,
+         "duration_type" : "combat_end",
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      }
+   ]
+}

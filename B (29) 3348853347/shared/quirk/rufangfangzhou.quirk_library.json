@@ -1,0 +1,637 @@
+{
+   "quirks":
+   [
+      {
+         "id" : "quirks_Xiezhen",
+         "show_explicit_buff_description" : true,
+         "show_flavor_description" : true,
+         "show_explicit_curio_tag_description" : false,
+         "random_chance" : 0,
+         "is_positive" : true,
+         "is_disease" : false,
+         "classification" : "mental",
+         "incompatible_quirks" : 
+         [
+		 ],
+         "curio_tag" : "",
+         "curio_tag_chance" : 0.0,
+         "keep_loot" : false,
+         "buffs" : 
+         [
+         "Xiezhen_1",
+		 "Xiezhen_2",
+		 "Xiezhen_3",
+		 "Xiezhen_4",
+		 "Xiezhen_5",
+		 "Xiezhen_6"
+         ],
+		 "tags":
+         [
+         ],
+         "can_modify_in_activity" : true,
+		 "can_remove_with_camping_skill" : false,
+         "can_be_replaced_by_new_quirk" : false,
+		 "slot_size" : 1
+      },
+
+ 	{
+         "id" : "quirks_Xiezhen1",
+         "show_explicit_buff_description" : true,
+         "show_flavor_description" : true,
+         "show_explicit_curio_tag_description" : false,
+         "random_chance" : 0,
+         "is_positive" : true,
+         "is_disease" : false,
+         "classification" : "mental",
+         "incompatible_quirks" : 
+         [
+		 ],
+         "curio_tag" : "",
+         "curio_tag_chance" : 0.0,
+         "keep_loot" : false,
+         "buffs" : 
+         [
+		 "Xiezhen_8",
+		 "Xiezhen_9",
+		 "Xiezhen_10",
+		 "Xiezhen_5",
+		 "Xiezhen_6"
+         ],
+		 "tags":
+         [
+         ],
+         "can_modify_in_activity" : true,
+		 "can_remove_with_camping_skill" : false,
+         "can_be_replaced_by_new_quirk" : false,
+		 "slot_size" : 1
+      },
+
+ 	{
+         "id" : "quirks_Xiezhen2",
+         "show_explicit_buff_description" : true,
+         "show_flavor_description" : true,
+         "show_explicit_curio_tag_description" : false,
+         "random_chance" : 0,
+         "is_positive" : false,
+         "is_disease" : false,
+         "classification" : "mental",
+         "incompatible_quirks" : 
+         [
+		 ],
+         "curio_tag" : "",
+         "curio_tag_chance" : 0.0,
+         "keep_loot" : false,
+         "buffs" : 
+         [
+         "Xiezhen_1",
+		 "Xiezhen_8",
+		 "Xiezhen_13",
+		 "Xiezhen_11",
+		 "Xiezhen_12"
+         ],
+		 "tags":
+         [
+         ],
+         "can_modify_in_activity" : true,
+		 "can_remove_with_camping_skill" : false,
+         "can_be_replaced_by_new_quirk" : false,
+		 "slot_size" : 1
+      },
+ 	{
+         "id" : "quirks_Xiezhen3",
+         "show_explicit_buff_description" : true,
+         "show_flavor_description" : true,
+         "show_explicit_curio_tag_description" : false,
+         "random_chance" : 0,
+         "is_positive" : true,
+         "is_disease" : false,
+         "classification" : "mental",
+         "incompatible_quirks" : 
+         [
+		 ],
+         "curio_tag" : "",
+         "curio_tag_chance" : 0.0,
+         "keep_loot" : false,
+         "buffs" : 
+         [
+		 "Xiezhen_25",
+		 "Xiezhen_26",
+		 "Xiezhen_16",
+		 "Xiezhen_15",
+		 "Xiezhen_14"
+         ],
+		 "tags":
+         [
+         ],
+         "can_modify_in_activity" : true,
+		 "can_remove_with_camping_skill" : false,
+         "can_be_replaced_by_new_quirk" : false,
+		 "slot_size" : 1
+      },
+ 	{
+         "id" : "quirks_Xiezhen4",
+         "show_explicit_buff_description" : true,
+         "show_flavor_description" : true,
+         "show_explicit_curio_tag_description" : false,
+         "random_chance" : 0,
+         "is_positive" : true,
+         "is_disease" : false,
+         "classification" : "mental",
+         "incompatible_quirks" : 
+         [
+		 ],
+         "curio_tag" : "",
+         "curio_tag_chance" : 0.0,
+         "keep_loot" : false,
+         "buffs" : 
+         [
+         "Xiezhen_1",
+		 "Xiezhen_4",
+		 "Xiezhen_20",
+		 "Xiezhen_21",
+		 "Xiezhen_22",
+		 "Xiezhen_17"
+         ],
+		 "tags":
+         [
+         ],
+         "can_modify_in_activity" : true,
+		 "can_remove_with_camping_skill" : false,
+         "can_be_replaced_by_new_quirk" : false,
+		 "slot_size" : 1
+      },
+ 	{
+         "id" : "quirks_Xiezhen5",
+         "show_explicit_buff_description" : true,
+         "show_flavor_description" : true,
+         "show_explicit_curio_tag_description" : false,
+         "random_chance" : 0,
+         "is_positive" : true,
+         "is_disease" : false,
+         "classification" : "mental",
+         "incompatible_quirks" : 
+         [
+		 ],
+         "curio_tag" : "",
+         "curio_tag_chance" : 0.0,
+         "keep_loot" : false,
+         "buffs" : 
+         [
+         "Xiezhen_9",
+		 "Xiezhen_10",
+		 "Xiezhen_15",
+		 "Xiezhen_13",
+		 "Xiezhen_6",
+		 "Xiezhen_17"
+         ],
+		 "tags":
+         [
+         ],
+         "can_modify_in_activity" : true,
+		 "can_remove_with_camping_skill" : false,
+         "can_be_replaced_by_new_quirk" : false,
+		 "slot_size" : 1
+      },
+ 	{
+         "id" : "quirks_Xiezhen6",
+         "show_explicit_buff_description" : true,
+         "show_flavor_description" : true,
+         "show_explicit_curio_tag_description" : false,
+         "random_chance" : 0,
+         "is_positive" : true,
+         "is_disease" : false,
+         "classification" : "mental",
+         "incompatible_quirks" : 
+         [
+		 ],
+         "curio_tag" : "",
+         "curio_tag_chance" : 0.0,
+         "keep_loot" : false,
+         "buffs" : 
+         [
+         "Xiezhen_1",
+		 "Xiezhen_8",
+		 "Xiezhen_5",
+		 "Xiezhen_23",
+		 "Xiezhen_18"
+         ],
+		 "tags":
+         [
+         ],
+         "can_modify_in_activity" : true,
+		 "can_remove_with_camping_skill" : false,
+         "can_be_replaced_by_new_quirk" : false,
+		 "slot_size" : 1
+      },
+ 	{
+         "id" : "quirks_Xiezhen7",
+         "show_explicit_buff_description" : true,
+         "show_flavor_description" : true,
+         "show_explicit_curio_tag_description" : false,
+         "random_chance" : 0,
+         "is_positive" : true,
+         "is_disease" : false,
+         "classification" : "mental",
+         "incompatible_quirks" : 
+         [
+		 ],
+         "curio_tag" : "",
+         "curio_tag_chance" : 0.0,
+         "keep_loot" : false,
+         "buffs" : 
+         [
+         "Xiezhen_1",
+		 "Xiezhen_4",
+		 "Xiezhen_19",
+		 "Xiezhen_22",
+		 "Xiezhen_24"
+         ],
+		 "tags":
+         [
+         ],
+         "can_modify_in_activity" : true,
+		 "can_remove_with_camping_skill" : false,
+         "can_be_replaced_by_new_quirk" : false,
+		 "slot_size" : 1
+      },
+ 	{
+         "id" : "quirks_Xiezhen8",
+         "show_explicit_buff_description" : true,
+         "show_flavor_description" : true,
+         "show_explicit_curio_tag_description" : false,
+         "random_chance" : 0,
+         "is_positive" : false,
+         "is_disease" : false,
+         "classification" : "mental",
+         "incompatible_quirks" : 
+         [
+		 ],
+         "curio_tag" : "",
+         "curio_tag_chance" : 0.0,
+         "keep_loot" : false,
+         "buffs" : 
+         [
+         "Xiezhen_7",
+		 "Xiezhen_25",
+		 "Xiezhen_26",
+		 "Xiezhen_13",
+		 "Xiezhen_22",
+		 "Xiezhen_24"
+         ],
+		 "tags":
+         [
+         ],
+         "can_modify_in_activity" : true,
+		 "can_remove_with_camping_skill" : false,
+         "can_be_replaced_by_new_quirk" : false,
+		 "slot_size" : 1
+      },
+ 	{
+         "id" : "quirks_Xiezhen9",
+         "show_explicit_buff_description" : true,
+         "show_flavor_description" : true,
+         "show_explicit_curio_tag_description" : false,
+         "random_chance" : 0,
+         "is_positive" : false,
+         "is_disease" : false,
+         "classification" : "mental",
+         "incompatible_quirks" : 
+         [
+		 ],
+         "curio_tag" : "",
+         "curio_tag_chance" : 0.0,
+         "keep_loot" : false,
+         "buffs" : 
+         [
+         "Xiezhen_1",
+		 "Xiezhen_19",
+		 "Xiezhen_25",
+		 "Xiezhen_26",
+		 "Xiezhen_11",
+		 "Xiezhen_14"
+         ],
+		 "tags":
+         [
+         ],
+         "can_modify_in_activity" : true,
+		 "can_remove_with_camping_skill" : false,
+         "can_be_replaced_by_new_quirk" : false,
+		 "slot_size" : 1
+      },
+ 	{
+         "id" : "quirks_Xiezhen10",
+         "show_explicit_buff_description" : true,
+         "show_flavor_description" : true,
+         "show_explicit_curio_tag_description" : false,
+         "random_chance" : 0,
+         "is_positive" : false,
+         "is_disease" : false,
+         "classification" : "mental",
+         "incompatible_quirks" : 
+         [
+		 ],
+         "curio_tag" : "",
+         "curio_tag_chance" : 0.0,
+         "keep_loot" : false,
+         "buffs" : 
+         [
+		 "Xiezhen_25",
+		 "Xiezhen_26",
+		 "Xiezhen_11",
+		 "Xiezhen_23",
+		 "Xiezhen_32",
+		 "Xiezhen_17"
+         ],
+		 "tags":
+         [
+         ],
+         "can_modify_in_activity" : true,
+		 "can_remove_with_camping_skill" : false,
+         "can_be_replaced_by_new_quirk" : false,
+		 "slot_size" : 1
+      },
+
+ 	{
+         "id" : "quirks_Xiezhen11",
+         "show_explicit_buff_description" : true,
+         "show_flavor_description" : true,
+         "show_explicit_curio_tag_description" : false,
+         "random_chance" : 0,
+         "is_positive" : false,
+         "is_disease" : false,
+         "classification" : "mental",
+         "incompatible_quirks" : 
+         [
+		 ],
+         "curio_tag" : "",
+         "curio_tag_chance" : 0.0,
+         "keep_loot" : false,
+         "buffs" : 
+         [
+         "Xiezhen_24",
+		 "Xiezhen_28",
+		 "Xiezhen_27",
+		 "Xiezhen_29",
+		 "Xiezhen_30"
+         ],
+		 "tags":
+         [
+         ],
+         "can_modify_in_activity" : true,
+		 "can_remove_with_camping_skill" : false,
+         "can_be_replaced_by_new_quirk" : false,
+		 "slot_size" : 1
+      },
+
+ 	{
+         "id" : "quirks_Xiezhen12",
+         "show_explicit_buff_description" : true,
+         "show_flavor_description" : true,
+         "show_explicit_curio_tag_description" : false,
+         "random_chance" : 0,
+         "is_positive" : true,
+         "is_disease" : false,
+         "classification" : "mental",
+         "incompatible_quirks" : 
+         [
+		 ],
+         "curio_tag" : "",
+         "curio_tag_chance" : 0.0,
+         "keep_loot" : false,
+         "buffs" : 
+         [
+         "Xiezhen_3",
+		 "Xiezhen_4",
+		 "Xiezhen_22",
+		 "Xiezhen_31",
+		 "Xiezhen_32"
+         ],
+		 "tags":
+         [
+         ],
+         "can_modify_in_activity" : true,
+		 "can_remove_with_camping_skill" : false,
+         "can_be_replaced_by_new_quirk" : false,
+		 "slot_size" : 1
+      },
+
+ 	{
+         "id" : "quirks_Xiezhen13",
+         "show_explicit_buff_description" : true,
+         "show_flavor_description" : true,
+         "show_explicit_curio_tag_description" : false,
+         "random_chance" : 0,
+         "is_positive" : false,
+         "is_disease" : false,
+         "classification" : "mental",
+         "incompatible_quirks" : 
+         [
+		 ],
+         "curio_tag" : "",
+         "curio_tag_chance" : 0.0,
+         "keep_loot" : false,
+         "buffs" : 
+         [
+         "Xiezhen_24",
+		 "Xiezhen_34",
+		 "Xiezhen_35",
+		 "Xiezhen_36",
+		 "Xiezhen_30",
+		 "Xiezhen_33"
+         ],
+		 "tags":
+         [
+         ],
+         "can_modify_in_activity" : true,
+		 "can_remove_with_camping_skill" : false,
+         "can_be_replaced_by_new_quirk" : false,
+		 "slot_size" : 1
+      },
+
+ 	{
+         "id" : "quirks_Xiezhen14",
+         "show_explicit_buff_description" : true,
+         "show_flavor_description" : true,
+         "show_explicit_curio_tag_description" : false,
+         "random_chance" : 0,
+         "is_positive" : false,
+         "is_disease" : false,
+         "classification" : "mental",
+         "incompatible_quirks" : 
+         [
+		 ],
+         "curio_tag" : "",
+         "curio_tag_chance" : 0.0,
+         "keep_loot" : false,
+         "buffs" : 
+         [
+         "Xiezhen_7",
+		 "Xiezhen_41",
+		 "Xiezhen_25",
+		 "Xiezhen_26",
+		 "Xiezhen_37",
+		 "Xiezhen_40"
+         ],
+		 "tags":
+         [
+         ],
+         "can_modify_in_activity" : true,
+		 "can_remove_with_camping_skill" : false,
+         "can_be_replaced_by_new_quirk" : false,
+		 "slot_size" : 1
+      },
+
+ 	{
+         "id" : "quirks_Xiezhen15",
+         "show_explicit_buff_description" : true,
+         "show_flavor_description" : true,
+         "show_explicit_curio_tag_description" : false,
+         "random_chance" : 0,
+         "is_positive" : true,
+         "is_disease" : false,
+         "classification" : "mental",
+         "incompatible_quirks" : 
+         [
+		 ],
+         "curio_tag" : "",
+         "curio_tag_chance" : 0.0,
+         "keep_loot" : false,
+         "buffs" : 
+         [
+         "Xiezhen_7",
+		 "Xiezhen_39",
+		 "Xiezhen_15",
+		 "Xiezhen_4",
+		 "Xiezhen_24",
+		 "Xiezhen_40"
+         ],
+		 "tags":
+         [
+         ],
+         "can_modify_in_activity" : true,
+		 "can_remove_with_camping_skill" : false,
+         "can_be_replaced_by_new_quirk" : false,
+		 "slot_size" : 1
+      },
+      {
+        "id" : "quirks_Xiezhen16",
+	"analytics_enabled": true,
+        "show_explicit_buff_description" : true,
+        "show_flavor_description" : true,
+	"is_explicit_buff_description_valid_in_character_sheet": true,
+	"is_flavor_description_valid_in_tray_icon": false,
+        "show_explicit_curio_tag_description" : false,
+        "random_chance" : 0,
+        "is_positive" : true,
+        "is_disease" : false,
+        "classification" : "mental",
+        "incompatible_quirks" : 
+        [
+                ],
+        "curio_tag" : "",
+        "curio_tag_chance" : 0.0,
+        "keep_loot" : false,
+        "buffs" : 
+        [
+                "MAXHP_20",
+                "DMGH_15",
+                "DMGL_15",
+                "SPD_4",
+                "Xiezhen_3"
+        ],
+                "tags":
+        [
+        ],
+        "evolution_duration_min" : 20,
+        "evolution_duration_max" : 20,
+	"evolution_town_progression_duration_change" : 20,
+        "evolution_class_id" : "quirks_Xiezhen16_0",
+        "can_modify_in_activity" : true,
+        "can_remove_with_camping_skill" : false,
+        "can_be_replaced_by_new_quirk" : false,
+                "slot_size" : 0
+     },
+      {
+        "id": "quirks_Xiezhen16_0",
+        "analytics_enabled": false,
+        "show_explicit_buff_description": false,
+        "show_flavor_description": false,
+        "is_explicit_buff_description_valid_in_character_sheet": false,
+        "is_flavor_description_valid_in_tray_icon": false,
+        "show_explicit_curio_tag_description": false,
+        "random_chance": 0.0,
+        "is_positive": false,
+        "is_disease": false,
+        "classification": "mental",
+        "incompatible_quirks": [],
+        "curio_tag": "",
+        "curio_tag_chance": 0.0,
+        "keep_loot": false,
+        "buffs": [
+        ],
+        "tags": [
+        ],
+        "can_modify_in_activity": false,
+        "can_remove_with_camping_skill": false,
+        "can_be_replaced_by_new_quirk": false,
+        "slot_size": 0
+        },
+      {
+        "id" : "quirks_Xiezhen17",
+        "show_explicit_buff_description" : true,
+        "show_flavor_description" : true,
+        "show_explicit_curio_tag_description" : false,
+        "random_chance" : 0,
+        "is_positive" : true,
+        "is_disease" : false,
+        "classification" : "mental",
+        "incompatible_quirks" : 
+        [
+                ],
+        "curio_tag" : "",
+        "curio_tag_chance" : 0.0,
+        "keep_loot" : false,
+        "buffs" : 
+        [
+                "MAXHP_35",
+                "CRIT_10"
+        ],
+                "tags":
+        [
+        ],
+        "can_modify_in_activity" : true,
+                "can_remove_with_camping_skill" : false,
+        "can_be_replaced_by_new_quirk" : false,
+                "slot_size" : 1
+     },
+     {
+        "id" : "quirks_Xiezhen18",
+        "show_explicit_buff_description" : true,
+        "show_flavor_description" : true,
+        "show_explicit_curio_tag_description" : false,
+        "random_chance" : 0,
+        "is_positive" : true,
+        "is_disease" : false,
+        "classification" : "mental",
+        "incompatible_quirks" : 
+        [
+                ],
+        "curio_tag" : "",
+        "curio_tag_chance" : 0.0,
+        "keep_loot" : false,
+        "buffs" : 
+        [
+                "HOT_3",
+                "DMGA_20",
+                "STRA_20"
+        ],
+                "tags":
+        [
+        ],
+        "can_modify_in_activity" : true,
+                "can_remove_with_camping_skill" : false,
+        "can_be_replaced_by_new_quirk" : false,
+                "slot_size" : 1
+     }        
+   ]
+}

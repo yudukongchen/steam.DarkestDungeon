@@ -1,0 +1,203 @@
+{
+   "entries":
+   [
+     {
+         "id" : "redlotus_1",
+         "buffs" : 
+         [
+		 "SPD-2",
+		 "CRIT10",
+		 "redlotus_STUNL50",
+		 "redlotus_MOVEL50",
+		 "redlotus_DEBUFF50",
+		 "redlotus_bleed25",
+		 "redlotus_poison25"
+         ],
+         "hero_class_requirements":
+         [
+		 "redlotus"
+         ],
+		 "rarity" : "uncommon",
+         "visual_rarity" : "uncommon",
+         "price" : 7500,
+         "limit" : 1,
+         "origin_dungeon" : ""
+      },
+	  {
+         "id" : "redlotus_2",
+         "buffs" : 
+         [
+		 "SPD-3",
+		 "redlotus_DMGHL5",
+		 "redlotus_DMGLL5",
+		 "redlotus_tooltip_1",
+		 "redlotus_tooltip_2",
+		 "redlotus_tooltip_3",
+		 "redlotus_tooltip_9"
+         ],
+         "hero_class_requirements":
+         [
+		 "redlotus"
+         ],
+		 "rarity" : "ancestral",
+         "visual_rarity" : "ancestral",
+         "price" : 50000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "attack_skill_additional_effects": 
+		  [
+		  "redlotus Mode B Tri37",
+		  "redlotus Mode C Tri15"
+		  ]
+      },
+	  {
+         "id" : "redlotus_3",
+         "buffs" : 
+         [
+		 "SPD-4",
+		 "redlotus_DMGH5Last",
+		 "redlotus_DMGL5Last",
+		 "redlotus_ACCL5Last",
+		 "redlotus_ACC5SKE",
+		 "redlotus_DMGHL25SKE",
+		 "redlotus_DMGLL25SKE",
+		 "redlotus_tooltip_4",
+		 "redlotus_tooltip_5",
+		 "redlotus_tooltip_6"
+         ],
+         "hero_class_requirements":
+         [
+		 "redlotus"
+         ],
+		 "rarity" : "very_rare",
+         "visual_rarity" : "very_rare",
+         "price" : 25000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "friendly_skill_additional_effects": 
+		  [
+		  "redlotus SKD Tri UnStun"
+		  ]
+      },
+	  {
+         "id" : "redlotus_4",
+         "buffs" : 
+         [
+		 "SPD-5",
+		 "redlotus_DMGHL10VsHp60",
+		 "redlotus_DMGLL10VsHp60",
+		 "redlotus_DMGHL10VsHp70",
+		 "redlotus_DMGLL10VsHp70",
+		 "redlotus_DMGHL10VsHp80",
+		 "redlotus_DMGLL10VsHp80",
+		 "redlotus_DMGHL10VsHp90",
+		 "redlotus_DMGLL10VsHp90",
+		 "redlotus_DMGHL10VsHp100",
+		 "redlotus_DMGLL10VsHp100",
+		 "redlotus_DMGH15VsHpL40",
+		 "redlotus_DMGL15VsHpL40",
+		 "redlotus_DMGH15VsHpL30",
+		 "redlotus_DMGL15VsHpL30",
+		 "redlotus_DMGH15VsHpL20",
+		 "redlotus_DMGL15VsHpL20",
+		 "redlotus_DMGH15VsHpL10",
+		 "redlotus_DMGL15VsHpL10",
+		 "redlotus_tooltip_7",
+		 "redlotus_tooltip_8"
+         ],
+         "hero_class_requirements":
+         [
+		 "redlotus"
+         ],
+		 "rarity" : "rare",
+         "visual_rarity" : "rare",
+         "price" : 15000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "attack_skill_additional_effects": 
+		  [
+		  "redlotus TrueDamage Tri 5"
+		  ]
+      },
+	  {
+         "id" : "redlotus_5",
+         "buffs" : 
+         [
+		 "SPD-1",
+		 "redlotus_DisTag",
+		 "redlotus_ACC15SKB",
+		 "redlotus_CRIT10SKB",
+		 "redlotus_tooltip_12",
+		 "redlotus_tooltip_10",
+		 "redlotus_tooltip_11",
+		 "redlotus_tooltip_13"
+         ],
+         "hero_class_requirements":
+         [
+		 "redlotus"
+         ],
+		 "set_id" : "redlotus_Set_0",
+		 "rarity" : "crimson_court",
+         "visual_rarity" : "crimson_court",
+         "price" : 50000,
+         "limit" : 1,
+         "origin_dungeon" : "courtyard",
+		 "ranged_attack_skill_additional_effects": 
+		  [
+		  "redlotus Tri 1Turn 33A"
+		  ]
+      },
+	  {
+         "id" : "redlotus_6",
+         "buffs" : 
+         [
+		 "SPD-1",
+		 "redlotus_CRIT15SKB",
+		 "redlotus_CRIT15SKE",
+		 "redlotus_CRIT15SKF",
+		 "redlotus_CRIT15SKG",
+		 "redlotus_tooltip_15",
+		 "redlotus_tooltip_10",
+		 "redlotus_tooltip_14"
+         ],
+         "hero_class_requirements":
+         [
+		 "redlotus"
+         ],
+		 "set_id" : "redlotus_Set_0",
+		 "rarity" : "crimson_court",
+         "visual_rarity" : "crimson_court",
+         "price" : 50000,
+         "limit" : 1,
+         "origin_dungeon" : "courtyard",
+		 "ranged_attack_skill_additional_effects": 
+		  [
+		  "redlotus Tri 1Turn 33B"
+		  ]
+      },
+	  {
+         "id" : "redlotus_7",
+         "buffs" : 
+         [
+		 "redlotus_DMGHL20",
+		 "redlotus_DMGLL20",
+		 "redlotus_DMGHA6SKE",
+		 "redlotus_DMGLA6SKE",
+		 "redlotus_DMGHA6SKF",
+		 "redlotus_DMGLA6SKF",
+		 "redlotus_DMGHA6SKG",
+		 "redlotus_DMGLA6SKG",
+		 "redlotus_tooltip_17"
+         ],
+         "hero_class_requirements":
+         [
+		 "redlotus"
+         ],
+		 "rarity" : "comet",
+         "visual_rarity" : "comet",
+         "shard" : 140,
+         "limit" : 1,
+         "origin_dungeon" : ""
+      }
+   ]
+}

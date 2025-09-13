@@ -1,0 +1,32 @@
+{
+    "event_guid_overrides":
+    [
+	
+        {"event_id": "event:/char/ally/Ailuoli_Ailuoli_Skill_1_Ailuoli_A",                   "guid_override":"{f1a41c73-b933-480a-add5-601c84c1c453}"},
+        {"event_id": "event:/char/ally/Ailuoli_Ailuoli_Skill_1_miss_Ailuoli_A",                   "guid_override":"{f1a41c73-b933-480a-add5-601c84c1c453}"},
+
+		{"event_id": "event:/char/ally/Ailuoli_Ailuoli_Skill_2_Ailuoli_A",                   "guid_override":"{8a49c468-b9e0-40bf-a3c8-317fc5199492}"},
+        {"event_id": "event:/char/ally/Ailuoli_Ailuoli_Skill_2_miss_Ailuoli_A",                   "guid_override":"{8a49c468-b9e0-40bf-a3c8-317fc5199492}"},
+		
+		{"event_id": "event:/char/ally/Ailuoli_Ailuoli_Skill_3_Ailuoli_A",                   "guid_override":"{7c54e170-27a9-4046-b880-600799ad888c}"},
+        {"event_id": "event:/char/ally/Ailuoli_Ailuoli_Skill_3_miss_Ailuoli_A",                   "guid_override":"{7c54e170-27a9-4046-b880-600799ad888c}"},
+
+		{"event_id": "event:/char/ally/Ailuoli_Ailuoli_Skill_4_Ailuoli_A",                   "guid_override":"{53a3a9ce-3971-4105-8ea1-ce55c05ea54c}"},
+        {"event_id": "event:/char/ally/Ailuoli_Ailuoli_Skill_4_miss_Ailuoli_A",                   "guid_override":"{53a3a9ce-3971-4105-8ea1-ce55c05ea54c}"},
+
+		{"event_id": "event:/char/ally/Ailuoli_Ailuoli_Skill_5_Ailuoli_A",                   "guid_override":"{33142dd3-0a10-465c-9cb9-82fe26f37924}"},
+        {"event_id": "event:/char/ally/Ailuoli_Ailuoli_Skill_5_miss_Ailuoli_A",                   "guid_override":"{33142dd3-0a10-465c-9cb9-82fe26f37924}"},
+
+		{"event_id": "event:/char/ally/Ailuoli_Ailuoli_Skill_6_Ailuoli_A",                   "guid_override":"{3f98ff83-76a3-4eda-9e3b-94789580d784}"},
+        {"event_id": "event:/char/ally/Ailuoli_Ailuoli_Skill_6_miss_Ailuoli_A",                   "guid_override":"{3f98ff83-76a3-4eda-9e3b-94789580d784}"},
+		
+		{"event_id": "event:/char/ally/Ailuoli_Ailuoli_Skill_7_Ailuoli_B",                   "guid_override":"{16249c2f-d708-4b97-bcfc-458f541227e5}"},
+        {"event_id": "event:/char/ally/Ailuoli_Ailuoli_Skill_7_miss_Ailuoli_B",                   "guid_override":"{16249c2f-d708-4b97-bcfc-458f541227e5}"},
+		
+		{"event_id": "event:/char/ally/Ailuoli_riposte1",	"guid_override":"{7f2580cf-dce4-48ec-a025-4d51e23c7661}"},
+		{"event_id": "event:/char/ally/Ailuoli_riposte1_Ailuoli_A",	"guid_override":"{7f2580cf-dce4-48ec-a025-4d51e23c7661}"},
+		{"event_id": "event:/char/ally/Ailuoli_riposte1_miss_Ailuoli_A",	"guid_override":"{7f2580cf-dce4-48ec-a025-4d51e23c7661}"},
+		{"event_id": "event:/char/ally/Ailuoli_riposte1_Ailuoli_B",	"guid_override":"{7f2580cf-dce4-48ec-a025-4d51e23c7661}"},
+		{"event_id": "event:/char/ally/Ailuoli_riposte1_miss_Ailuoli_B",	"guid_override":"{7f2580cf-dce4-48ec-a025-4d51e23c7661}"}
+    ]
+}

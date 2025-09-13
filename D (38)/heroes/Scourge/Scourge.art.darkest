@@ -1,0 +1,33 @@
+commonfx: .deathfx death_medium
+
+weapon: .name "Scourge_weapon_0" .icon "eqp_weapon_0.png"
+weapon: .name "Scourge_weapon_1" .icon "eqp_weapon_1.png"
+weapon: .name "Scourge_weapon_2" .icon "eqp_weapon_2.png"
+weapon: .name "Scourge_weapon_3" .icon "eqp_weapon_3.png"
+weapon: .name "Scourge_weapon_4" .icon "eqp_weapon_4.png"
+
+armour: .name "Scourge_armour_0" .icon "eqp_armour_0.png"
+armour: .name "Scourge_armour_1" .icon "eqp_armour_1.png"
+armour: .name "Scourge_armour_2" .icon "eqp_armour_2.png"
+armour: .name "Scourge_armour_3" .icon "eqp_armour_3.png"
+armour: .name "Scourge_armour_4" .icon "eqp_armour_4.png"
+
+combat_skill: .id "Scourge_Skill_1" .icon "1" .anim "a1" .condensed_tooltip_stats true
+combat_skill: .id "Scourge_Skill_2" .icon "2" .anim "a3" .targchestfx "fx_a3" .condensed_tooltip_stats true
+combat_skill: .id "Scourge_Skill_3" .icon "3" .anim "n1" .targchestfx "fx_n1" .condensed_tooltip_stats true
+combat_skill: .id "Scourge_Skill_4" .icon "4" .anim "s1" .condensed_tooltip_stats true
+combat_skill: .id "Scourge_Skill_5" .icon "5" .anim "s2" .condensed_tooltip_stats true
+combat_skill: .id "Scourge_Skill_6" .icon "6" .anim "n3" .targchestfx "fx_n3" .condensed_tooltip_stats true
+combat_skill: .id "Scourge_Skill_7" .icon "7" .anim "n2" .condensed_tooltip_stats true
+combat_skill: .id "Scourge_Skill_8" .icon "8" .anim "combat" .condensed_tooltip_stats true
+combat_skill: .id "Scourge_Skill_9" .icon "9" .anim "ABtoC" .condensed_tooltip_stats true
+combat_skill: .id "Scourge_Skill_10" .icon "10" .anim "g1" .condensed_tooltip_stats true
+combat_skill: .id "Scourge_Skill_11" .icon "11" .anim "g2" .condensed_tooltip_stats true
+combat_skill: .id "Scourge_Skill_12" .icon "12" .anim "g3" .condensed_tooltip_stats true
+combat_skill: .id "Scourge_Skill_13" .icon "13" .anim "CtoAB" .condensed_tooltip_stats true
+
+riposte_skill: .id "riposte1" .anim "rip"
+combat_move_skill: .id "move" .icon "generic_move" .anim "combat"
+
+act_out_display: .attack_friendly_anim "rip"
+

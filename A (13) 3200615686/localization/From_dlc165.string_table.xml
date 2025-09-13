@@ -1,0 +1,1148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+  <language id="english">
+  </language>
+  <language id="schinese">
+  <!-- heroes -->
+  <entry id="combat_skill_name_bounty_hunter_hook_and_slice"><![CDATA[铁蒺藜]]></entry>
+<entry id="upgrade_tree_name_bounty_hunter.hook_and_slice"><![CDATA[铁蒺藜]]></entry>
+<entry id="combat_skill_name_occultist_daemons_pull"><![CDATA[魔神牵引]]></entry>
+<entry id="upgrade_tree_name_occultist.daemons_pull"><![CDATA[魔神牵引]]></entry>
+<entry id="combat_skill_name_man_at_arms_bolster"><![CDATA[鼓舞]]></entry>
+<entry id="upgrade_tree_name_man_at_arms.bolster"><![CDATA[鼓舞]]></entry>
+<entry id="action_verbose_body_guild_bounty_hunter"><![CDATA[作为残忍高效的单体击杀者和群体控制的专家，对于赏金猎人来说，事先谋划才是成功关键——标记目标的弱点来造成额外伤害，或是寻找机会击晕一个敌人。他也能使用自己的抓钩、闪光弹和强力的上勾拳来充分破坏敌人的阵型。]]></entry>
+<entry id="action_verbose_body_guild_crusader"><![CDATA[身经百战且意志坚定的十字军，已经在数百次圣战中身先士卒。他能够用正义的怒火给予敌人迎头痛击，或是作为一个近战支援角色提供自己的防御增益和治疗技能。]]></entry>
+<entry id="action_verbose_body_guild_occultist"><![CDATA[终其一生对古老禁忌知识的学术查究使神秘学者向虚空之力敞开了心灵之门。虚弱诅咒和令人抓狂、难以置信的辅助技能是他的拿手好戏。然而虚空终究是种难以预料的力量，因而导致技能的效果有戏剧性的变数，而且常以消耗光亮或增加压力的代价。]]></entry>
+<entry id="action_verbose_body_blacksmith_grave_robber"><![CDATA[盗墓贼只穿一件薄风衣，相对保护性来说她更看中移动性和灵活度。在她的衣服下面藏着的是锋利的投掷匕首，还有绑在她背上的——鹤嘴锄！]]></entry>
+<entry id="action_verbose_body_camping_trainer_occultist"><![CDATA[在休憩时，神秘学者会尝试与黑暗和虚空中不可知的力量沟通以强化自身和队伍。不过这样的行为常常要付以代价，令黑暗与恐惧在空气中蔓延。]]></entry>
+<entry id="str_bark_clean_musket"><![CDATA[打磨蹭亮，你将百发百中，吾爱。]]></entry>
+<!-- cc -->
+<entry id="buff_rule_data_tooltip_disease_vampire_blood_lust"><![CDATA[猩红诅咒（血怒）]]></entry>
+<entry id="buff_rule_data_tooltip_disease_vampire_crave"><![CDATA[猩红诅咒（渴血）]]></entry>
+<entry id="buff_rule_data_tooltip_disease_vampire_wasting"><![CDATA[猩红诅咒（凋零）]]></entry>
+<entry id="enemy_type_name_vegetation"><![CDATA[植被]]></entry>
+<entry id="str_achievement_title_CC1"><![CDATA[玩闹嬉戏]]></entry>
+<entry id="str_achievement_title_CC2"><![CDATA[支票血案]]></entry>
+<entry id="str_achievement_title_CC3"><![CDATA[舞曲终章]]></entry>
+<entry id="str_achievement_title_CC4"><![CDATA[临床症状]]></entry>
+<entry id="str_achievement_description_CC4"><![CDATA[被猩红诅咒感染]]></entry>
+<entry id="str_achievement_title_CC5"><![CDATA[团聚时光]]></entry>
+<entry id="str_achievement_description_CC5"><![CDATA[收集你的第一对套装饰品]]></entry>
+<entry id="str_achievement_description_CC7"><![CDATA[修建“红钩”]]></entry>
+<entry id="str_achievement_title_CC10"><![CDATA[消逝]]></entry>
+<entry id="str_achievement_description_CC10"><![CDATA[因猩红诅咒失去一名英雄]]></entry>
+<entry id="str_achievement_title_CC11"><![CDATA[人影迷蒙]]></entry>
+<entry id="str_achievement_description_CC11"><![CDATA[因猩红诅咒发作而杀死一名队友]]></entry>
+<entry id="str_achievement_title_CC12"><![CDATA[奇怪的床友]]></entry>
+<entry id="str_achievement_description_CC12"><![CDATA[因传染而感染猩红诅咒]]></entry>
+<entry id="str_achievement_title_CC13"><![CDATA[热诚控诉]]></entry>
+<entry id="str_achievement_description_CC13"><![CDATA[击败狂信者]]></entry>
+<entry id="str_achievement_title_CC15"><![CDATA[血液异教]]></entry>
+<entry id="str_achievement_description_CC15"><![CDATA[使你整个名册的英雄都感染猩红诅咒]]></entry>
+<entry id="str_curio_content_redkey_heirloom_chest"><![CDATA[这个箱子是这次冒险的关键。]]></entry>
+<entry id="str_curio_content_redkey_heirloom_chest"><![CDATA[这个箱子是这次冒险的关键。]]></entry>
+<entry id="str_curio_tooltip_investigate_redkey_heirloom_chest"><![CDATA[你们会在里面找到一把非常有用的钥匙。]]></entry>
+<entry id="str_curio_tooltip_investigate_redkey_heirloom_chest"><![CDATA[你们会在里面找到一把非常有用的钥匙。]]></entry>
+<entry id="str_death_theblood_item"><![CDATA[%s品尝了血酿，但纯净的身体却无以承受。]]></entry>
+<entry id="str_monster_skill_tainted_treats"><![CDATA[残羹冷炙]]></entry>
+<entry id="str_plot_crimson_court_1_tip"><![CDATA[可憎的狂欢继续着——而你们被作为玩物消遣！]]></entry>
+<entry id="str_vo_crimson_court_courtyard_statue_appear_0"><![CDATA[我们的小镇无法容忍这本不应该出现的东西——战胜它！
+夺取它守卫的财宝！]]></entry>
+<entry id="str_vo_crimson_court_loading_01_2"><![CDATA[一个身形佝偻的、喜好伤害他人以取悦自己的恶棍精心策划了一系列丑恶之事。我想我本能阻止他的，]]></entry>
+<entry id="str_vo_crimson_court_town_event_return_from_CCQ1_0"><![CDATA[这群恶魔携带着一种致命的瘟疫。如此致命——如此阴毒——与其说是一种疾病，不如说它是一种诅咒！]]></entry>
+<entry id="str_vo_cc_part1_14"><![CDATA[但是，当谋杀临近的瞬间， ]]></entry>
+<entry id="str_vo_cc_part2_7"><![CDATA[在席的贵族们突然—]]></entry>
+<entry id="str_vo_cc_part2_8"><![CDATA[—充溢着难以名状的疯狂纵情狂欢。]]></entry>
+<!-- com -->
+<entry id="str_resolve_shard_hungry"><![CDATA[星晶雇佣兵]]></entry>
+<entry id="town_quest_name_plot_color_of_madness_0"><![CDATA[天际的闪光]]></entry>
+<entry id="town_quest_description_plot_color_of_madness_0"><![CDATA[有东西从天上掉下来砸到了老磨坊！邻居低声讨论着开始变得反常的农作物和诡异变幻的光芒。]]></entry>
+<entry id="town_quest_name_plot_color_of_madness_1"><![CDATA[夺回农庄！]]></entry>
+<entry id="town_quest_description_plot_color_of_madness_1"><![CDATA[离彗星坠落的地点越近，时间和空间似乎就……“折叠”得越厉害。磨坊主和他的家人去哪儿了？]]></entry>
+<entry id="town_quest_description_plot_color_of_madness_2"><![CDATA[只有通过辛勤的劳作才能将那珍贵的麦粒从糠秕中分离开来。]]></entry>
+<entry id="retreat_wave_tooltip_2"><![CDATA[带着可观的财宝撤退！]]></entry>
+<entry id="retreat_wave_tooltip_2"><![CDATA[带着可观的财宝撤退！]]></entry>
+<entry id="retreat_wave_tooltip_3"><![CDATA[带着富可敌国的包囊离开！]]></entry>
+<entry id="str_embarked_on_plot_color_of_madness_0"><![CDATA[{?hero_names}%s前往农庄，渴望着一次大丰收！]]></entry>
+<entry id="str_returned_from_plot_color_of_madness_1_success"><![CDATA[{?hero_names}%s从农庄归来，背囊中装满了异界战利品！]]></entry>
+<entry id="str_returned_from_plot_color_of_madness_1_failure"><![CDATA[{?hero_names}%s无法解除农庄的诅咒，狼狈而归。]]></entry>
+<entry id="str_embarked_on_plot_color_of_madness_2"><![CDATA[{?hero_names}%s再一次直视农庄的异彩。]]></entry>
+<entry id="str_returned_from_plot_color_of_madness_2_retreat"><![CDATA[{?hero_names}%s从农庄归来，带着击杀{colour_start|wave_log_kill_count}%d{colour_end}名敌人获得的战利品！]]></entry>
+<entry id="str_returned_from_plot_color_of_madness_2_retreat_highscore"><![CDATA[{?hero_names}%s击杀{colour_start|wave_log_kill_count}%d{colour_end}名敌人后从农庄归来！]]></entry>
+<entry id="str_inventory_title_shard"><![CDATA[星晶碎片]]></entry>
+<entry id="str_inventory_description_shard"><![CDATA[这些变幻的碎片是由辛勤劳作所换来的“麦粒”，闪耀着时间、空间之外那无法描述的色彩。]]></entry>
+<entry id="raid_results_party_shard_inventory_title"><![CDATA[已收集星晶碎片]]></entry>
+<entry id="retreat_confirm_wave_raid_question"><![CDATA[从农庄撤退？]]></entry>
+<entry id="corpse_crystal_spawn_announcement"><![CDATA[疯狂之种]]></entry>
+<entry id="str_skip_curio_overlay_text"><![CDATA[前进]]></entry>
+<entry id="str_inventory_title_supplyspice"><![CDATA[星晶尘埃]]></entry>
+<entry id="str_inventory_description_supplyspice"><![CDATA[用来获取异界的力量，但要小心它的副作用。[英雄处于美德时不可使用]]]></entry>
+<entry id="town_estate_bar_tooltip_shard"><![CDATA[星晶碎片：%d（用于购买不属于这个世界的物品。）]]></entry>
+<entry id="str_roaming_tooltip_thing"><![CDATA[星辰造物本周在此处游荡。
+贸然前行，英雄们可能会遇到它。]]></entry>
+<entry id="str_curio_title_com_provisionbox_1"><![CDATA[储备处]]></entry>
+<entry id="str_curio_title_com_provisionbox_2"><![CDATA[储备处]]></entry>
+<entry id="str_curio_title_com_hero_health_heal"><![CDATA[新鲜的收获]]></entry>
+<entry id="str_curio_title_com_hero_stress_heal"><![CDATA[腐败的蔬果]]></entry>
+<entry id="str_curio_title_com_party_health_heal"><![CDATA[大丰收]]></entry>
+<entry id="str_curio_title_com_party_stress_heal"><![CDATA[腐化的丰收]]></entry>
+<entry id="str_curio_title_com_millerwife_curio"><![CDATA[磨坊主的夫人]]></entry>
+<entry id="str_curio_title_com_treasure"><![CDATA[闪烁的星晶]]></entry>
+<entry id="str_curio_content_com_provisionbox_1"><![CDATA[里面有有助于这次艰苦征程的补给品。]]></entry>
+<entry id="str_curio_content_com_provisionbox_2"><![CDATA[里面有有助于这次艰苦征程的补给品。]]></entry>
+<entry id="str_curio_content_com_hero_health_heal"><![CDATA[含有用来恢复一个人体力的充足食物。]]></entry>
+<entry id="str_curio_content_com_party_health_heal"><![CDATA[含有用来恢复所有人体力的充足食物。]]></entry>
+<entry id="str_curio_content_com_millerwife_curio"><![CDATA[这个极度痛苦的可怜人似乎并没有敌意。至少现在如此。]]></entry>
+<entry id="str_curio_content_com_treasure"><![CDATA[晶莹剔透的星晶散落一地！]]></entry>
+<entry id="str_curio_content_com_fireplace"><![CDATA[壁炉正慢慢地四分五裂，但看起来依然能用。]]></entry>
+<entry id="str_curio_tooltip_investigate_com_hero_health_heal"><![CDATA[选择一名英雄恢复体力。]]></entry>
+<entry id="str_curio_tooltip_investigate_com_millerwife_curio"><![CDATA[这个女人痛不欲生……]]></entry>
+<entry id="str_curio_tooltip_investigate_com_provisionbox_2"><![CDATA[这些东西简直就是雪中送炭！]]></entry>
+<entry id="str_curio_tooltip_investigate_com_treasure"><![CDATA[勇者才能获得的财富！]]></entry>
+<entry id="str_curio_tooltip_investigate_com_provisionbox_1"><![CDATA[这些东西简直就是雪中送炭！]]></entry>
+<entry id="str_curio_com_fireplace_effect"><![CDATA[火焰中的异色令人心神不宁。]]></entry>
+<entry id="str_curio_com_hero_stress_heal_effect"><![CDATA[破坏有时能带来安宁。]]></entry>
+<entry id="str_curio_com_hero_health_heal_effect"><![CDATA[食以果腹。]]></entry>
+<entry id="str_curio_com_party_health_heal_effect"><![CDATA[食以果腹。]]></entry>
+<entry id="str_curio_com_party_stress_heal_effect"><![CDATA[和平源自力量！]]></entry>
+<entry id="str_curio_com_provisionbox_2_effect"><![CDATA[仅仅如此是否杯水车薪？]]></entry>
+<entry id="str_curio_com_treasure_loot"><![CDATA[有的时候，多多益善。]]></entry>
+<entry id="str_curio_com_provisionbox_1_skeleton_key_loot"><![CDATA[隐蔽的夹板松动了！]]></entry>
+<entry id="str_curio_com_provisionbox_1_loot"><![CDATA[每一粒米都应倍加珍惜。]]></entry>
+<entry id="str_curio_com_provisionbox_2_skeleton_key_loot"><![CDATA[这把锁后面会是什么宝贝？]]></entry>
+<entry id="str_curio_com_provisionbox_2_loot"><![CDATA[仅仅如此是否杯水车薪？]]></entry>
+<entry id="str_curio_content_com_standingstone"><![CDATA[用来稳固农庄周围屏障的中心装置。]]></entry>
+<entry id="str_curio_tooltip_investigate_com_standingstone"><![CDATA[打开屏障。]]></entry>
+<entry id="str_curio_content_com_standingstone_effect"><![CDATA[蹒跚的魔物们被惊扰了！]]></entry>
+<entry id="enemy_type_name_unfortunate_soul"><![CDATA[悲惨的灵魂]]></entry>
+<entry id="str_monstername_cocoon_A"><![CDATA[冻僵的农工]]></entry>
+<entry id="str_monstername_cocoon_B"><![CDATA[冻僵的农工]]></entry>
+<entry id="str_monstername_cocoon_C"><![CDATA[冻僵的农工]]></entry>
+<entry id="str_monstername_farmer_A"><![CDATA[农工]]></entry>
+<entry id="str_monstername_farmer_B"><![CDATA[农工]]></entry>
+<entry id="str_monstername_farmer_C"><![CDATA[农工]]></entry>
+<entry id="str_monstername_revenant_A"><![CDATA[深眠者使徒]]></entry>
+<entry id="str_monstername_revenant_B"><![CDATA[深眠者使徒]]></entry>
+<entry id="str_monstername_revenant_C"><![CDATA[深眠者使徒]]></entry>
+<entry id="str_monstername_corpse_crystal_large"><![CDATA[晶化之种]]></entry>
+<entry id="str_monstername_thing_A"><![CDATA[星辰造物]]></entry>
+<entry id="str_monstername_thing_B"><![CDATA[星辰造物]]></entry>
+<entry id="str_monstername_thing_C"><![CDATA[星辰造物]]></entry>
+<entry id="str_monstername_corpse_crystal_A"><![CDATA[晶化之种]]></entry>
+<entry id="str_monstername_corpse_crystal_B"><![CDATA[晶化之种]]></entry>
+<entry id="str_monstername_corpse_crystal_C"><![CDATA[晶化之种]]></entry>
+<entry id="str_monstername_corpse_crystal_D"><![CDATA[晶化之种]]></entry>
+<entry id="str_monstername_gatekeeper_A"><![CDATA[深眠者之幻梦]]></entry>
+<entry id="str_monstername_gatekeeper_B"><![CDATA[深眠者之幻梦]]></entry>
+<entry id="str_monstername_gatekeeper_C"><![CDATA[深眠者之幻梦]]></entry>
+<entry id="str_monstername_galaxy_D"><![CDATA[深眠者]]></entry>
+<entry id="str_monstername_spire_D"><![CDATA[星辰碎片]]></entry>
+<entry id="str_monstername_seed_black_D"><![CDATA[创伤之晶]]></entry>
+<entry id="str_monstername_seed_purple_D"><![CDATA[短暂之晶]]></entry>
+<entry id="str_monstername_seed_grey_D"><![CDATA[坚实之晶]]></entry>
+<entry id="str_monstername_seed_red_D"><![CDATA[脆弱之晶]]></entry>
+<entry id="str_monstername_seed_yellow_D"><![CDATA[瘟疫之晶]]></entry>
+<entry id="str_monstername_seedling_black_D"><![CDATA[星晶幼体]]></entry>
+<entry id="str_monstername_seedling_red_D"><![CDATA[星晶幼体]]></entry>
+<entry id="str_monstername_seedling_purple_D"><![CDATA[星晶幼体]]></entry>
+<entry id="str_monstername_seedling_yellow_D"><![CDATA[星晶幼体]]></entry>
+<entry id="str_monstername_seedling_grey_D"><![CDATA[星晶幼体]]></entry>
+<entry id="str_monstername_sprout_D"><![CDATA[星晶之芽]]></entry>
+<entry id="str_monster_skill_sadness"><![CDATA[不朽真心]]></entry>
+<entry id="str_monster_skill_rend_the_warp"><![CDATA[梦醒时分]]></entry>
+<entry id="str_monster_skill_the_husking"><![CDATA[搅动梦乡]]></entry>
+<entry id="str_monster_skill_black_seed_suicide"><![CDATA[永恒绽放]]></entry>
+<entry id="str_monster_skill_red_seed_suicide"><![CDATA[永恒绽放]]></entry>
+<entry id="str_monster_skill_yellow_seed_suicide"><![CDATA[永恒绽放]]></entry>
+<entry id="str_monster_skill_purple_seed_suicide"><![CDATA[永恒绽放]]></entry>
+<entry id="str_monster_skill_initial_sprouts"><![CDATA[播撒绝望]]></entry>
+<entry id="str_monster_skill_grow_seed_red"><![CDATA[疾速生长]]></entry>
+<entry id="str_monster_skill_grow_seed_black"><![CDATA[疾速生长]]></entry>
+<entry id="str_monster_skill_grow_seed_yellow"><![CDATA[疾速生长]]></entry>
+<entry id="str_monster_skill_grow_seed_purple"><![CDATA[疾速生长]]></entry>
+<entry id="str_monster_skill_grow_seed_grey"><![CDATA[疾速生长]]></entry>
+<entry id="str_monster_skill_sprout_to_seedling_grey"><![CDATA[沾染星色]]></entry>
+<entry id="str_monster_skill_sprout_to_seedling_red"><![CDATA[沾染星色]]></entry>
+<entry id="str_monster_skill_sprout_to_seedling_black"><![CDATA[沾染星色]]></entry>
+<entry id="str_monster_skill_sprout_to_seedling_purple"><![CDATA[沾染星色]]></entry>
+<entry id="str_monster_skill_sprout_to_seedling_yellow"><![CDATA[沾染星色]]></entry>
+<entry id="str_monster_skill_xform_to_farmhand"><![CDATA[冰雪消融]]></entry>
+<entry id="str_monster_skill_spawn_sprout"><![CDATA[聚焦星光]]></entry>
+<entry id="str_monster_skill_sowing_seeds"><![CDATA[播撒农种]]></entry>
+<entry id="str_monster_skill_pause_from_labour"><![CDATA[农忙小憩]]></entry>
+<entry id="str_monster_skill_winters_breath"><![CDATA[隆冬凛冽]]></entry>
+<entry id="str_monster_skill_hasten_sowing"><![CDATA[不准偷懒！]]></entry>
+<entry id="str_monster_skill_no_tresspassers"><![CDATA[不准擅闯！]]></entry>
+<entry id="str_monster_skill_stumble"><![CDATA[磕绊]]></entry>
+<entry id="str_monster_skill_scream"><![CDATA[兽性嘶鸣]]></entry>
+<entry id="str_monster_skill_paw_ground"><![CDATA[马蹄刨地]]></entry>
+<entry id="str_monster_skill_join_us"><![CDATA[同一首歌]]></entry>
+<entry id="str_monster_skill_the_wonders"><![CDATA[金玉其中]]></entry>
+<entry id="str_monster_skill_crystal_ranged_suicide"><![CDATA[激烈共振]]></entry>
+<entry id="str_monster_skill_murmurs"><![CDATA[空洞泣鸣]]></entry>
+<entry id="str_monster_skill_crystal_suicide"><![CDATA[爆炸破碎]]></entry>
+<entry id="str_monster_skill_summon_farmers"><![CDATA[主人之令]]></entry>
+<entry id="str_monster_skill_summon_revenant"><![CDATA[主人之令]]></entry>
+<entry id="str_monster_skill_summon_scarecrow"><![CDATA[主人之令]]></entry>
+<entry id="str_monster_skill_phase_gnaw"><![CDATA[异度烧蚀]]></entry>
+<entry id="str_monster_skill_tainting_touch"><![CDATA[粉碎现实]]></entry>
+<entry id="str_monster_skill_emit_globule_combatnerf"><![CDATA[锋利碎片]]></entry>
+<entry id="str_monster_skill_farmer_attack"><![CDATA[艰苦劳作]]></entry>
+<entry id="str_monster_skill_ashen_breeze"><![CDATA[晶种萌发]]></entry>
+<entry id="buff_stat_tooltip_shard_consume_percent"><![CDATA[雇佣费：%d%%星晶]]></entry>
+<entry id="str_torch_overlay_hero_buffs_header"><![CDATA[所有英雄效果]]></entry>
+<entry id="str_wave_farm_torch_tooltip_title"><![CDATA[{colour_start|miasma}[农庄的瘴彩]{colour_end}]]></entry>
+<entry id="str_wave_transition_a_torch_tooltip_title"><![CDATA[{colour_start|red}[璀璨]{colour_end}]]></entry>
+<entry id="buff_stat_tooltip_transfer_debuff_from_attacker_chance"><![CDATA[受击时吸收减益几率: +%d%%]]></entry>
+<entry id="trinket_rarity_thing"><![CDATA[星辰造物]]></entry>
+<entry id="buff_rule_data_tooltip_thing"><![CDATA[星辰造物]]></entry>
+<entry id="trinket_rarity_comet"><![CDATA[星晶]]></entry>
+<entry id="trinket_rarity_mildred"><![CDATA[定情信物]]></entry>
+<entry id="str_inventory_title_trinketcom_msk_icosahedric_balls"><![CDATA[传世火枪子弹]]></entry>
+<entry id="str_inventory_title_trinketcom_maa_mirror_shield"><![CDATA[明镜盾牌]]></entry>
+<entry id="str_inventory_title_trinketcom_occ_elder_sign"><![CDATA[晶化颅骨]]></entry>
+<entry id="str_inventory_title_trinketcom_lens_of_comet"><![CDATA[星陨透镜]]></entry>
+<entry id="str_inventory_title_trinketcom_mildredslocket"><![CDATA[磨坊主妻子的吊坠]]></entry>
+<entry id="str_inventory_title_trinketcom_hwy_crystalline_gunpowder"><![CDATA[星晶火药]]></entry>
+<entry id="str_inventory_title_trinketcom_lep_crystalized_amulet"><![CDATA[晶化护符]]></entry>
+<entry id="str_inventory_title_trinketcom_sb_spectral_speartip"><![CDATA[透心矛尖]]></entry>
+<entry id="str_inventory_title_trinketcom_hnd_huskfang_whistle"><![CDATA[晶骸尖哨]]></entry>
+<entry id="str_inventory_title_trinketcom_comet_cluster_pendant"><![CDATA[晶簇吊坠]]></entry>
+<entry id="str_inventory_title_trinketcom_jes_dirge_for_devoured"><![CDATA[噬者挽歌]]></entry>
+<entry id="str_inventory_title_trinketcom_grv_huskclaw_toxin"><![CDATA[传世药剂]]></entry>
+<entry id="str_inventory_title_trinketcom_coat_many_colours"><![CDATA[星彩外套]]></entry>
+<entry id="str_inventory_title_heirloommemory"><![CDATA[老磨坊的回忆]]></entry>
+<entry id="str_inventory_description_heirloommemory"><![CDATA[极其陌生的回忆，会在心灵上刻下不可磨灭的伤痕。]]></entry>
+<entry id="str_inventory_title_trinketcom_prismatic_heart_crystal"><![CDATA[棱体心晶]]></entry>
+<entry id="str_inventory_title_trinketcom_thing_fang"><![CDATA[晶化之牙]]></entry>
+<entry id="str_inventory_title_trinketcom_thing_hide"><![CDATA[超维外皮]]></entry>
+<entry id="str_inventory_title_trinketcom_thing_eye"><![CDATA[迷人晶眼]]></entry>
+<entry id="str_wave_spawn_mash"><![CDATA[这些魔物简直是从疯子的噩梦中蹦出来的！]]></entry>
+<entry id="str_wave_spawn_mash"><![CDATA[这些魔物简直是从疯子的噩梦中蹦出来的！]]></entry>
+<entry id="str_wave_spawn_mash"><![CDATA[这些魔物简直是从疯子的噩梦中蹦出来的！]]></entry>
+<entry id="str_wave_spawn_mash"><![CDATA[这些魔物简直是从疯子的噩梦中蹦出来的！]]></entry>
+<entry id="str_wave_spawn_mash"><![CDATA[这些魔物简直是从疯子的噩梦中蹦出来的！]]></entry>
+<entry id="str_wave_curio_room"><![CDATA[终于安全了。至少暂时如此。]]></entry>
+<entry id="str_wave_dungeon_weald"><![CDATA[我们刚刚还在那个该死的农场呀……我们是怎么到这儿来的？！]]></entry>
+<entry id="str_wave_dungeon_warrens"><![CDATA[没一个常人能弄懂这个鬼地方的地形！]]></entry>
+<entry id="str_wave_dungeon_crypts"><![CDATA[我们是不是困在某位疯狂之神的妄想中了？]]></entry>
+<entry id="str_wave_dungeon_cove"><![CDATA[地平线近在咫尺，却远在天际！]]></entry>
+<entry id="str_boss_miller_harvest"><![CDATA[就连我的呼出的气都化作了灰烬！]]></entry>
+<entry id="str_boss_miller_sadness"><![CDATA[他就是吊坠上面的那个人吗？]]></entry>
+<entry id="str_boss_miller_sadness"><![CDATA[他就是吊坠上面的那个人吗？]]></entry>
+<entry id="str_boss_miller_sadness"><![CDATA[他就是吊坠上面的那个人吗？]]></entry>
+<entry id="str_stagecoach_roster_limit_quirk_full_rejection"><![CDATA[没有空间来容纳我这样的人才了……]]></entry>
+<entry id="str_shards_consumed_log_item"><![CDATA[佣兵团收取%d个星晶碎片作为报酬。]]></entry>
+<entry id="tutorial_popup_thing_title"><![CDATA[星辰造物]]></entry>
+<entry id="tutorial_popup_thing_description"><![CDATA[星辰造物杀人不眨眼，但它携带着其他地方找不到的宝物。而且，从它手上幸存下来的英雄有可能会获得特殊特质。记住：你随时都可以选择撤退。]]></entry>
+<entry id="tutorial_popup_miller_killed_title"><![CDATA[无尽的收获拉开了序幕！]]></entry>
+<entry id="tutorial_popup_miller_killed_description"><![CDATA[磨坊主倒下后，农庄在时空中愈加的扭曲起来。
+组织队伍，对抗异象魔物，踏上无尽收获之旅！]]></entry>
+<entry id="tutorial_popup_singleton_quirks_title"><![CDATA[无双特质]]></entry>
+<entry id="str_plot_color_of_madness_0_tip"><![CDATA[一道光划过夜空，地面因强烈的冲击而抖动。有什么东西撞击了老磨坊！]]></entry>
+<entry id="str_plot_color_of_madness_1_tip"><![CDATA[磨坊主还在指挥着他的农工们。也许等他倒下了，灾难就会消失。]]></entry>
+<entry id="str_plot_color_of_madness_2_tip"><![CDATA[先祖那被遗忘已久的仪式终于有了成果。彗星终于袭击了这片土地。]]></entry>
+<entry id="str_plot_color_of_madness_2_tip"><![CDATA[先祖那被遗忘已久的仪式终于有了成果。彗星终于袭击了这片土地。]]></entry>
+<entry id="str_plot_color_of_madness_2_tip"><![CDATA[先祖那被遗忘已久的仪式终于有了成果。彗星终于袭击了这片土地。]]></entry>
+<entry id="str_plot_color_of_madness_2_tip"><![CDATA[先祖那被遗忘已久的仪式终于有了成果。彗星终于袭击了这片土地。]]></entry>
+<entry id="str_plot_color_of_madness_2_tip"><![CDATA[先祖那被遗忘已久的仪式终于有了成果。彗星终于袭击了这片土地。]]></entry>
+<entry id="str_plot_color_of_madness_2_tip"><![CDATA[先祖那被遗忘已久的仪式终于有了成果。彗星终于袭击了这片土地。]]></entry>
+<entry id="str_plot_color_of_madness_2_tip"><![CDATA[先祖那被遗忘已久的仪式终于有了成果。彗星终于袭击了这片土地。]]></entry>
+<entry id="str_plot_color_of_madness_2_tip"><![CDATA[先祖那被遗忘已久的仪式终于有了成果。彗星终于袭击了这片土地。]]></entry>
+<entry id="str_plot_color_of_madness_2_tip"><![CDATA[先祖那被遗忘已久的仪式终于有了成果。彗星终于袭击了这片土地。]]></entry>
+<entry id="str_plot_color_of_madness_2_tip"><![CDATA[先祖那被遗忘已久的仪式终于有了成果。彗星终于袭击了这片土地。]]></entry>
+<entry id="str_quirk_description_twilight_dreamer"><![CDATA[所有攻击都可以选择潜行的敌人。]]></entry>
+<entry id="str_quirk_name_luminous"><![CDATA[辉赫]]></entry>
+<entry id="str_quirk_name_fading"><![CDATA[生疏]]></entry>
+<entry id="str_quirk_name_ashen"><![CDATA[面无血色]]></entry>
+<entry id="str_quirk_name_grey_rot"><![CDATA[硬皮病]]></entry>
+<entry id="str_quirk_name_sky_taint"><![CDATA[星尘之染]]></entry>
+<entry id="str_quirk_name_shard_hungry"><![CDATA[星晶佣兵]]></entry>
+<entry id="str_quirk_name_scythemaster"><![CDATA[收割能人]]></entry>
+<entry id="str_quirk_name_husk_slayer"><![CDATA[打谷劳模]]></entry>
+<entry id="str_quirk_name_alien_eye"><![CDATA[棱晶之眼]]></entry>
+<entry id="str_quirk_name_alien_precision"><![CDATA[棱度之准]]></entry>
+<entry id="str_quirk_name_alien_speed"><![CDATA[光散之速]]></entry>
+<entry id="str_quirk_name_alien_force"><![CDATA[晶魔之力]]></entry>
+<entry id="str_quirk_name_alien_calm"><![CDATA[棱晶之澈]]></entry>
+<entry id="str_quirk_name_alien_purity"><![CDATA[晶洁无暇]]></entry>
+<entry id="str_quirk_name_alien_healing"><![CDATA[晶体之凝]]></entry>
+<entry id="str_quirk_name_alien_solidity"><![CDATA[棱晶之固]]></entry>
+<entry id="str_quirk_name_alien_stability"><![CDATA[棱晶之稳]]></entry>
+<entry id="str_quirk_name_alien_isolation"><![CDATA[棱晶之隔]]></entry>
+<entry id="str_quirk_name_natural"><![CDATA[浑然天成]]></entry>
+<entry id="str_quirk_name_musical"><![CDATA[喜好音色]]></entry>
+<entry id="str_quirk_name_spiritual"><![CDATA[追求境界]]></entry>
+<entry id="str_quirk_name_gothic"><![CDATA[爱好哥特]]></entry>
+<entry id="str_quirk_name_gifted"><![CDATA[神赐]]></entry>
+<entry id="str_quirk_name_germophobe"><![CDATA[恐菌症]]></entry>
+<entry id="str_quirk_name_nervous_bleeder"><![CDATA[应激出血]]></entry>
+<entry id="str_quirk_name_risktaker"><![CDATA[冒险主义]]></entry>
+<entry id="str_quirk_name_antsy"><![CDATA[烦躁]]></entry>
+<entry id="str_quirk_name_scientific"><![CDATA[崇尚科学]]></entry>
+<entry id="str_quirk_name_bad_healer"><![CDATA[庸医]]></entry>
+<entry id="str_quirk_description_imposter_syndrome"><![CDATA[被妄自菲薄的想法困扰]]></entry>
+<entry id="str_quest_quirk"><![CDATA[我只会踏上“无尽收获”的征程！]]></entry>
+<entry id="str_affliction_name_color_madness"><![CDATA[神迷]]></entry>
+<entry id="str_afflicted_color_madness"><![CDATA[色彩在我眼前流转！低语在我耳边嘲弄！]]></entry>
+<entry id="str_bark_stress_camp_color_madness"><![CDATA[瞧，这些图案流转不尽。]]></entry>
+<entry id="str_bark_stress_camp_color_madness"><![CDATA[瞧，这些图案流转不尽。]]></entry>
+<entry id="str_bark_stress_camp_color_madness"><![CDATA[瞧，这些图案流转不尽。]]></entry>
+<entry id="str_bark_stress_color_madness"><![CDATA[未知之物必须视而不见！]]></entry>
+<entry id="str_bark_stress_color_madness"><![CDATA[未知之物必须视而不见！]]></entry>
+<entry id="str_bark_stress_color_madness"><![CDATA[未知之物必须视而不见！]]></entry>
+<entry id="str_change_pos_back_color_madness"><![CDATA[色彩潮起潮落，而我随它们而去！]]></entry>
+<entry id="str_change_pos_back_color_madness"><![CDATA[色彩潮起潮落，而我随它们而去！]]></entry>
+<entry id="str_change_pos_back_color_madness"><![CDATA[色彩潮起潮落，而我随它们而去！]]></entry>
+<entry id="str_ignore_command_color_madness"><![CDATA[它们所要求的东西超越了我们的理解范围。]]></entry>
+<entry id="str_ignore_command_color_madness"><![CDATA[它们所要求的东西超越了我们的理解范围。]]></entry>
+<entry id="str_ignore_command_color_madness"><![CDATA[它们所要求的东西超越了我们的理解范围。]]></entry>
+<entry id="str_attack_friendly_color_madness"><![CDATA[我不过是异界之物的傀儡罢了！]]></entry>
+<entry id="str_attack_friendly_color_madness"><![CDATA[我不过是异界之物的傀儡罢了！]]></entry>
+<entry id="str_attack_friendly_color_madness"><![CDATA[我不过是异界之物的傀儡罢了！]]></entry>
+<entry id="str_attack_self_color_madness"><![CDATA[透过伤口，颜色将会进入我体内。]]></entry>
+<entry id="str_attack_self_color_madness"><![CDATA[透过伤口，颜色将会进入我体内。]]></entry>
+<entry id="str_attack_self_color_madness"><![CDATA[透过伤口，颜色将会进入我体内。]]></entry>
+<entry id="str_mark_self_color_madness"><![CDATA[当我的眼睛终于内翻时，我才能获得如它们一般的视觉。]]></entry>
+<entry id="str_mark_self_color_madness"><![CDATA[当我的眼睛终于内翻时，我才能获得如它们一般的视觉。]]></entry>
+<entry id="str_mark_self_color_madness"><![CDATA[当我的眼睛终于内翻时，我才能获得如它们一般的视觉。]]></entry>
+<entry id="str_comment_self_hit_color_madness"><![CDATA[只要开启最后的那扇门，所有的门就都永远开启了。]]></entry>
+<entry id="str_comment_self_hit_color_madness"><![CDATA[只要开启最后的那扇门，所有的门就都永远开启了。]]></entry>
+<entry id="str_comment_self_hit_color_madness"><![CDATA[只要开启最后的那扇门，所有的门就都永远开启了。]]></entry>
+<entry id="str_comment_ally_hit_color_madness"><![CDATA[看来色彩已经变幻，不再对你有利啦。]]></entry>
+<entry id="str_comment_ally_hit_color_madness"><![CDATA[看来色彩已经变幻，不再对你有利啦。]]></entry>
+<entry id="str_comment_ally_hit_color_madness"><![CDATA[看来色彩已经变幻，不再对你有利啦。]]></entry>
+<entry id="str_comment_ally_hit_color_madness"><![CDATA[看来色彩已经变幻，不再对你有利啦。]]></entry>
+<entry id="str_comment_curio_interaction_color_madness"><![CDATA[我们可能会找到那些奇怪的水晶。]]></entry>
+<entry id="str_comment_curio_interaction_color_madness"><![CDATA[我们可能会找到那些奇怪的水晶。]]></entry>
+<entry id="str_comment_curio_interaction_color_madness"><![CDATA[我们可能会找到那些奇怪的水晶。]]></entry>
+<entry id="str_comment_trap_triggered_color_madness"><![CDATA[苦难只是它们调色板上的又一抹颜料。]]></entry>
+<entry id="str_comment_trap_triggered_color_madness"><![CDATA[苦难只是它们调色板上的又一抹颜料。]]></entry>
+<entry id="str_block_camping_meal_color_madness"><![CDATA[我渴望的东西不在这个位面上。]]></entry>
+<entry id="str_block_camping_meal_color_madness"><![CDATA[我渴望的东西不在这个位面上。]]></entry>
+<entry id="str_block_camping_meal_color_madness"><![CDATA[我渴望的东西不在这个位面上。]]></entry>
+<entry id="str_heart_attack_color_madness"><![CDATA[都变成了殷红！！！]]></entry>
+<entry id="str_heart_attack_color_madness"><![CDATA[都变成了殷红！！！]]></entry>
+<entry id="str_heart_attack_color_madness"><![CDATA[都变成了殷红！！！]]></entry>
+<entry id="str_block_camping_skill_performer_color_madness"><![CDATA[站在你身后的东西尖叫了。]]></entry>
+<entry id="str_block_camping_skill_performer_color_madness"><![CDATA[站在你身后的东西尖叫了。]]></entry>
+<entry id="str_block_camping_skill_performer_color_madness"><![CDATA[站在你身后的东西尖叫了。]]></entry>
+<entry id="str_block_heal_color_madness"><![CDATA[要医治我的肉体，就是拒绝我燃烧。]]></entry>
+<entry id="str_block_heal_color_madness"><![CDATA[要医治我的肉体，就是拒绝我燃烧。]]></entry>
+<entry id="str_block_heal_color_madness"><![CDATA[要医治我的肉体，就是拒绝我燃烧。]]></entry>
+<entry id="str_block_buff_color_madness"><![CDATA[给我点灰烬就足够了。]]></entry>
+<entry id="str_block_buff_color_madness"><![CDATA[给我点灰烬就足够了。]]></entry>
+<entry id="str_block_buff_color_madness"><![CDATA[给我点灰烬就足够了。]]></entry>
+<entry id="str_block_effect_color_madness"><![CDATA[要医治我的肉体，就是拒绝我燃烧。]]></entry>
+<entry id="str_block_effect_color_madness"><![CDATA[要医治我的肉体，就是拒绝我燃烧。]]></entry>
+<entry id="str_block_effect_color_madness"><![CDATA[要医治我的肉体，就是拒绝我燃烧。]]></entry>
+<entry id="str_roster_list_color_madness_bark"><![CDATA[这里的一切黯然失色！]]></entry>
+<entry id="str_roster_list_color_madness_bark"><![CDATA[这里的一切黯然失色！]]></entry>
+<entry id="str_tainted_well_title"><![CDATA[污染水井]]></entry>
+<entry id="str_miasmal_orchard_title"><![CDATA[瘴彩果园]]></entry>
+<entry id="str_the_mill_buff_disable_hunger"><![CDATA[英雄将不再经受随机的饥饿事件。
+
+（注：磨坊记忆可在“无尽收获”任务中找到。）]]></entry>
+<entry id="town_event_title_academicians_descend"><![CDATA[院士亲临]]></entry>
+<entry id="town_event_info_academicians_descend"><![CDATA[通过研究奇怪的星尘，新的区域建筑已经解锁。]]></entry>
+<entry id="town_event_description_academicians_descend"><![CDATA[奇怪的彗星碎片吸引了遥远国度研究人员的兴趣。也许他们的发现将有助于揭开彗星的奥秘。]]></entry>
+<entry id="town_event_title_the_lights"><![CDATA[星光]]></entry>
+<entry id="town_event_description_the_lights"><![CDATA[今晚虚空之力流动得汹涌澎湃。构成彗星的粒子产生了强力的共鸣！]]></entry>
+<entry id="town_event_title_shard_harvest"><![CDATA[飞来横财]]></entry>
+<entry id="town_event_description_shard_harvest"><![CDATA[宇宙级的好运使得小镇门口生长出了完好的星晶标本！并不是每一块财宝都需要冒着生命危险才能获得。]]></entry>
+<entry id="tutorial_popup_shard_stage_coach_title"><![CDATA[垂涎三尺的雇佣兵]]></entry>
+<entry id="tutorial_popup_shard_stage_coach_description"><![CDATA[少数百里挑一的英雄在彗星落地的异闻传出后应声而来。他们渴望得到来自异界的财宝，愿意且只愿意在“无尽收获”中拼死奋战。这些英雄可以在驿站马车中找到……]]></entry>
+<entry id="town_event_tooltip_shard_hungry"><![CDATA[招募佣兵]]></entry>
+<entry id="town_event_title_shard_hungry"><![CDATA[老兵待募]]></entry>
+<entry id="town_event_description_shard_hungry"><![CDATA[只需合理的星晶作为报酬，这位老兵就会为你卖命！]]></entry>
+<entry id="town_event_title_they_made_a_tonic"><![CDATA[这药能喝？]]></entry>
+<entry id="town_event_description_they_made_a_tonic"><![CDATA[一个大胆的江湖骗子用彗星上的晶尘偶然酿造出一种真正的包治百病的药。它可以创造奇迹，但要付出代价。]]></entry>
+<entry id="town_event_description_crystalline_focii"><![CDATA[深深凝视彗星碎片闪烁的色彩能带来一种平和感……]]></entry>
+<entry id="town_event_tooltip_they_crystalline_focii"><![CDATA[购买水晶球]]></entry>
+<entry id="str_caretaker_goal_plot_color_of_madness_2"><![CDATA[击败深眠者]]></entry>
+<entry id="str_plot_color_of_madness_0_audio_line"><![CDATA[绝望的收成]]></entry>
+<entry id="str_time_and_space_go_missing_found_story"><![CDATA[迷失在时空中的%s不知通过何种方式回来了，却对过去的经历只字不提。]]></entry>
+<entry id="str_time_and_space_go_missing_story"><![CDATA[%s不见了，消失在那超越时空的维度里。]]></entry>
+<entry id="torch_settings_transition_announcement_intro"><![CDATA[色彩在流转……]]></entry>
+<entry id="torch_settings_transition_announcement_intro"><![CDATA[色彩在流转……]]></entry>
+<entry id="torch_settings_transition_announcement_intro"><![CDATA[色彩在流转……]]></entry>
+<entry id="torch_settings_transition_announcement_intro"><![CDATA[色彩在流转……]]></entry>
+<entry id="torch_settings_transition_announcement_intro"><![CDATA[色彩在流转……]]></entry>
+<entry id="torch_settings_transition_announcement_result_red"><![CDATA[璀璨！]]></entry>
+<entry id="torch_settings_transition_announcement_result_green"><![CDATA[阴森……]]></entry>
+<entry id="str_vo_color_of_madness_load_01_0"><![CDATA[病害当年再一次使田野颗粒无收，磨坊主绝望了。他向我哀求，肮脏的手指紧抓着帽子，]]></entry>
+<entry id="str_vo_color_of_madness_load_01_1"><![CDATA[全身散发出汗臭和粪肥的气味。而我舒适地坐在天文台里，周围摆满了望远镜等精密器具。]]></entry>
+<entry id="str_vo_color_of_madness_load_01_2"><![CDATA[我突然意识到他的不幸是我的好机会，于是我同意用我的专业知识……来“协助”他。]]></entry>
+<entry id="str_vo_color_of_madness_load_02_0"><![CDATA[农庄四周建起了刻有某种天象图案的花岗岩石板。可怜的磨坊主]]></entry>
+<entry id="str_vo_color_of_madness_load_02_1"><![CDATA[抬起水汪汪的眼睛盯着枯萎的田野和停工的磨坊，心里急切盼望能早日有所改善。然而我的目光却投向了天空，惊叹于繁星间那无尽的亵渎，思考着那将来自星间的无穷可能性。]]></entry>
+<entry id="str_vo_color_of_madness_load_03_1"><![CDATA[而我唯一的遗憾，是没能活着看到那个破烂磨坊被我收割自虚空的奇迹碾作齑粉。]]></entry>
+<entry id="str_vo_color_of_madness_thing_spawn_01_0"><![CDATA[来自异界维度碎片的邪恶！]]></entry>
+<entry id="str_vo_color_of_madness_thing_spawn_02_0"><![CDATA[蹒跚而行的异界死神！]]></entry>
+<entry id="str_vo_color_of_madness_thing_spawn_03_0"><![CDATA[来自异界疯狂的邪物！]]></entry>
+<entry id="str_vo_color_of_madness_thing_spawn_04_0"><![CDATA[大到令人战栗的晶化魔物！]]></entry>
+<entry id="str_vo_color_of_madness_thing_kill_01_0"><![CDATA[毁灭破碎后，它的肉体随风消散！！]]></entry>
+<entry id="str_vo_color_of_madness_thing_kill_03_0"><![CDATA[来于星辰，归于星辰。]]></entry>
+<entry id="str_vo_color_of_madness_miller_spawn_01_0"><![CDATA[哈哈！这个可怜的傻瓜还活着，残缺不堪，就像他的宝贝儿磨坊！]]></entry>
+<entry id="str_vo_color_of_madness_miller_spawn_02_0"><![CDATA[碌碌终生，永恒受难。]]></entry>
+<entry id="str_vo_color_of_madness_miller_kill_01_0"><![CDATA[终于，他在这片耕耘无果的土地上获得了永远的安息。]]></entry>
+<entry id="str_vo_color_of_madness_spire_spawn_01_0"><![CDATA[准备好见证繁星的狂怒吧！]]></entry>
+<entry id="str_vo_color_of_madness_spire_spawn_02_0"><![CDATA[繁星的血脉正在星晶的外壳中震动不已！]]></entry>
+<entry id="str_vo_color_of_madness_spire_spawn_03_0"><![CDATA[直视那潜藏在闪烁星光后的恐怖！]]></entry>
+<entry id="str_vo_color_of_madness_spire_kill_01_0"><![CDATA[毁灭、破碎！也许，会再度重生？]]></entry>
+<entry id="str_vo_color_of_madness_spire_kill_02_0"><![CDATA[它会在另一段时间、另一个空间中重生。]]></entry>
+<entry id="str_vo_color_of_madness_spire_kill_03_0"><![CDATA[谁能体会到蜿蜒星流中憎恶与轻蔑？]]></entry>
+<entry id="str_vo_color_of_madness_curio_room_01_0"><![CDATA[终于，在某个现实中隐匿的角落……]]></entry>
+<entry id="str_vo_color_of_madness_curio_room_02_0"><![CDATA[一处避难所，尽管转瞬即逝。]]></entry>
+<entry id="str_vo_color_of_madness_curio_room_03_0"><![CDATA[避开了彗星令人发狂的星色……至少暂时如此……]]></entry>
+<entry id="str_vo_color_of_madness_curio_room_04_0"><![CDATA[搜寻补给、治疗伤口，但动作要快。]]></entry>
+<entry id="str_vo_color_of_madness_curio_room_05_0"><![CDATA[损毁的旧物，乞求世人的注目。]]></entry>
+<entry id="str_vo_color_of_madness_curio_room_06_0"><![CDATA[或许，请再仔细看看？]]></entry>
+<entry id="str_vo_color_of_madness_curio_room_07_0"><![CDATA[小小的休止符，可不代表乐章的结束。]]></entry>
+<entry id="str_vo_color_of_madness_curio_room_08_0"><![CDATA[前有狼后有虎，但是这瞬间的安宁，请务必好好享受。]]></entry>
+<entry id="str_vo_color_of_madness_space_01_0"><![CDATA[一块碎片——一块闪光的记忆碎片！]]></entry>
+<entry id="str_vo_color_of_madness_space_02_0"><![CDATA[在星晶扭曲的折射中无路可逃！]]></entry>
+<entry id="str_vo_color_of_madness_space_04_0"><![CDATA[你们越过了现实的界线！]]></entry>
+<entry id="str_vo_color_of_madness_space_05_0"><![CDATA[曾经的敌手，也或许是未来的敌手。]]></entry>
+<entry id="str_vo_color_of_madness_space_06_0"><![CDATA[迷失的回忆，永远被禁锢在闪闪发光的虚空之中。]]></entry>
+<entry id="str_vo_color_of_madness_space_07_0"><![CDATA[时间在此处形同虚设。]]></entry>
+<entry id="str_vo_color_of_madness_space_08_0"><![CDATA[一扇敞开的门，通往未知之地、未知之时。]]></entry>
+<entry id="str_vo_color_of_madness_space_09_0"><![CDATA[空间与存在自行折叠在了一起！]]></entry>
+<entry id="str_vo_color_of_madness_space_11_0"><![CDATA[陷入酷似现实的亵渎之域！]]></entry>
+<entry id="str_vo_color_of_madness_space_12_0"><![CDATA[繁星间的梦境，即是活在眼前的梦魇。]]></entry>
+<entry id="str_vo_color_of_madness_farm_01_0"><![CDATA[现实复原了！]]></entry>
+<entry id="str_vo_color_of_madness_farm_02_0"><![CDATA[熟悉的泥土、雨水和废墟，令人欣喜。]]></entry>
+<entry id="str_vo_color_of_madness_farm_03_0"><![CDATA[再次在坚实的地面扎根劳作。]]></entry>
+<entry id="str_vo_color_of_madness_farm_04_0"><![CDATA[浅浅犁沟，涓涓血流。]]></entry>
+<entry id="town_event_info_format_bonus_currency"><![CDATA[{?bonus_currency_type}%s+{?amount}%d]]></entry>
+<entry id="bonus_currency_name_shard"><![CDATA[{colour_start|comet}星晶{colour_end}]]></entry>
+<entry id="tutorial_popup_wave_quest_title"><![CDATA[农庄中的诡异光芒]]></entry>
+<entry id="tutorial_popup_wave_quest_description"><![CDATA[彗星的撞击震动了整个小镇，巨大的冲击力掀起了墓园的石碑并使得整个领地笼罩在尘埃之中！当风平浪静之际，一股诡异的瘴雾充斥了整个磨坊，而磨坊的时空竟失控到了无以想象的地步！去看看磨坊到底发生了什么事吧……]]></entry>
+<entry id="tutorial_popup_wave_first_kill_title"><![CDATA[魔物无穷无尽]]></entry>
+<entry id="tutorial_popup_wave_first_kill_description"><![CDATA[被击败的敌人将很快被新的增援所替换！你的队伍必须在强攻之下咬牙坚持，并摒弃一切对短暂安宁的幻想和希望！而正因为农庄这如梦似幻的时空，英雄们可以在任何时候毫无忧虑的直接撤退。]]></entry>
+<entry id="tutorial_popup_wave_first_kill_part_two_title"><![CDATA[收获计量表与星晶！]]></entry>
+<entry id="tutorial_popup_wave_first_kill_part_two_description"><![CDATA[所有农庄的任务都有收获计量表，这是你队伍力量与雄心的标尺！
+	
+通过收获魔物的性命来填满它，每当击杀到足够多时, 你就能获得珍贵的星晶！随着冒险进行，奖励将愈加丰厚！
+
+在小镇，珠宝商觊觎着这些散发着诡异色彩的晶体碎片。他会用拥有不可名状之力的宝贝与你交换这些碎片！到游牧民马车处就能找到他。]]></entry>
+<entry id="tutorial_popup_shard_nomad_wagon_description"><![CDATA[彗星坠落的异闻已经引来了一位走私异界宝藏的投机商人！你可以在这里花费从农庄收获的星晶碎片。]]></entry>
+<entry id="tutorial_popup_memories_description"><![CDATA[杀死深眠者或是星辰造物将奖以你封锁着磨坊记忆的星晶碎片！积攒这些碎片重建农庄，给探险带以优势！]]></entry>
+<entry id="tutorial_popup_singleton_quirks_description"><![CDATA[有些特质举世无双，名册只有一位英雄能有幸获得。无双特质会在特质名称左侧显示特殊符号。
+
+如果特质与英雄定位不合适，你可以在疗养院双击它以治疗移除该正面特质（所有正面特质都可以如此移除）。]]></entry>
+<entry id="town_quest_farm"><![CDATA[此处便是星陨之处。]]></entry>
+<entry id="str_curio_com_provisionbox_1_nothing"><![CDATA[箱匣空无一物。]]></entry>
+<entry id="str_curio_com_provisionbox_2_nothing"><![CDATA[箱匣空无一物。]]></entry>
+<entry id="enemy_type_name_bulrush"><![CDATA[灯心草]]></entry>
+<entry id="enemy_type_name_vegetation"><![CDATA[植被]]></entry>
+<entry id="town_event_info_format_shard_buff"><![CDATA[+%d%%星晶收获]]></entry>
+<entry id="quest_modifier_name_endlight_a"><![CDATA[难忍的反光]]></entry>
+<entry id="quest_modifier_name_endlight_b"><![CDATA[腐化的反光]]></entry>
+<entry id="quest_modifier_name_endlight_c"><![CDATA[血红的反光]]></entry>
+<entry id="quest_modifier_name_endlight_d"><![CDATA[晦涩的反光]]></entry>
+<entry id="str_quest_modifier_hero_buffs_header"><![CDATA[全体英雄]]></entry>
+<entry id="str_quest_modifier_monster_buffs_header"><![CDATA[全体怪物]]></entry>
+<entry id="town_quest_modifier_header"><![CDATA[星辰之色：]]></entry>
+<entry id="str_ui_refresh_skills"><![CDATA[技能刷新！]]></entry>
+<entry id="[pc]str_help_raid_wave_room_0"><![CDATA[{colour_start|town_activity_log_positive_result}[点击]{colour_end}一名英雄以选择。]]></entry>
+<entry id="[pc]str_help_raid_wave_room_3"><![CDATA[{colour_start|town_activity_log_positive_result}[点击]{colour_end}撤退标志"X"放弃任务。]]></entry>
+<entry id="[ps4]str_help_raid_wave_room_1"><![CDATA[使用{colour_start|town_activity_log_positive_result}[R1和L1]{colour_end}更换英雄。]]></entry>
+<entry id="[psv]str_help_raid_wave_room_1"><![CDATA[使用{colour_start|town_activity_log_positive_result}[背面触摸面板]{colour_end}更换英雄。]]></entry>
+<entry id="[ps4]str_help_raid_wave_room_2"><![CDATA[按{colour_start|town_activity_log_positive_result}[叉键]{colour_end}来使当前英雄在队伍中换位。
+{colour_start|town_activity_log_positive_result}[长按叉键]{colour_end}恢复队伍的初始队形。]]></entry>
+<entry id="[psv]str_help_raid_wave_room_2"><![CDATA[按{colour_start|town_activity_log_positive_result}[叉键]{colour_end}来使当前英雄在队伍中换位。]]></entry>
+<entry id="[ps4]str_help_raid_wave_room_3"><![CDATA[按住{colour_start|town_activity_log_positive_result}[L2]{colour_end}查看游戏机制的影响，比如光亮等级和英雄状态。]]></entry>
+<entry id="[psv]str_help_raid_wave_room_3"><![CDATA[按住{colour_start|town_activity_log_positive_result}[L键]{colour_end}查看游戏机制的影响，比如光亮等级和英雄状态。]]></entry>
+<entry id="[nx]str_help_raid_wave_room_0"><![CDATA[使用{colour_start|town_activity_log_positive_result}[R键和L键]{colour_end}更换英雄。或者{colour_start|town_activity_log_positive_result}[轻触]{colour_end}需要更换的英雄。]]></entry>
+<entry id="[nx]str_help_raid_wave_room_1"><![CDATA[按{colour_start|town_activity_log_positive_result}[A键]{colour_end}来使当前英雄在队伍中换位。
+{colour_start|town_activity_log_positive_result}[长按A键]{colour_end}恢复队伍的初始队形。你也可以直接轻触英雄的移动技能。]]></entry>
+<entry id="[nx]str_help_raid_wave_room_2"><![CDATA[按住{colour_start|town_activity_log_positive_result}[ZL]{colour_end}查看游戏机制的影响，比如光亮等级和英雄状态。你也可以{colour_start|town_activity_log_positive_result}[轻触]{colour_end}火炬图案以获得信息。]]></entry>
+<entry id="[nx]str_help_raid_wave_room_3"><![CDATA[按{colour_start|town_activity_log_positive_result}[右操作杆]{colour_end}可放弃任务并返回小镇。触屏：{colour_start|town_activity_log_positive_result}[轻触]{colour_end}撤退白旗。]]></entry>
+<entry id="[nx]str_help_raid_wave_room_4"><![CDATA[按{colour_start|town_activity_log_positive_result}[Y键]{colour_end}查看英雄详细信息。或者{colour_start|town_activity_log_positive_result}[双触]{colour_end}英雄。]]></entry>
+<entry id="[iphone]str_help_raid_wave_room_1"><![CDATA[{colour_start|town_activity_log_positive_result}[轻触]{colour_end}一个英雄以进行选择。]]></entry>
+<entry id="[iphone]str_help_raid_wave_room_2"><![CDATA[{colour_start|town_activity_log_positive_result}[轻触]{colour_end}技能栏里的“移位”以改变该英雄在队伍中的位置。]]></entry>
+<entry id="[iphone]str_help_raid_wave_room_3"><![CDATA[{colour_start|town_activity_log_positive_result}[将手指放在]{colour_end}火炬亮度槽以查看当前亮度值与亮度等级，及其对游戏机制的影响。]]></entry>
+<entry id="[iphone]str_help_raid_wave_room_4"><![CDATA[{colour_start|town_activity_log_positive_result}[轻触]{colour_end}撤退标志以尝试在战斗中撤退。]]></entry>
+<entry id="[xb1]str_help_raid_wave_room_1"><![CDATA[使用{colour_start|town_activity_log_positive_result}[RB和LB]{colour_end}更换英雄。]]></entry>
+<entry id="[xb1]str_help_raid_wave_room_2"><![CDATA[按{colour_start|town_activity_log_positive_result}[A键]{colour_end}来使当前英雄在队伍中换位。
+{colour_start|town_activity_log_positive_result}[长按A键]{colour_end}恢复队伍的初始队形。]]></entry>
+<entry id="[xb1]str_help_raid_wave_room_3"><![CDATA[按住{colour_start|town_activity_log_positive_result}[LT键]{colour_end}查看游戏机制的影响，比如光亮等级和英雄状态。]]></entry>
+<entry id="[xb1]str_help_raid_wave_room_4"><![CDATA[按{colour_start|town_activity_log_positive_result}[右操作杆]{colour_end}可放弃任务并返回小镇。]]></entry>
+<entry id="[pc]str_help_raid_wave_combat_4"><![CDATA[{colour_start|town_activity_log_positive_result}[点击]{colour_end}撤退标志"X"尝试撤退。]]></entry>
+<entry id="str_help_raid_wave_combat_6"><![CDATA[有次数限制的战斗技能仅会在收获量表中一个阶段填满时刷新。]]></entry>
+<entry id="str_help_raid_wave_combat_7"><![CDATA[你也可以用星晶尘埃刷新有次数限制的战斗技能。]]></entry>
+<entry id="[ps4|psv]str_help_raid_wave_combat_0"><![CDATA[在英雄的回合中，使用{colour_start|town_activity_log_positive_result}[左操作杆]{colour_end}和{colour_start|town_activity_log_positive_result}[叉键]{colour_end}选择一个有效战斗技能并选择一个目标。]]></entry>
+<entry id="[ps4|psv]str_help_raid_wave_combat_3"><![CDATA[按{colour_start|town_activity_log_positive_result}[方块键]{colour_end}查看英雄详细信息。]]></entry>
+<entry id="[ps4]str_help_raid_wave_combat_4"><![CDATA[按住{colour_start|town_activity_log_positive_result}[L2]{colour_end}查看游戏机制的影响，比如光亮等级和英雄状态。]]></entry>
+<entry id="[psv]str_help_raid_wave_combat_4"><![CDATA[按住{colour_start|town_activity_log_positive_result}[L键]{colour_end}查看游戏机制的影响，比如光亮等级和英雄状态。]]></entry>
+<entry id="[nx]str_help_raid_wave_combat_0"><![CDATA[战斗是{colour_start|notable}回合制{colour_end}的。在你英雄的回合，{colour_start|town_activity_log_positive_result}[选择]{colour_end}一个技能图标并{colour_start|town_activity_log_positive_result}[选择]{colour_end}一个高亮的目标。如果有某个技能你不能选择，这是因为英雄所在的{colour_start|notable}位置不对{colour_end}，或者是{colour_start|notable}没有有效的目标{colour_end}。{colour_start|town_activity_log_positive_result}[高亮]{colour_end}技能可以查看其详细要求。
+
+（触屏：{colour_start|town_activity_log_positive_result}[轻触]{colour_end}一个技能图标并{colour_start|town_activity_log_positive_result}[轻触]{colour_end}一个高亮的目标。如果有某个技能你不能选择，这是因为英雄所在的{colour_start|notable}位置不对{colour_end}，或者是{colour_start|notable}没有有效的目标{colour_end}。{colour_start|town_activity_log_positive_result}[轻触]{colour_end}在技能上可以查看其详细要求。）]]></entry>
+<entry id="[nx]str_help_raid_wave_combat_1"><![CDATA[每个技能都对英雄的站位与目标敌人有着不同的要求。使用{colour_start|town_activity_log_positive_result}[左操作杆]{colour_end}选择一个技能或者{colour_start|town_activity_log_positive_result}[轻触]{colour_end}技能来查看这些要求。]]></entry>
+<entry id="[nx]str_help_raid_wave_combat_2"><![CDATA[当使用{colour_start|town_activity_log_positive_result}[左操作杆]{colour_end}选择一个目标（或{colour_start|town_activity_log_positive_result}[长触]{colour_end}某个目标）后，你可以看到敌人的数据和英雄的击中几率/当前技能的伤害值。]]></entry>
+<entry id="[nx]str_help_raid_wave_combat_3"><![CDATA[按{colour_start|town_activity_log_positive_result}[Y键]{colour_end}查看英雄详细信息。或者{colour_start|town_activity_log_positive_result}[双触]{colour_end}英雄。]]></entry>
+<entry id="[nx]str_help_raid_wave_combat_4"><![CDATA[按住{colour_start|town_activity_log_positive_result}[ZL]{colour_end}查看游戏机制的影响，比如光亮等级和英雄状态。你也可以{colour_start|town_activity_log_positive_result}[轻触]{colour_end}火炬图案以获得信息。]]></entry>
+<entry id="[nx]str_help_raid_wave_combat_5"><![CDATA[用{colour_start|town_activity_log_positive_result}[左操作杆]{colour_end}以及{colour_start|town_activity_log_positive_result}[叉键]{colour_end}选取并使用解毒剂，绷带和草药来分别治疗当前英雄的腐蚀，流血或减益状态。你也可以直接在物品栏里{colour_start|town_activity_log_positive_result}[双触]{colour_end}这些物品。]]></entry>
+<entry id="[xb1]str_help_raid_wave_combat_1"><![CDATA[每个技能都对英雄的站位与目标敌人有着不同的要求。使用{colour_start|town_activity_log_positive_result}[左操作杆]{colour_end}选择一个技能来查看这些要求。]]></entry>
+<entry id="[xb1]str_help_raid_wave_combat_2"><![CDATA[当使用{colour_start|town_activity_log_positive_result}[左操作杆]{colour_end}选择一个目标后，你可以看到敌人的数据和英雄的击中几率/当前技能的伤害值。]]></entry>
+<entry id="[xb1]str_help_raid_wave_combat_3"><![CDATA[按{colour_start|town_activity_log_positive_result}[叉键]{colour_end}查看英雄详细信息。]]></entry>
+<entry id="[xb1]str_help_raid_wave_combat_4"><![CDATA[按住{colour_start|town_activity_log_positive_result}[LT]{colour_end}查看游戏机制的影响，比如光亮等级和英雄状态。]]></entry>
+<entry id="[xb1]str_help_raid_wave_combat_5"><![CDATA[选取并按{colour_start|town_activity_log_positive_result}[Y键]{colour_end}用解毒剂，绷带和草药来分别治疗当前英雄的腐蚀，流血或减益状态。]]></entry>
+<entry id="[iphone]str_help_raid_wave_combat_0"><![CDATA[轮到英雄时，{colour_start|town_activity_log_positive_result}[轻触]{colour_end}选择一个可使用的战斗技能然后{colour_start|town_activity_log_positive_result}[轻触]{colour_end}目标以行动。]]></entry>
+<entry id="[iphone]str_help_raid_wave_combat_1"><![CDATA[每个技能都对英雄的站位与击打位置有着不同的要求。将{colour_start|town_activity_log_positive_result}[轻触]{colour_end}技能来查看这些要求。]]></entry>
+<entry id="[iphone]str_help_raid_wave_combat_2"><![CDATA[{colour_start|town_activity_log_positive_result}[长触]{colour_end}某个敌人以查看它的属性数值与以当前英雄当前技能对其造成的实际伤害、实际命中率、实际暴击率。]]></entry>
+<entry id="[iphone]str_help_raid_wave_combat_3"><![CDATA[{colour_start|town_activity_log_positive_result}[轻触]{colour_end}解毒剂或绷带以消除当前英雄所处的“腐蚀”或“流血”状态。]]></entry>
+<entry id="[iphone]str_help_raid_wave_combat_4"><![CDATA[{colour_start|town_activity_log_positive_result}[轻触]{colour_end}撤退标志以尝试在战斗中撤退。]]></entry>
+<entry id="[iphone]str_help_raid_wave_combat_5"><![CDATA[colour_start|town_activity_log_positive_result}[长触]{colour_end}一个英雄以查看详细的人物表。]]></entry>
+ <!-- dialogue  -->
+ <entry id="vestal+str_bark_stress_camp_masochistic"><![CDATA[痛苦是通往神性的大门！]]></entry>
+<entry id="vestal+str_bark_stress_camp_masochistic"><![CDATA[痛苦是通往神性的大门！]]></entry>
+<entry id="musketeer+str_comment_self_hit_irrational"><![CDATA[这个部落以一种最独特的方式进行交流！]]></entry>
+<entry id="musketeer+str_comment_self_hit_irrational"><![CDATA[这个部落以一种最独特的方式进行交流！]]></entry>
+<entry id="musketeer+str_comment_self_hit_irrational"><![CDATA[这个部落以一种最独特的方式进行交流！]]></entry>
+<!-- m -->
+<entry id="[pc]str_help_raid_hallway_7"><![CDATA[{colour_start|town_activity_log_positive_result}[点击]{colour_end}人物卡可以看到当前英雄的特质和所受折磨类型。]]></entry>
+<entry id="[pc]str_help_raid_hallway_8"><![CDATA[{colour_start|town_activity_log_positive_result}[点击]{colour_end}撤退标志即可放弃任务。]]></entry>
+<entry id="action_verbose_body_camping_trainer_bounty_hunter"><![CDATA[在扎营时, 如果在战斗中，赏金猎人所做的一切都是时刻准备。他可以就在战斗中的琐事细节向同伴给出建议，或者他可以花些时间研究他的狩猎笔记，提高他认为的“大型狩猎游戏”中的胜算。休息时的侦查可以提升队伍应对潜在威胁的知觉，而追踪可以让队伍在突袭中占据优势。]]></entry>
+<entry id="buff_bsrc_affliction"><![CDATA[{colour_start|afflicted}折磨{colour_end}]]></entry>
+<entry id="buff_rule_data_tooltip_rake"><![CDATA[撕裂]]></entry>
+<entry id="menu_options_element_deck_based_stage_coach"><![CDATA[额外留意治疗职业]]></entry>
+<entry id="menu_options_element_tooltip_deck_based_stage_coach"><![CDATA[每周确保在驿站马车中分配治疗援助型英雄的名额。]]></entry>
+<entry id="str_confirm_dlc_crimson_court"><![CDATA[启用猩红庭院DLC？]]></entry>
+<entry id="str_deadhero_loot"><![CDATA[来自死去同伴的遗物……]]></entry>
+<entry id="str_dlc_disabled"><![CDATA[扩展包（DLC）已禁用]]></entry>
+<entry id="str_dlc_feature_locked_in"><![CDATA[在此存档无法弃用该扩展包（DLC）。]]></entry>
+<entry id="str_dlc_installed"><![CDATA[扩展包（DLC）已安装]]></entry>
+<entry id="str_dlc_show_panel_tooltip"><![CDATA[启用/预览扩展包（DLC）]]></entry>
+<entry id="str_dlc_sub_title"><![CDATA[（你可以同时为任意存档启用多个扩展包（DLC））]]></entry>
+<entry id="str_dlc_title"><![CDATA[激活扩展包（DLC）]]></entry>
+<entry id="str_glossary_term_definition_46"><![CDATA[速度影响战斗中的行动顺序。每回合将重新决定先手次序。]]></entry>
+<entry id="str_glossary_term_definition_56"><![CDATA[在每场战斗开始是进行，决定了敌我哪一个队伍会受到惊吓。受到惊吓的是英雄，那么他们的阵型将会混乱。受到惊吓的敌人的行动在本回合最后进行。]]></entry>
+<entry id="str_help_town_sanitarium_1"><![CDATA[治疗特质：将英雄{colour_start|town_activity_log_positive_result}[拖动]{colour_end}到治疗室的空位里，选择一个正面特质进行强化或者选择消除一个负面特质，两者可以同时进行。严重的特质需要更多的钱才能消除。]]></entry>
+<entry id="str_inventory_title_trinket_unlockdd_trinket"><![CDATA[圣焰护符]]></entry>
+<entry id="str_inventory_title_trinketantiq_4"><![CDATA[轻盈古币]]></entry>
+<entry id="str_inventory_title_trinketdd_trinket"><![CDATA[圣焰护符]]></entry>
+<entry id="str_inventory_title_trinketstunning_satchel"><![CDATA[引人背包]]></entry>
+<entry id="str_monster_skill_distract"><![CDATA[反刍]]></entry>
+<entry id="str_monster_skill_prophet_mark"><![CDATA[灾祸预兆]]></entry>
+<entry id="str_monster_skill_wicked_surge"><![CDATA[邪恶行军]]></entry>
+<entry id="str_overlay_loot_hero_death_title"><![CDATA[来自死去同伴的遗物……]]></entry>
+<entry id="str_plot_darkest_dungeon_1_tip"><![CDATA[狂喜的教众会为保护同僚而至死不辞！]]></entry>
+<entry id="str_quirk_name_hard_noggin"><![CDATA[头铁]]></entry>
+<entry id="str_quirk_name_hard_skinned"><![CDATA[表皮结茧]]></entry>
+<entry id="str_quirk_name_sensitive_to_light"><![CDATA[光敏]]></entry>
+<entry id="str_quirk_name_thanatophobia"><![CDATA[贪生怕死]]></entry>
+<entry id="str_quirk_name_witness"><![CDATA[目击异行]]></entry>
+<entry id="str_reduce_torch_tip"><![CDATA[[SHIFT+左键点击]以降低亮度]]></entry>
+<entry id="str_returned_from_plot_darkest_dungeon_1_success"><![CDATA[{?hero_names}%s从黑暗中返回并发现了先祖的安息之地！({?difficulty}%s {?length}%s)]]></entry>
+<entry id="str_returned_from_plot_town_invasion_0_failure"><![CDATA[与匪帮进行了殊死搏斗，付出了巨大的代价。]]></entry>
+<entry id="str_returned_from_plot_town_invasion_0_success"><![CDATA[击退了土匪入侵者们！]]></entry>
+<entry id="str_returned_from_plot_trinket_retention_0_failure"><![CDATA[从与尖叫魔的战斗中空手而归。]]></entry>
+<entry id="str_returned_from_plot_trinket_retention_1_failure"><![CDATA[从与尖叫魔的战斗中空手而归。]]></entry>
+<entry id="str_returned_from_plot_trinket_retention_2_failure"><![CDATA[从与尖叫魔的战斗中空手而归。]]></entry>
+<entry id="str_roster_list_full"><![CDATA[已满]]></entry>
+<entry id="str_start_screen_scroll"><![CDATA[]]></entry>
+<entry id="str_start_screen_scroll_no_steam"><![CDATA[]]></entry>
+<entry id="str_torch_info_0"><![CDATA[光的亮度：眩目
+无效果。]]></entry>
+<entry id="str_torch_info_1"><![CDATA[光的亮度：明亮
+小幅提升压力伤害，怪物攻击，战利品与玩家暴击。]]></entry>
+<entry id="str_torch_info_2"><![CDATA[光的亮度：暗淡
+中幅提升压力伤害，怪物攻击，战利品与玩家暴击。]]></entry>
+<entry id="str_torch_info_3"><![CDATA[光的亮度：影绰
+大幅提升压力伤害，怪物攻击，战利品与玩家暴击。]]></entry>
+<entry id="str_torch_info_4"><![CDATA[光的亮度：漆黑
+极大提升压力伤害，怪物攻击，战利品与玩家暴击。]]></entry>
+<entry id="str_ugc_show_panel_tooltip"><![CDATA[启用/预览扩展包（DLC）]]></entry>
+<entry id="str_upper_the_[BUILDING]"><![CDATA[]]></entry>
+<entry id="str_vo_bad_afflicted_07_0"><![CDATA[疯狂——是智慧最崇高的形态，
+或者只是有人曾这么说过。]]></entry>
+<entry id="str_vo_bad_afflicted_abusive_0"><![CDATA[失望与狂怒，甚于百炮齐鸣。]]></entry>
+<entry id="str_vo_bad_cove_boss_0"><![CDATA[哪怕死去已久，只要船长喊出他
+的命令，船员们也将服从……]]></entry>
+<entry id="str_vo_bad_cove_boss_alt_0"><![CDATA[这些水栖的恶魔已将这个可怜的女孩重塑成了它们的
+形象！她现今既是它们的女王，也是它们的奴隶！]]></entry>
+<entry id="str_vo_bad_crypts_boss_alt_0"><![CDATA[这个疯子藏在这里，在长凳后面，喋喋
+不休地叫喊着他那愚蠢的一派胡言！]]></entry>
+<entry id="str_vo_bad_darkest_boss_01_0"><![CDATA[看来你依然愚蠢地认为你独立于与这个整体之外。
+但是我更了解这一切。并且我，将好好地，展现与你。]]></entry>
+<entry id="str_vo_bad_darkest_boss_03_0"><![CDATA[这血肉是不朽的，它是不灭的！请祈祷
+它不要化作那令人无法承受的可怖形态吧……]]></entry>
+<entry id="str_vo_bad_darkest_boss_04_0"><![CDATA[看吧，这个世界的心脏！生命的起源，是父与母，由始而终！
+曾是我们的创造者……也将是我们的毁灭者。]]></entry>
+<entry id="str_vo_bad_darkest_fail_0"><![CDATA[接下来，请不要认为我所言皆虚。每一次你的胜利
+都将让你更加接近那个心脏般—]]></entry>
+<entry id="str_vo_bad_deaths_door_05_0"><![CDATA[当生命渐渐衰弱，死亡那可怖的空寂便会显露无疑。]]></entry>
+<entry id="str_vo_bad_general_quest_fail_07_0"><![CDATA[不要责怪这微小的失败——
+征途漫长，而胜利终会来临。]]></entry>
+<entry id="str_vo_bad_general_quest_fail_08_0"><![CDATA[不胜险境，
+无以凯旋。]]></entry>
+<entry id="str_vo_bad_general_quest_fail_09_0"><![CDATA[对敌人与自己实力的无知
+将一成不变地带来失败。]]></entry>
+<entry id="str_vo_bad_general_quest_fail_10_0"><![CDATA[伟大的挫折有那惊艳之处——
+它就是锻炼锋芒的劲焰。]]></entry>
+<entry id="str_vo_bad_half_health_half_stress_01_0"><![CDATA[伤痛与恐惧为英雄……
+或是懦夫搭好了舞台。]]></entry>
+<entry id="str_vo_bad_obstacle_01_0"><![CDATA[没有铁制的工具，你便只能倚靠
+肉体与那无法击败的意志力。]]></entry>
+<entry id="str_vo_bad_obstacle_warrens_0"><![CDATA[这些堵塞之物并不令人意外——不论是在
+这些隧道早些时候，还是对于最早的居住者来说。]]></entry>
+<entry id="str_vo_bad_obstacle_weald_0"><![CDATA[大自然自身——这不断扩张腐化的受害者，
+也被丑恶的意图所畸变扭曲。]]></entry>
+<entry id="str_vo_bad_starve_01_0"><![CDATA[噬人的饥饿开始蔓延，使身体开始与
+自身相抗，削弱了人的意志……]]></entry>
+<entry id="str_vo_bad_starve_03_0"><![CDATA[包囊中塞满了铁具与武器，
+却全然忘记给犁下之物留出空位！]]></entry>
+<entry id="str_vo_bad_starve_05_0"><![CDATA[生存的需求无法寄希望于
+如此的饥肠辘辘。]]></entry>
+<entry id="str_vo_bad_torchlight_01_0"><![CDATA[黑暗带来了除骇人的怪物与
+恶毒的诡计之外还要可怕的东西。]]></entry>
+<entry id="str_vo_bad_torchlight_03_0"><![CDATA[惊惧之物的确会在阴影中潜近，
+但在远处——有斑驳闪耀的金光！]]></entry>
+<entry id="str_vo_bad_torchlight_04_0"><![CDATA[秘密与惊奇之物可以找到于此地
+那最黑暗阴晦的角落。]]></entry>
+<entry id="str_vo_bad_trap_01_0"><![CDATA[冷酷的机关突然阴险地发出了脆响！]]></entry>
+<entry id="str_vo_bad_trap_03_0"><![CDATA[危险的机关，像是附上了邪恶的意图！]]></entry>
+<entry id="str_vo_bad_warrens_boss_0"><![CDATA[它是一个如此歪曲，由意外造就的怪胎——
+一座粗笨的、充满着仇恨与狂暴的肉山。]]></entry>
+<entry id="str_vo_bad_warrens_boss_alt_0"><![CDATA[蠕行着，扭动着并不断扩张着…这个
+令人毛骨悚然之物必须被摧毁！]]></entry>
+<entry id="str_vo_bad_weald_boss_0"><![CDATA[如此扭曲且疯狂——她是腐化堕落
+之力的可怕证明！]]></entry>
+<entry id="str_vo_crimson_court_shared_collector_kill_01_0"><![CDATA[当这些令人毛骨悚然的藏品散落时，老鼠们已经空腹以待。]]></entry>
+<entry id="str_vo_crimson_court_shared_collector_spawn_01_0"><![CDATA[扭曲的脸孔，高高堆砌且身着邪恶的外衣！]]></entry>
+<entry id="str_vo_crimson_court_shared_collector_spawn_02_0"><![CDATA[本是活人闪烁的眼睛——却在无情无义中融在一起！]]></entry>
+<entry id="str_vo_crimson_court_shared_heal_deaths_door_01_0"><![CDATA[包扎好伤势，哪怕只是为了能再流次血。]]></entry>
+<entry id="str_vo_crimson_court_shared_hero_debuffed_04_0"><![CDATA[感到困惑、感到紧张、陷入惊慌！]]></entry>
+<entry id="str_vo_crimson_court_shared_hero_horror_dot_04_0"><![CDATA[怎有猛士敢于直面深渊的回望？]]></entry>
+<entry id="str_vo_crimson_court_shared_inventory_full_01_0"><![CDATA[收获满囊固然令人印象深刻，
+如果你真的偏爱它们那就更妙了。]]></entry>
+<entry id="str_vo_crimson_court_shared_inventory_full_03_0"><![CDATA[如此的劳累与危险竟是为了如此华丽的重负……]]></entry>
+<entry id="str_vo_epilog_10"><![CDATA[那沉睡着的
+将再次苏醒。]]></entry>
+<entry id="str_vo_epilog_11"><![CDATA[从这脆弱、泥土与岩石的
+外壳中破壳而出，]]></entry>
+<entry id="str_vo_epilog_13"><![CDATA[所以，多多少少去寻找些适合
+你血统地位的慰藉之物，]]></entry>
+<entry id="str_vo_epilog_15"><![CDATA[永生被惊扰于那单调、
+令人厌恶的，]]></entry>
+<entry id="str_vo_epilog_16"><![CDATA[在那无穷尽的黑暗时空中所
+回响着的律动声吧。]]></entry>
+<entry id="str_vo_epilog_17"><![CDATA[……灾难，降临到了我们一族。]]></entry>
+<entry id="str_vo_epilog_4"><![CDATA[届时，我们将回到
+这个东西中。]]></entry>
+<entry id="str_vo_epilog_9"><![CDATA[直到群星再次排成
+那亘古不变的阵列，]]></entry>
+<entry id="str_vo_good_affliction_pass_01_0"><![CDATA[只在最绝望的黑暗中，突然的
+勇气才能爆发出最耀眼的光芒。]]></entry>
+<entry id="str_vo_good_camp_01_0"><![CDATA[短暂的休憩。一个在面对即将到来的
+恐惧之前，坚定自己的机会。]]></entry>
+<entry id="str_vo_good_camp_04_0"><![CDATA[在稀微的火光边团坐在一起，
+相互维持着那脆弱的友谊……]]></entry>
+<entry id="str_vo_good_cove_success_boss_02_0"><![CDATA[他们被诅咒永远漂泊在这里，在汹涌波涛的
+深暗处，在光永远无法到达的地方。]]></entry>
+<entry id="str_vo_good_cove_success_boss_alt_01_0"><![CDATA[那无光深渊中丑恶的统治者，堕落的女皇
+——她已经不再属于人类理智所能接受的世界了！]]></entry>
+<entry id="str_vo_good_cove_success_cleanse_01_0"><![CDATA[刺鼻的气味消失了！那些东西
+被逼退了，至少暂时如此。]]></entry>
+<entry id="str_vo_good_cove_success_cleanse_02_0"><![CDATA[终于，正常的海洋生物可以兴盛繁育了
+——假如说这里真有正常的东西的话。]]></entry>
+<entry id="str_vo_good_cove_success_explore_01_0"><![CDATA[除开那让人感到恐怖病态的部分，这个扭曲、
+迷宫般的石窟看起来几乎都能通行了。]]></entry>
+<entry id="str_vo_good_cove_success_explore_02_0"><![CDATA[我们将找到一切伟大与异惧之物，
+于这潮湿的坟穴里……]]></entry>
+<entry id="str_vo_good_crypts_success_boss_02_0"><![CDATA[没有鲜活体力的支撑，
+这些游荡的尸骸终归会倒下吧？]]></entry>
+<entry id="str_vo_good_crypts_success_boss_alt_01_0"><![CDATA[他预见到自己的死亡了么？
+然而只要他死了，我就并不在乎了。]]></entry>
+<entry id="str_vo_good_crypts_success_boss_alt_02_0"><![CDATA[当他活着时，他所谓的预言就十分令人生疑；
+而当他死时，这些预言是如此的可笑。]]></entry>
+<entry id="str_vo_good_crypts_success_explore_01_0"><![CDATA[这些来自我们祖先的、变样的走廊与倾斜
+的地窖渐渐为我们带来了熟悉的感觉。]]></entry>
+<entry id="str_vo_good_crypts_success_explore_02_0"><![CDATA[伟大的遗迹属于我们，我们将
+会发现它们的所有不为人知的秘密。]]></entry>
+<entry id="str_vo_good_crypts_success_gather_02_0"><![CDATA[主教将会感激不尽——
+他信仰的标志终于恢复如初。]]></entry>
+<entry id="str_vo_good_general_kill_big_05_0"><![CDATA[庞然大物的体型并没有什么好处，
+除非要说血流的特别多是个优点……]]></entry>
+<entry id="str_vo_good_kill_first_01_0"><![CDATA[当这魔物倒下时，一丝虚幻的希望绽放了。]]></entry>
+<entry id="str_vo_good_loot_first_02_0"><![CDATA[要是仅凭这些财宝就可以阻挡
+这异界的腐化之流的话该多好……]]></entry>
+<entry id="str_vo_good_loot_first_03_0"><![CDATA[找到这些东西仅是第一个考验，
+而现在它们必须被安全地带回。]]></entry>
+<entry id="str_vo_good_loot_first_05_0"><![CDATA[无法估量的财富，奖与
+这些所谓勇敢而莽撞的人。]]></entry>
+<entry id="str_vo_good_retreat_success_01_0"><![CDATA[这场战斗失败了，但这场战役未必失败。]]></entry>
+<entry id="str_vo_good_retreat_success_02_0"><![CDATA[睿智的将军懂得丢卒保帅，然后重整旗鼓。]]></entry>
+<entry id="str_vo_good_retreat_success_03_0"><![CDATA[最大的失误不是被敌方痛击，
+而是在于没有及时认识到这一点。]]></entry>
+<entry id="str_vo_good_torchlight_02_0"><![CDATA[路途被照亮了，通道明晰了。
+我们仅需要足以跟随它的力量。]]></entry>
+<entry id="str_vo_good_torchlight_04_0"><![CDATA[随着光明渐渐站稳脚跟，英雄们
+士气大振，而目标明确。]]></entry>
+<entry id="str_vo_good_victory_first_01_0"><![CDATA[这些如梦魇般的生物可以击倒，
+它们可以被打败！]]></entry>
+<entry id="str_vo_good_victory_first_02_0"><![CDATA[要时刻警醒：骄傲自满是位
+缓慢却阴险的杀手。]]></entry>
+<entry id="str_vo_good_victory_first_06_0"><![CDATA[当心——因成功自大会导致突如其来的惨败……]]></entry>
+<entry id="str_vo_good_victory_first_09_0"><![CDATA[胜利明明在眼前如此的明了……
+或者它仅是光影的欺骗？]]></entry>
+<entry id="str_vo_good_warrens_success_activate_02_0"><![CDATA[夺走了它们的文字与符号，这些猪人将变得
+更加愚昧——假如它们还不够蠢的话。]]></entry>
+<entry id="str_vo_good_warrens_success_boss_01_0"><![CDATA[要多少只老鼠才能咬穿
+这堆重以吨计的腐肉？]]></entry>
+<entry id="str_vo_good_warrens_success_boss_02_0"><![CDATA[这个东西甚至在死后显得更加恐怖瘆人。
+尸体的液化来得太慢了。]]></entry>
+<entry id="str_vo_good_warrens_success_boss_alt_02_0"><![CDATA[它的毁灭是仅个小小的安慰，考虑到
+它的恐怖存在带来的种种可怕暗示。]]></entry>
+<entry id="str_vo_good_warrens_success_cleanse_01_0"><![CDATA[有些实验永远不应该发生。
+你所完成的最正确的事情，那就是终结它们。]]></entry>
+<entry id="str_vo_good_warrens_success_explore_02_0"><![CDATA[那些弯曲的隧道似乎稍微的……不再是阻碍了。]]></entry>
+<entry id="str_vo_good_warrens_success_gather_01_0"><![CDATA[这些食物带来了双重的收益：
+城镇里的人将会吃饱，而猪人将不会。]]></entry>
+<entry id="str_vo_good_warrens_success_gather_02_0"><![CDATA[我们的补给充足了，
+今晚我们的士兵们将享用盛宴。]]></entry>
+<entry id="str_vo_good_weald_success_boss_alt_01_0"><![CDATA[这由弯曲的金属与碎木头组成的
+“尸体”——葬在它乱坟岗的家中。]]></entry>
+<entry id="str_vo_good_weald_success_boss_alt_02_0"><![CDATA[这些土匪们完蛋了——我们家徽
+再一次地成为了力量的标志！]]></entry>
+<entry id="str_vo_good_weald_success_cleanse_01_0"><![CDATA[驱逐腐化之物是一场无尽的战斗，
+但也是一场必须进行的战斗！]]></entry>
+<entry id="str_vo_good_weald_success_explore_01_0"><![CDATA[每条被清理与被测绘的道路缓解了
+我们处于危难，孤立无援的困境。]]></entry>
+<entry id="str_vo_good_weald_success_explore_02_0"><![CDATA[探明的路带来了士兵与给养，
+并让其得以平安无事地到达！]]></entry>
+<entry id="str_vo_good_weald_success_gather_01_0"><![CDATA[这些药物将阻止我们
+多灾多难的小镇中肆虐的疾病。]]></entry>
+<entry id="str_vo_good_weald_success_gather_02_0"><![CDATA[这些补养剂与草药
+将用于防疫并消除传染。]]></entry>
+<entry id="str_vo_house_of_ruin_0"><![CDATA[灾难降临到了我们一族。]]></entry>
+<entry id="str_vo_house_of_ruin_14"><![CDATA[最后，在大宅地基之下浸着海盐的岩层中—]]></entry>
+<entry id="str_vo_house_of_ruin_17"><![CDATA[但此时此刻我们陷入了那死亡与癫狂之域！]]></entry>
+<entry id="str_vo_house_of_ruin_3"><![CDATA[它高傲地纹丝不动、
+巍然耸立在那旷野之上。]]></entry>
+<entry id="str_vo_house_of_ruin_4"><![CDATA[我在那个古老的，被谣言阴影
+包围的宅邸中度过了一生。]]></entry>
+<entry id="str_vo_house_of_ruin_7"><![CDATA[这时，有奇特而令人不安的
+传言，暗示了庄园本身—]]></entry>
+<entry id="str_vo_house_of_ruin_8"><![CDATA[—可能是通往某个不可名状、
+难以置信力量的大门。]]></entry>
+<entry id="str_vo_load_cove_01_0"><![CDATA[随着挖掘进行，越来越多好奇的窥探者出现在老路沿途，
+于是我着手考虑将那些最古怪的货物用水路运来。]]></entry>
+<entry id="str_vo_load_cove_01_1"><![CDATA[庄园后有个一个隐蔽的小码头，可以顺着庄园后门的石质小路到达，那有精致的滑轮设备，]]></entry>
+<entry id="str_vo_load_cove_01_2"><![CDATA[可以将最沉重的货物从小舢板上
+安全无恙地拉上来。]]></entry>
+<entry id="str_vo_load_cove_02_0"><![CDATA[我雇佣了一队声名狼藉的船队，
+在我的命令下游历四方，]]></entry>
+<entry id="str_vo_load_cove_02_1"><![CDATA[收集了许多珍稀的文物，遗骸与古文。
+不出我所料，这群人果然借由我闭口风—]]></entry>
+<entry id="str_vo_load_cove_02_2"><![CDATA[—的要求提高抽成。这些宝贵的金钱早就被我花在必要的
+地方了，所以我为他们准备了……另外的“报酬”。]]></entry>
+<entry id="str_vo_load_cove_03_0"><![CDATA[当这群贪婪的貔貅们在狂欢之后熟睡之际，我来到了他们的船上，对他们的船锚施下了我毕生可以想到的所有咒术，]]></entry>
+<entry id="str_vo_load_cove_03_1"><![CDATA[饱含着对他们敲诈勒索的诅咒和蔑视与
+我那壮志雄心的千钧之势。]]></entry>
+<entry id="str_vo_load_cove_03_2"><![CDATA[在魔力发作的时刻，船锚带着超自然的力量，
+将整艘船带人一起拖入了无底的海渊。]]></entry>
+<entry id="str_vo_load_cove_03_3"><![CDATA[他们一定叫得很绝望吧，然而甚至连最绝望的
+哀嚎声都没能从那漆黑汹涌的波涛中逃出……]]></entry>
+<entry id="str_vo_load_cove_04_0"><![CDATA[我崇高的地位并不总是与人们对我的敬畏为伴。
+曾几何时，我也可以漫步在街头，在酒馆悠闲品酒]]></entry>
+<entry id="str_vo_load_cove_04_1"><![CDATA[或是举杯畅饮。有一位早熟的女孩对
+我的仰慕如海潮般忠实，并渐渐地—]]></entry>
+<entry id="str_vo_load_cove_04_2"><![CDATA[如影随形地尾随我。一开始我们两情相悦，
+后来，就渐渐使我生厌了。]]></entry>
+<entry id="str_vo_load_cove_05_0"><![CDATA[在我因为挖掘财政紧张之时，我和来自深渊，
+为了寻求月食之时祭品而浮出水面的古老之物缔结了一项交易。]]></entry>
+<entry id="str_vo_load_cove_05_1"><![CDATA[它们想要的是一个隐晦可憎的雕像和
+另一个……更加令人不安的东西。]]></entry>
+<entry id="str_vo_load_cove_05_3"><![CDATA[而这时，远处岸边的因恐惧而异样颤抖的火光出卖了那个
+我所熟悉的身影，并且给了我一个两全其美的恶毒点子……]]></entry>
+<entry id="str_vo_load_cove_06_0"><![CDATA[在血色的月光下，我将我那位天真的
+小猎物引诱到了码头的边缘。]]></entry>
+<entry id="str_vo_load_cove_06_1"><![CDATA[在她还没来得及欣赏这番美景之前，我就将镣铐
+紧紧地夹在了她的身上，锁死在了雕像上。]]></entry>
+<entry id="str_vo_load_cove_06_2"><![CDATA[然后用一个轻轻的推动，就将这两个祭品送入了大海。
+退潮之时，散落海岸上的尽是那些我所见过的，]]></entry>
+<entry id="str_vo_load_crypts_01_0"><![CDATA[驾驭生死是我早期追求和修习的主要部分。
+我一开始虚心求学，但我的抱负却是无边的。]]></entry>
+<entry id="str_vo_load_crypts_01_1"><![CDATA[有谁会仅止步于在思索诸如死老鼠腿部的抽动这类
+低微、鄙陋之事所预示意义？]]></entry>
+<entry id="str_vo_load_crypts_02_0"><![CDATA[我设宴款待了我从海外请来的最顶尖的专家团队，急切地想要探求他们高深的学识，并且与他们分享我自己发现的某些—]]></entry>
+<entry id="str_vo_load_crypts_02_2"><![CDATA[在从这些访客处了解了我想知道的一切后，
+我趁他们熟睡时，将他们全部杀害。]]></entry>
+<entry id="str_vo_load_crypts_03_0"><![CDATA[之后，我完成了甚至最有经验的死灵术士都为之瞠目结舌的伟大
+成就——将这些同事们以智能几乎完整保留的状态下悉数复活。]]></entry>
+<entry id="str_vo_load_crypts_03_1"><![CDATA[然而，在失去了人性的束缚后，他们重新卖力地干起了他们那
+恐怖的行当——死者复活死者，无穷无尽、年复一年…]]></entry>
+<entry id="str_vo_load_crypts_04_0"><![CDATA[在大宅下的发掘正进行得如火如荼；而此时，一个
+衣衫褴褛的穷鬼来到了我们的小镇。]]></entry>
+<entry id="str_vo_load_crypts_04_1"><![CDATA[这个肮脏，掉牙的废物却离奇地知道我所追求的目标，
+并且向一切愿意听他讲话的人预言道，]]></entry>
+<entry id="str_vo_load_crypts_05_0"><![CDATA[这个胡说八道的人必须给我闭嘴！但是，让我
+恼火费解的是，这么做几乎被证明是完全不可行的。]]></entry>
+<entry id="str_vo_load_crypts_05_1"><![CDATA[他是如何从死牢中、冰冷的深水下，乃至于我
+如此疯狂地将数把刀刺进他背部时活下来的？]]></entry>
+<entry id="str_vo_load_crypts_05_2"><![CDATA[他又是如何一次又一次地归来，用他疯言疯语的
+预言与推测激起镇民的强烈反应的呢？]]></entry>
+<entry id="str_vo_load_crypts_06_0"><![CDATA[终于，因他肉体不寻常的强韧而放弃，
+我诱使他来到了挖掘地点。]]></entry>
+<entry id="str_vo_load_crypts_06_1"><![CDATA[在那里，我给他看了那个“东西”，并且
+详细地阐述了我的计划。]]></entry>
+<entry id="str_vo_load_crypts_06_2"><![CDATA[得意洋洋地，我注视着他将自己的眼珠抠出了眼窝，狂叫着跑进了阴影之中—]]></entry>
+<entry id="str_vo_load_warrens_01_1"><![CDATA[那些来自于异界的生物需要物理上的容器来进入我们的现实世界。吟唱的时间把握十分重要—]]></entry>
+<entry id="str_vo_load_warrens_01_2"><![CDATA[—如果不能正确地发声于精准的时间点，
+仪式的进程便会突然失败。]]></entry>
+<entry id="str_vo_load_warrens_02_0"><![CDATA[我的首次召唤的尝试十分不成熟，
+并且结果，也令人失望。]]></entry>
+<entry id="str_vo_load_warrens_02_2"><![CDATA[最好的结果来自于猪——它们的血肉与人类的
+血肉最为近似。]]></entry>
+<entry id="str_vo_load_warrens_03_1"><![CDATA[除此之外，它需要许多的肉来维持自己的形态。
+但这只是个小问题了——毕竟，]]></entry>
+<entry id="str_vo_load_warrens_04_0"><![CDATA[我对血肉祭祀与召唤仪式的狂热在一次次尝试
+那一成不变的失败和失望中逐渐消退。]]></entry>
+<entry id="str_vo_load_warrens_04_1"><![CDATA[仪式的进展困难重重，并且迅速积累
+过剩的废肉也变得……十分棘手起来。]]></entry>
+<entry id="str_vo_load_warrens_05_0"><![CDATA[我无法储存数量如此巨大的废料，也不能轻易地将这些被
+来自空间外的不可名状—]]></entry>
+<entry id="str_vo_load_warrens_05_1"><![CDATA[—之物所占据的东西随意丢弃。
+而当在大宅下的发掘挖入了一个古老的水道网络时，]]></entry>
+<entry id="str_vo_load_weald_01_0"><![CDATA[我收集了数量相当的珍馐药草并且在
+开始几周之中享受着专注投入的研究工作。]]></entry>
+<entry id="str_vo_load_weald_02_0"><![CDATA[深入地交流后我发现，她在草药学以及奥术通灵
+方面的造诣非凡，令我不得不折服。]]></entry>
+<entry id="str_vo_load_weald_02_1"><![CDATA[于是对她才学的钦佩令我放下了自己的身段，
+在一起，我们种植药草、收获，并酝酿发酵。]]></entry>
+<entry id="str_vo_load_weald_03_0"><![CDATA[然而随着时间的推移，她对自我实验的狂热渐渐变得
+令人难以容忍。]]></entry>
+<entry id="str_vo_load_weald_03_1"><![CDATA[她狂饮各种奇怪孢子，草药的复方合剂，试图借此获得可以
+进一步了解庄园之下—]]></entry>
+<entry id="str_vo_load_weald_03_2"><![CDATA[—的那恐怖之物的领悟。这一切……对她的改变令人生畏，
+忍无可忍的我将她赶走，发配到了—]]></entry>
+<entry id="str_vo_load_weald_03_3"><![CDATA[—现在被称为“荒野”的地方。在那里，她的疯狂
+的实验可以不受限制地进行。]]></entry>
+<entry id="str_vo_load_weald_04_0"><![CDATA[庶民的天性就是多嘴八卦，那些在我们小镇中的
+外籍居民更是一般聒噪。]]></entry>
+<entry id="str_vo_load_weald_04_1"><![CDATA[没过多久，我光荣且有远见的挖掘的工程
+开始在民间以病态的都市传说脍炙人口。]]></entry>
+<entry id="str_vo_load_weald_04_2"><![CDATA[面对着我不断增加的、触犯公众禁忌的恶名的远扬，
+市民们于畏惧中产生了愤怒，在城镇中进行了数次游行。]]></entry>
+<entry id="str_vo_load_weald_05_0"><![CDATA[那些歪门邪道的流言终使得
+这群乌合之众揭竿而起。]]></entry>
+<entry id="str_vo_load_weald_05_1"><![CDATA[这群暴民反抗之坚定，甚至使得连我对当地管理者的
+慷慨解囊都被断然拒绝！]]></entry>
+<entry id="str_vo_load_weald_05_2"><![CDATA[为了重塑我的权威，我找到了一群
+无良知的杀人专家们，来执行他们最擅长的事。]]></entry>
+<entry id="str_vo_load_weald_05_3"><![CDATA[嗜血残忍地，这些雇佣兵们还带来了血腥具象化的
+得意之作——一台战争机器，来协助他们的“工作”。]]></entry>
+<entry id="str_vo_load_weald_06_0"><![CDATA[为了马上了结这群暴民对发掘的打扰，我下令让这群由暴徒，
+土匪和职业杀手组成的军队尽快展开清理。]]></entry>
+<entry id="str_vo_load_weald_06_1"><![CDATA[不久后，秩序和服从再次回到了小镇之中，
+那群聒噪刁民的数量也变得……]]></entry>
+<entry id="str_vo_narr_bad_afflicted_03_0"><![CDATA[心灵无法禁受住如此的打击。]]></entry>
+<entry id="str_vo_narr_bad_obstacle_01_0"><![CDATA[没有铁制的工具，你便只能倚靠
+肉体与不知疲倦的意志力。]]></entry>
+<entry id="str_vo_narr_bad_starve_01_0"><![CDATA[噬人的饥饿开始蔓延，使身体开始与
+自己对抗，削弱了人的意志……]]></entry>
+<entry id="str_vo_narr_bad_torchlight_01_0"><![CDATA[黑暗带来了除骇人的怪物与恶毒的
+诡计之外还要可怕的东西。]]></entry>
+<entry id="str_vo_narr_good_affliction_pass_01_0"><![CDATA[在最绝望的黑暗中，
+突然间的勇气爆发出最强烈的光芒。]]></entry>
+<entry id="str_vo_narr_good_boss_kill_01_0"><![CDATA[就连重新复活的尸骨也会倒下；
+就算是亡者也将再次死去。]]></entry>
+<entry id="str_vo_narr_good_camp_01_0"><![CDATA[短暂的休憩。一个在面对即将到来的
+恐怖之物前，坚定自己的机会。]]></entry>
+<entry id="str_vo_narr_good_victory_first_01_0"><![CDATA[这些如梦魇般的生物可以击倒！
+他们可以被打败！]]></entry>
+<entry id="str_vo_narr_neutral_quest_start_01_0"><![CDATA[一个恶魔在这些大厅中游荡……只有疯子和
+绝望求死之人才会去寻找他。]]></entry>
+<entry id="str_vo_neutral_cove_activate_0"><![CDATA[这些啪嗒作响，如鱼一样的生物憎恶这些有
+守护作用的印记。让我们重新夺回这个地方！]]></entry>
+<entry id="str_vo_neutral_cove_cleanse_0"><![CDATA[这些浸着盐的洞穴充满了来自深海的
+梦魇——它们必须被冲刷殆尽！]]></entry>
+<entry id="str_vo_neutral_cove_explore_0"><![CDATA[烂鱼的味道实在令人难以忍受，
+但我们必须找到它的源头…]]></entry>
+<entry id="str_vo_neutral_cove_gather_0"><![CDATA[重新找回那些丢失的稀世的遗物，我们或许将防止
+它们落入那些莽撞大意人的手中……]]></entry>
+<entry id="str_vo_neutral_cove_kill_alt_0"><![CDATA[我常好奇地想要知道这个不幸的
+小女孩到底变成了什么样子……]]></entry>
+<entry id="str_vo_neutral_crypts_cleanse_0"><![CDATA[这些恶魔必须被驱逐。而还有比我们高贵的家族
+聚地更好的地方，来作为净化的起点吗？]]></entry>
+<entry id="str_vo_neutral_crypts_explore_0"><![CDATA[一步一步测量你曾经熟悉、现在陌生的，
+与你血脉相承的古老大厅。]]></entry>
+<entry id="str_vo_neutral_crypts_gather_0"><![CDATA[在这些符号中存在着某种力量。
+收集那散落的信仰碎片给大众带来安抚。]]></entry>
+<entry id="str_vo_neutral_crypts_kill_alt_0"><![CDATA[他失去理智的傻笑令人发狂地不断
+回响着——我们必须让他住口！]]></entry>
+<entry id="str_vo_neutral_darkest_01_hall_0"><![CDATA[死者的血液沿着这巨大的尖刺向下流淌。
+这个生物从你的失败中汲取着养分，不断增长着……]]></entry>
+<entry id="str_vo_neutral_darkest_02_loading_0"><![CDATA[这个“东西”是无名的，或者说它根本无需用语言来描述。话虽如此，那些臣服于它那不可言状之下的人将获得某种“奖赏”，]]></entry>
+<entry id="str_vo_neutral_darkest_02_loading_1"><![CDATA[如果勉强可以这么说的话。这生物的祝福将他们变得如他们令人作呕的外表般强大。扭曲的，半人的怪物游荡在这血肉—]]></entry>
+<entry id="str_vo_neutral_darkest_03_loading_0"><![CDATA[那无止境的石廊不过是一个小小的“候客室”！这个生物大得无法测量，并且我们必须从其内部与之作战。]]></entry>
+<entry id="str_vo_neutral_darkest_04_obstacle_01_0"><![CDATA[生命以生命相食。在你那毫无意义追寻家族救赎之中，
+ 你牺牲了那些因此聚集的人，并且在这么做时，]]></entry>
+<entry id="str_vo_neutral_darkest_04_obstacle_02_1"><![CDATA[我在这里找到了它，并在那茅塞顿开之中，我放弃了人类的肉身
+ 而化作了末日的先驱者，成为了这蠕行—]]></entry>
+<entry id="str_vo_neutral_quest_start_01_0"><![CDATA[一个恶魔在这些大厅中游荡……只有
+疯子和绝望求死之人才会去寻找他。]]></entry>
+<entry id="str_vo_neutral_warrens_activate_0"><![CDATA[猪人从它们骇人的记号与粗野的泥塑中汲取着
+力量——把这些东西全部毁掉！]]></entry>
+<entry id="str_vo_neutral_warrens_cleanse_0"><![CDATA[它们在暗中快速地繁衍着，
+但我们也许能更快地将它们屠戮殆尽。]]></entry>
+<entry id="str_vo_neutral_warrens_explore_0"><![CDATA[要进行我们与猪人的战争，
+我们应首先侦查他们充满污秽的栖地。]]></entry>
+<entry id="str_vo_neutral_warrens_gather_0"><![CDATA[最凶猛的野兽也会因长久的饥饿而
+倒下。让我们来窃取它们的食物吧。]]></entry>
+<entry id="str_vo_neutral_warrens_kill_0"><![CDATA[一个不可名状的可憎之物，一个我
+失败造物的明证——它必须被摧毁！]]></entry>
+<entry id="str_vo_neutral_warrens_kill_alt_0"><![CDATA[这个东西比我所描述的还要令人发指——
+一团支离破碎，由器官、肢体与骨头组成的恶物。]]></entry>
+<entry id="str_vo_neutral_weald_cleanse_0"><![CDATA[腐化已渗入土壤，榨干了森林中所有美好
+的生命——让我们燃尽这些邪恶之物吧。]]></entry>
+<entry id="str_vo_neutral_weald_explore_0"><![CDATA[我曾熟知这里的每一条道路；而现在
+它们如我的曾经的野心般扭曲可憎。]]></entry>
+<entry id="str_vo_neutral_weald_gather_0"><![CDATA[我们的城镇偏远而孤立。所有
+丢失的资源都必须重新找回。]]></entry>
+<entry id="str_vo_neutral_weald_kill_0"><![CDATA[这狂野般的腐化并非毫无缘由。
+这里的丑恶可怖由其而生。]]></entry>
+<entry id="str_vo_neutral_weald_kill_alt_0"><![CDATA[硫磺与火药的味道在空气中弥漫着，
+这个战争机器就在附近。]]></entry>
+<entry id="str_vo_old_road_1"><![CDATA[在萦绕四周，令人不安
+且充满阴冷残忍气息中，]]></entry>
+<entry id="str_vo_old_road_8"><![CDATA[你会直面穷凶极恶与暴力，
+或者其他，]]></entry>
+<entry id="str_vo_town_backstory_02_0"><![CDATA[我还记得那些天当阳光初照，
+从酒馆中传来的欢声笑语。]]></entry>
+<entry id="str_vo_town_backstory_03_0"><![CDATA[我曾是这个地方的主人，在乌鸦和老鼠们
+将此变为它们栖身之地以前……]]></entry>
+<entry id="str_vo_town_backstory_04_0"><![CDATA[我在面孔消瘦沉沦的行人眼中看到了
+早已失去许久的东西——一丝希望的光芒。]]></entry>
+<entry id="str_vo_town_backstory_05_0"><![CDATA[说实话，我已不记得自从我送出
+那封信已过了多久的时间。]]></entry>
+<entry id="str_vo_town_backstory_06_0"><![CDATA[可怜的管家啊，我恐怕在这里夜以继日的
+工作……已经影响到了他。]]></entry>
+<entry id="str_vo_town_backstory_07_0"><![CDATA[我恐怕我们小镇的颓败之景并不算什么, 如果把它
+与周围数英亩之地的状况予以对比的话。]]></entry>
+<entry id="str_vo_town_backstory_08_0"><![CDATA[我的痴迷与着魔造成了这对家族名誉的巨大亵渎，
+只能指望你来修正一切令我心中耻辱而惭愧。]]></entry>
+<entry id="str_vo_town_backstory_09_0"><![CDATA[我们家族之名，曾是如此的被人看重；
+而现在人们甚至不愿在耳语中提起了。]]></entry>
+<entry id="str_vo_town_backstory_10_0"><![CDATA[我现在眼前还能浮现出他们对着庄园大发雷霆的景象，
+但是在他们找到我之前我已死去。而信正在寄往的途中。]]></entry>
+<entry id="str_vo_town_backstory_11_0"><![CDATA[在庄园之下潜伏着可怕的惊惧之物：
+那是必须被摧毁的蠕行着的混沌之物！]]></entry>
+<entry id="str_vo_town_backstory_12_0"><![CDATA[好奇，感兴趣，着魔痴迷——
+我行走在万劫不复道路上的历程标志。]]></entry>
+<entry id="str_vo_town_backstory_13_0"><![CDATA[请不要为这场远征的代价心存疑虑；
+那崇高胜利值得你用尽一切手段。]]></entry>
+<entry id="str_vo_town_backstory_15_0"><![CDATA[让我和你分享那些我曾知道的可怕、
+惊奇的知识吧……]]></entry>
+<entry id="str_vo_town_backstory_16_0"><![CDATA[你回应了这封信——现在如我一样，
+你也是这个地方的一部分了。]]></entry>
+<entry id="str_vo_town_backstory_17_0"><![CDATA[我们挖了许多月，许多年——一段极久的时间。
+最终我们却被奖以疯狂……]]></entry>
+<entry id="str_vo_town_backstory_18_0"><![CDATA[羽毛笔与手枪——我愚蠢行径的罪有应得，
+也是降临在我们所有人身上的诅咒。]]></entry>
+<entry id="str_vo_town_backstory_19_0"><![CDATA[一切恶堕可怖之物与我见的这最终、至高无上的东西相比
+都微不足道……我不敢注视它，却也无力将视线移往别处！]]></entry>
+<entry id="str_vo_town_backstory_20_0"><![CDATA[你能感受到么？那堵隔在理智世界与那无法探知的
+疯狂维度间的“墙”在这里是那么的薄弱……]]></entry>
+<entry id="str_vo_town_backstory_21_0"><![CDATA[我的一生到头，那挥之不去的
+苦痛一直纠缠着我的心智。]]></entry>
+<entry id="str_vo_town_backstory_21_1"><![CDATA[那是一种渴望，对于发现直到最终真相的
+无法满足与无法止步的饥渴。]]></entry>
+<entry id="str_vo_town_backstory_22_0"><![CDATA[永世的无谓的挣扎——
+对我那难以启齿罪行的惩罚。]]></entry>
+<entry id="str_vo_town_dismiss_general_03_0"><![CDATA[让此人另谋高就吧，
+我们需要更坚强的人。]]></entry>
+<entry id="str_vo_town_dismiss_general_06_0"><![CDATA[眼前的任务十分严峻，
+缺陷不能被容忍。]]></entry>
+<entry id="str_vo_town_dismiss_general_07_0"><![CDATA[好了。现在把你的视线转到那些
+留下来的可怜人身上吧。]]></entry>
+<entry id="str_vo_town_dismiss_general_08_0"><![CDATA[沉落的肩膀，疯癫的目光，踉跄的步子——
+这个人对我们而言已经一无是处了。]]></entry>
+<entry id="str_vo_town_event_bonus_recruit_bounty_hunter_0"><![CDATA[冒险和报酬——对孜孜不倦的冒险家如同赛壬的歌声。]]></entry>
+<entry id="str_vo_town_event_idle_resolve_level_highwayman_0"><![CDATA[阴影中潜藏着恶贯满盈却内疚无比之人……]]></entry>
+<entry id="str_vo_town_event_in_activity_buff_stress_heal_buff_0"><![CDATA[一束阳光，金色希望的象征。]]></entry>
+<entry id="str_vo_town_event_lock_brothel_discount_tavern_0"><![CDATA[任何过度放纵的迹象都应被洗去。毕竟，表面上的衣冠楚楚是需要维持的……]]></entry>
+<entry id="str_vo_town_event_lock_meditation_discount_abbey_0"><![CDATA[对教堂那古老而破碎的石壁来说，最好的回报莫过于集会的信仰。]]></entry>
+<entry id="str_vo_town_event_provision_supply_discount_0"><![CDATA[富余——一件罕见而美妙的事！]]></entry>
+<entry id="str_vo_town_event_provision_supply_free_0"><![CDATA[来自周围几座幸免于难农场的谦逊之礼。]]></entry>
+<entry id="str_vo_town_recruit_abomination_0"><![CDATA[被折磨并且隐于人世，这个人比
+所料想的更具危险性。]]></entry>
+<entry id="str_vo_town_recruit_crusader_0"><![CDATA[强而有力的执剑之手巩固以那神圣的意志
+——一位热诚的战士！]]></entry>
+<entry id="str_vo_town_recruit_hellion_0"><![CDATA[蛮荒的狂暴与不屈不挠的野性使她成为
+一名强大的盟友。]]></entry>
+<entry id="str_vo_town_recruit_highwayman_0"><![CDATA[难以捉摸、躲躲藏藏、死缠烂打——
+这些品质对于恶棍来说倒也算难能可贵了。]]></entry>
+<entry id="str_vo_town_recruit_houndmaster_0"><![CDATA[一名警官和他忠实的犬兽——他们间的
+纽带以鲜血与战斗所打铸。]]></entry>
+<entry id="str_vo_town_recruit_leper_0"><![CDATA[这个人明白生存与苦难的意义，
+是相同且如一的。]]></entry>
+<entry id="str_vo_town_upgrade_abbey_02_0"><![CDATA[镀金的徽章和符合教条的仪式……对于
+一些人来说，是对抗血腥的安慰剂。]]></entry>
+<entry id="str_vo_town_upgrade_abbey_03_0"><![CDATA[身着长袍之人，宣称自己能领会神意。
+真是疯了。]]></entry>
+<entry id="str_vo_town_upgrade_blacksmith_01_0"><![CDATA[到最后，所有的计划都仰赖于
+结实的装备与锻造过的钢铁。]]></entry>
+<entry id="str_vo_town_upgrade_blacksmith_03_0"><![CDATA[一把更锋利的剑，一个更坚硬的盾——
+我们将提供任何能延续士兵生命线的东西。]]></entry>
+<entry id="str_vo_town_upgrade_camping_trainer_01_0"><![CDATA[无论是独自在丛林还是隧道中，
+生存是如一的。准备，坚持，和克服。]]></entry>
+<entry id="str_vo_town_upgrade_camping_trainer_02_0"><![CDATA[他们必须了解比那些残忍放血技巧
+更多的东西——他们必须学会求生！]]></entry>
+<entry id="str_vo_town_upgrade_guild_02_0"><![CDATA[每个怪物都有它的弱点，聪明的
+英雄为她将面对的敌手而训练。]]></entry>
+<entry id="str_vo_town_upgrade_guild_03_0"><![CDATA[严格的常规训练是重中之重, 如果一个人
+想要熟练掌握战斗中的严酷技巧。]]></entry>
+<entry id="str_vo_town_upgrade_nomad_wagon_02_0"><![CDATA[人偶，项链或是一个幸运挂坠——这些极为简单
+的物件可以作为抵挡邪恶的护身符。]]></entry>
+<entry id="str_vo_town_upgrade_sanitarium_01_0"><![CDATA[战争的前线并不在地牢之中，
+而是，在心灵之中。]]></entry>
+<entry id="str_vo_town_upgrade_sanitarium_02_0"><![CDATA[实验性的技术和药剂可以克服光是磨利的剑
+所无法克服的东西。]]></entry>
+<entry id="str_vo_town_upgrade_sanitarium_03_0"><![CDATA[这些不同寻常的理论方法和设备可以使
+哪怕最受折磨的灵魂平静下来。]]></entry>
+<entry id="str_vo_town_upgrade_stagecoach_02_0"><![CDATA[流言在传播着。偏远的城市里人们的
+心中颇有抱负。我们可以利用这一点。]]></entry>
+<entry id="str_vo_town_upgrade_stagecoach_03_0"><![CDATA[更多的人慕名而来，愚昧地寻求着财富
+与名誉，于这片被诅咒之地中。]]></entry>
+<entry id="str_vo_town_upgrade_tavern_01_0"><![CDATA[喝了足够的浓酒，也许可以使他们
+习惯于面对异界的恐怖之物。]]></entry>
+<entry id="str_vo_town_upgrade_tavern_02_0"><![CDATA[畅饮烈酒、投机玩乐，知己相伴。
+人生匆匆而去。]]></entry>
+<entry id="str_vo_town_upgrade_tavern_03_0"><![CDATA[所有的消遣和嬉戏等待着那些
+跨过店门、心疲力竭的有钱人。]]></entry>
+<entry id="str_vo_tutorial_first_abbey_0"><![CDATA[蛛网已被清扫，长椅已被摆正，
+教堂召唤着虔诚的人……]]></entry>
+<entry id="str_vo_tutorial_first_battle_0"><![CDATA[快将这暴徒干净利落地解决。
+这些恶人或许已听说了你的到来！]]></entry>
+<entry id="str_vo_tutorial_first_blacksmith_0"><![CDATA[风箱再一次地轰鸣了起来！
+煅炉已经准备好锻造战争用的武器了。]]></entry>
+<entry id="str_vo_tutorial_first_curio_0"><![CDATA[不要放过一切细微之处，
+有很多东西可以被找到于这片被遗忘之地。]]></entry>
+<entry id="str_vo_tutorial_first_dungeon_0"><![CDATA[匪徒们已经侵占了这些道路。从小径保持前行，
+我们的小镇就在前方。]]></entry>
+<entry id="str_vo_tutorial_first_graveyard_0"><![CDATA[大部分的人将会此地迎来自己的终焉，
+被有毒的土壤覆盖，等待着被仁慈地忘怀。]]></entry>
+<entry id="str_vo_tutorial_first_guild_0"><![CDATA[不能有些许失误，我们将面临前所未有的
+巨大威胁。我们的士兵必须严阵以待。]]></entry>
+<entry id="str_vo_tutorial_first_provision_0"><![CDATA[准备的代价——现在以金钱衡量，
+之后以生命来衡量。]]></entry>
+<entry id="str_vo_tutorial_first_quest_select_0"><![CDATA[我们扭曲的领地，一片充满着病态
+与疯狂的圣地。你的工作开始了。]]></entry>
+<entry id="str_vo_tutorial_first_stagecoach_0"><![CDATA[女人们男人们；士兵们罪犯们；傻子们和将死之人。
+道路畅通了，他们全都会想尽办法到我们这里来。]]></entry>
+<entry id="str_vo_tutorial_first_survivalist_0"><![CDATA[以野外为家，她是一个顽强的求生者，
+也是一个严厉的指导者。]]></entry>
+<entry id="str_vo_tutorial_first_tavern_0"><![CDATA[新鲜的啤酒，卡牌和遮着帘子的房间保证
+能给那些疲惫、崩溃的人们带来慰藉。]]></entry>
+<entry id="str_vo_tutorial_first_town_0"><![CDATA[欢迎回家，尽管情况如此。这破败的小镇，这些被侵蚀的土地，
+它们是你的了，你对它们有着与生俱来的义务。]]></entry>
+<entry id="str_vo_tutorial_second_battle_0"><![CDATA[有埋伏！给这些歹徒们捎个信吧：这片土地真正的
+主人回来了，他们这些人将不再受欢迎了！]]></entry>
+<entry id="str_warrens_tip"><![CDATA[兽窟满是疫病与毒素……要准备好处理这些腌臜之物。]]></entry>
+<entry id="str_warrens_tip"><![CDATA[兽窟满是疫病与毒素……要准备好处理这些腌臜之物。]]></entry>
+<entry id="str_warrens_tip"><![CDATA[兽窟满是疫病与毒素……要准备好处理这些腌臜之物。]]></entry>
+<entry id="str_warrens_tip"><![CDATA[兽窟满是疫病与毒素……要准备好处理这些腌臜之物。]]></entry>
+<entry id="str_warrens_tip"><![CDATA[兽窟满是疫病与毒素……要准备好处理这些腌臜之物。]]></entry>
+<entry id="str_warrens_tip"><![CDATA[兽窟满是疫病与毒素……要准备好处理这些腌臜之物。]]></entry>
+<entry id="str_warrens_tip"><![CDATA[兽窟满是疫病与毒素……要准备好处理这些腌臜之物。]]></entry>
+<entry id="str_warrens_tip"><![CDATA[兽窟满是疫病与毒素……要准备好处理这些腌臜之物。]]></entry>
+<entry id="str_warrens_tip"><![CDATA[兽窟满是疫病与毒素……要准备好处理这些腌臜之物。]]></entry>
+<entry id="str_warrens_tip"><![CDATA[兽窟满是疫病与毒素……要准备好处理这些腌臜之物。]]></entry>
+<entry id="str_warrens_tip"><![CDATA[兽窟满是疫病与毒素……要准备好处理这些腌臜之物。]]></entry>
+<entry id="str_weald_tip"><![CDATA[野兽和被腐化之人居住在这片堕落的树林中。]]></entry>
+<entry id="str_weald_tip"><![CDATA[野兽和被腐化之人居住在这片堕落的树林中。]]></entry>
+<entry id="str_weald_tip"><![CDATA[野兽和被腐化之人居住在这片堕落的树林中。]]></entry>
+<entry id="str_weald_tip"><![CDATA[野兽和被腐化之人居住在这片堕落的树林中。]]></entry>
+<entry id="str_weald_tip"><![CDATA[野兽和被腐化之人居住在这片堕落的树林中。]]></entry>
+<entry id="str_weald_tip"><![CDATA[野兽和被腐化之人居住在这片堕落的树林中。]]></entry>
+<entry id="str_weald_tip"><![CDATA[野兽和被腐化之人居住在这片堕落的树林中。]]></entry>
+<entry id="str_weald_tip"><![CDATA[野兽和被腐化之人居住在这片堕落的树林中。]]></entry>
+<entry id="str_weald_tip"><![CDATA[野兽和被腐化之人居住在这片堕落的树林中。]]></entry>
+<entry id="str_weald_tip"><![CDATA[野兽和被腐化之人居住在这片堕落的树林中。]]></entry>
+<entry id="town_event_description_bonus_recruit_vestal"><![CDATA[“圣玛莎的修女们将以一首名为‘吾即圣焰’的圣歌引领开展布道。在这之后她们将在下厅接受忏悔者。”]]></entry>
+<entry id="town_quest_description_cleanse+2+weald+battle_all_rooms"><![CDATA[如果我们不及时检查，感染就会扩散。消灭一切你所遭遇可怖的生物而为枯朽着的树林扎上止血带。]]></entry>
+<entry id="town_quest_description_cleanse+3+warrens+battle_all_rooms"><![CDATA[猪人们愈加的壮硕与数量众多。让我们如收割瘟病的麦穗般收割它们。]]></entry>
+<entry id="town_quest_description_inventory_activate+2+weald+inventory_activate_infected_corpse"><![CDATA[被腐化侵蚀的尸体散落在老路上，其内包藏着污秽和疾病。来去小镇的旅程因此遍布染病的威胁。使用强力药膏来阻止这些瘟疫。]]></entry>
+<entry id="town_quest_description_plot_kill_drowned_crew_1"><![CDATA[复仇的鬼魂威胁要将我们所辛劳的一切拖入黑暗的深渊。赐予他们水手之死——一劳永逸！]]></entry>
+<entry id="town_quest_description_plot_kill_drowned_crew_2"><![CDATA[复仇的鬼魂威胁要将我们所辛劳的一切拖入黑暗的深渊。赐予他们水手之死———一劳永逸！]]></entry>
+<entry id="town_quest_description_plot_kill_drowned_crew_3"><![CDATA[复仇的鬼魂威胁要将我们所辛劳的一切拖入黑暗的深渊。赐予他们水手之死———一劳永逸！]]></entry>
+<entry id="town_quest_name_plot_darkest_dungeon_1"><![CDATA[吾即圣焰]]></entry>
+<entry id="town_quest_name_plot_darkest_dungeon_3"><![CDATA[巨兽之腹]]></entry>
+<entry id="town_quest_progress_plot_darkest_dungeon_1"><![CDATA[吾即圣焰]]></entry>
+<entry id="town_quest_progress_plot_darkest_dungeon_3"><![CDATA[巨兽之腹]]></entry>
+<entry id="tray_icon_tooltip_riposte"><![CDATA[{colour_start|riposte}反击{colour_end}(%d回合)]]></entry>
+<entry id="tray_icon_tooltip_tag_title_combat_end"><![CDATA[标记(%d场战斗)]]></entry>
+<entry id="tutorial_popup_afflicted_description"><![CDATA[当英雄{colour_start|notable}不能承受{colour_start|stressNOT1}更多压力{colour_end}的时候{colour_end}，他们会进入{colour_start|harmful}折磨{colour_end}状态。这体现在他们不断表现的{colour_start|notable}异常行为{colour_end}和{colour_start|notable}状态属性变化上{colour_end}。{colour_start|harmful}折磨{colour_end}持续到{colour_start|notable}你把他们送去镇里解压治疗{colour_end}，或除非你能在任务中减少他们的{colour_start|stressNOT1}压力{colour_end}到0。]]></entry>
+<entry id="tutorial_popup_heart_attack_title"><![CDATA[身心的极限：心力衰竭]]></entry>
+<entry id="tutorial_popup_virtued_description"><![CDATA[有些时候，英雄承受住了{colour_start|stressNOT1}压力{colour_end}的猛攻获得了{colour_start|notable}美德{colour_end}！这种积极的状态将会持续到他们露营或者回城，并且给予{colour_start|notable}状态属性奖励{colour_end}和其他好处。]]></entry>
+<entry id="str_dlc_missing"><![CDATA[所需扩展包（DLC）丢失]]></entry>
+<entry id="front_end_controls_element_dlc"><![CDATA[增加扩展包（DLC）]]></entry>
+<entry id="skill_ignore_stealth"><![CDATA[可以攻击{colour_start|stealth}潜行{colour_end}]]></entry>
+<entry id="tray_icon_tooltip_stealth_description"><![CDATA[{colour_start|stealth}潜行{colour_end}的角色无法被攻击技能选中。]]></entry>
+<entry id="str_glossary_term_definition_61"><![CDATA[潜行的敌人无法被单体攻击选中，直到潜行结束或者潜行被英雄的某些技能打破。范围攻击可以借看得见的敌人攻击潜行敌人！]]></entry>
+<entry id="tutorial_popup_stealth_description"><![CDATA[{colour_start|stealth}潜行{colour_end}的敌人拥有模糊的外观且不能被技能选中，但会被范围攻击击中。另外有些英雄技能可以无视潜行，并且可以{colour_start|stealth}显踪{colour_end}以打破敌人的潜行。]]></entry>
+<entry id="dlc_missing_for_save_confirm_question"><![CDATA[存档所需扩展包（DLC）并未安装。无法载入进度。请重新安装游戏。]]></entry>
+<entry id="[pc]menu_controls_element_0_0"><![CDATA[H - 在任意画面可以打开文本帮助]]></entry>
+<entry id="[pc]menu_controls_element_2_2"><![CDATA[[右键点击]来查看英雄的人物页]]></entry>
+<entry id="[pc]menu_controls_element_2_7"><![CDATA[战利品窗口显示时，全部拿走]]></entry>
+<entry id="[pc]menu_controls_element_2_8"><![CDATA[C - 人物（英雄）详细面板]]></entry>
+<entry id="str_warning_dlc_crimson_court"><![CDATA[这是你第一个存档么？？要注意“猩红庭院”机制不仅更加复杂，而且会给玩家带来巨大压力。非熟手玩家建议谨慎开启。]]></entry>
+<entry id="str_warning_dlc_yes"><![CDATA[开始征战]]></entry>
+<entry id="str_darkness_monster_crit"><![CDATA[怪物暴击]]></entry>
+<entry id="[pc]str_help_raid_combat_1"><![CDATA[每个技能都对英雄的站位与目标位置有着不同的要求。将{colour_start|town_activity_log_positive_result}[鼠标移至]{colour_end}技能上方来查看这些要求。]]></entry>
+<entry id="[pc]str_help_raid_combat_4"><![CDATA[{colour_start|town_activity_log_positive_result}[点击]{colour_end}撤退标志以尝试在战斗中撤退。]]></entry>
+<entry id="[pc]str_help_raid_hallway_4"><![CDATA[在物体上{colour_start|town_activity_log_positive_result}[点击]{colour_end}或按{colour_start|town_activity_log_positive_result}[W]{colour_end}来和它们互动。当前选中的英雄会进行互动。]]></entry>
+<entry id="[pc]str_help_raid_room_3"><![CDATA[在背包中{colour_start|town_activity_log_positive_result}[点击]{colour_end}木柴（如果你有的话）开始扎营。]]></entry>
+<entry id="[pc]str_help_raid_room_5"><![CDATA[{colour_start|town_activity_log_positive_result}[点击]{colour_end}撤退标志以放弃任务。]]></entry>
+<entry id="[pc]str_help_town_stage_coach_0"><![CDATA[{colour_start|town_activity_log_positive_result}[点击]{colour_end}+号标志以查看此建筑的升级选项。]]></entry>
+<entry id="sort_roster_button_label"><![CDATA[排序: %s]]></entry>
+<entry id="sort_roster_label_none"><![CDATA[自定义]]></entry>
+<entry id="sort_roster_popup_question"><![CDATA[排序以…]]></entry>
+<entry id="sort_trinket_button_label"><![CDATA[排序: %s]]></entry>
+<entry id="sort_trinket_label_alphabetically"><![CDATA[名称]]></entry>
+<entry id="sort_trinket_label_none"><![CDATA[自定义]]></entry>
+<entry id="sort_trinket_popup_question"><![CDATA[排序以…]]></entry>
+<entry id="str_treatment_remove_positive_quirk"><![CDATA[{colour_start|town_activity_log_building_name}{?building_name}%s：{colour_end}{colour_start|notable}{?hero_name}%s{colour_end}在有效治疗下，特质: {?quirk_name}%s被移除]]></entry>
+<entry id="town_quest_number_of_camps_random"><![CDATA[英雄在战斗中需要自行寻找适合扎营的地点]]></entry>
+<entry id="tray_icon_tooltip_hp_heal_dot_format"><![CDATA[愈合%d生命(%d回合)]]></entry>
+<entry id="tutorial_popup_embark_description"><![CDATA[镇上的事情已经安排妥当，是时候着手开始一项任务了！
+ 
+ 点击屏幕底部的{colour_start|notable}[启程]{colour_end}按钮！]]></entry>
+<entry id="tutorial_popup_loot_description"><![CDATA[你获取的每件物品都会占据物品栏的空间。
+{colour_start|notable}把鼠标指针移到{colour_end} 物品上会弹出有关它们的细节；在物品栏中也是一样！
+（点击窗口右上角的“x”关闭这个窗口。)]]></entry>
+<entry id="str_dlc_missing_yes"><![CDATA[继续(小心存档损坏!)]]></entry>
+<entry id="town_district_unavailable_tooltip"><![CDATA[区域建筑不可用]]></entry>
+<entry id="str_quirk_is_singleton"><![CDATA[仅一名英雄可获得]]></entry>
+<entry id="str_districts_locked_tooltip"><![CDATA[区域建筑被锁]]></entry>
+<entry id="str_bark_accelerated_stall"><![CDATA[我们需要尽快结束战斗！]]></entry>
+<entry id="str_bark_accelerated_stall"><![CDATA[我们需要尽快结束战斗！]]></entry>
+<entry id="str_bark_accelerated_stall"><![CDATA[我们需要尽快结束战斗！]]></entry>
+<entry id="str_bark_accelerated_stall"><![CDATA[我们需要尽快结束战斗！]]></entry>
+<entry id="str_district_build_building_confirm"><![CDATA[建造此建筑？]]></entry>
+<entry id="str_vo_crimson_court_town_event_cc_districts_unlock_0"><![CDATA[伴随着勤奋，劳动和我们富可敌国的库存，我们美丽的小镇甚至可能超过它过去的辉煌！]]></entry>
+<entry id="town_event_info_cc_districts_unlock"><![CDATA[获得1份建筑蓝图！]]></entry>
+<entry id="town_name_district"><![CDATA[区域建筑]]></entry>
+<entry id="tutorial_popup_districts_panel_title"><![CDATA[区建指南]]></entry>
+<entry id="town_event_description_cc_districts_unlock"><![CDATA[我们小镇的复兴吸引了勇敢的、并在城镇广场周围的空地上看到了发展潜力的工匠们和商人们！]]></entry>
+<entry id="mailing_list_title"><![CDATA[加入红钩官方邮件宣传！]]></entry>
+<entry id="mailing_list_description"><![CDATA[对于暗黑地牢和红钩工作室的新闻和新作感兴趣吗？请加入我们的邮件推送以了解更多！
+	
+	我们向您保证无垃圾邮件且不会向第三方泄露您的隐私！]]></entry>
+<entry id="mailing_list_answer_sign_up"><![CDATA[算上我！]]></entry>
+<entry id="mailing_list_answer_remind"><![CDATA[以后再说]]></entry>
+<entry id="mailing_list_answer_never"><![CDATA[勿扰]]></entry>
+<entry id="str_trinket_retention_log_item"><![CDATA[尖叫魔偷了你死去英雄的%d个饰品！只有当它在荒野现身时你才能把饰品夺回来！]]></entry>
+<entry id="str_monster_skill_head_crush"><![CDATA[头槌撞击]]></entry>
+<entry id="str_monster_skill_head_stress"><![CDATA[冲昏头脑]]></entry>
+<entry id="str_monstername_shambler_tentacle_E"><![CDATA[跛行眷属]]></entry>
+<entry id="str_stat_scouting_chance"><![CDATA[侦查(%.1f%%)]]></entry>
+<entry id="str_stat_title_scouting_chance"><![CDATA[详细:]]></entry>
+<entry id="buff_bsrc_quest_modifier"><![CDATA[场景]]></entry>
+<entry id="tray_icon_tooltip_riposte_no_duration"><![CDATA[{colour_start|riposte}反击{colour_end}有效]]></entry>
+  </language>
+</root>
+

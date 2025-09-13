@@ -1,0 +1,16 @@
+display: .size 0
+enemy_type: .id "gmB_size0"
+stats: .hp 1000 .def 999% .prot 0 .spd 99999 .stun_resist 999% .poison_resist 999% .bleed_resist 999% .debuff_resist 999% .move_resist 999%
+personality: .prefskill -1
+loot: .code "" .count 0
+initiative: .number_of_turns_per_round 0
+monster_brain: .id default_A
+battle_modifier: .accelerate_stall_penalty False .disable_stall_penalty True .can_surprise True .can_be_surprised True .always_surprise False .always_be_surprised False .can_be_random_target False .is_valid_friendly_target False .can_relieve_stress_from_killing_blow False .can_be_summon_rank False 
+battle_modifier: .does_count_as_monster_size_for_monster_brain False .does_count_as_guardable_for_monster_brain False .does_count_towards_stall_penalty False .can_relieve_stress_from_crit False .can_be_missed False .can_be_guarded False 
+additional_effect: .is_valid_trinket_target false .is_valid_trinket_attacker false
+life_time: .alive_round_limit 1 .does_check_for_loot false
+crit: .is_valid_effects_target false
+spawn: .effects "size0_immobilize_self"
+spawn: .effects "gm_size0_fx_1"
+spawn: .effects "gm_size0_zx_1"
+spawn: .effects "kill_size0_gmB_size0"

@@ -1,0 +1,40 @@
+{
+    "monster_brains": [
+        {
+            "id": "ji_er_loot",
+             "skill_cooldowns": [			 			
+			 ],
+            "skill_selection_desires": [		
+            ],
+            "target_selection_desires": [
+                {
+                    "type": "random_target",
+                    "data": {
+                        "base_chance": 1.0,
+                        "specific_combat_skill_id": "",
+                        "is_exclusive_desire": false,
+                        "is_enemy_target_desire": true,
+                        "is_friendly_target_desire": true
+                    }
+                }
+            ],
+            "bonus_initiative_desires": [
+                {
+                    "type": "guaranteed",
+                    "data": {
+                        "is_round_start": true,
+                        "is_round_in_progress": true,
+                        "is_round_finish": true,
+                        "is_pre_turn": true,
+                        "is_post_turn": true,
+						"is_cooldown_enabled":true,
+                        "combat_skill_id_override": "kill_self"
+                    }
+                }		
+
+				
+			]
+        }	
+	
+	]
+}

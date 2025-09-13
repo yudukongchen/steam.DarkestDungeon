@@ -1,0 +1,272 @@
+
+plague_doctor.sprite.walk.png
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+PDocIdle01
+  rotate: false
+  xy: 1413, 210
+  size: 165, 206
+  orig: 165, 206
+  offset: 0, 0
+  index: -1
+PDocIdle02
+  rotate: true
+  xy: 1148, 59
+  size: 346, 155
+  orig: 346, 155
+  offset: 0, 0
+  index: -1
+PDocIdle03
+  rotate: false
+  xy: 1603, 1611
+  size: 122, 128
+  orig: 122, 128
+  offset: 0, 0
+  index: -1
+PDocIdle04
+  rotate: false
+  xy: 1454, 625
+  size: 162, 247
+  orig: 162, 247
+  offset: 0, 0
+  index: -1
+PDocIdle05
+  rotate: true
+  xy: 1413, 50
+  size: 158, 181
+  orig: 158, 181
+  offset: 0, 0
+  index: -1
+PDocIdle06
+  rotate: true
+  xy: 955, 91
+  size: 314, 191
+  orig: 314, 191
+  offset: 0, 0
+  index: -1
+PDocIdle07
+  rotate: false
+  xy: 1343, 1267
+  size: 273, 319
+  orig: 273, 319
+  offset: 0, 0
+  index: -1
+PDocIdle08
+  rotate: false
+  xy: 678, 789
+  size: 362, 334
+  orig: 362, 334
+  offset: 0, 0
+  index: -1
+PDocIdle09
+  rotate: false
+  xy: 1589, 918
+  size: 161, 182
+  orig: 161, 182
+  offset: 0, 0
+  index: -1
+PDocIdle10
+  rotate: false
+  xy: 1042, 650
+  size: 210, 473
+  orig: 210, 473
+  offset: 0, 0
+  index: -1
+PDocIdle11
+  rotate: false
+  xy: 294, 403
+  size: 382, 812
+  orig: 382, 812
+  offset: 0, 0
+  index: -1
+PDocIdle12
+  rotate: false
+  xy: 2, 141
+  size: 290, 1074
+  orig: 290, 1074
+  offset: 0, 0
+  index: -1
+PDocIdle13
+  rotate: false
+  xy: 1776, 1029
+  size: 270, 1017
+  orig: 270, 1017
+  offset: 0, 0
+  index: -1
+PDocIdle14
+  rotate: true
+  xy: 751, 1741
+  size: 305, 1023
+  orig: 305, 1023
+  offset: 0, 0
+  index: -1
+PDocIdle15
+  rotate: true
+  xy: 1260, 1102
+  size: 163, 356
+  orig: 163, 356
+  offset: 0, 0
+  index: -1
+PDocIdle16
+  rotate: true
+  xy: 2, 18
+  size: 121, 289
+  orig: 121, 289
+  offset: 0, 0
+  index: -1
+PDocIdle17
+  rotate: true
+  xy: 678, 1125
+  size: 90, 43
+  orig: 90, 43
+  offset: 0, 0
+  index: -1
+PDocIdle18
+  rotate: false
+  xy: 1398, 824
+  size: 54, 48
+  orig: 54, 48
+  offset: 0, 0
+  index: -1
+PDocIdle19
+  rotate: true
+  xy: 699, 64
+  size: 342, 254
+  orig: 342, 254
+  offset: 0, 0
+  index: -1
+PDocIdle20
+  rotate: true
+  xy: 1434, 418
+  size: 205, 182
+  orig: 205, 182
+  offset: 0, 0
+  index: -1
+PDocIdle21
+  rotate: false
+  xy: 678, 408
+  size: 276, 379
+  orig: 276, 379
+  offset: 0, 0
+  index: -1
+PDocIdle22
+  rotate: false
+  xy: 1618, 1401
+  size: 136, 208
+  orig: 136, 208
+  offset: 0, 0
+  index: -1
+PDocIdle23
+  rotate: true
+  xy: 1305, 40
+  size: 67, 88
+  orig: 67, 88
+  offset: 0, 0
+  index: -1
+PDocIdle24
+  rotate: false
+  xy: 1618, 1261
+  size: 92, 138
+  orig: 92, 138
+  offset: 0, 0
+  index: -1
+PDocIdle25
+  rotate: true
+  xy: 956, 407
+  size: 241, 298
+  orig: 241, 298
+  offset: 0, 0
+  index: -1
+PDocIdle26
+  rotate: true
+  xy: 1618, 1102
+  size: 157, 69
+  orig: 157, 69
+  offset: 0, 0
+  index: -1
+PDocIdle27
+  rotate: false
+  xy: 1254, 660
+  size: 198, 146
+  orig: 198, 146
+  offset: 0, 0
+  index: -1
+PDocIdle28
+  rotate: false
+  xy: 955, 72
+  size: 44, 17
+  orig: 44, 17
+  offset: 0, 0
+  index: -1
+PDocIdle29
+  rotate: true
+  xy: 294, 57
+  size: 344, 403
+  orig: 344, 403
+  offset: 0, 0
+  index: -1
+PDocIdle30
+  rotate: false
+  xy: 1256, 424
+  size: 176, 234
+  orig: 176, 234
+  offset: 0, 0
+  index: -1
+PDocIdle31
+  rotate: false
+  xy: 1254, 808
+  size: 142, 292
+  orig: 142, 292
+  offset: 0, 0
+  index: -1
+PDocIdle32
+  rotate: false
+  xy: 956, 689
+  size: 82, 98
+  orig: 82, 98
+  offset: 0, 0
+  index: -1
+PDocIdle33
+  rotate: false
+  xy: 2, 1217
+  size: 747, 829
+  orig: 747, 829
+  offset: 0, 0
+  index: -1
+PDocIdle34
+  rotate: false
+  xy: 1305, 109
+  size: 106, 313
+  orig: 106, 313
+  offset: 0, 0
+  index: -1
+PDocIdle35
+  rotate: false
+  xy: 1398, 874
+  size: 189, 226
+  orig: 189, 226
+  offset: 0, 0
+  index: -1
+PDocIdle36
+  rotate: true
+  xy: 751, 1125
+  size: 194, 507
+  orig: 194, 507
+  offset: 0, 0
+  index: -1
+PDocIdle37
+  rotate: true
+  xy: 751, 1321
+  size: 265, 590
+  orig: 265, 590
+  offset: 0, 0
+  index: -1
+PDshowbhsk11
+  rotate: false
+  xy: 751, 1588
+  size: 850, 151
+  orig: 850, 151
+  offset: 0, 0
+  index: -1

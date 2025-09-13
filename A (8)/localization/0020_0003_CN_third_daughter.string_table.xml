@@ -1,0 +1,140 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<root>
+	<language id="schinese">
+	    <entry id="skill_performer_hp_max"><![CDATA[当生命值低于 %d%% 时可用]]></entry>
+		<entry id="skill_performer_hp_min"><![CDATA[当生命值高于 %d%% 时可用]]></entry>
+    	<entry id="skill_performer_hp_range"><![CDATA[当生命值在 %d%% 到 %d%% 时可用]]></entry>
+
+		<entry id="hero_class_name_third_daughter"><![CDATA[第三女儿[饥荒]]]></entry>
+		<entry id="action_verbose_body_blacksmith_third_daughter"><![CDATA[饥荒是技能升级要求比正常英雄低.]]></entry>
+
+		<entry id="action_verbose_body_guild_third_daughter"><![CDATA[{colour_start|debuff}效果随等级变化:{colour_end}
+			{colour_start|notable}等级 1:{colour_end} 不洁 & {colour_start|bleed}流血{colour_end} 低 
+			{colour_start|notable}等级 2:{colour_end} 人类 & {colour_start|blight}腐蚀{colour_end} 低 
+			{colour_start|notable}等级 3:{colour_end} 异魔 & {colour_start|bleed}流血{colour_end} 高 
+			{colour_start|notable}等级 4:{colour_end} 野兽 & {colour_start|blight}腐蚀{colour_end} 高 
+			{colour_start|notable}等级 5 (需要人物等级6):
+			{colour_end} 全部 & {colour_start|blight}腐蚀{colour_end}+{colour_start|bleed}流血{colour_end} ]]></entry>
+
+		<entry id="action_verbose_body_camping_trainer_third_daughter"><![CDATA[饥荒的扎营技能在游戏中是最强的，但需要特别的传家宝来解锁它们。]]></entry>
+
+		<entry id="town_event_title_first_third_daughter"><![CDATA[克制你的期望并克服它.]]></entry>
+		<entry id="town_event_description_first_third_daughter"><![CDATA[饥荒来临.]]></entry>
+
+		
+		<entry id="combat_skill_name_third_daughter_just_rightly"><![CDATA[正中下怀]]></entry>
+		<entry id="combat_skill_name_third_daughter_end_them"><![CDATA[即兴装置]]></entry>
+		<entry id="combat_skill_name_third_daughter_time_time"><![CDATA[腐败之血]]></entry>
+		<entry id="combat_skill_name_third_daughter_prevention"><![CDATA[预防急救]]></entry>
+        <entry id="combat_skill_name_third_daughter_timming"><![CDATA[禁忌艺术]]></entry>
+		<entry id="combat_skill_name_third_daughter_tis_ok"><![CDATA[失窃之旗]]></entry>
+		<entry id="combat_skill_name_third_daughter_frypan"><![CDATA[平底锅之力]]></entry>
+		<entry id="combat_skill_name_third_daughter_tsacrifice"><![CDATA[牺牲]]></entry>
+		<entry id="combat_skill_name_third_daughter_move"><![CDATA[移动]]></entry>
+		
+		<entry id="upgrade_tree_name_third_daughter.just_rightly"><![CDATA[正中下怀]]></entry>
+		<entry id="upgrade_tree_name_third_daughter.end_them"><![CDATA[即兴装置]]></entry>
+		<entry id="upgrade_tree_name_third_daughter.time_time"><![CDATA[腐败之血]]></entry>
+		<entry id="upgrade_tree_name_third_daughter.prevention"><![CDATA[预防急救]]></entry>
+		<entry id="upgrade_tree_name_third_daughter.timming"><![CDATA[禁忌艺术]]></entry>
+		<entry id="upgrade_tree_name_third_daughter.tis_ok"><![CDATA[失窃之旗]]></entry>
+		<entry id="upgrade_tree_name_third_daughter.frypan"><![CDATA[平底锅之力]]></entry>
+		<entry id="upgrade_tree_name_third_daughter.tsacrifice"><![CDATA[牺牲]]></entry>
+
+		<entry id="third_daughter_weapon_0"><![CDATA[灭绝之音]]></entry>
+   		<entry id="third_daughter_weapon_1"><![CDATA[灭绝的忠诚之音]]></entry>
+		<entry id="third_daughter_weapon_2"><![CDATA[漆黑的忠实之音]]></entry>
+		<entry id="third_daughter_weapon_3"><![CDATA[饥荒忠诚之音]]></entry>
+		<entry id="third_daughter_weapon_4"><![CDATA[饥荒之音]]></entry>
+
+		<entry id="upgrade_tree_name_third_daughter.weapon"><![CDATA[邪恶之声]]></entry>
+
+		<entry id="third_daughter_armour_0"><![CDATA[饥荒传承]]></entry>
+		<entry id="third_daughter_armour_1"><![CDATA[饥饿之血]]></entry>
+		<entry id="third_daughter_armour_2"><![CDATA[饥荒血统]]></entry>
+		<entry id="third_daughter_armour_3"><![CDATA[饥荒纽带]]></entry>
+		<entry id="third_daughter_armour_4"><![CDATA[第三天启]]></entry>
+
+		<entry id="upgrade_tree_name_third_daughter.armour"><![CDATA[饥荒血统]]></entry>
+
+
+	  	<entry id="buff_stat_tooltip_activity_side_effect_chance_third_fa"><![CDATA[破碎.]]></entry>
+
+	  	<entry id="buff_stat_tooltip_activity_side_effect_chance_third_less_dmg_per_target"><![CDATA[降低每个目标的伤害]]></entry>
+		
+        <entry id="buff_rule_data_tooltip_surprised"><![CDATA[{colour_start|surprised}惊喜{colour_end}]]></entry>
+
+
+        <entry id="camping_skill_name_masterful_encourage"><![CDATA[大师鼓励]]></entry>
+		<entry id="third_daughter+str_bark_masterful_encourage"><![CDATA[赐予光荣，万福玛利亚...上帝!]]></entry>
+		<entry id="third_daughter+str_bark_masterful_encourage"><![CDATA[我知道雷诺德把他的东西藏在哪儿了~]]></entry>
+		<entry id="third_daughter+str_bark_masterful_encourage"><![CDATA[人即使被杀也不会死?哇,太神奇了~]]></entry>
+		<entry id="third_daughter+str_bark_masterful_encourage"><![CDATA[你的“决心”经受了考验...!等等，没用的?]]></entry>
+		<entry id="third_daughter+str_bark_masterful_encourage"><![CDATA[<吹口哨>哈!有一块石头!]]></entry>
+		<entry id="third_daughter+str_bark_masterful_encourage"><![CDATA[闻起来像胜利!等一下...哇呀,男人...刚才踩到我的狗屎了.]]></entry>
+		<entry id="third_daughter+str_bark_masterful_encourage"><![CDATA[马文在做一个新模型!]]></entry>
+		<entry id="third_daughter+str_bark_masterful_encourage"><![CDATA[你知道小村庄里有一个老鼠的金库吗?下次让我们把它点燃吧!]]></entry>
+		<entry id="third_daughter+str_bark_masterful_encourage"><![CDATA[如果一群麻风病人可以，你也可以!]]></entry>
+		<entry id="third_daughter+str_bark_masterful_encourage"><![CDATA[你没有朋友吗?你的“决心”经受了考验...!“希望吧!”]]></entry>
+		<entry id="third_daughter+str_bark_masterful_encourage"><![CDATA[让我们把他们!伙伴，朋友，朋友，朋友...我只知道那四个字.]]></entry>
+		<entry id="third_daughter+str_bark_masterful_encourage"><![CDATA[你还好吗?别担心!如果有必要，我会用我的生命来保护你!]]></entry>
+		<entry id="third_daughter+str_bark_masterful_encourage"><![CDATA[给，我的幸运符。那是块石头——我们一到小村庄，你就可以朝雷诺德扔过去.]]></entry>
+		<entry id="third_daughter+str_bark_masterful_encourage"><![CDATA[“这个人是迪斯马...”哈哈哈!我擅长开玩笑!]]></entry>
+		<entry id="third_daughter+str_bark_masterful_encourage"><![CDATA[我们生活在某种共产主义中吗?似乎起作用了.]]></entry>
+		<entry id="third_daughter+str_bark_masterful_encourage"><![CDATA[记住，地球仍然是平的~]]></entry>
+		<entry id="third_daughter+str_bark_masterful_encourage"><![CDATA[坏消息:你又要活一天了。好消息:什么是“好消息”?"]]></entry>
+		
+
+        <entry id="camping_skill_name_masterful_first_aid"><![CDATA[大师级急救]]></entry>
+		<entry id="third_daughter+str_bark_masterful_first_aid"><![CDATA[如果你的腿又掉了，就叫医生来!]]></entry>		
+		<entry id="third_daughter+str_bark_masterful_first_aid"><![CDATA[比真正的医生好吗?魔法吗?我不知道...]]></entry>		
+		<entry id="third_daughter+str_bark_masterful_first_aid"><![CDATA[哦,该死!我把箭放回去，这样它就不会流血了.]]></entry>		
+		<entry id="third_daughter+str_bark_masterful_first_aid"><![CDATA[为什么它是绿色的?应该是红色的...好吧,不管了.]]></entry>		
+		<entry id="third_daughter+str_bark_masterful_first_aid"><![CDATA[我想杀了你，但我失败了，相反的事情就会发生!]]></entry>		
+		
+		<entry id="camping_skill_name_eye_open"><![CDATA[警戒入眠]]></entry>
+		<entry id="third_daughter+str_bark_eye_open"><![CDATA[这次我不打呼噜了!]]></entry>	
+
+		<entry id="camping_skill_name_midnight_scouting"><![CDATA[午夜侦查]]></entry>
+		<entry id="third_daughter+str_bark_midnight_scouting"><![CDATA[我可以四处搜寻，有足够的时间小睡一会...出色的时间管理!]]></entry>
+		
+		<entry id="third_daughter+str_bark_midnight_scouting"><![CDATA[我给你们留条面包屑线索!]]></entry>
+		<entry id="third_daughter+str_bark_midnight_scouting"><![CDATA[如果你在迷宫中迷路了，试试右手的技巧~]]></entry>
+		<entry id="third_daughter+str_bark_midnight_scouting"><![CDATA[<吹口哨>]]></entry>
+
+		<entry id="camping_skill_name_one_battle_burst"><![CDATA[伏击优势]]></entry>
+		<entry id="third_daughter+str_bark_one_battle_burst"><![CDATA[提醒自己，过度自信是一个缓慢而阴险的杀手...为他们!]]></entry>
+
+		<entry id="camping_skill_name_all_ready"><![CDATA[万全准备]]></entry>
+		<entry id="third_daughter+str_bark_all_ready"><![CDATA[修理装备，打磨武器!准备好了!]]></entry>
+		<entry id="third_daughter+str_bark_all_ready"><![CDATA[去找他们!没有怜悯!]]></entry>
+		<entry id="third_daughter+str_bark_all_ready"><![CDATA[免费~]]></entry>
+
+		<entry id="camping_skill_name_improve_equipment"><![CDATA[昨夜]]></entry>
+		<entry id="third_daughter+str_bark_improve_equipment"><![CDATA[我们的奖励在等待着我们.]]></entry>
+		<entry id="third_daughter+str_bark_improve_equipment"><![CDATA[一切都比预期的好...这真奇怪!]]></entry>
+		<entry id="third_daughter+str_bark_improve_equipment"><![CDATA[我最喜欢杀戮的部分.]]></entry>
+
+		<entry id="camping_skill_requirement_bleeding"><![CDATA[给我一分钟，我会没事的~]]></entry> 
+
+        <entry id="third_daughter+str_critbyhero"><![CDATA[哈哈哈,去你妈的!我的意思是…干死你!]]></entry>
+        <entry id="third_daughter+str_critbyhero"><![CDATA[别担心家伙!我在这!]]></entry>
+        <entry id="third_daughter+str_critbyhero"><![CDATA[这就是我的感觉e.]]></entry>
+
+        <entry id="third_daughter+str_critbyhero"><![CDATA[现在你看到我了...现在你又看不见了!]]></entry>
+        <entry id="third_daughter+str_critbyhero"><![CDATA[被撞倒了!该死的!]]></entry>
+        <entry id="third_daughter+str_critbyhero"><![CDATA[速度超过光速!比...昨天的面包更强?]]></entry>
+        <entry id="third_daughter+str_critbyhero"><![CDATA[想要报复?哈哈,太糟糕了!]]></entry>
+
+
+	    <entry id="third_daughter+str_virtue_worthless"><![CDATA[牺牲]]></entry>
+	    <entry id="third_daughter+str_virtued_worthless"><![CDATA[你要我怎么说就怎么说。我已经知道我是怎样的人了.]]></entry>
+	    <entry id="third_daughter+str_virtued_worthless"><![CDATA[即使在最坏的情况下，你也要保持乐观...]]></entry>
+	    <entry id="third_daughter+str_virtued_worthless"><![CDATA[不能停，也不会停吗!]]></entry>
+	    <entry id="third_daughter+str_virtued_worthless"><![CDATA[我希望我能做一些更特别的事，但这很好.]]></entry>
+	    <entry id="third_daughter+str_virtued_worthless"><![CDATA[既不强也不弱!]]></entry>
+	    <entry id="third_daughter+str_virtued_worthless"><![CDATA[这是我的秘诀!]]></entry>
+
+
+	</language>
+	</root>

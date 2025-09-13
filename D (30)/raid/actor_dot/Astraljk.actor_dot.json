@@ -1,0 +1,138 @@
+{
+    "entries":
+    [
+		{
+            "id": "Astraljk_XL",
+            "update_duration_type": "after_turn_attack" ,
+            "duration_elements": 
+            [
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					
+					]
+                },
+				{
+                    "completion_chance": 0.25,
+                    "completion_effects":
+                    [
+					"Astraljk AD_XL Stun 1",
+					"Astraljk AD_XL TrueDamage 1",
+					"Astraljk AD_XL Heal 1",
+					"Astraljk Steal XL DeBuff Tgt"
+					],
+                    "increment_effects":
+                    [  
+					]
+                },
+				{
+                    "completion_chance": 0.50,
+                    "completion_effects":
+                    [
+					"Astraljk AD_XL Stun 2",
+					"Astraljk AD_XL TrueDamage 2",
+					"Astraljk AD_XL Heal 2",
+					"Astraljk Steal XL DeBuff Tgt"
+					],
+                    "increment_effects":
+                    [  
+					]
+                },
+				{
+                    "completion_chance": 0.75,
+                    "completion_effects":
+                    [
+					"Astraljk AD_XL Stun 3",
+					"Astraljk AD_XL TrueDamage 3",
+					"Astraljk AD_XL Heal 3",
+					"Astraljk Steal XL DeBuff Tgt"
+					],
+                    "increment_effects":
+                    [  
+					]
+                },
+				{
+                    "completion_chance": 1.00,
+                    "completion_effects":
+                    [
+					"Astraljk AD_XL Stun 4",
+					"Astraljk AD_XL TrueDamage 4",
+					"Astraljk AD_XL Heal 4",
+					"Astraljk Steal XL DeBuff Tgt"
+					],
+                    "increment_effects":
+                    [
+					]
+                }
+            ]
+        },
+		{
+            "id": "Astraljk_TriHeal",
+            "update_duration_type": "after_turn_friendly" ,
+            "duration_elements": 
+            [
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Astraljk Tri ADHealStress",
+					"Astraljk Tri ADDothpheal"
+					]
+                }
+            ]
+        },
+		{
+            "id": "Astraljk_TriDMG",
+            "update_duration_type": "after_turn_friendly" ,
+            "duration_elements": 
+            [
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Astraljk Tri ADBuff DMG"
+					]
+                }
+            ]
+        },
+		{
+            "id": "Astraljk_TriACC",
+            "update_duration_type": "after_turn_friendly" ,
+            "duration_elements": 
+            [
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Astraljk Tri ADBuff ACC"
+					]
+                }
+            ]
+        },
+		{
+            "id": "Astraljk_TriCRIT",
+            "update_duration_type": "after_turn_friendly" ,
+            "duration_elements": 
+            [
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Astraljk Tri ADBuff CRIT"
+					]
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,48 @@
+
+man_at_arms.sprite.bolster.png
+size: 1098,602
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+2
+  rotate: true
+  xy: 427, 187
+  size: 413, 337
+  orig: 413, 337
+  offset: 0, 0
+  index: -1
+glow
+  rotate: true
+  xy: 2, 168
+  size: 432, 423
+  orig: 432, 423
+  offset: 0, 0
+  index: -1
+lightning
+  rotate: true
+  xy: 766, 259
+  size: 341, 330
+  orig: 341, 330
+  offset: 0, 0
+  index: -1
+rim_light
+  rotate: true
+  xy: 872, 95
+  size: 162, 224
+  orig: 162, 224
+  offset: 0, 0
+  index: -1
+shadow
+  rotate: true
+  xy: 527, 29
+  size: 156, 343
+  orig: 156, 343
+  offset: 0, 0
+  index: -1
+strike
+  rotate: true
+  xy: 2, 2
+  size: 164, 523
+  orig: 164, 523
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,1878 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<root>
+  <language id="english">
+  
+		<entry id="buff_stat_tooltip_stress_dot_duration_received_percent"><![CDATA[%+d%% Fear duration]]></entry>
+		<entry id="buff_stat_tooltip_ambush_chance"><![CDATA[%+d%% Night ambush Chance]]></entry>
+		<entry id="buff_stat_tooltip_disable_combat_skill_attribute_stress"><![CDATA[Stress Prevented!]]></entry>
+    
+		<entry id="str_inventory_title_trinketNightAlpha_1"><![CDATA[Letter of Iris]]></entry>
+		<entry id="str_inventory_title_trinketNightAlpha_2"><![CDATA[A pair of pens]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_1"><![CDATA[Any action: Party: {colour_start|healhp}Restoration{colour_end} 1pts/rd for 2rd]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_2"><![CDATA[{colour_start|elaina_purple}"Longing from end of time."{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_3"><![CDATA[Any action: Party: {colour_start|stress}Stress{colour_end} -2]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_4"><![CDATA[{colour_start|elaina_purple}"Writing to love of mine."{colour_end}]]></entry>
+		
+		<entry id="str_inventory_set_title_NightAlpha_Set_1"><![CDATA[{colour_start|elaina_purpledawn}"Even in pieces, our voices chime."{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_3"><![CDATA[Molt of Ascent]]></entry>
+		<entry id="str_inventory_title_trinketNightAlpha_4"><![CDATA[Mother and Son]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_5"><![CDATA[When hit: Transfer{colour_start|bleed}Bleed{colour_end}/Transfer{colour_start|blight}Blight{colour_end}/{colour_start|bleed}Mark{colour_end}目标]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_6"><![CDATA[{colour_start|notable}"What's the difference between gods and men?"{colour_end}
+		]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_7"><![CDATA[Friendly skills: {colour_start|guard}Guard{colour_end}target (3rd)]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_8"><![CDATA[Friendly skills: Self: {colour_start|healhp}Heal{colour_end}10%%Max health
+		(May affect multiple targets)]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_9"><![CDATA[{colour_start|notable}"Child…remember to chew…here…I'll show you…"{colour_end}
+		]]></entry>
+
+		<entry id="str_inventory_set_title_NightAlpha_Set_2"><![CDATA[{colour_start|Cosmos}" In the arms of an angel "{colour_end}]]></entry>
+
+		<entry id="str_inventory_title_trinketNightAlpha_5"><![CDATA[Stars in a lantern]]></entry>
+		<entry id="str_inventory_title_trinketNightAlpha_6"><![CDATA[Song of Raindrops]]></entry>
+
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_10"><![CDATA[On hit: Target: {colour_start|notable}Remove 1 action{colour_end} (15%% Chance)]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_11"><![CDATA[Friendly skills: Self: {colour_start|notable}Gain 1 action{colour_end} (15%% Chance)]]></entry>
+
+		<entry id="str_inventory_set_title_NightAlpha_Set_3"><![CDATA[{colour_start|starnightblue1}"Rain, perfectly portraying the summer sky…"{colour_end}]]></entry>
+
+		<entry id="str_inventory_title_trinketNightAlpha_7"><![CDATA[{colour_start|bleed}"Will to protect"{colour_end}]]></entry>
+		<entry id="str_inventory_title_trinketNightAlpha_8"><![CDATA[{colour_start|NA_Blue1}"Faith to entrust"{colour_end}]]></entry>
+
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_12"><![CDATA[On hit: Target: {colour_start|notable}Remove 1 action{colour_end} (15%% Chance)]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_13"><![CDATA[Friendly skills: Self: {colour_start|notable}Gain 1 action{colour_end} (15%% Chance)]]></entry>
+
+		<entry id="str_inventory_set_title_NightAlpha_Set_4"><![CDATA[ 
+		{colour_start|bleed}"Face the fear{colour_end}, {colour_start|NA_Blue1}Build the future."{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_9"><![CDATA[Weight of heart]]></entry>
+		<entry id="str_inventory_title_trinketNightAlpha_10"><![CDATA[Pain of mind]]></entry>
+
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_14"><![CDATA[+15%% DMG/ACC/CRT]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_15"><![CDATA[Friendly skills: Target: {colour_start|healhp}Heal{colour_end} 2pt/rd for 2rd]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_16"><![CDATA[Friendly skills: Self: {colour_start|bleed}Bleed{colour_end} 2pt/rd for 3rd]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_17"><![CDATA[{colour_start|NA_Pink}"Distance between our hearts."{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_18"><![CDATA[Friendly skills: Target: -5 {colour_start|stress}Stress{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_19"><![CDATA[Friendly skills: Self: {colour_start|stress}Fear{colour_end} 3Stress/rd for 3 rd]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_20"><![CDATA[{colour_start|NA_Pink}"So close, yet so far."{colour_end}]]></entry>
+
+		<entry id="str_inventory_set_title_NightAlpha_Set_5"><![CDATA[ 
+		{colour_start|NA_PinkD}" Amor manent "{colour_end} ]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_0"><![CDATA[Protocol: Duvet]]></entry>
+		<entry id="str_inventory_set_title_NightAlpha_Set_0"><![CDATA[ {colour_start|skill_unselectable}"Everyone is connected to me. - Lain"{colour_end} ]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_21"><![CDATA[On hit: {colour_start|guard}Guard{colour_end} party (3rd)]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_22"><![CDATA[When hit: Self: {colour_start|stealth}Stealth{colour_end} (1rd)]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_23"><![CDATA[+25%% DODGE]]></entry>
+
+		<entry id="str_inventory_title_trinketNightAlpha_11"><![CDATA[Chorus Luna]]></entry>
+		<entry id="str_inventory_title_trinketNightAlpha_12"><![CDATA[Sonus de Stella]]></entry>
+		
+		<entry id="str_inventory_set_title_NightAlpha_Set_6"><![CDATA[{colour_start|starnight2}"This song...who will appreciate?"{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_13"><![CDATA[True Ice Brand]]></entry>
+		<entry id="str_inventory_title_trinketNightAlpha_14"><![CDATA[Areadbhar]]></entry>
+		
+		<entry id="str_inventory_set_title_NightAlpha_Set_7"><![CDATA[{colour_start|starnight3}"Ice shines like diamond."{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_15"><![CDATA[Gáe Bolg, Spear of mortal pain]]></entry>
+		<entry id="str_inventory_title_trinketNightAlpha_16"><![CDATA[Eye of Nidhogg]]></entry>
+		
+		<entry id="str_inventory_set_title_NightAlpha_Set_8"><![CDATA[{colour_start|bleed}" Wish of The Black Wing "{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_24"><![CDATA[+2 SPD +10 DODGE +15%% DMG]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_25"><![CDATA[On hit: Party: +10%% CRT]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_26"><![CDATA[CRT: Self: {colour_start|healhp}Heal{colour_end}10%% Max health]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_27"><![CDATA[{colour_start|NA_Blue1}"Nidhogg, one day I'll end you with my bare hands……"{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_28"><![CDATA[+2 SPD +10 ACC +15%% PROT]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_29"><![CDATA[On hit: Self: +5 {colour_start|stress}Stress{colour_end} (50%% Chance)]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_30"><![CDATA[Any action: Self: +10%% DMG Other heroes: +5%% DMG]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_31"><![CDATA[{colour_start|NA_Blue1}"Why stop trusting? Why leave the past behind?"{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_17"><![CDATA[Lemegeton]]></entry>
+		<entry id="str_inventory_title_trinketNightAlpha_18"><![CDATA[Raphael]]></entry>
+		
+		<entry id="str_inventory_set_title_NightAlpha_Set_9"><![CDATA[
+		{colour_start|elaina_purpledawn}"I am the Alpha, I am the Omega. I am the heartless, I am revelation."{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_32"><![CDATA[{colour_start|skill_unselectable}"RifT...ENerGy reQuiRed?{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|skill_unselectable}……mAximUM PoWEr..erROr, buG dEtEctEd……hElLO woRlD?"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA[{colour_start|skill_unselectable}"loOk……oMEgA IS COMING……{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|skill_unselectable}i……OmEGa gEts pAYbAck, yOu……leT oMeGA PAY!"{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_19"><![CDATA[Smiling pipe]]></entry>
+		
+		<entry id="str_inventory_set_title_NightAlpha_Set_10"><![CDATA[ 
+		{colour_start|bleed}"Smoky"{colour_end} ]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_20"><![CDATA[RNG for what to eat]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_41"><![CDATA[{colour_start|skill_unselectable}+ ------------------------------- +{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_42"><![CDATA[{colour_start|stress}丨{colour_start|NA_Black}一一一一一一一一一一{colour_end}丨{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Bacon and eggs{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Cereal{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Chicken nuggets{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Coffee and bagel{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Doughnut{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Grilled shrimps with chilli pepper{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Chicken soup{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Trail mix{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Becking duck{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}French orange duck{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Grilled fish{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Barbecue ribs{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Chopped liver{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Almond cookies{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Porridge{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Boiled shrimps{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Club sandwitch{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Apple pie{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Lamb chop{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Beef and potatoe{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Microwave meal{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Chicken and chilli{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Cucumber and celery{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Bone broth{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Canned tomatoe soup{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Quiche{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Grilled pork belly{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Oatmeal and milk{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Pickel juice{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Beef jerky{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Wagyu beef{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}An apple{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Bananas{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Pickle{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Fish and chips{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Strawberry smoothy{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Chocolate ice cream{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Cheese cake{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Rocks{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Jellybeans{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}McDonald{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}KFC{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Lobster{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Have a snickers{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Homemade fries{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Pringles{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}A lot of beans{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Peanutbutter&jelly sandwitch{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Oreo{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Instant noodle{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}A big bowl of wasabi{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Ramen{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Waffle{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Bacon Pancake{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Lasagna{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Swedish meatball{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Durian{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Eggs Benedict{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Chicken curry{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Cinnamon bun{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Astronaut food{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Mac&Cheese{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Pierogi{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Spaghetti{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Popcorn and a good movie{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Fried porkchop{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Guacamole and nacho{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Potatoe{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Chocolate cookies{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Turkey{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Swiss cheese{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Fugu{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}A half bag of Bean Boozled{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Coke and Mentos{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Fried rice{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Pineapple and pizza{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Your keyboard{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Garlic bread{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Toast and eggs{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Dumplings{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}The first thing you see in your fridge{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Try again{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Surf'n turf{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Whatever salad{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Cabage soup{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Whatever stew{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Pomegranate seeds{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Whatever terrifies you{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Your favorite{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Clam chowder{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Whatever you're not allergic to{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Taco bell{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Pizza hut{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Burger king{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Beer and fried chicken{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Let someone feed you grapes{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}A spoon of cod liver oil{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Cream pie{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Beef steak{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Grilled chicken{colour_end}]]></entry>
+				
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|bleed}Drink water{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_44"><![CDATA[{colour_start|stress}丨{colour_start|NA_Black}-------------------{colour_end}丨{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_45"><![CDATA[{colour_start|skill_unselectable}+ ------------------------------- +{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_46"><![CDATA[
+		{colour_start|starpink}"This trinket does nothing, but it can help you choose what to eat."{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_21"><![CDATA[{colour_start|Cosmos}"Meaning of existence?"{colour_end}]]></entry>
+		<entry id="str_inventory_title_trinketNightAlpha_22"><![CDATA[{colour_start|Cosmos}"Meaning of existence!"{colour_end}]]></entry>
+		
+		<entry id="str_inventory_set_title_NightAlpha_Set_11"><![CDATA[ 
+		{colour_start|Cosmos}"Now, fade away..."{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_23"><![CDATA[{colour_start|elaina_purpledawn}Heart of depth{colour_end}]]></entry>
+		<entry id="str_inventory_title_trinketNightAlpha_24"><![CDATA[{colour_start|stress}Note of purity{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_36"><![CDATA[On hit: Target: {colour_start|bleed}Bleed{colour_end}/ {colour_start|blight}Blight{colour_end} 5pts/rd (3rd)]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_37"><![CDATA[When hit: Self: {colour_start|stress}Fear{colour_end} 3 Stress/rd (3rd)]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_58"><![CDATA[When attack: Self: Take 7 DMG]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_38"><![CDATA[{colour_start|bleed}"Heavy past"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_39"><![CDATA[{colour_start|Cosmos}"Light future"{colour_end}
+		]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_40"><![CDATA[-1000%% All resistance]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_47"><![CDATA[Reduce all CRT/ DODGE/ PROT]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_48"><![CDATA[Cancel all negative effects]]></entry>
+		<entry id="str_inventory_set_title_NightAlpha_Set_12"><![CDATA[{colour_start|starpink}"I love you, forever, my little girl."{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_25"><![CDATA[Shalla'tor]]></entry>
+		<entry id="str_inventory_title_trinketNightAlpha_26"><![CDATA[Ellemayne]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_49"><![CDATA[+20%% Melee DMG +15%% CRT +20%% Max health]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_50"><![CDATA[On kill: Self: {colour_start|healhp}Heal{colour_end} 15%% Max health
+		]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_51"><![CDATA[{colour_start|bleed}"I am Lo'Gosh"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_52"><![CDATA[+80%% DMG/DMG taken
+		+100%% {colour_start|healhp}Healing{colour_end} Received
+		]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_53"><![CDATA[+3 SPD +15 ACC]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_54"><![CDATA[On attack: {colour_start|buff}Buff party:{colour_end} +15%% DMG (1rd)
+		]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_55"><![CDATA[{colour_start|starnight3}"I am Varian"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_56"><![CDATA[+15 DODGE
+		+50%% {colour_start|buff}Buff{colour_end} duration
+		]]></entry>
+		
+		<entry id="str_inventory_set_title_NightAlpha_Set_13"><![CDATA[{colour_start|Cosmos}"The power of Stormwind"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_57"><![CDATA[+30%% PROT
+		+30%% All resistance]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_27"><![CDATA[{colour_start|elaina_purple}Vivid dream{colour_end}]]></entry>
+		<entry id="str_inventory_title_trinketNightAlpha_28"><![CDATA[{colour_start|elaina_purple}Vivid memory{colour_end}]]></entry>
+		
+		<entry id="str_inventory_set_title_NightAlpha_Set_14"><![CDATA[{colour_start|elaina_purpledawn}"I don't want to wake up."{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_59"><![CDATA[+3 SPD +5%% CRT -10 DODGE]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_60"><![CDATA[Any action: {colour_start|buff}Puff party:{colour_end} +3%% CRT (3rd)]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_61"><![CDATA[{colour_start|elaina_purple}"I remember somewhere beautiful."{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_62"><![CDATA[+15 ACC +5%% DMG -10%% Max health]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_63"><![CDATA[Any action: {colour_start|buff}Buff party:{colour_end} +5%% DMG (3rd)]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_64"><![CDATA[{colour_start|elaina_purple}"Where I can be myself."{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_29"><![CDATA[Yujin's blade]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_66"><![CDATA["Boundary between {colour_start|bleed}Life{colour_end} and {colour_start|stress}Death{colour_end}"]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_65"><![CDATA[On attack: 25%% Chance inflict 50 true damage]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_30"><![CDATA[Body of god]]></entry>
+		<entry id="str_inventory_title_trinketNightAlpha_31"><![CDATA[Nova blade]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_67"><![CDATA[{colour_start|Cosmos}"The power...that doesn't belong to the mortal realm."{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_68"><![CDATA[{colour_start|Cosmos}"Nuclear fission, armageddon."{colour_end}]]></entry>
+		
+		<entry id="str_inventory_set_title_NightAlpha_Set_15"><![CDATA[
+		{colour_start|bleed}"Tsar bomba!!!"{colour_end}]]></entry>
+
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_69"><![CDATA[{colour_start|NA_Orange}"Warning! Fusion strike detected...Warning! Fusion strike detected..."{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_70"><![CDATA[Bypass {colour_start|stealth}Stealth{colour_end}/ {colour_start|guard}Guard{colour_end}/ {colour_start|notable}PROT{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_32"><![CDATA[Star of Doom]]></entry>
+		<entry id="str_inventory_title_trinketNightAlpha_33"><![CDATA[Heart of Truth]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_71"><![CDATA[+25%% DMG +10%% CRT +2 SPD]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_72"><![CDATA[-5 ACC -5 DODGE]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_73"><![CDATA[On hit: Self: Take 5 damage]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_74"><![CDATA[{colour_start|bleed}"With you, I desire not."{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_75"><![CDATA[+15%% PROT +15%% {colour_start|healhp}Healing{colour_end} Received]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_76"><![CDATA[-20%% Max health +5%% CRT taken]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_77"><![CDATA[On hit: {colour_start|bleed}Mark{colour_end} target]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_78"><![CDATA[{colour_start|starpink1}"With you, I regret not."{colour_end}]]></entry>
+		
+		<entry id="str_inventory_set_title_NightAlpha_Set_16"><![CDATA[
+		{colour_start|stress}"A story of a lady and a young man, long before our time."{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_34"><![CDATA[{colour_start|NA_Green1}"Will to live"{colour_end}]]></entry>
+		<entry id="str_inventory_title_trinketNightAlpha_35"><![CDATA[{colour_start|NA_Brown1}"Wish for better"{colour_end}]]></entry>
+		
+		<entry id="str_inventory_set_title_NightAlpha_Set_17"><![CDATA[ 
+		{colour_start|NA_Brown1}"I want to help as much as I can.{colour_end} {colour_start|NA_Green1}I just want to sleep once more..."{colour_end}]]></entry>
+		
+		
+		
+		<entry id="trinket_rarity_NightAlpha_Starnight"><![CDATA[{colour_start|starnight2}Starry{colour_end}{colour_start|starnight3}Night{colour_end}]]></entry>
+		<entry id="trinket_rarity_NightAlpha_StarnightPurity"><![CDATA[{colour_start|starnight2}Starry{colour_end}{colour_start|starnight3}Night{colour_end}]]></entry>
+		<entry id="trinket_rarity_NightAlpha_Huangshen"><![CDATA[{colour_start|Cosmos}Aragami{colour_end}]]></entry>
+		<entry id="trinket_rarity_NightAlpha_Huangshen_1"><![CDATA[{colour_start|Cosmos}Aragami{colour_end}]]></entry>
+		<entry id="trinket_rarity_NightAlpha_Huangshen_2"><![CDATA[{colour_start|Cosmos}Aragami{colour_end}]]></entry>
+		<entry id="trinket_rarity_NightAlpha_Sephirah1"><![CDATA[{colour_start|Sephirah}Sephirah{colour_end}]]></entry>
+		<entry id="trinket_rarity_NightAlpha_Sephirah2"><![CDATA[{colour_start|Sephirah}Sephirah{colour_end}]]></entry>
+		<entry id="trinket_rarity_NightAlpha_Sephirah3"><![CDATA[{colour_start|Sephirah}Sephirah{colour_end}]]></entry>
+		<entry id="trinket_rarity_NightAlpha_Sephirah4"><![CDATA[{colour_start|Sephirah}Sephirah{colour_end}]]></entry>
+		<entry id="trinket_rarity_NightAlpha_Sephirah5"><![CDATA[{colour_start|Sephirah}Sephirah{colour_end}]]></entry>
+		<entry id="trinket_rarity_NightAlpha_Scarlet"><![CDATA[{colour_start|NA_Red2}Bloody Queen{colour_end}]]></entry>
+		
+
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_moon_1_1"><![CDATA[+2 SPD +15 DODGE +25%% CRT multiplier]]></entry>
+
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_moon_1_2"><![CDATA[On hit: {colour_start|notable}Torch{colour_end} -100
+On miss: Self {colour_start|stealth}Stealth{colour_end}
+(1rd)
+]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_moon_2_1"><![CDATA[+2 SPD +7%% CRT +25%% DODGE multiplier]]></entry>
+
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_moon_2_2"><![CDATA[On hit: {colour_start|notable}Torch{colour_end} -100
+On crit: Self {colour_start|notable}Gain 1 action{colour_end}
+(CRT -100%%)]]></entry>
+
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_moon_3_1"><![CDATA[+7 DODGE +7%% CRT]]></entry>
+
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_moon_3_4"><![CDATA[{colour_start|skill_unselectable}"This song...who will appreciate?"{colour_end}]]></entry>
+
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_sword_1_1"><![CDATA[+7 ACC +7%% CRT]]></entry>
+
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_sword_1_2"><![CDATA[On hit: Target: {colour_start|bleed}Bleed{colour_end} 3pts/rd (3rd) (70%% Chance)]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_sword_1_3"><![CDATA[On crit: Self: {colour_start|healhp}Heal{colour_end} 3pts/rd (3rd)]]></entry>
+
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_sword_2_1"><![CDATA[+7 ACC +7%% CRT]]></entry>
+
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_sword_2_2"><![CDATA[On hit:  Target: {colour_start|stun}Stun{colour_end} (70%% Chance)]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_sword_2_3"><![CDATA[On hit: Target: {colour_start|move}Knockback{colour_end} 3 {colour_start|debuff}Debuff enemies:{colour_end} +15%% DMG taken]]></entry>
+
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_sword_3_1"><![CDATA[+40%% {colour_start|stun}Stun{colour_end} & {colour_start|bleed}Bleed{colour_end} Chance]]></entry>
+
+
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_enterbuff_1_1"><![CDATA[ 
+]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_enterbuff_1_2"><![CDATA[ 
+]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_entereffect_1_1"><![CDATA[ 
+]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_entereffect_1_2"><![CDATA[ 
+]]></entry>
+
+  </language>
+  <language id="schinese">
+			
+			<entry id="str_monstername_Nikesi_Starnight_A"><![CDATA[倪克斯]]></entry>
+			<entry id="str_monstername_Nikesi_Light_A"><![CDATA[倪克斯]]></entry>
+			<entry id="str_monstername_Nikesi_Aurora_A"><![CDATA[倪克斯]]></entry>
+			
+			<entry id="str_monstername_Nikesi_YiJi_A"><![CDATA[倪克斯]]></entry>
+			<entry id="str_monstername_Nikesi_Shouku_A"><![CDATA[倪克斯]]></entry>
+			<entry id="str_monstername_Nikesi_Haiwan_A"><![CDATA[倪克斯]]></entry>
+			<entry id="str_monstername_Nikesi_Huangye_A"><![CDATA[倪克斯]]></entry>
+			
+			<entry id="str_monstername_gaojianguo_A"><![CDATA[高坚果]]></entry>
+			
+			<entry id="enemy_type_name_starnight"><![CDATA[]]></entry>
+			<entry id="enemy_type_name_Gaojianguo"><![CDATA[植物]]></entry>
+			
+			<entry id="str_monster_skill_Gaojianguo_Guard"><![CDATA[高坚果很担心你]]></entry>
+			<entry id="str_monster_skill_Gaojianguo_Kill"><![CDATA[高坚果很担心你]]></entry>
+			
+			<entry id="str_monster_skill_Nikesi_Mode0_YijiSKA"><![CDATA[星空夜愿]]></entry>
+			<entry id="str_monster_skill_Nikesi_Mode0_YijiSKB"><![CDATA[星空夜愿]]></entry>
+			<entry id="str_monster_skill_Nikesi_Mode0_YijiSKC"><![CDATA[星空夜愿]]></entry>
+			<entry id="str_monster_skill_Nikesi_Mode0_YijiSKD"><![CDATA[星空夜愿]]></entry>
+			<entry id="str_monster_skill_Nikesi_Mode0_YijiSKE"><![CDATA[星空夜愿]]></entry>
+			
+			<entry id="str_monster_skill_Nikesi_Mode0_ShoukuSKA"><![CDATA[星空夜愿]]></entry>
+			<entry id="str_monster_skill_Nikesi_Mode0_ShoukuSKB"><![CDATA[星空夜愿]]></entry>
+			<entry id="str_monster_skill_Nikesi_Mode0_ShoukuSKC"><![CDATA[星空夜愿]]></entry>
+			<entry id="str_monster_skill_Nikesi_Mode0_ShoukuSKD"><![CDATA[星空夜愿]]></entry>
+			<entry id="str_monster_skill_Nikesi_Mode0_ShoukuSKE"><![CDATA[星空夜愿]]></entry>
+			
+			<entry id="str_monster_skill_Nikesi_Mode0_HaiwanSKA"><![CDATA[星空夜愿]]></entry>
+			<entry id="str_monster_skill_Nikesi_Mode0_HaiwanSKB"><![CDATA[星空夜愿]]></entry>
+			<entry id="str_monster_skill_Nikesi_Mode0_HaiwanSKC"><![CDATA[星空夜愿]]></entry>
+			<entry id="str_monster_skill_Nikesi_Mode0_HaiwanSKD"><![CDATA[星空夜愿]]></entry>
+			<entry id="str_monster_skill_Nikesi_Mode0_HaiwanSKE"><![CDATA[星空夜愿]]></entry>
+			
+			<entry id="str_monster_skill_Nikesi_Mode0_HuangyeSKA"><![CDATA[星空夜愿]]></entry>
+			<entry id="str_monster_skill_Nikesi_Mode0_HuangyeSKB"><![CDATA[星空夜愿]]></entry>
+			<entry id="str_monster_skill_Nikesi_Mode0_HuangyeSKC"><![CDATA[星空夜愿]]></entry>
+			<entry id="str_monster_skill_Nikesi_Mode0_HuangyeSKD"><![CDATA[星空夜愿]]></entry>
+			<entry id="str_monster_skill_Nikesi_Mode0_HuangyeSKE"><![CDATA[星空夜愿]]></entry>
+			
+			<entry id="str_monster_skill_Nikesi_Mode1_SKA"><![CDATA[星空夜愿]]></entry>
+			<entry id="str_monster_skill_Nikesi_Mode1_SKB"><![CDATA[星空夜愿]]></entry>	
+			<entry id="str_monster_skill_Nikesi_Mode1_SKC"><![CDATA[太阳斑耀]]></entry>
+			
+			<entry id="str_monster_skill_Nikesi_Mode2_SKA"><![CDATA[生命燃烧]]></entry>
+			<entry id="str_monster_skill_Nikesi_Mode2_SKB"><![CDATA[无光黑夜]]></entry>	
+			<entry id="str_monster_skill_Nikesi_Mode2_SKC"><![CDATA[太阳斑耀]]></entry>
+			<entry id="str_monster_skill_Nikesi_Mode2_SKD"><![CDATA[极光帷幕]]></entry>
+			
+			<entry id="str_monster_skill_Nikesi_Mode3_SKA"><![CDATA[极光赐福]]></entry>
+			<entry id="str_monster_skill_Nikesi_Mode3_SKB"><![CDATA[太阳斑耀]]></entry>	
+			<entry id="str_monster_skill_Nikesi_Mode3_SKC"><![CDATA[无光黑夜]]></entry>
+			
+			<entry id="buff_stat_tooltip_upgrade_discount_LightDes1"><![CDATA[{colour_start|Cosmos}免疫远程攻击以外的伤害{colour_end}]]></entry>
+			<entry id="buff_stat_tooltip_upgrade_discount_LightDes2"><![CDATA[{colour_start|Cosmos}受到的远程伤害减半{colour_end}]]></entry>
+			<entry id="buff_stat_tooltip_upgrade_discount_LightDes4"><![CDATA[{colour_start|Cosmos}将受到的伤害双倍返还{colour_end}]]></entry>
+			
+			<entry id="buff_stat_tooltip_upgrade_discount_LightDes3"><![CDATA[{colour_start|Cosmos}免疫近战伤害{colour_end}]]></entry>
+			
+			<entry id="buff_stat_tooltip_upgrade_discount_LightDes5"><![CDATA[{colour_start|starnight3}倪克斯不以真面目示人
+			在你展现出真正的来意前……{colour_end}
+			]]></entry>
+			<entry id="buff_stat_tooltip_upgrade_discount_LightDes6"><![CDATA[如果有其他怪物死亡 她会自行撤退
+			并为所有英雄回复状态]]></entry>
+			<entry id="buff_stat_tooltip_upgrade_discount_LightDes7"><![CDATA[击杀倪克斯 则视为开启战斗]]></entry>
+			<entry id="buff_stat_tooltip_upgrade_discount_LightDes8"><![CDATA[
+			{colour_start|elaina_purple}“欢迎来到璀璨的夜晚”{colour_end}]]></entry>
+			
+			<entry id="buff_stat_tooltip_upgrade_discount_LightDes9"><![CDATA[{colour_start|Cosmos}免疫除远程攻击以外的伤害
+			被命中时自身获得1回合{colour_end}
+			]]></entry>
+			<entry id="buff_stat_tooltip_upgrade_discount_LightDes10"><![CDATA[如果有其他怪物死亡 她会自行撤退
+			并召唤夜幕恐惧所有英雄]]></entry>
+			<entry id="buff_stat_tooltip_upgrade_discount_LightDes11"><![CDATA[
+			{colour_start|bleed}“危机潜藏在夜幕之中”{colour_end}]]></entry>
+			
+			<entry id="buff_stat_tooltip_upgrade_discount_LightDes12"><![CDATA[{colour_start|Cosmos}免疫除远程攻击以外的伤害
+			受到的远程伤害减半{colour_end}]]></entry>
+			<entry id="buff_stat_tooltip_upgrade_discount_LightDes13"><![CDATA[{colour_start|Cosmos}将受到的伤害双倍返还{colour_end}]]></entry>
+			<entry id="buff_stat_tooltip_upgrade_discount_LightDes14"><![CDATA[{colour_start|Cosmos}反击时自身回复10%%最大血量{colour_end}
+			]]></entry>
+			
+			<entry id="buff_stat_tooltip_upgrade_discount_LightDes15"><![CDATA[
+			{colour_start|starnight1}“我理应立于众人之上”{colour_end}]]></entry>
+			
+			
+			
+			
+			
+		<entry id="str_inventory_title_trinketNightAlpha_1"><![CDATA[鸢尾花信]]></entry>
+		<entry id="str_inventory_title_trinketNightAlpha_2"><![CDATA[鸳鸯对笔]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_1"><![CDATA[{colour_start|Cosmos}激活/ 祈祷: {colour_end}队伍: {colour_start|healhp}愈合{colour_end} 1生命/2回合]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_2"><![CDATA[{colour_start|elaina_purple}“时空尽头的思念”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_3"><![CDATA[{colour_start|Cosmos}激活/ 祈祷: {colour_end}队伍: {colour_start|stress}压力{colour_end} -2]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_4"><![CDATA[{colour_start|elaina_purple}“永恒跳动的恋心”{colour_end}]]></entry>
+		
+		<entry id="str_inventory_set_title_NightAlpha_Set_1"><![CDATA[{colour_start|elaina_purpledawn}“纵使遍体鳞伤，也不愿放开交缠的十指”{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_3"><![CDATA[终焉残渣]]></entry>
+		<entry id="str_inventory_title_trinketNightAlpha_4"><![CDATA[鬼子母神]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_5"><![CDATA[被命中: 转移{colour_start|bleed}流血{colour_end}/转移{colour_start|blight}腐蚀{colour_end}/{colour_start|bleed}标记{colour_end}目标]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_6"><![CDATA[{colour_start|notable}“人会成为神又或者神会变成人？”{colour_end}
+		]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_7"><![CDATA[友方技能: {colour_start|guard}守护{colour_end}目标 (3回合)]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_8"><![CDATA[友方技能: 自身: {colour_start|healhp}治疗{colour_end}10%%最大生命
+		(效果均可作用于多个目标)]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_9"><![CDATA[{colour_start|notable}“孩子…要好好咬碎再吃下去…来吧…我现在就示范给你看…”{colour_end}
+		]]></entry>
+
+		<entry id="str_inventory_set_title_NightAlpha_Set_2"><![CDATA[{colour_start|Cosmos}「 天使出迎 」{colour_end}]]></entry>
+
+		<entry id="str_inventory_title_trinketNightAlpha_5"><![CDATA[星尘萤灯]]></entry>
+		<entry id="str_inventory_title_trinketNightAlpha_6"><![CDATA[雨声残响]]></entry>
+
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_10"><![CDATA[命中时: 目标: {colour_start|notable}移除1回合{colour_end} (15%%概率)]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_11"><![CDATA[友方技能: 自身: {colour_start|notable}获得1回合{colour_end} (15%%概率)]]></entry>
+
+		<entry id="str_inventory_set_title_NightAlpha_Set_3"><![CDATA[{colour_start|starnightblue1}“不止的雨，即使鲜明地描绘出夏日的天空……”{colour_end}]]></entry>
+
+		<entry id="str_inventory_title_trinketNightAlpha_7"><![CDATA[{colour_start|bleed}“守护他人的决意”{colour_end}]]></entry>
+		<entry id="str_inventory_title_trinketNightAlpha_8"><![CDATA[{colour_start|NA_Blue1}“值得托付的信任”{colour_end}]]></entry>
+
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_12"><![CDATA[{colour_start|Cosmos}防止夜袭{colour_end}/ 无法被{colour_start|stress}恐惧{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_13"><![CDATA[无法被{colour_start|stress}恐惧{colour_end}]]></entry>
+
+		<entry id="str_inventory_set_title_NightAlpha_Set_4"><![CDATA[ 
+		{colour_start|notable}「 {colour_start|NA_Blue1}Chesed{colour_end} and {colour_start|bleed}Geburah{colour_end}，a part of Briah 」{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_9"><![CDATA[心之重]]></entry>
+		<entry id="str_inventory_title_trinketNightAlpha_10"><![CDATA[思之痛]]></entry>
+
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_14"><![CDATA[+15%% 伤害/精准/暴击率]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_15"><![CDATA[友方技能: 目标: {colour_start|healhp}愈合{colour_end}2生命/回合 (2回合)]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_16"><![CDATA[友方技能: 自身: {colour_start|bleed}流血{colour_end}2伤害/回合 (3回合)]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_17"><![CDATA[{colour_start|NA_Pink}“两颗心之间的距离”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_18"><![CDATA[友方技能: 目标: -5{colour_start|stress}压力{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_19"><![CDATA[友方技能: 自身: {colour_start|stress}恐惧{colour_end}3压力/回合 (3回合)]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_20"><![CDATA[{colour_start|NA_Pink}“是若隐若现，也是若即若离”{colour_end}]]></entry>
+
+		<entry id="str_inventory_set_title_NightAlpha_Set_5"><![CDATA[ 
+		{colour_start|NA_PinkD}「 心心相印 」{colour_end} ]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_0"><![CDATA[Protocol: Duvet]]></entry>
+		<entry id="str_inventory_set_title_NightAlpha_Set_0"><![CDATA[ {colour_start|skill_unselectable}“Everyone is connected to me. - Lain”{colour_end} ]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_21"><![CDATA[{colour_start|Cosmos}激活III: {colour_end}{colour_start|guard}守护{colour_end}其他英雄]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_22"><![CDATA[被击中时: 自身: {colour_start|stealth}潜行{colour_end} (1回合)]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_23"><![CDATA[+25%% 闪避倍率]]></entry>
+
+		<entry id="str_inventory_title_trinketNightAlpha_11"><![CDATA[银月之舞]]></entry>
+		<entry id="str_inventory_title_trinketNightAlpha_12"><![CDATA[星河之声]]></entry>
+		
+		<entry id="str_inventory_set_title_NightAlpha_Set_6"><![CDATA[{colour_start|starnight2}“此曲……为谁而奏”{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_13"><![CDATA[闲静霜剑 瑟尔]]></entry>
+		<entry id="str_inventory_title_trinketNightAlpha_14"><![CDATA[冷严绝枪 阿莱德巴尔]]></entry>
+		
+		<entry id="str_inventory_set_title_NightAlpha_Set_7"><![CDATA[{colour_start|starnight3}“寒冰的光辉化作力量，用冰与光编织出新的龙诗！”{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_15"><![CDATA[穿心枪 盖博尔格]]></entry>
+		<entry id="str_inventory_title_trinketNightAlpha_16"><![CDATA[尼德霍格之眼]]></entry>
+		
+		<entry id="str_inventory_set_title_NightAlpha_Set_8"><![CDATA[{colour_start|bleed}「 黑翼夙愿 」{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_24"><![CDATA[+2速度 +10闪避 +15%%伤害]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_25"><![CDATA[{colour_start|Cosmos}激活: {colour_end}队伍: +10%%暴击]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_26"><![CDATA[暴击: 自身: {colour_start|healhp}治疗{colour_end}10%%最大生命]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_27"><![CDATA[{colour_start|NA_Blue1}“尼德霍格，给我等着，我一定会将你亲手了结……”{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_28"><![CDATA[+2速度 +10精准 +15%%防御]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_29"><![CDATA[攻击时: 自身: +5{colour_start|stress}压力{colour_end} (50%%概率)]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_30"><![CDATA[{colour_start|Cosmos}激活/ 祈祷: {colour_end} 自身: +10%%伤害 其他队友: +5%% 伤害]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_31"><![CDATA[{colour_start|NA_Blue1}“为何撕碎信任，为何不念往昔”{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_17"><![CDATA[双西格玛物理论 雷蒙盖顿]]></entry>
+		<entry id="str_inventory_title_trinketNightAlpha_18"><![CDATA[欧米茄幻晶 拉法叶]]></entry>
+		
+		<entry id="str_inventory_set_title_NightAlpha_Set_9"><![CDATA[
+		{colour_start|elaina_purpledawn}“我是阿尔法，我是欧米茄，我是无心者，我是天降者”{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_32"><![CDATA[{colour_start|skill_unselectable}“时空狭缝ENerGy不需要能量吗？{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|skill_unselectable}……功率全开，错误erROr，buGMeSs漏洞增殖……hElLO woRlD？”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA[{colour_start|skill_unselectable}“看吧……我马上就oMEgA要来临了……{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|skill_unselectable}我……带OmEGa来了报应，给你们……报应oMeGA”{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_32"><![CDATA[“时空狭缝ENerGy不需要能量吗？]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[……功率全开，错误erROr，buGMeSs漏洞增殖……hElLO woRlD？”]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA[“看吧……我马上就oMEgA要来临了……]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[我……带OmEGa来了报应，给你们……报应oMeGA”]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_32"><![CDATA[{colour_start|skill_unselectable}“{colour_start|bleed}时{colour_end}空狭缝ENerGy不需要能量吗？{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_32"><![CDATA[{colour_start|skill_unselectable}“时空狭缝{colour_start|bleed}EN{colour_end}erGy不需要能量吗？{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_32"><![CDATA[{colour_start|bleed}“时空狭缝ENerGy不需要能量吗？{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_32"><![CDATA[{colour_start|skill_unselectable}“时空狭缝EN{colour_start|bleed}e{colour_end}rGy不需要能量吗？{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_32"><![CDATA[{colour_start|skill_unselectable}“时空狭缝E{colour_start|bleed}N{colour_end}erGy不需要能量吗？{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_32"><![CDATA[{colour_start|skill_unselectable}“时空狭缝ENerGy不需要能量吗？{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_32"><![CDATA[{colour_start|skill_unselectable}“时空狭{colour_start|bleed}缝{colour_end}ENerGy不需要能量吗？{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_32"><![CDATA[{colour_start|bleed}“时空狭缝ENerGy不需要能量吗？{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_32"><![CDATA[{colour_start|skill_unselectable}“时空狭缝EN{colour_start|bleed}er{colour_end}Gy不需要能量吗？{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_32"><![CDATA[{colour_start|skill_unselectable}“时空{colour_start|bleed}狭{colour_end}缝ENerGy不需要能量吗？{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_32"><![CDATA[{colour_start|skill_unselectable}“时空狭缝ENerGy不{colour_start|bleed}需要{colour_end}能量吗？{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_32"><![CDATA[{colour_start|skill_unselectable}“时空狭缝ENerGy不需要能量吗？{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_32"><![CDATA[{colour_start|skill_unselectable}“时空狭缝ENerGy{colour_start|bleed}不需要能量{colour_end}吗？{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_32"><![CDATA[{colour_start|skill_unselectable}“{colour_start|bleed}时{colour_end}空狭缝ENerGy不需要能量吗？{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_32"><![CDATA[{colour_start|skill_unselectable}“时空狭缝{colour_start|bleed}EN{colour_end}erGy不需要能量吗？{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_32"><![CDATA[{colour_start|bleed}“时空狭缝ENerGy不需要能量吗？{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_32"><![CDATA[{colour_start|skill_unselectable}“时空狭缝EN{colour_start|bleed}e{colour_end}rGy不需要能量吗？{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_32"><![CDATA[{colour_start|skill_unselectable}“时空狭缝E{colour_start|bleed}N{colour_end}erGy不需要能量吗？{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_32"><![CDATA[{colour_start|skill_unselectable}“时空狭缝ENerGy不需要能量吗？{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_32"><![CDATA[{colour_start|skill_unselectable}“时空狭{colour_start|bleed}缝{colour_end}ENerGy不需要能量吗？{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_32"><![CDATA[{colour_start|bleed}“时空狭缝ENerGy不需要能量吗？{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_32"><![CDATA[{colour_start|skill_unselectable}“时空狭缝EN{colour_start|bleed}er{colour_end}Gy不需要能量吗？{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_32"><![CDATA[{colour_start|skill_unselectable}“时空{colour_start|bleed}狭{colour_end}缝ENerGy不需要能量吗？{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_32"><![CDATA[{colour_start|skill_unselectable}“时空狭缝ENerGy不{colour_start|bleed}需要{colour_end}能量吗？{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_32"><![CDATA[{colour_start|bleed}“时空狭缝ENerGy不需要能量吗？{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_32"><![CDATA[{colour_start|skill_unselectable}“时空狭缝ENerGy{colour_start|bleed}不需要能量{colour_end}吗？{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_32"><![CDATA[{colour_start|skill_unselectable}“时空{colour_start|NA_Black}狭{colour_end}缝ENerGy不需要能量吗？{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_32"><![CDATA[{colour_start|skill_unselectable}“时空狭{colour_start|NA_Black}缝{colour_end}ENerGy不需要能量吗？{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_32"><![CDATA[{colour_start|skill_unselectable}“时{colour_start|NA_Black}空狭{colour_end}缝ENerGy不需要能量吗？{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_32"><![CDATA[{colour_start|skill_unselectable}“时空狭缝ENerG{colour_start|NA_Black}y不{colour_end}需要能量吗？{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_32"><![CDATA[{colour_start|NA_Black}“时空狭缝ENerGy不需要能量吗？{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_32"><![CDATA[{colour_start|skill_unselectable}“时空狭缝ENer{colour_start|NA_Black}G{colour_end}y不需要能量吗？{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_32"><![CDATA[{colour_start|NA_Black}“时空狭缝ENerGy不需要能量吗？{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_32"><![CDATA[{colour_start|skill_unselectable}“时空狭缝ENerGy不需要{colour_start|NA_Black}能量{colour_end}吗？{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_32"><![CDATA[{colour_start|skill_unselectable}“{colour_start|NA_Black}时空{colour_end}狭缝ENerGy不需要能量吗？{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_32"><![CDATA[{colour_start|skill_unselectable}“鏃空狭缝ENerGy不需要能量吗？{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_32"><![CDATA[{colour_start|skill_unselectable}“时剁狭缝ENerGy不需要能量吗？{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_32"><![CDATA[{colour_start|skill_unselectable}“时空鐙缝ENerGy不需要能量吗？{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_32"><![CDATA[{colour_start|skill_unselectable}“时空狭紳ENerGy不需要能量吗？{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_32"><![CDATA[{colour_start|skill_unselectable}“时空狭缝ENerGy涓需要能量吗？{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_32"><![CDATA[{colour_start|skill_unselectable}“时空狭缝ENerGy不嶉要能量吗？{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_32"><![CDATA[{colour_start|skill_unselectable}“时空狭缝ENerGy不需渶能量吗？{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_32"><![CDATA[{colour_start|skill_unselectable}“时空狭缝ENerGy不需要瑕量吗？{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_32"><![CDATA[{colour_start|skill_unselectable}“时空狭缝ENerGy不需要能佽吗？{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_32"><![CDATA[{colour_start|skill_unselectable}“时空狭缝ENerGy不需要能量兘？{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|skill_unselectable}…{colour_start|bleed}…功{colour_end}率全开，错误erROr，buGMeSs漏洞增殖……hElLO woRlD？”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|skill_unselectable}……{colour_start|bleed}功率{colour_end}全开，错误erROr，buGMeSs漏洞增殖……hElLO woRlD？”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|skill_unselectable}……功率{colour_start|bleed}全{colour_end}开，错误erROr，buGMeSs漏洞增殖……hElLO woRlD？”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|skill_unselectable}……功率全开，错{colour_start|bleed}误e{colour_end}rROr，buGMeSs漏洞增殖……hElLO woRlD？”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|skill_unselectable}……功率全开，错误erROr，b{colour_start|bleed}uG{colour_end}MeSs漏洞增殖……hElLO woRlD？”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|skill_unselectable}……功率全开，错误erROr，buGM{colour_start|bleed}eS{colour_end}s漏洞增殖……hElLO woRlD？”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|skill_unselectable}……功率全开，错误erROr，buGMe{colour_start|bleed}S{colour_end}s漏洞增殖……hElLO woRlD？”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|skill_unselectable}……功率全开，错误erROr，buGMeSs漏洞增{colour_start|bleed}殖…{colour_end}…hElLO woRlD？”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|skill_unselectable}……功率全开，错误erROr，buGMeSs漏洞增殖…{colour_start|bleed}…hE{colour_end}lLO woRlD？”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|skill_unselectable}……功率全开，错误erROr，buGMeSs漏洞增殖……h{colour_start|bleed}E{colour_end}lLO woRlD？”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|skill_unselectable}……功率全开，错误erROr，buGMeSs漏洞增殖……hElLO w{colour_start|bleed}oRl{colour_end}D？”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|skill_unselectable}…{colour_start|bleed}…功{colour_end}率全开，错误erROr，buGMeSs漏洞增殖……hElLO woRlD？”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|skill_unselectable}……{colour_start|bleed}功率{colour_end}全开，错误erROr，buGMeSs漏洞增殖……hElLO woRlD？”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|skill_unselectable}……功率{colour_start|bleed}全{colour_end}开，错误erROr，buGMeSs漏洞增殖……hElLO woRlD？”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|skill_unselectable}……功率全开，错{colour_start|bleed}误e{colour_end}rROr，buGMeSs漏洞增殖……hElLO woRlD？”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|skill_unselectable}……功率全开，错误erROr，b{colour_start|bleed}uG{colour_end}MeSs漏洞增殖……hElLO woRlD？”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|skill_unselectable}……功率全开，错误erROr，buGM{colour_start|bleed}eS{colour_end}s漏洞增殖……hElLO woRlD？”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|skill_unselectable}……功率全开，错误erROr，buGMe{colour_start|bleed}S{colour_end}s漏洞增殖……hElLO woRlD？”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|skill_unselectable}……功率全开，错误erROr，buGMeSs漏洞增{colour_start|bleed}殖…{colour_end}…hElLO woRlD？”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|skill_unselectable}……功率全开，错误erROr，buGMeSs漏洞增殖…{colour_start|bleed}…hE{colour_end}lLO woRlD？”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|skill_unselectable}……功率全开，错误erROr，buGMeSs漏洞增殖……h{colour_start|bleed}E{colour_end}lLO woRlD？”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|skill_unselectable}……功率全开，错误erROr，buGMeSs漏洞增殖……hElLO w{colour_start|bleed}oRl{colour_end}D？”{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|bleed}……功率全开，错误erROr，buGMeSs漏洞增殖……hElLO woRlD？”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|bleed}……功率全开，错误erROr，buGMeSs漏洞增殖……hElLO woRlD？”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|bleed}……功率全开，错误erROr，buGMeSs漏洞增殖……hElLO woRlD？”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|bleed}……功率全开，错误erROr，buGMeSs漏洞增殖……hElLO woRlD？”{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|skill_unselectable}…{colour_start|NA_Black}…功率{colour_end}全开，错误erROr，buGMeSs漏洞增殖……hElLO woRlD？”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|skill_unselectable}……功率全开，错误erROr，buGMeSs漏洞增殖……hElLO woRlD？”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|skill_unselectable}……功{colour_start|NA_Black}率{colour_end}全开，错误erROr，buGMeSs漏洞增殖……hElLO woRlD？”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|skill_unselectable}……功率全开，错{colour_start|NA_Black}误e{colour_end}rROr，buGMeSs漏洞增殖……hElLO woRlD？”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|skill_unselectable}……功率全开，错误er{colour_start|NA_Black}RO{colour_end}r，buGMeSs漏洞增殖……hElLO woRlD？”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|skill_unselectable}……功率全开，错误erR{colour_start|NA_Black}O{colour_end}r，buGMeSs漏洞增殖……hElLO woRlD？”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|skill_unselectable}……功率全开，错误erROr，buG{colour_start|NA_Black}Me{colour_end}Ss漏洞增殖……hElLO woRlD？”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|skill_unselectable}……功率全开，错误erROr，buGMe{colour_start|NA_Black}S{colour_end}s漏洞增殖……hElLO woRlD？”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|skill_unselectable}……功率全开，错误erROr，buGMeSs漏洞{colour_start|NA_Black}增殖{colour_end}……hElLO woRlD？”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|skill_unselectable}……功率全开，错误erROr，buGMeSs漏洞增殖……hEl{colour_start|NA_Black}LO{colour_end} woRlD？”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|skill_unselectable}……功率全开，错误erROr，buGMeSs漏洞增殖……hElL{colour_start|NA_Black}O wo{colour_end}RlD？”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|skill_unselectable}……功率全开，错误erROr，buGMeSs漏洞增殖……hElLO wo{colour_start|NA_Black}Rl{colour_start|NA_Black}D{colour_end}？”{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|NA_Black}……功率全开，错误erROr，buGMeSs漏洞增殖……hElLO woRlD？”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|NA_Black}……功率全开，错误erROr，buGMeSs漏洞增殖……hElLO woRlD？”{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|skill_unselectable}……鍔率全开，错误erROr，buGMeSs漏洞增殖……hElLO woRlD？”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|skill_unselectable}……功熺全开，错误erROr，buGMeSs漏洞增殖……hElLO woRlD？”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|skill_unselectable}……功率巼开，错误erROr，buGMeSs漏洞增殖……hElLO woRlD？”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|skill_unselectable}……功率全鍏，错误erROr，buGMeSs漏洞增殖……hElLO woRlD？”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|skill_unselectable}……功率全开，紑误erROr，buGMeSs漏洞增殖……hElLO woRlD？”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|skill_unselectable}……功率全开，错锛erROr，buGMeSs漏洞增殖……hElLO woRlD？”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|skill_unselectable}……功率全开，错误erROr，buGMeSs岄洞增殖……hElLO woRlD？”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|skill_unselectable}……功率全开，错误erROr，buGMeSs漏敊增殖……hElLO woRlD？”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|skill_unselectable}……功率全开，错误erROr，buGMeSs漏洞璇殖……hElLO woRlD？”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|skill_unselectable}……功率全开，错误erROr，buGMeSs漏洞增痚……hElLO woRlD？”{colour_end}]]></entry>
+
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA[{colour_start|skill_unselectable}“{colour_start|bleed}看{colour_end}吧……我马上就oMEgA要来临了……{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA[{colour_start|skill_unselectable}“看{colour_start|bleed}吧…{colour_end}…我马上就oMEgA要来临了……{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA[{colour_start|skill_unselectable}“看吧……{colour_start|bleed}我{colour_end}马上就oMEgA要来临了……{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA[{colour_start|skill_unselectable}“看吧……我马{colour_start|bleed}上就{colour_end}oMEgA要来临了……{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA[{colour_start|skill_unselectable}“看吧……我马上{colour_start|bleed}就{colour_end}oMEgA要来临了……{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA[{colour_start|skill_unselectable}“看吧……我马上就o{colour_start|bleed}ME{colour_end}gA要来临了……{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA[{colour_start|skill_unselectable}“看吧……我马上就oME{colour_start|bleed}gA{colour_end}要来临了……{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA[{colour_start|skill_unselectable}“看吧……我马上就oMEgA{colour_start|bleed}要{colour_end}来临了……{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA[{colour_start|skill_unselectable}“看吧……我马上就oMEgA要{colour_start|bleed}来临{colour_end}了……{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA[{colour_start|skill_unselectable}“看吧……我马上就oMEgA要来临{colour_start|bleed}了{colour_end}……{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA[{colour_start|skill_unselectable}“{colour_start|bleed}看{colour_end}吧……我马上就oMEgA要来临了……{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA[{colour_start|skill_unselectable}“看{colour_start|bleed}吧…{colour_end}…我马上就oMEgA要来临了……{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA[{colour_start|skill_unselectable}“看吧……{colour_start|bleed}我{colour_end}马上就oMEgA要来临了……{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA[{colour_start|skill_unselectable}“看吧……我马{colour_start|bleed}上就{colour_end}oMEgA要来临了……{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA[{colour_start|skill_unselectable}“看吧……我马上{colour_start|bleed}就{colour_end}oMEgA要来临了……{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA[{colour_start|skill_unselectable}“看吧……我马上就o{colour_start|bleed}ME{colour_end}gA要来临了……{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA[{colour_start|skill_unselectable}“看吧……我马上就oME{colour_start|bleed}gA{colour_end}要来临了……{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA[{colour_start|skill_unselectable}“看吧……我马上就oMEgA{colour_start|bleed}要{colour_end}来临了……{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA[{colour_start|skill_unselectable}“看吧……我马上就oMEgA要{colour_start|bleed}来临{colour_end}了……{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA[{colour_start|skill_unselectable}“看吧……我马上就oMEgA要来临{colour_start|bleed}了{colour_end}……{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA[{colour_start|bleed}“看吧……我马上就oMEgA要来临了……{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA[{colour_start|bleed}“看吧……我马上就oMEgA要来临了……{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA[{colour_start|bleed}“看吧……我马上就oMEgA要来临了……{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA[{colour_start|bleed}“看吧……我马上就oMEgA要来临了……{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA[{colour_start|skill_unselectable}“看{colour_start|NA_Black}吧{colour_end}……我马上就oMEgA要来临了……{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA[{colour_start|skill_unselectable}“看吧{colour_start|NA_Black}……{colour_end}我马上就oMEgA要来临了……{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA[{colour_start|skill_unselectable}“看吧……我{colour_start|NA_Black}马{colour_end}上就oMEgA要来临了……{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA[{colour_start|skill_unselectable}“看吧……我马{colour_start|NA_Black}上就{colour_end}oMEgA要来临了……{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA[{colour_start|skill_unselectable}“看吧……我马上{colour_start|NA_Black}就o{colour_end}MEgA要来临了……{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA[{colour_start|skill_unselectable}“看吧……我马上就{colour_start|NA_Black}oM{colour_end}EgA要来临了……{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA[{colour_start|skill_unselectable}“看吧……我马上就oM{colour_start|NA_Black}Eg{colour_end}A要来临了……{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA[{colour_start|skill_unselectable}“看吧……我马上就oMEg{colour_start|NA_Black}A要{colour_end}来临了……{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA[{colour_start|skill_unselectable}“看吧……我马上就oMEgA要{colour_start|NA_Black}来{colour_end}临了……{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA[{colour_start|skill_unselectable}“看吧……我马上就oMEgA要来{colour_start|NA_Black}临了{colour_end}……{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA[{colour_start|NA_Black}“看吧……我马上就oMEgA要来临了……{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA[{colour_start|NA_Black}“看吧……我马上就oMEgA要来临了……{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA[{colour_start|skill_unselectable}“鐪吧……我马上就oMEgA要来临了……{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA[{colour_start|skill_unselectable}“看嬪……我马上就oMEgA要来临了……{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA[{colour_start|skill_unselectable}“看吧……惂马上就oMEgA要来临了……{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA[{colour_start|skill_unselectable}“看吧……我鈥上就oMEgA要来临了……{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA[{colour_start|skill_unselectable}“看吧……我马垜就oMEgA要来临了……{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA[{colour_start|skill_unselectable}“看吧……我马上椹oMEgA要来临了……{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA[{colour_start|skill_unselectable}“看吧……我马上就oMEgA笂来临了……{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA[{colour_start|skill_unselectable}“看吧……我马上就oMEgA要灏临了……{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA[{colour_start|skill_unselectable}“看吧……我马上就oMEgA要来眔了……{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA[{colour_start|skill_unselectable}“看吧……我马上就oMEgA要来临瑕……{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|skill_unselectable}{colour_start|bleed}我{colour_end}……带OmEGa来了报应，给你们……报应oMeGA”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|skill_unselectable}我……{colour_start|bleed}带O{colour_end}mEGa来了报应，给你们……报应oMeGA”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|skill_unselectable}我……带O{colour_start|bleed}m{colour_end}EGa来了报应，给你们……报应oMeGA”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|skill_unselectable}我……带OmE{colour_start|bleed}Ga{colour_end}来了报应，给你们……报应oMeGA”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|skill_unselectable}我……带OmEGa{colour_start|bleed}来{colour_end}了报应，给你们……报应oMeGA”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|skill_unselectable}我……带OmEGa来了{colour_start|bleed}报应{colour_end}，给你们……报应oMeGA”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|skill_unselectable}我……带OmEGa来了报{colour_start|bleed}应{colour_end}，给你们……报应oMeGA”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|skill_unselectable}我……带OmEGa来了报应，给你{colour_start|bleed}们…{colour_end}…报应oMeGA”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|skill_unselectable}我……带OmEGa来了报应，给你们……报{colour_start|bleed}应o{colour_end}MeGA”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|skill_unselectable}我……带OmEGa来了报应，给你们……报应oM{colour_start|bleed}eG{colour_end}A”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|skill_unselectable}我……带OmEGa来了报应，给你们……报应oMeG{colour_start|bleed}A{colour_end}”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|skill_unselectable}{colour_start|bleed}我{colour_end}……带OmEGa来了报应，给你们……报应oMeGA”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|skill_unselectable}我……{colour_start|bleed}带O{colour_end}mEGa来了报应，给你们……报应oMeGA”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|skill_unselectable}我……带O{colour_start|bleed}m{colour_end}EGa来了报应，给你们……报应oMeGA”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|skill_unselectable}我……带OmE{colour_start|bleed}Ga{colour_end}来了报应，给你们……报应oMeGA”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|skill_unselectable}我……带OmEGa{colour_start|bleed}来{colour_end}了报应，给你们……报应oMeGA”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|skill_unselectable}我……带OmEGa来了{colour_start|bleed}报应{colour_end}，给你们……报应oMeGA”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|skill_unselectable}我……带OmEGa来了报{colour_start|bleed}应{colour_end}，给你们……报应oMeGA”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|skill_unselectable}我……带OmEGa来了报应，给你{colour_start|bleed}们…{colour_end}…报应oMeGA”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|skill_unselectable}我……带OmEGa来了报应，给你们……报{colour_start|bleed}应o{colour_end}MeGA”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|skill_unselectable}我……带OmEGa来了报应，给你们……报应oM{colour_start|bleed}eG{colour_end}A”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|skill_unselectable}我……带OmEGa来了报应，给你们……报应oMeG{colour_start|bleed}A{colour_end}”{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|bleed}我……带OmEGa来了报应，给你们……报应oMeGA”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|bleed}我……带OmEGa来了报应，给你们……报应oMeGA”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|bleed}我……带OmEGa来了报应，给你们……报应oMeGA”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|bleed}我……带OmEGa来了报应，给你们……报应oMeGA”{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|skill_unselectable}{colour_start|NA_Black}我…{colour_end}…带OmEGa来了报应，给你们……报应oMeGA”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|skill_unselectable}我…{colour_start|NA_Black}…带{colour_end}OmEGa来了报应，给你们……报应oMeGA”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|skill_unselectable}我……{colour_start|NA_Black}带O{colour_end}mEGa来了报应，给你们……报应oMeGA”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|skill_unselectable}我……带O{colour_start|NA_Black}m{colour_end}EGa来了报应，给你们……报应oMeGA”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|skill_unselectable}我……带Om{colour_start|NA_Black}EG{colour_end}a来了报应，给你们……报应oMeGA”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|skill_unselectable}我……带OmEG{colour_start|NA_Black}a来{colour_end}了报应，给你们……报应oMeGA”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|skill_unselectable}我……带OmEGa来{colour_start|NA_Black}了{colour_end}报应，给你们……报应oMeGA”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|skill_unselectable}我……带OmEGa来了报{colour_start|NA_Black}应，{colour_end}给你们……报应oMeGA”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|skill_unselectable}我……带OmEGa来了报应，给{colour_start|NA_Black}你们{colour_end}……报应oMeGA”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|skill_unselectable}我……带OmEGa来了报应，给你{colour_start|NA_Black}们…{colour_end}…报应oMeGA”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|skill_unselectable}我……带OmEGa来了报应，给你们……报{colour_start|NA_Black}应oM{colour_end}eGA”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|skill_unselectable}我……带OmEGa来了报应，给你们……报应o{colour_start|NA_Black}Me{colour_end}GA”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|skill_unselectable}我……带OmEGa来了报应，给你们……报应oM{colour_start|NA_Black}eG{colour_end}A”{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|NA_Black}我……带OmEGa来了报应，给你们……报应oMeGA”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|NA_Black}我……带OmEGa来了报应，给你们……报应oMeGA”{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|skill_unselectable}鎴……带OmEGa来了报应，给你们……报应oMeGA”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|skill_unselectable}我……戔OmEGa来了报应，给你们……报应oMeGA”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|skill_unselectable}我……带OmEGa甫了报应，给你们……报应oMeGA”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|skill_unselectable}我……带OmEGa来鏉报应，给你们……报应oMeGA”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|skill_unselectable}我……带OmEGa来了簡应，给你们……报应oMeGA”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|skill_unselectable}我……带OmEGa来了报鎶，给你们……报应oMeGA”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|skill_unselectable}我……带OmEGa来了报应，簲你们……报应oMeGA”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|skill_unselectable}我……带OmEGa来了报应，给锛们……报应oMeGA”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|skill_unselectable}我……带OmEGa来了报应，给你岀……报应oMeGA”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|skill_unselectable}我……带OmEGa来了报应，给你们……粰应oMeGA”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|skill_unselectable}我……带OmEGa来了报应，给你们……报浣oMeGA”{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_19"><![CDATA[笑面的烟管]]></entry>
+		
+		<entry id="str_inventory_set_title_NightAlpha_Set_10"><![CDATA[ 
+		{colour_start|bleed}“烟气缭绕”{colour_end} ]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_20"><![CDATA[今晚吃什么选择器]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_41"><![CDATA[{colour_start|skill_unselectable}+ 一一一一一一一一一一 +{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_42"><![CDATA[{colour_start|stress}丨{colour_start|NA_Black}一一一一一一一一一一{colour_end}丨{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}家常豆腐{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}回锅肉{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}宫保鸡丁{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}青椒炒肉丝{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}家常葱油饼{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}香辣虾{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}酸萝卜老鸭汤{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}盐烤花生米{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}京酱肉丝{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}啤酒鸭{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}麻辣鱼{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}红烧排骨{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}黄瓜拌粉皮{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}杏仁瓦片{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}皮蛋瘦肉粥{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}白灼虾{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}牙签肉{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}辣子鸡{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}秘制红焖羊肉{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}土豆炖牛肉{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}微波番茄虾{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}辣子鸡{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}黄瓜拌粉皮{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}冬瓜排骨汤{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}西红柿鸡蛋汤{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}虾皮鸡蛋羹{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}家常红烧牛肉{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}蛋黄小米粥{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}酸辣汤{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}酱牛肉{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}卤牛肉{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}白灼虾{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}香辣牛肉{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}酸辣黄瓜{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}水煮鱼{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}米汤鸡蛋羹{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}西红柿鸡蛋{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}地三鲜{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}皮蛋拌豆腐{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}栗子红烧肉{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}鱼头豆腐汤{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}青椒土豆丝{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}避风塘炒蟹{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}黑芝麻糊{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}香辣烤凤爪{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}香辣干锅土豆片{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}黄豆炖猪蹄{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}红烧鱼块{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}小鸡炖蘑菇{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}泡面{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}红烧牛肉面{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}牛肉拉面{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}盐水毛豆{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}酸菜鱼{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}水晶猪皮冻{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}腊味煲仔饭{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}羊肉泡馍{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}干煸四季豆{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}咖喱鸡翅{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}秘制红焖羊肉{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}酸辣蕨根粉{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}菠萝咕噜肉{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}黄豆芽炒粉条{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}炸酱面{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}木须肉{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}干炸里脊{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}红烧肉{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}孜然肉片{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}银耳莲子汤{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}干煸菜花{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}皮蛋瘦肉粥{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}鱼香茄子{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}蒜苔炒腊肉{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}肉末酸豆角{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}蛋炒饭{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}剁椒鱼头{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}家常烧茄子{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}红烧茄子{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}白菜肉水饺{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}三鲜水饺{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}锅贴{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}糖醋鱼{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}可乐鸡翅{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}盐水毛豆{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}东北大盘鸡{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}大乱炖{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}芥末鸡{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}小炒圆白菜{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}烧烤{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}酸豆角炒鸡胗{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}蜜汁叉烧排骨{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}葱油饼{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}酱香饼{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}汉堡包{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}啤酒炸鸡{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}蚂蚁上树{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}黄豆炖猪蹄{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}手撕鸭{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}铁板鸭{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}风干鸡{colour_end}]]></entry>
+				
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|bleed}喝西北风{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_44"><![CDATA[{colour_start|stress}丨{colour_start|NA_Black}一一一一一一一一一一{colour_end}丨{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_45"><![CDATA[{colour_start|skill_unselectable}+ 一一一一一一一一一一 +{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_46"><![CDATA[
+		{colour_start|starpink}“虽然这件饰品没有用，但它可以帮你决定今晚吃什么”{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_21"><![CDATA[{colour_start|Cosmos}“存在意义的憧憬？”{colour_end}]]></entry>
+		<entry id="str_inventory_title_trinketNightAlpha_22"><![CDATA[{colour_start|Cosmos}“存在意义的憧憬！”{colour_end}]]></entry>
+		
+		<entry id="str_inventory_set_title_NightAlpha_Set_11"><![CDATA[ 
+		{colour_start|notable}「 {colour_start|Cosmos}Tiphereth{colour_end} 」，a part of Briah{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_23"><![CDATA[{colour_start|elaina_purpledawn}暗渊祸心{colour_end}]]></entry>
+		<entry id="str_inventory_title_trinketNightAlpha_24"><![CDATA[{colour_start|stress}纯白音符{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_36"><![CDATA[命中时: 目标: {colour_start|bleed}流血{colour_end}/ {colour_start|blight}腐蚀{colour_end}5伤害/回合 (3回合)]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_37"><![CDATA[被命中时: 自身: {colour_start|stress}恐惧{colour_end}3压力/回合 (3回合)]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_58"><![CDATA[攻击: 自身: 承受7点伤害]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_38"><![CDATA[{colour_start|bleed}“沉重过往”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_39"><![CDATA[{colour_start|Cosmos}“余生暖阳”{colour_end}
+		]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_40"><![CDATA[-1000%%所有抗性]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_47"><![CDATA[无法暴击/ 闪避/ 防御]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_48"><![CDATA[抹除暗渊祸心的负面效果]]></entry>
+		<entry id="str_inventory_set_title_NightAlpha_Set_12"><![CDATA[{colour_start|starpink}“我爱你，永生永世，我亲爱的小丫头”{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_25"><![CDATA[Shalla'tor]]></entry>
+		<entry id="str_inventory_title_trinketNightAlpha_26"><![CDATA[Ellemayne]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_49"><![CDATA[+20%%近战伤害 +15%%暴击 +20%%最大生命]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_50"><![CDATA[击杀: 自身: {colour_start|healhp}治疗{colour_end}15%%最大生命
+		]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_51"><![CDATA[{colour_start|bleed}“也是洛戈什”{colour_end}
+		{colour_start|NA_Orange}感应: {colour_end}Ellemayne]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_52"><![CDATA[ +80%% 伤害/所受伤害
+		+100%% 所受{colour_start|healhp}治疗{colour_end}效果
+		]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_53"><![CDATA[+3速度 +15精准]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_54"><![CDATA[{colour_start|Cosmos}激活:{colour_end} 队伍: +15%%伤害
+		]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_55"><![CDATA[{colour_start|starnight3}“我是瓦里安”{colour_end}
+		{colour_start|NA_Orange}感应: {colour_end}Shalla'tor]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_56"><![CDATA[+15闪避
+		-50%% 队伍{colour_start|scouting}惊慌{colour_end}概率
+		]]></entry>
+		
+		<entry id="str_inventory_set_title_NightAlpha_Set_13"><![CDATA[{colour_start|Cosmos}“暴风城之力”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_57"><![CDATA[+30%%防御
+		+30%%所有抗性]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_27"><![CDATA[{colour_start|elaina_purple}幽兰一梦{colour_end}]]></entry>
+		<entry id="str_inventory_title_trinketNightAlpha_28"><![CDATA[{colour_start|elaina_purple}忆梦幽兰{colour_end}]]></entry>
+		
+		<entry id="str_inventory_set_title_NightAlpha_Set_14"><![CDATA[{colour_start|elaina_purpledawn}“梅与水仙流品外，幽兰相友是同心”{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_59"><![CDATA[+3速度 +5%%暴击 -10闪避]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_60"><![CDATA[任意行动: {colour_start|buff}增益队伍:{colour_end} +3%%暴击 (3回合)]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_61"><![CDATA[{colour_start|elaina_purple}“山花随处发，香风吹幽兰”{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_62"><![CDATA[+15精准 +5%%伤害 -10%%最大生命]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_63"><![CDATA[任意行动: {colour_start|buff}增益队伍:{colour_end} +5%%伤害 (3回合)]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_64"><![CDATA[{colour_start|elaina_purple}“且放幽兰春，莫争霜菊秋”{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_29"><![CDATA[柳真的刀]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_66"><![CDATA[「{colour_start|stress} 生{colour_start|bleed}死{colour_end}界限 {colour_end}」]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_65"><![CDATA[攻击时: 25%%概率追加50点真实伤害]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_30"><![CDATA[创世之躯]]></entry>
+		<entry id="str_inventory_title_trinketNightAlpha_31"><![CDATA[银河星爆剑]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_67"><![CDATA[{colour_start|Cosmos}“一本...不属于人间的武道功法”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_68"><![CDATA[{colour_start|Cosmos}“原子裂变，星系湮灭”{colour_end}]]></entry>
+		
+		<entry id="str_inventory_set_title_NightAlpha_Set_15"><![CDATA[
+		{colour_start|bleed}“大伊万...九千九百九十九连!!!”{colour_end}]]></entry>
+
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_69"><![CDATA[{colour_start|NA_Orange}“Warning! Fusion strike detected...Warning! Fusion strike detected...”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_70"><![CDATA[无视{colour_start|stealth}潜行{colour_end}/ {colour_start|guard}守护{colour_end}/ {colour_start|notable}防御{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_32"><![CDATA[灭世灾星]]></entry>
+		<entry id="str_inventory_title_trinketNightAlpha_33"><![CDATA[守望真心]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_71"><![CDATA[+25%%伤害 +10%%暴击 +2速度]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_72"><![CDATA[-5精准 -5闪避]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_73"><![CDATA[命中: 自身: 承受5点伤害]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_74"><![CDATA[{colour_start|bleed}“此生有你，我亦无求”{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_75"><![CDATA[+15%%防御 +15%%所受{colour_start|healhp}治疗{colour_end}效果]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_76"><![CDATA[-20%%最大生命 +5%%所受暴击率]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_77"><![CDATA[命中: {colour_start|bleed}标记{colour_end}目标]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_78"><![CDATA[{colour_start|starpink1}“此生有你，我亦无悔”{colour_end}]]></entry>
+		
+		<entry id="str_inventory_set_title_NightAlpha_Set_16"><![CDATA[
+		{colour_start|stress}“这是某个世界破灭前，少年和少女的故事”{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_34"><![CDATA[{colour_start|NA_Green1}“生存下去的勇气”{colour_end}]]></entry>
+		<entry id="str_inventory_title_trinketNightAlpha_35"><![CDATA[{colour_start|NA_Brown1}“更加善良的希望”{colour_end}]]></entry>
+		
+		<entry id="str_inventory_set_title_NightAlpha_Set_17"><![CDATA[ 
+		{colour_start|notable}「 {colour_start|NA_Green1}Netzach{colour_end} and {colour_start|NA_Brown1}Hod{colour_end}，a part of Asiyah 」{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_36"><![CDATA[“沉默的代价”]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_79"><![CDATA[被命中时: 目标: 承受13伤害]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_80"><![CDATA[被命中时: {colour_start|buff}增益自身: {colour_end} +130%% 伤害 (1%%概率)]]></entry>
+		
+		<entry id="str_inventory_set_title_NightAlpha_Set_18"><![CDATA[{colour_start|bleed}时流若生，生逝如时{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_81"><![CDATA[{colour_start|NA_Green2}“吾知晓绝对的孤独。分享沉默，应得果报。{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_82"><![CDATA[{colour_start|NA_Green2}待到原主归来之时，汝应当偿付代价”{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_37"><![CDATA[如意金箍棒]]></entry>
+		<entry id="str_inventory_set_title_NightAlpha_Set_19"><![CDATA[
+		{colour_start|Cosmos}“禁忌已解，但强悍的能力往往得付出一些代价...”{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_38"><![CDATA[纤丽剑 · 夏日光辉]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_83"><![CDATA[+10%%伤害 +10%%暴击 +10速度
+		-10%% 所受{colour_start|stress}压力{colour_end}伤害]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_84"><![CDATA[-5%%防御 -5%%最大生命 -5闪避]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_85"><![CDATA[
+		{colour_start|Cosmos}“和我一起享受这个夏天吧！”{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_39"><![CDATA[粉色蝴蝶结]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_86"><![CDATA[所有行动: {colour_start|buff}增益队伍: {colour_end}+8精准]]></entry>
+		<entry id="str_inventory_set_title_NightAlpha_Set_20"><![CDATA[{colour_start|starpink}“大家都是很厉害的人”{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_40"><![CDATA[寰宇魔石]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_HYDes1"><![CDATA[{colour_start|HY1}寰宇之力{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_68"><![CDATA[{colour_start|starpink}重置{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_87"><![CDATA[+4速度 +100%%速度倍率]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_88"><![CDATA[率先行动时: +40%%{colour_start|stun}眩晕{colour_end}概率 无视{colour_start|notable}防御{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_89"><![CDATA[最后行动时: -5伤害 无法暴击]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_90"><![CDATA[击杀: {colour_start|buff}增益自身: {colour_end} {colour_start|HY1}寰宇之力{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_91"><![CDATA[
+		{colour_start|HY1}“散发出梦幻般的色彩，星空下最璀璨的那颗银星”{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_41"><![CDATA[幽墟祭披]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_92"><![CDATA[击杀: {colour_start|buff}增益自身: {colour_end} +5%%伤害 +5%%暴击 +1速度]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_93"><![CDATA[击杀: 自身: {colour_start|notable}获得1回合{colour_end} (5%%概率)]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_94"><![CDATA[暴击: 自身: {colour_start|healhp}治疗{colour_end}5%%最大生命]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_95"><![CDATA[{colour_start|bleed}“祂在黑暗深处注视着庆典的开幕……”{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_42"><![CDATA[幽寰灵楔]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_96"><![CDATA[命中: {colour_start|buff}增益自身: {colour_end} +5%%伤害 +5%%暴击 +1速度]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_97"><![CDATA[命中: 自身: {colour_start|notable}获得1回合{colour_end} (5%%概率)]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_98"><![CDATA[暴击: 自身: {colour_start|healhp}治疗{colour_end}5%%最大生命]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_99"><![CDATA[{colour_start|bleed}“……直到信徒欢颂出祂的名，帷幕就都落下了。”{colour_end}]]></entry>
+	
+		
+		<entry id="str_inventory_set_title_NightAlpha_Set_21"><![CDATA[{colour_start|bleed}“一份来自幽暗宫殿，神明之大灵的恩泽”{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_43"><![CDATA[繁星碎片]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_1"><![CDATA[{colour_start|elaina_purpledawn}「 群星的低语 」{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_2"><![CDATA[暴击: 自身: +10{colour_start|stress}压力{colour_end} {colour_start|blight}腐蚀{colour_end} 3伤害/回合 (1回合)]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_3"><![CDATA[暴击: {colour_start|debuff}减益目标: {colour_end} -5精准 -20%%防御]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_4"><![CDATA[{colour_start|guard}“来自星空的神秘晶体，给予持有者来自群星的力量。当然，代价也不小”{colour_end}
+		]]></entry>
+		
+		
+		<entry id="str_inventory_title_trinketNightAlpha_44"><![CDATA[秘银戒指]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_5"><![CDATA[无法被暴击
+		命中时: 目标: {colour_start|stun}眩晕{colour_end} (160%%概率)]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_6"><![CDATA[{colour_start|Cosmos}「 代价 」{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_7"><![CDATA[使用技能后自身{colour_start|stun}眩晕{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_8"><![CDATA[{colour_start|NA_Orange}“神圣的力量能让人免于污秽的侵蚀，却也会给身体带来负担”{colour_end}]]></entry>
+		
+		<entry id="str_inventory_set_title_NightAlpha_Set_22"><![CDATA[	{colour_start|green}“知晓真相”{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_9"><![CDATA[免疫{colour_start|stun}眩晕{colour_end}和{colour_start|blight}腐蚀{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_45"><![CDATA[「 {colour_start|stress}遗物{colour_end} 」]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_10"><![CDATA[所有行动: {colour_start|buff}增益队伍: {colour_end}+1%%{colour_start|bleed}致死{colour_end}抗性 +1%%{colour_start|stress}美德{colour_end}概率]]></entry>
+		<entry id="str_inventory_set_title_NightAlpha_Set_23"><![CDATA[{colour_start|Cosmos}“无穷无尽的希望”{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_46"><![CDATA[神忌]]></entry>
+		<entry id="str_inventory_title_trinketNightAlpha_47"><![CDATA[皇祸]]></entry>
+		<entry id="str_inventory_title_trinketNightAlpha_48"><![CDATA[终堕天]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_11"><![CDATA[+25%%伤害/ 暴击/ 精准]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_12"><![CDATA[命中: 自身与目标 {colour_start|bleed}流血{colour_end}5伤害/回合 (3回合)]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_13"><![CDATA[命中: 自身与目标 {colour_start|blight}腐蚀{colour_end}5伤害/回合 (3回合)]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_14"><![CDATA[{colour_start|Cosmos}“被放逐的人”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_15"><![CDATA[{colour_start|P_Blue}“被否定的人”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_16"><![CDATA[{colour_start|bleed}“被拒绝的人”{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_17"><![CDATA[免疫{colour_start|blight}腐蚀{colour_end}/ {colour_start|bleed}流血{colour_end}/ {colour_start|stun}眩晕{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_18"><![CDATA[+100%%伤害 +10速度 +20%%暴击]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_19"><![CDATA[{colour_start|skill_unselectable}终究是迷惑众生的传说吗…{colour_end}]]></entry>
+		
+		<entry id="str_inventory_set_title_NightAlpha_Set_24"><![CDATA[
+		{colour_start|bleed}“你能接受我的存在么？”{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_49"><![CDATA[血蔷薇]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_20"><![CDATA[+7伤害
+		-5速度]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_21"><![CDATA[
+		{colour_start|bleed}“Bloody Rosa”{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_50"><![CDATA[手足相惜]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_22"><![CDATA[+30%%伤害 +30%%防御]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_23"><![CDATA[被命中时: {colour_start|stun}眩晕{colour_end}目标 {colour_start|G1}(80%%概率){colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_51"><![CDATA[夜陨]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_24"><![CDATA[暴击: {colour_start|elaina_purpledawn}窃取{colour_end}目标10%%伤害/ 精准/ 暴击/ 闪避/ 防御 (3回合)]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_25"><![CDATA[击杀: 自身获得3%%全属性加成 (5场战斗)]]></entry>
+		
+		<entry id="str_inventory_set_title_NightAlpha_Set_25"><![CDATA[{colour_start|bleed}“天命、主宰、欺诈”{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_52"><![CDATA[死神沙漏]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_26"><![CDATA[+10%%伤害 +20%%闪避 +3速度
+		-100%%{colour_start|bleed}致死{colour_end}抗性]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_27"><![CDATA[暴击: 自身: {colour_start|starnight3}刷新技能使用次数{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_28"><![CDATA[命中: 自身: {colour_start|bleed}流血{colour_end} 4伤害/回合 3回合 {colour_start|G1}(140%%概率){colour_end}]]></entry>
+		
+		<entry id="str_inventory_set_title_NightAlpha_Set_26"><![CDATA[
+		{colour_start|bleed}“灵魂即为这超凡之力的代价”{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_53"><![CDATA[帝王蟹钳]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_29"><![CDATA[使你免疫{colour_start|notable}钳断动脉{colour_end}]]></entry>
+		
+		<entry id="str_inventory_set_title_NightAlpha_Set_27"><![CDATA[
+		{colour_start|bleed}“an a the end.”{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_54"><![CDATA[星羽护符]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_30"><![CDATA[+25%%伤害对{colour_start|starnight3}倪克斯{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_31"><![CDATA[免疫来自{colour_start|elaina_purple}倪克斯{colour_end} · {colour_start|bleed}斑耀{colour_end}的负面光环效果]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_55"><![CDATA[试做型迷惑散发器]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_65"><![CDATA[击杀: {colour_start|move}扰乱{colour_end}所有英雄&所有怪物]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_66"><![CDATA[
+		{colour_start|starnight3}“小编也感到很惊讶，但事实就是如此”{colour_end}]]></entry>
+		
+		<entry id="str_inventory_set_title_NightAlpha_Set_28"><![CDATA[
+		{colour_start|stress}“沃土磐石，站起来吧！”{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_56"><![CDATA[德拉克萨的幕刃]]></entry>
+		
+		<entry id="str_inventory_set_title_NightAlpha_Set_34"><![CDATA[
+		{colour_start|bleed}“无形之刃 最为致命”{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_57"><![CDATA[高坚果]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_60"><![CDATA[击杀: 召唤{colour_start|Cosmos}高坚果{colour_end} {colour_start|G1}(10%%概率){colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_61"><![CDATA[
+		{colour_start|bleed}警告: 不要在打会魅惑/ 抓人/ 传送的怪时召唤高坚果{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_62"><![CDATA[举例: DD和农场的传送 勾锚 海妖魅惑等]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_73"><![CDATA[真 · 高坚果]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_67"><![CDATA[击杀: 召唤{colour_start|Cosmos}高坚果{colour_end} {colour_start|G1}(100%%概率){colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_58"><![CDATA[絵空事]]></entry>
+		
+		<entry id="buff_rule_data_tooltip_starnight"><![CDATA[{colour_start|elaina_purple}倪克斯{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_52"><![CDATA[无视{colour_start|guard}守护{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_53"><![CDATA[命中: 清除敌方全体{colour_start|riposte}反击{colour_end}]]></entry>
+		
+		
+		<entry id="str_inventory_title_trinketNightAlpha_59"><![CDATA[巴德尔的背叛 · {colour_start|starnight3}Kira{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_32"><![CDATA[{colour_start|bleed}过载: {colour_end}15]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_33"><![CDATA[{colour_start|Cosmos}激活: {colour_end}自身: +35%%~75%%伤害
+		]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_60"><![CDATA[全知的纹章 · {colour_start|elaina_purpledawn}闇{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_39"><![CDATA[{colour_start|Cosmos}激活III: {colour_end}自身: +2伤害 +20%%暴击率	]]></entry>
+		
+		
+		<entry id="str_inventory_title_trinketNightAlpha_61"><![CDATA[希露的瞬身水晶 · {colour_start|starnight3}Kira{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_34"><![CDATA[{colour_start|bleed}抑制II{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_35"><![CDATA[+40%%伤害 +40闪避 当{colour_start|stealth}潜行{colour_end}时]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_37"><![CDATA[暴击: 自身: {colour_start|stealth}潜行{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_38"><![CDATA[攻击: 自身: {colour_start|stealth}显踪{colour_end}]]></entry>
+		
+		<entry id="str_inventory_set_title_NightAlpha_Set_29"><![CDATA[{colour_start|starnight2}“KiraKira · 气分”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_36"><![CDATA[+100%%暴击率 在第一回合]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_62"><![CDATA[午夜 · 战栗孤魂]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_45"><![CDATA[{colour_start|elaina_purpledawn}诅咒{colour_end}: -3%%最大生命 -3%%伤害 ]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_46"><![CDATA[{colour_start|bleed}献祭{colour_end}: 队伍: {colour_start|stun}眩晕{colour_end}1回合]]></entry>
+		<entry id="str_inventory_set_title_NightAlpha_Set_32"><![CDATA[{colour_start|stress}“她化作音符在幻梦边缘穿梭”{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_63"><![CDATA[永恒花园的甘露]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_41"><![CDATA[永续{colour_start|healhp}愈合{colour_end}10生命]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_42"><![CDATA[{colour_start|Cosmos}祈祷: {colour_end}目标: 清除{colour_start|debuff}减益{colour_end} +500%%{colour_start|debuff}减益{colour_end}抗性]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_64"><![CDATA[{colour_start|NA_Pink}纯洁的愿心{colour_end}]]></entry>
+		<entry id="str_inventory_title_trinketNightAlpha_65"><![CDATA[{colour_start|starnight3}永恒的约定{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_54"><![CDATA[{colour_start|starnight3}追忆{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_55"><![CDATA[被命中时: {colour_start|move}扰乱{colour_end}目标]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_56"><![CDATA[{colour_start|NA_Pink}“纯真，无暇，约定来自她的美丽心愿”{colour_end}
+		]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_57"><![CDATA[被命中时: 自身: {colour_start|healhp}愈合{colour_end} 1生命/回合 {colour_start|G1}(持续3回合){colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_58"><![CDATA[{colour_start|starnight3}“坚毅，奇迹，在永夜的黑暗中守护你前行”{colour_end}]]></entry>
+		
+		<entry id="str_inventory_set_title_NightAlpha_Set_33"><![CDATA[{colour_start|starpink}“不可能的奇迹，一生一世之约~”{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_66"><![CDATA[极光 · 百里天堂]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_49"><![CDATA[无法暴击 当生命值<99%%]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_50"><![CDATA[+100%%暴击率 +40%%伤害 当生命值>99%%]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_51"><![CDATA[{colour_start|Cosmos}祈祷: {colour_end}自身: {colour_start|healhp}治疗{colour_end}20%%最大生命]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_67"><![CDATA[维达的密语 · {colour_start|elaina_purpledawn}闇{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_40"><![CDATA[{colour_start|Cosmos}激活II: {colour_end}队伍: +10%%伤害 +10%%精准 +2速度]]></entry>
+		<entry id="str_inventory_set_title_NightAlpha_Set_30"><![CDATA[
+		{colour_start|elaina_purpledawn}“闇 · Revolution”{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_68"><![CDATA[Kaze的头]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_63"><![CDATA[击杀时: 随机额外掉落{colour_start|Cosmos}金币{colour_end}/ {colour_start|starpink}宝石{colour_end}/ {colour_start|comet1}星晶{colour_end} (10%%概率)]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_64"><![CDATA[
+		{colour_start|Cosmos}“首先是犯下贪婪之罪的Kaze”{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_69"><![CDATA[维达的密语 · {colour_start|elaina_purpledawn}闇{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_70"><![CDATA[歌姬应援棒]]></entry>
+		<entry id="str_inventory_title_trinketNightAlpha_71"><![CDATA[歌姬应援棒]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_43"><![CDATA[{colour_start|starnight1}同调{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_44"><![CDATA[{colour_start|Cosmos}激活/ 祈祷: {colour_end}队伍: -5{colour_start|stress}压力{colour_end}]]></entry>
+		
+		<entry id="str_inventory_set_title_NightAlpha_Set_31"><![CDATA[{colour_start|starpink}“Yay~”{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_72"><![CDATA[静籁永恒 · 邃]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_47"><![CDATA[{colour_start|Cosmos}激活: {colour_end}队伍: 治愈{colour_start|disease}疾病{colour_end} {colour_start|G1}(10%%概率){colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_48"><![CDATA[{colour_start|Cosmos}激活: {colour_end}队伍: -25%%{colour_start|bleed}流血{colour_end}/ {colour_start|blight}腐蚀{colour_end}所受量]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_59"><![CDATA[{colour_start|elaina_purpledawn}未知{colour_end}]]></entry>
+		
+		
+		<entry id="str_inventory_title_trinketNightAlpha_74"><![CDATA[地形破坏者]]></entry>
+		<entry id="str_inventory_title_trinketNightAlpha_75"><![CDATA[地形破坏者]]></entry>
+		<entry id="str_inventory_title_trinketNightAlpha_76"><![CDATA[地形破坏者]]></entry>
+		<entry id="str_inventory_title_trinketNightAlpha_77"><![CDATA[地形破坏者]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_69"><![CDATA[{colour_start|starnight1}复制III 同调III{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_70"><![CDATA[{colour_start|attacktype}近战{colour_end}攻击命中: {colour_start|stun}眩晕{colour_end} {colour_start|G1}(80%%概率){colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_71"><![CDATA[
+		{colour_start|NA_Orange}“俺们此刻的任务，就是横冲直撞！”{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_78"><![CDATA[长门酱的头]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_72"><![CDATA[{colour_start|miko_p}妖狐巫女{colour_end}佩戴时:
+		+20%%{colour_start|healhp}治疗{colour_end}效果 +20%%{colour_start|stress}压力{colour_end}治疗效果]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_73"><![CDATA[非{colour_start|miko_p}妖狐巫女{colour_end}佩戴时:
+		+20%%伤害 +10%%暴击 +20%%所受压力伤害]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_74"><![CDATA[
+		{colour_start|NA_Orange}感应: {colour_end}{colour_start|Cosmos}招财金币{colour_end}
+		-20%%所受压力伤害]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_75"><![CDATA[
+		攻击时: {colour_start|starpink}通灵:{colour_end} {colour_start|miko_p}妖狐巫女{colour_end} {colour_start|G1}(20%%概率){colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_84"><![CDATA[	{colour_start|G1}(如果击杀 概率提升至100%%){colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_76"><![CDATA[{colour_start|starpink}通灵效果:{colour_end} 任意行动: 自身: 1次护体格挡]]></entry>
+		
+		<entry id="str_inventory_set_title_NightAlpha_Set_35"><![CDATA[{colour_start|Cosmos}“其次是犯下懒惰之罪的柚子长门”{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_77"><![CDATA[	{colour_start|NA_Orange}感应: {colour_end}{colour_start|Gem_Fc}翡翠{colour_end}
+		+5%%伤害
+		]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_78"><![CDATA[	{colour_start|NA_Orange}感应: {colour_end}{colour_start|Gem_Mn}玛瑙{colour_end}
+		+7%%伤害
+		]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_79"><![CDATA[	{colour_start|NA_Orange}感应: {colour_end}{colour_start|Gem_Green}绿宝石{colour_end}
+		+10%%伤害
+		]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_80"><![CDATA[	{colour_start|NA_Orange}感应: {colour_end}{colour_start|Gem_Blue}蓝宝石{colour_end}
+		+15%%伤害
+		]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_81"><![CDATA[	{colour_start|NA_Orange}感应: {colour_end}{colour_start|Gem_Red}红宝石{colour_end}
+		+25%%伤害
+		]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_82"><![CDATA[	{colour_start|NA_Orange}感应: {colour_end}{colour_start|Gem_Mi}谜一般的多方晶体{colour_end}
+		+35%%伤害
+		]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_83"><![CDATA[	-2000%%伤害 如果背包没有{colour_start|Cosmos}金币{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_79"><![CDATA[强心针剂]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_85"><![CDATA[	-50%%{colour_start|bleed}致死{colour_end}抗性
+		{colour_start|bleed}濒死时: {colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_86"><![CDATA[	+100%%伤害 +30%%暴击 +10速度
+		+30%%所受压力伤害]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_87"><![CDATA[	任意行动: 自身: 解除{colour_start|bleed}濒死减益{colour_end}]]></entry>
+		
+		<entry id="str_inventory_set_title_NightAlpha_Set_36"><![CDATA[{colour_start|Gem_Mn}“倘若终有一死，更应向死而生”{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_80"><![CDATA[{colour_start|starnight3}KiraKira{colour_end} · 应援棒]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_88"><![CDATA[{colour_start|Cosmos}激活/ 祈祷: {colour_end}队伍: {colour_start|healhp}愈合{colour_end}2生命/回合 (3回合)]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_89"><![CDATA[{colour_start|Cosmos}激活/ 祈祷: {colour_end}队伍: -10{colour_start|stress}压力{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_90"><![CDATA[{colour_start|starpink}“Yahoo~”{colour_end}]]></entry>
+		
+		
+		
+		
+		
+		<entry id="str_inventory_title_trinketNightAlpha_81"><![CDATA[圣骸腐甲]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_91"><![CDATA[{colour_start|elaina_purpledawn}诅咒{colour_end}: -3%%最大生命 {colour_start|G1}(50%%概率){colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_92"><![CDATA[+50%%{colour_start|bleed}流血{colour_end}/ {colour_start|blight}腐蚀{colour_end}/ {colour_start|stun}眩晕{colour_end}抗性]]></entry>
+		
+		<entry id="str_inventory_set_title_NightAlpha_Set_37"><![CDATA[]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_93"><![CDATA[
+		{colour_start|elaina_purpledawn}“结实坚固的黑甲成分是所有穿过这件铠甲的人的肉体，{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_94"><![CDATA[{colour_start|elaina_purpledawn}他们会提供力量，代价是等量的”{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_82"><![CDATA[精神指令: 加速]]></entry>
+		
+		<entry id="str_inventory_set_title_NightAlpha_Set_38"><![CDATA[
+		{colour_start|bleed}“底牌”{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_95"><![CDATA[+6速度 在第一回合
+		+6速度 -30%%所受暴击率 在位置1]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_96"><![CDATA[-6速度 在位置3/4
+		命中: 自身: {colour_start|move}前进{colour_end}3]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaC_1"><![CDATA[{colour_start|green}“剩下要做的就是撞上去！”{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_97"><![CDATA[+30%%伤害 +100%%穿甲 在位置1
+		-30%%伤害/暴击 在位置3/4]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_98"><![CDATA[命中: 目标: 承受1点伤害6次]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaC_2"><![CDATA[{colour_start|green}“任何装甲都只有被一击贯穿的命运！”{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_99"><![CDATA[+40%%精准/暴击 在位置1
+		-30%%精准/暴击 在位置3/4]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_83"><![CDATA[左轮打桩机]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_84"><![CDATA[月饼]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaC_3"><![CDATA[
+		{colour_start|NA_Orange}“中秋快乐~！”{colour_end}]]></entry>
+		
+		
+		
+		
+		
+		<entry id="str_inventory_title_trinketayaya_1"><![CDATA[老旧的行动手册]]></entry>
+		<entry id="str_inventory_title_trinketayaya_2"><![CDATA[幸存者之志]]></entry>
+		<entry id="str_inventory_set_title_ayaya_Set_1"><![CDATA[{colour_start|Orange}“斗争不止，直到和平或消逝”{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_bai_1"><![CDATA[ ]]></entry>	
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_ayaya_1"><![CDATA[{colour_start|white}“只有时间与经验能撑过考验”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_ayaya_2"><![CDATA[{colour_start|Cosmos}激活V{colour_end}: -6精准 -6闪避]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_ayaya_3"><![CDATA[{colour_start|Cosmos}激活V{colour_end}: +20%%伤害 {colour_start|healhp}愈合{colour_end}1点生命]]></entry>		
+		<entry id="buff_stat_tooltip_upgrade_discount_ayaya_4"><![CDATA[所有行动: 自身: {colour_start|move}前进{colour_end}3]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_ayaya_5"><![CDATA[{colour_start|red}“传承消逝的意志，勇往直前”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_ayaya_6"><![CDATA[+30闪避&精准]]></entry>
+		
+		
+		<entry id="str_inventory_title_trinketayaya_5"><![CDATA[摄理暴雪]]></entry>
+		<entry id="str_inventory_title_trinketayaya_6"><![CDATA[银槲之剑]]></entry>
+		<entry id="str_inventory_title_trinketayaya_7"><![CDATA[诸神黄昏]]></entry>
+		
+		<entry id="str_inventory_set_title_ayaya_Set_2"><![CDATA[{colour_start|StarnightYou}“尤克特拉希尔”{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_sheli_1"><![CDATA[自身每20{colour_start|stress}压力{colour_end}: +10闪避]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_sheli_2"><![CDATA[{colour_start|Cosmos}祈祷{colour_end}: 自身: +50%%{colour_start|blight}腐蚀{colour_end}/{colour_start|bleed}流血{colour_end}伤害]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_sheli_3"><![CDATA[{colour_start|Cosmos}祈祷{colour_end}: 队伍: 治愈{colour_start|blight}腐蚀{colour_end}/{colour_start|bleed}流血{colour_end}/{colour_start|stun}眩晕{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_sheli_4"><![CDATA[攻击命中: {colour_start|blight}腐蚀{colour_end}/{colour_start|bleed}流血{colour_end}4点伤害,持续5回合(200%%)]]></entry>		
+		<entry id="buff_stat_tooltip_upgrade_discount_sheli_5"><![CDATA[{colour_start|StarnightX}“绝对摄理具现化”{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_yinhu_1"><![CDATA[无视防御]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_yinhu_2"><![CDATA[{colour_start|Cosmos}激活V{colour_end}: 自身: +20%%伤害/暴击率]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_yinhu_3"><![CDATA[{colour_start|Cosmos}激活V{colour_end}: 自身: +50%%{colour_start|blight}腐蚀{colour_end}/{colour_start|bleed}流血{colour_end}概率]]></entry>		
+		<entry id="buff_stat_tooltip_upgrade_discount_yinhu_4"><![CDATA[{colour_start|StarnightX}“将世界贯穿之剑”{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_zhushen_1"><![CDATA[自身每20{colour_start|stress}压力{colour_end}: +10精准]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_zhushen_2"><![CDATA[自身每20%%生命: +1伤害]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_zhushen_3"><![CDATA[{colour_start|Cosmos}激活{colour_end}: 队伍: {colour_start|healhp}治疗{colour_end}5%%最大生命]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_zhushen_4"><![CDATA[攻击命中: {colour_start|elaina_purpledawn}窃取{colour_end}目标50%%所有抗性(3回合)]]></entry>		
+		<entry id="buff_stat_tooltip_upgrade_discount_zhushen_5"><![CDATA[{colour_start|StarnightX}“为迎接创世之日”{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_youke_1"><![CDATA[免疫{colour_start|blight}腐蚀{colour_end}/{colour_start|bleed}流血{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_youke_2"><![CDATA[自身每20{colour_start|stress}压力{colour_end}: -10%%受到{colour_start|stress}压力{colour_end}伤害]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_youke_3"><![CDATA[{colour_start|bleed}心力衰竭{colour_end}时: {colour_start|stress}压力{colour_end}清空 (不会解除{colour_start|bleed}折磨{colour_end})]]></entry>
+		
+		
+		<entry id="str_inventory_title_trinketayaya_3"><![CDATA[潜水刀]]></entry>
+		<entry id="str_inventory_title_trinketayaya_4"><![CDATA[探渊者笔记]]></entry>
+		<entry id="str_inventory_set_title_ayaya_Set_3"><![CDATA[{colour_start|bleed}“…………为什么要告诉我这些？”{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_qsd_1"><![CDATA[{colour_start|notable}亮度{colour_end}每下降20: +3%%伤害/暴击 +3精准]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_qsd_2"><![CDATA[对{colour_start|red}异魔{colour_end}无视防御,+20%%伤害 +15%%暴击]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_qsd_3"><![CDATA[攻击命中: 自身{colour_start|mark}标记{colour_end}]]></entry>		
+		<entry id="buff_stat_tooltip_upgrade_discount_qsd_4"><![CDATA[{colour_start|red}“无论在多么黑暗的地方,你总是可以信任它”{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_txzbj_1"><![CDATA[在{colour_start|move}海湾{colour_end}: +40%%怪物{colour_start|surprised}惊慌{colour_end} -40%%队伍{colour_start|surprised}惊慌{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_txzbj_2"><![CDATA[无视{colour_start|stealth}潜行{colour_end} 破除{colour_start|stealth}潜行{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_txzbj_3"><![CDATA[击杀怪物: +10%%历练值(1任务)]]></entry>		
+		<entry id="buff_stat_tooltip_upgrade_discount_txzbj_4"><![CDATA[{colour_start|red}“违背契约是最大的罪,这是我犯下的罪孽”{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_txzbj_5"><![CDATA[+25闪避 -50%%受到{colour_start|stress}压力{colour_end}伤害,当{colour_start|afflicted}折磨{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_txzbj_6"><![CDATA[+100%%伤害 +200%%受到{colour_start|stress}压力{colour_end}伤害,当{colour_start|virtue}美德{colour_end}]]></entry>
+
+        <entry id="str_inventory_title_trinketayaya_9"><![CDATA[终末之灭]]></entry>
+		<entry id="str_inventory_title_trinketayaya_10"><![CDATA[天邪龙王]]></entry>		
+		<entry id="str_inventory_set_title_ayaya_Set_4"><![CDATA[{colour_start|bleed}“永夜纪年”{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_zmzm_1"><![CDATA[无法被{colour_start|healhp}治疗{colour_end} 永久被{colour_start|mark}标记{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_zmzm_2"><![CDATA[移除防御/闪避 +25%%承受伤害]]></entry>		
+		<entry id="buff_stat_tooltip_upgrade_discount_zmzm_3"><![CDATA[{colour_start|red}生命高于{colour_end}50%%: +100%%伤害反弹]]></entry>
+        <entry id="buff_stat_tooltip_upgrade_discount_zmzm_4"><![CDATA[{colour_start|red}生命低于{colour_end}50%%: 无视{colour_start|stealth}潜行{colour_end},攻击命中: {colour_start|healhp}治疗{colour_end}自身20生命]]></entry>		
+		<entry id="buff_stat_tooltip_upgrade_discount_zmzm_5"><![CDATA[{colour_start|red}生命低于{colour_end}50%%: +10速度 +50%%伤害 +25%%暴击 +25精准]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_zmzm_6"><![CDATA[{colour_start|zise}“天命难违,世道沦常”{colour_end}]]></entry>		
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_txlw_1"><![CDATA[攻击命中: 自身: 清除{colour_start|debuff}减益{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_txlw_2"><![CDATA[攻击命中: 目标: {colour_start|stun}眩晕{colour_end}(150%%)]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_txlw_3"><![CDATA[攻击命中: {colour_start|debuff}减益目标{colour_end}: -25%%防御 -25闪避 +15%%承受伤害(150%%)]]></entry>		
+		<entry id="buff_stat_tooltip_upgrade_discount_txlw_4"><![CDATA[{colour_start|zise}“乌云蔽日,大暗黑天”{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_yyjn_0"><![CDATA[“{colour_start|notable}终末之灭{colour_end}”基础属性触发条件对调]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_yyjn_1"><![CDATA[抹除“{colour_start|notable}终末之灭{colour_end}”的负面效果({colour_start|red}禁疗{colour_end}与{colour_start|mark}标记{colour_end}除外)]]></entry>
+		
+		<entry id="str_inventory_title_trinketayaya_11"><![CDATA[无尽的灭杀]]></entry>
+		<entry id="str_inventory_title_trinketayaya_12"><![CDATA[永恒的誓言]]></entry>		
+		<entry id="str_inventory_set_title_ayaya_Set_5"><![CDATA[
+		{colour_start|bleed}“即使生命已逝...”{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_wjms_1"><![CDATA[+50%%防御 -50%%伤害]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_wjms_2"><![CDATA[击杀怪物: {colour_start|buff}增益自身: {colour_end}+5%%伤害(1任务)]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_wjms_3"><![CDATA[{colour_start|bleed}“因吞噬死亡而获得的生命,早已超脱了常理”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_wjms_4"><![CDATA[+50%%防御 +20%%伤害]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_yhdsy_1"><![CDATA[{colour_start|red}生命高于{colour_end}50%%: +50%%{colour_start|healhp}愈合{colour_end}效果]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_yhdsy_2"><![CDATA[{colour_start|red}生命低于{colour_end}50%%: +50%%{colour_start|stress}压力{colour_end}治疗]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_yhdsy_3"><![CDATA[被命中: 其他英雄: {colour_start|healhp}愈合{colour_end}5生命 {colour_start|stress}压力{colour_end}-5]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_yhdsy_4"><![CDATA[{colour_start|bleed}“......我不求永远,仅有此刻便可”{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_estateCy_GEM"><![CDATA[{colour_start|Gem_Red}宝石{colour_end}]]></entry>
+		<entry id="str_inventory_title_estateCy_GEM"><![CDATA[{colour_start|Gem_Blue}宝石{colour_end}]]></entry>
+		<entry id="str_inventory_title_estateCy_GEM"><![CDATA[{colour_start|Cosmos}宝石{colour_end}]]></entry>
+		<entry id="str_inventory_title_estateCy_GEM"><![CDATA[{colour_start|NA_Orange}宝石{colour_end}]]></entry>
+		<entry id="str_inventory_title_estateCy_GEM"><![CDATA[{colour_start|Gem_Mi}宝石{colour_end}]]></entry>
+		<entry id="str_inventory_title_estateCy_GEM"><![CDATA[{colour_start|Gem_Green}宝石{colour_end}]]></entry>
+		<entry id="str_inventory_title_estateCy_GEM"><![CDATA[{colour_start|elaina_purple}宝石{colour_end}]]></entry>
+		
+		<entry id="str_inventory_description_estateCy_GEM"><![CDATA[闪亮的钻石，可以拿来买体力，mana，H本额外次数，或者用来井池子]]></entry>
+
+		<entry id="str_Cy_GEM_Bark"><![CDATA[“送我这个？你不留着井池子？”]]></entry>
+	
+		<entry id="str_inventory_title_trinketayaya_13"><![CDATA[帕图纳克斯之角]]></entry>
+		<entry id="str_inventory_title_trinketayaya_14"><![CDATA[奥杜因之爪]]></entry>
+		<entry id="str_inventory_set_title_ayaya_Set_6"><![CDATA[{colour_start|xuehong}Mul·Qua·Diiv{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_ptnks_1"><![CDATA[+20%%{colour_start|scouting}侦察{colour_end}/怪物{colour_start|scouting}惊慌{colour_end}概率]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_ptnks_2"><![CDATA[被命中: 其他队友: {colour_start|healhp}治疗{colour_end}3生命 清除{colour_start|stun}眩晕{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_ptnks_3"><![CDATA[{colour_start|white}世界之真哲{colour_end}: {colour_start|Cosmos}祈祷III{colour_end}: 目标: +10%%伤害,解除{colour_start|move}禁锢{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_ptnks_4"><![CDATA[{colour_start|white}“阻止了旧世界的毁灭，是否也意味着同样阻止了新世界的诞生? ”{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_adyzz_1"><![CDATA[{colour_start|riposte}反击{colour_end}命中: 转移{colour_start|bleed}流血{colour_end},造成2*3点伤害]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_adyzz_2"><![CDATA[{colour_start|xuehong}世界吞噬者{colour_end}: 对满血敌人必定暴击 击杀怪物: 自身获得一层{colour_start|stealth}灵魂{colour_end}(50%%)]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_adyzz_3"><![CDATA[{colour_start|xuehong}当世界的吞噬者醒来，时间之轮将转向最后的龙裔{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_adyzz_4"><![CDATA[{colour_start|stealth}灵魂{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_adyzz_5"><![CDATA[防止夜袭]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_adyzz_6"><![CDATA[+100%%{colour_start|healhp}愈合{colour_end}/{colour_start|healhp}治疗{colour_end}所受量]]></entry>
+		
+		<entry id="str_inventory_title_trinketayaya_15"><![CDATA[西丽亚之槌]]></entry>
+		<entry id="str_inventory_title_trinketayaya_16"><![CDATA[西丽德的链锤]]></entry>		
+		<entry id="str_inventory_set_title_ayaya_Set_7"><![CDATA[{colour_start|white}“我真正想要守护的…我最亲爱的……”{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_xlyzz_1"><![CDATA[攻击命中: 目标: {colour_start|mark}标记{colour_end}/{colour_start|debuff}破守{colour_end}(3回合)]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_xlyzz_2"><![CDATA[{colour_start|red}“最后除了逃跑…什么也做不到……”{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_xdltc_1"><![CDATA[攻击命中: 目标: 清除{colour_start|riposte}反击{colour_end} {colour_start|move}拉前{colour_end}3(150%%)]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_xdltc_2"><![CDATA[{colour_start|red}“应该是我…是我要守护好的……”{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_xlyzz_3"><![CDATA[无视防御]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_xlyzz_4"><![CDATA[移除西丽亚之槌的负面效果并翻倍正面属性]]></entry>
+		
+		<entry id="str_inventory_title_trinketayaya_17"><![CDATA[远空星屑]]></entry>
+		<entry id="str_inventory_title_trinketayaya_18"><![CDATA[绚烂星河]]></entry>		
+		<entry id="str_inventory_set_title_ayaya_Set_8"><![CDATA[{colour_start|StarnightYue}“星月轮转”{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_xlxh_1"><![CDATA[{colour_start|Cosmos}祈祷{colour_end}: 队伍: 治愈{colour_start|bleed}流血{colour_end} {colour_start|healhp}愈合{colour_end}1生命]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_xlxh_2"><![CDATA[{colour_start|attacktype}远程{colour_end}命中: 自身: {colour_start|healhp}治疗{colour_end}2生命 {colour_start|stress}压力{colour_end}-5]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_xlxh_3"><![CDATA[{colour_start|attacktype}远程{colour_end}命中: {colour_start|buff}增益自身{colour_end}: +15%%{colour_start|attacktype}近战{colour_end}伤害/暴击(3回合)]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_xlxh_4"><![CDATA[{colour_start|Cosmos}“夜已破晓黎明重现”{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_ykxx_1"><![CDATA[{colour_start|Cosmos}祈祷{colour_end}: 队伍: 治愈{colour_start|blight}腐蚀{colour_end} {colour_start|healhp}愈合{colour_end}1生命]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_ykxx_2"><![CDATA[{colour_start|attacktype}近战{colour_end}命中: 自身: {colour_start|healhp}治疗{colour_end}5生命 {colour_start|stress}压力{colour_end}-2]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_ykxx_3"><![CDATA[{colour_start|attacktype}近战{colour_end}命中: {colour_start|buff}增益自身{colour_end}: +15%%{colour_start|attacktype}远程{colour_end}伤害/暴击(3回合)]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_ykxx_4"><![CDATA[{colour_start|Cosmos}“星空渐渐融于晨光”{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_xylz_1"><![CDATA[无视防御/{colour_start|stealth}潜行{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_xylz_2"><![CDATA[{colour_start|red}生命高于{colour_end}50%%: +50%%{colour_start|stun}眩晕{colour_end}抗性/受到{colour_start|stress}压力{colour_end}治疗]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_xylz_3"><![CDATA[{colour_start|red}生命低于{colour_end}50%%: +50%%闪避倍率/受到生命{colour_start|healhp}治疗{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_xylz_4"><![CDATA[{colour_start|G1}“终会相聚在未知的彼方”{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketayaya_19"><![CDATA[觉的日记]]></entry>
+		<entry id="str_inventory_title_trinketayaya_20"><![CDATA[帽子先生]]></entry>		
+		<entry id="str_inventory_set_title_ayaya_Set_9"><![CDATA[{colour_start|jue_zi3}“不管怎么样，你只留下了潜意识的悲伤结局。”{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_mzxs_1"><![CDATA[{colour_start|elaina_purpledawn}未知{colour_end} {colour_start|elaina_purple}虚梦{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_mzxs_2"><![CDATA[{colour_start|jue_lv1}无意识{colour_end} / {colour_start|jue_lv2}无我恋心{colour_end} / {colour_start|jue_lv3}蔷薇地狱{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_mzxs_3"><![CDATA[{colour_start|jue_lv1}“能别走吗，我保护你~”{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_jdrj_1"><![CDATA[{colour_start|elaina_purpledawn}未知{colour_end} {colour_start|elaina_purple}虚梦{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_jdrj_2"><![CDATA[{colour_start|jue_zi1}读心{colour_end} / {colour_start|jue_zi2}怨灵惧怯{colour_end} / {colour_start|jue_zi3}恐怖回忆{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_jdrj_3"><![CDATA[{colour_start|jue_fenzi}“赶快离开，请忘记我……”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_jdrj_4"><![CDATA[追忆的癫狂法则]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_jdrj_5"><![CDATA[羞涩蔷薇的离别教导]]></entry>
+		
+		<entry id="str_inventory_title_trinketayaya_21"><![CDATA[混沌魔君]]></entry>
+		<entry id="str_inventory_title_trinketayaya_22"><![CDATA[背弃圣灵]]></entry>		
+		<entry id="str_inventory_set_title_ayaya_Set_10"><![CDATA[{colour_start|bleed}“永夜纪年”{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_hdmj_1"><![CDATA[{colour_start|deathdoor}心力衰竭{colour_end}时: {colour_start|stress}压力{colour_end}-50]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_hdmj_2"><![CDATA[友军技能: 目标: 治愈{colour_start|bleed}流血{colour_end}, 15%%赋予1次护体格挡]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_hdmj_3"><![CDATA[攻击命中: {colour_start|buff}增益自身{colour_end}: +25%%{colour_start|blight}腐蚀{colour_end}/ {colour_start|bleed}流血{colour_end}伤害(5回合)]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_hdmj_4"><![CDATA[攻击命中: 全体: 受到10伤害 {colour_start|bleed}流血{colour_end}5伤害,持续5回合(200%%)]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_hdmj_5"><![CDATA[{colour_start|red}“一事为恶，终生为恶”{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_bqsl_1"><![CDATA[-100%%{colour_start|virtue}美德{colour_end}概率 {colour_start|mark}标记{colour_end}自身]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_bqsl_2"><![CDATA[{colour_start|notable}亮度{colour_end}大于1时: +100%%受到{colour_start|stress}压力{colour_end}伤害]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_bqsl_3"><![CDATA[攻击命中: 自身: {colour_start|healhp}治疗{colour_end}10生命,队伍: +25%%受到生命{colour_start|healhp}治疗{colour_end}(4回合)]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_bqsl_4"><![CDATA[被命中: 自身: {colour_start|stress}压力{colour_end}+5,队伍: {colour_start|healhp}愈合{colour_end}2生命(5回合)]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_bqsl_5"><![CDATA[被命中: 所有敌人: {colour_start|blight}腐蚀{colour_end}3伤害,持续5回合(200%%)]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_bqsl_7"><![CDATA[{colour_start|red}“恶人将死，恶意永存”{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_bqsl_6"><![CDATA[{colour_start|afflicted}折磨{colour_end}时: +80%%防御 -1000%%受到{colour_start|stress}压力{colour_end}伤害 免疫{colour_start|blight}腐蚀{colour_end}/{colour_start|bleed}流血{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketayaya_23"><![CDATA[黑炎大剑]]></entry>
+        <entry id="buff_stat_tooltip_upgrade_discount_hydj_1"><![CDATA[+55%%伤害 +25%%暴击 +5速度]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_hydj_2"><![CDATA[{colour_start|red}当状态不佳时属性减少{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_hydj_3"><![CDATA[{colour_start|bleed}“那么，未来就交给你了”{colour_end}]]></entry>
+
+        <entry id="str_inventory_title_trinketayaya_24"><![CDATA[理智恢复嚼片]]></entry>
+        <entry id="str_inventory_title_trinketayaya_25"><![CDATA[全息场地模拟装置]]></entry>
+		<entry id="str_inventory_set_title_ayaya_Set_11"><![CDATA[{colour_start|bleed}“巴别塔的恶灵”{colour_end}]]></entry>
+        <entry id="buff_stat_tooltip_upgrade_discount_hfjp_1"><![CDATA[友军技能: {colour_start|buff}增益目标{colour_end}: +10%%暴击 当{colour_start|stress}压力{colour_end}高于50(3回合)]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_hfjp_2"><![CDATA[友军技能: {colour_start|buff}增益目标{colour_end}: +15%%精准 当{colour_start|stress}压力{colour_end}高于75(3回合)]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_hfjp_3"><![CDATA[友军技能: {colour_start|buff}增益目标{colour_end}: +25%%伤害 当{colour_start|stress}压力{colour_end}高于100(3回合)]]></entry>
+        <entry id="buff_stat_tooltip_upgrade_discount_hfjp_4"><![CDATA[{colour_start|Reality}“博士随身携带的药片，这种理智恢复药片是他的主药之一”{colour_end}]]></entry>		
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_mnzz_1"><![CDATA[友军技能: 目标: {colour_start|stress}压力{colour_end}+10]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_mnzz_2"><![CDATA[友军技能: 目标: 如果{colour_start|stress}压力{colour_end}高于160, {colour_start|stress}压力{colour_end}-35]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_mnzz_3"><![CDATA[{colour_start|red}该饰品会导致佩戴者其他减压效果不能在压力>160以下生效{colour_end}]]></entry>
+        <entry id="buff_stat_tooltip_upgrade_discount_mnzz_4"><![CDATA[{colour_start|Cosmos}“棋盘可以推演出一切结果，但实战仍有变数”{colour_end}]]></entry>		
+		<entry id="buff_stat_tooltip_upgrade_discount_mnzz_5"><![CDATA[永久{colour_start|healhp}愈合{colour_end}3生命]]></entry>		
+		
+		<entry id="str_inventory_title_trinketayaya_26"><![CDATA[恶兆之花]]></entry>
+        <entry id="str_inventory_title_trinketayaya_27"><![CDATA[春樱之梦]]></entry>
+		<entry id="str_inventory_set_title_ayaya_Set_12"><![CDATA[{colour_start|purple}“成为你一个人的英雄”{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_ezzh_1"><![CDATA[+20%%暴击率 +10精准 -20闪避]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_ezzh_2"><![CDATA[击杀: 自身: {colour_start|healhp}回复{colour_end}15%%最大生命, 增加10%%伤害/承受伤害(4场战斗)]]></entry>
+        <entry id="buff_stat_tooltip_upgrade_discount_ezzh_3"><![CDATA[{colour_start|bleed}“滋养这花的土壤是血红的”{colour_end}]]></entry>		
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_cyzm_1"><![CDATA[+20%%伤害 +2速度 -20%%生命]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_cyzm_2"><![CDATA[攻击命中: {colour_start|debuff}减益目标{colour_end}: +5%%/10%%/15%%承受伤害,2回合(160%%/70%%/30%%)]]></entry>
+        <entry id="buff_stat_tooltip_upgrade_discount_cyzm_3"><![CDATA[{colour_start|miko_p}“春天归来”{colour_end}]]></entry>		
+		<entry id="buff_stat_tooltip_upgrade_discount_cyzm_4"><![CDATA[饰品负面效果减半 无法被{colour_start|stress}恐惧{colour_end}]]></entry>	
+
+        <entry id="str_inventory_title_trinketayaya_28"><![CDATA[记录者的数据]]></entry>
+        <entry id="str_inventory_title_trinketayaya_29"><![CDATA[永不停止的记录]]></entry>
+		<entry id="str_inventory_set_title_ayaya_Set_13"><![CDATA[{colour_start|healhp}“我会铭记这星空间的一切，使其永不被遗忘”{colour_end}]]></entry>
+        <entry id="buff_stat_tooltip_upgrade_discount_jlz_1"><![CDATA[{colour_start|healhp}群星间的一切皆有记录{colour_end}]]></entry>		
+		<entry id="buff_stat_tooltip_upgrade_discount_jlz_2"><![CDATA[{colour_start|healhp}记录之路永不停歇{colour_end}]]></entry>
+		
+        <entry id="str_inventory_title_trinketayaya_30"><![CDATA[桃花 · 亡徒]]></entry>
+        <entry id="buff_stat_tooltip_upgrade_discount_yhwt_1"><![CDATA[-10闪避 -15%%防御]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_yhwt_2"><![CDATA[+25%%伤害 +25%%暴击]]></entry>
+        <entry id="buff_stat_tooltip_upgrade_discount_yhwt_3"><![CDATA[攻击命中: 自身: {colour_start|mark}标记{colour_end} +5%%暴击/承受伤害(1场战斗)]]></entry>
+
+        <entry id="str_inventory_title_trinketayaya_31"><![CDATA[宫廷橘子]]></entry>
+        <entry id="str_inventory_title_trinketayaya_32"><![CDATA[地牢柚子]]></entry>
+		<entry id="str_inventory_set_title_ayaya_Set_14"><![CDATA[{colour_start|OrangeRed}“为猩红和黑暗献上祭品，我们将给予你回馈”{colour_end}]]></entry>		
+		
+        <entry id="buff_stat_tooltip_upgrade_discount_gtjz_1"><![CDATA[+6速度 +15闪避]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_gtjz_2"><![CDATA[-25%%防御 -25%%{colour_start|bleed}流血{colour_end}抗性]]></entry>
+        <entry id="buff_stat_tooltip_upgrade_discount_gtjz_3"><![CDATA[暴击: 目标: {colour_start|bleed}流血{colour_end}5伤害/3回合(160%%)]]></entry>		
+		<entry id="buff_stat_tooltip_upgrade_discount_gtjz_4"><![CDATA[{colour_start|NA_Orange}“连那座宫廷都是我的养分”{colour_end}]]></entry>	
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_dyyz_1"><![CDATA[+20%%{colour_start|deathdoor}致死{colour_end}抗性 +20精准]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_dyyz_2"><![CDATA[-25%%所受{colour_start|healhp}愈合{colour_end}效果 -25%%{colour_start|blight}腐蚀{colour_end}抗性]]></entry>
+        <entry id="buff_stat_tooltip_upgrade_discount_dyyz_3"><![CDATA[攻击命中: 自身: {colour_start|healhp}愈合{colour_end}3生命/5回合]]></entry>		
+		<entry id="buff_stat_tooltip_upgrade_discount_dyyz_4"><![CDATA[{colour_start|bleed}“地牢之下，我一直在生长”{colour_end}]]></entry>	
+		<entry id="buff_stat_tooltip_upgrade_discount_dyyz_5"><![CDATA[+40%%暴击率 +40%%伤害 -40%%最大生命]]></entry>	
+		
+		<entry id="str_inventory_title_trinketayaya_33"><![CDATA[疾风之刃]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_jfzr_1"><![CDATA[+8速度 +100%%暴击倍率 +100%%最大伤害对{colour_start|stun}眩晕{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_jfzr_2"><![CDATA[攻击命中: 目标: 清除{colour_start|stun}眩晕{colour_end}]]></entry>
+        <entry id="buff_stat_tooltip_upgrade_discount_jfzr_3"><![CDATA[暴击时: 自身: 获得1次护体格挡]]></entry>		
+		<entry id="str_inventory_set_title_ayaya_Set_16"><![CDATA[{colour_start|Reality}“死亡如风，常伴吾身”{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketayaya_34"><![CDATA[不老不死的灵药]]></entry>
+        <entry id="str_inventory_title_trinketayaya_35"><![CDATA[竹林引路人的信物]]></entry>
+		<entry id="str_inventory_set_title_ayaya_Set_15"><![CDATA[{colour_start|bleed}“看向未来的眼中只有悲哀，惟愿这蓬莱净土能悠久长存”{colour_end}]]></entry>
+
+        <entry id="buff_stat_tooltip_upgrade_discount_blbs_1"><![CDATA[+10%%所受暴击率]]></entry>
+        <entry id="buff_stat_tooltip_upgrade_discount_blbs_2"><![CDATA[+25%%最大生命 +25%%所受生命{colour_start|healhp}治疗{colour_end}]]></entry>
+        <entry id="buff_stat_tooltip_upgrade_discount_blbs_3"><![CDATA[任意行动: 自身: {colour_start|healhp}治疗{colour_end}5生命]]></entry>				
+		<entry id="buff_stat_tooltip_upgrade_discount_blbs_4"><![CDATA[{colour_start|bleed}“吞下的同时就会背上名为永生的罪”{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_xinwu_1"><![CDATA[+25%%防御 +25%%伤害]]></entry>
+        <entry id="buff_stat_tooltip_upgrade_discount_xinwu_2"><![CDATA[任意行动: 自身: {colour_start|stress}压力{colour_end}-5]]></entry>
+        <entry id="buff_stat_tooltip_upgrade_discount_xinwu_3"><![CDATA[{colour_start|bleed}“如梦似幻却又好似泡沫般悲哀易碎”{colour_end}]]></entry>				
+		<entry id="buff_stat_tooltip_upgrade_discount_xinwu_4"><![CDATA[+35%%所受生命{colour_start|healhp}治疗{colour_end}]]></entry>				
+		<entry id="buff_stat_tooltip_upgrade_discount_xinwu_5"><![CDATA[+35%%所受{colour_start|stress}压力{colour_end}治疗]]></entry>
+
+        <entry id="str_inventory_title_trinketayaya_36"><![CDATA[涅槃]]></entry>
+        <entry id="str_inventory_title_trinketayaya_37"><![CDATA[轮回]]></entry>
+		<entry id="str_inventory_set_title_ayaya_Set_17"><![CDATA[{colour_start|stress}「轮涅不二」{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_niepan_1"><![CDATA[{colour_start|stress}压力{colour_end}越高受到生命{colour_start|healhp}治疗{colour_end}越高(10%%-50%%)]]></entry>
+        <entry id="buff_stat_tooltip_upgrade_discount_niepan_2"><![CDATA[任意行动: 自身: {colour_start|healhp}治疗{colour_end}10%%最大生命]]></entry>
+        <entry id="buff_stat_tooltip_upgrade_discount_niepan_3"><![CDATA[{colour_start|Cosmos}“颠倒想生生死续，颠倒想灭生死绝”{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_lunhui_1"><![CDATA[{colour_start|red}生命{colour_end}越低受到{colour_start|stress}压力{colour_end}治疗越高(10%%-50%%)]]></entry>
+        <entry id="buff_stat_tooltip_upgrade_discount_lunhui_2"><![CDATA[任意行动: 自身: {colour_start|stress}压力{colour_end}-10]]></entry>
+        <entry id="buff_stat_tooltip_upgrade_discount_lunhui_3"><![CDATA[{colour_start|stress}“身既死兮神以灵，魂魄毅兮为鬼雄”{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketayaya_38"><![CDATA[装甲钢板]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_zjgb_1"><![CDATA[-10闪避 +10%%被暴击率]]></entry>
+        <entry id="buff_stat_tooltip_upgrade_discount_zjgb_2"><![CDATA[+25%%防御 +25%%最大生命]]></entry>
+        <entry id="buff_stat_tooltip_upgrade_discount_zjgb_3"><![CDATA[被命中: {colour_start|buff}增益自身{colour_end}: +10%%暴击 +5%%伤害]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_zjgb_4"><![CDATA[{colour_start|bleed}“谁是钢板？”{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketayaya_39"><![CDATA[黑暗封印]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_hafy_1"><![CDATA[+25%%所受{colour_start|healhp}生命{colour_end}/{colour_start|stress}压力{colour_end}治疗]]></entry>
+        <entry id="buff_stat_tooltip_upgrade_discount_hafy_2"><![CDATA[击杀: {colour_start|buff}增益自身{colour_end}: +5%%伤害(4场战斗)]]></entry>
+        <entry id="buff_stat_tooltip_upgrade_discount_hafy_3"><![CDATA[{colour_start|bleed}“世间无我活过的痕迹，我已死去”{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketayaya_40"><![CDATA[忘却鸦]]></entry>
+        <entry id="str_inventory_title_trinketayaya_41"><![CDATA[猫?车?]]></entry>
+		<entry id="str_inventory_set_title_ayaya_Set_18"><![CDATA[{colour_start|NA_Orange}“悲伤的结局似乎并不是故事的真相，你被盯上了，但也被保护着”{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_wqy_1"><![CDATA[攻击命中: 自身: {colour_start|stun}眩晕{colour_end}(80%%)]]></entry>
+        <entry id="buff_stat_tooltip_upgrade_discount_wqy_2"><![CDATA[攻击命中: {colour_start|debuff}减益自身{colour_end}: -50%%{colour_start|stun}眩晕{colour_end}抗性/ 2回合(500%%)]]></entry>
+        <entry id="buff_stat_tooltip_upgrade_discount_wqy_3"><![CDATA[攻击命中: {colour_start|debuff}减益目标{colour_end}: -100%%{colour_start|stun}眩晕{colour_end}抗性/ 2回合(500%%)]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_wqy_4"><![CDATA[{colour_start|Cosmos}“脑袋空空地狱鸦，渐行渐远地灵殿~”{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_catc_1"><![CDATA[任意行动: 清除所有尸骸/ 队伍{colour_start|debuff}减益{colour_end}]]></entry>
+        <entry id="buff_stat_tooltip_upgrade_discount_catc_2"><![CDATA[攻击命中: 自身: {colour_start|healhp}治疗{colour_end}7%%生命 目标: 转移{colour_start|deathdoor}濒死/ 心衰{colour_end}减益]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_catc_3"><![CDATA[{colour_start|bleed}“这只两尾黑猫陪着你，你总是能安稳入眠~”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_catc_4"><![CDATA[+35%%最大生命 +100%%穿甲 无法被暴击]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_catc_5"><![CDATA[{colour_start|deathdoor}濒死{colour_end}时: +50%%伤害 +50%%{colour_start|healhp}治疗{colour_end}/ 被{colour_start|healhp}治疗{colour_end}量]]></entry>
+		
+		<entry id="str_inventory_title_trinketayaya_42"><![CDATA[闪耀的芝士蛋挞]]></entry>
+		<entry id="str_inventory_set_title_ayaya_Set_19"><![CDATA[{colour_start|starpink}“刚刚背熟的咒语!”{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_zsdt_1"><![CDATA[永续{colour_start|healhp}愈合{colour_end}3生命]]></entry>
+        <entry id="buff_stat_tooltip_upgrade_discount_zsdt_2"><![CDATA[任意行动: 自身: {colour_start|stealth}潜行{colour_end}/ 1回合(15%%)]]></entry>
+		
+		<entry id="str_inventory_title_trinketayaya_43"><![CDATA[苍白议会]]></entry>
+		<entry id="str_inventory_set_title_ayaya_Set_20"><![CDATA[{colour_start|white}“众神眷恋？亦或是星魂在启示,雪樱在庇佑？”{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_zsjl_1"><![CDATA[{colour_start|cbxy_2}裂界者{colour_end}: 无视{colour_start|stealth}潜行{colour_end}/ +35%%暴击]]></entry>
+        <entry id="buff_stat_tooltip_upgrade_discount_zsjl_2"><![CDATA[对{colour_start|stealth}潜行{colour_end}目标必中且+35%%伤害]]></entry>
+        <entry id="buff_stat_tooltip_upgrade_discount_zsjl_3"><![CDATA[{colour_start|cbxy_1}塑界者{colour_end}: +35%%防御 +50%%伤害 免疫非直接伤害]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_cbxy_1"><![CDATA[+80%%{colour_start|debuff}减益{colour_end}概率 +100%%穿甲]]></entry>
+        <entry id="buff_stat_tooltip_upgrade_discount_cbxy_2"><![CDATA[攻击命中: 目标: 清除{colour_start|riposte}反击{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_cbxy_3"><![CDATA[友军技能：{colour_start|debuff}所有敌人{colour_end}: -40闪避/ 5回合(160%%)]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_cbxy_4"><![CDATA[{colour_start|white}黯焰星魂{colour_end}佩戴时]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_cbxy_5"><![CDATA[+15%%生命上限 -50%%所受{colour_start|stress}压力{colour_end}伤害 +200%%{colour_start|bleed}流血{colour_end}/ {colour_start|blight}腐蚀{colour_end}抗性]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_cbxy_6"><![CDATA[{colour_start|cbxy_2}“裂界者给予了强大,但永生即是死亡,议会就在忘途川上”{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketayaya_44"><![CDATA[费林之剑]]></entry>
+        <entry id="str_inventory_title_trinketayaya_45"><![CDATA[格落特之重锤]]></entry>
+		<entry id="str_inventory_set_title_ayaya_Set_21"><![CDATA[{colour_start|Reality}“即使灵魂堕污…大家都在看守着你”{colour_end}]]></entry>
+		
+		<entry id="str_quirk_name_bwnzf"><![CDATA[{colour_start|stress}白巫女的祝福{colour_end}]]></entry> 
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_flzj_1"><![CDATA[+10速度 +25%%伤害对{colour_start|stun}眩晕{colour_end}]]></entry>
+        <entry id="buff_stat_tooltip_upgrade_discount_flzj_2"><![CDATA[攻击命中: 获得怪癖{colour_start|stress}“白巫女的祝福”{colour_end}（1%%）]]></entry>
+        <entry id="buff_stat_tooltip_upgrade_discount_flzj_3"><![CDATA[{colour_start|elaina_purple}“请守护最后的巫女…替我们…”{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_gltc_1"><![CDATA[+25%%{colour_start|attacktype}近战{colour_end}伤害/ {colour_start|blight}腐蚀{colour_end}抗性]]></entry>
+        <entry id="buff_stat_tooltip_upgrade_discount_gltc_2"><![CDATA[攻击命中: 目标: {colour_start|stun}眩晕{colour_end}(150%%)]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_gltc_3"><![CDATA[攻击命中：{colour_start|buff}增益自身{colour_end}: +1%%暴击(1任务)]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_gltc_4"><![CDATA[{colour_start|elaina_purple}“只要想起孩子们，一切的痛苦不算什么”{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_gltc_5"><![CDATA[若持有{colour_start|stress}“白巫女的祝福”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_gltc_6"><![CDATA[+15命中，+25%%伤害/ {colour_start|debuff}减益{colour_end}抗性]]></entry>
+		
+		<entry id="str_inventory_title_trinketayaya_46"><![CDATA[艾格雷姆]]></entry>
+		<entry id="str_inventory_title_trinketayaya_47"><![CDATA[吞噬者]]></entry>		
+		<entry id="str_inventory_set_title_ayaya_Set_22"><![CDATA[{colour_start|bleed}“冥界领主”{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_aglm_1"><![CDATA[无法获得伤害反弹]]></entry>
+        <entry id="buff_stat_tooltip_upgrade_discount_aglm_2"><![CDATA[{colour_start|red}自身生命{colour_end}每减少10%%: +15%%承受伤害 +1伤害]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_aglm_3"><![CDATA[攻击命中: 自身: {colour_start|buff}守护{colour_end}队伍(3回合)]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_aglm_4"><![CDATA[击杀怪物: {colour_start|buff}增益自身{colour_end}: +5%%最大生命(1任务)]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_aglm_5"><![CDATA[{colour_start|bleed}“生命无常，充斥着混乱、污秽与痛苦”{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_tsz1_1"><![CDATA[+20闪避 无法被暴击]]></entry>
+        <entry id="buff_stat_tooltip_upgrade_discount_tsz1_2"><![CDATA[{colour_start|virtue}美德{colour_end}/ {colour_start|afflicted}折磨{colour_end}时: -35%%/ -55%%受到{colour_start|stress}压力{colour_end}伤害]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_tsz1_3"><![CDATA[任意行动：队伍: 清除{colour_start|blight}腐蚀{colour_end}/ {colour_start|bleed}流血{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_tsz1_4"><![CDATA[任意行动: 其他队友: -10{colour_start|stress}压力{colour_end} 自身: +15{colour_start|stress}压力{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_tsz1_5"><![CDATA[{colour_start|bleed}“死亡，意味着宁静、秩序及永恒之美”{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_mjlz1_1"><![CDATA[+20%%伤害 +75%%防御 免疫{colour_start|stun}眩晕{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketayaya_48"><![CDATA[神剑艾赫加]]></entry>
+		<entry id="str_inventory_title_trinketayaya_49"><![CDATA[神枪罗蕾莱]]></entry>		
+		<entry id="str_inventory_set_title_ayaya_Set_23"><![CDATA[{colour_start|stress}“审判魔族…这是告死天使的绝对使命”{colour_end}]]></entry>
+	
+		
+		<entry id="str_quirk_name_sgts_1"><![CDATA[告死天使]]></entry> 
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_sjahj_1"><![CDATA[+10%%最大生命 +15精准]]></entry>
+        <entry id="buff_stat_tooltip_upgrade_discount_sjahj_2"><![CDATA[攻击命中: 自身: 获得怪癖{colour_start|notable}“告死天使”{colour_end}(1%%)]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_sjahj_3"><![CDATA[暴击时：{colour_start|buff}增益队伍{colour_end}: +30%%伤害(8回合)]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_sjahj_4"><![CDATA[{colour_start|stress}“断罪之圣刃、化为白翼吧”{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_sqlll_1"><![CDATA[+100%%穿甲 +10闪避]]></entry>
+        <entry id="buff_stat_tooltip_upgrade_discount_sqlll_2"><![CDATA[攻击命中: 自身: 获得怪癖{colour_start|notable}“告死天使”{colour_end}(1%%)]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_sqlll_3"><![CDATA[暴击时：{colour_start|buff}增益队伍{colour_end}: 获得1次护体格挡(50%%)]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_sqlll_4"><![CDATA[{colour_start|bleed}“伴着红莲之炎毁灭吧”{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_sqlll_5"><![CDATA[{colour_start|bleed}玷污神界的大罪…以死偿还吧{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_sqlll_6"><![CDATA[若持有{colour_start|notable}“告死天使”{colour_end}: +25%%伤害]]></entry>
+		
+		<entry id="str_inventory_title_trinketayaya_50"><![CDATA[火萤]]></entry>		
+		<entry id="str_inventory_set_title_ayaya_Set_24"><![CDATA[{colour_start|bleed}“萤火微光，凤凰涅槃”{colour_end}]]></entry>
+	 
+	    <entry id="buff_stat_tooltip_upgrade_discount_huoy_1"><![CDATA[攻击命中: 自身: {colour_start|mark}标记{colour_end} {colour_start|stress}压力{colour_end}-8]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_huoy_2"><![CDATA[{colour_start|bleed}“所有人…都应该离我远点”{colour_end}
+		]]></entry>
+		
+		<entry id="str_inventory_title_trinketayaya_51"><![CDATA[余烬]]></entry>		
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_yuj_1"><![CDATA[{colour_start|bleed}过载: {colour_end}10]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_yuj_2"><![CDATA[被命中: 自身: {colour_start|healhp}愈合{colour_end}5生命/ 1回合]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_yuj_3"><![CDATA[被命中: 自身: {colour_start|blight}腐蚀{colour_end}3伤害/ 2回合]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_yuj_4"><![CDATA[{colour_start|bleed}“腐蚀的心，无穷无尽的烈焰”{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketayaya_52"><![CDATA[无存之境: 意识]]></entry>	
+        <entry id="str_inventory_title_trinketayaya_53"><![CDATA[拂手阴晴]]></entry>				
+		<entry id="str_inventory_set_title_ayaya_Set_26"><![CDATA[{colour_start|Cosmos}一个人，要犯下多少恶行{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_wczj_1"><![CDATA[+15%%暴击 +20%%伤害]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_wczj_2"><![CDATA[{colour_start|NA_Orange}感应: {colour_end}{colour_start|notable}拂手阴晴{colour_end} +30%%伤害]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_wczj_3"><![CDATA[任意行动: {colour_start|buff}增益队伍{colour_end}: +15%%伤害]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_wczj_4"><![CDATA[{colour_start|Cosmos}身无所 思无存 识无归{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_wczj_5"><![CDATA[{colour_start|G1}“你为什么要用这奇怪的武器”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_wczj_6"><![CDATA[{colour_start|G1}“因为我会用 我爱用 只用拳头多没意思呀”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_wczj_7"><![CDATA[{colour_start|G1}“它的名字很奇怪”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_wczj_8"><![CDATA[{colour_start|G1}“这是幽默”{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_wczj_9"><![CDATA[{colour_start|NA_Orange}感应: {colour_end}{colour_start|notable}无存之境: 意识{colour_end} +100%%{colour_start|debuff}减益{colour_end}概率]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_wczj_10"><![CDATA[任意行动: 队伍: {colour_start|healhp}治疗{colour_end}3生命 {colour_start|stress}压力{colour_end}-5]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_wczj_11"><![CDATA[任意行动: {colour_start|buff}自身{colour_end}: +20%%伤害 {colour_start|buff}队伍{colour_end}: +5%%伤害]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_wczj_12"><![CDATA[攻击命中: {colour_start|debuff}减益敌方{colour_end}: +20%%承受伤害(150%%)]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_wczj_13"><![CDATA[{colour_start|Cosmos}翻手为云覆手雨 尘嚣轻薄何须数{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_wczj_14"><![CDATA[{colour_start|G1}“天下分合聚散 人世苦乐悲喜 无不暗合阴阳明晦之理”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_wczj_15"><![CDATA[{colour_start|G1}“阴晴转瞬 日夜更推 仙人拂手 已是千年”{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_wczj_16"><![CDATA[{colour_start|Cosmos}才能在地狱的尽头，将她带回黎明{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_wczj_17"><![CDATA[{colour_start|Cosmos}一个人，要走多远的距离{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_wczj_18"><![CDATA[{colour_start|Cosmos}才能在时光的尽头，追回最初的自己​{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_wczj_19"><![CDATA[无视防御/ {colour_start|stealth}潜行{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_wczj_20"><![CDATA[+100%%伤害/ 所受伤害]]></entry>
+		
+		<entry id="str_inventory_title_trinketayaya_54"><![CDATA[无以名状者]]></entry>				
+		<entry id="str_inventory_set_title_ayaya_Set_27"><![CDATA[{colour_start|Cosmos}“愿长夜无梦愿，黑星照常升起”{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_wymzz_1"><![CDATA[{colour_start|Cosmos}神选{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_wymzz_2"><![CDATA[免疫{colour_start|stress}恐惧{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_wymzz_3"><![CDATA[+5速度 +30%%暴击 -40%%{colour_start|virtue}美德{colour_end}概率]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_wymzz_4"><![CDATA[攻击命中: 自身: {colour_start|stress}压力{colour_end}+15]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_wymzz_5"><![CDATA[击杀怪物: 自身: {colour_start|stress}压力{colour_end}-30]]></entry>
+		
+		<entry id="str_inventory_title_trinketayaya_55"><![CDATA[数据刀]]></entry>				
+		<entry id="str_inventory_set_title_ayaya_Set_28"><![CDATA[{colour_start|bleed}“相信我，库博”{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_sjd_1"><![CDATA[{colour_start|attacktype}远程{colour_end}命中: {colour_start|buff}增益自身{colour_end}: +50%%暴击]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_sjd_2"><![CDATA[{colour_start|attacktype}近战{colour_end}命中: 目标: {colour_start|bleed}流血{colour_end}8伤害/ 5回合(200%%)]]></entry>
+		
+		<entry id="str_inventory_title_trinketayaya_56"><![CDATA[小红帽的包丁]]></entry>				
+		<entry id="str_inventory_set_title_ayaya_Set_29"><![CDATA[{colour_start|bleed}“寻觅救赎的漆黑灵魂”{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_xhm_1"><![CDATA[无视防御/ {colour_start|stealth}潜行{colour_end}/ {colour_start|buff}守护{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_xhm_2"><![CDATA[被{colour_start|mark}标记{colour_end}时: +40闪避]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_xhm_3"><![CDATA[+75%%伤害 +45%%承受伤害{colour_start|red}(仅对人类/ 异魔/ 糠秕/ 恒宇){colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_xhm_4"><![CDATA[击杀怪物: 自身: 获得1次护体格挡(20%%)]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_xhm_5"><![CDATA[击杀怪物: 自身: 获得1层{colour_start|red}“红之惨剧”{colour_end}(1任务)]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_xhm_6"><![CDATA[{colour_start|red}红之惨剧{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_xhm_7"><![CDATA[{colour_start|bleed}“………碍事的家伙就刺死好了”{colour_end}
+		]]></entry>
+		
+		<entry id="str_inventory_title_trinketayaya_57"><![CDATA[白兔的怀表]]></entry>
+        
+		<entry id="buff_stat_tooltip_upgrade_discount_bthb_1"><![CDATA[攻击命中: {colour_start|debuff}减益目标{colour_end}: 施加{colour_start|white}白之冲击{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_bthb_2"><![CDATA[攻击命中: 自身: 转移{colour_start|deathdoor}濒死减益{colour_end}/ {colour_start|deathdoor}心衰减益{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_bthb_3"><![CDATA[攻击命中: 自身: {colour_start|notable}获得1回合{colour_end}(5%%) 目标: {colour_start|notable}移除1回合{colour_end}(5%%)]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_bthb_4"><![CDATA[任意行动: 队伍: {colour_start|notable}获得1回合{colour_end}(1%%)]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_bthb_5"><![CDATA[{colour_start|red}“已经被消费掉的东西是无法返还的
+		是呢……除非可以选择回溯时间”{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_bthb_6"><![CDATA[{colour_start|white}白之冲击{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_bthb_7"><![CDATA[永久{colour_start|mark}标记{colour_end}/ 无法被{colour_start|buff}守护{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_bthb_8"><![CDATA[免疫{colour_start|stun}眩晕{colour_end}/ 永续{colour_start|healhp}愈合{colour_end}3生命]]></entry>
+		
+		
+
+		<entry id="trinket_rarity_NightAlpha_Starnight"><![CDATA[{colour_start|starnight2}星{colour_end}{colour_start|starnight3}夜{colour_end}]]></entry>
+		<entry id="trinket_rarity_NightAlpha_StarnightPurity"><![CDATA[{colour_start|starnight2}星{colour_end}{colour_start|starnight3}夜{colour_end}]]></entry>
+		
+		<entry id="trinket_rarity_NightAlpha_StarnightPX"><![CDATA[{colour_start|starnight2}星{colour_end}{colour_start|starnight3}夜 · {colour_end}{colour_start|StarnightP}破{colour_end}{colour_start|StarnightX}晓{colour_end}]]></entry>
+		<entry id="trinket_rarity_NightAlpha_StarnightPurityPX"><![CDATA[{colour_start|starnight2}星{colour_end}{colour_start|starnight3}夜 · {colour_end}{colour_start|StarnightP}破{colour_end}{colour_start|StarnightX}晓{colour_end}]]></entry>
+		
+		<entry id="trinket_rarity_NightAlpha_StarnightSY"><![CDATA[{colour_start|starnight2}星{colour_end}{colour_start|starnight3}夜 · {colour_end}{colour_start|StarnightShi}时{colour_end}{colour_start|StarnightYue}月{colour_end}]]></entry>
+		<entry id="trinket_rarity_NightAlpha_StarnightPuritySY"><![CDATA[{colour_start|starnight2}星{colour_end}{colour_start|starnight3}夜 · {colour_end}{colour_start|StarnightShi}时{colour_end}{colour_start|StarnightYue}月{colour_end}]]></entry>
+		
+		<entry id="trinket_rarity_NightAlpha_StarnightYG"><![CDATA[{colour_start|starnight2}星{colour_end}{colour_start|starnight3}夜 · {colour_end}{colour_start|StarnightYou}幽{colour_end}{colour_start|StarnightGuang}光{colour_end}]]></entry>
+		<entry id="trinket_rarity_NightAlpha_StarnightPurityYG"><![CDATA[{colour_start|starnight2}星{colour_end}{colour_start|starnight3}夜 · {colour_end}{colour_start|StarnightYou}幽{colour_end}{colour_start|StarnightGuang}光{colour_end}]]></entry>
+		
+		<entry id="trinket_rarity_NightAlpha_Huangshen"><![CDATA[{colour_start|Cosmos}荒神{colour_end}]]></entry>
+		<entry id="trinket_rarity_NightAlpha_Huangshen_1"><![CDATA[{colour_start|Cosmos}荒神{colour_end}]]></entry>
+		<entry id="trinket_rarity_NightAlpha_Huangshen_2"><![CDATA[{colour_start|Cosmos}荒神{colour_end}]]></entry>
+		<entry id="trinket_rarity_NightAlpha_Sephirah1"><![CDATA[{colour_start|Sephirah}Sephirah{colour_end}]]></entry>
+		<entry id="trinket_rarity_NightAlpha_Sephirah2"><![CDATA[{colour_start|Sephirah}Sephirah{colour_end}]]></entry>
+		<entry id="trinket_rarity_NightAlpha_Sephirah3"><![CDATA[{colour_start|Sephirah}Sephirah{colour_end}]]></entry>
+		<entry id="trinket_rarity_NightAlpha_Sephirah4"><![CDATA[{colour_start|Sephirah}Sephirah{colour_end}]]></entry>
+		<entry id="trinket_rarity_NightAlpha_Sephirah5"><![CDATA[{colour_start|Sephirah}Sephirah{colour_end}]]></entry>
+		<entry id="trinket_rarity_NightAlpha_Scarlet"><![CDATA[{colour_start|NA_Red2}Bloody Queen{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_moon_1_1"><![CDATA[+2速度 +15闪避 +25%%暴击倍率]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_moon_1_2"><![CDATA[命中: {colour_start|notable}亮度{colour_end} -100
+未命中: 自身 {colour_start|stealth}潜行{colour_end}
+(持续1回合)
+]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_moon_2_1"><![CDATA[+2速度 +7%%暴击 +25%%闪避倍率]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_moon_2_2"><![CDATA[{colour_start|bleed}抑制III{colour_end}
+		命中: {colour_start|notable}亮度{colour_end} -100
+		暴击: 自身 {colour_start|notable}获得 1回合{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_moon_3_1"><![CDATA[+7闪避 +7%%暴击]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_moon_3_4"><![CDATA[{colour_start|skill_unselectable}“此曲……为谁而奏”{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_sword_1_1"><![CDATA[+7 精准 +7%% 暴击]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_sword_1_2"><![CDATA[命中时: 目标: {colour_start|bleed}流血{colour_end} 3伤害/回合 (3回合) (70%%概率)]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_sword_1_3"><![CDATA[暴击: 自身: {colour_start|healhp}愈合{colour_end} 3生命/回合 (3回合)]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_sword_2_1"><![CDATA[+7 精准 +7%% 暴击]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_sword_2_2"><![CDATA[命中时:  目标: {colour_start|stun}眩晕{colour_end} (70%%概率)]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_sword_2_3"><![CDATA[暴击: 目标: {colour_start|move}击退{colour_end}3 {colour_start|debuff}减益目标群体:{colour_end} +15%% 所受伤害]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_sword_3_1"><![CDATA[+40%% {colour_start|stun}眩晕{colour_end}&{colour_start|bleed}出血{colour_end}概率]]></entry>
+
+  </language>
+</root>
+

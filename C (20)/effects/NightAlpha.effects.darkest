@@ -1,0 +1,508 @@
+
+//Boss
+
+effect: .name "N_S1T" .target "performer" .chance 100% .initiative_change 1 .apply_once true .on_hit true .on_miss true .has_description true
+effect: .name "N_SDD1"  .target "performer" .curio_result_type "positive" .chance 100% .steal_buff_source_type bsrc_deathsdoor_recovery .on_hit true .on_miss true .queue true .apply_once true .has_description false
+effect: .name "N_SDD2"  .target "performer" .curio_result_type "positive" .chance 100% .steal_buff_source_type bsrc_deathsdoor_recovery_heart_attack .on_hit true .on_miss true .queue true .apply_once true .has_description false
+effect: .name "N_CSD" .target "performer" .chance 100% .clear_debuff 1 .on_hit true .apply_once true .on_miss true .has_description false .queue true
+effect: .name "N_CSS" .target "performer" .chance 100% .unstun 1 .on_hit true .apply_once true .on_miss true .has_description false
+effect: .name "N_C999" .target "performer" .curio_result_type "positive" .chance 100% .buff_ids Nikesi_SPD999 .duration 1 .on_hit true .on_miss true .apply_once true .has_description true .queue true
+
+effect: .name "Nikesi Bleed CD" .target "performer" .curio_result_type "negative" .chance 0%  .dotBleed 1 .duration 1 .on_hit false .on_miss false .can_apply_on_death true .has_description false
+effect: .name "Nikesi Dis Bleed" .target "performer" .chance 100% .buff_ids "Nikesi_DisBleed" .apply_once true .on_hit true .on_miss true .duration 5 .has_description false 
+
+effect: .name "Nikesi SpawnBuff 1" .target "performer" .curio_result_type "positive" .chance 100% .buff_ids Nikesi_DMGRecRanged .duration 1 .buff_duration_type combat_end .on_hit true .on_miss true .queue true
+
+effect: .name "Nikesi Clear Self Stun" .target "performer" .chance 100% .unstun 1 .on_hit true .apply_once true .on_miss true .has_description false
+
+effect: .name "Nikesi Clear Stun" .target "target" .chance 100% .unstun 1 .on_hit true .apply_once true .on_miss true .has_description false
+effect: .name "Nikesi Clear BleedPoison" .target "target" .chance 100% .cure 1 .on_hit true .apply_once true .on_miss true .has_description false
+effect: .name "Nikesi Clear DeBuff" .target "target" .chance 100% .clear_debuff 1 .on_hit true .apply_once true .on_miss true .has_description false
+
+effect: .name "Nikesi Clear Self DeBuff" .target "performer" .chance 100% .clear_debuff 1 .on_hit true .apply_once true .on_miss true .has_description false .queue true
+
+effect: .name "Nikesi Steal DeathDoor 1"  .target "performer" .curio_result_type "positive" .chance 100% .steal_buff_source_type bsrc_deathsdoor_recovery .on_hit true .on_miss true .queue true .apply_once true .has_description false
+effect: .name "Nikesi Steal DeathDoor 2"  .target "performer" .curio_result_type "positive" .chance 100% .steal_buff_source_type bsrc_deathsdoor_recovery_heart_attack .on_hit true .on_miss true .queue true .apply_once true .has_description false
+
+
+effect: .name "Nikesi Clear Stun 1" .target "performer_group_other" .chance 100% .unstun 1 .on_hit true .apply_once true .on_miss true .has_description false
+effect: .name "Nikesi Clear BleedPoison 1" .target "performer_group_other" .chance 100% .cure 1 .on_hit true .apply_once true .on_miss true .has_description false
+effect: .name "Nikesi Clear DeBuff 1" .target "performer_group_other" .chance 100% .clear_debuff 1 .on_hit true .apply_once true .on_miss true .has_description false
+
+effect: .name "Nikesi GroupBuff 1" .target "performer_group_other" .curio_result_type "positive" .chance 100% .buff_ids DMGH25 DMGL25 ACC25 .duration 1 .buff_duration_type combat_end .apply_once true .on_hit true .on_miss true .has_description true .queue true
+
+effect: .name "Nikesi Hpheal 1" .target "target" .chance 100% .heal 999 .on_hit true .on_miss true .has_description false .can_crit_heal false
+effect: .name "Nikesi Stressheal 1" .target "target"  .chance 100% .healstress 999 .on_hit true .on_miss true .has_description false
+
+effect: .name "Nikesi Hpdotheal 1" .target "target" .chance 100% .dotHpHeal 5 .duration -1 .on_hit true .on_miss true .has_description false
+
+effect: .name "Nikesi Dead Trans 1" .target "performer" .chance 100% .set_monster_class_id Nikesi_StarnightRetreat_A .set_monster_class_reset_hp false .set_monster_class_reset_buffs false .on_hit true .on_miss true .queue true .apply_once true
+effect: .name "Nikesi Retreat" .target "performer" .chance 100% .kill 1 .on_hit true .on_miss true .can_apply_on_death true .has_description false .queue true
+
+effect: .name "Nikesi TrueDamage 1" .target "target_group" .chance 100% .health_damage 1 .on_hit true .on_miss true .apply_once true .has_description false .queue true
+effect: .name "Nikesi TrueDamage 1" .target "target_group" .chance 100% .health_damage 1 .on_hit true .on_miss true .apply_once true .has_description false .queue true
+effect: .name "Nikesi TrueDamage 997" .target "target_group" .chance 100% .health_damage 997 .on_hit true .on_miss true .apply_once true .has_description false .queue true
+
+effect: .name "Nikesi TrueDamage Enemy 1" .target "target_enemy_group" .chance 100% .health_damage 1 .on_hit true .on_miss true .apply_once true .has_description false .queue true
+effect: .name "Nikesi TrueDamage Enemy 2" .target "target_enemy_group" .chance 100% .health_damage 1 .on_hit true .on_miss true .apply_once true .has_description false .queue true
+effect: .name "Nikesi TrueDamage Enemy 997" .target "target_enemy_group" .chance 100% .health_damage 997 .on_hit true .on_miss true .apply_once true .has_description false .queue true
+
+
+effect: .name "Nikesi TrueCure 1" .target "target_enemy_group" .curio_result_type "positive" .chance 10000% .steal_buff_source_type bsrc_skill .on_hit true .on_miss true .queue false
+effect: .name "Nikesi TrueCure 2" .target "target_enemy_group" .curio_result_type "positive" .chance 10000% .steal_buff_source_type bsrc_item .on_hit true .on_miss true .queue false
+effect: .name "Nikesi TrueCure 3" .target "target_enemy_group" .curio_result_type "positive" .chance 10000% .steal_buff_source_type bsrc_campingskill .on_hit true .on_miss true .queue false
+effect: .name "Nikesi TrueCure 4" .target "target_enemy_group" .curio_result_type "positive" .chance 10000% .steal_buff_source_type bsrc_companion .on_hit true .on_miss true .queue false
+effect: .name "Nikesi TrueCure 4_1" .target "target_enemy_group" .curio_result_type "positive" .chance 10000% .steal_buff_source_type bsrc_trinket_additional_effect .on_hit true .on_miss true .queue false
+
+effect: .name "Nikesi TrueCure 5" .target "performer_group" .curio_result_type "positive" .chance 10000% .steal_buff_source_type bsrc_skill .on_hit true .on_miss true .queue false
+effect: .name "Nikesi TrueCure 6" .target "performer_group" .curio_result_type "positive" .chance 10000% .steal_buff_source_type bsrc_item .on_hit true .on_miss true .queue false
+effect: .name "Nikesi TrueCure 7" .target "performer_group" .curio_result_type "positive" .chance 10000% .steal_buff_source_type bsrc_campingskill .on_hit true .on_miss true .queue false
+effect: .name "Nikesi TrueCure 8" .target "performer_group" .curio_result_type "positive" .chance 10000% .steal_buff_source_type bsrc_companion .on_hit true .on_miss true .queue false
+effect: .name "Nikesi TrueCure 8_1" .target "performer_group" .curio_result_type "positive" .chance 10000% .steal_buff_source_type bsrc_trinket_additional_effect .on_hit true .on_miss true .queue false
+
+effect: .name "Nikesi TrueCure 9" .target "performer" .curio_result_type "positive" .chance 10000% .steal_buff_source_type bsrc_skill .on_hit true .on_miss true .queue true
+effect: .name "Nikesi TrueCure 10" .target "performer" .curio_result_type "positive" .chance 10000% .steal_buff_source_type bsrc_item .on_hit true .on_miss true .queue true
+effect: .name "Nikesi TrueCure 11" .target "performer" .curio_result_type "positive" .chance 10000% .steal_buff_source_type bsrc_campingskill .on_hit true .on_miss true .queue true
+effect: .name "Nikesi TrueCure 12" .target "performer" .curio_result_type "positive" .chance 10000% .steal_buff_source_type bsrc_companion .on_hit true .on_miss true .queue true
+effect: .name "Nikesi TrueCure 12_1" .target "performer" .curio_result_type "positive" .chance 10000% .steal_buff_source_type bsrc_trinket_additional_effect .on_hit true .on_miss true .queue true
+
+
+effect: .name "Nikesi Mode A1B1A" .target "performer" .chance 100% .set_monster_class_id Nikesi_Light_A .set_monster_class_reset_hp true .set_monster_class_clear_initative false .set_monster_class_reset_buffs false .set_monster_class_reset_scale false .set_monster_class_clear_monster_brain_cooldowns false .on_hit true .on_miss true .queue true .apply_once true
+
+effect: .name "Nikesi Kill Self" .target "performer" .chance 100% .kill 1 .on_hit true .on_miss true .apply_once true .queue true
+
+effect: .name "Nikesi TrueDamage 1" .target "target" .chance 100% .health_damage 3 .on_hit true .on_miss true .apply_once true .has_description true
+
+effect: .name "Nikesi TrueDamage 3_1" .target "target" .chance 100% .health_damage 3 .on_hit true .on_miss true .apply_once true .has_description true
+effect: .name "Nikesi TrueDamage 3_2" .target "target" .chance 100% .health_damage 3 .on_hit true .on_miss true .apply_once true .has_description true
+effect: .name "Nikesi TrueDamage 3_3" .target "target" .chance 100% .health_damage 3 .on_hit true .on_miss true .apply_once true .has_description true
+effect: .name "Nikesi TrueDamage 3_4" .target "target" .chance 100% .health_damage 3 .on_hit true .on_miss true .apply_once true .has_description true
+effect: .name "Nikesi TrueDamage 3_5" .target "target" .chance 100% .health_damage 3 .on_hit true .on_miss true .apply_once true .has_description true
+
+effect: .name "Nikesi Rip 1" .target "performer" .chance 100% .on_hit true .on_miss true .apply_once true .riposte 1 .riposte_on_hit_chance_add 100% .riposte_on_miss_chance_add 100% .duration -1 .buff_duration_type combat_end .attack_rating_add 0%  .crit_chance_add 0% .has_description true
+
+effect: .name "Nikesi 1Turn" .target "performer" .chance 100% .initiative_change 1 .apply_once true .on_hit true .on_miss true .has_description true
+effect: .name "Nikesi Other 1Turn" .target "performer_group_other" .chance 100% .initiative_change 1 .apply_once true .on_hit true .on_miss false .has_description true
+
+effect: .name "Nikesi Darkness 100" .target "global" .chance 100% .curio_result_type "negative" .torch_decrease 999	.on_hit true .on_miss true .apply_once true .has_description true
+effect: .name "Nikesi DotStress 1" .target "target_enemy_group" .curio_result_type "negative" .chance 100% .buff_ids Nikesi_DOT10 .duration 10 .apply_once true .on_hit true .on_miss true .has_description true .queue true
+
+effect: .name "Nikesi Mode A2" .target "performer" .chance 100% .set_monster_class_id Nikesi_Aurora_A .set_monster_class_reset_hp false .set_monster_class_clear_initative true .set_monster_class_reset_buffs false .on_hit true .on_miss true .queue true .apply_once true
+effect: .name "Nikesi Mode A3" .target "performer" .chance 100% .set_monster_class_id Nikesi_Light_A .set_monster_class_reset_hp false .set_monster_class_clear_initative true .set_monster_class_reset_buffs false .on_hit true .on_miss true .queue true .apply_once true
+
+effect: .name "Nikesi Dead Trans 2" .target "performer" .chance 100% .set_monster_class_id Nikesi_LightRetreat_A .set_monster_class_reset_hp false .set_monster_class_reset_buffs false .on_hit true .on_miss true .queue true .apply_once true
+effect: .name "Nikesi Dead Trans 3" .target "performer" .chance 100% .set_monster_class_id Nikesi_AuroraRetreat_A .set_monster_class_reset_hp false .set_monster_class_reset_buffs false .on_hit true .on_miss true .queue true .apply_once true
+
+effect: .name "Nikesi Clear Guard Target" .target "performer_group_other" .chance 100% .clearguarding 1 .clearguarded 1 .on_hit true .on_miss true .has_description false
+effect: .name "Nikesi Clear Guard Performer" .target "performer" .chance 100% .clearguarding 1 .clearguarded 1 .on_hit true .on_miss true .has_description false
+effect: .name "Nikesi Guard 1"  .target "performer_group_other" .curio_result_type "positive" .guard 1 .on_hit true .on_miss false .apply_once true .duration 3 .queue true .has_description false
+
+effect: .name "Nikesi GroupBuff 2" .target "performer_group_other" .curio_result_type "positive" .chance 100% .buff_ids DMGH25 DMGL25 ACC25 Nikesi_StunChance25 Nikesi_MoveChance25 Nikesi_BleedChance25 Nikesi_PoisonChance25 .duration 1 .buff_duration_type combat_end .apply_once true .on_hit true .on_miss true .has_description true .queue true
+effect: .name "Nikesi GroupBuff 3" .target "performer_group_other" .curio_result_type "positive" .chance 100% .buff_ids Nikesi_DebuffChance25 Nikesi_BleedAmount25 Nikesi_PoisonAmount25 .duration 1 .buff_duration_type combat_end .apply_once true .on_hit true .on_miss true .has_description true .queue true
+
+effect: .name "Nikesi TrueDamage 2" .target "target" .chance 100% .health_damage 5 .on_hit true .on_miss true .apply_once true .has_description true
+
+effect: .name "Nikesi Selfheal 1" .target "performer"  .chance 100% .heal_percent 0.1 .on_hit true .on_miss true .apply_once true .has_description true  .can_crit_heal false
+
+//星空夜愿Actor
+effect: .name "Nikesi XK Actor" .target "performer_group_other" .curio_result_type "positive" .chance 100% .actor_dot "NikesiXK1" .on_hit true .on_miss true .queue false .apply_once false
+
+effect: .name "Nikesi Actor Aegis" .target "performer"  .chance 100% .health_damage_blocks 1 .on_hit true .on_miss false .apply_once true .has_description true
+effect: .name "Nikesi Actor Selfheal 1" .target "performer"  .chance 100% .heal_percent 0.2 .on_hit true .on_miss false .apply_once true .has_description true
+
+//太阳斑耀Actor
+effect: .name "Nikesi BY Actor" .target "target_enemy_group" .curio_result_type "positive" .chance 100% .actor_dot "NikesiBY1" .on_hit true .on_miss true .queue false .apply_once false
+effect: .name "Nikesi BY Actor2" .target "target_enemy_group" .curio_result_type "positive" .chance 100% .actor_dot "NikesiBY2" .on_hit true .on_miss true .queue false .apply_once false
+
+effect: .name "Nikesi Actor Unstealth" .target "performer"  .chance 100% .unstealth 1 .on_hit true .on_miss false .apply_once true .has_description true
+effect: .name "Nikesi Actor DMG10" .target "performer"  .chance 100% .health_damage 10 .on_hit true .on_miss false .apply_once true .has_description true
+effect: .name "Nikesi Actor MaxHPL20" .target "performer"  .chance 100% .buff_ids Nikesi_MaxHpL20 .duration 1 .on_hit true .on_miss false .apply_once true .has_description true .queue true
+
+//生命燃烧Actor
+effect: .name "Nikesi RS Actor" .target "performer_group_other" .curio_result_type "positive" .chance 100% .actor_dot "NikesiRS1" .on_hit true .on_miss true .queue false .apply_once false
+
+effect: .name "Nikesi Actor MaxHPL025" .target "performer" .curio_result_type "negative" .chance 100% .buff_ids Nikesi_MaxHpL025 .duration 1 .buff_duration_type combat_end .on_hit true .on_miss false .apply_once true .has_description true .queue true
+effect: .name "Nikesi Actor DMG5" .target "performer"  .chance 100% .health_damage 1 .on_hit true .on_miss false .apply_once true .has_description true
+effect: .name "Nikesi Actor 1Turn" .target "performer" .chance 100% .buff_ids Nikesi_SPD999 .duration 1 .initiative_change 1 .apply_once true .on_hit true .on_miss true .has_description true
+effect: .name "Nikesi Actor 1Turn 50" .target "performer" .chance 50% .buff_ids Nikesi_SPD999 .duration 1 .initiative_change 1 .apply_once true .on_hit true .on_miss true .has_description true
+effect: .name "Nikesi Actor 1Turn 30" .target "performer" .chance 30% .buff_ids Nikesi_SPD999 .duration 1 .initiative_change 1 .apply_once true .on_hit true .on_miss true .has_description true
+
+//极光Actor
+effect: .name "Nikesi JG Actor" .target "performer_group_other" .curio_result_type "positive" .chance 100% .actor_dot "NikesiJG1" .on_hit true .on_miss true .queue false .apply_once false
+
+effect: .name "Nikesi Actor Groupheal 1" .target "performer_group"  .chance 100% .heal_percent 0.05 .on_hit true .on_miss false .apply_once true .has_description true .can_crit_heal false
+effect: .name "Nikesi Actor SelfACC 1" .target "performer" .curio_result_type "positive" .chance 100% .buff_ids Nikesi_ACC50 .duration 1 .buff_duration_type combat_end .on_hit false .on_miss true .apply_once true .has_description true
+
+effect: .name "Nikesi Kill Other" .target "performer_group_other" .chance 100% .kill 1 .apply_once true .on_hit true .on_miss true .has_description true
+
+effect: .name "Nikesi Kill Actor" .target "performer_group_other" .curio_result_type "positive" .chance 100% .actor_dot "NikesiKL1" .on_hit true .on_miss true .queue false .apply_once false
+effect: .name "Nikesi_KillSelf" .target "performer" .chance 100% .kill 1 .on_hit true .on_miss false .queue true .can_apply_on_death true
+
+
+
+//buff
+effect: .name "Nikesi SPD999" .target "performer" .curio_result_type "positive" .chance 100% .buff_ids Nikesi_SPD999 .duration 1 .on_hit true .on_miss true .apply_once true .has_description true .queue true
+effect: .name "Nikesi OtherSPD999" .target "performer_group_other" .curio_result_type "positive" .chance 100% .buff_ids Nikesi_SPD999 .duration 1 .on_hit true .on_miss true .apply_once true .has_description true .queue true
+
+effect: .name "Nikesi SelfProtectDOT 1" .target "performer" .curio_result_type "positive" .chance 100% .buff_ids "Nikesi_ImmuneA" "Nikesi_ImmuneB" .duration 1 .buff_duration_type combat_end .on_hit true .on_miss true .apply_once true .has_description true .queue true
+effect: .name "Nikesi SelfProtectDOT 2" .target "performer" .curio_result_type "positive" .chance 100% .buff_ids "Nikesi_ImmuneA" "Nikesi_ImmuneC" .duration 1 .buff_duration_type combat_end .on_hit true .on_miss true .apply_once true .has_description true .queue true
+effect: .name "Nikesi SelfProtectDOT 3" .target "performer" .curio_result_type "positive" .chance 100% .buff_ids "Nikesi_Fantan1" .duration 1 .buff_duration_type combat_end .on_hit true .on_miss true .apply_once true .has_description true .queue true
+
+effect: .name "Nikesi TrueDamageOther 1" .target "performer_group_other" .chance 100% .health_damage 1 .on_hit true .on_miss true .apply_once true .has_description true
+
+//描述
+effect: .name "Nikesi Descript" .target "performer" .curio_result_type "positive" .chance 100% .buff_ids "Nikesi_LightDes5" "Nikesi_LightDes6" "Nikesi_LightDes7" "Nikesi_LightDes8" .duration -1 .buff_duration_type combat_end .on_hit true .on_miss true .apply_once true .has_description true .queue true
+effect: .name "Nikesi Descript2" .target "performer" .curio_result_type "positive" .chance 100% .buff_ids "Nikesi_LightDes9" "Nikesi_LightDes10" "Nikesi_LightDes11" .duration -1 .buff_duration_type combat_end .on_hit true .on_miss true .apply_once true .has_description true .queue true
+effect: .name "Nikesi Descript3" .target "performer" .curio_result_type "positive" .chance 100% .buff_ids "Nikesi_LightDes12" "Nikesi_LightDes13" "Nikesi_LightDes14" "Nikesi_LightDes10" "Nikesi_LightDes15" .duration -1 .buff_duration_type combat_end .on_hit true .on_miss true .apply_once true .has_description true .queue true
+
+//召唤
+effect: .name "Nikesi Mode Starnight" .target "performer" .chance 100% .set_monster_class_id Nikesi_Starnight_A .set_monster_class_reset_hp true .set_monster_class_clear_initative false .set_monster_class_reset_buffs false .set_monster_class_reset_scale false .set_monster_class_clear_monster_brain_cooldowns false .on_hit true .on_miss true .queue true .apply_once true
+
+//遗迹
+effect: .name "Nikesi skeleton_spear_C" .target "performer" .chance 10000% .summon_count 1 .summon_can_spawn_loot false .summon_monsters skeleton_spear_C .summon_chances 1.0 .summon_ranks 1 .summon_does_roll_initiatives 1 .summon_rank_is_previous_monster_class false .summon_limits 1 .on_hit true .on_miss true .apply_once true
+effect: .name "Nikesi skeleton_captain_C" .target "performer" .chance 10000% .summon_count 1 .summon_can_spawn_loot false .summon_monsters skeleton_captain_C .summon_chances 1.0 .summon_ranks 2 .summon_does_roll_initiatives 1 .summon_rank_is_previous_monster_class false .summon_limits 1 .on_hit true .on_miss true .apply_once true
+
+effect: .name "Nikesi ghoul_C" .target "performer" .chance 10000% .summon_count 1 .summon_can_spawn_loot false .summon_monsters ghoul_C .summon_chances 1.0 .summon_ranks 1 .summon_does_roll_initiatives 1 .summon_rank_is_previous_monster_class false .summon_limits 1 .on_hit true .on_miss true .apply_once true
+effect: .name "Nikesi madman_C" .target "performer" .chance 10000% .summon_count 1 .summon_can_spawn_loot false .summon_monsters madman_C .summon_chances 1.0 .summon_ranks 2 .summon_does_roll_initiatives 1 .summon_rank_is_previous_monster_class false .summon_limits 1 .on_hit true .on_miss true .apply_once true
+
+effect: .name "Nikesi cultist_brawler_Cx2" .target "performer" .chance 10000% .summon_count 2 .summon_can_spawn_loot false .summon_monsters cultist_brawler_C .summon_chances 1.0 .summon_ranks 1 .summon_does_roll_initiatives 1 .summon_rank_is_previous_monster_class false .summon_limits 1 .on_hit true .on_miss true .apply_once true
+effect: .name "Nikesi cultist_witch_C" .target "performer" .chance 10000% .summon_count 1 .summon_can_spawn_loot false .summon_monsters cultist_witch_C .summon_chances 1.0 .summon_ranks 3 .summon_does_roll_initiatives 1 .summon_rank_is_previous_monster_class false .summon_limits 1 .on_hit true .on_miss true .apply_once true
+
+effect: .name "Nikesi skeleton_common_C" .target "performer" .chance 10000% .summon_count 1 .summon_can_spawn_loot false .summon_monsters skeleton_common_C .summon_chances 1.0 .summon_ranks 1 .summon_does_roll_initiatives 1 .summon_rank_is_previous_monster_class false .summon_limits 1 .on_hit true .on_miss true .apply_once true
+effect: .name "Nikesi skeleton_militia_C" .target "performer" .chance 10000% .summon_count 1 .summon_can_spawn_loot false .summon_monsters skeleton_militia_C .summon_chances 1.0 .summon_ranks 2 .summon_does_roll_initiatives 1 .summon_rank_is_previous_monster_class false .summon_limits 1 .on_hit true .on_miss true .apply_once true
+effect: .name "Nikesi skeleton_courtier_C" .target "performer" .chance 10000% .summon_count 1 .summon_can_spawn_loot false .summon_monsters skeleton_courtier_C .summon_chances 1.0 .summon_ranks 3 .summon_does_roll_initiatives 1 .summon_rank_is_previous_monster_class false .summon_limits 1 .on_hit true .on_miss true .apply_once true
+
+effect: .name "Nikesi gargoyle_Cx3" .target "performer" .chance 10000% .summon_count 3 .summon_can_spawn_loot false .summon_monsters gargoyle_C .summon_chances 1.0 .summon_ranks 1 .summon_does_roll_initiatives 1 .summon_rank_is_previous_monster_class false .summon_limits 1 .on_hit true .on_miss true .apply_once true
+
+//兽窟
+effect: .name "Nikesi carrion_eater_C" .target "performer" .chance 10000% .summon_count 1 .summon_can_spawn_loot false .summon_monsters carrion_eater_C .summon_chances 1.0 .summon_ranks 3 .summon_does_roll_initiatives 1 .summon_rank_is_previous_monster_class false .summon_limits 1 .on_hit true .on_miss true .apply_once true
+effect: .name "Nikesi carrion_eater_big_C" .target "performer" .chance 10000% .summon_count 1 .summon_can_spawn_loot false .summon_monsters carrion_eater_big_C .summon_chances 1.0 .summon_ranks 3 .summon_does_roll_initiatives 1 .summon_rank_is_previous_monster_class false .summon_limits 1 .on_hit true .on_miss true .apply_once true
+
+effect: .name "Nikesi swine_skiver_Cx3" .target "performer" .chance 10000% .summon_count 3 .summon_can_spawn_loot false .summon_monsters swine_skiver_C .summon_chances 1.0 .summon_ranks 3 .summon_does_roll_initiatives 1 .summon_rank_is_previous_monster_class false .summon_limits 1 .on_hit true .on_miss true .apply_once true
+
+effect: .name "Nikesi maggot_Cx3" .target "performer" .chance 10000% .summon_count 3 .summon_can_spawn_loot false .summon_monsters maggot_C .summon_chances 1.0 .summon_ranks 3 .summon_does_roll_initiatives 1 .summon_rank_is_previous_monster_class false .summon_limits 1 .on_hit true .on_miss true .apply_once true
+
+effect: .name "Nikesi swine_reaver_C" .target "performer" .chance 10000% .summon_count 1 .summon_can_spawn_loot false .summon_monsters swine_reaver_C .summon_chances 1.0 .summon_ranks 3 .summon_does_roll_initiatives 1 .summon_rank_is_previous_monster_class false .summon_limits 1 .on_hit true .on_miss true .apply_once true
+effect: .name "Nikesi swine_slasher_C" .target "performer" .chance 10000% .summon_count 1 .summon_can_spawn_loot false .summon_monsters swine_slasher_C .summon_chances 1.0 .summon_ranks 3 .summon_does_roll_initiatives 1 .summon_rank_is_previous_monster_class false .summon_limits 1 .on_hit true .on_miss true .apply_once true
+effect: .name "Nikesi swine_drummer_C" .target "performer" .chance 10000% .summon_count 1 .summon_can_spawn_loot false .summon_monsters swine_drummer_C .summon_chances 1.0 .summon_ranks 3 .summon_does_roll_initiatives 1 .summon_rank_is_previous_monster_class false .summon_limits 1 .on_hit true .on_miss true .apply_once true
+
+effect: .name "Nikesi swine_wretch_C" .target "performer" .chance 10000% .summon_count 1 .summon_can_spawn_loot false .summon_monsters swine_wretch_C .summon_chances 1.0 .summon_ranks 3 .summon_does_roll_initiatives 1 .summon_rank_is_previous_monster_class false .summon_limits 1 .on_hit true .on_miss true .apply_once true
+effect: .name "Nikesi swinetaur_C" .target "performer" .chance 10000% .summon_count 1 .summon_can_spawn_loot false .summon_monsters swinetaur_C .summon_chances 1.0 .summon_ranks 3 .summon_does_roll_initiatives 1 .summon_rank_is_previous_monster_class false .summon_limits 1 .on_hit true .on_miss true .apply_once true
+
+//海湾
+effect: .name "Nikesi jellyfish_C" .target "performer" .chance 10000% .summon_count 1 .summon_can_spawn_loot false .summon_monsters jellyfish_C .summon_chances 1.0 .summon_ranks 3 .summon_does_roll_initiatives 1 .summon_rank_is_previous_monster_class false .summon_limits 1 .on_hit true .on_miss true .apply_once true
+effect: .name "Nikesi fishman_crabby_C" .target "performer" .chance 10000% .summon_count 1 .summon_can_spawn_loot false .summon_monsters fishman_crabby_C .summon_chances 1.0 .summon_ranks 3 .summon_does_roll_initiatives 1 .summon_rank_is_previous_monster_class false .summon_limits 1 .on_hit true .on_miss true .apply_once true
+
+effect: .name "Nikesi fishman_harpoon_Cx3" .target "performer" .chance 10000% .summon_count 3 .summon_can_spawn_loot false .summon_monsters fishman_harpoon_C .summon_chances 1.0 .summon_ranks 3 .summon_does_roll_initiatives 1 .summon_rank_is_previous_monster_class false .summon_limits 1 .on_hit true .on_miss true .apply_once true
+
+effect: .name "Nikesi octotank_C" .target "performer" .chance 10000% .summon_count 1 .summon_can_spawn_loot false .summon_monsters octotank_C .summon_chances 1.0 .summon_ranks 3 .summon_does_roll_initiatives 1 .summon_rank_is_previous_monster_class false .summon_limits 1 .on_hit true .on_miss true .apply_once true
+effect: .name "Nikesi fishman_harpoon_C" .target "performer" .chance 10000% .summon_count 1 .summon_can_spawn_loot false .summon_monsters fishman_harpoon_C .summon_chances 1.0 .summon_ranks 3 .summon_does_roll_initiatives 1 .summon_rank_is_previous_monster_class false .summon_limits 1 .on_hit true .on_miss true .apply_once true
+effect: .name "Nikesi drowned_pirate_C" .target "performer" .chance 10000% .summon_count 1 .summon_can_spawn_loot false .summon_monsters drowned_pirate_C .summon_chances 1.0 .summon_ranks 3 .summon_does_roll_initiatives 1 .summon_rank_is_previous_monster_class false .summon_limits 1 .on_hit true .on_miss true .apply_once true
+
+effect: .name "Nikesi jellyfish_Cx3" .target "performer" .chance 10000% .summon_count 3 .summon_can_spawn_loot false .summon_monsters jellyfish_C .summon_chances 1.0 .summon_ranks 3 .summon_does_roll_initiatives 1 .summon_rank_is_previous_monster_class false .summon_limits 1 .on_hit true .on_miss true .apply_once true
+
+effect: .name "Nikesi snail_urchin_C" .target "performer" .chance 10000% .summon_count 1 .summon_can_spawn_loot false .summon_monsters snail_urchin_C .summon_chances 1.0 .summon_ranks 3 .summon_does_roll_initiatives 1 .summon_rank_is_previous_monster_class false .summon_limits 1 .on_hit true .on_miss true .apply_once true
+effect: .name "Nikesi fishman_crabby_C1" .target "performer" .chance 10000% .summon_count 1 .summon_can_spawn_loot false .summon_monsters fishman_crabby_C .summon_chances 1.0 .summon_ranks 3 .summon_does_roll_initiatives 1 .summon_rank_is_previous_monster_class false .summon_limits 1 .on_hit true .on_miss true .apply_once true
+
+//荒野
+effect: .name "Nikesi unclean_giant_C" .target "performer" .chance 10000% .summon_count 1 .summon_can_spawn_loot false .summon_monsters unclean_giant_C .summon_chances 1.0 .summon_ranks 3 .summon_does_roll_initiatives 1 .summon_rank_is_previous_monster_class false .summon_limits 1 .on_hit true .on_miss true .apply_once true
+effect: .name "Nikesi virago_hateful_C" .target "performer" .chance 10000% .summon_count 1 .summon_can_spawn_loot false .summon_monsters virago_hateful_C .summon_chances 1.0 .summon_ranks 3 .summon_does_roll_initiatives 1 .summon_rank_is_previous_monster_class false .summon_limits 1 .on_hit true .on_miss true .apply_once true
+
+effect: .name "Nikesi rabid_dog_Cx3" .target "performer" .chance 10000% .summon_count 3 .summon_can_spawn_loot false .summon_monsters rabid_dog_C .summon_chances 1.0 .summon_ranks 3 .summon_does_roll_initiatives 1 .summon_rank_is_previous_monster_class false .summon_limits 1 .on_hit true .on_miss true .apply_once true
+
+effect: .name "Nikesi fungal_bloat_Cx2" .target "performer" .chance 10000% .summon_count 2 .summon_can_spawn_loot false .summon_monsters fungal_bloat_C .summon_chances 1.0 .summon_ranks 3 .summon_does_roll_initiatives 1 .summon_rank_is_previous_monster_class false .summon_limits 1 .on_hit true .on_miss true .apply_once true
+effect: .name "Nikesi fungal_artillery_C" .target "performer" .chance 10000% .summon_count 1 .summon_can_spawn_loot false .summon_monsters fungal_artillery_C .summon_chances 1.0 .summon_ranks 3 .summon_does_roll_initiatives 1 .summon_rank_is_previous_monster_class false .summon_limits 1 .on_hit true .on_miss true .apply_once true
+
+effect: .name "Nikesi spider_webber_Cx2" .target "performer" .chance 10000% .summon_count 2 .summon_can_spawn_loot false .summon_monsters spider_webber_C .summon_chances 1.0 .summon_ranks 3 .summon_does_roll_initiatives 1 .summon_rank_is_previous_monster_class false .summon_limits 1 .on_hit true .on_miss true .apply_once true
+effect: .name "Nikesi spider_spitter_C" .target "performer" .chance 10000% .summon_count 1 .summon_can_spawn_loot false .summon_monsters spider_spitter_C .summon_chances 1.0 .summon_ranks 3 .summon_does_roll_initiatives 1 .summon_rank_is_previous_monster_class false .summon_limits 1 .on_hit true .on_miss true .apply_once true
+
+effect: .name "Nikesi brigand_raider_Dx2" .target "performer" .chance 10000% .summon_count 2 .summon_can_spawn_loot false .summon_monsters brigand_raider_D .summon_chances 1.0 .summon_ranks 3 .summon_does_roll_initiatives 1 .summon_rank_is_previous_monster_class false .summon_limits 1 .on_hit true .on_miss true .apply_once true
+effect: .name "Nikesi brigand_hunter_D" .target "performer" .chance 10000% .summon_count 1 .summon_can_spawn_loot false .summon_monsters brigand_hunter_D .summon_chances 1.0 .summon_ranks 3 .summon_does_roll_initiatives 1 .summon_rank_is_previous_monster_class false .summon_limits 1 .on_hit true .on_miss true .apply_once true
+
+//Trinket effects
+
+//早期
+
+effect: .name "NightAlphaA stealth 2" .target "performer"  .chance 100% .stealth 1 .on_hit false .on_miss true .apply_once true .source_heal_type hero_skill .duration 2 .has_description false
+
+effect: .name "NightAlphaA 1Turn" .target "performer" .chance 100% .initiative_change 1 .apply_once true .on_hit true .on_miss false .has_description false
+
+effect: .name "NightAlphaA Stressself 5" .target "performer" .curio_result_type "negative" .chance 100% .stress 5	.on_hit true .on_miss false .has_description false
+effect: .name "NightAlphaA dmgself true 3" .target "performer" .health_damage 3 .on_hit true .on_miss false .queue_true .has_description false
+
+effect: .name "NightAlphaA Stressself 5_1" .target "performer" .curio_result_type "negative" .chance 100% .stress 5	.on_hit false .on_miss true .apply_once true  .has_description false
+effect: .name "NightAlphaA dmgself true 3_1" .target "performer" .health_damage 3 .on_hit false .on_miss true .queue_true .apply_once true  .has_description false
+
+effect: .name "NightAlphaA Mark Self"	.target "performer" .curio_result_type "positive" .chance 100%	.tag 1  .duration 1 .buff_duration_type combat_end 	.on_hit true .on_miss false .has_description false
+effect: .name "NightAlphaA Darkness 100" .target "global" .chance 100% .curio_result_type "negative" .torch_decrease 100	.on_hit true .on_miss false .apply_once true .has_description false
+
+effect: .name "NightAlphaA dmgup10" .target "performer" .chance 100% .buff_ids "NightAlphaA_dmgup10low" "NightAlphaA_dmgup10high" .on_hit false .on_miss true .queue true .duration 1 .buff_duration_type combat_end  .has_description false
+effect: .name "NightAlphaA dmgup10_1" .target "performer" .chance 100% .buff_ids "NightAlphaA_dmgup10low" "NightAlphaA_dmgup10high" .on_hit true .on_miss false .queue true .duration 1 .buff_duration_type combat_end .apply_once true  .has_description false
+effect: .name "NightAlphaA aegis 1 25" .target "performer" .chance 25% .health_damage_blocks 1 .on_hit false .on_miss true .apply_once true .source_heal_type hero_skill .has_description false
+
+effect: .name "NightAlphaA crtdown1000" .target "performer" .chance 100% .buff_ids "NightAlphaA_crtdown1000" .on_hit true .on_miss false .queue true .duration 2  .has_description false
+
+effect: .name "NightAlphaA Bleed 1" .target "target" .curio_result_type "negative" .chance 70%  .dotBleed 3 .duration 3	.on_hit true .on_miss false .can_apply_on_death true .has_description false
+effect: .name "NightAlphaA Dotheal 1" .target "performer" .chance 100% .dotHpHeal 3 .duration 3 .on_hit true .on_miss false .apply_once true .has_description false
+
+effect: .name "NightAlphaA Stun 1" .target "target" .curio_result_type "negative" .chance 70% .stun 1	.on_hit true .on_miss false .has_description false
+effect: .name "NightAlphaA Push 3" .target "target" .curio_result_type "negative" .chance 180% .push 3	.on_hit true .on_miss false .has_description false
+
+effect: .name "NightAlphaA shoushangup15" .curio_result_type "negative" .target "target_group" .chance 100% .buff_ids NightAlphaA_shoushangup15 .duration 3 .on_hit true .on_miss false .has_description false
+
+//自定义描述 Alpha
+effect: .name "NightAlpha_entereffect_tooltip_1_1" .chance 100% .target "performer" .buff_ids "stars_tooltip_slash_1_1" .on_hit true .on_miss true .skill_instant true .queue true .apply_once true .has_description true
+effect: .name "NightAlpha_entereffect_tooltip_1_2" .chance 100% .target "performer" .buff_ids "stars_tooltip_slash_2_1" .on_hit true .on_miss true .skill_instant true .queue true .apply_once true .has_description true
+
+effect: .name "NightAlpha_moon_tooltip_1_1" .chance 100% .target "performer" .buff_ids "stars_tooltip_moon_1_1" .on_hit true .on_miss true .skill_instant true .queue true .apply_once true .has_description true
+
+//NEW
+
+effect: .name "NightAlpha Clear Guard Target" .target "target" .chance 100% .clearguarding 1 .clearguarded 1 .on_hit true .on_miss true .has_description false
+effect: .name "NightAlpha Clear Guard Performer" .target "performer" .chance 100% .clearguarding 1 .clearguarded 1 .on_hit true .on_miss true .has_description false
+effect: .name "NightAlpha Guard 2"  .target "performer_group_other" .curio_result_type "positive" .guard 1 .on_hit true .on_miss false .apply_once true .duration 3 .queue true .has_description false
+
+effect: .name "NightAlpha Stealth 1"  .target "performer" .curio_result_type "positive" .stealth 1 .on_hit true .on_miss false .buff_duration_type before_turn .apply_once true .duration 1 .queue true .has_description false
+
+effect: .name "NightAlpha Hpdotheal 1" .target "performer_group" .chance 100% .dotHpHeal 1 .duration 2 .on_hit true .apply_once true .on_miss true .has_description false
+effect: .name "NightAlpha Stressheal 1" .target "performer_group"  .chance 100% .healstress 2 .on_hit true .on_miss true .apply_once true .has_description false
+
+effect: .name "NightAlpha Transfer Blight" .target "target" .curio_result_type "positive" .chance 100% .steal_buff_stat_type hp_dot_poison .swap_source_and_target true .on_hit true .on_miss false .queue true .has_description false 
+effect: .name "NightAlpha Transfer Bleed" .target "target" .curio_result_type "positive" .chance 100% .steal_buff_stat_type hp_dot_bleed .swap_source_and_target true .on_hit true .on_miss false .queue true .has_description false
+effect: .name "NightAlpha Tag Target" .target "target" .curio_result_type "negative" .chance 100% .tag 1 .duration 3 .on_hit true .on_miss false .has_description false
+
+effect: .name "NightAlpha Clear Guard Target" .target "target" .chance 100% .clearguarding 1 .clearguarded 1 .on_hit true .on_miss true .has_description false
+effect: .name "NightAlpha Clear Guard Performer" .target "performer" .chance 100% .clearguarding 1 .clearguarded 1 .on_hit true .on_miss true .has_description false
+effect: .name "NightAlpha Guard 1"  .target "target" .curio_result_type "positive" .guard 1 .on_hit true .on_miss true .duration 4 .queue true .has_description false
+
+effect: .name "NightAlpha Hpheal MAX10" .target "performer" .chance 100% .heal_percent 0.10 .duration 2 .on_hit true .on_miss true .queue true .has_description false
+
+effect: .name "NightAlpha Turn Performer 15" .target "performer" .chance 15% .initiative_change 1 .on_hit true .on_miss false .apply_once true .has_description false .queue true
+effect: .name "NightAlpha Turn Target 15" .target "target" .chance 15% .initiative_change -1 .on_hit true .on_miss false .apply_once true .has_description false .queue true
+
+effect: .name "NightAlpha 15 DMG Rec" .target "target" .curio_result_type "negative" .chance 160% .buff_ids "NightAlpha_DMGRec15" .on_hit true .on_miss false .duration 3 .has_description true
+effect: .name "NightAlpha 15 DMG" .target "target" .curio_result_type "positive" .chance 100% .buff_ids "DMGH15" "DMGL15" .on_hit true .on_miss false .duration 3 .has_description true
+
+effect: .name "NightAlpha Space" .target "performer" .curio_result_type "positive" .chance 100% .buff_ids "NightAlpha_DMGH5" "NightAlpha_DMGL5" .on_hit false .on_miss false .duration 1 .has_description false
+
+effect: .name "NightAlpha healgroup 1" .target "performer_group" .chance 100% .heal 1 .on_hit true .on_miss false .apply_once false .has_description true
+effect: .name "NightAlpha Self Stressheal 5" .target "performer"  .chance 100% .healstress 5 .on_hit true .on_miss false .apply_once true .has_description true
+effect: .name "NightAlpha Group Stressheal 3" .target "performer_group"  .chance 100% .healstress 3 .on_hit true .on_miss false .apply_once true .has_description true
+
+//心
+effect: .name "NightAlpha Hpdotheal 2" .target "target" .chance 100% .dotHpHeal 2 .duration 2 .on_hit true .on_miss true .has_description false
+effect: .name "NightAlpha Bleed 1" .target "performer" .curio_result_type "negative" .chance 120%  .dotBleed 2 .duration 3	.on_hit true .on_miss false .has_description false
+effect: .name "NightAlpha Target Stressheal 5" .target "target"  .chance 100% .healstress 5 .on_hit true .on_miss false .has_description false
+effect: .name "NightAlpha Horror 1" .target "performer" .curio_result_type "negative" .chance 100%  .dotStress 3 .duration 3	.on_hit true .on_miss false .has_description false
+
+effect: .name "NightAlpha GroupOnHitBuff 1" .target "performer_group_other" .curio_result_type "positive" .chance 100% .buff_ids NightAlpha_Crit10 .duration 1 .apply_once true .on_hit true .on_miss true .has_description false .queue false
+effect: .name "NightAlpha SelfOnHitBuff 1" .target "performer" .curio_result_type "positive" .chance 100% .buff_ids NightAlpha_Crit10 .duration 2 .apply_once true .on_hit true .on_miss true .has_description false .queue false
+effect: .name "NightAlpha GroupOnHitBuff 2" .target "performer_group_other" .curio_result_type "positive" .chance 100% .buff_ids NightAlpha_DMGH5 NightAlpha_DMGL5 .duration 1 .apply_once true .on_hit true .on_miss true .has_description false .queue false
+effect: .name "NightAlpha SelfOnHitBuff 2" .target "performer" .curio_result_type "positive" .chance 100% .buff_ids DMGH10 DMGL10 .duration 2 .apply_once true .on_hit true .on_miss true .has_description false .queue false
+
+effect: .name "NightAlpha Hpheal MAX10 Once" .target "performer" .chance 100% .heal_percent 0.10 .duration 2 .on_hit true .on_miss false .apply_once true .queue true .has_description false
+effect: .name "NightAlpha Self Stress 5" .target "performer"  .chance 50% .stress 5 .on_hit true .on_miss false .apply_once true .has_description false
+
+effect: .name "NightAlpha Poison 1" .target "target" .curio_result_type "negative" .chance 140%  .dotPoison 7 .duration 3	.on_hit true .on_miss false .apply_once true .has_description true
+
+effect: .name "NightAlpha Hpdotheal 3" .target "performer" .chance 100% .dotHpHeal 3 .duration 2 .on_hit true .on_miss true .has_description true
+effect: .name "NightAlpha Hpdotheal 4" .target "performer_group" .chance 100% .dotHpHeal 3 .duration 2 .on_hit true .on_miss true .apply_once true .has_description true
+
+effect: .name "NightAlpha SelfTrueDamageProtect 1" .target "performer" .curio_result_type "positive" .chance 100% .buff_ids NightAlpha_SelfProtect .duration 1 .apply_once true .on_hit true .on_miss true .has_description false .queue false
+effect: .name "NightAlpha TrueDamage 1" .target "performer" .chance 100% .health_damage 20 .on_hit true .on_miss true .apply_once true .has_description false
+effect: .name "NightAlpha Hpheal 10" .target "performer" .chance 100% .heal 10 .on_hit true .on_miss true .apply_once true .has_description false .queue true
+
+effect: .name "NightAlpha Test 1" .target "target" .chance 100% .curio_result_type "positive" .health_damage 5 .on_hit true .on_miss true .buff_ids SPD3 .swap_source_and_target true .apply_once true .has_description true .queue_true
+
+effect: .name "NightAlpha SelfOnHitBuff 3" .target "performer" .curio_result_type "positive" .chance 75% .buff_ids NightAlpha_DODGE_10 NightAlpha_Crit_10 .duration 3 .apply_once true .on_hit true .on_miss false .has_description true .queue false
+effect: .name "NightAlpha SelfOnHitDeBuff 1" .target "performer" .curio_result_type "negative" .chance 100% .buff_ids NightAlpha_DODGEL_5 .duration 3 .apply_once true .on_hit true .on_miss false .has_description true .queue false
+effect: .name "NightAlpha GroupOnHitBuff 3" .target "performer_group_other" .curio_result_type "positive" .chance 100% .buff_ids NightAlpha_DODGE_5 .duration 3 .apply_once true .on_hit true .on_miss true .has_description true .queue false
+effect: .name "NightAlpha SelfOnHitBuff 4" .target "performer" .curio_result_type "positive" .chance 30% .stealth 1 .duration 2 .apply_once true .on_hit true .on_miss false .has_description true .queue false
+
+effect: .name "NightAlpha Aegis 1" .target "performer" .chance 100% .health_damage_blocks 1 .on_hit true .on_miss false .apply_once true .has_description true
+effect: .name "NightAlpha SelfOnHitBuff 5" .target "performer" .curio_result_type "positive" .chance 100% .buff_ids NightAlpha_PROT30 .duration 3 .apply_once true .on_hit true .on_miss false .has_description true .queue false
+effect: .name "NightAlpha GroupStressheal 2" .target "performer_group"  .chance 100% .healstress 2 .on_hit true .on_miss true .apply_once true .has_description true
+effect: .name "NightAlpha Target Stressheal 2" .target "target"  .chance 100% .healstress 2 .on_hit true .on_miss false .has_description true
+
+effect: .name "NightAlpha SelfOnHitBuff 6" .target "performer" .curio_result_type "positive" .chance 100% .buff_ids NightAlpha_DMGRef_40 .duration 3 .apply_once true .on_hit true .on_miss false .has_description true .queue false
+effect: .name "NightAlpha SelfOnHitBuff 7" .target "performer" .curio_result_type "positive" .chance 100% .buff_ids NightAlpha_DMGHADD_2 NightAlpha_DMGLADD_2 .duration 3 .apply_once true .on_hit true .on_miss false .has_description true .queue false
+effect: .name "NightAlpha GroupOnHitBuff 4" .target "performer_group" .curio_result_type "positive" .chance 100% .buff_ids "NightAlpha_StressHeal50" .duration 3 .apply_once true .on_hit true .on_miss false .has_description true .queue false
+effect: .name "NightAlpha Target heal 2" .target "target"  .chance 100% .heal 2 .on_hit true .on_miss false .has_description true
+
+effect: .name "NightAlpha Horror 2" .target "performer" .curio_result_type "negative" .chance 100%  .dotStress 5 .duration 3	.on_hit true .on_miss false .has_description false
+effect: .name "NightAlpha Target Bleed 1" .target "target" .curio_result_type "negative" .chance 140%  .dotBleed 5 .duration 3	.on_hit true .on_miss false .can_apply_on_death true .has_description false
+effect: .name "NightAlpha Target Poison 1" .target "target" .curio_result_type "negative" .chance 140%  .dotPoison 5 .duration 3	.on_hit true .on_miss false .can_apply_on_death true .has_description false
+effect: .name "NightAlpha SelfDamage 1" .target "performer" .chance 100% .health_damage 7 .on_hit true .on_miss true .apply_once true .has_description false .queue true
+effect: .name "NightAlpha SelfProtect 1" .target "performer" .curio_result_type "positive" .chance 100% .on_hit true .on_miss true .buff_ids "NightAlpha_WUDI" .duration 1 .apply_once true .has_description false .queue false
+
+//Shalla'tor Ellemayne
+effect: .name "NightAlpha Hpheal MAX15" .target "performer" .chance 100% .heal_percent 0.15 .on_hit true .on_miss false .queue true .has_description false
+effect: .name "NightAlpha GroupOnHitBuff 5" .target "performer_group" .curio_result_type "positive" .chance 100% .buff_ids DMGH15 DMGL15 .duration 1 .apply_once true .on_hit true .on_miss false .has_description false .queue true
+
+//幽兰
+effect: .name "NightAlpha GroupOnHitBuff 6" .target "performer_group" .curio_result_type "positive" .chance 100% .buff_ids NightAlpha_Crit3 .duration 3 .apply_once true .on_hit true .on_miss true .has_description false .queue true
+effect: .name "NightAlpha GroupOnHitBuff 7" .target "performer_group" .curio_result_type "positive" .chance 100% .buff_ids NightAlpha_DMGH5 NightAlpha_DMGL5 .duration 3 .apply_once true .on_hit true .on_miss true .has_description false .queue true
+//柳真
+effect: .name "NightAlpha TrueDamage 2" .target "target" .chance 25% .health_damage 50 .on_hit true .on_miss true .apply_once false .has_description false .crit_doesnt_apply_to_roll true
+
+effect: .name "NightAlpha TrueDamage 3" .target "performer" .chance 75% .health_damage 5 .on_hit true .on_miss false .apply_once true .has_description false
+//绿钟
+effect: .name "NightAlpha SelfOnHitBuff 8" .target "performer" .curio_result_type "positive" .chance 5% .buff_ids NightAlpha_DMGH130 NightAlpha_DMGL130 .duration 1 .buff_duration_type combat_end .apply_once true .on_hit true .on_miss true .has_description false
+effect: .name "NightAlpha SelfOnHitBuff 9" .target "performer_group" .curio_result_type "positive" .chance 100% .buff_ids SPD1 .duration 1 .buff_duration_type combat_end .apply_once true .on_hit true .on_miss true .has_description false
+effect: .name "NightAlpha SelfOnHitBuff 11" .target "performer_group" .curio_result_type "positive" .chance 100% .buff_ids NightAlpha_DMGH13 NightAlpha_DMGL13 .duration 1 .buff_duration_type combat_end .apply_once true .on_hit true .on_miss true .has_description false
+
+effect: .name "NightAlpha TrueDamage 4" .target "target" .chance 100% .health_damage 13 .on_hit true .on_miss true .apply_once false .has_description false
+
+//呆毛
+effect: .name "NightAlpha Hpdotheal 5" .target "performer" .chance 100% .dotHpHeal 3 .duration 1 .on_hit true .apply_once true .on_miss true .has_description true
+effect: .name "NightAlpha Hpdotheal 6" .target "performer_group" .chance 100% .dotHpHeal 3 .duration 3 .on_hit true .apply_once true .on_miss true .has_description true
+effect: .name "NightAlpha SelfOnHitBuff 10" .target "performer" .curio_result_type "positive" .chance 100% .buff_ids NightAlpha_HealRec20 .duration 3 .apply_once true .on_hit true .on_miss true .has_description true .queue true
+effect: .name "NightAlpha GroupOnHitBuff 8" .target "performer_group" .curio_result_type "positive" .chance 100% .buff_ids NightAlpha_HealRec20 .duration 3 .apply_once true .on_hit true .on_miss true .has_description true .queue true
+
+effect: .name "NightAlpha OnHitBuff 1" .target "target" .curio_result_type "negative" .chance 160% .buff_ids NightAlpha_DMGRecH10 SPD-3 DMGH-20 DMGL-20 .duration 3 .apply_once true .on_hit true .on_miss false .has_description true .queue true
+effect: .name "NightAlpha OnHitBuff 2" .target "target" .curio_result_type "negative" .chance 500% .buff_ids NightAlpha_HealRecL50 .duration 3 .apply_once true .on_hit true .on_miss false .has_description true .queue true
+
+effect: .name "Trinkets_MkCudgel_B1" .target "performer_group" .curio_result_type "positive" .chance 50%  .healstress 5  .on_hit true .on_miss true .apply_once true
+
+//嘉心糖
+effect: .name "NightAlpha GroupOnHitBuff 9" .target "performer_group" .curio_result_type "positive" .chance 100% .buff_ids NightAlpha_ACC8 .duration 3 .apply_once true .on_hit true .on_miss true .has_description false .queue true
+
+//寰宇魔石
+effect: .name "NightAlpha HY tooltip 1" .target "performer" .on_hit true .on_miss true .apply_once true .buff_ids "HYDes_1" .duration -1 .buff_duration_type quest_end .has_description false
+effect: .name "NightAlpha OnHitBuff 3" .target "performer" .curio_result_type "negative" .chance 100% .buff_ids NightAlpha_HYDMGRec5 NightAlpha_HYStressRec5 NightAlpha_HYSPDL20 .duration -1 .buff_duration_type quest_end .apply_once true .on_hit true .on_miss false .has_description false .queue true
+effect: .name "NightAlpha OnHitBuff 4" .target "performer" .curio_result_type "positive" .chance 100% .buff_ids NightAlpha_HYMaxHp8 NightAlpha_HYCRIT8 NightAlpha_HYPROT8 NightAlpha_HYACC8 NightAlpha_HYDMGH10 NightAlpha_HYDMGL10 .duration -1 .buff_duration_type quest_end .apply_once true .on_hit true .on_miss false .has_description false .queue true
+
+//披巾
+effect: .name "NightAlpha OnKillBuff 1" .target "performer" .curio_result_type "positive" .chance 100% .buff_ids NightAlpha_DMGH5 NightAlpha_DMGL5 NightAlpha_Crit5 SPD1 .duration 5 .buff_duration_type combat_end .apply_once true .on_hit true .on_miss false .has_description false .queue true
+effect: .name "NightAlpha CritBuff 1" .target "performer" .chance 100% .heal_percent 0.05 .apply_once true .on_hit true .on_miss false .has_description false .queue true
+effect: .name "NightAlpha Turn Performer 5" .target "performer" .chance 5% .initiative_change 1 .on_hit true .on_miss false .apply_once true .has_description false .queue true .crit_doesnt_apply_to_roll true
+
+effect: .name "NightAlpha OnKillBuff 2" .target "performer" .curio_result_type "positive" .chance 100% .buff_ids NightAlpha_DMGH5 NightAlpha_DMGL5 NightAlpha_Crit5 SPD1 .duration 2 .buff_duration_type combat_end .apply_once true .on_hit true .on_miss false .has_description false .queue true
+
+//项链戒指
+
+effect: .name "NightAlpha Poison 2" .target "performer" .curio_result_type "negative" .chance 200%  .dotPoison 1 .duration 3	.on_hit true .on_miss false .apply_once true .has_description false
+effect: .name "NightAlpha Stress 1" .target "performer"  .chance 100% .stress 10 .on_hit true .on_miss false .apply_once true .has_description false
+effect: .name "NightAlpha OnCritBuff 1" .target "target" .curio_result_type "negative" .chance 160% .buff_ids NightAlpha_ACCL5 NightAlpha_PROTL20 .duration 3 .apply_once true .on_hit true .on_miss false .has_description false .queue true
+
+effect: .name "NightAlpha Stun 1" .target "target" .curio_result_type "negative" .chance 160% .stun 1	.on_hit true .on_miss false .has_description false
+effect: .name "NightAlpha Stun 2" .target "performer" .curio_result_type "negative" .chance 300% .stun 1	.on_hit true .on_miss false .has_description false
+
+//希望
+effect: .name "NightAlpha GroupBuff 1" .target "performer_group" .curio_result_type "positive" .chance 100% .buff_ids NightAlpha_Vit1 NightAlpha_DeathRec1 .duration 1 .buff_duration_type quest_end .buff_source_type bsrc_town_event .apply_once true .on_hit true .on_miss true .has_description false .queue true
+
+//终堕天
+effect: .name "NightAlpha Target Bleed 2" .target "target" .curio_result_type "negative" .chance 200%  .dotBleed 5 .duration 3	.on_hit true .on_miss false .can_apply_on_death true .has_description false
+effect: .name "NightAlpha Performer Bleed 2" .target "performer" .curio_result_type "negative" .chance 200%  .dotBleed 5 .duration 3	.on_hit true .on_miss false .can_apply_on_death true .has_description false
+effect: .name "NightAlpha Target Poison 2" .target "target" .curio_result_type "negative" .chance 200%  .dotPoison 5 .duration 3	.on_hit true .on_miss false .can_apply_on_death true .has_description false
+effect: .name "NightAlpha Performer Poison 2" .target "performer" .curio_result_type "negative" .chance 200%  .dotPoison 5 .duration 3	.on_hit true .on_miss false .can_apply_on_death true .has_description false
+
+effect: .name "NightAlpha SelfDamage 2" .target "performer" .chance 100% .health_damage 1 .on_hit true .on_miss true .apply_once true .has_description false .queue true
+effect: .name "NightAlpha Stun 3" .target "performer" .curio_result_type "negative" .chance 400% .stun 1	.on_hit true .on_miss false .has_description false
+
+//锤子
+effect: .name "NightAlpha Stun 4" .target "target" .curio_result_type "negative" .chance 80% .stun 1	.on_hit true .on_miss true .has_description false
+effect: .name "NightAlpha Dotheal 1" .target "performer" .chance 100% .dotHpHeal 3 .duration 3 .on_hit true .on_miss false .apply_once true .has_description true
+effect: .name "NightAlpha Aegis 2" .target "performer" .chance 100% .health_damage_blocks 1 .on_hit true .on_miss false .apply_once true .has_description true
+
+//夜陨
+effect: .name "NightAlpha StealBuff 1" .target "performer" .curio_result_type "positive" .chance 100% .buff_ids DMGH10 DMGL10 CRIT10 ACC10 DEF10 PROT10 .duration 3 .apply_once true .on_hit true .on_miss false .has_description false .queue true
+effect: .name "NightAlpha StealBuff 2" .target "target" .curio_result_type "negative" .chance 1000% .buff_ids DMGH-10 DMGL-10 CRIT-10 ACC-10 DEF-10 PROT-10 .duration 3 .apply_once true .on_hit true .on_miss false .has_description false .queue true
+
+effect: .name "NightAlpha StealBuff 3" .target "performer" .curio_result_type "positive" .chance 100% .buff_ids NightAlpha_DMGH03 NightAlpha_DMGL03 NightAlpha_CRIT03 NightAlpha_ACC03 NightAlpha_DODGE03 NightAlpha_PROT03 .duration 5 .buff_duration_type combat_end .apply_once true .on_hit true .on_miss true .has_description false .queue true
+
+effect: .name "NightAlpha Refresh 30" .target "performer" .curio_result_type "positive" .chance 100% .apply_once true .on_hit true .on_miss true .has_description false .queue true .refreshes_skill_uses true
+effect: .name "NightAlpha SelfBleed 1" .target "performer" .curio_result_type "negative" .chance 140%  .dotBleed 4 .duration 3	.on_hit true .on_miss false .has_description false
+
+effect: .name "NightAlpha Bleed 2" .target "target" .curio_result_type "negative" .chance 160%  .dotBleed 8 .duration 3	.on_hit true .on_miss false .apply_once true .has_description true
+
+//德拉克萨的幕刃
+effect: .name "NightAlpha Stealth2" .target "performer" .chance 100% .stealth 1 .on_hit true .on_miss false .duration 2 .queue true
+effect: .name "NightAlpha Destealth" .target "performer" .chance 100% .unstealth 1 .on_hit true .on_miss false
+
+//巴德尔的背叛
+effect: .name "NightAlpha JHBuff 1" .target "performer" .curio_result_type "positive" .chance 100% .buff_ids NightAlpha_DMGH35 NightAlpha_DMGL35 .duration 2 .apply_once true .on_hit true .on_miss true .has_description false .queue true
+effect: .name "NightAlpha JHBuff 2" .target "performer" .curio_result_type "positive" .chance 50% .buff_ids DMGH20 DMGL20 .duration 2 .apply_once true .on_hit true .on_miss true .has_description false .queue true
+effect: .name "NightAlpha JHBuff 3" .target "performer" .curio_result_type "positive" .chance 30% .buff_ids DMGH20 DMGL20 .duration 2 .apply_once true .on_hit true .on_miss true .has_description false .queue true
+
+effect: .name "NightAlpha GZ15" .target "performer"  .chance 100% .stress 15 .on_hit true .on_miss false .apply_once true .has_description false .queue false
+effect: .name "NightAlpha GZBuff" .target "performer" .curio_result_type "positive" .chance 100% .buff_ids NightAlpha_GZ1 NightAlpha_GZ2 .duration 1 .apply_once true .on_hit true .on_miss true .has_description false .queue true
+
+//氵晶
+effect: .name "NightAlpha YZBuff1" .target "performer" .curio_result_type "positive" .chance 100% .buff_ids NightAlpha_YZNoCrit .duration 2 .apply_once true .on_hit true .on_miss true .has_description false .queue true
+effect: .name "NightAlpha YZBuff2" .target "performer" .curio_result_type "positive" .chance 100% .buff_ids NightAlpha_YZNoCrit .duration 3 .apply_once true .on_hit true .on_miss true .has_description false .queue true
+effect: .name "NightAlpha YZBuff3" .target "performer" .curio_result_type "positive" .chance 100% .buff_ids NightAlpha_YZNoCrit .duration 4 .apply_once true .on_hit true .on_miss true .has_description false .queue true
+
+effect: .name "NightAlpha Stealth2NoDes" .target "performer" .chance 100% .stealth 1 .on_hit true .on_miss false .duration 2 .queue true .has_description false
+effect: .name "NightAlpha DestealthNoDes" .target "performer" .chance 100% .unstealth 1 .on_hit true .on_miss true .has_description false
+
+//纹章
+effect: .name "NightAlpha JHBuff 4" .target "performer" .curio_result_type "positive" .chance 100% .buff_ids NightAlpha_DMGHA2 NightAlpha_DMGLA2 CRIT20 .duration 4 .apply_once true .on_hit true .on_miss true .has_description false .queue true
+//维达
+effect: .name "NightAlpha JHBuff 5" .target "performer_group" .curio_result_type "positive" .chance 100% .buff_ids DMGH10 DMGL10 ACC10 SPD2 .duration 3 .apply_once true .on_hit true .on_miss true .has_description false .queue true
+
+effect: .name "NightAlpha QDBuff 1" .target "target" .curio_result_type "positive" .chance 100% .buff_ids NightAlpha_ImmuneDebuff .duration 1 .apply_once true .on_hit true .on_miss true .has_description false .queue true
+
+effect: .name "NightAlpha Group HealStress 5" .target "performer_group"  .chance 100% .healstress 5 .on_hit true .on_miss false .apply_once true .has_description false
+
+effect: .name "NightAlpha ZGBuff 1" .target "performer" .curio_result_type "negative" .chance 100% .buff_ids NightAlpha_DMGHL3 NightAlpha_DMGLL3 NightAlpha_MaxHpL3 .duration 1 .buff_duration_type quest_end .buff_source_type bsrc_town_event .apply_once true .on_hit true .on_miss false .has_description false .queue true
+effect: .name "NightAlpha ZGStun" .target "target" .curio_result_type "negative" .chance 500% .stun 1 .on_hit true .on_miss true .has_description false .queue true
+
+effect: .name "NightAlpha ClearDisease" .target "performer_group" .chance 10% .cure_disease 1 .on_hit true .on_miss false .apply_once true .queue true .has_description false
+effect: .name "NightAlpha JHBuff 6" .target "performer_group" .curio_result_type "positive" .chance 100% .buff_ids NightAlpha_BleedRec25 NightAlpha_PoisonRec25 .duration 3 .apply_once true .on_hit true .on_miss true .has_description false .queue true
+
+effect: .name "NightAlpha Selfheal 1" .target "performer"  .chance 100% .heal_percent 0.2 .on_hit true .on_miss true .apply_once true .has_description false
+
+//絵空事
+effect: .name "NightAlpha ClearRip" .target "target_group" .chance 100% .clear_riposte 1 .on_hit true .on_miss false .has_description true
+
+effect: .name "NightAlpha Shuffle Target" 	.target "target" 	.shuffletarget .chance 100%		.on_hit true .on_miss false .apply_once true .can_apply_on_death true .has_description false
+effect: .name "NightAlpha Hpdotheal 7" .target "performer" .chance 100% .dotHpHeal 1 .duration 3 .on_hit true .on_miss true .has_description false
+
+effect: .name "NightAlpha Summon1" .target "performer" .chance 25% .summon_count 1 .summon_can_spawn_loot true .summon_monsters NightAlpha_Ondead_A .summon_chances 1 .summon_limits 1 .summon_ranks 1234 .on_hit true .on_miss true .has_description false .summon_does_roll_initiatives 0 .apply_once true
+effect: .name "NA_Ondead_K" .target "performer" .chance 100% .kill_enemy_types NightAlpha_Ondead .on_hit true .on_miss false .queue true .can_apply_on_death true
+
+//高坚果
+effect: .name "NightAlpha clear_corpses" .target "target_group" .chance 100% .kill_enemy_types corpse .on_hit true .on_miss false .queue false .can_apply_on_death true
+effect: .name "NightAlpha Summon2" .target "target_enemy_group" .chance 10% .kill_enemy_types corpse .summon_count 1 .summon_can_spawn_loot true .summon_monsters gaojianguo_A .summon_chances 1 .summon_limits 1 .summon_ranks 1234 .on_hit true .on_miss true .has_description false .summon_does_roll_initiatives 0 .apply_once true
+effect: .name "NightAlpha Summon4" .target "target_enemy_group" .chance 100% .kill_enemy_types corpse .summon_count 1 .summon_can_spawn_loot true .summon_monsters gaojianguo_A .summon_chances 1 .summon_limits 1 .summon_ranks 1234 .on_hit true .on_miss true .has_description false .summon_does_roll_initiatives 0 .apply_once true
+
+effect: .name "NightAlpha GaojianguoGuard"  .target "target_group" .curio_result_type "positive" .guard 1 .on_hit true .on_miss true .apply_once true .duration 3 .queue true .has_description false
+effect: .name "NightAlpha Gaojianguo StressHeal" .target "target_group"  .chance 100% .healstress 10 .on_hit true .on_miss true .apply_once true .has_description false
+effect: .name "NightAlpha Gaojianguo_kill" .target "performer" .chance 100% .kill_enemy_types Gaojianguo .on_hit true .on_miss false .queue true .can_apply_on_death true
+
+effect: .name "NightAlpha Summon3" .target "performer" .chance 10% .summon_count 1 .summon_can_spawn_loot true .summon_monsters NightAlpha_OndeadMoney_A .summon_chances 1 .summon_limits 1 .summon_ranks 1234 .on_hit true .on_miss true .has_description false .summon_does_roll_initiatives 0 .apply_once true
+
+effect: .name "NightAlpha Shuffle TargetEGroup" 	.target "target_enemy_group" 	.shuffletarget .chance 100%		.on_hit true .on_miss false .apply_once true .can_apply_on_death true .has_description false
+effect: .name "NightAlpha Shuffle PerformerGroup" 	.target "performer_group" 	.shuffletarget .chance 100%		.on_hit true .on_miss false .apply_once true .can_apply_on_death true .has_description false
+
+effect: .name "NightAlpha MaxStun 1" .target "target" .curio_result_type "negative" .chance 80% .stun 1	.on_hit true .on_miss false .apply_once true .has_description false
+effect: .name "NightAlpha Summon5" .target "performer" .chance 5% .summon_count 1 .summon_can_spawn_loot true .summon_monsters NightAlpha_OndeadMax_A .summon_chances 1 .summon_limits 1 .summon_ranks 1234 .on_hit true .on_miss true .has_description false .summon_does_roll_initiatives 0 .apply_once true
+
+effect: .name "NightAlpha Summon6" .target "performer" .chance 100% .summon_count 1 .summon_can_spawn_loot false .summon_monsters NightAlpha_OndeadFox_A .summon_chances 1 .summon_limits 1 .summon_ranks 1234 .on_hit true .on_miss true .has_description false .summon_does_roll_initiatives 0 .apply_once true .can_apply_on_death false
+effect: .name "NightAlpha Summon7" .target "target" .chance 20% .summon_count 1 .summon_can_spawn_loot false .summon_monsters NightAlpha_OndeadFox_A .summon_chances 1 .summon_limits 1 .summon_ranks 1234 .on_hit true .on_miss true .has_description false .summon_does_roll_initiatives 0 .apply_once true .can_apply_on_death false
+
+effect: .name "NJGActor" .spawn_target_actor_base_class_id mikoF .target "target" .curio_result_type "positive" .chance 100% .actor_dot "mikoWake" .on_hit true .on_miss true .queue true .apply_once false
+effect: .name "NJGActor1" .spawn_target_actor_base_class_id mikoF .target "target" .curio_result_type "positive" .chance 100% .actor_dot "mikoWake1" .on_hit true .on_miss true .queue true .apply_once false
+effect: .name "NJGActor2" .spawn_target_actor_base_class_id mikoF .target "target" .curio_result_type "positive" .chance 100% .actor_dot "mikoWake2" .on_hit true .on_miss true .queue true .apply_once false
+
+effect: .name "NJGActor Aegis 1" .target "performer" .chance 100% .health_damage_blocks 1 .on_hit true .on_miss false .apply_once true .has_description true
+//针
+effect: .name "NightAlpha Steal DeathDoor 1"  .target "performer" .curio_result_type "positive" .chance 100% .steal_buff_source_type bsrc_deathsdoor_recovery .on_hit true .on_miss true .queue true .apply_once true .has_description false
+
+effect: .name "NightAlpha Group HealStress 15" .target "performer_group"  .chance 100% .healstress 15 .on_hit true .on_miss false .apply_once true .has_description false
+effect: .name "NightAlpha Dotheal 2" .target "performer_group" .chance 100% .dotHpHeal 2 .duration 3 .on_hit true .on_miss false .apply_once true .has_description false
+
+effect: .name "NightAlpha Self HealStress 10" .target "performer"  .chance 100% .healstress 10 .on_hit true .on_miss false .apply_once true .has_description true
+effect: .name "NightAlpha Self Buff" .target "performer"  .chance 100% .buff_ids NightAlpha_MaxHp5 .duration 7 .on_hit true .on_miss false .apply_once true .has_description true
+
+effect: .name "NightAlpha ZGBuff 2" .target "performer" .curio_result_type "negative" .chance 50% .buff_ids NightAlpha_MaxHpL3 .duration 1 .buff_duration_type quest_end .buff_source_type bsrc_town_event .apply_once true .on_hit true .on_miss false .has_description false .queue true
+
+effect: .name "NightAlpha Pull 3" .target "performer" .curio_result_type "negative" .chance 5000% .pull 3	.on_hit true .on_miss false .has_description false
+
+effect: .name "NightAlpha TrueDamage 5_1" .target "target" .chance 100% .health_damage 1 .on_hit true .on_miss false .apply_once true .has_description false .queue true
+effect: .name "NightAlpha TrueDamage 5_2" .target "target" .chance 100% .health_damage 1 .on_hit true .on_miss false .apply_once true .has_description false .queue true
+effect: .name "NightAlpha TrueDamage 5_3" .target "target" .chance 100% .health_damage 1 .on_hit true .on_miss false .apply_once true .has_description false .queue true
+effect: .name "NightAlpha TrueDamage 5_4" .target "target" .chance 100% .health_damage 1 .on_hit true .on_miss false .apply_once true .has_description false .queue true
+effect: .name "NightAlpha TrueDamage 5_5" .target "target" .chance 100% .health_damage 1 .on_hit true .on_miss false .apply_once true .has_description false .queue true
+effect: .name "NightAlpha TrueDamage 5_6" .target "target" .chance 100% .health_damage 1 .on_hit true .on_miss false .apply_once true .has_description false .queue true

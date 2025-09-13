@@ -1,0 +1,197 @@
+{
+   "quirk_act_outs":
+   [
+      {
+         "quirk_id" : "Love_Grade_X",
+         "combat_start_turn_act_outs":
+         [
+            { "id": "nothing", "data": { "number_value": 0.0, "string_value": "" }, "chance": 89},
+            { "id": "attack_friendly", "data": { "number_value": 0.20, "string_value": "jian_BUFF_T1" }, "chance": 1},
+            { "id": "stress_heal_self", "data": { "number_value": 0.0, "string_value": "jian_BUFFDMG_P1" }, "chance": 5},
+            { "id": "stress_heal_self", "data": { "number_value": 0.0, "string_value": "jian_BUFFDMG_P2" }, "chance": 3},
+            { "id": "stress_heal_self", "data": { "number_value": 0.0, "string_value": "jian_BUFFDMG_P3" }, "chance": 1},
+            { "id": "buff_random_party_member", "data": { "number_value": 0.0, "string_value": "jian_DEBUFF_P1" }, "chance": 1}
+         ],
+         "reaction_act_outs":
+         [
+            { "id": "comment_self_hit", "data":{ "effect": "jian_BUFFCRIT_P1" }, "chance": 0.10},
+            { "id": "comment_ally_attack_missed", "data":{ "effect": "jian_BUFFACC_T1" }, "chance": 0.10}
+         ]
+      },
+	  {
+         "quirk_id" : "Love_Grade_X2",
+         "combat_start_turn_act_outs":
+         [
+            { "id": "nothing", "data": { "number_value": 0.0, "string_value": "" }, "chance": 89},
+            { "id": "attack_friendly", "data": { "number_value": 0.20, "string_value": "jian_BUFF_T1" }, "chance": 1},
+            { "id": "stress_heal_self", "data": { "number_value": 0.0, "string_value": "jian_BUFFDMG_P1" }, "chance": 5},
+            { "id": "stress_heal_self", "data": { "number_value": 0.0, "string_value": "jian_BUFFDMG_P2" }, "chance": 3},
+            { "id": "stress_heal_self", "data": { "number_value": 0.0, "string_value": "jian_BUFFDMG_P3" }, "chance": 1},
+			{ "id": "buff_random_party_member", "data": { "number_value": 0.0, "string_value": "jian_BUFFCRIT_P2" }, "chance": 1}
+         ],
+         "reaction_act_outs":
+         [
+            { "id": "comment_self_hit", "data":{ "effect": "jian_BUFFCRIT_P1" }, "chance": 0.10},
+            { "id": "comment_ally_attack_missed", "data":{ "effect": "jian_BUFFACC_T1" }, "chance": 0.10}
+         ]
+      },
+      {
+         "quirk_id" : "Love_Grade_Y",
+         "combat_start_turn_act_outs":
+         [
+            { "id": "nothing", "data": { "number_value": 0.0, "string_value": "" }, "chance": 84},
+            { "id": "stress_heal_self", "data": { "number_value": 0.0, "string_value": "dun_DEBUFF_P1" }, "chance": 1},
+            { "id": "buff_random_party_member", "data": { "number_value": 0.0, "string_value": "dun_BUFFPROT_PG1" }, "chance": 15}
+         ],
+         "reaction_act_outs":
+         [
+            { "id": "comment_self_hit", "data":{ "effect": "dun_YUHE_P1" }, "chance": 0.10},
+            { "id": "comment_ally_hit", "data":{ "effect": "Guard 1" }, "chance": 0.10},
+            { "id": "comment_ally_hit", "data":{ "effect": "dun_GEDANG_T1" }, "chance": 0.01}
+         ]
+      },
+	  {
+         "quirk_id" : "Love_Grade_Y2",
+         "combat_start_turn_act_outs":
+         [
+            { "id": "nothing", "data": { "number_value": 0.0, "string_value": "" }, "chance": 85},
+            { "id": "buff_random_party_member", "data": { "number_value": 0.0, "string_value": "dun_BUFFPROT_PG1" }, "chance": 15}
+         ],
+         "reaction_act_outs":
+         [
+            { "id": "comment_self_hit", "data":{ "effect": "dun_YUHE_P1" }, "chance": 0.10},
+			{ "id": "comment_self_hit", "data":{ "effect": "dun_GEDANG_P1" }, "chance": 0.05},
+            { "id": "comment_ally_hit", "data":{ "effect": "Guard 1" }, "chance": 0.10},
+            { "id": "comment_ally_hit", "data":{ "effect": "dun_GEDANG_T1" }, "chance": 0.01}
+         ]
+      },
+      {
+         "quirk_id" : "Love_Grade_Z",
+         "combat_start_turn_act_outs":
+         [
+            { "id": "nothing", "data": { "number_value": 0.0, "string_value": "" }, "chance": 75},
+            { "id": "attack_friendly", "data": { "number_value": 0.20, "string_value": "STUN 3" }, "chance": 1},
+            { "id": "stress_heal_self", "data": { "number_value": 0.0, "string_value": "zhang_BUFFSTUN_P1" }, "chance": 8},
+            { "id": "stress_heal_self", "data": { "number_value": 0.0, "string_value": "zhang_BUFFBLEED_P1" }, "chance": 8},
+            { "id": "stress_heal_self", "data": { "number_value": 0.0, "string_value": "zhang_BUFFPOISON_P1" }, "chance": 8}
+         ],
+         "reaction_act_outs":
+         [
+            { "id": "comment_self_hit", "data":{ "effect": "STUN 5" }, "chance": 0.01},
+            { "id": "comment_ally_hit", "data":{ "effect": "zhang_CURE_T1" }, "chance": 0.10}
+         ]
+      },
+	  {
+         "quirk_id" : "Love_Grade_Z2",
+         "combat_start_turn_act_outs":
+         [
+            { "id": "nothing", "data": { "number_value": 0.0, "string_value": "" }, "chance": 76},
+            { "id": "stress_heal_self", "data": { "number_value": 0.0, "string_value": "zhang_BUFFSTUN_P1" }, "chance": 8},
+            { "id": "stress_heal_self", "data": { "number_value": 0.0, "string_value": "zhang_BUFFBLEED_P1" }, "chance": 8},
+            { "id": "stress_heal_self", "data": { "number_value": 0.0, "string_value": "zhang_BUFFPOISON_P1" }, "chance": 8}
+         ],
+         "reaction_act_outs":
+         [
+            { "id": "comment_self_hit", "data":{ "effect": "STUN 6" }, "chance": 0.05},
+            { "id": "comment_ally_hit", "data":{ "effect": "zhang_CURE_T1" }, "chance": 0.10}
+         ]
+      },
+      {
+         "quirk_id" : "Love_Grade_M",
+         "combat_start_turn_act_outs":
+         [
+            { "id": "nothing", "data": { "number_value": 0.0, "string_value": "" }, "chance": 82},
+            { "id": "change_pos", "data": { "number_value": 1.0, "string_value": "" }, "chance": 1},
+            { "id": "stress_heal_self", "data": { "number_value": 0.0, "string_value": "shu_HEALSTRESS_PG1" }, "chance": 8},
+            { "id": "buff_random_party_member", "data": { "number_value": 0.0, "string_value": "shu_HEALHP_PG1" }, "chance": 8},
+            { "id": "buff_party", "data": { "number_value": 0.0, "string_value": "shu_BAN_TG1" }, "chance": 1}
+         ],
+         "reaction_act_outs":
+         [
+            { "id": "comment_self_hit", "data":{ "effect": "shu_BUFFDEF_P1" }, "chance": 0.10},
+			{ "id": "comment_self_hit", "data":{ "effect": "shu_HEAL_P1" }, "chance": 0.01}
+         ]
+      },
+	  {
+         "quirk_id" : "Love_Grade_M2",
+         "combat_start_turn_act_outs":
+         [
+            { "id": "nothing", "data": { "number_value": 0.0, "string_value": "" }, "chance": 83},
+            { "id": "stress_heal_self", "data": { "number_value": 0.0, "string_value": "shu_HEALSTRESS_PG1" }, "chance": 8},
+            { "id": "buff_random_party_member", "data": { "number_value": 0.0, "string_value": "shu_HEALHP_PG1" }, "chance": 8},
+            { "id": "buff_party", "data": { "number_value": 0.0, "string_value": "shu_BAN_TG1" }, "chance": 1}
+         ],
+         "reaction_act_outs":
+         [
+            { "id": "comment_self_hit", "data":{ "effect": "shu_BUFFDEF_P1" }, "chance": 0.10},
+			{ "id": "comment_self_hit", "data":{ "effect": "shu_HEAL_P1" }, "chance": 0.01},
+			{ "id": "comment_ally_hit", "data":{ "effect": "shu_HEAL_T1" }, "chance": 0.05}
+         ]
+      },
+      {
+         "quirk_id" : "Love_Grade_O",
+         "combat_start_turn_act_outs":
+         [
+            { "id": "nothing", "data": { "number_value": 0.0, "string_value": "" }, "chance": 66},
+            { "id": "mark_self", "data": { "number_value": 0.0, "string_value": "Mark Self" }, "chance": 1},
+			{ "id": "buff_random_party_member", "data": { "number_value": 0.0, "string_value": "chi_TIANSHI_T1" }, "chance": 3},
+            { "id": "buff_party", "data": { "number_value": 0.0, "string_value": "chi_BUFFDMG_T1" }, "chance": 6},
+			{ "id": "buff_party", "data": { "number_value": 0.0, "string_value": "chi_BUFFACC_T1" }, "chance": 6},
+			{ "id": "buff_party", "data": { "number_value": 0.0, "string_value": "chi_BUFFSPD_T1" }, "chance": 6},
+			{ "id": "buff_party", "data": { "number_value": 0.0, "string_value": "chi_BUFFPROT_T1" }, "chance": 6},
+			{ "id": "buff_party", "data": { "number_value": 0.0, "string_value": "chi_BUFFCRIT_T1" }, "chance": 6}
+         ],
+         "reaction_act_outs":
+         [
+            { "id": "comment_ally_hit", "data":{ "effect": "chi_CLEAR_T1" }, "chance": 0.10},
+			{ "id": "comment_ally_missed", "data":{ "effect": "chi_TIANSHI_T2" }, "chance": 0.02},
+			{ "id": "comment_ally_attack_hit", "data":{ "effect": "chi_TIANSHI_T3" }, "chance": 0.02}
+         ]
+      },
+      {
+         "quirk_id" : "Love_Grade_O2",
+         "combat_start_turn_act_outs":
+         [
+            { "id": "nothing", "data": { "number_value": 0.0, "string_value": "" }, "chance": 64},
+			{ "id": "buff_random_party_member", "data": { "number_value": 0.0, "string_value": "chi_TIANSHI_T1" }, "chance": 6},
+            { "id": "buff_party", "data": { "number_value": 0.0, "string_value": "chi_BUFFDMG_T1" }, "chance": 6},
+			{ "id": "buff_party", "data": { "number_value": 0.0, "string_value": "chi_BUFFACC_T1" }, "chance": 6},
+			{ "id": "buff_party", "data": { "number_value": 0.0, "string_value": "chi_BUFFSPD_T1" }, "chance": 6},
+			{ "id": "buff_party", "data": { "number_value": 0.0, "string_value": "chi_BUFFPROT_T1" }, "chance": 6},
+			{ "id": "buff_party", "data": { "number_value": 0.0, "string_value": "chi_BUFFCRIT_T1" }, "chance": 6}
+         ],
+         "reaction_act_outs":
+         [
+            { "id": "comment_ally_hit", "data":{ "effect": "chi_CLEAR_T1" }, "chance": 0.10},
+			{ "id": "comment_ally_missed", "data":{ "effect": "chi_TIANSHI_T2" }, "chance": 0.05},
+			{ "id": "comment_ally_attack_hit", "data":{ "effect": "chi_TIANSHI_T3" }, "chance": 0.05}
+         ]
+      },
+      {
+         "quirk_id" : "Love_Grade_N",
+         "combat_start_turn_act_outs":
+         [
+		    { "id": "nothing", "data": { "number_value": 0.0, "string_value": "" }, "chance": 0},
+            { "id": "random_command", "data": { "number_value": 0.0, "string_value": "" }, "chance": 1},
+            { "id": "attack_self", "data": { "number_value": 0.05,"string_value": "gu_BUFF_P1" }, "chance": 99}
+         ],
+         "reaction_act_outs":
+         [
+            { "id": "comment_self_hit", "data":{ "effect": "gu_HEAL_P1" }, "chance": 0.99}
+         ]
+      },
+	  {
+         "quirk_id" : "Love_Grade_N2",
+         "combat_start_turn_act_outs":
+         [
+		    { "id": "nothing", "data": { "number_value": 0.0, "string_value": "" }, "chance": 0},
+            { "id": "stress_heal_self", "data": { "number_value": 0.0, "string_value": "gu_BUFF_P1" }, "chance": 99},
+			{ "id": "buff_party", "data": { "number_value": 0.0, "string_value": "gu_DEBUFF_TG1" }, "chance": 1}
+         ],
+         "reaction_act_outs":
+         [
+            { "id": "comment_self_hit", "data":{ "effect": "gu_HEAL_P1" }, "chance": 0.99}
+         ]
+      }
+   ]
+}

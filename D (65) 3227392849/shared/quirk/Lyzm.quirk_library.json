@@ -1,0 +1,178 @@
+{
+  "quirks": [
+    {
+      "id": "LieRiZhuoXin",
+      "show_explicit_buff_description": true,
+      "show_flavor_description": false,
+      "show_explicit_curio_tag_description": false,
+      "random_chance": 0,
+      "is_positive": false,
+      "is_disease": false,
+      "classification": "mental",
+      "incompatible_quirks": [
+        ""
+      ],
+      "curio_tag": "",
+      "curio_tag_chance": 0.0,
+      "keep_loot": false,
+      "buffs": [
+        "LieRiZhuoXin-1",
+        "LieRiZhuoXin-2",
+        "LieRiZhuoXin-3",
+        "LieRiZhuoXin-4",
+        "LieRiZhuoXin-5",
+        "LieRiZhuoXin-6"
+      ],
+      "can_modify_in_activity": true,
+      "can_remove_with_camping_skill": false,
+      "can_be_replaced_by_new_quirk": false
+    },
+    {
+      "id": "KongRiZheng",
+      "show_explicit_buff_description": true,
+      "show_flavor_description": true,
+      "show_explicit_curio_tag_description": false,
+      "random_chance": 0,
+      "is_positive": false,
+      "is_disease": true,
+      "classification": "mental",
+      "incompatible_quirks": [
+        ""
+      ],
+      "buffs": [
+        "KongRiZheng-1",
+        "KongRiZheng-2",
+        "KongRiZheng-3"
+      ],
+      "can_modify_in_activity": true,
+      "can_remove_with_camping_skill": false,
+      "can_be_replaced_by_new_quirk": false
+    },
+
+    {
+      "id": "LieYangZhiMou",
+      "show_explicit_buff_description": true,
+      "show_flavor_description": true,
+      "show_explicit_curio_tag_description": false,
+      "random_chance": 0,
+      "is_positive": true,
+      "is_disease": false,
+      "classification": "physical",
+      "incompatible_quirks": [
+        ""
+      ],
+      "curio_tag": "",
+      "curio_tag_chance": 0.0,
+      "keep_loot": false,
+      "buffs": [
+        "LieYangZhiMou-1",
+        "LieYangZhiMou-2"
+      ],
+      "can_modify_in_activity": true,
+      "can_remove_with_camping_skill": false,
+      "can_be_replaced_by_new_quirk": false
+    },
+
+    {
+      "id": "GaoTianLiSi",
+      "show_explicit_buff_description": true,
+      "show_flavor_description": true,
+      "show_explicit_curio_tag_description": false,
+      "random_chance": 0,
+      "is_positive": true,
+      "is_disease": false,
+      "classification": "physical",
+      "incompatible_quirks": [
+        ""
+      ],
+      "curio_tag": "",
+      "curio_tag_chance": 0.0,
+      "keep_loot": false,
+      "buffs": [
+        "GaoTianLiSi-1",
+        "GaoTianLiSi-2",
+        "GaoTianLiSi-3",
+        "GaoTianLiSi-4",
+        "GaoTianLiSi-5"
+      ],
+      "can_modify_in_activity": true,
+      "can_remove_with_camping_skill": false,
+      "can_be_replaced_by_new_quirk": false
+    },
+
+    {
+      "id": "JingShenLiuLi",
+      "show_explicit_buff_description": true,
+      "show_flavor_description": true,
+      "show_explicit_curio_tag_description": false,
+      "random_chance": 0,
+      "is_positive": true,
+      "is_disease": false,
+      "classification": "physical",
+      "incompatible_quirks": [
+        ""
+      ],
+      "curio_tag": "",
+      "curio_tag_chance": 0.0,
+      "keep_loot": false,
+      "buffs": [
+        "JingShenLiuLi-1",
+        "JingShenLiuLi-2",
+        "JingShenLiuLi-3",
+        "JingShenLiuLi-4",
+        "JingShenLiuLi-5"
+      ],
+      "can_modify_in_activity": true,
+      "can_remove_with_camping_skill": false,
+      "can_be_replaced_by_new_quirk": false
+    },
+    {
+      "id": "MoLuNiNan",
+      "show_explicit_buff_description": true,
+      "show_flavor_description": true,
+      "show_explicit_curio_tag_description": false,
+      "random_chance": 0,
+      "is_positive": true,
+      "is_disease": false,
+      "classification": "mental",
+      "incompatible_quirks": [
+        ""
+      ],
+      "curio_tag": "",
+      "curio_tag_chance": 0.0,
+      "keep_loot": false,
+      "buffs": [
+        "MoLuNiNan-1",
+        "MoLuNiNan-2",
+        "MoLuNiNan-3"
+
+      ],
+      "can_modify_in_activity": true,
+      "can_remove_with_camping_skill": false,
+      "can_be_replaced_by_new_quirk": false
+    },
+    {
+      "id": "JinSeLiMing",
+      "show_explicit_buff_description": true,
+      "show_flavor_description": true,
+      "show_explicit_curio_tag_description": false,
+      "random_chance": 0,
+      "is_positive": true,
+      "is_disease": false,
+      "classification": "physical",
+      "incompatible_quirks": [
+        ""
+      ],
+      "curio_tag": "",
+      "curio_tag_chance": 0.0,
+      "keep_loot": false,
+      "buffs": [
+        "JinSeLiMing-1",
+        "JinSeLiMing-2"
+      ],
+      "can_modify_in_activity": true,
+      "can_remove_with_camping_skill": false,
+      "can_be_replaced_by_new_quirk": false
+    }
+  ]
+}

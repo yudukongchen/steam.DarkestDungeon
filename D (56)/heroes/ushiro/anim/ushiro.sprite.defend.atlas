@@ -1,0 +1,27 @@
+
+ushiro.sprite.defend.png
+size: 1260,710
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+defend
+  rotate: true
+  xy: 2, 2
+  size: 706, 804
+  orig: 706, 804
+  offset: 0, 0
+  index: -1
+shadow
+  rotate: false
+  xy: 808, 123
+  size: 143, 25
+  orig: 143, 25
+  offset: 0, 0
+  index: -1
+skill6
+  rotate: false
+  xy: 808, 150
+  size: 450, 558
+  orig: 450, 558
+  offset: 0, 0
+  index: -1

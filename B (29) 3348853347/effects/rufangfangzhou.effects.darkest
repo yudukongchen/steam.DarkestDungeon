@@ -1,0 +1,103 @@
+//写真集
+effect: .name "xiezhenji" .target "performer" .item 1 .chance 100% .disease quirks_Xiezhen .heal 5 .healstress 5 .on_hit true .on_miss true .queue true
+
+effect: .name "xiezhenji1" .target "performer" .item 1 .chance 100% .disease quirks_Xiezhen1 .heal 3 .healstress 3 .on_hit true .on_miss true .queue true
+
+effect: .name "xiezhenji2" .target "performer" .item 1 .chance 100% .disease quirks_Xiezhen2 .heal 2 .healstress 2 .on_hit true .on_miss true .queue true
+
+effect: .name "xiezhenji3" .target "performer" .item 1 .chance 100% .disease quirks_Xiezhen3 .heal 5 .healstress 5 .on_hit true .on_miss true .queue true
+
+effect: .name "xiezhenji4" .target "performer" .item 1 .chance 100% .disease quirks_Xiezhen4 .heal 5 .healstress 5 .on_hit true .on_miss true .queue true
+
+effect: .name "xiezhenji5" .target "performer" .item 1 .chance 100% .disease quirks_Xiezhen5 .heal 5 .healstress 5 .on_hit true .on_miss true .queue true
+
+effect: .name "xiezhenji6" .target "performer" .item 1 .chance 100% .disease quirks_Xiezhen6 .heal 5 .healstress 5 .on_hit true .on_miss true .queue true
+
+effect: .name "xiezhenji7" .target "performer" .item 1 .chance 100% .disease quirks_Xiezhen7 .heal 3 .healstress 3 .on_hit true .on_miss true .queue true
+
+effect: .name "xiezhenji8" .target "performer" .item 1 .chance 100% .disease quirks_Xiezhen8 .heal 2 .healstress 2 .on_hit true .on_miss true .queue true
+
+effect: .name "xiezhenji9" .target "performer" .item 1 .chance 100% .disease quirks_Xiezhen9 .heal 2 .healstress 2 .on_hit true .on_miss true .queue true
+
+effect: .name "xiezhenji10" .target "performer" .item 1 .chance 100% .disease quirks_Xiezhen10 .heal 2 .healstress 2 .on_hit true .on_miss true .queue true
+
+effect: .name "xiezhenji11" .target "performer" .item 1 .chance 100% .disease quirks_Xiezhen11 .heal 2 .healstress 2 .on_hit true .on_miss true .queue true
+
+effect: .name "xiezhenji12" .target "performer" .item 1 .chance 100% .disease quirks_Xiezhen12 .heal 5 .healstress 5 .on_hit true .on_miss true .queue true
+
+effect: .name "xiezhenji13" .target "performer" .item 1 .chance 100% .disease quirks_Xiezhen13 .heal 2 .healstress 2 .on_hit true .on_miss true .queue true
+
+effect: .name "xiezhenji14" .target "performer" .item 1 .chance 100% .disease quirks_Xiezhen14 .heal 2 .healstress 2 .on_hit true .on_miss true .queue true
+
+effect: .name "xiezhenji15" .target "performer" .item 1 .chance 100% .disease quirks_Xiezhen15 .heal 5 .healstress 5 .on_hit true .on_miss true .queue true
+
+//昏睡花束
+
+effect: .name "Sleepy" .target "performer" .item 1 .chance 1000% .use_item_id firewood .use_item_type supply .on_hit true .on_miss true .queue true
+
+//芙蓉
+effect: .name "Furong_att1" .target "performer_group_other" .curio_result_type "positive" .chance 100% .heal_percent 0.07 .on_hit true .on_miss false .apply_once true .queue true .has_description false
+effect: .name "Furong_att2" .target "target" .curio_result_type "negative" .chance 90% .dotPoison 2 .duration 3 .on_hit false .on_miss true .apply_once false .queue true .has_description false
+
+//羽毛笔
+effect: .name "Yumaobi_att1" .target "target_group" .curio_result_type "negative" .chance 100% .health_damage 2 .on_hit true .on_miss false .apply_once true .queue true  .has_description false
+effect: .name "Yumaobi_att2" .target "performer" .curio_result_type "positive" .chance 100% .buff_ids Yumaobi_att_buff_1 Yumaobi_att_buff_2 Yumaobi_att_buff_3 .duration 3 .on_hit true .on_miss false .apply_once true .queue true  .has_description false
+
+//埃拉托
+effect: .name "Ailatuo_att" .target "target" .curio_result_type "negative" .chance 105% .stun 1 .on_hit true .on_miss false .apply_once true .queue true  .has_description false
+
+//幽灵鲨
+effect: .name "Youlingsha_att2" .target "performer" .curio_result_type "positive" .chance 100% .buff_ids DMGH-15 DMGL-15 .duration 4 .on_hit true .on_miss false .apply_once true .queue true  .has_description false
+effect: .name "Youlingsha_att3" .target "performer" .chance 5% .disease quirks_Xiezhen17 .on_hit true .on_miss false .queue true .has_description false .apply_once true
+
+//肥鸭
+effect: .name "Feiyameita_att1" .target "performer" .curio_result_type "negative" .chance 100% .health_damage 3 .on_hit true .on_miss true .apply_once true .queue true  .has_description false
+
+//卡涅利安
+effect: .name "Kanielian_att1" .target "performer" .curio_result_type "positive" .chance 100% .buff_ids Kanielian_att_buff_1 .duration 5 .on_hit true .on_miss false .apply_once true .queue true .has_description false
+effect: .name "Kanielian_att2" .target "performer" .curio_result_type "positive" .chance 100% .buff_ids Kanielian_att_buff_2 .duration 5 .on_hit true .on_miss false .apply_once true .queue true .has_description false
+
+//华法琳
+effect: .name "Huafalin_att1" .target "performer_group" .curio_result_type "positive" .chance 100% .buff_ids Huafalin_att_buff_1 .duration 2 .on_hit true .on_miss false .apply_once true .queue true
+effect: .name "Huafalin_att2" .target "performer_group" .curio_result_type "positive" .chance 100% .buff_ids Huafalin_att_buff_2 .duration 2 .on_hit true .on_miss false .apply_once true .queue true
+effect: .name "Huafalin_att3" .target "performer_group" .curio_result_type "positive" .chance 80% .dotBleed 1 .duration 3 .on_hit true .on_miss false .apply_once true .queue true
+
+
+//莫斯提玛
+effect: .name "Mositima_att1" .target "target_group" .curio_result_type "negative" .chance 90% .stun 1 .on_hit false .on_miss true .apply_once true .queue true  .has_description false
+effect: .name "Mositima_att2" .target "target_group" .curio_result_type "negative" .chance 300% .buff_ids Mositima_att_buff_1 .duration 10 .on_hit true .on_miss false .apply_once true .queue true .has_description false
+effect: .name "Mositima_att3" .target "performer_group" .curio_result_type "positive" .chance 6% .initiative_change 1 .on_hit true .on_miss true .apply_once true .queue false   .has_description false
+
+//安洁莉娜
+effect: .name "Anjielina_att1" .target "target_group" .curio_result_type "negative" .chance 180% .buff_ids Anjielina_att_buff_1 .duration 3 .on_hit true .on_miss false .apply_once true .queue true  .has_description false
+effect: .name "Anjielina_att2" .target "target" .curio_result_type "negative" .chance 300% .buff_ids Anjielina_att_buff_2 .duration 5 .on_hit true .on_miss true .apply_once true .queue true  .has_description false
+effect: .name "Anjielina_att2" .target "target" .curio_result_type "negative" .chance 300% .buff_ids Anjielina_att_buff_4 .duration 5 .on_hit true .on_miss true .apply_once true .queue true  .has_description false
+effect: .name "Anjielina_att3" .target "target" .curio_result_type "negative" .chance 300% .buff_ids Anjielina_att_buff_3 .duration 5 .on_hit true .on_miss true .apply_once true .queue true  .has_description false
+effect: .name "Anjielina_att4" .target "target_group" .curio_result_type "negative" .chance 180% .buff_ids Anjielina_att_buff_5 .duration 3 .on_hit true .on_miss false .apply_once true .queue true  .has_description false
+
+//瑕光
+effect: .name "Blemishine_att1" .target "performer_group_other" .curio_result_type "positive" .chance 100% .heal_percent 0.08 .on_hit true .on_miss false .apply_once true .queue true
+effect: .name "Blemishine_att2" .target "performer_group_other" .curio_result_type "positive" .chance 90% .heal 5 .on_hit true .on_miss false .apply_once true .queue true
+effect: .name "Blemishine_att3" .target "performer_group_other" .curio_result_type "positive" .chance 100% .unstun 1 .on_hit true .on_miss true .apply_once true .queue true
+
+//伊内丝
+effect: .name "Ines_att1" .target "target_group" .curio_result_type "negative" .chance 100% .unstealth 1 .on_hit true .on_miss true .apply_once true .queue true
+effect: .name "Ines_att2" .target "target" .curio_result_type "negative" .chance 100% .shuffletarget .on_hit true .on_miss false .apply_once true .queue true
+
+//拉普兰德
+effect: .name "Lappland_att1" .target "target" .chance 500% .buff_ids Lappland_att_buff_1 .duration 2 .on_hit true .on_miss false .apply_once true .queue true  .has_description false
+effect: .name "Lappland_att2" .target "target" .chance 500% .buff_ids Lappland_att_buff_2 .duration 2 .on_hit true .on_miss false .apply_once true .queue true  .has_description false
+
+//焰影苇草
+effect: .name "Reed_att1" .target "performer_group" .curio_result_type "positive" .chance 100% .dotHpHeal 2 .duration 2 .on_hit true .on_miss false .apply_once false .queue true  .has_description false
+effect: .name "Reed_att2" .target "target_group" .curio_result_type "negative" .chance 200% .dotPoison 2 .duration 2 .on_hit true .on_miss false .apply_once false .queue true  .has_description false
+effect: .name "Reed_att3" .target "target" .chance 500% .buff_ids Reed_att_buff_3 .duration 2 .on_hit true .on_miss false .apply_once true .queue true  .has_description false
+effect: .name "Reed_att4" .target "target" .chance 180% .buff_ids Reed_att_buff_4 .duration 2 .on_hit true .on_miss false .apply_once true .queue true  .has_description false
+
+//缄默德克萨斯
+effect: .name "Texas_att1" .target "target_group" .curio_result_type "negative" .chance 0% .stun 1 .on_hit true .on_miss false .apply_once true .queue true .has_description false
+effect: .name "Texas_kill" .target "performer" .curio_result_type "positive" .chance 100% .heal_percent 0.25 .on_hit true .on_miss false .queue true  .has_description false .has_description false
+
+//狮蝎
+effect: .name "Shixie_att1" .target "target" .curio_result_type "negative" .chance 1000% .dotPoison 1.duration 3 .on_hit true .on_miss false .apply_once true .queue true .has_description false
+effect: .name "Shixie_att2" .target "target" .curio_result_type "negative" .chance 100% .tag 1 .duration 3 .on_hit true .on_miss false .apply_once true .queue true .has_description false

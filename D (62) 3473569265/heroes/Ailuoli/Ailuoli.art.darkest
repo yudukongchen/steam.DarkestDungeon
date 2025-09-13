@@ -1,0 +1,27 @@
+commonfx: .deathfx death_medium
+
+weapon: .name "Ailuoli_weapon_0" .icon "eqp_weapon_0.png"
+weapon: .name "Ailuoli_weapon_1" .icon "eqp_weapon_1.png"
+weapon: .name "Ailuoli_weapon_2" .icon "eqp_weapon_2.png"
+weapon: .name "Ailuoli_weapon_3" .icon "eqp_weapon_3.png"
+weapon: .name "Ailuoli_weapon_4" .icon "eqp_weapon_4.png"
+
+armour: .name "Ailuoli_armour_0" .icon "eqp_armour_0.png"
+armour: .name "Ailuoli_armour_1" .icon "eqp_armour_1.png"
+armour: .name "Ailuoli_armour_2" .icon "eqp_armour_2.png"
+armour: .name "Ailuoli_armour_3" .icon "eqp_armour_3.png"
+armour: .name "Ailuoli_armour_4" .icon "eqp_armour_4.png"
+
+combat_skill: .id "Ailuoli_Skill_1" .icon "1" .anim "attackSK1" .targchestfx "blood_splatter" .condensed_tooltip_stats true
+combat_skill: .id "Ailuoli_Skill_2" .icon "2" .anim "attackSK2" .targchestfx "blood_splatter" .condensed_tooltip_stats true
+combat_skill: .id "Ailuoli_Skill_3" .icon "3" .anim "attackSK3" .targchestfx "blood_splatter" .condensed_tooltip_stats true
+combat_skill: .id "Ailuoli_Skill_4" .icon "4" .anim "attackSK4" .condensed_tooltip_stats true .custom_target_anim defend
+combat_skill: .id "Ailuoli_Skill_5" .icon "5" .anim "attackSK5" .condensed_tooltip_stats true
+combat_skill: .id "Ailuoli_Skill_6" .icon "6" .anim "attackSK6" .condensed_tooltip_stats true
+combat_skill: .id "Ailuoli_Skill_7" .icon "7" .anim "attackSK7" .targchestfx "blood_splatter" .condensed_tooltip_stats true
+
+riposte_skill: .id "riposte1" .anim "attackRIP"
+combat_move_skill: .id "move" .icon "generic_move" .anim "combat"
+
+act_out_display: .attack_friendly_anim "attackSK1" .targchestfx "blood_splatter"
+

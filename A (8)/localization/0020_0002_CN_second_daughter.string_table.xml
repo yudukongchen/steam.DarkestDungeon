@@ -1,0 +1,175 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<root>
+	<language id="schinese">
+		<entry id="hero_class_name_second_daughter"><![CDATA[第二女儿[战争]]]></entry>
+		
+
+		
+		<entry id="combat_skill_name_second_daughter_demoralize"><![CDATA[堕落一击]]></entry>
+		<entry id="combat_skill_name_second_daughter_supremacy"><![CDATA[霸权实施]]></entry>
+		<entry id="combat_skill_name_second_daughter_inner_desire"><![CDATA[共同之愿]]></entry>
+		<entry id="combat_skill_name_second_daughter_verdict"><![CDATA[裁决]]></entry>
+        <entry id="combat_skill_name_second_daughter_disruptor"><![CDATA[平衡粉碎]]></entry>
+		<entry id="combat_skill_name_second_daughter_unlimited_blades"><![CDATA[无限剑制]]></entry>
+		<entry id="combat_skill_name_second_daughter_longilus"><![CDATA[朗基努斯之伤]]></entry>
+		<entry id="combat_skill_name_second_daughter_move"><![CDATA[移动]]></entry>
+		
+		<entry id="upgrade_tree_name_second_daughter.demoralize"><![CDATA[堕落一击]]></entry>
+		<entry id="upgrade_tree_name_second_daughter.supremacy"><![CDATA[霸权实施]]></entry>
+		<entry id="upgrade_tree_name_second_daughter.inner_desire"><![CDATA[共同之愿]]></entry>
+		<entry id="upgrade_tree_name_second_daughter.verdict"><![CDATA[裁决]]></entry>
+		<entry id="upgrade_tree_name_second_daughter.disruptor"><![CDATA[平衡粉碎]]></entry>
+		<entry id="upgrade_tree_name_second_daughter.unlimited_blades"><![CDATA[无限剑制]]></entry>
+		<entry id="upgrade_tree_name_second_daughter.longilus"><![CDATA[朗基努斯之伤]]></entry>
+		<entry id="upgrade_tree_name_second_daughter.second_father1"><![CDATA[战争血统]]></entry>
+
+		<entry id="second_daughter_weapon_0"><![CDATA[失落之剑]]></entry>
+   		<entry id="second_daughter_weapon_1"><![CDATA[失落鼓舞之剑]]></entry>
+		<entry id="second_daughter_weapon_2"><![CDATA[血红鼓舞之剑]]></entry>
+		<entry id="second_daughter_weapon_3"><![CDATA[战争鼓舞之剑]]></entry>
+		<entry id="second_daughter_weapon_4"><![CDATA[战争之剑]]></entry>
+
+		<entry id="upgrade_tree_name_second_daughter.weapon"><![CDATA[血红之剑]]></entry>
+
+		<entry id="second_daughter_armour_0"><![CDATA[战争传承]]></entry>
+		<entry id="second_daughter_armour_1"><![CDATA[战争之血]]></entry>
+		<entry id="second_daughter_armour_2"><![CDATA[战争血统]]></entry>
+		<entry id="second_daughter_armour_3"><![CDATA[战争纽带]]></entry>
+		<entry id="second_daughter_armour_4"><![CDATA[第二天启]]></entry>
+
+		<entry id="upgrade_tree_name_second_daughter.armour"><![CDATA[战争血统]]></entry>
+
+		<entry id="effect_tooltip_steal_stress_dot"><![CDATA[转移{colour_start|stress}惊恐{colour_end}]]></entry>
+        <entry id="buff_stat_tooltip_activity_side_effect_chance_second_last_all_battle"><![CDATA[持续整场战斗.]]></entry>
+
+		<entry id="str_ui_entering_second_align_father1"><![CDATA[吾父之盟]]></entry>
+		<entry id="str_quirk_name_second_align_father1"><![CDATA[吾父之血]]></entry>
+		<entry id="str_quirk_description_second_align_father1"><![CDATA[与“吾父之血”的盟约已经确立.]]></entry>
+
+		<entry id="quirk_transition_second_align_father1_to_second_align_father2"><![CDATA[我的血液，它的纯洁在我心中沸腾.]]></entry>
+
+
+		<entry id="str_ui_entering_second_align_father2"><![CDATA[常伴吾父]]></entry>
+		<entry id="str_quirk_name_second_align_father2"><![CDATA[吾父血统]]></entry>
+		<entry id="str_quirk_description_second_align_father2"><![CDATA["吾父之血" 吐息.]]></entry>
+		
+       
+       	<entry id="quirk_transition_second_align_father3_to_second_align_father3"><![CDATA[我已经回到你身边了，父亲.]]></entry>
+
+
+		<entry id="str_ui_entering_second_align_father3"><![CDATA[常伴吾父]]></entry>
+		<entry id="str_quirk_name_second_align_father3"><![CDATA[吾父之女]]></entry>
+		<entry id="str_quirk_description_second_align_father3"><![CDATA[她的血液在跳动，她的命运现在已经决定了.]]></entry>
+
+        <entry id="second_daughter+str_critbyhero"><![CDATA[这些伤疤渴望你的爱抚已久~♪]]></entry>
+        <entry id="second_daughter+str_critbyhero"><![CDATA[为了束缚我们的命运，该死的星星拥有什么~♪]]></entry>
+        <entry id="second_daughter+str_critbyhero"><![CDATA[把我的心撕开，然后你的爱表白~♪]]></entry>
+        <entry id="second_daughter+str_critbyhero"><![CDATA[一种我们都要为之赎罪的曲折的命运~♪]]></entry>
+        <entry id="second_daughter+str_critbyhero"><![CDATA[你在清晨逃离我的梦~♪]]></entry>
+        <entry id="second_daughter+str_critbyhero"><![CDATA[你的气味,有淡淡浆果焦油,淡紫色的甜的味道~♪]]></entry>
+        <entry id="second_daughter+str_critbyhero"><![CDATA[梦见乌鸦锁缠绕，暴风雨~♪]]></entry>
+        <entry id="second_daughter+str_critbyhero"><![CDATA[紫罗兰色的眼睛，闪烁着你哭泣的光芒~♪]]></entry>
+        <entry id="second_daughter+str_critbyhero"><![CDATA[我将追随那只狼进入风暴~♪]]></entry>
+        <entry id="second_daughter+str_critbyhero"><![CDATA[为了找到你的心，那是热情的无家者~♪]]></entry>
+        <entry id="second_daughter+str_critbyhero"><![CDATA[愤怒不断增长，变成顽石~♪]]></entry>
+        <entry id="second_daughter+str_critbyhero"><![CDATA[在寒冷中拥你入怀~♪]]></entry>
+        <entry id="second_daughter+str_critbyhero"><![CDATA[我不知道命运是否会让我们合而为一~♪]]></entry>
+        <entry id="second_daughter+str_critbyhero"><![CDATA[或者，是否我们会被爱情的盲目的机会束缚~♪]]></entry>
+        <entry id="second_daughter+str_critbyhero"><![CDATA[当一切开始的时候，我低声地许了个愿~♪]]></entry>
+        <entry id="second_daughter+str_critbyhero"><![CDATA[它是否产生了一段你可能永远找不到的爱情?~♪]]></entry>
+
+       
+
+	    <entry id="str_affliction_name_narcissistic"><![CDATA[战争后裔]]></entry>
+	    <entry id="second_daughter+str_afflicted_narcissistic"><![CDATA[神性称为肉体……见证我,凡人.]]></entry>
+	    <entry id="second_daughter+str_afflicted_narcissistic"><![CDATA[在战争之女面前迎接你的审判.]]></entry>
+	    <entry id="second_daughter+str_afflicted_narcissistic"><![CDATA[世界末日来了，我的刀刃已经到了尽头.]]></entry>
+
+	    <entry id="second_daughter+str_roster_list_narcissistic_bark"><![CDATA[你还在等待什么?]]></entry>    
+	    <entry id="second_daughter+str_roster_list_narcissistic_bark"><![CDATA[选择我来完成这个任务。我将摧毁他们!]]></entry>    
+	    <entry id="second_daughter+str_roster_list_narcissistic_bark"><![CDATA[我的剑颤抖着，希望鲜血!]]></entry>    
+	    <entry id="second_daughter+str_roster_list_narcissistic_bark"><![CDATA[我若有枪，连神也必敬畏我.]]></entry>    
+
+	    
+
+	    <entry id="second_daughter+str_heal_self_narcissistic"><![CDATA[没有痛苦能阻止我.]]></entry>
+	    <entry id="second_daughter+str_heal_self_narcissistic"><![CDATA[更多伤害.]]></entry>
+	    <entry id="second_daughter+str_heal_self_narcissistic"><![CDATA[我的意志坚不可摧.]]></entry>
+	    <entry id="second_daughter+str_heal_self_narcissistic"><![CDATA[我的身体能忍受任何创伤.]]></entry>
+	    <entry id="second_daughter+str_heal_self_narcissistic"><![CDATA[今天将血流成河，但不是我的血.]]></entry>
+
+	    <entry id="second_daughter+str_random_command_narcissistic"><![CDATA[见证我!]]></entry>
+	    
+	    <entry id="second_daughter+str_bark_stress_narcissistic"><![CDATA[每个人都要死.]]></entry>
+	    <entry id="second_daughter+str_bark_stress_narcissistic"><![CDATA[可怜的努力.]]></entry>
+	    <entry id="second_daughter+str_bark_stress_narcissistic"><![CDATA[即使没有我...也要试着活下去.]]></entry>
+	    <entry id="second_daughter+str_bark_stress_narcissistic"><![CDATA[命运是不可避免的。放弃吧.]]></entry>
+	    <entry id="second_daughter+str_bark_stress_narcissistic"><![CDATA[你或它们?你们没人能活下来.]]></entry>
+	    <entry id="second_daughter+str_bark_stress_narcissistic"><![CDATA[剩下的只有痛苦了.]]></entry>
+	    <entry id="second_daughter+str_bark_stress_narcissistic"><![CDATA[别担心，我会好好埋葬你们的.]]></entry>
+	    <entry id="second_daughter+str_bark_stress_narcissistic"><![CDATA[你们的灵魂为了我的荣耀.]]></entry>
+	    <entry id="second_daughter+str_bark_stress_narcissistic"><![CDATA[是的!我要杀了你们!]]></entry>
+	    <entry id="second_daughter+str_bark_stress_narcissistic"><![CDATA[哈!可怜的你...]]></entry>
+	    <entry id="second_daughter+str_bark_stress_narcissistic"><![CDATA[敬我为女神.]]></entry>
+	    <entry id="second_daughter+str_comment_ally_attack_hit_narcissistic"><![CDATA[你的祖先在等着...不让他们.]]></entry>
+
+	    <entry id="second_daughter+str_comment_ally_attack_hit_narcissistic"><![CDATA[不必要的。现在让我把它完成.]]></entry>
+	    <entry id="second_daughter+str_comment_ally_attack_hit_narcissistic"><![CDATA[让他们愤怒...我会面对他们。]]></entry>
+	    <entry id="second_daughter+str_comment_ally_attack_hit_narcissistic"><![CDATA[停止。这让会事情变得更糟.]]></entry>
+	    <entry id="second_daughter+str_comment_ally_attack_hit_narcissistic"><![CDATA[一步一步地...走向注定的命运.]]></entry>
+	    <entry id="second_daughter+str_comment_ally_attack_hit_narcissistic"><![CDATA[你为什么不躲起来?]]></entry>
+	    <entry id="second_daughter+str_comment_ally_attack_hit_narcissistic"><![CDATA[如果你愿意杀了他，他们会继续来的.]]></entry>
+	    <entry id="second_daughter+str_comment_ally_attack_hit_narcissistic"><![CDATA[我要用好好埋葬你来酬谢你.]]></entry>
+	    <entry id="second_daughter+str_comment_ally_attack_hit_narcissistic"><![CDATA[是什么感觉让你如此虚弱以至于仅仅言语就能伤害到你?]]></entry>
+	    <entry id="second_daughter+str_comment_ally_attack_hit_narcissistic"><![CDATA[你能感觉到你身后冰冷的手吗]]></entry>
+	    <entry id="second_daughter+str_comment_ally_attack_hit_narcissistic"><![CDATA[你可能会面对他们...但危险就在你心里.]]></entry>
+
+	    <entry id="second_daughter+str_block_combat_retreat_narcissistic"><![CDATA[甚至更高的存在也不能阻止我.]]></entry>
+	    <entry id="second_daughter+str_block_move_narcissistic"><![CDATA[我不动。不是为你.]]></entry>
+	    <entry id="second_daughter+str_block_move_narcissistic"><![CDATA[愿我的土地得到祝福.]]></entry>
+	    <entry id="second_daughter+str_block_move_narcissistic"><![CDATA[存在的固定点 .]]></entry>
+	    <entry id="second_daughter+str_block_move_narcissistic"><![CDATA[不需要你命令.]]></entry>
+	    <entry id="second_daughter+str_block_move_narcissistic"><![CDATA[不能移动那些抵抗的人.]]></entry>
+
+	    <entry id="second_daughter+str_block_heal_narcissistic"><![CDATA[你的艺术不会妨碍我的伟大.]]></entry>
+	    <entry id="second_daughter+str_block_heal_narcissistic"><![CDATA[你以为我是弱者?]]></entry>
+	    <entry id="second_daughter+str_block_heal_narcissistic"><![CDATA[可怜.]]></entry>
+	    <entry id="second_daughter+str_block_heal_narcissistic"><![CDATA[削弱我?我是不朽的!]]></entry>
+
+	    <entry id="second_daughter+str_block_buff_narcissistic"><![CDATA[走开!我不需要你的帮助.]]></entry>
+	    <entry id="second_daughter+str_block_buff_narcissistic"><![CDATA[别逗我笑.]]></entry>
+	    <entry id="second_daughter+str_block_buff_narcissistic"><![CDATA[我可以独自面对任何危险.]]></entry>
+	    <entry id="second_daughter+str_block_buff_narcissistic"><![CDATA[我拒绝你的提议.]]></entry>
+	    <entry id="second_daughter+str_block_buff_narcissistic"><![CDATA[你的任何努力都是无意义的.]]></entry>
+
+
+    	
+    	<entry id="second_daughter+str_heart_attack"><![CDATA[我要站着死!]]></entry>
+    	<entry id="second_daughter+str_heart_attack"><![CDATA[我是一个战士，不是因为我一直赢，而是因为我一直战斗!]]></entry>
+
+	    <entry id="second_daughter+str_comment_self_hit_narcissistic"><![CDATA[大地震撼!]]></entry>
+	    <entry id="second_daughter+str_comment_self_hit_narcissistic"><![CDATA[我能感觉到你的生命要空了.]]></entry>
+	    <entry id="second_daughter+str_comment_self_hit_narcissistic"><![CDATA[完美的肉体.]]></entry>
+	    <entry id="second_daughter+str_comment_self_hit_narcissistic"><![CDATA[大或小...一切都在消失。所以需要你!]]></entry>
+	    <entry id="second_daughter+str_comment_self_hit_narcissistic"><![CDATA[伤口大小不重要，重要的是谁来承受.]]></entry>
+	    <entry id="second_daughter+str_comment_self_hit_narcissistic"><![CDATA[最后的美丽.]]></entry>
+	    <entry id="second_daughter+str_comment_self_hit_narcissistic"><![CDATA[你现在能感觉到你的自卑吗?]]></entry>
+	    <entry id="second_daughter+str_comment_self_hit_narcissistic"><![CDATA[我看见空的宝座在等待我.]]></entry>
+	    <entry id="second_daughter+str_comment_self_hit_narcissistic"><![CDATA["猎物越大...?" 我的荣耀仍存.]]></entry>
+	    <entry id="second_daughter+str_comment_self_hit_narcissistic"><![CDATA[沐浴圣血的衣服.]]></entry>
+	    
+	    <entry id="second_daughter+str_bark_deathsdoor"><![CDATA[对不起... 我不能退还你的东西...]]></entry>
+	    <entry id="second_daughter+str_bark_deathsdoor"><![CDATA[给我一点时间...]]></entry>
+	    <entry id="second_daughter+str_bark_deathsdoor"><![CDATA[奖励那些能打败我的人!]]></entry>
+	    <entry id="second_daughter+str_bark_deathsdoor"><![CDATA[我欢迎挑战]]></entry>
+	    
+    	<entry id="str_roster_list_paranoid_bark"><![CDATA[为了荣耀.]]></entry>
+	  	
+
+	    <entry id="second_daughter+str_bark_stress_camp_narcissistic"><![CDATA[该死...! 让我一个人呆着...]]></entry>
+	    <entry id="second_daughter+str_bark_stress_camp_narcissistic"><![CDATA[觉醒.]]></entry>
+	   
+
+	</language>
+	
+	</root>

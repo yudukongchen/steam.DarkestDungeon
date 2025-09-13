@@ -1,0 +1,1223 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<root>
+  <language id="english">
+			
+			<entry id="str_monstername_Nikesi_Starnight_A"><![CDATA[Nyx]]></entry>
+			<entry id="str_monstername_Nikesi_Light_A"><![CDATA[Nyx]]></entry>
+			<entry id="str_monstername_Nikesi_Aurora_A"><![CDATA[Nyx]]></entry>
+			
+			<entry id="str_monstername_Nikesi_YiJi_A"><![CDATA[Nyx]]></entry>
+			<entry id="str_monstername_Nikesi_Shouku_A"><![CDATA[Nyx]]></entry>
+			<entry id="str_monstername_Nikesi_Haiwan_A"><![CDATA[Nyx]]></entry>
+			<entry id="str_monstername_Nikesi_Huangye_A"><![CDATA[Nyx]]></entry>
+			
+			<entry id="str_monstername_gaojianguo_A"><![CDATA[Tall-nut]]></entry>
+			
+			<entry id="enemy_type_name_starnight"><![CDATA[]]></entry>
+			<entry id="enemy_type_name_Gaojianguo"><![CDATA[Plant]]></entry>
+			
+			<entry id="str_monster_skill_Gaojianguo_Guard"><![CDATA[Tall-nut is worrying about u]]></entry>
+			<entry id="str_monster_skill_Gaojianguo_Kill"><![CDATA[Tall-nut is worrying about u]]></entry>
+			
+			<entry id="str_monster_skill_Nikesi_Mode0_YijiSKA"><![CDATA[Starry Night]]></entry>
+			<entry id="str_monster_skill_Nikesi_Mode0_YijiSKB"><![CDATA[Starry Night]]></entry>
+			<entry id="str_monster_skill_Nikesi_Mode0_YijiSKC"><![CDATA[Starry Night]]></entry>
+			<entry id="str_monster_skill_Nikesi_Mode0_YijiSKD"><![CDATA[Starry Night]]></entry>
+			<entry id="str_monster_skill_Nikesi_Mode0_YijiSKE"><![CDATA[Starry Night]]></entry>
+			
+			<entry id="str_monster_skill_Nikesi_Mode0_ShoukuSKA"><![CDATA[Starry Night]]></entry>
+			<entry id="str_monster_skill_Nikesi_Mode0_ShoukuSKB"><![CDATA[Starry Night]]></entry>
+			<entry id="str_monster_skill_Nikesi_Mode0_ShoukuSKC"><![CDATA[Starry Night]]></entry>
+			<entry id="str_monster_skill_Nikesi_Mode0_ShoukuSKD"><![CDATA[Starry Night]]></entry>
+			<entry id="str_monster_skill_Nikesi_Mode0_ShoukuSKE"><![CDATA[Starry Night]]></entry>
+			
+			<entry id="str_monster_skill_Nikesi_Mode0_HaiwanSKA"><![CDATA[Starry Night]]></entry>
+			<entry id="str_monster_skill_Nikesi_Mode0_HaiwanSKB"><![CDATA[Starry Night]]></entry>
+			<entry id="str_monster_skill_Nikesi_Mode0_HaiwanSKC"><![CDATA[Starry Night]]></entry>
+			<entry id="str_monster_skill_Nikesi_Mode0_HaiwanSKD"><![CDATA[Starry Night]]></entry>
+			<entry id="str_monster_skill_Nikesi_Mode0_HaiwanSKE"><![CDATA[Starry Night]]></entry>
+			
+			<entry id="str_monster_skill_Nikesi_Mode0_HuangyeSKA"><![CDATA[Starry Night]]></entry>
+			<entry id="str_monster_skill_Nikesi_Mode0_HuangyeSKB"><![CDATA[Starry Night]]></entry>
+			<entry id="str_monster_skill_Nikesi_Mode0_HuangyeSKC"><![CDATA[Starry Night]]></entry>
+			<entry id="str_monster_skill_Nikesi_Mode0_HuangyeSKD"><![CDATA[Starry Night]]></entry>
+			<entry id="str_monster_skill_Nikesi_Mode0_HuangyeSKE"><![CDATA[Starry Night]]></entry>
+			
+			<entry id="str_monster_skill_Nikesi_Mode1_SKA"><![CDATA[Starry Night]]></entry>
+			<entry id="str_monster_skill_Nikesi_Mode1_SKB"><![CDATA[Starry Night]]></entry>	
+			<entry id="str_monster_skill_Nikesi_Mode1_SKC"><![CDATA[Solar Flare]]></entry>
+			
+			<entry id="str_monster_skill_Nikesi_Mode2_SKA"><![CDATA[Life Burning]]></entry>
+			<entry id="str_monster_skill_Nikesi_Mode2_SKB"><![CDATA[Lightless Night]]></entry>	
+			<entry id="str_monster_skill_Nikesi_Mode2_SKC"><![CDATA[Solar Flare]]></entry>
+			<entry id="str_monster_skill_Nikesi_Mode2_SKD"><![CDATA[Aurora Veil]]></entry>
+			
+			<entry id="str_monster_skill_Nikesi_Mode3_SKA"><![CDATA[Aurora Blessing]]></entry>
+			<entry id="str_monster_skill_Nikesi_Mode3_SKB"><![CDATA[Solar Flare]]></entry>	
+			<entry id="str_monster_skill_Nikesi_Mode3_SKC"><![CDATA[Lightless Night]]></entry>
+			
+			<entry id="buff_stat_tooltip_upgrade_discount_LightDes1"><![CDATA[{colour_start|Cosmos}Immune to damage expect Ranged attacks{colour_end}]]></entry>
+			<entry id="buff_stat_tooltip_upgrade_discount_LightDes2"><![CDATA[{colour_start|Cosmos}Reduce Ranged damage by half{colour_end}]]></entry>
+			<entry id="buff_stat_tooltip_upgrade_discount_LightDes4"><![CDATA[{colour_start|Cosmos}Reflect damage with doubled amount{colour_end}]]></entry>
+			
+			<entry id="buff_stat_tooltip_upgrade_discount_LightDes3"><![CDATA[{colour_start|Cosmos}Immune to Melee damage{colour_end}]]></entry>
+			
+			<entry id="buff_stat_tooltip_upgrade_discount_LightDes5"><![CDATA[{colour_start|starnight3}Nyx never shows her true form
+			Before you show your true intentions...{colour_end}
+			]]></entry>
+			<entry id="buff_stat_tooltip_upgrade_discount_LightDes6"><![CDATA[If other monsters were dead, she will retreat by herself
+			And restores status for all heroes]]></entry>
+			<entry id="buff_stat_tooltip_upgrade_discount_LightDes7"><![CDATA[Killing Nyx is treated as starting the real battle]]></entry>
+			<entry id="buff_stat_tooltip_upgrade_discount_LightDes8"><![CDATA[
+			{colour_start|elaina_purple}"Welcome to this resplendent night"{colour_end}]]></entry>
+			
+			<entry id="buff_stat_tooltip_upgrade_discount_LightDes9"><![CDATA[{colour_start|Cosmos}Immune to damage expect Ranged attacks
+			On Being Hit: Self: +1 Round{colour_end}
+			]]></entry>
+			<entry id="buff_stat_tooltip_upgrade_discount_LightDes10"><![CDATA[If other monsters were dead, she will retreat by herself
+			And summons the night to horrify all heroes]]></entry>
+			<entry id="buff_stat_tooltip_upgrade_discount_LightDes11"><![CDATA[
+			{colour_start|bleed}"Crisis lurks in the night"{colour_end}]]></entry>
+			
+			<entry id="buff_stat_tooltip_upgrade_discount_LightDes12"><![CDATA[{colour_start|Cosmos}Immune to damage expect Ranged attacks
+			Reduce Ranged damage by half{colour_end}]]></entry>
+			<entry id="buff_stat_tooltip_upgrade_discount_LightDes13"><![CDATA[{colour_start|Cosmos}Reflect damage with doubled amount{colour_end}]]></entry>
+			<entry id="buff_stat_tooltip_upgrade_discount_LightDes14"><![CDATA[{colour_start|Cosmos}On Reposte: Self: Heal 10%% MAX HP{colour_end}
+			]]></entry>
+			
+			<entry id="buff_stat_tooltip_upgrade_discount_LightDes15"><![CDATA[
+			{colour_start|starnight1}"I deserve to be One-Above-All"{colour_end}]]></entry>
+			
+			
+			
+			
+			
+		<entry id="str_inventory_title_trinketNightAlpha_1"><![CDATA[Letter of Iris]]></entry>
+		<entry id="str_inventory_title_trinketNightAlpha_2"><![CDATA[A Pair of Pens]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_1"><![CDATA[{colour_start|Cosmos}Innervate / Pray: {colour_end} Party: {colour_start|healhp}Restoration{colour_end} 1 pts/rd for 2 rds]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_2"><![CDATA[{colour_start|elaina_purple}"Longing from end of time."{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_3"><![CDATA[{colour_start|Cosmos}Innervate / Pray: {colour_end} Party: {colour_start|stress}Stress{colour_end} -2]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_4"><![CDATA[{colour_start|elaina_purple}"Writing to love of mine."{colour_end}]]></entry>
+		
+		<entry id="str_inventory_set_title_NightAlpha_Set_1"><![CDATA[{colour_start|elaina_purpledawn}"Even in pieces, our voices chime."{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_3"><![CDATA[Molt of Ascent]]></entry>
+		<entry id="str_inventory_title_trinketNightAlpha_4"><![CDATA[Mother and Son]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_5"><![CDATA[When hit: Transfer {colour_start|bleed}Bleed{colour_end} / Transfer {colour_start|blight}Blight{colour_end} / {colour_start|bleed}Mark{colour_end} Target]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_6"><![CDATA[{colour_start|notable}"What's the difference between gods and men?"{colour_end}
+		]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_7"><![CDATA[Friendly Skills: {colour_start|guard}Guard{colour_end} Target (3 rds)]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_8"><![CDATA[Friendly Skills: Self: {colour_start|healhp}Heal{colour_end} 10%% Max HP
+		(Can affect multiple targets)]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_9"><![CDATA[{colour_start|notable}"Child... Remember to chew before eating them... Here... Let me show you..."{colour_end}
+		]]></entry>
+
+		<entry id="str_inventory_set_title_NightAlpha_Set_2"><![CDATA[{colour_start|Cosmos}"In the arms of an angel"{colour_end}]]></entry>
+
+		<entry id="str_inventory_title_trinketNightAlpha_5"><![CDATA[Stars in a Lantern]]></entry>
+		<entry id="str_inventory_title_trinketNightAlpha_6"><![CDATA[Song of Raindrops]]></entry>
+
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_10"><![CDATA[On Hit: Target: {colour_start|notable}-1 Round{colour_end} (15%% Chance)]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_11"><![CDATA[Friendly skills: Self: {colour_start|notable}+1 Round{colour_end} (15%% Chance)]]></entry>
+
+		<entry id="str_inventory_set_title_NightAlpha_Set_3"><![CDATA[{colour_start|starnightblue1}"Rain, perfectly portraying the summer sky..."{colour_end}]]></entry>
+
+		<entry id="str_inventory_title_trinketNightAlpha_7"><![CDATA[{colour_start|bleed}"Will to protect"{colour_end}]]></entry>
+		<entry id="str_inventory_title_trinketNightAlpha_8"><![CDATA[{colour_start|NA_Blue1}"Faith to entrust"{colour_end}]]></entry>
+
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_12"><![CDATA[{colour_start|Cosmos}Prevent nighttime ambush{colour_end} / Immune to {colour_start|stress}Horror{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_13"><![CDATA[Immune to {colour_start|stress}Horror{colour_end}]]></entry>
+
+		<entry id="str_inventory_set_title_NightAlpha_Set_4"><![CDATA[ 
+		{colour_start|notable}"{colour_start|NA_Blue1}Chesed{colour_end} and {colour_start|bleed}Geburah{colour_end}, a part of Briah"{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_9"><![CDATA[Weight of Heart]]></entry>
+		<entry id="str_inventory_title_trinketNightAlpha_10"><![CDATA[Pain of Mind]]></entry>
+
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_14"><![CDATA[+15%% DMG / ACC / CRT]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_15"><![CDATA[Friendly Skills: Target: {colour_start|healhp}Heal{colour_end} 2 pt/rd for 2 rds]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_16"><![CDATA[Friendly Skills: Self: {colour_start|bleed}Bleed{colour_end} 2 pt/rd for 3 rds]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_17"><![CDATA[{colour_start|NA_Pink}"Distance between two hearts"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_18"><![CDATA[Friendly Skills: Target: {colour_start|stress}Stress{colour_end} -5]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_19"><![CDATA[Friendly Skills: Self: {colour_start|stress}Horror{colour_end} 3 Stress/rd for 3 rds]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_20"><![CDATA[{colour_start|NA_Pink}"So close, yet so far"{colour_end}]]></entry>
+
+		<entry id="str_inventory_set_title_NightAlpha_Set_5"><![CDATA[ 
+		{colour_start|NA_PinkD}"Amor manent"{colour_end} ]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_0"><![CDATA[Protocol: Duvet]]></entry>
+		<entry id="str_inventory_set_title_NightAlpha_Set_0"><![CDATA[ {colour_start|skill_unselectable}"Everyone is connected to me. - Lain"{colour_end} ]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_21"><![CDATA[{colour_start|Cosmos}Innervate III: {colour_end}{colour_start|guard}Guard{colour_end} Other Heroes]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_22"><![CDATA[On Being Hit: Self: {colour_start|stealth}Stealth{colour_end} (1 rd)]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_23"><![CDATA[+25%% DODGE multiplier]]></entry>
+
+		<entry id="str_inventory_title_trinketNightAlpha_11"><![CDATA[Chorus Luna]]></entry>
+		<entry id="str_inventory_title_trinketNightAlpha_12"><![CDATA[Sonus de Stella]]></entry>
+		
+		<entry id="str_inventory_set_title_NightAlpha_Set_6"><![CDATA[{colour_start|starnight2}"This song... who will appreciate?"{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_13"><![CDATA[Laglace Sword · Thur]]></entry>
+		<entry id="str_inventory_title_trinketNightAlpha_14"><![CDATA[Laglace Spear · Areadbhar]]></entry>
+		
+		<entry id="str_inventory_set_title_NightAlpha_Set_7"><![CDATA[{colour_start|starnight3}"Brilliance of cold ice turns into power, weaving new poems of dragons with ice and light!"{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_15"><![CDATA[Gáe Bolg, Spear of Heart Seeker]]></entry>
+		<entry id="str_inventory_title_trinketNightAlpha_16"><![CDATA[Eye of Nidhogg]]></entry>
+		
+		<entry id="str_inventory_set_title_NightAlpha_Set_8"><![CDATA[{colour_start|bleed}"Wish of The Black Wing"{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_24"><![CDATA[+2 SPD +10 DODGE +15%% DMG]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_25"><![CDATA[{colour_start|Cosmos}Innervate: {colour_end}Party: +10%% CRIT]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_26"><![CDATA[On Crit: Self: {colour_start|healhp}Heal{colour_end}10%% Max HP]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_27"><![CDATA[{colour_start|NA_Blue1}"Behold Nidhogg, one day I'll end you with my bare hands..."{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_28"><![CDATA[+2 SPD +10 ACC +15%% PROT]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_29"><![CDATA[On hit: Self: +5 {colour_start|stress}Stress{colour_end} (50%% Chance)]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_30"><![CDATA[{colour_start|Cosmos}Innervate / Pray: {colour_end} Self: +10%% DMG / Other Heroes: +5%% DMG]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_31"><![CDATA[{colour_start|NA_Blue1}"Why violating my trust? Why abandoning your past?"{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_17"><![CDATA[D-Sigma Physics Theory · Lemegeton]]></entry>
+		<entry id="str_inventory_title_trinketNightAlpha_18"><![CDATA[Omega Phantom Crystal · Raphael]]></entry>
+		
+		<entry id="str_inventory_set_title_NightAlpha_Set_9"><![CDATA[
+		{colour_start|elaina_purpledawn}"I am the Alpha, I am the Omega. I am the Heartless, I am the Revelation."{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_32"><![CDATA[{colour_start|skill_unselectable}"RifT...ENerGy reQuiRed?{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|skill_unselectable}...mAximUM PoWEr, erROr, buG dEtEctEd...hElLO woRlD?"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA[{colour_start|skill_unselectable}"loOk……oMEgA IS COMING...{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|skill_unselectable}i...OmEGa gEts pAYbAck, yOu...leT oMeGA PAY!"{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_32"><![CDATA["RifT...ENerGy reQuiRed?]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[...mAximUM PoWEr, erROr, buG dEtEctEd...hElLO woRlD?"]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA["loOk...oMEgA IS COMING...]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[i...OmEGa gEts pAYbAck, yOu...leT oMeGA PAY!"]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_32"><![CDATA[{colour_start|skill_unselectable}"{colour_start|bleed}RifT...{colour_end}ENerGy reQuiRed?{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_32"><![CDATA[{colour_start|skill_unselectable}"RifT...{colour_start|bleed}EN{colour_end}erGy reQuiRed?{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_32"><![CDATA[{colour_start|bleed}"RifT...ENerGy reQuiRed?{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_32"><![CDATA[{colour_start|skill_unselectable}"RifT...EN{colour_start|bleed}e{colour_end}rGy reQuiRed?{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_32"><![CDATA[{colour_start|skill_unselectable}"RifT...E{colour_start|bleed}N{colour_end}erGy reQuiRed?{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_32"><![CDATA[{colour_start|skill_unselectable}"RifT...ENerGy reQuiRed?{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_32"><![CDATA[{colour_start|skill_unselectable}"RifT{colour_start|bleed}...{colour_end}ENerGy reQuiRed?{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_32"><![CDATA[{colour_start|bleed}"RifT...ENerGy reQuiRed?{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_32"><![CDATA[{colour_start|skill_unselectable}"RifT...EN{colour_start|bleed}er{colour_end}Gy reQuiRed?{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_32"><![CDATA[{colour_start|skill_unselectable}"Rif{colour_start|bleed}T{colour_end}...ENerGy reQuiRed?{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_32"><![CDATA[{colour_start|skill_unselectable}"RifT...ENerGy re{colour_start|bleed}Qui{colour_end}Red?{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_32"><![CDATA[{colour_start|skill_unselectable}"RifT...ENerGy reQuiRed?{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_32"><![CDATA[{colour_start|skill_unselectable}"RifT...ENerGy{colour_start|bleed} reQuiRed{colour_end}?{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_32"><![CDATA[{colour_start|skill_unselectable}"{colour_start|bleed}R{colour_end}ifT...ENerGy reQuiRed?{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_32"><![CDATA[{colour_start|skill_unselectable}"RifT...{colour_start|bleed}EN{colour_end}erGy reQuiRed?{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_32"><![CDATA[{colour_start|bleed}"RifT...ENerGy reQuiRed?{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_32"><![CDATA[{colour_start|skill_unselectable}"RifT...EN{colour_start|bleed}e{colour_end}rGy reQuiRed?{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_32"><![CDATA[{colour_start|skill_unselectable}"RifT...E{colour_start|bleed}N{colour_end}erGy reQuiRed?{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_32"><![CDATA[{colour_start|skill_unselectable}"RifT...ENerGy reQuiRed?{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_32"><![CDATA[{colour_start|skill_unselectable}"RifT{colour_start|bleed}...{colour_end}ENerGy reQuiRed?{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_32"><![CDATA[{colour_start|bleed}"RifT...ENerGy reQuiRed?{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_32"><![CDATA[{colour_start|skill_unselectable}"RifT...EN{colour_start|bleed}er{colour_end}Gy reQuiRed?{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_32"><![CDATA[{colour_start|skill_unselectable}"Rif{colour_start|bleed}T{colour_end}...ENerGy reQuiRed?{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_32"><![CDATA[{colour_start|skill_unselectable}"RifT...ENerGy re{colour_start|bleed}Qui{colour_end}Red?{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_32"><![CDATA[{colour_start|bleed}"RifT...ENerGy reQuiRed?{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_32"><![CDATA[{colour_start|skill_unselectable}"RifT...ENerGy {colour_start|bleed}reQuiRed{colour_end}?{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_32"><![CDATA[{colour_start|skill_unselectable}"Rif{colour_start|NA_Black}T{colour_end}...ENerGy reQuiRed?{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_32"><![CDATA[{colour_start|skill_unselectable}"RifT{colour_start|NA_Black}...{colour_end}ENerGy reQuiRed?{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_32"><![CDATA[{colour_start|skill_unselectable}"R{colour_start|NA_Black}ifT{colour_end}...ENerGy reQuiRed?{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_32"><![CDATA[{colour_start|skill_unselectable}"RifT...ENerG{colour_start|NA_Black}y re{colour_end}QuiRed?{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_32"><![CDATA[{colour_start|NA_Black}"RifT...ENerGy reQuiRed?{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_32"><![CDATA[{colour_start|skill_unselectable}"RifT...ENer{colour_start|NA_Black}G{colour_end}y reQuiRed?{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_32"><![CDATA[{colour_start|NA_Black}"RifT...ENerGy reQuiRed?{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_32"><![CDATA[{colour_start|skill_unselectable}"RifT...ENerGy reQui{colour_start|NA_Black}Red{colour_end}?{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_32"><![CDATA[{colour_start|skill_unselectable}"{colour_start|NA_Black}Rif{colour_end}T...ENerGy reQuiRed?{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_32"><![CDATA[{colour_start|skill_unselectable}"&ifT...ENerGy reQuiRed?{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_32"><![CDATA[{colour_start|skill_unselectable}"R$fT...ENerGy reQuiRed?{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_32"><![CDATA[{colour_start|skill_unselectable}"Ri#T...ENerGy reQuiRed?{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_32"><![CDATA[{colour_start|skill_unselectable}"Rif@...ENerGy reQuiRed?{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_32"><![CDATA[{colour_start|skill_unselectable}"RifT...ENerGy *(QuiRed?{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_32"><![CDATA[{colour_start|skill_unselectable}"RifT...ENerGy re&#iRed?{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_32"><![CDATA[{colour_start|skill_unselectable}"RifT...ENerGy reQ^@Red?{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_32"><![CDATA[{colour_start|skill_unselectable}"RifT...ENerGy reQu&#ed?{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_32"><![CDATA[{colour_start|skill_unselectable}"RifT...ENerGy reQui$)d?{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_32"><![CDATA[{colour_start|skill_unselectable}"RifT...ENerGy reQuiR!$?{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|skill_unselectable}...{colour_start|bleed}mAxim{colour_end}UM PoWEr, erROr, buG dEtEctEd...hElLO woRlD?"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|skill_unselectable}...mAxi{colour_start|bleed}mUM{colour_end} PoWEr, erROr, buG dEtEctEd...hElLO woRlD?"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|skill_unselectable}...mAximUM {colour_start|bleed}PoWEr,{colour_end} erROr, buG dEtEctEd...hElLO woRlD?"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|skill_unselectable}...mAximUM PoWEr, {colour_start|bleed}erROr,{colour_end} buG dEtEctEd...hElLO woRlD?"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|skill_unselectable}...mAximUM PoWEr, erROr, {colour_start|bleed}buG{colour_end} dEtEctEd...hElLO woRlD?"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|skill_unselectable}...mAximUM PoWEr, erROr, buG {colour_start|bleed}dEtEctEd{colour_end}...hElLO woRlD?"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|skill_unselectable}...mAximUM PoWEr, erROr, buG dEtEctEd{colour_start|bleed}...{colour_end}hElLO woRlD?"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|skill_unselectable}...mAximUM PoWEr, erROr, buG dEtEctEd...{colour_start|bleed}hEl{colour_end}LO woRlD?"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|skill_unselectable}...mAximUM PoWEr, erROr, buG dEtEctEd...hEl{colour_start|bleed}LO{colour_end} woRlD?"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|skill_unselectable}...mAximUM PoWEr, erROr, buG dEtEctEd...hElLO {colour_start|bleed}wo{colour_end}RlD?"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|skill_unselectable}...mAximUM PoWEr, erROr, buG dEtEctEd...hElLO wo{colour_start|bleed}Rl{colour_end}D?"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|skill_unselectable}...{colour_start|bleed}mAxim{colour_end}UM PoWEr, erROr, buG dEtEctEd...hElLO woRlD?"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|skill_unselectable}...mAxi{colour_start|bleed}mUM{colour_end} PoWEr, erROr, buG dEtEctEd...hElLO woRlD?"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|skill_unselectable}...mAximUM {colour_start|bleed}PoWEr,{colour_end} erROr, buG dEtEctEd...hElLO woRlD?"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|skill_unselectable}...mAximUM PoWEr, {colour_start|bleed}erROr,{colour_end} buG dEtEctEd...hElLO woRlD?"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|skill_unselectable}...mAximUM PoWEr, erROr, {colour_start|bleed}buG{colour_end} dEtEctEd...hElLO woRlD?"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|skill_unselectable}...mAximUM PoWEr, erROr, buG {colour_start|bleed}dEtEctEd{colour_end}...hElLO woRlD?"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|skill_unselectable}...mAximUM PoWEr, erROr, buG dEtEctEd{colour_start|bleed}...{colour_end}hElLO woRlD?"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|skill_unselectable}...mAximUM PoWEr, erROr, buG dEtEctEd...{colour_start|bleed}hEl{colour_end}LO woRlD?"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|skill_unselectable}...mAximUM PoWEr, erROr, buG dEtEctEd...hEl{colour_start|bleed}LO{colour_end} woRlD?"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|skill_unselectable}...mAximUM PoWEr, erROr, buG dEtEctEd...hElLO {colour_start|bleed}wo{colour_end}RlD?"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|skill_unselectable}...mAximUM PoWEr, erROr, buG dEtEctEd...hElLO wo{colour_start|bleed}Rl{colour_end}D?"{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|bleed}...mAximUM PoWEr, erROr, buG dEtEctEd...hElLO woRlD?"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|bleed}...mAximUM PoWEr, erROr, buG dEtEctEd...hElLO woRlD?"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|bleed}...mAximUM PoWEr, erROr, buG dEtEctEd...hElLO woRlD?"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|bleed}...mAximUM PoWEr, erROr, buG dEtEctEd...hElLO woRlD?"{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|skill_unselectable}...{colour_start|NA_Black}mA{colour_end}ximUM PoWEr, erROr, buG dEtEctEd...hElLO woRlD?"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|skill_unselectable}...mAximUM PoWEr, erROr, buG dEtEctEd...hElLO woRlD?"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|skill_unselectable}...mA{colour_start|NA_Black}xim{colour_end}UM PoWEr, erROr, buG dEtEctEd...hElLO woRlD?"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|skill_unselectable}...mAxim{colour_start|NA_Black}UM{colour_end} PoWEr, erROr, buG dEtEctEd...hElLO woRlD?"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|skill_unselectable}...mAximUM {colour_start|NA_Black}PoW{colour_end}Er, erROr, buG dEtEctEd...hElLO woRlD?"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|skill_unselectable}...mAximUM PoW{colour_start|NA_Black}Er, {colour_end}erROr, buG dEtEctEd...hElLO woRlD?"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|skill_unselectable}...mAximUM PoWEr, {colour_start|NA_Black}er{colour_end}ROr, buG dEtEctEd...hElLO woRlD?"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|skill_unselectable}...mAximUM PoWEr, er{colour_start|NA_Black}ROr, {colour_end}buG dEtEctEd...hElLO woRlD?"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|skill_unselectable}...mAximUM PoWEr, erROr, {colour_start|NA_Black}buG{colour_end} dEtEctEd...hElLO woRlD?"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|skill_unselectable}...mAximUM PoWEr, erROr, buG {colour_start|NA_Black}dEtEctEd...{colour_end}hElLO woRlD?"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|skill_unselectable}...mAximUM PoWEr, erROr, buG dEtEctEd...{colour_start|NA_Black}hElLO {colour_end}woRlD?"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|skill_unselectable}...mAximUM PoWEr, erROr, buG dEtEctEd...hElLO {colour_start|NA_Black}woRlD{colour_end}?"{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|NA_Black}...mAximUM PoWEr, erROr, buG dEtEctEd...hElLO woRlD?"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|NA_Black}...mAximUM PoWEr, erROr, buG dEtEctEd...hElLO woRlD?"{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|skill_unselectable}...@#ximUM PoWEr, erROr, buG dEtEctEd...hElLO woRlD?"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|skill_unselectable}...mA$^&UM PoWEr, erROr, buG dEtEctEd...hElLO woRlD?"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|skill_unselectable}...mAxim*( PoWEr, erROr, buG dEtEctEd...hElLO woRlD?"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|skill_unselectable}...mAximUM $#@Er, erROr, buG dEtEctEd...hElLO woRlD?"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|skill_unselectable}...mAximUM PoW^&, erROr, buG dEtEctEd...hElLO woRlD?"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|skill_unselectable}...mAximUM PoWEr, %^ROr, buG dEtEctEd...hElLO woRlD?"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|skill_unselectable}...mAximUM PoWEr, er$&), buG dEtEctEd...hElLO woRlD?"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|skill_unselectable}...mAximUM PoWEr, erROr, @)^ dEtEctEd...hElLO woRlD?"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|skill_unselectable}...mAximUM PoWEr, erROr, buG @!(*ctEd...hElLO woRlD?"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_33"><![CDATA[{colour_start|skill_unselectable}...mAximUM PoWEr, erROr, buG dEtE%#^&...hElLO woRlD?"{colour_end}]]></entry>
+
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA[{colour_start|skill_unselectable}"{colour_start|bleed}lo{colour_end}Ok...oMEgA IS COMING...{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA[{colour_start|skill_unselectable}"lo{colour_start|bleed}Ok{colour_end}...oMEgA IS COMING...{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA[{colour_start|skill_unselectable}"loOk{colour_start|bleed}...{colour_end}oMEgA IS COMING...{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA[{colour_start|skill_unselectable}"loOk...{colour_start|bleed}o{colour_end}MEgA IS COMING...{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA[{colour_start|skill_unselectable}"loOk...o{colour_start|bleed}ME{colour_end}gA IS COMING...{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA[{colour_start|skill_unselectable}"loOk...oME{colour_start|bleed}gA{colour_end} IS COMING...{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA[{colour_start|skill_unselectable}"loOk...oMEgA {colour_start|bleed}IS{colour_end} COMING...{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA[{colour_start|skill_unselectable}"loOk...oMEgA IS {colour_start|bleed}COM{colour_end}ING...{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA[{colour_start|skill_unselectable}"loOk...oMEgA IS COM{colour_start|bleed}ING{colour_end}...{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA[{colour_start|skill_unselectable}"loOk...oMEgA IS COMING{colour_start|bleed}...{colour_end}{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA[{colour_start|skill_unselectable}"{colour_start|bleed}lo{colour_end}Ok...oMEgA IS COMING...{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA[{colour_start|skill_unselectable}"lo{colour_start|bleed}Ok{colour_end}...oMEgA IS COMING...{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA[{colour_start|skill_unselectable}"loOk{colour_start|bleed}...{colour_end}oMEgA IS COMING...{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA[{colour_start|skill_unselectable}"loOk...{colour_start|bleed}o{colour_end}MEgA IS COMING...{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA[{colour_start|skill_unselectable}"loOk...o{colour_start|bleed}ME{colour_end}gA IS COMING...{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA[{colour_start|skill_unselectable}"loOk...oME{colour_start|bleed}gA{colour_end} IS COMING...{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA[{colour_start|skill_unselectable}"loOk...oMEgA {colour_start|bleed}IS{colour_end} COMING...{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA[{colour_start|skill_unselectable}"loOk...oMEgA IS {colour_start|bleed}COM{colour_end}ING...{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA[{colour_start|skill_unselectable}"loOk...oMEgA IS COM{colour_start|bleed}ING{colour_end}...{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA[{colour_start|skill_unselectable}"loOk...oMEgA IS COMING{colour_start|bleed}...{colour_end}{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA[{colour_start|bleed}"loOk...oMEgA IS COMING...{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA[{colour_start|bleed}"loOk...oMEgA IS COMING...{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA[{colour_start|bleed}"loOk...oMEgA IS COMING...{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA[{colour_start|bleed}"loOk...oMEgA IS COMING...{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA[{colour_start|skill_unselectable}"{colour_start|NA_Black}lo{colour_end}Ok...oMEgA IS COMING...{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA[{colour_start|skill_unselectable}"lo{colour_start|NA_Black}Ok{colour_end}...oMEgA IS COMING...{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA[{colour_start|skill_unselectable}"loOk{colour_start|NA_Black}...{colour_end}oMEgA IS COMING...{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA[{colour_start|skill_unselectable}"loOk...{colour_start|NA_Black}o{colour_end}MEgA IS COMING...{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA[{colour_start|skill_unselectable}"loOk...o{colour_start|NA_Black}ME{colour_end}gA IS COMING...{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA[{colour_start|skill_unselectable}"loOk...oME{colour_start|NA_Black}gA{colour_end} IS COMING...{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA[{colour_start|skill_unselectable}"loOk...oMEgA {colour_start|NA_Black}IS{colour_end} COMING...{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA[{colour_start|skill_unselectable}"loOk...oMEgA IS {colour_start|NA_Black}COM{colour_end}ING...{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA[{colour_start|skill_unselectable}"loOk...oMEgA IS COM{colour_start|NA_Black}ING{colour_end}...{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA[{colour_start|skill_unselectable}"loOk...oMEgA IS COMING{colour_start|NA_Black}...{colour_end}{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA[{colour_start|NA_Black}"loOk...oMEgA IS COMING...{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA[{colour_start|NA_Black}"loOk...oMEgA IS COMING...{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA[{colour_start|skill_unselectable}"@#Ok...oMEgA IS COMING...{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA[{colour_start|skill_unselectable}"lo^&...oMEgA IS COMING...{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA[{colour_start|skill_unselectable}"loOk...$MEgA IS COMING...{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA[{colour_start|skill_unselectable}"loOk...o#^gA IS COMING...{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA[{colour_start|skill_unselectable}"loOk...oME@* IS COMING...{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA[{colour_start|skill_unselectable}"loOk...oMEgA )# COMING...{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA[{colour_start|skill_unselectable}"loOk...oMEgA IS @*MING...{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA[{colour_start|skill_unselectable}"loOk...oMEgA IS CO$&NG...{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA[{colour_start|skill_unselectable}"loOk...oMEgA IS COMI!@...{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_34"><![CDATA[{colour_start|skill_unselectable}"loOk...oMEgA IS COMING(&.{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|skill_unselectable}{colour_start|bleed}i{colour_end}...OmEGa gEts pAYbAck, yOu...leT oMeGA PAY!"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|skill_unselectable}i...{colour_start|bleed}Om{colour_end}EGa gEts pAYbAck, yOu...leT oMeGA PAY!"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|skill_unselectable}i...Om{colour_start|bleed}EGa{colour_end} gEts pAYbAck, yOu...leT oMeGA PAY!"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|skill_unselectable}i...OmEGa {colour_start|bleed}gE{colour_end}ts pAYbAck, yOu...leT oMeGA PAY!"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|skill_unselectable}i...OmEGa gE{colour_start|bleed}ts{colour_end} pAYbAck, yOu...leT oMeGA PAY!"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|skill_unselectable}i...OmEGa gEts {colour_start|bleed}pAY{colour_end}bAck, yOu...leT oMeGA PAY!"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|skill_unselectable}i...OmEGa gEts pAY{colour_start|bleed}bAck{colour_end}, yOu...leT oMeGA PAY!"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|skill_unselectable}i...OmEGa gEts pAYbAck, {colour_start|bleed}yOu{colour_end}...leT oMeGA PAY!"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|skill_unselectable}i...OmEGa gEts pAYbAck, yOu...{colour_start|bleed}leT{colour_end} oMeGA PAY!"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|skill_unselectable}i...OmEGa gEts pAYbAck, yOu...leT {colour_start|bleed}oMeGA{colour_end} PAY!"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|skill_unselectable}i...OmEGa gEts pAYbAck, yOu...leT oMeGA {colour_start|bleed}PAY{colour_end}!"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|skill_unselectable}{colour_start|bleed}i{colour_end}...OmEGa gEts pAYbAck, yOu...leT oMeGA PAY!"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|skill_unselectable}i...{colour_start|bleed}Om{colour_end}EGa gEts pAYbAck, yOu...leT oMeGA PAY!"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|skill_unselectable}i...Om{colour_start|bleed}EGa{colour_end} gEts pAYbAck, yOu...leT oMeGA PAY!"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|skill_unselectable}i...OmEGa {colour_start|bleed}gE{colour_end}ts pAYbAck, yOu...leT oMeGA PAY!"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|skill_unselectable}i...OmEGa gE{colour_start|bleed}ts{colour_end} pAYbAck, yOu...leT oMeGA PAY!"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|skill_unselectable}i...OmEGa gEts {colour_start|bleed}pAY{colour_end}bAck, yOu...leT oMeGA PAY!"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|skill_unselectable}i...OmEGa gEts pAY{colour_start|bleed}bAck{colour_end}, yOu...leT oMeGA PAY!"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|skill_unselectable}i...OmEGa gEts pAYbAck, {colour_start|bleed}yOu{colour_end}...leT oMeGA PAY!"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|skill_unselectable}i...OmEGa gEts pAYbAck, yOu...{colour_start|bleed}leT{colour_end} oMeGA PAY!"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|skill_unselectable}i...OmEGa gEts pAYbAck, yOu...leT {colour_start|bleed}oMeGA{colour_end} PAY!"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|skill_unselectable}i...OmEGa gEts pAYbAck, yOu...leT oMeGA {colour_start|bleed}PAY{colour_end}!"{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|bleed}i...OmEGa gEts pAYbAck, yOu...leT oMeGA PAY!"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|bleed}i...OmEGa gEts pAYbAck, yOu...leT oMeGA PAY!"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|bleed}i...OmEGa gEts pAYbAck, yOu...leT oMeGA PAY!"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|bleed}i...OmEGa gEts pAYbAck, yOu...leT oMeGA PAY!"{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|skill_unselectable}{colour_start|NA_Black}i{colour_end}...OmEGa gEts pAYbAck, yOu...leT oMeGA PAY!"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|skill_unselectable}i...{colour_start|NA_Black}Om{colour_end}EGa gEts pAYbAck, yOu...leT oMeGA PAY!"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|skill_unselectable}i...Om{colour_start|NA_Black}EGa{colour_end} gEts pAYbAck, yOu...leT oMeGA PAY!"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|skill_unselectable}i...OmEGa {colour_start|NA_Black}gE{colour_end}ts pAYbAck, yOu...leT oMeGA PAY!"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|skill_unselectable}i...OmEGa gE{colour_start|NA_Black}ts{colour_end} pAYbAck, yOu...leT oMeGA PAY!"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|skill_unselectable}i...OmEGa gEts {colour_start|NA_Black}pAY{colour_end}bAck, yOu...leT oMeGA PAY!"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|skill_unselectable}i...OmEGa gEts pAY{colour_start|NA_Black}bAck{colour_end}, yOu...leT oMeGA PAY!"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|skill_unselectable}i...OmEGa gEts pAYbAck, {colour_start|NA_Black}yOu{colour_end}...leT oMeGA PAY!"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|skill_unselectable}i...OmEGa gEts pAYbAck, yOu...{colour_start|NA_Black}leT{colour_end} oMeGA PAY!"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|skill_unselectable}i...OmEGa gEts pAYbAck, yOu...leT {colour_start|NA_Black}oMe{colour_end}GA PAY!"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|skill_unselectable}i...OmEGa gEts pAYbAck, yOu...leT oMe{colour_start|NA_Black}GA{colour_end} PAY!"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|skill_unselectable}i...OmEGa gEts pAYbAck, yOu...leT oMeGA {colour_start|NA_Black}PA{colour_end}Y!"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|skill_unselectable}i...OmEGa gEts pAYbAck, yOu...leT oMeGA PA{colour_start|NA_Black}Y{colour_end}!"{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|NA_Black}i...OmEGa gEts pAYbAck, yOu...leT oMeGA PAY!"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|NA_Black}i...OmEGa gEts pAYbAck, yOu...leT oMeGA PAY!"{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|skill_unselectable}&...OmEGa gEts pAYbAck, yOu...leT oMeGA PAY!"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|skill_unselectable}i...#$EGa gEts pAYbAck, yOu...leT oMeGA PAY!"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|skill_unselectable}i...Om(^& gEts pAYbAck, yOu...leT oMeGA PAY!"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|skill_unselectable}i...OmEGa #@ts pAYbAck, yOu...leT oMeGA PAY!"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|skill_unselectable}i...OmEGa gE!) pAYbAck, yOu...leT oMeGA PAY!"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|skill_unselectable}i...OmEGa gEts #$^bAck, yOu...leT oMeGA PAY!"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|skill_unselectable}i...OmEGa gEts pAY&*^!, yOu...leT oMeGA PAY!"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|skill_unselectable}i...OmEGa gEts pAYbAck, #^&...leT oMeGA PAY!"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|skill_unselectable}i...OmEGa gEts pAYbAck, yOu...@(* oMeGA PAY!"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|skill_unselectable}i...OmEGa gEts pAYbAck, yOu...leT $#@GA PAY!"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_35"><![CDATA[{colour_start|skill_unselectable}i...OmEGa gEts pAYbAck, yOu...leT oMe&* )AY!"{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_19"><![CDATA[Pipe of Smiling Faces]]></entry>
+		
+		<entry id="str_inventory_set_title_NightAlpha_Set_10"><![CDATA[ 
+		{colour_start|bleed}"Smoky"{colour_end} ]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_20"><![CDATA[RNG for what to eat tonight]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_41"><![CDATA[{colour_start|skill_unselectable}+ ------------------------------- +{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_42"><![CDATA[{colour_start|stress}丨{colour_start|NA_Black}一一一一一一一一一一{colour_end}丨{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Bacon and eggs{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Cereal{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Chicken nuggets{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Coffee and bagel{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Doughnut{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Grilled shrimps with chilli pepper{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Chicken soup{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Trail mix{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Becking duck{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}French orange duck{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Grilled fish{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Barbecue ribs{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Chopped liver{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Almond cookies{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Porridge{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Boiled shrimps{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Club sandwitch{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Apple pie{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Lamb chop{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Beef and potatoe{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Microwave meal{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Chicken and chilli{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Cucumber and celery{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Bone broth{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Canned tomatoe soup{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Quiche{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Grilled pork belly{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Oatmeal and milk{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Pickel juice{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Beef jerky{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Wagyu beef{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}An apple{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Bananas{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Pickle{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Fish and chips{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Strawberry smoothy{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Chocolate ice cream{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Cheese cake{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Rocks{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Jellybeans{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}McDonald{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}KFC{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Lobster{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Have a snickers{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Homemade fries{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Pringles{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}A lot of beans{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Peanutbutter&jelly sandwitch{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Oreo{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Instant noodle{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}A big bowl of wasabi{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Ramen{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Waffle{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Bacon Pancake{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Lasagna{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Swedish meatball{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Durian{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Eggs Benedict{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Chicken curry{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Cinnamon bun{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Astronaut food{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Mac&Cheese{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Pierogi{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Spaghetti{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Popcorn and a good movie{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Fried porkchop{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Guacamole and nacho{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Potatoe{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Chocolate cookies{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Turkey{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Swiss cheese{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Fugu{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}A half bag of Bean Boozled{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Coke and Mentos{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Fried rice{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Pineapple and pizza{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Your keyboard{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Garlic bread{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Toast and eggs{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Dumplings{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}The first thing you see in your fridge{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Try again{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Surf'n turf{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Whatever salad{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Cabage soup{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Whatever stew{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Pomegranate seeds{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Whatever terrifies you{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Your favorite{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Clam chowder{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Whatever you're not allergic to{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Taco bell{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Pizza hut{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Burger king{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Beer and fried chicken{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Let someone feed you grapes{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}A spoon of cod liver oil{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Cream pie{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Beef steak{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|Cosmos}Grilled chicken{colour_end}]]></entry>
+				
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_43"><![CDATA[{colour_start|bleed}Drink water{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_44"><![CDATA[{colour_start|stress}丨{colour_start|NA_Black}-------------------{colour_end}丨{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_45"><![CDATA[{colour_start|skill_unselectable}+ ------------------------------- +{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_46"><![CDATA[
+		{colour_start|starpink}"This trinket does nothing, but it can help you choose what to eat tonight."{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_21"><![CDATA[{colour_start|Cosmos}"Meaning of existence?"{colour_end}]]></entry>
+		<entry id="str_inventory_title_trinketNightAlpha_22"><![CDATA[{colour_start|Cosmos}"Meaning of existence!"{colour_end}]]></entry>
+		
+		<entry id="str_inventory_set_title_NightAlpha_Set_11"><![CDATA[ 
+		{colour_start|notable}"{colour_start|Cosmos}Tiphereth{colour_end}", a part of Briah{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_23"><![CDATA[{colour_start|elaina_purpledawn}Heart of Abyssal Dark{colour_end}]]></entry>
+		<entry id="str_inventory_title_trinketNightAlpha_24"><![CDATA[{colour_start|stress}Note of Pure White{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_36"><![CDATA[On Hit: Target: {colour_start|bleed}Bleed{colour_end} / {colour_start|blight}Blight{colour_end} 5 pts/rd (3 rds)]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_37"><![CDATA[On Being Hit: Self: {colour_start|stress}Horror{colour_end} 3 Stress/rd (3 rds)]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_58"><![CDATA[On Attack: Self: Take 7 DMG]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_38"><![CDATA[{colour_start|bleed}"Heavy Past"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_39"><![CDATA[{colour_start|Cosmos}"Light Future"{colour_end}
+		]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_40"><![CDATA[-1000%% All Resist]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_47"><![CDATA[Can't CRIT/ DODGE / PROT]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_48"><![CDATA[Neutralize all negative effects from "Heart of Abyssal Dark"]]></entry>
+		<entry id="str_inventory_set_title_NightAlpha_Set_12"><![CDATA[{colour_start|starpink}"I love you, forever, my little girl."{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_25"><![CDATA[Shalla'tor]]></entry>
+		<entry id="str_inventory_title_trinketNightAlpha_26"><![CDATA[Ellemayne]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_49"><![CDATA[+20%% Melee DMG +15%% CRIT +20%% Max HP]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_50"><![CDATA[On Kill: Self: {colour_start|healhp}Heal{colour_end} 15%% Max HP
+		]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_51"><![CDATA[{colour_start|bleed}"I am Lo'Gosh"{colour_end}
+		{colour_start|NA_Orange}Telepathy: {colour_end}Ellemayne]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_52"><![CDATA[+80%% DMG / DMG Taken
+		+100%% {colour_start|healhp}Healing{colour_end} Received
+		]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_53"><![CDATA[+3 SPD +15 ACC]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_54"><![CDATA[{colour_start|Cosmos}Innervate:{colour_end} Party: +15%% DMG
+		]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_55"><![CDATA[{colour_start|starnight3}"I am Varian"{colour_end}
+		{colour_start|NA_Orange}Telepathy: {colour_end}Shalla'tor]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_56"><![CDATA[+15 DODGE
+		-50%% Party {colour_start|scouting}Supprise{colour_end} Chance
+		]]></entry>
+		
+		<entry id="str_inventory_set_title_NightAlpha_Set_13"><![CDATA[{colour_start|Cosmos}"The power of Stormwind"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_57"><![CDATA[+30%% PROT
+		+30%% All Resist]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_27"><![CDATA[{colour_start|elaina_purple}Vivid Dream{colour_end}]]></entry>
+		<entry id="str_inventory_title_trinketNightAlpha_28"><![CDATA[{colour_start|elaina_purple}Vivid Memory{colour_end}]]></entry>
+		
+		<entry id="str_inventory_set_title_NightAlpha_Set_14"><![CDATA[{colour_start|elaina_purpledawn}"I don't want to wake up."{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_59"><![CDATA[+3 SPD +5%% CRT -10 DODGE]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_60"><![CDATA[Any Action: {colour_start|buff}Buff Party:{colour_end} +3%% CRIT (3 rds)]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_61"><![CDATA[{colour_start|elaina_purple}"I remember somewhere beautiful."{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_62"><![CDATA[+15 ACC +5%% DMG -10%% Max HP]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_63"><![CDATA[Any Action: {colour_start|buff}Buff Party:{colour_end} +5%% DMG (3 rds)]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_64"><![CDATA[{colour_start|elaina_purple}"Where I can be myself."{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_29"><![CDATA[Yujin's Blade]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_66"><![CDATA["{colour_start|stress}Boundary of {colour_start|bleed}Death{colour_end}{colour_end}"]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_65"><![CDATA[On Attack: 25%% Chance Inflict 50 True Damage]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_30"><![CDATA[Body of God]]></entry>
+		<entry id="str_inventory_title_trinketNightAlpha_31"><![CDATA[Nova Blade]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_67"><![CDATA[{colour_start|Cosmos}"The power...that doesn't belong to the mortal realm."{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_68"><![CDATA[{colour_start|Cosmos}"Nuclear Fission, Armageddon."{colour_end}]]></entry>
+		
+		<entry id="str_inventory_set_title_NightAlpha_Set_15"><![CDATA[
+		{colour_start|bleed}"Tsar bomba!!!"{colour_end}]]></entry>
+
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_69"><![CDATA[{colour_start|NA_Orange}"Warning! Fusion strike detected...Warning! Fusion strike detected..."{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_70"><![CDATA[Bypass {colour_start|stealth}Stealth{colour_end} / {colour_start|guard}Guard{colour_end} / {colour_start|notable}PROT{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_32"><![CDATA[Star of Doom]]></entry>
+		<entry id="str_inventory_title_trinketNightAlpha_33"><![CDATA[Heart of Truth]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_71"><![CDATA[+25%% DMG +10%% CRT +2 SPD]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_72"><![CDATA[-5 ACC -5 DODGE]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_73"><![CDATA[On Hit: Self: Take 5 damage]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_74"><![CDATA[{colour_start|bleed}"With you, I desire nothing."{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_75"><![CDATA[+15%% PROT +15%% {colour_start|healhp}Healing{colour_end} Received]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_76"><![CDATA[-20%% Max HP +5%% CRIT Received]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_77"><![CDATA[On Hit: {colour_start|bleed}Mark{colour_end} Target]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_78"><![CDATA[{colour_start|starpink1}"With you, I regret nothing."{colour_end}]]></entry>
+		
+		<entry id="str_inventory_set_title_NightAlpha_Set_16"><![CDATA[
+		{colour_start|stress}"A story of a lady and a young man, long before our time."{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_34"><![CDATA[{colour_start|NA_Green1}"Will to live"{colour_end}]]></entry>
+		<entry id="str_inventory_title_trinketNightAlpha_35"><![CDATA[{colour_start|NA_Brown1}"Wish for better"{colour_end}]]></entry>
+		
+		<entry id="str_inventory_set_title_NightAlpha_Set_17"><![CDATA[ 
+		{colour_start|notable}"{colour_start|NA_Green1}Netzach{colour_end} and {colour_start|NA_Brown1}Hod{colour_end}, a part of Asiyah"{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_36"><![CDATA["The price of silence"]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_79"><![CDATA[On Being Hit: Target: Take 13 Damage]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_80"><![CDATA[On Being Hit: {colour_start|buff}Buff Self: {colour_end} +130%% DMG (1%% Chance)]]></entry>
+		
+		<entry id="str_inventory_set_title_NightAlpha_Set_18"><![CDATA[{colour_start|bleed}Time flows with life, life fades with time{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_81"><![CDATA[{colour_start|NA_Green2}"I know the absolute loneliness. As silence Shared, so they deserved.{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_82"><![CDATA[{colour_start|NA_Green2}When the ruler returns, you shall pay the price"{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_37"><![CDATA[Ruyi Golden Cudgel]]></entry>
+		<entry id="str_inventory_set_title_NightAlpha_Set_19"><![CDATA[
+		{colour_start|Cosmos}"The seal has been removed, but such great power demands a price..."{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_38"><![CDATA[Graceful Rapier · Summer Brilliance]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_83"><![CDATA[+10%% DMG +10%% CRIT +10 SPD
+		-10%% {colour_start|stress}Stress{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_84"><![CDATA[-5%% PROT -5%% MAX HP -5 DODGE]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_85"><![CDATA[
+		{colour_start|Cosmos}"Enjoy this summer with me!"{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_39"><![CDATA[Pink Bow]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_86"><![CDATA[All Actions: {colour_start|buff}Buff Party: {colour_end}+8 ACC]]></entry>
+		<entry id="str_inventory_set_title_NightAlpha_Set_20"><![CDATA[{colour_start|starpink}"Every of us is awesome"{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_40"><![CDATA[Cosmos Runestone]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_HYDes1"><![CDATA[{colour_start|HY1}Power of Cosmos{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_68"><![CDATA[{colour_start|starpink}Reset{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_87"><![CDATA[+4 SPD +100%% SPD multiplier]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_88"><![CDATA[If Activated First: +40%% {colour_start|stun}Stun{colour_end} Chance / Ignore {colour_start|notable}Protection{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_89"><![CDATA[If Activated Last: -5 DMG / Can't Crit]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_90"><![CDATA[On Kill: {colour_start|buff}Buff Self: {colour_end} {colour_start|HY1}Power of Cosmos{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_91"><![CDATA[
+		{colour_start|HY1}"The most brilliant silver star under the starry sky, shining dreamlike colors"{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_41"><![CDATA[Sacrifice Cloak of Nether Ruin]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_92"><![CDATA[On Kill: {colour_start|buff}Buff Self: {colour_end} +5%% DMG +5%% CRIT +1 SPD]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_93"><![CDATA[On Kill: Self: {colour_start|notable}+1 Round{colour_end} (5%% Chance)]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_94"><![CDATA[On Crit: Self: {colour_start|healhp}Heal{colour_end} 5%% MAX HP]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_95"><![CDATA[{colour_start|bleed}"It watched the opening of celebration in the depths of darkness..."{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_42"><![CDATA[Sprirtual Wedge of Nether Cosmos]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_96"><![CDATA[On Hit: {colour_start|buff}Buff Self: {colour_end} +5%% DMG +5%% CRIT +1 SPD]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_97"><![CDATA[On Hit: Self: {colour_start|notable}+1 Round{colour_end} (5%% Chance)]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_98"><![CDATA[On Crit: Self: {colour_start|healhp}Heal{colour_end} 5%% MAX HP]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_99"><![CDATA[{colour_start|bleed}"... until the believers celebrate his name, the curtain falls."{colour_end}]]></entry>
+	
+		
+		<entry id="str_inventory_set_title_NightAlpha_Set_21"><![CDATA[{colour_start|bleed}"A blessing from the nether palace, a gift from the great spirits of deities"{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_43"><![CDATA[Fragments of the Stars]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_1"><![CDATA[{colour_start|elaina_purpledawn}"Whispers of the Stars"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_2"><![CDATA[On Crit: Self: +10 {colour_start|stress}Stress{colour_end} {colour_start|blight}Blight{colour_end} 3 pts/rd (1 rd)]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_3"><![CDATA[On Crit: {colour_start|debuff}Debuff Target: {colour_end} -5 ACC -20%% PROT]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_4"><![CDATA[{colour_start|guard}"The mysterious crystal from the universe gives the holder power of the stars. Of course, it has a price."{colour_end}
+		]]></entry>
+		
+		
+		<entry id="str_inventory_title_trinketNightAlpha_44"><![CDATA[Mithril Ring]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_5"><![CDATA[Can't be crit
+		On Hit: Target: {colour_start|stun}Stun{colour_end} (160%% Chance)]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_6"><![CDATA[{colour_start|Cosmos}"Cost"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_7"><![CDATA[After using skills: Self: {colour_start|stun}Stun{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_8"><![CDATA[{colour_start|NA_Orange}"Divine power can protect people from the corruptions, but it will also bring a burden to the body."{colour_end}]]></entry>
+		
+		<entry id="str_inventory_set_title_NightAlpha_Set_22"><![CDATA[	{colour_start|green}"Know the Truth"{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_9"><![CDATA[Immune to {colour_start|stun}Stun{colour_end} & {colour_start|blight}Blight{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_45"><![CDATA["{colour_start|stress}Relic{colour_end}"]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_10"><![CDATA[All Actions: {colour_start|buff}Buff Party: {colour_end}+1%% {colour_start|bleed}Death's Door{colour_end} Resist +1%% {colour_start|stress}Virtue{colour_end} Chance]]></entry>
+		<entry id="str_inventory_set_title_NightAlpha_Set_23"><![CDATA[{colour_start|Cosmos}"Endless Hope"{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_46"><![CDATA[God-Taboo]]></entry>
+		<entry id="str_inventory_title_trinketNightAlpha_47"><![CDATA[Emperor-Disaster]]></entry>
+		<entry id="str_inventory_title_trinketNightAlpha_48"><![CDATA[Doomed-Fallen-From-Sky]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_11"><![CDATA[+25%% DMG / CRIT / ACC]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_12"><![CDATA[On Hit: Self & Target {colour_start|bleed}Bleed{colour_end} 5 pts/rd (3 rds)]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_13"><![CDATA[On Hit: Self & Target {colour_start|blight}Blight{colour_end} 5 pts/rd (3 rds)]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_14"><![CDATA[{colour_start|Cosmos}"The Exiled Ones"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_15"><![CDATA[{colour_start|P_Blue}"The Negated Ones"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_16"><![CDATA[{colour_start|bleed}"The Rejected Ones"{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_17"><![CDATA[Immune to {colour_start|blight}Blight{colour_end} / {colour_start|bleed}Bleed{colour_end} / {colour_start|stun}Stun{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_18"><![CDATA[+100%% DMG +10 SPD +20%% CRIT]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_19"><![CDATA[{colour_start|skill_unselectable}After all it's just nothing but a legend that enchants the mortals...?{colour_end}]]></entry>
+		
+		<entry id="str_inventory_set_title_NightAlpha_Set_24"><![CDATA[
+		{colour_start|bleed}"Could you accept my existence?"{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_49"><![CDATA[Bloody Rosa]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_20"><![CDATA[+7 DMG
+		-5 SPD]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_21"><![CDATA[
+		{colour_start|bleed}"Bloody Rosa"{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_50"><![CDATA[Brotherhood]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_22"><![CDATA[+30%% DMG +30%% PROT]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_23"><![CDATA[On Being Hit: {colour_start|stun}Stun{colour_end} Attacker {colour_start|G1}(80%% Chance){colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_51"><![CDATA[Night Fall]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_24"><![CDATA[On Crit: {colour_start|elaina_purpledawn}Steal{colour_end} Target 10%% DMG / ACC / CRIT / DODGE / PROT (3 rds)]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_25"><![CDATA[On Kill: Self: +3%% All Stats (5 Battles)]]></entry>
+		
+		<entry id="str_inventory_set_title_NightAlpha_Set_25"><![CDATA[{colour_start|bleed}"Destiny, Domination, Fraud"{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_52"><![CDATA[Reaper's Hourglass]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_26"><![CDATA[+10%% DMG +20%% DODGE +3 SPD
+		-100%% {colour_start|bleed}Death's Door{colour_end} Resist]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_27"><![CDATA[On Crit: Self: {colour_start|starnight3}Refresh Skill Uses{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_28"><![CDATA[On Hit: Self: {colour_start|bleed}Bleed{colour_end} 4 pts/rd (3 rds) {colour_start|G1}(140%% Chance){colour_end}]]></entry>
+		
+		<entry id="str_inventory_set_title_NightAlpha_Set_26"><![CDATA[
+		{colour_start|bleed}"The cost of this extraordinary power is your soul"{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_53"><![CDATA[Claw of Uca Major]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_29"><![CDATA[Immune to {colour_start|notable}Arterial Pinch{colour_end}]]></entry>
+		
+		<entry id="str_inventory_set_title_NightAlpha_Set_27"><![CDATA[
+		{colour_start|bleed}"an a the end."{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_54"><![CDATA[Amulet of Star Feather]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_30"><![CDATA[+25%% DMG vs {colour_start|starnight3}Nyx{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_31"><![CDATA[Immune to Negative Aura from {colour_start|elaina_purple}Nyx{colour_end} · {colour_start|bleed}Solar Flare{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_55"><![CDATA[Prototype Confusion Emitter]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_65"><![CDATA[On Kill: {colour_start|move}Shuffle{colour_end} All Heroes & All Monsters]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_66"><![CDATA[
+		{colour_start|starnight3}"I'm too surprise to even feel surprised for the truth"{colour_end}]]></entry>
+		
+		<entry id="str_inventory_set_title_NightAlpha_Set_28"><![CDATA[
+		{colour_start|stress}"Arise, earth spirits of the land!"{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_56"><![CDATA[Duskblade of Draktharr]]></entry>
+		
+		<entry id="str_inventory_set_title_NightAlpha_Set_34"><![CDATA[
+		{colour_start|bleed}"The invisible blade, the most deadly blade"{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_57"><![CDATA[Tall-nut]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_60"><![CDATA[On Kill: Summon {colour_start|Cosmos}Tall-nut{colour_end} {colour_start|G1}(10%% Chance){colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_61"><![CDATA[
+		{colour_start|bleed}Warning: do NOT use this trinket against monsters who has abilities of Charm / Capture / Teleport{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_62"><![CDATA[e.g. the Teleportors in Darkest Dungeon & Farm, the Drowned Anchor who can capture, the Siren who can charm, etc]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_73"><![CDATA[True · Tall-nut]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_67"><![CDATA[On Kill: Summon {colour_start|Cosmos}Tall-nut{colour_end} {colour_start|G1}(100%% Chance){colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_58"><![CDATA[Esoragoto]]></entry>
+		
+		<entry id="buff_rule_data_tooltip_starnight"><![CDATA[{colour_start|elaina_purple}Nyx{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_52"><![CDATA[Bypass {colour_start|guard}Guard{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_53"><![CDATA[On Hit: Enemy Group: Clear {colour_start|riposte}Riposte{colour_end}]]></entry>
+		
+		
+		<entry id="str_inventory_title_trinketNightAlpha_59"><![CDATA[Bader's Betrayal · {colour_start|starnight3}Kira{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_32"><![CDATA[{colour_start|bleed}Overload: {colour_end}15]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_33"><![CDATA[{colour_start|Cosmos}Innervate: {colour_end}Self: +35%% ~ 75%% DMG
+		]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_60"><![CDATA[Omniscient Heraldry · {colour_start|elaina_purpledawn}Dark{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_39"><![CDATA[{colour_start|Cosmos}Innervate III: {colour_end}Self: +2 DMG +20%% CRIT	]]></entry>
+		
+		
+		<entry id="str_inventory_title_trinketNightAlpha_61"><![CDATA[Sill's Blink Crystal · {colour_start|starnight3}Kira{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_34"><![CDATA[{colour_start|bleed}Suppress II{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_35"><![CDATA[+40%% DMG +40 DODGE if {colour_start|stealth}Stealthed{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_37"><![CDATA[On Crit: Self: {colour_start|stealth}Stealth{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_38"><![CDATA[On Attack: Self: {colour_start|stealth}De-Stealth{colour_end}]]></entry>
+		
+		<entry id="str_inventory_set_title_NightAlpha_Set_29"><![CDATA[{colour_start|starnight2}"KiraKira · Atmosphere"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_36"><![CDATA[+100%% CRIT on First Round]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_62"><![CDATA[Midnight · The Trembling Soul]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_45"><![CDATA[{colour_start|elaina_purpledawn}Curse{colour_end}: -3%% MAX HP -3%% DMG ]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_46"><![CDATA[{colour_start|bleed}Sacrifice{colour_end}: Party: {colour_start|stun}Stun{colour_end} 1 rd]]></entry>
+		<entry id="str_inventory_set_title_NightAlpha_Set_32"><![CDATA[{colour_start|stress}"She flies around the edge of dreams like a note"{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_63"><![CDATA[Dew of the Eternal Garden]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_41"><![CDATA[Permanent {colour_start|healhp}Restoration{colour_end} 10 pts/rd]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_42"><![CDATA[{colour_start|Cosmos}Pray: {colour_end}Target: Clear {colour_start|debuff}Debuff{colour_end} +500%% {colour_start|debuff}Debuff{colour_end} Resist]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_64"><![CDATA[{colour_start|NA_Pink}Pure Wish{colour_end}]]></entry>
+		<entry id="str_inventory_title_trinketNightAlpha_65"><![CDATA[{colour_start|starnight3}Eternal Promise{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_54"><![CDATA[{colour_start|starnight3}Recall{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_55"><![CDATA[On Being Hit: {colour_start|move}Shuffle{colour_end} Target]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_56"><![CDATA[{colour_start|NA_Pink}"Pure, flawless, the promise comes from her bright wish"{colour_end}
+		]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_57"><![CDATA[On Being Hit: Self: {colour_start|healhp}Restoration{colour_end} 1 pts/rd {colour_start|G1}(3 rds){colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_58"><![CDATA[{colour_start|starnight3}"Perseverance, miracle, guard your path in the darkness of eternal night"{colour_end}]]></entry>
+		
+		<entry id="str_inventory_set_title_NightAlpha_Set_33"><![CDATA[{colour_start|starpink}"An impossible miracle, a lifetime promise ~"{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_66"><![CDATA[Aurora · Vast Paradise]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_49"><![CDATA[Can't Crit if HP < 99%%]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_50"><![CDATA[+100%% CRIT +40%% DMG if HP > 99%%]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_51"><![CDATA[{colour_start|Cosmos}Pray: {colour_end}Self: {colour_start|healhp}Heal{colour_end} 20%% MAX HP]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_67"><![CDATA[Vader's Cryptolalia · {colour_start|elaina_purpledawn}Dark{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_40"><![CDATA[{colour_start|Cosmos}Innervate II: {colour_end}Party: +10%% DMG +10%% ACC +2 SPD]]></entry>
+		<entry id="str_inventory_set_title_NightAlpha_Set_30"><![CDATA[
+		{colour_start|elaina_purpledawn}“Dark · Revolution”{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_68"><![CDATA[Kaze's Head]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_63"><![CDATA[On Kill: Randomly Loot {colour_start|Cosmos}Gold{colour_end} / {colour_start|starpink}Gem{colour_end} / {colour_start|comet1}Shard{colour_end} (10%% Chance)]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_64"><![CDATA[
+		{colour_start|Cosmos}"First is Kaze, who committed the crime of Greed"{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_69"><![CDATA[Vader's Cryptolalia · {colour_start|elaina_purpledawn}Dark{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_70"><![CDATA[Concert Glow Stick]]></entry>
+		<entry id="str_inventory_title_trinketNightAlpha_71"><![CDATA[Concert Glow Stick]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_43"><![CDATA[{colour_start|starnight1}Homology{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_44"><![CDATA[{colour_start|Cosmos}Innervate / Pray: {colour_end}Party: {colour_start|stress}Stress{colour_end} -5]]></entry>
+		
+		<entry id="str_inventory_set_title_NightAlpha_Set_31"><![CDATA[{colour_start|starpink}"Yay ~"{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_72"><![CDATA[Silent Eternity · Profound]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_47"><![CDATA[{colour_start|Cosmos}Innervate: {colour_end}Party: Cure {colour_start|disease}Disease{colour_end} {colour_start|G1}(10%% Chance){colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_48"><![CDATA[{colour_start|Cosmos}Innervate: {colour_end}Party: -25%% {colour_start|bleed}Bleed{colour_end} / {colour_start|blight}Blight{colour_end} Received Amount]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_59"><![CDATA[{colour_start|elaina_purpledawn}Unknown{colour_end}]]></entry>
+		
+		
+		<entry id="str_inventory_title_trinketNightAlpha_74"><![CDATA[Terrain Destroyer]]></entry>
+		<entry id="str_inventory_title_trinketNightAlpha_75"><![CDATA[Terrain Destroyer]]></entry>
+		<entry id="str_inventory_title_trinketNightAlpha_76"><![CDATA[Terrain Destroyer]]></entry>
+		<entry id="str_inventory_title_trinketNightAlpha_77"><![CDATA[Terrain Destroyer]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_69"><![CDATA[{colour_start|starnight1}Duplicate III Homology III{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_70"><![CDATA[On {colour_start|attacktype}Melee{colour_end} Attack Hit: {colour_start|stun}Stun{colour_end} {colour_start|G1}(80%% Chance){colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_71"><![CDATA[
+		{colour_start|NA_Orange}"Now our task is to run amok!"{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_78"><![CDATA[Nagato-chan's Head]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_72"><![CDATA[If is {colour_start|miko_p}Kitsune{colour_end}:
+		+20%% {colour_start|healhp}Healing{colour_end} Skills +20%% {colour_start|stress}Stress{colour_end} Healing Skills]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_73"><![CDATA[If is NOT {colour_start|miko_p}Kitsune{colour_end}:
+		+20%% DMG +10%% CRIT +20%% Stress]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_74"><![CDATA[
+		{colour_start|NA_Orange}Telepathy: {colour_end}{colour_start|Cosmos}Fortune Gold Coin{colour_end}
+		-20%% Stress]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_75"><![CDATA[
+		On Hit: {colour_start|starpink}Telepathy:{colour_end} {colour_start|miko_p}Kitsune{colour_end} {colour_start|G1}(20%% Chance){colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_84"><![CDATA[	{colour_start|G1}(On Kill: Chance raised to 100%%){colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_76"><![CDATA[{colour_start|starpink}Telepathy Effect:{colour_end} Any Action: Self: 1 Block]]></entry>
+		
+		<entry id="str_inventory_set_title_NightAlpha_Set_35"><![CDATA[{colour_start|Cosmos}"Second is Nagato Yuzu who committed the crime of Sloth"{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_77"><![CDATA[	{colour_start|NA_Orange}Telepathy: {colour_end}{colour_start|Gem_Fc}Jade{colour_end}
+		+5%% DMG
+		]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_78"><![CDATA[	{colour_start|NA_Orange}Telepathy: {colour_end}{colour_start|Gem_Mn}Onyx{colour_end}
+		+7%% DMG
+		]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_79"><![CDATA[	{colour_start|NA_Orange}Telepathy: {colour_end}{colour_start|Gem_Green}Emerald{colour_end}
+		+10%% DMG
+		]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_80"><![CDATA[	{colour_start|NA_Orange}Telepathy: {colour_end}{colour_start|Gem_Blue}Sapphire{colour_end}
+		+15%% DMG
+		]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_81"><![CDATA[	{colour_start|NA_Orange}Telepathy: {colour_end}{colour_start|Gem_Red}Ruby{colour_end}
+		+25%% DMG
+		]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_82"><![CDATA[	{colour_start|NA_Orange}Telepathy: {colour_end}{colour_start|Gem_Mi}Puzzling Trapezohedron{colour_end}
+		+35%% DMG
+		]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_83"><![CDATA[	-2000%% DMG if {colour_start|Cosmos}Gold{colour_end} not in inventory]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_79"><![CDATA[Cardiotonic]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_85"><![CDATA[	-50%% {colour_start|bleed}Death's Door{colour_end} Resist
+		{colour_start|bleed}At Death's Door: {colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_86"><![CDATA[	+100%% DMG +30%% CRIT +10 SPD
+		+30%% Stress]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_87"><![CDATA[	Any Action: Self: Remove {colour_start|bleed}Mortality Debuff{colour_end}]]></entry>
+		
+		<entry id="str_inventory_set_title_NightAlpha_Set_36"><![CDATA[{colour_start|Gem_Mn}"Since death is inevitable, we should live to death"{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_80"><![CDATA[{colour_start|starnight3}KiraKira{colour_end} · Glow Stick]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_88"><![CDATA[{colour_start|Cosmos}Innervate / Pray: {colour_end}Party: {colour_start|healhp}Restoration{colour_end} 2 pts/rd (3 rds)]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_89"><![CDATA[{colour_start|Cosmos}Innervate / Pray: {colour_end}Party: {colour_start|stress}Stress{colour_end} -10]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_90"><![CDATA[{colour_start|starpink}“Yahoo~”{colour_end}]]></entry>
+		
+		
+		
+		
+		
+		<entry id="str_inventory_title_trinketNightAlpha_81"><![CDATA[Corrupted Armor of Sacred Relics]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_91"><![CDATA[{colour_start|elaina_purpledawn}Curse{colour_end}: -3%% MAX HP {colour_start|G1}(50%% Chance){colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_92"><![CDATA[+50%% {colour_start|bleed}Bleed{colour_end} / {colour_start|blight}Blight{colour_end} / {colour_start|stun}Stun{colour_end} Resist]]></entry>
+		
+		<entry id="str_inventory_set_title_NightAlpha_Set_37"><![CDATA[]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_93"><![CDATA[
+		{colour_start|elaina_purpledawn}"This strong black armor is made by the flesh of all who wore it,{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_94"><![CDATA[{colour_start|elaina_purpledawn}it offers power at an equal price."{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_82"><![CDATA[Spiritual command: Accelerate]]></entry>
+		
+		<entry id="str_inventory_set_title_NightAlpha_Set_38"><![CDATA[
+		{colour_start|bleed}"The final card"{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_95"><![CDATA[+6 SPD on First Round
+		+6 SPD -30%% Crit Received in position 1]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_96"><![CDATA[-6 SPD in position 3/4
+		On Hit: Self: {colour_start|move}Forward{colour_end} 3]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaC_1"><![CDATA[{colour_start|green}"The only thing that's left to do is to hit it!"{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_97"><![CDATA[+30%% DMG +100%% Armor Piercing in position 1
+		-30%% DMG / CRIT in position 3/4]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_98"><![CDATA[On Hit: Target: Take 1 damage for 6 times]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaC_2"><![CDATA[{colour_start|green}"Any armor shall be penetrated just by one blow!"{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaB_99"><![CDATA[+40%% ACC / CRIT in position 1
+		-30%% ACC / CRIT in position 3/4]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_83"><![CDATA[Revolver Pile Driver]]></entry>
+		
+		<entry id="str_inventory_title_trinketNightAlpha_84"><![CDATA[Moon Cake]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlphaC_3"><![CDATA[
+		{colour_start|NA_Orange}"Happy Mid Autumn Festival ~!"{colour_end}]]></entry>
+		
+		
+		
+		
+		
+		<entry id="str_inventory_title_trinketayaya_1"><![CDATA[Worn-out Action Manual]]></entry>
+		<entry id="str_inventory_title_trinketayaya_2"><![CDATA[Survivor's Ambition]]></entry>
+		<entry id="str_inventory_set_title_ayaya_Set_1"><![CDATA[{colour_start|Orange}"Fight until peace or death"{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_bai_1"><![CDATA[ ]]></entry>	
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_ayaya_1"><![CDATA[{colour_start|white}"Only time and experience can withstand the test"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_ayaya_2"><![CDATA[{colour_start|Cosmos}Innervate V{colour_end}: -6 ACC -6 DODGE]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_ayaya_3"><![CDATA[{colour_start|Cosmos}Innervate V{colour_end}: +20%% DMG {colour_start|healhp}Restoration{colour_end} 1 pts/rd]]></entry>		
+		<entry id="buff_stat_tooltip_upgrade_discount_ayaya_4"><![CDATA[Any Action: Self: {colour_start|move}Forward{colour_end} 3]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_ayaya_5"><![CDATA[{colour_start|red}"Inherit the lost will, move forward without hesitate"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_ayaya_6"><![CDATA[+30 DODGE & ACC]]></entry>
+		
+		
+		<entry id="str_inventory_title_trinketayaya_5"><![CDATA[Blizzard]]></entry>
+		<entry id="str_inventory_title_trinketayaya_6"><![CDATA[Mystletainn]]></entry>
+		<entry id="str_inventory_title_trinketayaya_7"><![CDATA[Ragnarok]]></entry>
+		
+		<entry id="str_inventory_set_title_ayaya_Set_2"><![CDATA[{colour_start|StarnightYou}"Yggdrasil"{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_sheli_1"><![CDATA[Self: Every 20 {colour_start|stress}Stress{colour_end}: +10 DODGE]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_sheli_2"><![CDATA[{colour_start|Cosmos}Pray{colour_end}: Self: +50%% {colour_start|blight}Blight{colour_end} / {colour_start|bleed}Bleed{colour_end} Skills]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_sheli_3"><![CDATA[{colour_start|Cosmos}Pray{colour_end}: Party: Cure {colour_start|blight}Blight{colour_end} / {colour_start|bleed}Bleed{colour_end} / {colour_start|stun}Stun{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_sheli_4"><![CDATA[On Hit: {colour_start|blight}Blight{colour_end} / {colour_start|bleed}Bleed{colour_end} 4 pts/rd for 5 rds (200%%)]]></entry>		
+		<entry id="buff_stat_tooltip_upgrade_discount_sheli_5"><![CDATA[{colour_start|StarnightX}"Concretization of the Absolute Truth"{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_yinhu_1"><![CDATA[Armor Piercing]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_yinhu_2"><![CDATA[{colour_start|Cosmos}Innervate V{colour_end}: Self: +20%% DMG / CRIT]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_yinhu_3"><![CDATA[{colour_start|Cosmos}Innervate V{colour_end}: Self: +50%% {colour_start|blight}Blight{colour_end} / {colour_start|bleed}Bleed{colour_end} Chance]]></entry>		
+		<entry id="buff_stat_tooltip_upgrade_discount_yinhu_4"><![CDATA[{colour_start|StarnightX}"Sword that penetrate the world"{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_zhushen_1"><![CDATA[Self: Every 20 {colour_start|stress}Stress{colour_end}: +10 ACC]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_zhushen_2"><![CDATA[Self: Every 20%% HP: +1 DMG]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_zhushen_3"><![CDATA[{colour_start|Cosmos}Innervate{colour_end}: Party: {colour_start|healhp}Heal{colour_end} 5%% MAX HP]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_zhushen_4"><![CDATA[On Hit: {colour_start|elaina_purpledawn}Steal{colour_end} Target 50%% All Resist (3 rds)]]></entry>		
+		<entry id="buff_stat_tooltip_upgrade_discount_zhushen_5"><![CDATA[{colour_start|StarnightX}"For day of The Creation"{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_youke_1"><![CDATA[Immune to {colour_start|blight}Blight{colour_end} / {colour_start|bleed}Bleed{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_youke_2"><![CDATA[Self: Every 20 {colour_start|stress}Stress{colour_end}: -10%% {colour_start|stress}Stress{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_youke_3"><![CDATA[{colour_start|deathdoor}On Heart Attack{colour_end}: Clear {colour_start|stress}Stress{colour_end} (Won't Clear Affliction)]]></entry>
+		
+		
+		<entry id="str_inventory_title_trinketayaya_3"><![CDATA[Diving Knife]]></entry>
+		<entry id="str_inventory_title_trinketayaya_4"><![CDATA[Notes of Abyss Explorer]]></entry>
+		<entry id="str_inventory_set_title_ayaya_Set_3"><![CDATA[{colour_start|bleed}"... why told me these?"{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_qsd_1"><![CDATA[Every 20 {colour_start|notable}Darkness{colour_end}: +3%% DMG +3%% CRIT +3 ACC]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_qsd_2"><![CDATA[vs {colour_start|red}Eldritch{colour_end}: Armor Piercing, +20%% DMG +15%% CRIT]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_qsd_3"><![CDATA[On Hit: {colour_start|mark}Mark{colour_end} Self]]></entry>		
+		<entry id="buff_stat_tooltip_upgrade_discount_qsd_4"><![CDATA[{colour_start|red}"No matter how dark it is, you can always rely on it"{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_txzbj_1"><![CDATA[In {colour_start|move}Cove{colour_end}: +40%% Monster {colour_start|surprised}Surprise{colour_end} Chance -40%% Party {colour_start|surprised}Surprise{colour_end} Chance]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_txzbj_2"><![CDATA[Bypass {colour_start|stealth}Stealth{colour_end} / {colour_start|stealth}De-Stealth{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_txzbj_3"><![CDATA[On Kill: +10%% Resolve XP (1 Quest)]]></entry>		
+		<entry id="buff_stat_tooltip_upgrade_discount_txzbj_4"><![CDATA[{colour_start|red}"Breaking the contract is the greatest sin. And that is exactly my sin."{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_txzbj_5"><![CDATA[+25 DODGE -50%% {colour_start|stress}Stress{colour_end} if {colour_start|afflicted}Afflicted{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_txzbj_6"><![CDATA[+100%% DMG +200%% {colour_start|stress}Stress{colour_end} if {colour_start|virtue}Virtued{colour_end}]]></entry>
+
+        <entry id="str_inventory_title_trinketayaya_9"><![CDATA[Extinction of Armageddon]]></entry>
+		<entry id="str_inventory_title_trinketayaya_10"><![CDATA[Amanojyaku Dragon King]]></entry>		
+		<entry id="str_inventory_set_title_ayaya_Set_4"><![CDATA[{colour_start|bleed}"Chronicle of Eternal Nights"{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_zmzm_1"><![CDATA[Can't be {colour_start|healhp}Healed{colour_end} / Permanent {colour_start|mark}Marked{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_zmzm_2"><![CDATA[Clear PORT / Clear DODGE / +25%% Damage Received]]></entry>		
+		<entry id="buff_stat_tooltip_upgrade_discount_zmzm_3"><![CDATA[If {colour_start|red}HP above{colour_end} 50%%: +100%% Damage Reflect]]></entry>
+        <entry id="buff_stat_tooltip_upgrade_discount_zmzm_4"><![CDATA[If {colour_start|red}HP below{colour_end} 50%%: Bypass {colour_start|stealth}Stealth{colour_end}, On Hit: Self: {colour_start|healhp}Heal{colour_end} 20 HP]]></entry>		
+		<entry id="buff_stat_tooltip_upgrade_discount_zmzm_5"><![CDATA[If {colour_start|red}HP below{colour_end} 50%%: +10 SPD +50%% DMG +25%% CRIT +25 ACC]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_zmzm_6"><![CDATA[{colour_start|zise}"Destiny is hard to break. World is easy to change."{colour_end}]]></entry>		
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_txlw_1"><![CDATA[On Hit: Self: Clear {colour_start|debuff}Debuff{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_txlw_2"><![CDATA[On Hit: Target: {colour_start|stun}Stun{colour_end} (150%%)]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_txlw_3"><![CDATA[On Hit: {colour_start|debuff}Debuff Target{colour_end}: -25%% PROT -25 Dodge +15%% Damage Received (150%%)]]></entry>		
+		<entry id="buff_stat_tooltip_upgrade_discount_txlw_4"><![CDATA[{colour_start|zise}"Black clouds block the sun, boundless darkness swallows the sky"{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_yyjn_0"><![CDATA["{colour_start|notable}Extinction of Armageddon{colour_end}" Base stat trigger conditions swapped]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_yyjn_1"><![CDATA[Neutralize "{colour_start|notable}Extinction of Armageddon{colour_end}" Negative Effects (Except {colour_start|red}Healing Deny{colour_end} and {colour_start|mark}Marked{colour_end})]]></entry>
+		
+		<entry id="str_inventory_title_trinketayaya_11"><![CDATA[Endless Killing]]></entry>
+		<entry id="str_inventory_title_trinketayaya_12"><![CDATA[Eternal Oath]]></entry>		
+		<entry id="str_inventory_set_title_ayaya_Set_5"><![CDATA[{colour_start|bleed}"Even though life is already gone..."{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_wjms_1"><![CDATA[+50%% PROT -50%% DMG]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_wjms_2"><![CDATA[On Kill: {colour_start|buff}Buff Self: {colour_end}+5%% DMG (1 Quest)]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_wjms_3"><![CDATA[{colour_start|bleed}"The life gained by swallowing death has long been beyond nature"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_wjms_4"><![CDATA[+50%% PROT +20%% DMG]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_yhdsy_1"><![CDATA[If {colour_start|red}HP above{colour_end} 50%%: +50%% {colour_start|healhp}Restoration{colour_end} Amount]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_yhdsy_2"><![CDATA[If {colour_start|red}HP below{colour_end} 50%%: +50%% {colour_start|stress}Stress{colour_end} Healing Skills]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_yhdsy_3"><![CDATA[On Being Hit: Other Heroes: {colour_start|healhp}Restoration{colour_end} 5 pts/rd {colour_start|stress}Stress{colour_end} -5]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_yhdsy_4"><![CDATA[{colour_start|bleed}"... I demand no forever, just present is enough"{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_estateCy_GEM"><![CDATA[{colour_start|Gem_Red}Gem{colour_end}]]></entry>
+		<entry id="str_inventory_title_estateCy_GEM"><![CDATA[{colour_start|Gem_Blue}Gem{colour_end}]]></entry>
+		<entry id="str_inventory_title_estateCy_GEM"><![CDATA[{colour_start|Cosmos}Gem{colour_end}]]></entry>
+		<entry id="str_inventory_title_estateCy_GEM"><![CDATA[{colour_start|NA_Orange}Gem{colour_end}]]></entry>
+		<entry id="str_inventory_title_estateCy_GEM"><![CDATA[{colour_start|Gem_Mi}Gem{colour_end}]]></entry>
+		<entry id="str_inventory_title_estateCy_GEM"><![CDATA[{colour_start|Gem_Green}Gem{colour_end}]]></entry>
+		<entry id="str_inventory_title_estateCy_GEM"><![CDATA[{colour_start|elaina_purple}Gem{colour_end}]]></entry>
+		
+		<entry id="str_inventory_description_estateCy_GEM"><![CDATA[Shiny diamonds that can be used to buy stamina, mana, extra trial limits of Hero Mode Raid, or to guarantee the Gacha Card-pool]]></entry>
+
+		<entry id="str_Cy_GEM_Bark"><![CDATA["You wanna to give me these? Won't you keep them for guaranteeing the Gacha Card-pool?"]]></entry>
+	
+		<entry id="str_inventory_title_trinketayaya_13"><![CDATA[Horn of Paarthurnax]]></entry>
+		<entry id="str_inventory_title_trinketayaya_14"><![CDATA[Claw of Alduin]]></entry>
+		<entry id="str_inventory_set_title_ayaya_Set_6"><![CDATA[{colour_start|xuehong}Mul·Qua·Diiv{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_ptnks_1"><![CDATA[+20%% {colour_start|scouting}Souting{colour_end} Chance / Monster {colour_start|scouting}Surprise{colour_end} Chance]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_ptnks_2"><![CDATA[On Being Hit: Other Heroes: {colour_start|healhp}Heal{colour_end} 3 HP / Clear {colour_start|stun}Stun{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_ptnks_3"><![CDATA[{colour_start|white}Truth of the World{colour_end}: {colour_start|Cosmos}Pray III{colour_end}: Target: +10%% DMG, {colour_start|move}Unimmobilize{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_ptnks_4"><![CDATA[{colour_start|white}"Does stopping the destruction of the old world also mean stopping the birth of the new world?"{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_adyzz_1"><![CDATA[On {colour_start|riposte}Riposte{colour_end} Hit: Tranfer {colour_start|bleed}Bleed{colour_end}, Deal 2*3 Damage]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_adyzz_2"><![CDATA[{colour_start|xuehong}World Eater{colour_end}: Always Crit if target HP is full, On Kill: Self: Acquire 1 {colour_start|stealth}Soul{colour_end} (50%%)]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_adyzz_3"><![CDATA[{colour_start|xuehong}When the devourer of the world wakes up, the wheel of time will turn to the last dragonborn{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_adyzz_4"><![CDATA[{colour_start|stealth}Soul{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_adyzz_5"><![CDATA[Prevent Nighttime Ambush]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_adyzz_6"><![CDATA[+100%% {colour_start|healhp}Restoration{colour_end} / {colour_start|healhp}Healing{colour_end} Received Amount]]></entry>
+		
+		<entry id="str_inventory_title_trinketayaya_15"><![CDATA[Celia's Mallet]]></entry>
+		<entry id="str_inventory_title_trinketayaya_16"><![CDATA[Celid's Hammer]]></entry>		
+		<entry id="str_inventory_set_title_ayaya_Set_7"><![CDATA[{colour_start|white}"What I really want to protect... My dearest..."{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_xlyzz_1"><![CDATA[On Hit: Target: {colour_start|mark}Mark{colour_end} / {colour_start|debuff}Guard Break{colour_end} (3 rds)]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_xlyzz_2"><![CDATA[{colour_start|red}"In the end, I could do nothing but run away..."{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_xdltc_1"><![CDATA[On Hit: Target: Clear {colour_start|riposte}Riposte{colour_end} / {colour_start|move}Pull{colour_end} 3 (150%%)]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_xdltc_2"><![CDATA[{colour_start|red}"I should...I should have protected her..."{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_xlyzz_3"><![CDATA[Armor Piercing]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_xlyzz_4"><![CDATA[Neutralize "Celia's Mallet" Negative Effects & Double its Positive Effects]]></entry>
+		
+		<entry id="str_inventory_title_trinketayaya_17"><![CDATA[Etherial Star Dust]]></entry>
+		<entry id="str_inventory_title_trinketayaya_18"><![CDATA[Splendid Star River]]></entry>		
+		<entry id="str_inventory_set_title_ayaya_Set_8"><![CDATA[{colour_start|StarnightYue}"The Cycle of Star and Moon"{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_xlxh_1"><![CDATA[{colour_start|Cosmos}Pray{colour_end}: Party: Cure {colour_start|bleed}Bleed{colour_end} / {colour_start|healhp}Restoration{colour_end} 1 pts/rd]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_xlxh_2"><![CDATA[On {colour_start|attacktype}Ranged{colour_end} Attack Hit: Self: {colour_start|healhp}Heal{colour_end} 2 HP / {colour_start|stress}Stress{colour_end} -5]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_xlxh_3"><![CDATA[On {colour_start|attacktype}Ranged{colour_end} Attack Hit: {colour_start|buff}Buff Self{colour_end}: +15%% {colour_start|attacktype}Melee{colour_end} DMG / CRIT (3 rds)]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_xlxh_4"><![CDATA[{colour_start|Cosmos}"Night has broken as the dawn returns"{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_ykxx_1"><![CDATA[{colour_start|Cosmos}Pray{colour_end}: Party: Cure {colour_start|blight}Blight{colour_end} / {colour_start|healhp}Restoration{colour_end} 1 pts/rd]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_ykxx_2"><![CDATA[On {colour_start|attacktype}Melee{colour_end} Attack Hit: Self: {colour_start|healhp}Heal{colour_end} 5 HP / {colour_start|stress}Stress{colour_end} -2]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_ykxx_3"><![CDATA[On {colour_start|attacktype}Melee{colour_end} Attack Hit: {colour_start|buff}Buff Self{colour_end}: +15%% {colour_start|attacktype}Ranged{colour_end} DMG / CRIT (3 rds)]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_ykxx_4"><![CDATA[{colour_start|Cosmos}"Stars melt into the morning light"{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_xylz_1"><![CDATA[Armor Piercing / Bypass {colour_start|stealth}Stealth{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_xylz_2"><![CDATA[If {colour_start|red}HP above{colour_end} 50%%: +50%% {colour_start|stun}Stun{colour_end} Resist / {colour_start|stress}Stress{colour_end} Healing Received]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_xylz_3"><![CDATA[If {colour_start|red}HP below{colour_end} 50%%: +50%% DODGE multiplier / {colour_start|healhp}Healing{colour_end} Received]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_xylz_4"><![CDATA[{colour_start|G1}"We shall meet each other on the unknown beyondness"{colour_end}]]></entry>
+		
+		<entry id="str_inventory_title_trinketayaya_19"><![CDATA[Satori's Diary]]></entry>
+		<entry id="str_inventory_title_trinketayaya_20"><![CDATA[Mr. Hat]]></entry>		
+		<entry id="str_inventory_set_title_ayaya_Set_9"><![CDATA[{colour_start|jue_zi3}"Anyway, the only thing you have left is a subconscious sad ending."{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_mzxs_1"><![CDATA[{colour_start|elaina_purpledawn}Unknown{colour_end} {colour_start|elaina_purple}Void Dream{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_mzxs_2"><![CDATA[{colour_start|jue_lv1}Unconscious{colour_end} / {colour_start|jue_lv2}Anatman{colour_end} / {colour_start|jue_lv3}Rose Hell{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_mzxs_3"><![CDATA[{colour_start|jue_lv1}"Please don't leave me, I will protect you ~"{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_jdrj_1"><![CDATA[{colour_start|elaina_purpledawn}Unknown{colour_end} {colour_start|elaina_purple}Void Dream{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_jdrj_2"><![CDATA[{colour_start|jue_zi1}Mind-reading{colour_end} / {colour_start|jue_zi2}Spectre Feared{colour_end} / {colour_start|jue_zi3}Horror Memories{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_jdrj_3"><![CDATA[{colour_start|jue_fenzi}"Please leave me quickly, You should forget me ~"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_jdrj_4"><![CDATA[The Madness Law of Recall]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_jdrj_5"><![CDATA[Shy Rose's Final Teaching]]></entry>
+		
+		<entry id="str_inventory_title_trinketayaya_21"><![CDATA[Chaostic Daedra]]></entry>
+		<entry id="str_inventory_title_trinketayaya_22"><![CDATA[Abandoned Aedra]]></entry>		
+		<entry id="str_inventory_set_title_ayaya_Set_10"><![CDATA[{colour_start|bleed}"Chronicle of Eternal Nights"{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_hdmj_1"><![CDATA[On {colour_start|deathdoor}Heart Attack{colour_end}: {colour_start|stress}Stress{colour_end} -50]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_hdmj_2"><![CDATA[Friendly Skills: Target: Cure {colour_start|bleed}Bleed{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_hdmj_3"><![CDATA[On Hit: All Targets: Take 10 Damage / {colour_start|bleed}Bleed{colour_end} 5 pts/rd for 5 rds (200%%)]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_hdmj_4"><![CDATA[{colour_start|red}"Once have done an evil, your whole life will be evil"{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_bqsl_1"><![CDATA[-100%% {colour_start|virtue}Virtue{colour_end} Chance / {colour_start|mark}Mark{colour_end} Self]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_bqsl_2"><![CDATA[If {colour_start|notable}Torch{colour_end} above 1: +100%% {colour_start|stress}Stress{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_bqsl_3"><![CDATA[On Being Hit: Self: {colour_start|stress}Stress{colour_end} +5, Party: {colour_start|healhp}Restoration{colour_end} 2 pts/rd (5 rds)]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_bqsl_4"><![CDATA[On Being Hit: All Enemies: {colour_start|blight}Blight{colour_end} 3 pts/rd for 5 rds (200%%)]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_bqsl_5"><![CDATA[{colour_start|red}"The wicked might die, but the evil lasts forever."{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_bqsl_6"><![CDATA[If {colour_start|afflicted}Afflicted{colour_end}: +80%% PROT, Immune to {colour_start|blight}Blight{colour_end} / {colour_start|bleed}Bleed{colour_end}]]></entry>
+		
+		
+		
+		
+		<entry id="trinket_rarity_NightAlpha_Starnight"><![CDATA[{colour_start|starnight2}Starry{colour_end}{colour_start|starnight3}Night{colour_end}]]></entry>
+		<entry id="trinket_rarity_NightAlpha_StarnightPurity"><![CDATA[{colour_start|starnight2}Starry{colour_end}{colour_start|starnight3}Night{colour_end}]]></entry>
+		
+		<entry id="trinket_rarity_NightAlpha_StarnightPX"><![CDATA[{colour_start|starnight2}Starry{colour_end}{colour_start|starnight3}Night · {colour_end}{colour_start|StarnightP}Auroral{colour_end}{colour_start|StarnightX}Dawn{colour_end}]]></entry>
+		<entry id="trinket_rarity_NightAlpha_StarnightPurityPX"><![CDATA[{colour_start|starnight2}Starry{colour_end}{colour_start|starnight3}Night · {colour_end}{colour_start|StarnightP}Auroral{colour_end}{colour_start|StarnightX}Dawn{colour_end}]]></entry>
+		
+		<entry id="trinket_rarity_NightAlpha_StarnightSY"><![CDATA[{colour_start|starnight2}Starry{colour_end}{colour_start|starnight3}Night · {colour_end}{colour_start|StarnightShi}Time{colour_end}{colour_start|StarnightYue}Moon{colour_end}]]></entry>
+		<entry id="trinket_rarity_NightAlpha_StarnightPuritySY"><![CDATA[{colour_start|starnight2}Starry{colour_end}{colour_start|starnight3}Night · {colour_end}{colour_start|StarnightShi}Time{colour_end}{colour_start|StarnightYue}Moon{colour_end}]]></entry>
+		
+		<entry id="trinket_rarity_NightAlpha_StarnightYG"><![CDATA[{colour_start|starnight2}Starry{colour_end}{colour_start|starnight3}Night · {colour_end}{colour_start|StarnightYou}Spectral{colour_end}{colour_start|StarnightGuang}Light{colour_end}]]></entry>
+		<entry id="trinket_rarity_NightAlpha_StarnightPurityYG"><![CDATA[{colour_start|starnight2}Starry{colour_end}{colour_start|starnight3}Night · {colour_end}{colour_start|StarnightYou}Spectral{colour_end}{colour_start|StarnightGuang}Light{colour_end}]]></entry>
+		
+		<entry id="trinket_rarity_NightAlpha_Huangshen"><![CDATA[{colour_start|Cosmos}Aragami{colour_end}]]></entry>
+		<entry id="trinket_rarity_NightAlpha_Huangshen_1"><![CDATA[{colour_start|Cosmos}Aragami{colour_end}]]></entry>
+		<entry id="trinket_rarity_NightAlpha_Huangshen_2"><![CDATA[{colour_start|Cosmos}Aragami{colour_end}]]></entry>
+		<entry id="trinket_rarity_NightAlpha_Sephirah1"><![CDATA[{colour_start|Sephirah}Sephirah{colour_end}]]></entry>
+		<entry id="trinket_rarity_NightAlpha_Sephirah2"><![CDATA[{colour_start|Sephirah}Sephirah{colour_end}]]></entry>
+		<entry id="trinket_rarity_NightAlpha_Sephirah3"><![CDATA[{colour_start|Sephirah}Sephirah{colour_end}]]></entry>
+		<entry id="trinket_rarity_NightAlpha_Sephirah4"><![CDATA[{colour_start|Sephirah}Sephirah{colour_end}]]></entry>
+		<entry id="trinket_rarity_NightAlpha_Sephirah5"><![CDATA[{colour_start|Sephirah}Sephirah{colour_end}]]></entry>
+		<entry id="trinket_rarity_NightAlpha_Scarlet"><![CDATA[{colour_start|NA_Red2}Bloody Queen{colour_end}]]></entry>
+		
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_moon_1_1"><![CDATA[+2 SPD +15 DODGE +25%% CRT multiplier]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_moon_1_2"><![CDATA[On Hit: {colour_start|notable}Torch{colour_end} -100
+On Miss: Self {colour_start|stealth}Stealth{colour_end}
+(1 rd)
+]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_moon_2_1"><![CDATA[+2 SPD +7%% CRT +25%% DODGE multiplier]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_moon_2_2"><![CDATA[{colour_start|bleed}Suppress III{colour_end}
+		On Hit: {colour_start|notable}Torch{colour_end} -100
+		On Crit: Self {colour_start|notable}+1 Action{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_moon_3_1"><![CDATA[+7 DODGE +7%% CRT]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_moon_3_4"><![CDATA[{colour_start|skill_unselectable}"This song...who will appreciate?"{colour_end}]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_sword_1_1"><![CDATA[+7 ACC +7%% CRT]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_sword_1_2"><![CDATA[On Hit: Target: {colour_start|bleed}Bleed{colour_end} 3 pts/rd (3 rds) (70%% Chance)]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_sword_1_3"><![CDATA[On Crit: Self: {colour_start|healhp}Heal{colour_end} 3 pts/rd (3 rds)]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_sword_2_1"><![CDATA[+7 ACC +7%% CRT]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_sword_2_2"><![CDATA[On Hit:  Target: {colour_start|stun}Stun{colour_end} (70%% Chance)]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_sword_2_3"><![CDATA[On Hit: Target: {colour_start|move}Knockback{colour_end} 3 {colour_start|debuff}Debuff Target Group:{colour_end} +15%% DMG Taken]]></entry>
+		<entry id="buff_stat_tooltip_upgrade_discount_NightAlpha_sword_3_1"><![CDATA[+40%% {colour_start|stun}Stun{colour_end} & {colour_start|bleed}Bleed{colour_end} Chance]]></entry>
+
+  </language>
+</root>
+

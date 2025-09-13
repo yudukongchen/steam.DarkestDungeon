@@ -1,0 +1,1127 @@
+{
+  "buffs": [
+    {
+      "id": "chuikulaxiu-1",
+      "stat_type": "crit_received_chance",
+      "stat_sub_type": "",
+      "amount": 0.5,
+      "remove_if_not_active": false,
+      "rule_type": "actorStatus",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": "stunned"
+      }
+    },
+    {
+      "id": "chuikulaxiu-2",
+      "stat_type": "crit_received_chance",
+      "stat_sub_type": "",
+      "amount": 0.5,
+      "remove_if_not_active": false,
+      "rule_type": "hpbelow",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0.25,
+        "string": ""
+      }
+    },
+    {
+      "id": "chuikulaxiu-3",
+      "stat_type": "crit_received_chance",
+      "stat_sub_type": "",
+      "amount": 0.5,
+      "remove_if_not_active": false,
+      "rule_type": "actorStatus",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0.25,
+        "string": "tagged"
+      }
+    },
+    {
+      "id": "lieri-1",
+      "stat_type": "combat_stat_add",
+      "stat_sub_type": "attack_rating",
+      "amount": -0.04,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "lieri-2",
+      "stat_type": "combat_stat_add",
+      "stat_sub_type": "defense_rating",
+      "amount": -0.04,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "lieri-3",
+      "stat_type": "damage_received_percent",
+      "stat_sub_type": "",
+      "amount": 0.1,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "risheng-1",
+      "stat_type": "stress_dmg_received_percent",
+      "stat_sub_type": "",
+      "amount": -0.1,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "risheng-2",
+      "stat_type": "hp_heal_received_percent",
+      "stat_sub_type": "",
+      "amount": 0.15,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "andan1",
+      "stat_type": "combat_stat_multiply",
+      "stat_sub_type": "max_hp",
+      "amount": -0.1,
+      "duration_type": "quest_end",
+      "duration": 1,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "andan2",
+      "stat_type": "combat_stat_add",
+      "stat_sub_type": "protection_rating",
+      "amount": -0.1,
+      "duration_type": "quest_end",
+      "duration": 1,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "jidangH",
+      "stat_type": "combat_stat_multiply",
+      "stat_sub_type": "damage_high",
+      "amount": 0.1,
+      "duration_type": "quest_end",
+      "duration": 1,
+      "remove_if_not_active": false,
+      "rule_type": "skill",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": "GTLY"
+      }
+    },
+    {
+      "id": "jidangL",
+      "stat_type": "combat_stat_multiply",
+      "stat_sub_type": "damage_low",
+      "amount": 0.1,
+      "duration_type": "quest_end",
+      "duration": 1,
+      "remove_if_not_active": false,
+      "rule_type": "skill",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": "GTLY"
+      }
+    },
+    {
+      "id": "jidang2",
+      "stat_type": "ignore_protection",
+      "stat_sub_type": "",
+      "amount": 0.02,
+      "duration_type": "quest_end",
+      "duration": 1,
+      "remove_if_not_active": false,
+      "rule_type": "skill",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": "GTLY"
+      }
+    },
+    {
+      "id": "jidang3",
+      "stat_type": "combat_stat_add",
+      "stat_sub_type": "crit_chance",
+      "amount": 0.02,
+      "duration_type": "quest_end",
+      "duration": 1,
+      "remove_if_not_active": false,
+      "rule_type": "skill",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": "GTLY"
+      }
+    },
+
+
+
+
+
+
+
+
+    {
+      "id": "LieRiZhuoXin-zm-0",
+      "stat_type": "combat_stat_add",
+      "stat_sub_type": "attack_rating",
+      "amount": -0.02,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "LieRiZhuoXin-zm-1",
+      "stat_type": "stress_dmg_received_percent",
+      "stat_sub_type": "",
+      "amount": 0.15,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "LieRiZhuoXin-zm-2",
+      "stat_type": "resistance",
+      "stat_sub_type": "debuff",
+      "amount": -0.15,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+
+    {
+      "id": "LieRiZhuoXin-zm-3",
+      "stat_type": "combat_stat_add",
+      "stat_sub_type": "speed_rating",
+      "amount": -3,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "LieRiZhuoXin-zm-4",
+      "stat_type": "combat_stat_add",
+      "stat_sub_type": "speed_rating",
+      "amount": -3,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+
+    {
+      "id": "LieRiZhuoXin-zm-5",
+      "stat_type": "combat_stat_add",
+      "stat_sub_type": "defense_rating",
+      "amount": -0.05,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+
+    {
+      "id": "LieRiZhuoXin-zm-ef-sp",
+      "stat_type": "combat_stat_add",
+      "stat_sub_type": "speed_rating",
+      "amount": 1,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+
+    {
+      "id": "LieRiZhuoXin-zm-ef-sp",
+      "stat_type": "combat_stat_add",
+      "stat_sub_type": "speed_rating",
+      "amount": 1,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "DaRiLingKong-md-1",
+      "stat_type": "hp_heal_percent",
+      "stat_sub_type": "",
+      "amount": 0.4,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "DaRiLingKong-md-2",
+      "stat_type": "hp_heal_received_percent",
+      "stat_sub_type": "",
+      "amount": 0.4,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "DaRiLingKong-md-3",
+      "stat_type": "damage_reflect_percent",
+      "stat_sub_type": "",
+      "amount": 0.4,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+
+
+
+    {
+      "id": "LieRiZhuoXin-1",
+      "stat_type": "combat_stat_add",
+      "stat_sub_type": "attack_rating",
+      "amount": -0.02,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "LieRiZhuoXin-2",
+      "stat_type": "stress_from_idle_in_town",
+      "stat_sub_type": "",
+      "amount": 20,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "LieRiZhuoXin-3",
+      "stat_type": "combat_stat_add",
+      "stat_sub_type": "defense_rating",
+      "amount": -0.05,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "LieRiZhuoXin-4",
+      "stat_type": "combat_stat_multiply",
+      "stat_sub_type": "damage_low",
+      "amount": 0.15,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "LieRiZhuoXin-5",
+      "stat_type": "combat_stat_multiply",
+      "stat_sub_type": "damage_high",
+      "amount": 0.15,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "LieRiZhuoXin-6",
+      "stat_type": "stress_heal_received_percent",
+      "stat_sub_type": "",
+      "amount": -0.30,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+
+    {
+      "id": "KongRiZheng-1",
+      "stat_type": "combat_stat_add",
+      "stat_sub_type": "speed_rating",
+      "amount": -3,
+      "remove_if_not_active": false,
+      "rule_type": "lightabove",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 25,
+        "string": ""
+      }
+    },
+
+    {
+      "id": "KongRiZheng-2",
+      "stat_type": "combat_stat_add",
+      "stat_sub_type": "attack_rating",
+      "amount": -0.05,
+      "remove_if_not_active": false,
+      "rule_type": "lightabove",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 25,
+        "string": ""
+      }
+    },
+    {
+      "id": "KongRiZheng-3",
+      "stat_type": "combat_stat_add",
+      "stat_sub_type": "speed_rating",
+      "amount": 3,
+      "remove_if_not_active": false,
+      "rule_type": "lightbelow",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 26,
+        "string": ""
+      }
+    },
+    {
+      "id": "LieYangZhiMou-1",
+      "stat_type": "combat_stat_add",
+      "stat_sub_type": "attack_rating",
+      "amount": 0.03,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "LieYangZhiMou-2",
+      "stat_type": "ignore_stealth",
+      "stat_sub_type": "",
+      "amount": 1,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "GaoTianLiSi-1",
+      "stat_type": "combat_stat_multiply",
+      "stat_sub_type": "max_hp",
+      "amount": 0.10,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "GaoTianLiSi-2",
+      "stat_type": "resistance",
+      "stat_sub_type": "stun",
+      "amount": 0.10,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "GaoTianLiSi-3",
+      "stat_type": "resistance",
+      "stat_sub_type": "bleed",
+      "amount": 0.10,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "GaoTianLiSi-4",
+      "stat_type": "resistance",
+      "stat_sub_type": "death_blow",
+      "amount": 0.10,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "GaoTianLiSi-5",
+      "stat_type": "resistance",
+      "stat_sub_type": "disease",
+      "amount": 0.10,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+
+    {
+      "id": "JingShenLiuLi-1",
+      "stat_type": "resistance",
+      "stat_sub_type": "death_blow",
+      "amount": -0.87,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "JingShenLiuLi-2",
+      "stat_type": "resistance",
+      "stat_sub_type": "stun",
+      "amount": 0.2,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "JingShenLiuLi-3",
+      "stat_type": "resistance",
+      "stat_sub_type": "poison",
+      "amount": 0.5,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "JingShenLiuLi-4",
+      "stat_type": "resistance",
+      "stat_sub_type": "bleed",
+      "amount": 0.5,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "JingShenLiuLi-5",
+      "stat_type": "resistance",
+      "stat_sub_type": "disease",
+      "amount": 0.5,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "MoLuNiNan-1",
+      "stat_type": "stress_dmg_received_percent",
+      "stat_sub_type": "",
+      "amount": 0.15,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "MoLuNiNan-2",
+      "stat_type": "combat_stat_add",
+      "stat_sub_type": "defense_rating",
+      "amount": 0.05,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "MoLuNiNan-3",
+      "stat_type": "resistance",
+      "stat_sub_type": "death_blow",
+      "amount": 0.10,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "JinSeLiMing-1",
+      "stat_type": "hp_heal_received_percent",
+      "stat_sub_type": "",
+      "amount": 0.15,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "JinSeLiMing-2",
+      "stat_type": "stress_heal_received_percent",
+      "stat_sub_type": "",
+      "amount": 0.15,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+
+
+
+
+
+
+    {
+      "id": "yydhj-1",
+      "stat_type": "stress_heal_received_percent",
+      "stat_sub_type": "",
+      "amount": 0.15,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "yydhj-2",
+      "stat_type": "hp_heal_received_percent",
+      "stat_sub_type": "",
+      "amount": 0.15,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "yydhj-3low",
+      "stat_type": "combat_stat_multiply",
+      "stat_sub_type": "damage_low",
+      "amount": -0.15,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "yydhj-3high",
+      "stat_type": "combat_stat_multiply",
+      "stat_sub_type": "damage_high",
+      "amount": -0.15,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+
+    {
+      "id": "zmtj-1",
+      "stat_type": "monsters_surprise_chance",
+      "stat_sub_type": "",
+      "amount": 0.3,
+      "remove_if_not_active": false,
+      "rule_type": "lightabove",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 60,
+        "string": ""
+      }
+    },
+    {
+      "id": "ghdp-1",
+      "stat_type": "torchlight_burn_percent",
+      "stat_sub_type": "",
+      "amount": -10,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "ghdp-2",
+      "stat_type": "hp_heal_received_percent",
+      "stat_sub_type": "",
+      "amount": 0.2,
+      "remove_if_not_active": false,
+      "rule_type": "lightabove",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 60,
+        "string": ""
+      }
+    },
+
+    {
+      "id": "ghdp-3",
+      "stat_type": "damage_received_percent",
+      "stat_sub_type": "",
+      "amount": -0.20,
+      "remove_if_not_active": false,
+      "rule_type": "lightbelow",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 60,
+        "string": ""
+      }
+    },
+    {
+      "id": "ENieFanHuaZhiMou-WSQX",
+      "stat_type": "ignore_stealth",
+      "stat_sub_type": "",
+      "amount": 1,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "ENieFanHuaZhiMou-L",
+      "stat_type": "combat_stat_multiply",
+      "stat_sub_type": "damage_low",
+      "amount": 0.02,
+      "remove_if_not_active": false,
+      "duration": 1,
+      "duration_type": "quest_end",
+      "rule_type": "stress_above",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 50,
+        "string": ""
+      }
+    },
+    {
+      "id": "ENieFanHuaZhiMou-H",
+      "stat_type": "combat_stat_multiply",
+      "stat_sub_type": "damage_high",
+      "amount": 0.02,
+      "remove_if_not_active": false,
+      "duration": 1,
+      "duration_type": "quest_end",
+      "rule_type": "stress_above",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 50,
+        "string": ""
+      }
+    },
+    {
+      "id": "ENieFanHuaZhiMou",
+      "stat_type": "combat_stat_add",
+      "stat_sub_type": "attack_rating",
+      "amount": 0.05,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "MiWangFenJinZhiXing",
+      "stat_type": "stress_dmg_received_percent",
+      "stat_sub_type": "",
+      "amount": -0.3,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+
+
+    {
+      "id": "MiWangFenJinZhiXing-2",
+      "stat_type": "damage_received_percent",
+      "stat_sub_type": "",
+      "amount": -0.02,
+      "remove_if_not_active": false,
+      "duration": 1,
+      "duration_type": "quest_end",
+      "rule_type": "hpbelow",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0.75,
+        "string": ""
+      }
+    },
+    {
+      "id": "LiuGuangJiBengJiaJing-1",
+      "stat_type": "combat_stat_add",
+      "stat_sub_type": "speed_rating",
+      "amount": 2,
+      "remove_if_not_active": false,
+      "duration": 1,
+      "duration_type": "combat_end",
+      "rule_type": "lightbelow",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 26,
+        "string": ""
+      }
+    },
+    {
+      "id": "LiuGuangJiBengJiaJing-2",
+      "stat_type": "combat_stat_multiply",
+      "stat_sub_type": "protection_rating",
+      "amount": -0.25,
+      "remove_if_not_active": false,
+      "duration": 1,
+      "duration_type": "combat_end",
+      "rule_type": "lightbelow",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 26,
+        "string": ""
+      }
+    },
+    {
+      "id": "LiuGuangJiBengJiaJing-3",
+      "stat_type": "combat_stat_add",
+      "stat_sub_type": "crit_chance",
+      "amount": 0.05,
+      "remove_if_not_active": false,
+      "duration": 1,
+      "duration_type": "combat_end",
+      "rule_type": "lightbelow",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 26,
+        "string": ""
+      }
+    },
+
+    {
+      "id": "MiJian-ZanSha",
+      "stat_type": "combat_stat_multiply",
+      "stat_sub_type": "crit_chance",
+      "amount": 0.2,
+      "remove_if_not_active": false,
+      "rule_type": "lightbelow",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 26,
+        "string": ""
+      }
+    },
+    {
+      "id": "NZ-HuFu-ShouHu",
+      "stat_type": "guard_duration_percent",
+      "stat_sub_type": "",
+      "amount": 0.66,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "NZ-HuFu-1",
+      "stat_type": "combat_stat_add",
+      "stat_sub_type": "protection_rating",
+      "amount": 0.2,
+      "remove_if_not_active": false,
+      "rule_type": "has_item_id",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": "holy_water"
+      }
+    },
+    {
+      "id": "NZ-HuFu-2",
+      "stat_type": "hp_heal_received_percent",
+      "stat_sub_type": "",
+      "amount": 0.3,
+      "remove_if_not_active": false,
+      "rule_type": "is_guarding",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "lyzm_campingskill_by_buff_1",
+      "stat_type": "stress_dmg_received_percent",
+      "stat_sub_type": "",
+      "amount": 0.3,
+      "duration_type": "combat_end",
+      "duration": 4,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "lyzm_campingskill_by_buff_2",
+      "stat_type": "hp_heal_received_percent",
+      "stat_sub_type": "",
+      "amount": 0.5,
+      "duration_type": "combat_end",
+      "duration": 4,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+
+    {
+      "id": "lyzm_campingskill_xjqh_buff_1",
+      "stat_type": "remove_negative_quirk_chance",
+      "stat_sub_type": "",
+      "amount": 0.5,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "lyzm_campingskill_xjqh_buff_2",
+      "stat_type": "damage_received_percent",
+      "stat_sub_type": "",
+      "amount": 0.2,
+      "duration_type": "combat_end",
+      "duration": 2,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "lyzm_campingskill_rxcg_buff_1",
+      "stat_type": "combat_stat_add",
+      "stat_sub_type": "crit_chance",
+      "amount": 0.08,
+      "duration_type": "combat_end",
+      "duration": 4,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "lyzm_campingskill_rxcg_buff_2",
+      "stat_type": "combat_stat_add",
+      "stat_sub_type": "attack_rating",
+      "amount": 8,
+      "duration_type": "combat_end",
+      "duration": 4,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "lyzm_campingskill_rxcg_buff_3",
+      "stat_type": "combat_stat_add",
+      "stat_sub_type": "speed_rating",
+      "amount": 2,
+      "duration_type": "combat_end",
+      "duration": 4,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "lyzm_campingskill_mmjl_buff_1",
+      "stat_type": "combat_stat_add",
+      "stat_sub_type": "defense_rating",
+      "amount": 0.3,
+      "duration_type": "combat_end",
+      "duration": 2,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "lyzm_campingskill_mmjl_buff_2",
+      "stat_type": "combat_stat_add",
+      "stat_sub_type": "riposte_on_miss_chance",
+      "amount": 1,
+      "duration_type": "combat_end",
+      "duration": 2,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    }
+  ]
+}

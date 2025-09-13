@@ -1,0 +1,27 @@
+
+occultist.sprite.heroic.png
+size: 2666,1073
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+background
+  rotate: true
+  xy: 1522, 2
+  size: 1069, 902
+  orig: 1069, 902
+  offset: 0, 0
+  index: -1
+halo
+  rotate: true
+  xy: 2426, 824
+  size: 247, 238
+  orig: 247, 238
+  offset: 0, 0
+  index: -1
+hero
+  rotate: true
+  xy: 2, 13
+  size: 1058, 1518
+  orig: 1058, 1518
+  offset: 0, 0
+  index: -1

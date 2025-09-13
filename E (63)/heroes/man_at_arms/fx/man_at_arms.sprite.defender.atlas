@@ -1,0 +1,48 @@
+
+man_at_arms.sprite.defender.png
+size: 1230,621
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+glow
+  rotate: true
+  xy: 456, 187
+  size: 432, 421
+  orig: 432, 421
+  offset: 0, 0
+  index: -1
+long_rays
+  rotate: true
+  xy: 2, 166
+  size: 453, 452
+  orig: 453, 452
+  offset: 0, 0
+  index: -1
+rim_light
+  rotate: true
+  xy: 347, 2
+  size: 162, 224
+  orig: 162, 224
+  offset: 0, 0
+  index: -1
+shadow
+  rotate: true
+  xy: 2, 8
+  size: 156, 343
+  orig: 156, 343
+  offset: 0, 0
+  index: -1
+shield
+  rotate: true
+  xy: 879, 10
+  size: 259, 295
+  orig: 259, 295
+  offset: 0, 0
+  index: -1
+short_rays
+  rotate: true
+  xy: 879, 271
+  size: 348, 349
+  orig: 348, 349
+  offset: 0, 0
+  index: -1

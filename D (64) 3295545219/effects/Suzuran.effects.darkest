@@ -1,0 +1,199 @@
+
+
+//解魅惑
+effect: .name "Suzuran_Uncontrol" .target "performer" .chance 10000% .uncontrol 1 .on_hit true .on_miss true .queue false .has_description false .apply_once true
+
+//专属怪癖act out守护
+effect: .name "Suzuran Force Guard Ally" .target "target" .swap_source_and_target true .chance 100% .guard 1 .duration 2 .on_hit true .on_miss true .apply_once true .has_description false
+
+//暴击特效
+//减益目标：-1速度
+effect: .name "Suzuran_crit_effectA" .target "target_group" .chance 200% .buff_ids "Suzuran_buff_14" .duration 3 .on_hit true .on_miss false .queue true .apply_once true 
+//减益目标：+15%易伤
+effect: .name "Suzuran_crit_effectB" .target "target_group" .chance 140% .buff_ids "Suzuran_buff_15" .duration 2 .on_hit true .on_miss false .queue true .apply_once true 
+
+
+//反击特效
+//眩晕目标
+effect: .name "Suzuran_riposte1_effectA" .target "target" .chance 140% .stun 1 .on_hit true .on_miss false .queue true .apply_once true 
+
+
+//技能1 全力以赴Try My Best!
+//减益目标：-2速度
+effect: .name "Suzuran_jineng1_A" .target "target" .chance 200% .buff_ids "Suzuran_buff_1" .duration 3 .on_hit true .on_miss false .queue true .apply_once true .has_description false
+//减益目标：+35%易伤
+effect: .name "Suzuran_jineng1_B1" .target "target" .chance 100% .buff_ids "Suzuran_buff_2" .duration 2 .on_hit true .on_miss false .queue true .apply_once true .has_description false
+effect: .name "Suzuran_jineng1_B2" .target "target" .chance 110% .buff_ids "Suzuran_buff_2" .duration 2 .on_hit true .on_miss false .queue true .apply_once true .has_description false
+effect: .name "Suzuran_jineng1_B3" .target "target" .chance 120% .buff_ids "Suzuran_buff_2" .duration 2 .on_hit true .on_miss false .queue true .apply_once true .has_description false
+effect: .name "Suzuran_jineng1_B4" .target "target" .chance 130% .buff_ids "Suzuran_buff_2" .duration 2 .on_hit true .on_miss false .queue true .apply_once true .has_description false
+effect: .name "Suzuran_jineng1_B5" .target "target" .chance 140% .buff_ids "Suzuran_buff_2" .duration 2 .on_hit true .on_miss false .queue true .apply_once true .has_description false
+//自定义文本
+effect: .name "Suzuran_jineng1_C" .target "performer" .skill_instant true .buff_ids "Suzuran_Skilltips_3" .on_hit false .on_miss false
+effect: .name "Suzuran_jineng1_D1" .target "performer" .skill_instant true .buff_ids "Suzuran_Skilltips_4" .on_hit false .on_miss false
+effect: .name "Suzuran_jineng1_D2" .target "performer" .skill_instant true .buff_ids "Suzuran_Skilltips_5" .on_hit false .on_miss false
+effect: .name "Suzuran_jineng1_D3" .target "performer" .skill_instant true .buff_ids "Suzuran_Skilltips_6" .on_hit false .on_miss false
+effect: .name "Suzuran_jineng1_D4" .target "performer" .skill_instant true .buff_ids "Suzuran_Skilltips_7" .on_hit false .on_miss false
+effect: .name "Suzuran_jineng1_D5" .target "performer" .skill_instant true .buff_ids "Suzuran_Skilltips_8" .on_hit false .on_miss false
+
+
+//技能2 画地为牢Draw Prison
+//减益目标：标记，破守，-2速度
+effect: .name "Suzuran_jineng2_A" .target "target" .chance 200% .tag 1 .clearguarded 1 .buff_ids "Suzuran_buff_3" .duration 3 .on_hit true .on_miss false .queue true .apply_once true .has_description false
+//减益目标：眩晕，束缚，+35%易伤
+effect: .name "Suzuran_jineng2_B1" .target "target" .chance 100% .buff_ids "Suzuran_buff_4" .duration 2 .immobilize 1 .stun 1 .on_hit true .on_miss false .queue true .apply_once true .has_description false
+effect: .name "Suzuran_jineng2_B2" .target "target" .chance 110% .buff_ids "Suzuran_buff_4" .duration 2 .immobilize 1 .stun 1 .on_hit true .on_miss false .queue true .apply_once true .has_description false
+effect: .name "Suzuran_jineng2_B3" .target "target" .chance 120% .buff_ids "Suzuran_buff_4" .duration 2 .immobilize 1 .stun 1 .on_hit true .on_miss false .queue true .apply_once true .has_description false
+effect: .name "Suzuran_jineng2_B4" .target "target" .chance 130% .buff_ids "Suzuran_buff_4" .duration 2 .immobilize 1 .stun 1 .on_hit true .on_miss false .queue true .apply_once true .has_description false
+effect: .name "Suzuran_jineng2_B5" .target "target" .chance 140% .buff_ids "Suzuran_buff_4" .duration 2 .immobilize 1 .stun 1 .on_hit true .on_miss false .queue true .apply_once true .has_description false
+//减益目标：无法被守护
+effect: .name "Suzuran_jineng2_C" .target "target" .chance 160% .buff_ids "Suzuran_buff_5" .duration 3 .on_hit true .on_miss false .queue true .apply_once true .has_description false
+//自定义文本
+effect: .name "Suzuran_jineng2_D" .target "performer" .skill_instant true .buff_ids "Suzuran_Skilltips_9" "Suzuran_Skilltips_10" .on_hit false .on_miss false
+effect: .name "Suzuran_jineng2_E1" .target "performer" .skill_instant true .buff_ids "Suzuran_Skilltips_11" "Suzuran_Skilltips_16" .on_hit false .on_miss false
+effect: .name "Suzuran_jineng2_E2" .target "performer" .skill_instant true .buff_ids "Suzuran_Skilltips_12" "Suzuran_Skilltips_16" .on_hit false .on_miss false
+effect: .name "Suzuran_jineng2_E3" .target "performer" .skill_instant true .buff_ids "Suzuran_Skilltips_13" "Suzuran_Skilltips_16" .on_hit false .on_miss false
+effect: .name "Suzuran_jineng2_E4" .target "performer" .skill_instant true .buff_ids "Suzuran_Skilltips_14" "Suzuran_Skilltips_16" .on_hit false .on_miss false
+effect: .name "Suzuran_jineng2_E5" .target "performer" .skill_instant true .buff_ids "Suzuran_Skilltips_15" "Suzuran_Skilltips_16" .on_hit false .on_miss false
+effect: .name "Suzuran_jineng2_F1" .target "performer" .skill_instant true .buff_ids "Suzuran_Skilltips_17" .on_hit false .on_miss false
+effect: .name "Suzuran_jineng2_F2" .target "performer" .skill_instant true .buff_ids "Suzuran_Skilltips_18" .on_hit false .on_miss false
+effect: .name "Suzuran_jineng2_F3" .target "performer" .skill_instant true .buff_ids "Suzuran_Skilltips_19" .on_hit false .on_miss false
+effect: .name "Suzuran_jineng2_F4" .target "performer" .skill_instant true .buff_ids "Suzuran_Skilltips_20" .on_hit false .on_miss false
+effect: .name "Suzuran_jineng2_F5" .target "performer" .skill_instant true .buff_ids "Suzuran_Skilltips_21" .on_hit false .on_miss false
+
+//AD
+effect: .name "Suzuran_The_lock" .target "target" .chance 1000% .actor_dot "Suzuran_The_lock" .on_hit true .on_miss false .queue false
+
+effect: .name "Suzuran_AD_The_lock" .chance 140% .target "target" .stun 1 .on_hit true .on_miss true .queue true
+
+
+//技能3 儿时舞乐Divine Dance
+//减益目标：-2速度
+effect: .name "Suzuran_jineng3_A" .target "target" .chance 200% .buff_ids "Suzuran_buff_1" .duration 3 .on_hit true .on_miss false .queue true .apply_once false .has_description false
+//减益目标：+35%易伤
+effect: .name "Suzuran_jineng3_B1" .target "target" .chance 100% .buff_ids "Suzuran_buff_2" .duration 2 .on_hit true .on_miss false .queue true .apply_once false .has_description false
+effect: .name "Suzuran_jineng3_B2" .target "target" .chance 110% .buff_ids "Suzuran_buff_2" .duration 2 .on_hit true .on_miss false .queue true .apply_once false .has_description false
+effect: .name "Suzuran_jineng3_B3" .target "target" .chance 120% .buff_ids "Suzuran_buff_2" .duration 2 .on_hit true .on_miss false .queue true .apply_once false .has_description false
+effect: .name "Suzuran_jineng3_B4" .target "target" .chance 130% .buff_ids "Suzuran_buff_2" .duration 2 .on_hit true .on_miss false .queue true .apply_once false .has_description false
+effect: .name "Suzuran_jineng3_B5" .target "target" .chance 140% .buff_ids "Suzuran_buff_2" .duration 2 .on_hit true .on_miss false .queue true .apply_once false .has_description false
+
+
+//技能4 精神共振Mental Resonance
+//目标：治疗4/5/6/7/8压力，移除恐惧、眩晕
+effect: .name "Suzuran_jineng4_A1" .target "target" .chance 100% .healstress 4 .clearDotStress 1 .unstun 1 .on_hit true .on_miss false .queue true .apply_once true .has_description false
+effect: .name "Suzuran_jineng4_A2" .target "target" .chance 100% .healstress 5 .clearDotStress 1 .unstun 1 .on_hit true .on_miss false .queue true .apply_once true .has_description false
+effect: .name "Suzuran_jineng4_A3" .target "target" .chance 100% .healstress 6 .clearDotStress 1 .unstun 1 .on_hit true .on_miss false .queue true .apply_once true .has_description false
+effect: .name "Suzuran_jineng4_A4" .target "target" .chance 100% .healstress 7 .clearDotStress 1 .unstun 1 .on_hit true .on_miss false .queue true .apply_once true .has_description false
+effect: .name "Suzuran_jineng4_A5" .target "target" .chance 100% .healstress 8 .clearDotStress 1 .unstun 1 .on_hit true .on_miss false .queue true .apply_once true .has_description false
+//目标：60%获得1回合
+effect: .name "Suzuran_jineng4_B1" .target "target" .chance 40% .initiative_change 1 .on_hit true .on_miss false .queue true .apply_once true .has_description false
+effect: .name "Suzuran_jineng4_B2" .target "target" .chance 50% .initiative_change 1 .on_hit true .on_miss false .queue true .apply_once true .has_description false
+effect: .name "Suzuran_jineng4_B3" .target "target" .chance 60% .initiative_change 1 .on_hit true .on_miss false .queue true .apply_once true .has_description false
+effect: .name "Suzuran_jineng4_B4" .target "target" .chance 70% .initiative_change 1 .on_hit true .on_miss false .queue true .apply_once true .has_description false
+effect: .name "Suzuran_jineng4_B5" .target "target" .chance 80% .initiative_change 1 .on_hit true .on_miss false .queue true .apply_once true .has_description false
+//目标：刷新技能
+effect: .name "Suzuran_jineng4_C" .target "target" .chance 100% .refreshes_skill_uses true .on_hit true .on_miss false .queue true .apply_once true .has_description false
+//自身：治疗4/5/6/7/8压力，移除恐惧
+effect: .name "Suzuran_jineng4_D1" .target "performer" .chance 100% .healstress 4 .clearDotStress 1 .on_hit true .on_miss false .queue true .apply_once true .has_description false
+effect: .name "Suzuran_jineng4_D2" .target "performer" .chance 100% .healstress 5 .clearDotStress 1 .on_hit true .on_miss false .queue true .apply_once true .has_description false
+effect: .name "Suzuran_jineng4_D3" .target "performer" .chance 100% .healstress 6 .clearDotStress 1 .on_hit true .on_miss false .queue true .apply_once true .has_description false
+effect: .name "Suzuran_jineng4_D4" .target "performer" .chance 100% .healstress 7 .clearDotStress 1 .on_hit true .on_miss false .queue true .apply_once true .has_description false
+effect: .name "Suzuran_jineng4_D5" .target "performer" .chance 100% .healstress 8 .clearDotStress 1 .on_hit true .on_miss false .queue true .apply_once true .has_description false
+//自身：刷新技能使用
+effect: .name "Suzuran_jineng4_E" .target "performer" .chance 100% .refreshes_skill_uses true .on_hit true .on_miss false .queue true .apply_once true .has_description false
+//自定义文本
+effect: .name "Suzuran_jineng4_F1" .target "performer" .skill_instant true .buff_ids "Suzuran_Skilltips_22" "Suzuran_Skilltips_1-1" .on_hit false .on_miss false
+effect: .name "Suzuran_jineng4_F2" .target "performer" .skill_instant true .buff_ids "Suzuran_Skilltips_23" "Suzuran_Skilltips_1-2" .on_hit false .on_miss false
+effect: .name "Suzuran_jineng4_F3" .target "performer" .skill_instant true .buff_ids "Suzuran_Skilltips_24" "Suzuran_Skilltips_1-3" .on_hit false .on_miss false
+effect: .name "Suzuran_jineng4_F4" .target "performer" .skill_instant true .buff_ids "Suzuran_Skilltips_25" "Suzuran_Skilltips_1-4" .on_hit false .on_miss false
+effect: .name "Suzuran_jineng4_F5" .target "performer" .skill_instant true .buff_ids "Suzuran_Skilltips_26" "Suzuran_Skilltips_1-5" .on_hit false .on_miss false
+
+
+//技能5 治愈祝祷Healing Prayer
+//目标：5级额外愈合
+effect: .name "Suzuran_jineng5_A" .target "target" .chance 100% .dotHpHeal 1 .duration 3 .on_hit true .on_miss false .queue true .apply_once true 
+//目标：清除腐蚀
+effect: .name "Suzuran_jineng5_B" .target "target" .chance 100% .cure_poison 1 .on_hit true .on_miss false .queue true .apply_once true .has_description false
+//目标：增加腐蚀抗性
+effect: .name "Suzuran_jineng5_C1" .target "target" .chance 100% .buff_ids "Suzuran_buff_6" .duration 3 .on_hit true .on_miss false .queue true .apply_once true .has_description false
+effect: .name "Suzuran_jineng5_C2" .target "target" .chance 100% .buff_ids  "Suzuran_buff_8" .duration 3 .on_hit true .on_miss false .queue true .apply_once true .has_description false
+effect: .name "Suzuran_jineng5_C3" .target "target" .chance 100% .buff_ids "Suzuran_buff_10" .duration 3 .on_hit true .on_miss false .queue true .apply_once true .has_description false
+//自定义文本
+effect: .name "Suzuran_jineng5_D1" .target "performer" .skill_instant true .buff_ids "Suzuran_Skilltips_27" "Suzuran_Skilltips_28" .on_hit false .on_miss false
+effect: .name "Suzuran_jineng5_D2" .target "performer" .skill_instant true .buff_ids "Suzuran_Skilltips_27" "Suzuran_Skilltips_29" .on_hit false .on_miss false
+effect: .name "Suzuran_jineng5_D3" .target "performer" .skill_instant true .buff_ids "Suzuran_Skilltips_27" "Suzuran_Skilltips_30" .on_hit false .on_miss false
+
+//技能6 叙拉古防身格斗术Syracuse CQC
+//减益目标：眩晕
+effect: .name "Suzuran_jineng6_A1" .target "target" .chance 120% .stun 1 .on_hit true .on_miss false .queue true .apply_once true .has_description false
+effect: .name "Suzuran_jineng6_A2" .target "target" .chance 130% .stun 1 .on_hit true .on_miss false .queue true .apply_once true .has_description false
+effect: .name "Suzuran_jineng6_A3" .target "target" .chance 140% .stun 1 .on_hit true .on_miss false .queue true .apply_once true .has_description false
+effect: .name "Suzuran_jineng6_A4" .target "target" .chance 150% .stun 1 .on_hit true .on_miss false .queue true .apply_once true .has_description false
+effect: .name "Suzuran_jineng6_A5" .target "target" .chance 160% .stun 1 .on_hit true .on_miss false .queue true .apply_once true .has_description false
+//自定义文本
+effect: .name "Suzuran_jineng6_B" .target "performer" .skill_instant true .buff_ids "Suzuran_Skilltips_2" .on_hit false .on_miss false
+effect: .name "Suzuran_jineng6_C1" .target "performer" .skill_instant true .buff_ids "Suzuran_Skilltips_31" .on_hit false .on_miss false
+effect: .name "Suzuran_jineng6_C2" .target "performer" .skill_instant true .buff_ids "Suzuran_Skilltips_32" .on_hit false .on_miss false
+effect: .name "Suzuran_jineng6_C3" .target "performer" .skill_instant true .buff_ids "Suzuran_Skilltips_33" .on_hit false .on_miss false
+effect: .name "Suzuran_jineng6_C4" .target "performer" .skill_instant true .buff_ids "Suzuran_Skilltips_34" .on_hit false .on_miss false
+effect: .name "Suzuran_jineng6_C5" .target "performer" .skill_instant true .buff_ids "Suzuran_Skilltips_35" .on_hit false .on_miss false
+//
+
+effect: .name "Suzuran_jineng6_D" .target "performer" .curio_result_type "negative" .chance 0%  .daze 1 .duration 1 .on_hit false .on_miss false .can_apply_on_death true .has_description false
+effect: .name "Suzuran_jineng6_E" .target "performer" .chance 100% .buff_ids "Suzuran_buff_39" "SZR_SKL6_cooldown" .apply_once true .on_hit true .on_miss true .duration 1 .has_description false 
+
+
+//技能7 狐火渺然Kitsune Kekai
+//减益自身：眩晕
+effect: .name "Suzuran_jineng7_A" .target "performer" .chance 140% .stun 1 .disease "Suzuran_Trust_0" .on_hit true .on_miss false .queue true .apply_once true .has_description false 
+//增益队伍：治疗3生命，愈合3/3
+effect: .name "Suzuran_jineng7_B1" .target "performer_group" .chance 100% .heal 0 .dotHpHeal 1 .duration 2 .on_hit true .on_miss false .queue true .apply_once true .has_description false 
+effect: .name "Suzuran_jineng7_B2" .target "performer_group" .chance 100% .heal 1 .dotHpHeal 1 .duration 2 .on_hit true .on_miss false .queue true .apply_once true .has_description false 
+effect: .name "Suzuran_jineng7_B3" .target "performer_group" .chance 100% .heal 2 .dotHpHeal 2 .duration 2 .on_hit true .on_miss false .queue true .apply_once true .has_description false 
+effect: .name "Suzuran_jineng7_B4" .target "performer_group" .chance 100% .heal 2 .dotHpHeal 2 .duration 3 .on_hit true .on_miss false .queue true .apply_once true .has_description false 
+effect: .name "Suzuran_jineng7_B5" .target "performer_group" .chance 100% .heal 3 .dotHpHeal 3 .duration 3 .on_hit true .on_miss false .queue true .apply_once true .has_description false 
+//减益敌人全体
+effect: .name "Suzuran_jineng7_C" .target "target_enemy_group" .chance 200% .unstealth 1 .buff_ids "Suzuran_buff_12" .duration 3 .on_hit true .on_miss false .queue true .apply_once true .has_description false 
+
+effect: .name "Suzuran_jineng7_D1" .target "target_enemy_group" .chance 180% .buff_ids "Suzuran_buff_13" .on_hit true .on_miss false .queue true .apply_once true .has_description false 
+effect: .name "Suzuran_jineng7_D2" .target "target_enemy_group" .chance 200% .buff_ids "Suzuran_buff_13" .on_hit true .on_miss false .queue true .apply_once true .has_description false 
+effect: .name "Suzuran_jineng7_D3" .target "target_enemy_group" .chance 220% .buff_ids "Suzuran_buff_13" .on_hit true .on_miss false .queue true .apply_once true .has_description false 
+effect: .name "Suzuran_jineng7_D4" .target "target_enemy_group" .chance 240% .buff_ids "Suzuran_buff_13" .on_hit true .on_miss false .queue true .apply_once true .has_description false 
+effect: .name "Suzuran_jineng7_D5" .target "target_enemy_group" .chance 260% .buff_ids "Suzuran_buff_13" .on_hit true .on_miss false .queue true .apply_once true .has_description false 
+//清除尸体
+effect: .name "SZR_SKLeff_ClearCorpses" .target "target_enemy_group" .chance 100% .kill_enemy_types corpse .on_hit true .on_miss false .queue true .apply_once true .has_description false 
+
+//获得怪癖
+effect: .name "Suzuran_jineng7_E" .target "performer" .disease "Suzuran_Quirk1" "Suzuran_Trust_0" .on_hit true .on_miss false .queue true .has_description false 
+/自定义文本
+effect: .name "Suzuran_jineng7_F1" .target "performer" .skill_instant true .buff_ids "Suzuran_Skilltips_36" "Suzuran_Skilltips_37" "Suzuran_Skilltips_38" "Suzuran_Skilltips_39" .on_hit false .on_miss false
+effect: .name "Suzuran_jineng7_F2" .target "performer" .skill_instant true .buff_ids "Suzuran_Skilltips_36" "Suzuran_Skilltips_40" "Suzuran_Skilltips_41" "Suzuran_Skilltips_42" .on_hit false .on_miss false
+effect: .name "Suzuran_jineng7_F3" .target "performer" .skill_instant true .buff_ids "Suzuran_Skilltips_36" "Suzuran_Skilltips_43" "Suzuran_Skilltips_44" "Suzuran_Skilltips_45" .on_hit false .on_miss false
+effect: .name "Suzuran_jineng7_F4" .target "performer" .skill_instant true .buff_ids "Suzuran_Skilltips_36" "Suzuran_Skilltips_46" "Suzuran_Skilltips_47" "Suzuran_Skilltips_48" .on_hit false .on_miss false
+effect: .name "Suzuran_jineng7_F5" .target "performer" .skill_instant true .buff_ids "Suzuran_Skilltips_36" "Suzuran_Skilltips_49" "Suzuran_Skilltips_50" "Suzuran_Skilltips_51" "SZR_SKL7_unusable" .on_hit false .on_miss false
+
+//饰品
+effect: .name "Suzuran_Tr_effect_1" .target "target" .chance 100% .buff_ids "Suzuran_buff_26" "Suzuran_buff_27" .on_hit true .on_miss false .queue true .apply_once true .has_description false 
+effect: .name "Suzuran_Tr_effect_2" .target "target" .chance 120% .buff_ids "Suzuran_buff_30" "Suzuran_buff_31" .on_hit true .on_miss false .queue true .apply_once true .has_description false 
+effect: .name "Suzuran_Tr_effect_3" .target "performer" .chance 10% .initiative_change 1 .on_hit true .on_miss false .queue true .apply_once true .has_description false
+effect: .name "Suzuran_Tr_effect_4" .target "performer" .chance 100% .buff_ids "Suzuran_buff_38" .duration 1 .on_hit true .on_miss false .apply_with_result true .queue false .has_description false 
+effect: .name "SZR_Tri3_ranged" .target "target" .chance 120% .buff_ids "SZR_Tri3_BECRIT_B9" .on_hit true .on_miss false .queue true .apply_once true .has_description false 
+effect: .name "SZR_Tri5_healBLD" .target "target" .chance 100% .cure_bleed 1 .buff_ids "Suzuran_buff_11" .on_hit true .on_miss false .queue true .apply_once true .has_description false 
+effect: .name "SZR_Tri5_PSN" .target "target" .chance 140% .dotPoison 2 .duration 4 .on_hit true .on_miss false .queue true .apply_once true .has_description false 
+effect: .name "SZR_Tri6_melee" .target "target" .chance 150% .buff_ids "SZR_Tri6_BECRIT_B16" "SZR_Tri6_STNRES_D33" "SZR_Tri6_DBFRES_D33" .dotBleed 4 .duration 3 .on_hit true .on_miss false .queue true .apply_once true .has_description false 
+effect: .name "SZR_Tri6_melee2" .target "performer" .chance 100% .riposte 1 .riposte_on_miss_chance_add .on_hit true .on_miss false .queue true .apply_once true .has_description false 
+
+//信赖值道具
+effect: .name "SZR_magicbone" .target "performer" .item 1 .chance 1000% .on_hit true .on_miss true .cure 1 .buff_ids "SZR_magicbone1" "SZR_magicbone2" .use_item_type estate .use_item_id "SZR_magicbone_inside" .apply_once false .has_description false
+effect: .name "SZR_magicbone_inside" .target "performer" .item 1 .chance 1000% .on_hit true .on_miss true .apply_once false .has_description false
+effect: .name "SZR_omamori" .target "performer" .item 1 .chance 1000% .on_hit true .on_miss true .cure_disease 1 .buff_ids "SZR_omamori1" "SZR_omamori2" .use_item_type estate .use_item_id "SZR_omamori_inside" .apply_once false .has_description false
+effect: .name "SZR_omamori_inside" .target "performer" .item 1 .chance 1000% .on_hit true .on_miss true .apply_once false .has_description false
+effect: .name "SZR_sakura" .target "performer" .item 1 .chance 1000% .on_hit true .on_miss true .healstress 10 .buff_ids "SZR_sakura1" "SZR_sakura2" .use_item_type estate .use_item_id "SZR_sakura_inside" .apply_once false .has_description false
+effect: .name "SZR_sakura_inside" .target "performer" .item 1 .chance 1000% .on_hit true .on_miss true .apply_once false .has_description false
+effect: .name "SZR_dryfish" .target "performer" .item 1 .chance 1000% .on_hit true .on_miss true .heal 10 .buff_ids "SZR_dryfish1" "SZR_dryfish2" .use_item_type estate .use_item_id "SZR_dryfish_inside" .apply_once false .has_description false
+effect: .name "SZR_dryfish_inside" .target "performer" .item 1 .chance 1000% .on_hit true .on_miss true .apply_once false .has_description false
+effect: .name "SZR_crystal" .target "performer" .item 1 .chance 1000% .on_hit true .on_miss true .heal 10 .healstress 10 .buff_ids "SZR_crystal" .use_item_type estate .use_item_id "SZR_crystal_inside" .apply_once false .has_description false
+effect: .name "SZR_crystal_inside" .target "performer" .item 1 .chance 1000% .on_hit true .on_miss true .apply_once false .has_description false
+effect: .name "SZR_strawberry" .target "performer" .item 1 .chance 1000% .on_hit true .on_miss true .heal 10 .healstress 10 .buff_ids "SZR_strawberry1" "SZR_strawberry2" "SZR_strawberry3" .use_item_type estate .use_item_id "SZR_strawberry_inside" .apply_once false .has_description false
+effect: .name "SZR_strawberry_inside" .target "performer" .item 1 .chance 1000% .on_hit true .on_miss true .apply_once false .has_description false
+effect: .name "SZR_daifuku" .target "performer" .item 1 .chance 1000% .on_hit true .on_miss true .heal 10 .healstress 10 .buff_ids "SZR_dryfish1" .use_item_type estate .use_item_id "SZR_crystal_inside" .apply_once false .has_description false
+

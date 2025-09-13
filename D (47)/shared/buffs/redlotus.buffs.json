@@ -1,0 +1,1503 @@
+	{
+   "buffs":
+   [
+      {
+         "id" : "redlotus_DisDaze",
+         "stat_type" : "disable_combat_skill_attribute",
+         "stat_sub_type" : "daze",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : true,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "redlotus_DisTag",
+         "stat_type" : "disable_combat_skill_attribute",
+         "stat_sub_type" : "tag",
+         "amount" : 1,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : true,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "redlotus_ACC10IfLast",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "attack_rating",
+         "amount" : 0.10,
+		 "has_description" : true,
+		 "is_clear_debuff_valid" : true,
+         "remove_if_not_active" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "activated_last",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "redlotus_ACC20IfLast",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "attack_rating",
+         "amount" : 0.20,
+		 "has_description" : true,
+		 "is_clear_debuff_valid" : true,
+         "remove_if_not_active" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "activated_last",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "redlotus_DMGH1IfLast",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "damage_high",
+         "amount" : 1,
+		 "has_description" : true,
+		 "is_clear_debuff_valid" : true,
+         "remove_if_not_active" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "activated_last",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "redlotus_DMGL1IfLast",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "damage_low",
+         "amount" : 1,
+		 "has_description" : true,
+		 "is_clear_debuff_valid" : true,
+         "remove_if_not_active" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "activated_last",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "redlotus_DMGH2IfLast",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "damage_high",
+         "amount" : 2,
+		 "has_description" : true,
+		 "is_clear_debuff_valid" : true,
+         "remove_if_not_active" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "activated_last",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "redlotus_DMGL2IfLast",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "damage_low",
+         "amount" : 2,
+		 "has_description" : true,
+		 "is_clear_debuff_valid" : true,
+         "remove_if_not_active" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "activated_last",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "redlotus_DMGH3IfLast",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "damage_high",
+         "amount" : 3,
+		 "has_description" : true,
+		 "is_clear_debuff_valid" : true,
+         "remove_if_not_active" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "activated_last",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "redlotus_DMGL3IfLast",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "damage_low",
+         "amount" : 3,
+		 "has_description" : true,
+		 "is_clear_debuff_valid" : true,
+         "remove_if_not_active" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "activated_last",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "redlotus_DMGH4IfLast",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "damage_high",
+         "amount" : 4,
+		 "has_description" : true,
+		 "is_clear_debuff_valid" : true,
+         "remove_if_not_active" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "activated_last",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "redlotus_DMGL4IfLast",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "damage_low",
+         "amount" : 4,
+		 "has_description" : true,
+		 "is_clear_debuff_valid" : true,
+         "remove_if_not_active" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "activated_last",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "redlotus_DMGH5IfLast",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "damage_high",
+         "amount" : 5,
+		 "has_description" : true,
+		 "is_clear_debuff_valid" : true,
+         "remove_if_not_active" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "activated_last",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "redlotus_DMGL5IfLast",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "damage_low",
+         "amount" : 5,
+		 "has_description" : true,
+		 "is_clear_debuff_valid" : true,
+         "remove_if_not_active" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "activated_last",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "redlotus_DMGH15IfLast",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high",
+         "amount" : 0.15,
+		 "has_description" : true,
+		 "is_clear_debuff_valid" : true,
+         "remove_if_not_active" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "activated_last",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "redlotus_DMGL15IfLast",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low",
+         "amount" : 0.15,
+		 "has_description" : true,
+		 "is_clear_debuff_valid" : true,
+         "remove_if_not_active" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "activated_last",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "redlotus_DMGH30IfLast",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high",
+         "amount" : 0.30,
+		 "has_description" : true,
+		 "is_clear_debuff_valid" : true,
+         "remove_if_not_active" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "activated_last",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "redlotus_DMGL30IfLast",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low",
+         "amount" : 0.30,
+		 "has_description" : true,
+		 "is_clear_debuff_valid" : true,
+         "remove_if_not_active" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "activated_last",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "redlotus_DMGH15SKB",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high",
+         "amount" : 0.15,
+		 "has_description" : true,
+		 "is_clear_debuff_valid" : true,
+         "remove_if_not_active" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "skill",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "redlotus_Ranged_2"
+         }
+      },
+	  {
+         "id" : "redlotus_DMGL15SKB",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low",
+         "amount" : 0.15,
+		 "has_description" : true,
+		 "is_clear_debuff_valid" : true,
+         "remove_if_not_active" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "skill",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "redlotus_Ranged_2"
+         }
+      },
+	  {
+         "id" : "redlotus_DMGH30SKB",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high",
+         "amount" : 0.30,
+		 "has_description" : true,
+		 "is_clear_debuff_valid" : true,
+         "remove_if_not_active" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "skill",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "redlotus_Ranged_2"
+         }
+      },
+	  {
+         "id" : "redlotus_DMGL30SKB",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low",
+         "amount" : 0.30,
+		 "has_description" : true,
+		 "is_clear_debuff_valid" : true,
+         "remove_if_not_active" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "skill",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "redlotus_Ranged_2"
+         }
+      },
+	  {
+         "id" : "redlotus_DMGH100VsStun",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high",
+         "amount" : 1,
+		 "has_description" : true,
+		 "is_clear_debuff_valid" : true,
+         "remove_if_not_active" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "actorStatus",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "stunned"
+         }
+      },
+	  {
+         "id" : "redlotus_DMGL100VsStun",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low",
+         "amount" : 1,
+		 "has_description" : true,
+		 "is_clear_debuff_valid" : true,
+         "remove_if_not_active" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "actorStatus",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "stunned"
+         }
+      },
+	  {
+         "id" : "redlotus_DMGH25VsHp100",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high",
+         "amount" : 0.17,
+		 "has_description" : true,
+		 "is_clear_debuff_valid" : true,
+         "remove_if_not_active" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "target_hpabove",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0.99,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "redlotus_DMGL25VsHp100",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low",
+         "amount" : 0.17,
+		 "has_description" : true,
+		 "is_clear_debuff_valid" : true,
+         "remove_if_not_active" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "target_hpabove",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0.99,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "redlotus_DMGH25VsHp50",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high",
+         "amount" : 0.15,
+		 "has_description" : true,
+		 "is_clear_debuff_valid" : true,
+         "remove_if_not_active" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "target_hpabove",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0.50,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "redlotus_DMGL25VsHp50",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low",
+         "amount" : 0.15,
+		 "has_description" : true,
+		 "is_clear_debuff_valid" : true,
+         "remove_if_not_active" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "target_hpabove",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0.50,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "redlotus_DMGH20VsHp100",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high",
+         "amount" : 0.20,
+		 "has_description" : true,
+		 "is_clear_debuff_valid" : true,
+         "remove_if_not_active" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "target_hpabove",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0.99,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "redlotus_DMGL20VsHp100",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low",
+         "amount" : 0.20,
+		 "has_description" : true,
+		 "is_clear_debuff_valid" : true,
+         "remove_if_not_active" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "target_hpabove",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0.99,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "redlotus_DMGH10VsHp50",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high",
+         "amount" : 0.10,
+		 "has_description" : true,
+		 "is_clear_debuff_valid" : true,
+         "remove_if_not_active" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "target_hpabove",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0.50,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "redlotus_DMGL10VsHp50",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low",
+         "amount" : 0.10,
+		 "has_description" : true,
+		 "is_clear_debuff_valid" : true,
+         "remove_if_not_active" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "target_hpabove",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0.50,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "redlotus_ACC5",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "attack_rating",
+         "amount" : 0.05,
+		 "has_description" : true,
+		 "is_clear_debuff_valid" : true,
+         "remove_if_not_active" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "redlotus_ACC10",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "attack_rating",
+         "amount" : 0.10,
+		 "has_description" : true,
+		 "is_clear_debuff_valid" : true,
+         "remove_if_not_active" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "redlotus_SPDL5",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "speed_rating",
+         "amount" : -5,
+		 "has_description" : true,
+		 "is_clear_debuff_valid" : true,
+         "remove_if_not_active" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "redlotus_SPDL999",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "speed_rating",
+         "amount" : -999,
+		 "has_description" : true,
+		 "is_clear_debuff_valid" : true,
+         "remove_if_not_active" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "redlotus_ImmuneDODGE",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "defense_rating",
+         "amount" : 30,
+		 "has_description" : true,
+		 "is_clear_debuff_valid" : true,
+         "remove_if_not_active" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "redlotus_ImmuneStress",
+         "stat_type" : "stress_dmg_received_percent",
+         "stat_sub_type" : "",
+         "amount" : -30,
+		 "has_description" : true,
+		 "is_clear_debuff_valid" : true,
+         "remove_if_not_active" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "redlotus_ImmuneDMGRec",
+         "stat_type" : "damage_received_percent",
+         "stat_sub_type" : "",
+         "amount" : -30,
+		 "has_description" : true,
+		 "is_clear_debuff_valid" : true,
+         "remove_if_not_active" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "redlotus_CAMP_ACC5Ranged",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "attack_rating",
+         "amount" : 0.05,
+		 "duration" : 4,
+         "duration_type" : "combat_end",
+         "remove_if_not_active" : false,
+         "rule_type" : "rangedonly",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "redlotus_CAMP_PartySupriseL100",
+         "stat_type" : "party_surprise_chance",
+         "stat_sub_type" : "",
+         "amount" : -1,
+		 "duration" : 4,
+         "duration_type" : "combat_end",
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "redlotus_CAMP_DMGH33Ranged",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high",
+         "amount" : 0.33,
+		 "duration" : 4,
+         "duration_type" : "combat_end",
+         "remove_if_not_active" : false,
+         "rule_type" : "rangedonly",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "redlotus_CAMP_DMGL33Ranged",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low",
+         "amount" : 0.33,
+		 "duration" : 4,
+         "duration_type" : "combat_end",
+         "remove_if_not_active" : false,
+         "rule_type" : "rangedonly",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "redlotus_CAMP_SPD3",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "speed_rating",
+         "amount" : 3,
+		 "duration" : 4,
+         "duration_type" : "combat_end",
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "redlotus_STUNL50",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "stun",
+         "amount" : -0.5,
+		 "has_description" : true,
+		 "is_clear_debuff_valid" : true,
+         "remove_if_not_active" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "redlotus_MOVEL50",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "move",
+         "amount" : -0.5,
+		 "has_description" : true,
+		 "is_clear_debuff_valid" : true,
+         "remove_if_not_active" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "redlotus_DEBUFF50",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "debuff",
+         "amount" : 0.5,
+		 "has_description" : true,
+		 "is_clear_debuff_valid" : true,
+         "remove_if_not_active" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "redlotus_bleed25",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "bleed",
+         "amount" : 0.25,
+		 "has_description" : true,
+		 "is_clear_debuff_valid" : true,
+         "remove_if_not_active" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "redlotus_poison25",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "poison",
+         "amount" : 0.25,
+		 "has_description" : true,
+		 "is_clear_debuff_valid" : true,
+         "remove_if_not_active" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "redlotus_DMGHL5",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high",
+         "amount" : -0.05,
+		 "has_description" : true,
+		 "is_clear_debuff_valid" : true,
+         "remove_if_not_active" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "redlotus_DMGLL5",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low",
+         "amount" : -0.05,
+		 "has_description" : true,
+		 "is_clear_debuff_valid" : true,
+         "remove_if_not_active" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "redlotus_DMGH5Last",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high",
+         "amount" : 0.05,
+		 "has_description" : false,
+		 "is_clear_debuff_valid" : true,
+         "remove_if_not_active" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "activated_last",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "redlotus_DMGL5Last",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low",
+         "amount" : 0.05,
+		 "has_description" : false,
+		 "is_clear_debuff_valid" : true,
+         "remove_if_not_active" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "activated_last",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "redlotus_ACCL5Last",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "attack_rating",
+         "amount" : 0.05,
+		 "has_description" : false,
+		 "is_clear_debuff_valid" : true,
+         "remove_if_not_active" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "activated_last",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "redlotus_ACC5SKE",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "attack_rating",
+         "amount" : 0.05,
+		 "has_description" : false,
+		 "is_clear_debuff_valid" : true,
+         "remove_if_not_active" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "skill",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "redlotus_Ranged_5"
+         }
+      },
+	  {
+         "id" : "redlotus_DMGHL25SKE",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high",
+         "amount" : 0.25,
+		 "has_description" : false,
+		 "is_clear_debuff_valid" : true,
+         "remove_if_not_active" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "skill",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "redlotus_Ranged_5"
+         }
+      },
+	  {
+         "id" : "redlotus_DMGLL25SKE",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low",
+         "amount" : 0.25,
+		 "has_description" : false,
+		 "is_clear_debuff_valid" : true,
+         "remove_if_not_active" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "skill",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "redlotus_Ranged_5"
+         }
+      },
+	  {
+         "id" : "redlotus_NOSTUNSKE",
+         "stat_type" : "stun_chance",
+         "stat_sub_type" : "",
+         "amount" : -100,
+		 "has_description" : false,
+		 "is_clear_debuff_valid" : true,
+         "remove_if_not_active" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "skill",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "redlotus_Ranged_4"
+         }
+      },
+	  {
+         "id" : "redlotus_DMGHL10VsHp60",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high",
+         "amount" : -0.10,
+		 "has_description" : false,
+		 "is_clear_debuff_valid" : true,
+         "remove_if_not_active" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "target_hpabove",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0.60,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "redlotus_DMGLL10VsHp60",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low",
+         "amount" : -0.10,
+		 "has_description" : false,
+		 "is_clear_debuff_valid" : true,
+         "remove_if_not_active" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "target_hpabove",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0.60,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "redlotus_DMGHL10VsHp70",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high",
+         "amount" : -0.10,
+		 "has_description" : false,
+		 "is_clear_debuff_valid" : true,
+         "remove_if_not_active" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "target_hpabove",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0.70,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "redlotus_DMGLL10VsHp70",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low",
+         "amount" : -0.10,
+		 "has_description" : false,
+		 "is_clear_debuff_valid" : true,
+         "remove_if_not_active" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "target_hpabove",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0.70,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "redlotus_DMGHL10VsHp80",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high",
+         "amount" : -0.10,
+		 "has_description" : false,
+		 "is_clear_debuff_valid" : true,
+         "remove_if_not_active" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "target_hpabove",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0.80,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "redlotus_DMGLL10VsHp80",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low",
+         "amount" : -0.10,
+		 "has_description" : false,
+		 "is_clear_debuff_valid" : true,
+         "remove_if_not_active" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "target_hpabove",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0.80,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "redlotus_DMGHL10VsHp90",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high",
+         "amount" : -0.10,
+		 "has_description" : false,
+		 "is_clear_debuff_valid" : true,
+         "remove_if_not_active" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "target_hpabove",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0.90,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "redlotus_DMGLL10VsHp90",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low",
+         "amount" : -0.10,
+		 "has_description" : false,
+		 "is_clear_debuff_valid" : true,
+         "remove_if_not_active" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "target_hpabove",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0.90,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "redlotus_DMGHL10VsHp100",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high",
+         "amount" : -0.10,
+		 "has_description" : false,
+		 "is_clear_debuff_valid" : true,
+         "remove_if_not_active" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "target_hpabove",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0.99,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "redlotus_DMGLL10VsHp100",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low",
+         "amount" : -0.10,
+		 "has_description" : false,
+		 "is_clear_debuff_valid" : true,
+         "remove_if_not_active" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "target_hpabove",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0.99,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "redlotus_DMGH15VsHpL40",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high",
+         "amount" : 0.15,
+		 "has_description" : false,
+		 "is_clear_debuff_valid" : true,
+         "remove_if_not_active" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "target_hpbelow",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0.40,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "redlotus_DMGL15VsHpL40",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low",
+         "amount" : 0.15,
+		 "has_description" : false,
+		 "is_clear_debuff_valid" : true,
+         "remove_if_not_active" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "target_hpbelow",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0.40,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "redlotus_DMGH15VsHpL30",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high",
+         "amount" : 0.15,
+		 "has_description" : false,
+		 "is_clear_debuff_valid" : true,
+         "remove_if_not_active" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "target_hpbelow",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0.30,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "redlotus_DMGL15VsHpL30",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low",
+         "amount" : 0.15,
+		 "has_description" : false,
+		 "is_clear_debuff_valid" : true,
+         "remove_if_not_active" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "target_hpbelow",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0.30,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "redlotus_DMGH15VsHpL20",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high",
+         "amount" : 0.15,
+		 "has_description" : false,
+		 "is_clear_debuff_valid" : true,
+         "remove_if_not_active" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "target_hpbelow",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0.20,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "redlotus_DMGL15VsHpL20",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low",
+         "amount" : 0.15,
+		 "has_description" : false,
+		 "is_clear_debuff_valid" : true,
+         "remove_if_not_active" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "target_hpbelow",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0.20,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "redlotus_DMGH15VsHpL10",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high",
+         "amount" : 0.15,
+		 "has_description" : false,
+		 "is_clear_debuff_valid" : true,
+         "remove_if_not_active" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "target_hpbelow",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0.10,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "redlotus_DMGL15VsHpL10",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low",
+         "amount" : 0.15,
+		 "has_description" : false,
+		 "is_clear_debuff_valid" : true,
+         "remove_if_not_active" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "target_hpbelow",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0.10,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "redlotus_ACC15SKB",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "attack_rating",
+         "amount" : 0.15,
+		 "has_description" : false,
+		 "is_clear_debuff_valid" : true,
+         "remove_if_not_active" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "skill",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "redlotus_Ranged_2"
+         }
+      },
+	  {
+         "id" : "redlotus_CRIT10SKB",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "crit_chance",
+         "amount" : 0.05,
+		 "has_description" : false,
+		 "is_clear_debuff_valid" : true,
+         "remove_if_not_active" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "skill",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "redlotus_Ranged_2"
+         }
+      },
+	  {
+         "id" : "redlotus_CRIT15SKB",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "crit_chance",
+         "amount" : 0.05,
+		 "has_description" : false,
+		 "is_clear_debuff_valid" : true,
+         "remove_if_not_active" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "skill",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "redlotus_Ranged_2"
+         }
+      },
+	  {
+         "id" : "redlotus_CRIT15SKE",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "crit_chance",
+         "amount" : 0.05,
+		 "has_description" : false,
+		 "is_clear_debuff_valid" : true,
+         "remove_if_not_active" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "skill",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "redlotus_Ranged_5"
+         }
+      },
+	  {
+         "id" : "redlotus_CRIT15SKF",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "crit_chance",
+         "amount" : 0.05,
+		 "has_description" : false,
+		 "is_clear_debuff_valid" : true,
+         "remove_if_not_active" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "skill",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "redlotus_Ranged_6"
+         }
+      },
+	  {
+         "id" : "redlotus_CRIT15SKG",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "crit_chance",
+         "amount" : 0.05,
+		 "has_description" : false,
+		 "is_clear_debuff_valid" : true,
+         "remove_if_not_active" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "skill",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "redlotus_Ranged_7"
+         }
+      },
+	  {
+         "id" : "redlotus_MaxHpL100",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "max_hp",
+         "amount" : -1,
+		 "has_description" : false,
+		 "is_clear_debuff_valid" : true,
+         "remove_if_not_active" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "redlotus_DMGHL100",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high",
+         "amount" : -1,
+		 "has_description" : false,
+		 "is_clear_debuff_valid" : true,
+         "remove_if_not_active" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "redlotus_DMGLL100",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low",
+         "amount" : -1,
+		 "has_description" : false,
+		 "is_clear_debuff_valid" : true,
+         "remove_if_not_active" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "redlotus_ACCL100",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "attack_rating",
+         "amount" : -1,
+		 "has_description" : false,
+		 "is_clear_debuff_valid" : true,
+         "remove_if_not_active" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "redlotus_DMGHL20",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high",
+         "amount" : -0.35,
+		 "has_description" : true,
+		 "is_clear_debuff_valid" : true,
+         "remove_if_not_active" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "redlotus_DMGLL20",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low",
+         "amount" : -0.35,
+		 "has_description" : true,
+		 "is_clear_debuff_valid" : true,
+         "remove_if_not_active" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "redlotus_DMGHA6SKE",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "damage_high",
+         "amount" : 6,
+		 "has_description" : false,
+		 "is_clear_debuff_valid" : true,
+         "remove_if_not_active" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "skill",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "redlotus_Ranged_5"
+         }
+      },
+	  {
+         "id" : "redlotus_DMGLA6SKE",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "damage_low",
+         "amount" : 6,
+		 "has_description" : false,
+		 "is_clear_debuff_valid" : true,
+         "remove_if_not_active" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "skill",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "redlotus_Ranged_5"
+         }
+      },
+	  {
+         "id" : "redlotus_DMGHA6SKF",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "damage_high",
+         "amount" : 6,
+		 "has_description" : false,
+		 "is_clear_debuff_valid" : true,
+         "remove_if_not_active" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "skill",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "redlotus_Ranged_6"
+         }
+      },
+	  {
+         "id" : "redlotus_DMGLA6SKF",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "damage_low",
+         "amount" : 6,
+		 "has_description" : false,
+		 "is_clear_debuff_valid" : true,
+         "remove_if_not_active" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "skill",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "redlotus_Ranged_6"
+         }
+      },
+	  {
+         "id" : "redlotus_DMGHA6SKG",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "damage_high",
+         "amount" : 6,
+		 "has_description" : false,
+		 "is_clear_debuff_valid" : true,
+         "remove_if_not_active" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "skill",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "redlotus_Ranged_7"
+         }
+      },
+	  {
+         "id" : "redlotus_DMGLA6SKG",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "damage_low",
+         "amount" : 6,
+		 "has_description" : false,
+		 "is_clear_debuff_valid" : true,
+         "remove_if_not_active" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "skill",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "redlotus_Ranged_7"
+         }
+      }
+   ]
+}

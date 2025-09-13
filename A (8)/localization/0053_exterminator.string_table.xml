@@ -1,0 +1,557 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+  <language id="schinese">
+  
+<entry id="hero_class_name_exterminator"><![CDATA[驱虫者]]></entry>
+	
+<entry id="buff_stat_tooltip_upgrade_discount_186"><![CDATA[标记:]]></entry>
+<entry id="combat_skill_name_exterminator_exterminator_pull"><![CDATA[逮捕]]></entry>
+<entry id="combat_skill_name_exterminator_exterminator_disable"><![CDATA[铁项圈]]></entry>
+<entry id="combat_skill_name_exterminator_exterminator_trap"><![CDATA[陷阱]]></entry>
+<entry id="combat_skill_name_exterminator_exterminator_blight"><![CDATA[烟雾喷射]]></entry>
+<entry id="combat_skill_name_exterminator_exterminator_mark"><![CDATA[消灭他们！]]></entry>
+<entry id="combat_skill_name_exterminator_exterminator_sanitize"><![CDATA[{colour_start|ET_Target} ¤¦¤¦¤¦¤{colour_end}
+消毒]]></entry>
+<entry id="combat_skill_name_exterminator_exterminator_stomp"><![CDATA[踢击]]></entry>
+<entry id="combat_skill_name_exterminator_move"><![CDATA[移动]]></entry>
+<entry id="upgrade_tree_name_exterminator.exterminator_pull"><![CDATA[逮捕]]></entry>
+<entry id="upgrade_tree_name_exterminator.exterminator_disable"><![CDATA[铁项圈]]></entry>
+<entry id="upgrade_tree_name_exterminator.exterminator_trap"><![CDATA[陷阱]]></entry>
+<entry id="upgrade_tree_name_exterminator.exterminator_blight"><![CDATA[烟雾喷射]]></entry>
+<entry id="upgrade_tree_name_exterminator.exterminator_mark"><![CDATA[消灭他们！]]></entry>
+<entry id="upgrade_tree_name_exterminator.exterminator_sanitize"><![CDATA[{colour_start|ET_Target} ¤¦¤¦¤¦¤{colour_end}
+消毒]]></entry>
+<entry id="upgrade_tree_name_exterminator.exterminator_stomp"><![CDATA[踢击]]></entry>
+	
+<entry id="buff_rule_data_tooltip_exterminator_sanitize"><![CDATA[净化]]></entry>
+<entry id="buff_rule_data_tooltip_provisions"><![CDATA[食物]]></entry>
+
+
+<entry id="buff_stat_tooltip_upgrade_discount_exterminator_trap_TT_start"><![CDATA[{colour_start|attacktype}远程{colour_end}]]></entry>
+<entry id="buff_stat_tooltip_upgrade_discount_exterminator_trap_TT_1rst_1"><![CDATA[{colour_start|riposte}反击{colour_end}:]]></entry>
+<entry id="buff_stat_tooltip_upgrade_discount_exterminator_trap_TT_1rst_2"><![CDATA[{colour_start|notable}二次使用{colour_end}或{colour_start|riposte}反击{colour_end}:]]></entry>
+<entry id="buff_stat_tooltip_quirk_tag_evolution_duration_exterminator_trap_TT_stat_ACC"><![CDATA[基础精准: %d/ 伤害修正: -100%%/ 暴击修正: -100%%]]></entry>
+<entry id="buff_stat_tooltip_upgrade_discount_exterminator_trap_TT_stat_21"><![CDATA[基础精准: 110 / 伤害修正: +20%% / 暴击修正: +5%%]]></entry>
+<entry id="buff_stat_tooltip_upgrade_discount_exterminator_trap_TT_stat_22"><![CDATA[基础精准: 115 / 伤害修正: +20%% / 暴击修正: +6%%]]></entry>
+<entry id="buff_stat_tooltip_upgrade_discount_exterminator_trap_TT_stat_23"><![CDATA[基础精准: 120 / 伤害修正: +20%% / 暴击修正: +7%%]]></entry>
+<entry id="buff_stat_tooltip_upgrade_discount_exterminator_trap_TT_stat_24"><![CDATA[基础精准: 125 / 伤害修正: +20%% / 暴击修正: +8%%]]></entry>
+<entry id="buff_stat_tooltip_upgrade_discount_exterminator_trap_TT_stat_25"><![CDATA[基础精准: 130 / 伤害修正: +20%% / 暴击修正: +9%%]]></entry>
+<entry id="buff_stat_tooltip_upgrade_discount_exterminator_trap_TT_rip2"><![CDATA[                  自身: 清除 {colour_start|riposte}反击{colour_end}                 ]]></entry>
+
+<entry id="buff_stat_tooltip_upgrade_discount_exterminator_trap_TT_rip1"><![CDATA[自身: {colour_start|mark}标记{colour_end}/ 激活 {colour_start|riposte}反击{colour_end}]]></entry>
+
+<entry id="buff_stat_tooltip_upgrade_discount_exterminator_trap_TT_debuff1"><![CDATA[-7 闪避 {colour_start|skill_unselectable}(100%% 基础概率){colour_end}]]></entry>
+<entry id="buff_stat_tooltip_upgrade_discount_exterminator_trap_TT_debuff2"><![CDATA[-10 闪避 {colour_start|skill_unselectable}(110%% 基础概率){colour_end}]]></entry>
+<entry id="buff_stat_tooltip_upgrade_discount_exterminator_trap_TT_debuff3"><![CDATA[-12 闪避 {colour_start|skill_unselectable}(120%% 基础概率){colour_end}]]></entry>
+<entry id="buff_stat_tooltip_upgrade_discount_exterminator_trap_TT_debuff4"><![CDATA[-15 闪避 {colour_start|skill_unselectable}(130%% 基础概率){colour_end}]]></entry>
+<entry id="buff_stat_tooltip_upgrade_discount_exterminator_trap_TT_debuff5"><![CDATA[-18 闪避 {colour_start|skill_unselectable}(140%% 基础概率){colour_end}]]></entry>
+
+<entry id="buff_stat_tooltip_quirk_tag_evolution_duration_exterminator_trap_TT_stun"><![CDATA[{colour_start|stun}眩晕{colour_end} {colour_start|skill_unselectable}(%d%% 基础概率){colour_end} ]]></entry>
+
+<entry id="buff_stat_tooltip_upgrade_discount_exterminator_trap_TT_bleed1"><![CDATA[{colour_start|bleed}流血{colour_end} {colour_start|skill_unselectable}(100%% 基础概率){colour_end}  2 伤害/回合 持续 3 回合]]></entry>
+<entry id="buff_stat_tooltip_upgrade_discount_exterminator_trap_TT_bleed2"><![CDATA[{colour_start|bleed}流血{colour_end} {colour_start|skill_unselectable}(110%% 基础概率){colour_end}  2 伤害/回合 持续 3 回合]]></entry>
+<entry id="buff_stat_tooltip_upgrade_discount_exterminator_trap_TT_bleed3"><![CDATA[{colour_start|bleed}流血{colour_end} {colour_start|skill_unselectable}(120%% 基础概率){colour_end}  3 伤害/回合 持续 3 回合]]></entry>
+<entry id="buff_stat_tooltip_upgrade_discount_exterminator_trap_TT_bleed4"><![CDATA[{colour_start|bleed}流血{colour_end} {colour_start|skill_unselectable}(130%% 基础概率){colour_end}  3 伤害/回合 持续 3 回合]]></entry>
+<entry id="buff_stat_tooltip_upgrade_discount_exterminator_trap_TT_bleed5"><![CDATA[{colour_start|bleed}流血{colour_end} {colour_start|skill_unselectable}(140%% 基础概率){colour_end}  4 伤害/回合 持续 3 回合]]></entry>
+
+<entry id="buff_stat_tooltip_upgrade_discount_exterminator_trap_TT_spd1"><![CDATA[-4 速度 {colour_start|skill_unselectable}(100%% 基础概率){colour_end}]]></entry>
+<entry id="buff_stat_tooltip_upgrade_discount_exterminator_trap_TT_spd2"><![CDATA[-4 速度 {colour_start|skill_unselectable}(110%% 基础概率){colour_end}]]></entry>
+<entry id="buff_stat_tooltip_upgrade_discount_exterminator_trap_TT_spd3"><![CDATA[-5 速度 {colour_start|skill_unselectable}(120%% 基础概率){colour_end}]]></entry>
+<entry id="buff_stat_tooltip_upgrade_discount_exterminator_trap_TT_spd4"><![CDATA[-5 速度 {colour_start|skill_unselectable}(130%% 基础概率){colour_end}]]></entry>
+<entry id="buff_stat_tooltip_upgrade_discount_exterminator_trap_TT_spd5"><![CDATA[-6 速度 {colour_start|skill_unselectable}(140%% 基础概率){colour_end}]]></entry>
+
+
+<entry id="str_skill_mode_info_ext_NOSPACE_1"><![CDATA[                    {colour_start|notable}初次使用{colour_end}:                     ]]></entry>
+<entry id="str_skill_mode_info_ext_NOSPACE_2"><![CDATA[           
+{colour_start|notable}二次使用{colour_end}或{colour_start|riposte}反击{colour_end}:]]></entry>
+
+<entry id="str_skill_mode_info_ext_base"><![CDATA[]]></entry>
+<entry id="str_skill_mode_info_ext_riposte"><![CDATA[]]></entry>
+	<entry id="camping_skill_effect_loot_EXTERMINATOR_TOOLTIP"><![CDATA[ {colour_start|mark}标记{colour_end} (4 场战斗)]]></entry>
+<entry id="buff_stat_tooltip_upgrade_discount_exterminator_TT_riposte_eff"><![CDATA[{colour_start|riposte}反击{colour_end} 效果:]]></entry>
+	
+<entry id="str_inventory_title_trinketexterminator_trap"><![CDATA[捕鼠器]]></entry>
+<entry id="str_inventory_title_trinketexterminator_nozzle"><![CDATA[阻气喷嘴]]></entry>
+<entry id="str_inventory_title_trinketexterminator_collar"><![CDATA[带刺项圈]]></entry>
+<entry id="str_inventory_title_trinketexterminator_wrap"><![CDATA[医疗包]]></entry>
+<entry id="str_inventory_title_trinketexterminator_mixture"><![CDATA[违法抗生素]]></entry>
+<entry id="str_inventory_title_trinketexterminator_rat"><![CDATA[死老鼠]]></entry>
+<entry id="str_inventory_title_trinketexterminator_letter"><![CDATA[雇佣书]]></entry>
+<entry id="str_inventory_title_trinketexterminator_mix"><![CDATA[苛性碱混合物]]></entry>
+<entry id="str_inventory_title_trinketexterminator_kodoku"><![CDATA[毒药]]></entry>
+	
+<entry id="str_inventory_set_title_exterminator_cc"><![CDATA["你将得到报酬，如果能回来的话……"]]></entry>
+	
+<entry id="buff_stat_tooltip_hp_dot_bleed_amount_received_percent"><![CDATA[%+d%% 所受{colour_start|bleed}流血{colour_end}伤害]]></entry>
+<entry id="buff_stat_tooltip_hp_dot_poison_amount_received_percent"><![CDATA[%+d%% 所受{colour_start|blight}腐蚀{colour_end}伤害]]></entry>
+<entry id="buff_stat_tooltip_hp_dot_poison_amount_percent"><![CDATA[%+d%% {colour_start|blight}腐蚀{colour_end}伤害]]></entry>
+<entry id="buff_stat_tooltip_hp_dot_poison_duration_percent"><![CDATA[%+d%% {colour_start|blight}腐蚀{colour_end}持续时间]]></entry>
+<entry id="buff_stat_tooltip_cure_poison_received_chance"><![CDATA[%+d%% 受到{colour_start|blight}腐蚀{colour_end}治愈几率]]></entry>
+<entry id="buff_stat_tooltip_cure_bleed_received_chance"><![CDATA[%+d%% 受到{colour_start|bleed}流血{colour_end}治愈几率]]></entry>
+<entry id="buff_rule_tooltip_has_item_type"><![CDATA[%s 如果 %s 在背包中]]></entry>
+<entry id="buff_rule_data_tooltip_vampire"><![CDATA[血裔]]></entry> 
+	
+<entry id="exterminator_weapon_0"><![CDATA[应急喷雾器]]></entry>
+<entry id="exterminator_weapon_1"><![CDATA[廉价喷雾器]]></entry>
+<entry id="exterminator_weapon_2"><![CDATA[加料喷雾器]]></entry>
+<entry id="exterminator_weapon_3"><![CDATA[专业喷雾器]]></entry>
+<entry id="exterminator_weapon_4"><![CDATA["杀虫剂"]]></entry>
+<entry id="upgrade_tree_name_exterminator.weapon"><![CDATA[喷雾器]]></entry>
+<entry id="exterminator_armour_0"><![CDATA[撕破的外套和破口罩]]></entry>
+<entry id="exterminator_armour_1"><![CDATA[二手外套和布面具]]></entry>
+<entry id="exterminator_armour_2"><![CDATA[密封外套和面罩]]></entry>
+<entry id="exterminator_armour_3"><![CDATA[消毒外套和医用口罩]]></entry>
+<entry id="exterminator_armour_4"><![CDATA["清洁工"]]></entry>
+<entry id="upgrade_tree_name_exterminator.armour"><![CDATA[外套和口罩]]></entry>	
+	
+	<entry id="camping_skill_name_exterminator_study"><![CDATA[研究猎物]]></entry>
+	<entry id="camping_skill_name_exterminator_bait"><![CDATA[人类诱饵]]></entry>
+	<entry id="camping_skill_name_exterminator_disease"><![CDATA[预防措施]]></entry>
+	<entry id="camping_skill_name_exterminator_tools"><![CDATA[锐化工具]]></entry>
+
+<entry id="exterminator+str_bark_encourage"><![CDATA[抬起头来。。笑也许不是最好的药，但总比什么都没有好。]]></entry>
+<entry id="exterminator+str_bark_encourage"><![CDATA[一个牧师，一个护士和一个掘墓人走进一家酒馆....]]></entry>
+<entry id="exterminator+str_bark_encourage"><![CDATA[从技术上讲，这是不合法的，但应该能缓解压力……]]></entry>
+<entry id="exterminator+str_bark_first_aid"><![CDATA[这会很疼，所以咬点什么吧……]]></entry>
+<entry id="exterminator+str_bark_first_aid"><![CDATA[现在只要按住它直到它停止。]]></entry>
+<entry id="exterminator+str_bark_first_aid"><![CDATA[只要保持伤口清洁，你就会没事的。]]></entry>
+<entry id="exterminator+str_bark_pep_talk"><![CDATA[等我拿到工资，我请你们喝一杯，好吗?]]></entry>
+<entry id="exterminator+str_bark_pep_talk"><![CDATA[精神上的弱点常导致身体上的弱点。保持强劲。]]></entry>
+<entry id="exterminator+str_bark_pep_talk"><![CDATA[这里的空气比较干净。最糟糕的时期已经过去。]]></entry>
+<entry id="exterminator+str_bark_exterminator_disease"><![CDATA[不，它会穿过你的鼻子…]]></entry>
+<entry id="exterminator+str_bark_exterminator_bait"><![CDATA[听着，用你的手臂环抱一下。]]></entry>
+<entry id="exterminator+str_bark_exterminator_study"><![CDATA[解剖，研究，然后执行。]]></entry>
+<entry id="exterminator+str_bark_exterminator_tools"><![CDATA[好工匠从不怪工具差。最好的人不需要。]]></entry>
+
+
+	<entry id="action_verbose_body_guild_exterminator"><![CDATA[驱虫者是一位多才多艺的支援战士，擅长布置残障，造成破坏，将敌人的阵型打成一片混乱，利用毒药和腐蚀打击对手。 如果事实证明某个野兽很麻烦，那么超大的熊陷阱也是一种行之有效的解决方案！]]></entry>
+<entry id="action_verbose_body_blacksmith_exterminator"><![CDATA[驱虫者从头到脚都被布和绷带覆盖，从而使其免受环境影响，并为防止流浪动物的叮咬提供了足够的填充物来应对。 他的喷雾器是一种非传统但有效的武器，并且他有一个熊陷阱以应对更大的威胁。]]></entry>
+<entry id="action_verbose_body_camping_trainer_exterminator"><![CDATA[驱虫者喜欢在行动前做好准备，与其他人分享他在疾病预防和捕兽上的知识，以及在调音设备中提供帮助。 他的非正统策略需要牺牲和乐于接受的主题，但以牺牲其他英雄为代价来减轻其他英雄的负担。]]></entry>
+
+    <entry id="str_incompatible_party_member_osha_violation"><![CDATA[一个如此…恶毒的药师]]></entry>
+	<entry id="str_incompatible_party_osha_violation"><![CDATA[那“东西”应该被烧掉，它的灰烬上应该撒盐!]]></entry>
+
+<entry id="town_event_title_exterminator_first"><![CDATA[野战医院]]></entry>
+<entry id="town_event_description_exterminator_first"><![CDATA[专业人士之间的合作对村庄的健康和安全至关重要，尽管他们不断的争吵可能会表明相反的情况……]]></entry>
+<entry id="town_event_title_exterminator_resolve"><![CDATA[尸体处理]]></entry>
+<entry id="town_event_description_exterminator_resolve"><![CDATA[死者必须被处理并安全处理。疾病的阴影在地平线上隐约出现，但它暂时被控制住了。]]></entry>
+<entry id="town_event_title_exterminator_outbreak"><![CDATA[疫情应对小组]]></entry>
+<entry id="town_event_description_exterminator_outbreak"><![CDATA[疫情已经到了爆发的边缘，一有消息，紧急反应小组就会来到我们门前，准备采取一切必要措施控制疫情…]]></entry>
+
+
+<entry id="buff_stat_tooltip_upgrade_discount_exterminator_tooltip"><![CDATA[​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​]]></entry>
+<entry id="buff_stat_tooltip_upgrade_discount_exterminator_tooltip_disable"><![CDATA[铁项圈: 禁用]]></entry>
+
+<entry id="buff_stat_tooltip_upgrade_discount_exterminator_tooltip_nozzle_1"><![CDATA[+10 精准 在位置 3 和 4]]></entry>
+<entry id="buff_stat_tooltip_upgrade_discount_exterminator_tooltip_nozzle_2"><![CDATA[-7 精准 在位置 1 和 2]]></entry>
+<entry id="buff_stat_tooltip_upgrade_discount_exterminator_tooltip_mixture_1"><![CDATA[如果 {colour_start|bleed}流血{colour_end}/{colour_start|blight}腐蚀{colour_end}: +30%% 腐蚀伤害]]></entry>
+<entry id="buff_stat_tooltip_upgrade_discount_exterminator_tooltip_mixture_2"><![CDATA[-100%% {colour_start|bleed}流血{colour_end}/{colour_start|blight}腐蚀{colour_end} 抗性]]></entry>
+<entry id="buff_stat_tooltip_upgrade_discount_exterminator_tooltip_letter"><![CDATA[烟雾喷射: 4/6/8 压力治疗 当清除 1/2/3 位置 尸体]]></entry>
+<entry id="buff_stat_tooltip_upgrade_discount_exterminator_tooltip_mixture"><![CDATA[+25%% {colour_start|blight}腐蚀{colour_end} 几率 对 队伍]]></entry>
+
+
+<entry id="str_inventory_title_trinketexterminator_kodoku"><![CDATA[毒药]]></entry>
+
+<entry id="buff_stat_tooltip_upgrade_discount_exterminator_tooltip_kodoku"><![CDATA[​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​]]></entry>
+<entry id="buff_stat_tooltip_upgrade_discount_exterminator_tooltip_kodoku2"><![CDATA[攻击命中: 标记: 移除 {colour_start|riposte}反击{colour_end}]]></entry>
+<entry id="str_vo_town_recruit_exterminator_0"><![CDATA[极端但必要的措施。]]></entry>
+
+
+
+<entry id="exterminator+str_afflicted_fearful"><![CDATA[他们人太多了!]]></entry>
+<entry id="exterminator+str_afflicted_fearful"><![CDATA[如果它不起作用怎么办?]]></entry>
+<entry id="exterminator+str_afflicted_fearful"><![CDATA[我想我可能病了…]]></entry>
+<entry id="exterminator+str_afflicted_fearful"><![CDATA[他们没教过我这些!]]></entry>
+<entry id="exterminator+str_afflicted_fearful"><![CDATA[这不是工作!]]></entry>
+<entry id="exterminator+str_afflicted_paranoid"><![CDATA[没有信任。一切都是传染性!]]></entry>
+<entry id="exterminator+str_afflicted_paranoid"><![CDATA[伤口看起来很痛。请保持距离。]]></entry>
+<entry id="exterminator+str_afflicted_paranoid"><![CDATA[你们可能都被感染了!]]></entry>
+<entry id="exterminator+str_afflicted_paranoid"><![CDATA[我想是疾病变异了]]></entry>
+<entry id="exterminator+str_afflicted_paranoid"><![CDATA[保持你的距离。你们所有的人!]]></entry>
+<entry id="exterminator+str_afflicted_masochistic"><![CDATA[让疾病随它去吧!]]></entry>
+<entry id="exterminator+str_afflicted_masochistic"><![CDATA[这些症状必须亲身体验!]]></entry>
+<entry id="exterminator+str_afflicted_masochistic"><![CDATA[如果我不能生存，那我必须被淘汰!]]></entry>
+<entry id="exterminator+str_afflicted_masochistic"><![CDATA[如果我想茁壮成长，就必须接受考验!]]></entry>
+<entry id="exterminator+str_afflicted_masochistic"><![CDATA[那些杀不死我的，只会让我更强大!]]></entry>
+<entry id="exterminator+str_afflicted_abusive"><![CDATA[别再发牢骚了!]]></entry>
+<entry id="exterminator+str_afflicted_abusive"><![CDATA[那些不明白形势的重要性的人没有资格评判我。]]></entry>
+<entry id="exterminator+str_afflicted_abusive"><![CDATA[离我远点，你这个传染病传播者!]]></entry>
+<entry id="exterminator+str_afflicted_abusive"><![CDATA[我被一群没教养的人包围着!]]></entry>
+<entry id="exterminator+str_afflicted_abusive"><![CDATA[此外，这个废弃的小屋必须被摧毁!]]></entry>
+<entry id="exterminator+str_afflicted_selfish"><![CDATA[我的薪水不够……]]></entry>
+<entry id="exterminator+str_afflicted_selfish"><![CDATA[现在是适者生存!]]></entry>
+<entry id="exterminator+str_afflicted_selfish"><![CDATA[我的费用会增加!]]></entry>
+<entry id="exterminator+str_afflicted_selfish"><![CDATA[你们都不是我的雇主!]]></entry>
+<entry id="exterminator+str_afflicted_selfish"><![CDATA[我必须生存下去!]]></entry>
+<entry id="exterminator+str_afflicted_depressed"><![CDATA[也许，今天轮到我了。]]></entry>
+<entry id="exterminator+str_afflicted_depressed"><![CDATA[一切都失去了……]]></entry>
+<entry id="exterminator+str_afflicted_depressed"><![CDATA[没有什么能阻止他们……]]></entry>
+<entry id="exterminator+str_afflicted_depressed"><![CDATA[我们所做的一切牺牲都是徒劳的。]]></entry>
+<entry id="exterminator+str_afflicted_depressed"><![CDATA[我做得还不够吗?]]></entry>
+<entry id="exterminator+str_afflicted_irrational"><![CDATA[此外，这个废弃的小屋必须被摧毁!]]></entry>
+<entry id="exterminator+str_afflicted_irrational"><![CDATA[我想这气得我快发疯了…]]></entry>
+<entry id="exterminator+str_afflicted_irrational"><![CDATA[如果我们直接用捕熊器打敌人呢?]]></entry>
+<entry id="exterminator+str_afflicted_irrational"><![CDATA[我应该去读个工程学位!]]></entry>
+<entry id="exterminator+str_afflicted_irrational"><![CDATA[等等，这东西的哪一端是指向敌人的?]]></entry>
+
+<entry id="exterminator+str_virtued_stalwart"><![CDATA[我不会害怕，因为我相信程序。]]></entry>
+<entry id="exterminator+str_virtued_stalwart"><![CDATA[有价值的事业会使一切公正!]]></entry>
+
+<entry id="exterminator+str_virtued_courageous"><![CDATA[我们在食物链的顶端!]]></entry>
+<entry id="exterminator+str_virtued_courageous"><![CDATA[恐惧是一种幻觉!]]></entry>
+
+<entry id="exterminator+str_virtued_focused"><![CDATA[呼气。呼出。]]></entry>
+<entry id="exterminator+str_virtued_focused"><![CDATA[凡事都有缺点。]]></entry>
+
+<entry id="exterminator+str_virtued_powerful"><![CDATA[我变成了死神。]]></entry>
+<entry id="exterminator+str_virtued_powerful"><![CDATA[连蛆都不会留下!]]></entry>
+
+<entry id="exterminator+str_virtued_vigorous"><![CDATA[烟雾使我振作起来!]]></entry>
+<entry id="exterminator+str_virtued_vigorous"><![CDATA[完全免疫。]]></entry>
+
+<entry id="exterminator+str_stress_heal_self_stalwart"><![CDATA[他们都是害虫，需要清洗和清除。]]></entry>
+<entry id="exterminator+str_stress_heal_self_stalwart"><![CDATA[我心灵一触，就匆匆跑去!]]></entry>
+
+<entry id="exterminator+str_stress_heal_party_courageous"><![CDATA[来吧，我们只剩下根了，然后我们就把它们都吃光了。]]></entry>
+<entry id="exterminator+str_stress_heal_party_courageous"><![CDATA[只要有正确的知识，任何疾病都是可以治疗的。]]></entry>
+
+<entry id="exterminator+str_buff_random_party_member_focused"><![CDATA[他们就在我们想要的地方!]]></entry>
+<entry id="exterminator+str_buff_random_party_member_focused"><![CDATA[我来告诉你。]]></entry>
+
+<entry id="exterminator+str_buff_party_powerful"><![CDATA[吸一口药水，它会让你更强壮。]]></entry>
+<entry id="exterminator+str_buff_party_powerful"><![CDATA[我来开路，你们跟着就行了!]]></entry>
+
+<entry id="exterminator+str_heal_self_vigorous"><![CDATA[实验药剂#34:成功!]]></entry>
+<entry id="exterminator+str_heal_self_vigorous"><![CDATA[死亡只不过是另一种需要治愈的疾病!]]></entry>
+
+<entry id="exterminator+str_bark_stress_fearful"><![CDATA[我能听见他们在墙壁之间疾跑……]]></entry>
+<entry id="exterminator+str_bark_stress_fearful"><![CDATA[离开……离我远点!]]></entry>
+<entry id="exterminator+str_bark_stress_fearful"><![CDATA[*咳嗽* 这是血马?]]></entry>
+<entry id="exterminator+str_bark_stress_paranoid"><![CDATA[空气有毒，水也有毒!]]></entry>
+<entry id="exterminator+str_bark_stress_paranoid"><![CDATA[传染媒介包围了我们，让我们窒息!]]></entry>
+<entry id="exterminator+str_bark_stress_paranoid"><![CDATA[空气中弥漫着死亡的气息!]]></entry>
+<entry id="exterminator+str_bark_stress_masochistic"><![CDATA[只有通过暴露才能获得免疫力…]]></entry>
+<entry id="exterminator+str_bark_stress_masochistic"><![CDATA[流泪的伤口是一个有趣的案例研究。]]></entry>
+<entry id="exterminator+str_bark_stress_masochistic"><![CDATA[疼痛意味着你的神经完好无损。]]></entry>
+<entry id="exterminator+str_bark_stress_abusive"><![CDATA[你不值得拯救!]]></entry>
+<entry id="exterminator+str_bark_stress_abusive"><![CDATA[让这个死吧，救其他人!]]></entry>
+<entry id="exterminator+str_bark_stress_abusive"><![CDATA[无能和无知!]]></entry>
+<entry id="exterminator+str_bark_stress_selfish"><![CDATA[想想我曾经想过拯救你们所有人!]]></entry>
+<entry id="exterminator+str_bark_stress_selfish"><![CDATA[忘恩负义的群众不值得!]]></entry>
+<entry id="exterminator+str_bark_stress_selfish"><![CDATA[让狗狗们自己解决吧!]]></entry>
+<entry id="exterminator+str_bark_stress_depressed"><![CDATA[乱葬坑里的另一具尸体是什么?]]></entry>
+<entry id="exterminator+str_bark_stress_depressed"><![CDATA[我看见他们的脸在我的视线的边缘…]]></entry>
+<entry id="exterminator+str_bark_stress_depressed"><![CDATA[我还能听到他们在我堆土时的尖叫……]]></entry>
+<entry id="exterminator+str_bark_stress_irrational"><![CDATA[我想说的是，我们试过和怪物谈谈吗?]]></entry>
+<entry id="exterminator+str_bark_stress_irrational"><![CDATA[闻到我的手指……]]></entry>
+<entry id="exterminator+str_bark_stress_irrational"><![CDATA[把这气发泄出来，它会让你感觉好一点!]]></entry>
+<entry id="exterminator+str_change_pos_back_fearful"><![CDATA[看，喷嘴上写着6英尺的最小安全距离!]]></entry>
+
+
+<entry id="exterminator+str_change_pos_back_paranoid"><![CDATA[这次我不做诱饵了!]]></entry>
+<entry id="exterminator+str_change_pos_back_paranoid"><![CDATA[你们都打算让我死在这里，不是吗!]]></entry>
+<entry id="exterminator+str_change_pos_back_paranoid"><![CDATA[他们的势力够大，我必须撤退]]></entry>
+<entry id="exterminator+str_change_pos_fwd_masochistic"><![CDATA[肉会痊愈的!]]></entry>
+<entry id="exterminator+str_change_pos_fwd_masochistic"><![CDATA[出来吧，让我看看你最坏的一面!]]></entry>
+<entry id="exterminator+str_change_pos_fwd_masochistic"><![CDATA[这就是我选择在这个领域工作的原因!]]></entry>
+<entry id="exterminator+str_change_pos_fwd_irrational"><![CDATA[向前走，走向更加光明的明天!]]></entry>
+<entry id="exterminator+str_change_pos_fwd_irrational"><![CDATA[我有点头晕…]]></entry>
+<entry id="exterminator+str_change_pos_fwd_irrational"><![CDATA[哦，看，一只松鼠!]]></entry>
+<entry id="exterminator+str_change_pos_back_irrational"><![CDATA[*向后绊倒*]]></entry>
+<entry id="exterminator+str_change_pos_back_irrational"><![CDATA[帮我拿一下熏蒸器……]]></entry>
+<entry id="exterminator+str_change_pos_back_irrational"><![CDATA[哦，看，一只熊!]]></entry>
+<entry id="exterminator+str_change_pos_fwd_depressed"><![CDATA[我的行动的分量已经凸现出来了。]]></entry>
+<entry id="exterminator+str_change_pos_fwd_depressed"><![CDATA[必须做出牺牲。]]></entry>
+<entry id="exterminator+str_change_pos_fwd_depressed"><![CDATA[让一个人首当其冲，这样其他人就可以幸免。]]></entry>
+<entry id="exterminator+str_change_pos_back_depressed"><![CDATA[没用的，救你自己吧。]]></entry>
+<entry id="exterminator+str_change_pos_back_depressed"><![CDATA[这是一场灾难。我必须活下来，把消息带回来。]]></entry>
+<entry id="exterminator+str_change_pos_back_depressed"><![CDATA[恶魔,回来!]]></entry>
+<entry id="exterminator+str_change_pos_fwd_selfish"><![CDATA[站在一边，看一个真正专业的领导!]]></entry>
+<entry id="exterminator+str_change_pos_fwd_selfish"><![CDATA[聚光灯是我的!]]></entry>
+<entry id="exterminator+str_change_pos_fwd_selfish"><![CDATA[这个任务需要最坚强的意志!]]></entry>
+<entry id="exterminator+str_change_pos_back_selfish"><![CDATA[我是挖坟墓的人，我不会死在里面!]]></entry>
+<entry id="exterminator+str_change_pos_back_selfish"><![CDATA[我可不想死在那堆东西里!]]></entry>
+<entry id="exterminator+str_change_pos_back_selfish"><![CDATA[站在我面前，再宽一点，好吗?]]></entry>
+<entry id="exterminator+str_ignore_command_fearful"><![CDATA[我，呃，我不知道这是什么，我需要看看手册…]]></entry>
+
+
+<entry id="exterminator+str_ignore_command_paranoid"><![CDATA[不，设置错了，会害死我们的!]]></entry>
+<entry id="exterminator+str_ignore_command_paranoid"><![CDATA[风向不对!]]></entry>
+<entry id="exterminator+str_ignore_command_paranoid"><![CDATA[不，你先说!]]></entry>
+<entry id="exterminator+str_ignore_command_selfish"><![CDATA[付钱让我关心。]]></entry>
+<entry id="exterminator+str_ignore_command_selfish"><![CDATA[一个不值得的事业。]]></entry>
+<entry id="exterminator+str_ignore_command_selfish"><![CDATA[我必须节约力气。]]></entry>
+<entry id="exterminator+str_ignore_command_depressed"><![CDATA[它有什么用呢?有什么用呢?]]></entry>
+<entry id="exterminator+str_ignore_command_depressed"><![CDATA[我失败了……]]></entry>
+<entry id="exterminator+str_ignore_command_depressed"><![CDATA[遥遥无期……]]></entry>
+<entry id="exterminator+str_ignore_command_irrational"><![CDATA[我想我需要坐下来休息一下…]]></entry>
+<entry id="exterminator+str_ignore_command_irrational"><![CDATA[害虫者这个名字比灭虫者好得多，你不觉得吗?]]></entry>
+<entry id="exterminator+str_ignore_command_irrational"><![CDATA[*十分生气*]]></entry>
+<entry id="exterminator+str_random_command_paranoid"><![CDATA[你们都是害虫!]]></entry>
+<entry id="exterminator+str_random_command_paranoid"><![CDATA[狩猎的秘密是惊喜!]]></entry>
+<entry id="exterminator+str_random_command_paranoid"><![CDATA[在战场上，除了你的直觉，不要相信任何人!]]></entry>
+<entry id="exterminator+str_random_command_masochistic"><![CDATA[身体上的弱点，精神上的弱点。]]></entry>
+<entry id="exterminator+str_random_command_masochistic"><![CDATA[想要好的收获，必然会有风险。]]></entry>
+<entry id="exterminator+str_random_command_masochistic"><![CDATA[一个小小的实验不会伤害任何人!]]></entry>
+<entry id="exterminator+str_random_command_abusive"><![CDATA[瞧，这就是专业人士的标志!]]></entry>
+<entry id="exterminator+str_random_command_abusive"><![CDATA[一切都要我自己来做吗?]]></entry>
+<entry id="exterminator+str_random_command_abusive"><![CDATA[我一定要做这件事，不然别人会弄错的。]]></entry>
+<entry id="exterminator+str_random_command_selfish"><![CDATA[这项工作必须继续下去。]]></entry>
+<entry id="exterminator+str_random_command_selfish"><![CDATA[我不会被弱者的规则束缚!]]></entry>
+<entry id="exterminator+str_random_command_selfish"><![CDATA[你不会明白的，你既缺乏智力，也没有受过教育。]]></entry>
+<entry id="exterminator+str_random_command_depressed"><![CDATA[在我们回到坟墓前再跳最后一支舞…]]></entry>
+<entry id="exterminator+str_random_command_depressed"><![CDATA[一具不知道自己已经死去的尸体最后的痉挛。]]></entry>
+<entry id="exterminator+str_random_command_depressed"><![CDATA[来，看这个，现在至少我们可以笑着死去了。]]></entry>
+<entry id="exterminator+str_random_command_irrational"><![CDATA[等等，这东西是做什么的…]]></entry>
+<entry id="exterminator+str_random_command_irrational"><![CDATA[倾听你的心的节奏，它告诉你一个信息。]]></entry>
+<entry id="exterminator+str_random_command_irrational"><![CDATA[看这个!]]></entry>
+<entry id="exterminator+str_bark_stress_camp_fearful"><![CDATA[好痒。为什么会痒?]]></entry>
+<entry id="exterminator+str_bark_stress_camp_fearful"><![CDATA[他们会在我们睡觉的时候咬我们!]]></entry>
+<entry id="exterminator+str_bark_stress_camp_fearful"><![CDATA[血迹会把他们引到我们这里来!]]></entry>
+<entry id="exterminator+str_bark_stress_camp_paranoid"><![CDATA[症状……我看到的都是症状]]></entry>
+<entry id="exterminator+str_bark_stress_camp_paranoid"><![CDATA[我能看见他们在我们脚下叽叽咕咕……]]></entry>
+<entry id="exterminator+str_bark_stress_camp_paranoid"><![CDATA[只需要一个划痕。。。]]></entry>
+<entry id="exterminator+str_bark_stress_camp_masochistic"><![CDATA[这些血应该装在瓶子里以备以后使用!]]></entry>
+<entry id="exterminator+str_bark_stress_camp_masochistic"><![CDATA[一磅肉换一本知识账本！]]></entry>
+<entry id="exterminator+str_bark_stress_camp_masochistic"><![CDATA[一种非常迷人的感染!]]></entry>
+<entry id="exterminator+str_bark_stress_camp_abusive"><![CDATA[恶人得不到休息。]]></entry>
+<entry id="exterminator+str_bark_stress_camp_abusive"><![CDATA[你们中的一些人明天可能不会醒来。]]></entry>
+<entry id="exterminator+str_bark_stress_camp_abusive"><![CDATA[我们不需要害怕埋伏。反正你浑身都是我们追捕野兽的味道。]]></entry>
+<entry id="exterminator+str_bark_stress_camp_selfish"><![CDATA[让我睡觉。在这地狱里我们至少要有一个人头脑清醒。]]></entry>
+<entry id="exterminator+str_bark_stress_camp_selfish"><![CDATA[不要越过我在地上划的线!]]></entry>
+<entry id="exterminator+str_bark_stress_camp_selfish"><![CDATA[我抓住了这野兽，我得到它的大部分肉!]]></entry>
+<entry id="exterminator+str_bark_stress_camp_depressed"><![CDATA[睡吧，永远不再醒来。]]></entry>
+<entry id="exterminator+str_bark_stress_camp_depressed"><![CDATA[在睡梦中度过是最安宁的。]]></entry>
+<entry id="exterminator+str_bark_stress_camp_depressed"><![CDATA[休息，做梦，再一次受苦。]]></entry>
+<entry id="exterminator+str_bark_stress_camp_irrational"><![CDATA[然后我说，这张卡片上并没有说你必须死后才能捐献器官!]]></entry>
+<entry id="exterminator+str_bark_stress_camp_irrational"><![CDATA[想玩谁能在不失去手的情况下把葡萄从捕熊器上拿下来的游戏吗?这是我最喜欢的!]]></entry>
+<entry id="exterminator+str_bark_stress_camp_irrational"><![CDATA[我亲自在营地周围的每一寸地方都设了陷阱。以防大脚怪。]]></entry>
+<entry id="exterminator+str_mark_self_masochistic"><![CDATA[我要亲自检验我的理论的有效性!]]></entry>
+<entry id="exterminator+str_mark_self_masochistic"><![CDATA[我给自己做记号，就像我给无数人做记号一样!]]></entry>
+
+<entry id="exterminator+str_mark_self_depressed"><![CDATA[让他们带走我吧，我的时间到了。]]></entry>
+<entry id="exterminator+str_mark_self_depressed"><![CDATA[又一具尸体被堆起来了。]]></entry>
+
+<entry id="exterminator+str_mark_self_irrational"><![CDATA[我打赌你不会把这个苹果从我头上射下来!]]></entry>
+<entry id="exterminator+str_mark_self_irrational"><![CDATA[也许如果我把自己涂成红色，我会开得更快!]]></entry>
+
+<entry id="exterminator+str_attack_friendly_paranoid"><![CDATA[让你流血，当诱饵!]]></entry>
+<entry id="exterminator+str_attack_friendly_paranoid"><![CDATA[我必须消灭被感染的人，以免和他们一起灭亡!]]></entry>
+<entry id="exterminator+str_attack_friendly_paranoid"><![CDATA[我们必须让感染从你体内流出来!]]></entry>
+<entry id="exterminator+str_attack_friendly_abusive"><![CDATA[我是要把你们其他人从这个无能的后果中拯救出来!]]></entry>
+<entry id="exterminator+str_attack_friendly_abusive"><![CDATA[为了让兽群生存，必须杀掉弱者!]]></entry>
+<entry id="exterminator+str_attack_friendly_abusive"><![CDATA[让开!]]></entry>
+<entry id="exterminator+str_attack_friendly_irrational"><![CDATA[关于我的学位，你说了什么?]]></entry>
+<entry id="exterminator+str_attack_friendly_irrational"><![CDATA[我要告诉你，我是以全班第一名毕业的……]]></entry>
+<entry id="exterminator+str_attack_friendly_irrational"><![CDATA[朋友间打一拳算什么?]]></entry>
+<entry id="exterminator+str_attack_self_masochistic"><![CDATA[也许放血会有帮助?]]></entry>
+<entry id="exterminator+str_attack_self_masochistic"><![CDATA[一点痛苦就能消除我心中的疑虑。]]></entry>
+
+<entry id="exterminator+str_attack_self_depressed"><![CDATA[我无法被挽救了。]]></entry>
+<entry id="exterminator+str_attack_self_depressed"><![CDATA[在通往地狱的路上又走了一步。]]></entry>
+
+<entry id="exterminator+str_attack_self_irrational"><![CDATA[*闻* 这太多了...]]></entry>
+<entry id="exterminator+str_attack_self_irrational"><![CDATA[看看我能用这个捕熊器做什么!]]></entry>
+
+<entry id="exterminator+str_block_combat_retreat_paranoid"><![CDATA[你只是想解除我的合同，是吗?]]></entry>
+<entry id="exterminator+str_block_combat_retreat_paranoid"><![CDATA[不管有没有蓄意破坏，我都有报酬。]]></entry>
+
+<entry id="exterminator+str_block_combat_retreat_depressed"><![CDATA[快死比慢死更可取。]]></entry>
+<entry id="exterminator+str_block_combat_retreat_depressed"><![CDATA[至少死得有点尊严吧。]]></entry>
+
+<entry id="exterminator+str_block_combat_retreat_masochistic"><![CDATA[不要再逃跑了。要么它死，要么我死。]]></entry>
+<entry id="exterminator+str_block_combat_retreat_masochistic"><![CDATA[工作还没有完成。]]></entry>
+
+<entry id="exterminator+str_block_combat_retreat_irrational"><![CDATA[什么?为什么?我玩得很开心!]]></entry>
+<entry id="exterminator+str_block_combat_retreat_irrational"><![CDATA[呸，那条路没有出路。]]></entry>
+
+<entry id="exterminator+str_comment_self_hit_fearful"><![CDATA[封印被打破了!]]></entry>
+<entry id="exterminator+str_comment_self_hit_fearful"><![CDATA[他们的刀刃被污染了!]]></entry>
+
+<entry id="exterminator+str_comment_self_hit_paranoid"><![CDATA[陷阱失败了，谁碰了它?]]></entry>
+<entry id="exterminator+str_comment_self_hit_paranoid"><![CDATA[前面有爪子，后面有牙齿!]]></entry>
+
+<entry id="exterminator+str_comment_self_hit_selfish"><![CDATA[啊!那最好得到补偿!]]></entry>
+<entry id="exterminator+str_comment_self_hit_selfish"><![CDATA[他们知道他们的首要目标!]]></entry>
+
+<entry id="exterminator+str_comment_self_hit_masochistic"><![CDATA[这就是你的全部能耐吗?]]></entry>
+<entry id="exterminator+str_comment_self_hit_masochistic"><![CDATA[把腐烂的肉割掉，好让它重新长出来!]]></entry>
+
+<entry id="exterminator+str_comment_self_hit_irrational"><![CDATA[为什么不疼?]]></entry>
+<entry id="exterminator+str_comment_self_hit_irrational"><![CDATA[错过了一个位置！]]></entry>
+
+<entry id="exterminator+str_comment_self_missed_fearful"><![CDATA[太近。太近了!]]></entry>
+<entry id="exterminator+str_comment_self_missed_fearful"><![CDATA[我在这里都能闻到他们的气息!]]></entry>
+
+<entry id="exterminator+str_comment_self_missed_paranoid"><![CDATA[这种攻击性只会导致狂犬病!]]></entry>
+<entry id="exterminator+str_comment_self_missed_paranoid"><![CDATA[一定是老鼠的气味吸引了它们!]]></entry>
+
+<entry id="exterminator+str_comment_self_missed_masochistic"><![CDATA[也许现在是我的死期。]]></entry>
+<entry id="exterminator+str_comment_self_missed_masochistic"><![CDATA[于是骰子落下…]]></entry>
+
+<entry id="exterminator+str_comment_self_missed_irrational"><![CDATA[温柔的微风…]]></entry>
+<entry id="exterminator+str_comment_self_missed_irrational"><![CDATA[我站着，世界绕着我转!]]></entry>
+
+<entry id="exterminator+str_comment_ally_attack_hit_selfish"><![CDATA[我愿意做出牺牲。]]></entry>
+<entry id="exterminator+str_comment_ally_attack_hit_selfish"><![CDATA[有些人必须忍受痛苦，其他人才能茁壮成长。]]></entry>
+
+<entry id="exterminator+str_comment_ally_attack_hit_abusive"><![CDATA[猛兽的猛击]]></entry>
+<entry id="exterminator+str_comment_ally_attack_hit_abusive"><![CDATA[我很惊讶，但没有印象深刻。]]></entry>
+
+<entry id="exterminator+str_comment_ally_attack_hit_irrational"><![CDATA[啊，是的，一剂可卡因就能治好!]]></entry>
+<entry id="exterminator+str_comment_ally_attack_hit_irrational"><![CDATA[全力以赴。或者你的面前!]]></entry>
+
+<entry id="exterminator+str_comment_ally_attack_missed_fearful"><![CDATA[在黑暗中我们找不到他们!]]></entry>
+<entry id="exterminator+str_comment_ally_attack_missed_fearful"><![CDATA[它活得越久，繁殖得越多!]]></entry>
+
+<entry id="exterminator+str_comment_ally_attack_missed_paranoid"><![CDATA[你的视力衰退了吗?你生病了吗?]]></entry>
+<entry id="exterminator+str_comment_ally_attack_missed_paranoid"><![CDATA[肌肉无力是一种症状…]]></entry>
+
+<entry id="exterminator+str_comment_ally_attack_missed_abusive"><![CDATA[典型的失误。]]></entry>
+<entry id="exterminator+str_comment_ally_attack_missed_abusive"><![CDATA[你的眼睛被自己的麝香弄瞎了吗?]]></entry>
+
+<entry id="exterminator+str_comment_ally_attack_missed_selfish"><![CDATA[很好，反正你也会把它的血洒在我身上。]]></entry>
+<entry id="exterminator+str_comment_ally_attack_missed_selfish"><![CDATA[反正你也没有能力妥善处理它。]]></entry>
+
+<entry id="exterminator+str_comment_ally_hit_fearful"><![CDATA[我想那看起来像是被感染了…]]></entry>
+<entry id="exterminator+str_comment_ally_hit_fearful"><![CDATA[恶性病毒…]]></entry>
+
+<entry id="exterminator+str_comment_ally_hit_masochistic"><![CDATA[我就在这里!]]></entry>
+<entry id="exterminator+str_comment_ally_hit_masochistic"><![CDATA[没有无辜的血，只有我的血!]]></entry>
+
+<entry id="exterminator+str_comment_ally_hit_abusive"><![CDATA[就像你想被打一样!]]></entry>
+<entry id="exterminator+str_comment_ally_hit_abusive"><![CDATA[建议避开……]]></entry>
+
+<entry id="exterminator+str_comment_ally_hit_irrational"><![CDATA[嘿，你不能这么做，那是违法的!]]></entry>
+<entry id="exterminator+str_comment_ally_hit_irrational"><![CDATA[在医院里不许乱跑!]]></entry>
+
+<entry id="exterminator+str_comment_ally_missed_fearful"><![CDATA[瘟疫一刮就蔓延!]]></entry>
+<entry id="exterminator+str_comment_ally_missed_fearful"><![CDATA[即使是一个简单的缺口也可能隐藏着疾病!]]></entry>
+
+<entry id="exterminator+str_comment_ally_missed_paranoid"><![CDATA[传播可能仅仅发生在瞬间!]]></entry>
+<entry id="exterminator+str_comment_ally_missed_paranoid"><![CDATA[亲人不猎杀亲人。你和他们在一起吗?]]></entry>
+
+<entry id="exterminator+str_comment_ally_missed_irrational"><![CDATA[看，他们只是想给你一个拥抱!]]></entry>
+<entry id="exterminator+str_comment_ally_missed_irrational"><![CDATA[让我想起我妈妈以前因为我回家晚了就拿着菜刀追我。好时光。]]></entry>
+
+<entry id="exterminator+str_block_move_fearful"><![CDATA[不，他们的视觉是基于运动的。]]></entry>
+<entry id="exterminator+str_block_move_fearful"><![CDATA[地板很滑，而且血迹斑斑!]]></entry>
+
+<entry id="exterminator+str_block_move_paranoid"><![CDATA[我的眼睛一刻也不能离开他们!]]></entry>
+<entry id="exterminator+str_block_move_paranoid"><![CDATA[只有死亡在那里等待着我!]]></entry>
+
+<entry id="exterminator+str_block_move_masochistic"><![CDATA[不!只有在内心爆发的时候，我才觉得自己活着!]]></entry>
+<entry id="exterminator+str_block_move_masochistic"><![CDATA[我的血标记了我的地盘!]]></entry>
+
+<entry id="exterminator+str_block_move_abusive"><![CDATA[把作战计划留给这些白痴吗?我认为不是。]]></entry>
+<entry id="exterminator+str_block_move_abusive"><![CDATA[别惊慌!]]></entry>
+
+<entry id="exterminator+str_block_item_paranoid"><![CDATA[它看起来脏了，扔掉它!]]></entry>
+<entry id="exterminator+str_block_item_paranoid"><![CDATA[害虫的触摸给它留下了印记!]]></entry>
+
+<entry id="exterminator+str_block_item_masochistic"><![CDATA[无效的治疗只能治标不治本!]]></entry>
+<entry id="exterminator+str_block_item_masochistic"><![CDATA[减轻痛苦的东西也会使头脑迟钝。]]></entry>
+
+<entry id="exterminator+str_block_item_depressed"><![CDATA[它对我有什么用?把它留给其他人吧。]]></entry>
+<entry id="exterminator+str_block_item_depressed"><![CDATA[留给最有可能活下来的人吧。]]></entry>
+
+<entry id="exterminator+str_block_item_irrational"><![CDATA[...那没差别了]]></entry>
+<entry id="exterminator+str_block_item_irrational"><![CDATA[你为什么要给我一盒指甲?我该拿它怎么办?]]></entry>
+
+<entry id="exterminator+str_block_heal_paranoid"><![CDATA[显然,蛇油!]]></entry>
+<entry id="exterminator+str_block_heal_paranoid"><![CDATA[你的工具没有消毒，你只会让情况更糟!]]></entry>
+<entry id="exterminator+str_block_heal_paranoid"><![CDATA[坏死已经开始了，没用的!]]></entry>
+<entry id="exterminator+str_block_heal_masochistic"><![CDATA[退后，免得我的病也传染给你。]]></entry>
+<entry id="exterminator+str_block_heal_masochistic"><![CDATA[救救其他人，我很好!]]></entry>
+<entry id="exterminator+str_block_heal_masochistic"><![CDATA[让它溃烂吧，让蛆虫来净化死肉!]]></entry>
+<entry id="exterminator+str_block_heal_depressed"><![CDATA[我没机会把你的时间浪费在我身上。]]></entry>
+<entry id="exterminator+str_block_heal_depressed"><![CDATA[伤情分类说让我去死吧。我接受我的命运。]]></entry>
+<entry id="exterminator+str_block_heal_depressed"><![CDATA[让我湮没吧。]]></entry>
+<entry id="exterminator+str_block_heal_irrational"><![CDATA[来，看看我的臼齿吧!]]></entry>
+<entry id="exterminator+str_block_heal_irrational"><![CDATA[我没流血，这只是番茄酱!]]></entry>
+<entry id="exterminator+str_block_heal_irrational"><![CDATA[把你的触角拿开!]]></entry>
+<entry id="exterminator+str_block_buff_paranoid"><![CDATA[我不需要帮助!]]></entry>
+<entry id="exterminator+str_block_buff_paranoid"><![CDATA[援助之手可以在背后捅你一刀!]]></entry>
+<entry id="exterminator+str_block_buff_paranoid"><![CDATA[把你的脏手从我身上拿开!]]></entry>
+<entry id="exterminator+str_block_buff_masochistic"><![CDATA[我比你更清楚!]]></entry>
+<entry id="exterminator+str_block_buff_masochistic"><![CDATA[我不会被软弱的思想所感染!]]></entry>
+<entry id="exterminator+str_block_buff_masochistic"><![CDATA[研究伤口是值得学习的一课……]]></entry>
+<entry id="exterminator+str_block_buff_depressed"><![CDATA[我不值得…]]></entry>
+<entry id="exterminator+str_block_buff_depressed"><![CDATA[另一个拐杖……]]></entry>
+<entry id="exterminator+str_block_buff_depressed"><![CDATA[这是我失败的又一个提醒。]]></entry>
+<entry id="exterminator+str_block_buff_irrational"><![CDATA[嘘，你话太多了。]]></entry>
+<entry id="exterminator+str_block_buff_irrational"><![CDATA[什么意思?]]></entry>
+<entry id="exterminator+str_block_buff_irrational"><![CDATA[这不是课本上写的!]]></entry>
+<entry id="exterminator+str_critbyhero"><![CDATA[腐败不仅要根除，更要根除。]]></entry>
+<entry id="exterminator+str_critbyhero"><![CDATA[只是一个寄生虫。]]></entry>
+<entry id="exterminator+str_critbyhero"><![CDATA[踩死。]]></entry>
+<entry id="exterminator+str_critbyhero"><![CDATA[让他们憋在自己的胆汁里吧。]]></entry>
+<entry id="exterminator+str_critbyhero"><![CDATA[否则你就死定了!]]></entry>
+<entry id="exterminator+str_critbyhero"><![CDATA[抹去吧。]]></entry>
+
+
+
+
+
+
+
+
+
+
+<entry id="exterminator+str_bark_exterminator_tools"><![CDATA[好的工匠从不埋怨他的工具，最好也不需要抱怨工具。]]></entry>
+<entry id="exterminator+str_bark_exterminator_bait"><![CDATA[你看，用你的手臂四处挥舞]]></entry>
+<entry id="exterminator+str_bark_exterminator_study"><![CDATA[解剖，研究，然后执行]]></entry>
+<entry id="exterminator+str_bark_exterminator_disease"><![CDATA[不，它会穿过你的鼻子…]]></entry>
+<entry id="exterminator+str_bark_deathsdoor"><![CDATA[老鼠在啃我的脚。]]></entry>
+
+
+<entry id="exterminator+str_block_camping_skill_performer_fearful"><![CDATA[这些化学药品是危险的，不得乱动]]></entry>
+<entry id="exterminator+str_block_camping_skill_performer_fearful"><![CDATA[都被污染了，我不会让你用的]]></entry>
+<entry id="exterminator+str_block_camping_skill_performer_fearful"><![CDATA[离开我!我必须检查一下我的捕鼠器]]></entry>
+<entry id="exterminator+str_block_camping_skill_performer_paranoid"><![CDATA[化学物质的微妙混合决不能被搅乱]]></entry>
+<entry id="exterminator+str_block_camping_skill_performer_paranoid"><![CDATA[不，我的补给是我自己的!]]></entry>
+<entry id="exterminator+str_block_camping_skill_performer_paranoid"><![CDATA[你不是我的老板，你不能逼我!]]></entry>
+<entry id="exterminator+str_block_camping_skill_performer_masochistic"><![CDATA[不。我不会让你变得依赖。]]></entry>
+<entry id="exterminator+str_block_camping_skill_performer_masochistic"><![CDATA[困苦是医治软弱的良药]]></entry>
+<entry id="exterminator+str_block_camping_skill_performer_masochistic"><![CDATA[别抱怨了……]]></entry>
+<entry id="exterminator+str_block_camping_skill_performer_abusive"><![CDATA[这些物资必须定量配给，它们不是给你的]]></entry>
+<entry id="exterminator+str_block_camping_skill_performer_abusive"><![CDATA[它们是为了那些值得拯救的人]]></entry>
+<entry id="exterminator+str_block_camping_skill_performer_abusive"><![CDATA[最好的工具在无能的人手里也不会有什么区别]]></entry>
+<entry id="exterminator+str_block_camping_skill_performer_selfish"><![CDATA[如果你想要，你应该自己带过来]]></entry>
+<entry id="exterminator+str_block_camping_skill_performer_selfish"><![CDATA[支付我!]]></entry>
+<entry id="exterminator+str_block_camping_skill_performer_selfish"><![CDATA[不要把我的时间浪费在无关紧要的事情上]]></entry>
+<entry id="exterminator+str_block_camping_skill_performer_depressed"><![CDATA[尸体比我更能帮你]]></entry>
+<entry id="exterminator+str_block_camping_skill_performer_depressed"><![CDATA[我只会把我碰过的东西弄脏]]></entry>
+<entry id="exterminator+str_block_camping_skill_performer_depressed"><![CDATA[我没有资格做这个]]></entry>
+<entry id="exterminator+str_block_camping_skill_performer_irrational"><![CDATA[啊啊啊啊啊啊啊啊啊啊啊啊啊啊]]></entry>
+<entry id="exterminator+str_block_camping_skill_performer_irrational"><![CDATA[你想试着把这个吹起来吗?它非常清爽]]></entry>
+<entry id="exterminator+str_block_camping_skill_performer_irrational"><![CDATA[别烦我，我在看书]]></entry>
+<entry id="exterminator+str_block_camping_skill_target_paranoid"><![CDATA[你只会让事情变得更糟]]></entry>
+<entry id="exterminator+str_block_camping_skill_target_paranoid"><![CDATA[专业人士不需要帮助]]></entry>
+<entry id="exterminator+str_block_camping_skill_target_paranoid"><![CDATA[我想你现在不会比我更了解了]]></entry>
+<entry id="exterminator+str_block_camping_skill_target_masochistic"><![CDATA[如果你不愿意参与放血，那至少不要妨碍我]]></entry>
+<entry id="exterminator+str_block_camping_skill_target_masochistic"><![CDATA[痛苦使头脑敏捷，使手敏捷]]></entry>
+<entry id="exterminator+str_block_camping_skill_target_masochistic"><![CDATA[如果我要变得更强大，我必须流血]]></entry>
+<entry id="exterminator+str_block_camping_skill_target_abusive"><![CDATA[我不相信你那没洗的脏手]]></entry>
+<entry id="exterminator+str_block_camping_skill_target_abusive"><![CDATA[安慰剂,仅此而已]]></entry>
+<entry id="exterminator+str_block_camping_skill_target_abusive"><![CDATA[请问，你凭什么授权给我下命令?]]></entry>
+<entry id="exterminator+str_block_camping_skill_target_depressed"><![CDATA[我的病无药可治]]></entry>
+<entry id="exterminator+str_block_camping_skill_target_depressed"><![CDATA[只会拖延不可避免的事情]]></entry>
+
+<entry id="exterminator+str_block_camping_skill_target_irrational"><![CDATA[指甲抠着我的眼皮]]></entry>
+<entry id="exterminator+str_block_camping_skill_target_irrational"><![CDATA[*语无伦次的喃喃自语*]]></entry>
+
+<entry id="exterminator+str_block_camping_meal_paranoid"><![CDATA[我必须禁食并清除体内的毒素]]></entry>
+<entry id="exterminator+str_block_camping_meal_paranoid"><![CDATA[霉菌和腐烂覆盖着这面包]]></entry>
+<entry id="exterminator+str_block_camping_meal_paranoid"><![CDATA[这是老鼠的盛宴，不是男人的]]></entry>
+<entry id="exterminator+str_block_camping_meal_masochistic"><![CDATA[我必须清洗]]></entry>
+<entry id="exterminator+str_block_camping_meal_masochistic"><![CDATA[饥饿的动物战斗最激烈]]></entry>
+<entry id="exterminator+str_block_camping_meal_masochistic"><![CDATA[根据具体情况，禁食是有效的。]]></entry>
+<entry id="exterminator+str_block_camping_meal_depressed"><![CDATA[我觉得他们都是烂货。]]></entry>
+<entry id="exterminator+str_block_camping_meal_depressed"><![CDATA[食物只对生存下来的人有用]]></entry>
+
+<entry id="exterminator+str_block_camping_meal_irrational"><![CDATA[对了，罐头食品是怎么回事?]]></entry>
+<entry id="exterminator+str_block_camping_meal_irrational"><![CDATA[我来之前已经吃过了。还是上周…]]></entry>
+	
+  </language>
+</root>	

@@ -1,0 +1,131 @@
+// 光辉骑士-庇佑-守护队友
+effect: .name "biyou" .target"performer_group_other" .chance 100% .curio_result_type "positive" .guard 1.on_hit true  .on_miss true .duration 3.queue true
+
+effect: .name "biyou_qc" .target"performer_group_other" .chance 100% .curio_result_type "positive" .clearguarding 1.clearguarded 1.on_hit true .on_miss true .has_description false .queue false
+
+// target"target"  对目标     target"target_group"  对目标团体   target"performer"   对自己      target"performer_group"  对自己团体     target"performer_group_other"  其他队友
+
+//光辉骑士-加防御
+effect: .name "lyzm Bulwark -1" .target "performer" .curio_result_type "positive" .chance 100% .duration 3 .combat_stat_buff 1 .protection_rating_add 10%	.on_hit true .on_miss true .queue true
+effect: .name "lyzm Bulwark -2" .target "performer" .curio_result_type "positive" .chance 100% .duration 3 .combat_stat_buff 1 .protection_rating_add 15%	.on_hit true .on_miss true .queue true
+effect: .name "lyzm Bulwark -3" .target "performer" .curio_result_type "positive" .chance 100% .duration 3 .combat_stat_buff 1 .protection_rating_add 18%	.on_hit true .on_miss true .queue true
+effect: .name "lyzm Bulwark -4" .target "performer" .curio_result_type "positive" .chance 100% .duration 3 .combat_stat_buff 1 .protection_rating_add 21%	.on_hit true .on_miss true .queue true
+effect: .name "lyzm Bulwark -5" .target "performer" .curio_result_type "positive" .chance 100% .duration 3 .combat_stat_buff 1 .protection_rating_add 25%	.on_hit true .on_miss true .queue true
+
+//光辉骑士--团体减压
+effect: .name "T-lyzm HealStress -3" .target "performer_group" .curio_result_type "positive" .chance 100% .healstress 3		.on_hit true .on_miss false .queue true
+effect: .name "T-lyzm HealStress -5" .target "performer_group" .curio_result_type "positive" .chance 100% .healstress 5		.on_hit true .on_miss false .queue true
+effect: .name "T-lyzm HealStress -7" .target "performer_group" .curio_result_type "positive" .chance 100% .healstress 7		.on_hit true .on_miss false .queue true
+effect: .name "T-lyzm HealStress -9" .target "performer_group" .curio_result_type "positive" .chance 100% .healstress 9		.on_hit true .on_miss false .queue true
+effect: .name "T-lyzm HealStress -10" .target "performer_group" .curio_result_type "positive" .chance 100% .healstress 10		.on_hit true .on_miss false .queue true
+
+//光辉骑士--单人减压
+effect: .name "lyzm HealStress -7" .target "target" .curio_result_type "positive" .chance 100%  .healstress 7	.on_hit true .on_miss false .queue true
+effect: .name "lyzm HealStress -9" .target "target" .curio_result_type "positive" .chance 100%  .healstress 9	.on_hit true .on_miss false .queue true
+effect: .name "lyzm HealStress -11" .target "target" .curio_result_type "positive" .chance 100% .healstress 11	.on_hit true .on_miss false .queue true
+effect: .name "lyzm HealStress -13" .target "target" .curio_result_type "positive" .chance 100% .healstress 13	.on_hit true .on_miss false .queue true
+effect: .name "lyzm HealStress -16" .target "target" .curio_result_type "positive" .chance 100% .healstress 16	.on_hit true .on_miss false .queue true
+
+effect: .name "lyzm HealStress -4" .target "target" .curio_result_type "positive" .chance 100% .healstress 4.on_hit true .on_miss false .queue true
+
+//光辉骑士-加伤害和暴击
+effect: .name " Damage -1".target "target" .chance 100%	.curio_result_type "positive"  .duration 3 .combat_stat_buff 1 .damage_low_multiply 10%  .damage_high_multiply 10% .combat_stat_buff 1 .crit_chance_add 6%	 .on_hit true .on_miss false.queue true
+effect: .name " Damage -2".target "target" .chance 100%	.curio_result_type "positive"  .duration 3 .combat_stat_buff 1 .damage_low_multiply 12%  .damage_high_multiply 12% .combat_stat_buff 1 .crit_chance_add 7%	 .on_hit true .on_miss false.queue true
+effect: .name " Damage -3".target "target" .chance 100%	.curio_result_type "positive"  .duration 3 .combat_stat_buff 1 .damage_low_multiply 15%  .damage_high_multiply 15% .combat_stat_buff 1 .crit_chance_add 8%	 .on_hit true .on_miss false.queue true
+effect: .name " Damage -4".target "target" .chance 100%	.curio_result_type "positive"  .duration 3 .combat_stat_buff 1 .damage_low_multiply 18%  .damage_high_multiply 18% .combat_stat_buff 1 .crit_chance_add 9%	 .on_hit true .on_miss false.queue true
+effect: .name " Damage -5".target "target" .chance 100%	.curio_result_type "positive"  .duration 3 .combat_stat_buff 1 .damage_low_multiply 20%  .damage_high_multiply 20% .combat_stat_buff 1 .crit_chance_add 10%	 .on_hit true .on_miss false.queue true
+
+//光辉骑士-摧枯拉朽-对、眩晕低生命值、被标记目标、暴击修正加50%
+effect: .name "chuikulaxiu" .target "target" .curio_result_type "positive" .chance 100% .duration 1.buff_ids chuikulaxiu-1  chuikulaxiu-2  chuikulaxiu-3  .on_hit true .on_miss false .can_apply_on_death true
+
+effect: .name "chuikulaxiu 1"	.target "performer" .chance 100%	.curio_result_type "positive" .keyStatus "stunned"	.combat_stat_buff 1	.crit_chance_add 25%	.on_hit true .on_miss false
+effect: .name "chuikulaxiu 2"	.target "performer" .chance 100%	.curio_result_type "positive" .keyStatus "stunned"	.combat_stat_buff 1	.crit_chance_add 30%	.on_hit true .on_miss false
+effect: .name "chuikulaxiu 3"	.target "performer" .chance 100%	.curio_result_type "positive" .keyStatus "stunned"	.combat_stat_buff 1	.crit_chance_add 35%	.on_hit true .on_miss false
+effect: .name "chuikulaxiu 4"	.target "performer" .chance 100%	.curio_result_type "positive" .keyStatus "stunned"	.combat_stat_buff 1	.crit_chance_add 40%	.on_hit true .on_miss false
+effect: .name "chuikulaxiu 5"	.target "performer" .chance 100%	.curio_result_type "positive" .keyStatus "stunned"	.combat_stat_buff 1	.crit_chance_add 50%	.on_hit true .on_miss false
+
+effect: .name "chuikulaxiu tag1"	.target "performer" .chance 100%	.curio_result_type "positive" .keyStatus "tagged"	.combat_stat_buff 1	.crit_chance_add 25%	.on_hit true .on_miss false
+effect: .name "chuikulaxiu tag2"	.target "performer" .chance 100%	.curio_result_type "positive" .keyStatus "tagged"	.combat_stat_buff 1	.crit_chance_add 30%	.on_hit true .on_miss false
+effect: .name "chuikulaxiu tag3"	.target "performer" .chance 100%	.curio_result_type "positive" .keyStatus "tagged"	.combat_stat_buff 1	.crit_chance_add 35%	.on_hit true .on_miss false
+effect: .name "chuikulaxiu tag4"	.target "performer" .chance 100%	.curio_result_type "positive" .keyStatus "tagged"	.combat_stat_buff 1	.crit_chance_add 40%	.on_hit true .on_miss false
+effect: .name "chuikulaxiu tag5"	.target "performer" .chance 100%	.curio_result_type "positive" .keyStatus "tagged"	.combat_stat_buff 1	.crit_chance_add 50%	.on_hit true .on_miss false
+
+//光辉骑士-击退3
+effect: .name "qifei" .target "target" .push 3 .chance 100% .on_hit true .on_miss false .can_apply_on_death true
+
+//光辉骑士-烈日
+effect: .name "lieri" .target "target" .curio_result_type "negative" .chance 100% .duration 3.buff_ids lieri-1  lieri-2  lieri-3 .on_hit true .on_miss false.queue true              .has_description false
+
+
+//光辉骑士-钢铁烈阳自身负面
+effect: .name "andan" .target"performer" .curio_result_type "negative" .chance 100%.buff_ids andan1  .on_hit true .on_miss false.apply_once true                                    .has_description false
+
+//光辉骑士-钢铁烈阳自身正面
+effect: .name "jidang" .target"performer" .curio_result_type "positive" .chance 100% .buff_ids  jidang2 jidangL  jidangH  .on_hit true .on_miss false .queue true.apply_once true   .has_description false
+
+//光辉骑士-钢铁烈阳自身正面2
+effect: .name "jidang2" .target"performer" .curio_result_type "positive" .chance 100% .buff_ids  jidang3  .on_hit true .on_miss false .queue true.apply_once true                   .has_description true
+
+
+
+//光辉骑士-日昇
+effect: .name "risheng" .target "target" .curio_result_type "positive" .chance 100% .duration 3.buff_ids risheng-2  risheng-1 .on_hit true .on_miss false.queue true                .has_description false
+
+//光辉骑士-暴击获得日昇
+effect: .name "on_crit_risheng" .target "performer" .curio_result_type "positive" .chance 100% .duration 2.buff_ids risheng-2  risheng-1 .on_hit true .on_miss false.queue true                .has_description false
+
+//光辉骑士-反击
+effect: .name "fanji" .target "target" .chance 100% .riposte 1 .on_hit true .on_miss false .can_apply_on_death true
+
+//光辉骑士-减精准减闪避
+effect: .name "jingzun-shanbi-5" .target "target" .curio_result_type "positive" .chance 100% .duration 3.combat_stat_buff 1 .defense_rating_add -5%.combat_stat_buff 1 .attack_rating_add -5% .on_hit true .on_miss false .queue true
+
+//恶孽焚化之眸，越杀越强，伤害
+effect: .name "ENieFanHuaZhiMou-Kill" .chance 100% .target "performer" .buff_ids "ENieFanHuaZhiMou-L" "ENieFanHuaZhiMou-H".duration 1 .duration_type quest_end .on_miss false .on_hit true .has_description false  .buff_source_type bsrc_item 
+
+//迷惘焚烬之心，越杀越强，减伤
+effect: .name "MiWangFenJinZhiXing-Kill" .chance 100% .target "performer" .buff_ids "MiWangFenJinZhiXing-2"  .duration 1 .duration_type quest_end .on_miss false .on_hit true .has_description false .buff_source_type bsrc_item
+
+//流光激泵，越战越强，暴击速度穿甲，减防御
+effect: .name "LiuGuangJiBengJiaJing-MZ" .chance 100% .target "performer" .buff_ids "LiuGuangJiBengJiaJing-1""LiuGuangJiBengJiaJing-2""LiuGuangJiBengJiaJing-3" .duration 1 .duration_type combat_end .on_miss false .on_hit true .has_description false .apply_once true .buff_source_type bsrc_item 
+
+
+//密剑-灯下黑，击杀隐身，回复，
+effect: .name "MiJian-Kill" .chance 100% .target "performer" .duration 2  .stealth 1 .heal_percent 0.1  .on_miss false .on_hit true .has_description false.queue false
+
+//折磨美德
+effect: .name "LieRiZhuoXin-zm-speder" .target "target"                .curio_result_type "positive" .chance 100% .duration 2. buff_ids  "LieRiZhuoXin-zm-ef-sp"    .on_hit true .on_miss false .queue true
+effect: .name "LieRiZhuoXin-zm-yali-5"   .target "target"                .curio_result_type "negative" .chance 100% .stress 5	                                        .on_hit true .on_miss false	.queue true
+effect: .name "LieRiZhuoXin-zm-jian-yali-4"     .target "target"       .curio_result_type "positive" .chance 100%.healstress 4	                                    .on_hit true .on_miss false .queue true .apply_once true 
+effect: .name "LieRiZhuoXin-zm-jian-yali-20"    .target "target"       .curio_result_type "positive" .chance 100%.healstress 20	                                    .on_hit true .on_miss false .queue true .apply_once true 
+effect: .name "LieRiZhuoXin-zm-jian-yali-10"    .target "target"       .curio_result_type "positive" .chance 100%.healstress 10	                                    .on_hit true .on_miss false .queue true .apply_once true 
+effect: .name "LieRiZhuoXin-zm-yuhe-3"          .target "target"       .curio_result_type "positive" .chance 100%..dotHpHeal 3	 .duration 3                        .on_hit true .on_miss false .queue true .apply_once true 
+
+//获得怪癖
+effect: .name "LRZM_quirk_recall_quirks_LieRiZhuoXin"     .target "performer"   .chance 100% .disease  "LieRiZhuoXin"   .on_hit true .on_miss true .has_description false
+effect: .name "LRZM_quirk_recall_quirks_KongRiZheng"      .target "performer"   .chance 90%.tag 1 .disease  "KongRiZheng"    .on_hit true .on_miss true .has_description false
+effect: .name "LRZM_quirk_recall_quirks_LieYangZhiMou"    .target "performer"   .chance 22% .disease  "LieYangZhiMou"  .on_hit true .on_miss true .has_description false
+effect: .name "LRZM_quirk_recall_quirks_GaoTianLiSi"      .target "performer"   .chance 11% .disease  "GaoTianLiSi"    .on_hit true .on_miss true .has_description false
+effect: .name "LRZM_quirk_recall_quirks_JingShenLiuLi"    .target "performer"   .chance 90% .disease  "JingShenLiuLi"  .on_hit true .on_miss true .has_description false
+effect: .name "LRZM_quirk_recall_quirks_MoLuNiNan"        .target "performer"   .chance 30% .disease  "MoLuNiNan"      .on_hit true .on_miss true .has_description false
+effect: .name "LRZM_quirk_recall_quirks_JinSeLiMing"      .target "performer"   .chance 22% .disease  "JinSeLiMing"    .on_hit true .on_miss true .has_description false
+
+//死亡特效-队友方
+effect: .name "liulihuancai-1" .target "performer_group" .curio_result_type "positive" .chance 100% .duration 1.healstress 100 .on_hit true .on_miss true
+//死亡特效-敌人方
+effect: .name "liulihuancai-2" .target "target_group"          .curio_result_type "negative" .chance 100% .duration 1.stun 2         .on_hit true .on_miss true
+
+
+//自定义文本--失败了，无法自定义显示是增益还是减益，全自定义太麻烦写了。。。。。-----又成了，折叠显示效果，游戏自动简写，我真帅
+
+//日昇
+effect: .name "risheng-tooltips" .target "target" .curio_result_type "positive" .chance 100% .duration 1.buff_ids Skill_Buff_risheng_Tooltip .on_hit false .on_miss false .queue true    .has_description true
+
+//光辉骑士-烈日
+effect: .name "lieri-tooltips" .target "target" .curio_result_type "negative" .chance 100% .duration 1.buff_ids Skill_Buff_lieri_Tooltip .on_hit false .on_miss false.queue true         .has_description true
+
+//光辉骑士-钢铁烈阳自身负面
+effect: .name "andan-tooltips" .target"performer" .curio_result_type "negative" .chance 100%.duration 1.buff_ids  Skill_andan_Tooltip .on_hit false .on_miss false.apply_once true                  .has_description true
+
+//光辉骑士-钢铁烈阳自身正面
+effect: .name "jidang-tooltips" .target"performer" .curio_result_type "positive" .chance 100%.duration 1 .buff_ids  Skill_jidang_Tooltip .on_hit false .on_miss false .queue true.apply_once true   .has_description true

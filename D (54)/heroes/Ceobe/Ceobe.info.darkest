@@ -1,0 +1,140 @@
+resistances: .stun 40% .poison 40% .bleed 40% .disease 30% .move 40% .debuff 30% .death_blow 67% .trap 20%
+
+crit: .effects "Ceobe On Crit"
+
+weapon: .name "Ceobe_weapon_0" .atk 0% .dmg 5 8 .crit 5% .spd 5
+weapon: .name "Ceobe_weapon_1" .atk 0% .dmg 6 10 .crit 6% .spd 5 .upgradeRequirementCode 0
+weapon: .name "Ceobe_weapon_2" .atk 0% .dmg 7 11 .crit 7% .spd 6 .upgradeRequirementCode 1
+weapon: .name "Ceobe_weapon_3" .atk 0% .dmg 8 13 .crit 8% .spd 6 .upgradeRequirementCode 2
+weapon: .name "Ceobe_weapon_4" .atk 0% .dmg 9 16 .crit 9% .spd 7 .upgradeRequirementCode 3
+armour: .name "Ceobe_armour_0" .def 5% .prot 0 .hp 21 .spd 0
+armour: .name "Ceobe_armour_1" .def 10% .prot 0 .hp 26 .spd 0 .upgradeRequirementCode 0
+armour: .name "Ceobe_armour_2" .def 15% .prot 0 .hp 31 .spd 0 .upgradeRequirementCode 1
+armour: .name "Ceobe_armour_3" .def 20% .prot 0 .hp 36 .spd 0 .upgradeRequirementCode 2
+armour: .name "Ceobe_armour_4" .def 25% .prot 0 .hp 41 .spd 0 .upgradeRequirementCode 3
+
+//SK1 SK1_Ceobe_tooltip1
+combat_skill: .id "Ceobe_Skill_1" .level 0 .type "ranged" .atk 90% .dmg -80% .crit 2% .launch 234 .target 123 .is_crit_valid True .effect "Ceobe SK1Stun 1" "Ceobe SK1 DeBuff 1" .Ceobe_B_effects "Ceobe SK1 SelfBuff 1" "Ceobe Mode A" .valid_modes Ceobe_A Ceobe_B
+combat_skill: .id "Ceobe_Skill_1" .level 1 .type "ranged" .atk 95% .dmg -80% .crit 3% .launch 234 .target 123 .is_crit_valid True .effect "Ceobe SK1Stun 2" "Ceobe SK1 DeBuff 1" .Ceobe_B_effects "Ceobe SK1 SelfBuff 1" "Ceobe Mode A" .valid_modes Ceobe_A Ceobe_B
+combat_skill: .id "Ceobe_Skill_1" .level 2 .type "ranged" .atk 100% .dmg -80% .crit 4% .launch 234 .target 123 .is_crit_valid True .effect "Ceobe SK1Stun 3" "Ceobe SK1 DeBuff 1" .Ceobe_B_effects "Ceobe SK1 SelfBuff 1" "Ceobe Mode A" .valid_modes Ceobe_A Ceobe_B
+combat_skill: .id "Ceobe_Skill_1" .level 3 .type "ranged" .atk 105% .dmg -80% .crit 5% .launch 234 .target 123 .is_crit_valid True .effect "Ceobe SK1Stun 4" "Ceobe SK1 DeBuff 1" .Ceobe_B_effects "Ceobe SK1 SelfBuff 1" "Ceobe Mode A" .valid_modes Ceobe_A Ceobe_B
+combat_skill: .id "Ceobe_Skill_1" .level 4 .type "ranged" .atk 110% .dmg -80% .crit 6% .launch 234 .target 123 .is_crit_valid True .effect "Ceobe SK1Stun 5" "Ceobe SK1 DeBuff 1" .Ceobe_B_effects "Ceobe SK1 SelfBuff 1" "Ceobe Mode A" .valid_modes Ceobe_A Ceobe_B
+
+combat_skill: .id "Ceobe_Skill_1" .level 0 .effect "SK1_Ceobe_tooltip1" "SK1_Ceobe_tooltip2" .Ceobe_B_effects "SK1_Ceobe_tooltip3" "SK1_Ceobe_tooltip4" .valid_modes Ceobe_A Ceobe_B
+combat_skill: .id "Ceobe_Skill_1" .level 1 .effect "SK1_Ceobe_tooltip1_1" "SK1_Ceobe_tooltip2_1" .Ceobe_B_effects "SK1_Ceobe_tooltip3" "SK1_Ceobe_tooltip4" .valid_modes Ceobe_A Ceobe_B
+combat_skill: .id "Ceobe_Skill_1" .level 2 .effect "SK1_Ceobe_tooltip1_2" "SK1_Ceobe_tooltip2_2" .Ceobe_B_effects "SK1_Ceobe_tooltip3" "SK1_Ceobe_tooltip4" .valid_modes Ceobe_A Ceobe_B
+combat_skill: .id "Ceobe_Skill_1" .level 3 .effect "SK1_Ceobe_tooltip1_3" "SK1_Ceobe_tooltip2_3" .Ceobe_B_effects "SK1_Ceobe_tooltip3" "SK1_Ceobe_tooltip4" .valid_modes Ceobe_A Ceobe_B
+combat_skill: .id "Ceobe_Skill_1" .level 4 .effect "SK1_Ceobe_tooltip1_4" "SK1_Ceobe_tooltip2_4" .Ceobe_B_effects "SK1_Ceobe_tooltip3" "SK1_Ceobe_tooltip4" .valid_modes Ceobe_A Ceobe_B
+
+//SK2
+combat_skill: .id "Ceobe_Skill_2" .level 0 .type "ranged" .atk 90% .dmg 0% .crit 2% .launch 234 .target 123 .ignore_protection true .is_crit_valid True .effect "Ceobe SK2 DeBuff 1" .Ceobe_B_effects "Ceobe 1Turn" "Ceobe Mode C" .Ceobe_C_effects "Ceobe Mode AQ" .valid_modes Ceobe_A Ceobe_B Ceobe_C
+combat_skill: .id "Ceobe_Skill_2" .level 1 .type "ranged" .atk 95% .dmg 0% .crit 3% .launch 234 .target 123 .ignore_protection true .is_crit_valid True .effect "Ceobe SK2 DeBuff 2" .Ceobe_B_effects "Ceobe 1Turn" "Ceobe Mode C" .Ceobe_C_effects "Ceobe Mode AQ" .valid_modes Ceobe_A Ceobe_B Ceobe_C
+combat_skill: .id "Ceobe_Skill_2" .level 2 .type "ranged" .atk 100% .dmg 0% .crit 4% .launch 234 .target 123 .ignore_protection true .is_crit_valid True .effect "Ceobe SK2 DeBuff 3" .Ceobe_B_effects "Ceobe 1Turn" "Ceobe Mode C" .Ceobe_C_effects "Ceobe Mode AQ" .valid_modes Ceobe_A Ceobe_B Ceobe_C
+combat_skill: .id "Ceobe_Skill_2" .level 3 .type "ranged" .atk 105% .dmg 0% .crit 5% .launch 234 .target 123 .ignore_protection true .is_crit_valid True .effect "Ceobe SK2 DeBuff 4" .Ceobe_B_effects "Ceobe 1Turn" "Ceobe Mode C" .Ceobe_C_effects "Ceobe Mode AQ" .valid_modes Ceobe_A Ceobe_B Ceobe_C
+combat_skill: .id "Ceobe_Skill_2" .level 4 .type "ranged" .atk 110% .dmg 0% .crit 6% .launch 234 .target 123 .ignore_protection true .is_crit_valid True .effect "Ceobe SK2 DeBuff 5" .Ceobe_B_effects "Ceobe 1Turn" "Ceobe Mode C" .Ceobe_C_effects "Ceobe Mode AQ" .valid_modes Ceobe_A Ceobe_B Ceobe_C
+
+combat_skill: .id "Ceobe_Skill_2" .level 0 .effect "SK2_Ceobe_tooltip1" .Ceobe_B_effects "SK2_Ceobe_tooltip2" "SK1_Ceobe_tooltip4" .valid_modes Ceobe_A Ceobe_B Ceobe_C
+combat_skill: .id "Ceobe_Skill_2" .level 1 .effect "SK2_Ceobe_tooltip1_1" .Ceobe_B_effects "SK2_Ceobe_tooltip2" "SK1_Ceobe_tooltip4" .valid_modes Ceobe_A Ceobe_B Ceobe_C
+combat_skill: .id "Ceobe_Skill_2" .level 2 .effect "SK2_Ceobe_tooltip1_2" .Ceobe_B_effects "SK2_Ceobe_tooltip2" "SK1_Ceobe_tooltip4" .valid_modes Ceobe_A Ceobe_B Ceobe_C
+combat_skill: .id "Ceobe_Skill_2" .level 3 .effect "SK2_Ceobe_tooltip1_3" .Ceobe_B_effects "SK2_Ceobe_tooltip2" "SK1_Ceobe_tooltip4" .valid_modes Ceobe_A Ceobe_B Ceobe_C
+combat_skill: .id "Ceobe_Skill_2" .level 4 .effect "SK2_Ceobe_tooltip1_4" .Ceobe_B_effects "SK2_Ceobe_tooltip2" "SK1_Ceobe_tooltip4" .valid_modes Ceobe_A Ceobe_B Ceobe_C
+
+//SK3
+combat_skill: .id "Ceobe_Skill_3" .level 0 .type "ranged" .atk 95% .dmg 50% .crit 5% .launch 4 .target 1 .move 0 1 .is_crit_valid True .effect .Ceobe_B_effects "Ceobe SK3 SelfBuff 1" "Ceobe SK3 DeBuff 1" "Ceobe Mode A" .valid_modes Ceobe_A Ceobe_B
+combat_skill: .id "Ceobe_Skill_3" .level 1 .type "ranged" .atk 100% .dmg 50% .crit 6% .launch 4 .target 1 .move 0 1 .is_crit_valid True .effect .Ceobe_B_effects "Ceobe SK3 SelfBuff 1" "Ceobe SK3 DeBuff 1" "Ceobe Mode A" .valid_modes Ceobe_A Ceobe_B
+combat_skill: .id "Ceobe_Skill_3" .level 2 .type "ranged" .atk 105% .dmg 50% .crit 7% .launch 4 .target 1 .move 0 1 .is_crit_valid True .effect .Ceobe_B_effects "Ceobe SK3 SelfBuff 1" "Ceobe SK3 DeBuff 1" "Ceobe Mode A" .valid_modes Ceobe_A Ceobe_B
+combat_skill: .id "Ceobe_Skill_3" .level 3 .type "ranged" .atk 110% .dmg 50% .crit 8% .launch 4 .target 1 .move 0 1 .is_crit_valid True .effect .Ceobe_B_effects "Ceobe SK3 SelfBuff 1" "Ceobe SK3 DeBuff 1" "Ceobe Mode A" .valid_modes Ceobe_A Ceobe_B
+combat_skill: .id "Ceobe_Skill_3" .level 4 .type "ranged" .atk 115% .dmg 50% .crit 9% .launch 4 .target 1 .move 0 1 .is_crit_valid True .effect .Ceobe_B_effects "Ceobe SK3 SelfBuff 1" "Ceobe SK3 DeBuff 1" "Ceobe Mode A" .valid_modes Ceobe_A Ceobe_B
+
+combat_skill: .id "Ceobe_Skill_3" .level 0 .Ceobe_B_effects "SK3_Ceobe_tooltip1" "SK3_Ceobe_tooltip2" "SK1_Ceobe_tooltip4" .valid_modes Ceobe_A Ceobe_B
+combat_skill: .id "Ceobe_Skill_3" .level 1 .Ceobe_B_effects "SK3_Ceobe_tooltip1" "SK3_Ceobe_tooltip2" "SK1_Ceobe_tooltip4" .valid_modes Ceobe_A Ceobe_B
+combat_skill: .id "Ceobe_Skill_3" .level 2 .Ceobe_B_effects "SK3_Ceobe_tooltip1" "SK3_Ceobe_tooltip2" "SK1_Ceobe_tooltip4" .valid_modes Ceobe_A Ceobe_B
+combat_skill: .id "Ceobe_Skill_3" .level 3 .Ceobe_B_effects "SK3_Ceobe_tooltip1" "SK3_Ceobe_tooltip2" "SK1_Ceobe_tooltip4" .valid_modes Ceobe_A Ceobe_B
+combat_skill: .id "Ceobe_Skill_3" .level 4 .Ceobe_B_effects "SK3_Ceobe_tooltip1" "SK3_Ceobe_tooltip2" "SK1_Ceobe_tooltip4" .valid_modes Ceobe_A Ceobe_B
+
+//SK4
+combat_skill: .id "Ceobe_Skill_4" .level 0 .type "ranged" .atk 90% .dmg -100% .crit 0% .launch 1234 .target ~1234 .move 1 0 .is_crit_valid True .effect "Ceobe Mark Self" "Ceobe Riposte 1" "Ceobe SK4 DeBuff 1" .Ceobe_B_effects "Ceobe SK4 HealStress 4" "Ceobe Mode A" .valid_modes Ceobe_A Ceobe_B
+combat_skill: .id "Ceobe_Skill_4" .level 1 .type "ranged" .atk 95% .dmg -100% .crit 0% .launch 1234 .target ~1234 .move 1 0 .is_crit_valid True .effect "Ceobe Mark Self" "Ceobe Riposte 2" "Ceobe SK4 DeBuff 2" .Ceobe_B_effects "Ceobe SK4 HealStress 4" "Ceobe Mode A" .valid_modes Ceobe_A Ceobe_B
+combat_skill: .id "Ceobe_Skill_4" .level 2 .type "ranged" .atk 100% .dmg -100% .crit 0% .launch 1234 .target ~1234 .move 1 0 .is_crit_valid True .effect "Ceobe Mark Self" "Ceobe Riposte 3" "Ceobe SK4 DeBuff 3" .Ceobe_B_effects "Ceobe SK4 HealStress 4" "Ceobe Mode A" .valid_modes Ceobe_A Ceobe_B
+combat_skill: .id "Ceobe_Skill_4" .level 3 .type "ranged" .atk 105% .dmg -100% .crit 0% .launch 1234 .target ~1234 .move 1 0 .is_crit_valid True .effect "Ceobe Mark Self" "Ceobe Riposte 4" "Ceobe SK4 DeBuff 4" .Ceobe_B_effects "Ceobe SK4 HealStress 4" "Ceobe Mode A" .valid_modes Ceobe_A Ceobe_B
+combat_skill: .id "Ceobe_Skill_4" .level 4 .type "ranged" .atk 110% .dmg -100% .crit 0% .launch 1234 .target ~1234 .move 1 0 .is_crit_valid True .effect "Ceobe Mark Self" "Ceobe Riposte 5" "Ceobe SK4 DeBuff 5" .Ceobe_B_effects "Ceobe SK4 HealStress 4" "Ceobe Mode A" .valid_modes Ceobe_A Ceobe_B
+
+combat_skill: .id "Ceobe_Skill_4" .level 0 .effect "SK4_Ceobe_tooltip1" "SK4_Ceobe_tooltip2" "SK4_Ceobe_tooltip3" .Ceobe_B_effects "SK4_Ceobe_tooltip4" "SK1_Ceobe_tooltip4" .valid_modes Ceobe_A Ceobe_B
+combat_skill: .id "Ceobe_Skill_4" .level 1 .effect "SK4_Ceobe_tooltip1" "SK4_Ceobe_tooltip2" "SK4_Ceobe_tooltip3_1" .Ceobe_B_effects "SK4_Ceobe_tooltip4" "SK1_Ceobe_tooltip4" .valid_modes Ceobe_A Ceobe_B
+combat_skill: .id "Ceobe_Skill_4" .level 2 .effect "SK4_Ceobe_tooltip1" "SK4_Ceobe_tooltip2" "SK4_Ceobe_tooltip3_2" .Ceobe_B_effects "SK4_Ceobe_tooltip4_1" "SK1_Ceobe_tooltip4" .valid_modes Ceobe_A Ceobe_B
+combat_skill: .id "Ceobe_Skill_4" .level 3 .effect "SK4_Ceobe_tooltip1" "SK4_Ceobe_tooltip2" "SK4_Ceobe_tooltip3_3" .Ceobe_B_effects "SK4_Ceobe_tooltip4_1" "SK1_Ceobe_tooltip4" .valid_modes Ceobe_A Ceobe_B
+combat_skill: .id "Ceobe_Skill_4" .level 4 .effect "SK4_Ceobe_tooltip1" "SK4_Ceobe_tooltip2" "SK4_Ceobe_tooltip3_4" .Ceobe_B_effects "SK4_Ceobe_tooltip4_2" "SK1_Ceobe_tooltip4" .valid_modes Ceobe_A Ceobe_B
+
+//SK5
+combat_skill: .id "Ceobe_Skill_5" .level 0 .launch 1234 .target @ .is_crit_valid True .effect "Ceobe SK5 Heal 1" "Ceobe SK5 HealStress 1" "Ceobe Mode B 40" .Ceobe_B_effects "Ceobe SK5 Heal A" "Ceobe SK5 HealStress A" .valid_modes Ceobe_A Ceobe_B
+combat_skill: .id "Ceobe_Skill_5" .level 1 .launch 1234 .target @ .is_crit_valid True .effect "Ceobe SK5 Heal 2" "Ceobe SK5 HealStress 2" "Ceobe Mode B 40" .Ceobe_B_effects "Ceobe SK5 Heal A" "Ceobe SK5 HealStress A" .valid_modes Ceobe_A Ceobe_B
+combat_skill: .id "Ceobe_Skill_5" .level 2 .launch 1234 .target @ .is_crit_valid True .effect "Ceobe SK5 Heal 3" "Ceobe SK5 HealStress 3" "Ceobe Mode B 40" .Ceobe_B_effects "Ceobe SK5 Heal A" "Ceobe SK5 HealStress A" .valid_modes Ceobe_A Ceobe_B
+combat_skill: .id "Ceobe_Skill_5" .level 3 .launch 1234 .target @ .is_crit_valid True .effect "Ceobe SK5 Heal 4" "Ceobe SK5 HealStress 4" "Ceobe Mode B 40" .Ceobe_B_effects "Ceobe SK5 Heal A" "Ceobe SK5 HealStress A" .valid_modes Ceobe_A Ceobe_B
+combat_skill: .id "Ceobe_Skill_5" .level 4 .launch 1234 .target @ .is_crit_valid True .effect "Ceobe SK5 Heal 5" "Ceobe SK5 HealStress 5" "Ceobe Mode B 40" .Ceobe_B_effects "Ceobe SK5 Heal A" "Ceobe SK5 HealStress A" .valid_modes Ceobe_A Ceobe_B
+
+combat_skill: .id "Ceobe_Skill_5" .level 0 .effect "SK5_Ceobe_tooltip1" "SK5_Ceobe_tooltip2" "SK5_Ceobe_tooltip3" .Ceobe_B_effects "SK5_Ceobe_tooltip4" "SK5_Ceobe_tooltip5" .valid_modes Ceobe_A Ceobe_B
+combat_skill: .id "Ceobe_Skill_5" .level 1 .effect "SK5_Ceobe_tooltip1_1" "SK5_Ceobe_tooltip2_1" "SK5_Ceobe_tooltip3" .Ceobe_B_effects "SK5_Ceobe_tooltip4" "SK5_Ceobe_tooltip5" .valid_modes Ceobe_A Ceobe_B
+combat_skill: .id "Ceobe_Skill_5" .level 2 .effect "SK5_Ceobe_tooltip1_2" "SK5_Ceobe_tooltip2_2" "SK5_Ceobe_tooltip3" .Ceobe_B_effects "SK5_Ceobe_tooltip4" "SK5_Ceobe_tooltip5" .valid_modes Ceobe_A Ceobe_B
+combat_skill: .id "Ceobe_Skill_5" .level 3 .effect "SK5_Ceobe_tooltip1_3" "SK5_Ceobe_tooltip2_3" "SK5_Ceobe_tooltip3" .Ceobe_B_effects "SK5_Ceobe_tooltip4" "SK5_Ceobe_tooltip5" .valid_modes Ceobe_A Ceobe_B
+combat_skill: .id "Ceobe_Skill_5" .level 4 .effect "SK5_Ceobe_tooltip1_4" "SK5_Ceobe_tooltip2_4" "SK5_Ceobe_tooltip3" .Ceobe_B_effects "SK5_Ceobe_tooltip4" "SK5_Ceobe_tooltip5" .valid_modes Ceobe_A Ceobe_B
+
+//SK6
+combat_skill: .id "Ceobe_Skill_6" .level 0 .launch 1234 .target @ .is_crit_valid True .effect "Ceobe SK6 Dothpheal 1" "Ceobe SK6 SelfBuff 1" "Ceobe Mode B 50" .Ceobe_B_effects  "Ceobe SK6 SelfBuff 6" .valid_modes Ceobe_A Ceobe_B
+combat_skill: .id "Ceobe_Skill_6" .level 1 .launch 1234 .target @ .is_crit_valid True .effect "Ceobe SK6 Dothpheal 2" "Ceobe SK6 SelfBuff 2" "Ceobe Mode B 50" .Ceobe_B_effects  "Ceobe SK6 SelfBuff 7" .valid_modes Ceobe_A Ceobe_B
+combat_skill: .id "Ceobe_Skill_6" .level 2 .launch 1234 .target @ .is_crit_valid True .effect "Ceobe SK6 Dothpheal 3" "Ceobe SK6 SelfBuff 3" "Ceobe Mode B 50" .Ceobe_B_effects  "Ceobe SK6 SelfBuff 8" .valid_modes Ceobe_A Ceobe_B
+combat_skill: .id "Ceobe_Skill_6" .level 3 .launch 1234 .target @ .is_crit_valid True .effect "Ceobe SK6 Dothpheal 4" "Ceobe SK6 SelfBuff 4" "Ceobe Mode B 50" .Ceobe_B_effects  "Ceobe SK6 SelfBuff 9" .valid_modes Ceobe_A Ceobe_B
+combat_skill: .id "Ceobe_Skill_6" .level 4 .launch 1234 .target @ .is_crit_valid True .effect "Ceobe SK6 Dothpheal 5" "Ceobe SK6 SelfBuff 5" "Ceobe Mode B 50" .Ceobe_B_effects  "Ceobe SK6 SelfBuff 10" .valid_modes Ceobe_A Ceobe_B
+
+combat_skill: .id "Ceobe_Skill_6" .level 0 .effect "SK6_Ceobe_tooltip1" "SK6_Ceobe_tooltip2" "SK5_Ceobe_tooltip3_1" .Ceobe_B_effects "SK6_Ceobe_tooltip3" "SK5_Ceobe_tooltip5" .valid_modes Ceobe_A Ceobe_B
+combat_skill: .id "Ceobe_Skill_6" .level 1 .effect "SK6_Ceobe_tooltip1_1" "SK6_Ceobe_tooltip2_1" "SK5_Ceobe_tooltip3_1" .Ceobe_B_effects "SK6_Ceobe_tooltip3" "SK5_Ceobe_tooltip5" .valid_modes Ceobe_A Ceobe_B
+combat_skill: .id "Ceobe_Skill_6" .level 2 .effect "SK6_Ceobe_tooltip1_2" "SK6_Ceobe_tooltip2_2" "SK5_Ceobe_tooltip3_1" .Ceobe_B_effects "SK6_Ceobe_tooltip3" "SK5_Ceobe_tooltip5" .valid_modes Ceobe_A Ceobe_B
+combat_skill: .id "Ceobe_Skill_6" .level 3 .effect "SK6_Ceobe_tooltip1_3" "SK6_Ceobe_tooltip2_3" "SK5_Ceobe_tooltip3_1" .Ceobe_B_effects "SK6_Ceobe_tooltip3" "SK5_Ceobe_tooltip5" .valid_modes Ceobe_A Ceobe_B
+combat_skill: .id "Ceobe_Skill_6" .level 4 .effect "SK6_Ceobe_tooltip1_4" "SK6_Ceobe_tooltip2_4" "SK5_Ceobe_tooltip3_1" .Ceobe_B_effects "SK6_Ceobe_tooltip3" "SK5_Ceobe_tooltip5" .valid_modes Ceobe_A Ceobe_B
+
+//SK7
+combat_skill: .id "Ceobe_Skill_7" .level 0 .launch 1234 .target @ .is_crit_valid True .effect "Ceobe SK7 Cure" "Ceobe SK7 SelfBuff 1" "Ceobe Mode B 60" .Ceobe_B_effects  "Ceobe SK7 SelfBuff 6" .valid_modes Ceobe_A Ceobe_B
+combat_skill: .id "Ceobe_Skill_7" .level 1 .launch 1234 .target @ .is_crit_valid True .effect "Ceobe SK7 Cure" "Ceobe SK7 SelfBuff 2" "Ceobe Mode B 60" .Ceobe_B_effects  "Ceobe SK7 SelfBuff 7" .valid_modes Ceobe_A Ceobe_B
+combat_skill: .id "Ceobe_Skill_7" .level 2 .launch 1234 .target @ .is_crit_valid True .effect "Ceobe SK7 Cure" "Ceobe SK7 SelfBuff 3" "Ceobe Mode B 60" .Ceobe_B_effects  "Ceobe SK7 SelfBuff 8" .valid_modes Ceobe_A Ceobe_B
+combat_skill: .id "Ceobe_Skill_7" .level 3 .launch 1234 .target @ .is_crit_valid True .effect "Ceobe SK7 Cure" "Ceobe SK7 SelfBuff 4" "Ceobe Mode B 60" .Ceobe_B_effects  "Ceobe SK7 SelfBuff 9" .valid_modes Ceobe_A Ceobe_B
+combat_skill: .id "Ceobe_Skill_7" .level 4 .launch 1234 .target @ .is_crit_valid True .effect "Ceobe SK7 Cure" "Ceobe SK7 SelfBuff 5" "Ceobe Mode B 60" .Ceobe_B_effects  "Ceobe SK7 SelfBuff 10" .valid_modes Ceobe_A Ceobe_B
+
+combat_skill: .id "Ceobe_Skill_7" .level 0 .effect "SK7_Ceobe_tooltip1" "SK7_Ceobe_tooltip2" "SK5_Ceobe_tooltip3_2" .Ceobe_B_effects "SK7_Ceobe_tooltip3" "SK5_Ceobe_tooltip5" .valid_modes Ceobe_A Ceobe_B
+combat_skill: .id "Ceobe_Skill_7" .level 1 .effect "SK7_Ceobe_tooltip1" "SK7_Ceobe_tooltip2_1" "SK5_Ceobe_tooltip3_2" .Ceobe_B_effects "SK7_Ceobe_tooltip3" "SK5_Ceobe_tooltip5" .valid_modes Ceobe_A Ceobe_B
+combat_skill: .id "Ceobe_Skill_7" .level 2 .effect "SK7_Ceobe_tooltip1" "SK7_Ceobe_tooltip2_2" "SK5_Ceobe_tooltip3_2" .Ceobe_B_effects "SK7_Ceobe_tooltip3" "SK5_Ceobe_tooltip5" .valid_modes Ceobe_A Ceobe_B
+combat_skill: .id "Ceobe_Skill_7" .level 3 .effect "SK7_Ceobe_tooltip1" "SK7_Ceobe_tooltip2_3" "SK5_Ceobe_tooltip3_2" .Ceobe_B_effects "SK7_Ceobe_tooltip3" "SK5_Ceobe_tooltip5" .valid_modes Ceobe_A Ceobe_B
+combat_skill: .id "Ceobe_Skill_7" .level 4 .effect "SK7_Ceobe_tooltip1" "SK7_Ceobe_tooltip2_4" "SK5_Ceobe_tooltip3_2" .Ceobe_B_effects "SK7_Ceobe_tooltip3" "SK5_Ceobe_tooltip5" .valid_modes Ceobe_A Ceobe_B
+
+//Rip
+riposte_skill: .id "riposte1" .level 0 .type "melee" .atk 90% .dmg -40% .crit 10% .launch 1234 .target 1234 .is_crit_valid True .effect
+
+combat_move_skill: .id "move" .level 0 .type "move" .move 2 2 .launch 4321 .effect "Ceobe Mode A" "Ceobe_HasQuirk1"
+
+activity_modifier: .override_valid_activity_ids bar gambling treatment disease_treatment
+
+mode: .id Ceobe_A .is_raid_default true .battle_complete_combat_skill_id move
+mode: .id Ceobe_B .battle_complete_combat_skill_id move
+mode: .id Ceobe_C .battle_complete_combat_skill_id move
+
+mode: .id tooltip
+
+tag: .id "light"
+tag: .id "non-religious"
+tag: .id "outsiders_bonfire"
+
+extra_battle_loot: .code "Ceobe_Bing" .count 1
+
+//免疫疾病
+//quirk_modifier: .incompatible_class_ids bad_humours creeping_cough hemophilia the_runs wasting_sickness tetanus rabies syphilis stomach_cramp bulimic lethargy spotted_fever vertigo vampiric_spirits ennui the_ague hysterical_blindness scurvy the_worries the_fits tapeworm the_red_plague the_black_plague sky_taint grey_rot
+
+overstressed_modifier: .override_trait_type_ids Ceobe_Affliction Ceobe_Virtued .override_trait_type_chances 0.75 0.25
+
+incompatible_party_member: .id Ceobe_limit .hero_tag Ceobe
+
+deaths_door: .buffs deathsdoorACCDebuff deathsdoorDMGLowDebuff deathsdoorDMGHighDebuff deathsdoorSPDDebuff deathsdoorSRDebuff .recovery_buffs mortalityACCDebuff mortalityDMGLowDebuff mortalityDMGHighDebuff mortalitySPDDebuff mortalitySRDebuff .recovery_heart_attack_buffs heartattackACCDebuff heartattackDMGLowDebuff heartattackDMGHighDebuff heartattackSPDDebuff heartattackSRDebuff 
+//死门触发
+//.enter_effects "Ceobe DeathStealth" "Ceobe DeathSteal" .enter_effect_round_cooldown 9999
+
+controlled: .target_rank 4
+id_index: .index 10
+skill_selection: .can_select_combat_skills true .number_of_selected_combat_skills_max 4
+generation: .is_generation_enabled true .number_of_positive_quirks_min 1 .number_of_positive_quirks_max 2 .number_of_negative_quirks_min 1 .number_of_negative_quirks_max 2 .number_of_class_specific_camping_skills 0 .number_of_random_combat_skills 7 .number_of_cards_in_deck 6 .card_chance 1.0

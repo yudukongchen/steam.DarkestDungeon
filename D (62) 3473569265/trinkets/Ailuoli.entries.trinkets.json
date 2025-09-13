@@ -1,0 +1,246 @@
+{
+   "entries":
+   [
+     {
+         "id" : "Ailuoli_1",
+         "buffs" : 
+         [
+		  "Ailuoli_MonsterSurpirse30",
+		  "Ailuoli_PartySurpirseL30",
+		  "Ailuoli_tooltip_1",
+		  "Ailuoli_tooltip_46"
+         ],
+         "hero_class_requirements":
+         [
+		 "Ailuoli"
+         ],
+		 "rarity" : "comet",
+         "visual_rarity" : "Ailuoli_World",
+         "price" : 1,
+         "limit" : 1,
+         "origin_dungeon" : ""
+      },
+	  {
+         "id" : "Ailuoli_2",
+         "buffs" : 
+         [
+		  "Ailuoli_Scout30",
+		  "Ailuoli_Debuff30",
+		  "Ailuoli_DebuffC30",
+		  "Ailuoli_tooltip_2",
+		  "Ailuoli_tooltip_3"
+         ],
+         "hero_class_requirements":
+         [
+		 "Ailuoli"
+         ],
+		 "rarity" : "comet",
+         "visual_rarity" : "Ailuoli_World",
+         "price" : 1,
+         "limit" : 1,
+         "origin_dungeon" : ""
+      },
+	  {
+         "id" : "Ailuoli_3",
+         "buffs" : 
+         [
+		  "Ailuoli_XP100",
+		  "Ailuoli_tooltip_4",
+		  "Ailuoli_tooltip_45"
+         ],
+         "hero_class_requirements":
+         [
+		 "Ailuoli"
+         ],
+		 "rarity" : "comet",
+         "visual_rarity" : "Ailuoli_World",
+         "price" : 1,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "ranged_attack_skill_additional_effects": 
+		  [
+		  "Ailuoli Tri Mark target"
+		  ]
+      },
+	  {
+         "id" : "Ailuoli_4",
+         "buffs" : 
+         [
+		  "Ailuoli_Torch1MaxHp50",
+		  "Ailuoli_FTorch1DMGH20",
+		  "Ailuoli_FTorch1DMGL20",
+		  "Ailuoli_FTorch1ACC20",
+		  "Ailuoli_FTorch1DEF20",
+		  "Ailuoli_FTorch1SPD20",
+		  "Ailuoli_FTorch1CRIT20",
+		  "Ailuoli_FTorch1HPRec20",
+		  "Ailuoli_tooltip_5",
+		  "Ailuoli_tooltip_9",
+		  "Ailuoli_tooltip_10",
+		  "Ailuoli_tooltip_11",
+		  "Ailuoli_tooltip_12",
+		  "Ailuoli_tooltip_13",
+		  "Ailuoli_tooltip_14",
+		  "Ailuoli_tooltip_15"
+         ],
+         "hero_class_requirements":
+         [
+		 "Ailuoli"
+         ],
+		 "set_id" : "Ailuoli_Set_0",
+		 "rarity" : "ancestral",
+         "visual_rarity" : "Ailuoli_World",
+         "price" : 1,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "attack_skill_additional_effects": 
+		  [
+		  "Ailuoli Summon B"
+		  ]
+      },
+	  {
+         "id" : "Ailuoli_5",
+         "buffs" : 
+         [
+		 "Ailuoli_ATorch1DMGH20",
+		 "Ailuoli_ATorch1DMGL20",
+		 "Ailuoli_ATorch1ACC20",
+		 "Ailuoli_ATorch1DEF20",
+		 "Ailuoli_ATorch1SPD20",
+		 "Ailuoli_ATorch1CRIT20",
+		 "Ailuoli_ATorch1HPRec20",
+		 "Ailuoli_tooltip_6",
+		 "Ailuoli_tooltip_7",
+		 "Ailuoli_tooltip_16",
+		 "Ailuoli_tooltip_17",
+		 "Ailuoli_tooltip_18",
+		 "Ailuoli_tooltip_19",
+		 "Ailuoli_tooltip_20",
+		 "Ailuoli_tooltip_21"
+         ],
+         "hero_class_requirements":
+         [
+		 "Ailuoli"
+         ],
+		 "set_id" : "Ailuoli_Set_0",
+		 "rarity" : "Ailuoli_ZY",
+         "visual_rarity" : "Ailuoli_World",
+         "price" : 1,
+         "limit" : 1,
+         "origin_dungeon" : ""
+      },
+	  {
+         "id" : "Ailuoli_6",
+         "buffs" : 
+         [
+		  "Ailuoli_DMGH20",
+		  "Ailuoli_DMGL20",
+		  "Ailuoli_PROT20",
+		  "Ailuoli_DMGH30Rip",
+		  "Ailuoli_DMGL30Rip",
+		  "Ailuoli_CRIT30Rip",
+		  "Ailuoli_IGNPA",
+		  
+		  "Ailuoli_tooltip_22",
+		  "Ailuoli_tooltip_23",
+		  "Ailuoli_tooltip_24",
+		  "Ailuoli_tooltip_25",
+		  "Ailuoli_tooltip_26",
+		  "Ailuoli_tooltip_27",
+		  "Ailuoli_tooltip_28"
+         ],
+         "hero_class_requirements":
+         [
+		 "Ailuoli"
+         ],
+		 "rarity" : "Ailuoli_Nexus",
+         "visual_rarity" : "Ailuoli_Nexus",
+         "price" : 1,
+         "limit" : 1,
+         "origin_dungeon" : ""
+      },
+	  {
+         "id" : "Ailuoli_7",
+         "buffs" : 
+         [
+		  "Ailuoli_SPD5",
+		  "Ailuoli_DEF5",
+		  "Ailuoli_SPD99First",
+		  "Ailuoli_DEF99First",
+		  "Ailuoli_tooltip_29",
+		  "Ailuoli_tooltip_30",
+		  "Ailuoli_tooltip_31",
+		  "Ailuoli_tooltip_32",
+		  "Ailuoli_tooltip_33",
+		  "Ailuoli_tooltip_34"
+         ],
+         "hero_class_requirements":
+         [
+		 "Ailuoli"
+         ],
+		 "rarity" : "Ailuoli_Nexus",
+         "visual_rarity" : "Ailuoli_Nexus",
+         "price" : 1,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "riposte_skill_additional_effects": 
+		  [
+		  "Ailuoli Tri RipHeal 1",
+		  "Ailuoli Tri RipHeal 2"
+		  ]
+      },
+	  {
+         "id" : "Ailuoli_8",
+         "buffs" : 
+         [
+		  "Ailuoli_tooltip_35",
+		  "Ailuoli_tooltip_36",
+		  "Ailuoli_tooltip_37",
+		  "Ailuoli_tooltip_38"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+		 "rarity" : "Ailuoli_Nexus",
+         "visual_rarity" : "Ailuoli_Nexus",
+         "price" : 1,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "was_hit_additional_effects": 
+		  [
+		  "Ailuoli Aegis 1",
+		  "Ailuoli Tri ClearStun",
+		  "Ailuoli Tri ClearHorror"
+		  ]
+      },
+	  {
+         "id" : "Ailuoli_9",
+         "buffs" : 
+         [
+		  "Ailuoli_DMGF100",
+		  "Ailuoli_HealRec66",
+		  "Ailuoli_MaxHp66",
+		  "Ailuoli_tooltip_39",
+		  "Ailuoli_tooltip_47",
+		  "Ailuoli_tooltip_40",
+		  "Ailuoli_tooltip_41",
+		  "Ailuoli_tooltip_42",
+		  "Ailuoli_tooltip_43",
+		  "Ailuoli_tooltip_44"
+         ],
+         "hero_class_requirements":
+         [
+		 "Ailuoli"
+         ],
+		 "rarity" : "Ailuoli_Nexus",
+         "visual_rarity" : "Ailuoli_Nexus",
+         "price" : 1,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "was_hit_additional_effects": 
+		  [
+		  "Ailuoli Tri Heal 25"
+		  ]
+      }
+   ]
+}

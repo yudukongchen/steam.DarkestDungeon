@@ -1,0 +1,310 @@
+{
+   "entries":
+   [
+     {
+         "id" : "Scourge_1",
+         "buffs" : 
+         [
+		  "SPD-5",
+		  "Scourge_tooltip_1",
+		  "Scourge_tooltip_2",
+		  "Scourge_tooltip_39",
+		  "Scourge_tooltip_3",
+		  "Scourge_tooltip_4"
+         ],
+         "hero_class_requirements":
+         [
+		 "Scourge"
+         ],
+		 "rarity" : "common",
+         "visual_rarity" : "common",
+         "price" : 7500,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "attack_skill_additional_effects": 
+		  [
+		  "Scourge Tri HealStress 1",
+		  "Scourge Tri GroupBuff 1",
+		  "Scourge Clear Guard Target",
+		  "Scourge Clear Guard Performer",
+		  "Scourge Tri Guard 2"
+		  ]
+      },
+	  {
+         "id" : "Scourge_2",
+         "buffs" : 
+         [
+		  "Scourge_SPDL6",
+		  "Scourge_tooltip_5",
+		  "Scourge_tooltip_6",
+		  "Scourge_tooltip_7"
+         ],
+         "hero_class_requirements":
+         [
+		 "Scourge"
+         ],
+		 "rarity" : "uncommon",
+         "visual_rarity" : "uncommon",
+         "price" : 10000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "attack_skill_additional_effects": 
+		  [
+		  "Scourge Tri HealStress 2",
+		  "Scourge Tri Heal 1"
+		  ]
+      },
+	  {
+         "id" : "Scourge_3",
+         "buffs" : 
+         [
+		  "Scourge_tooltip_8",
+		  "Scourge_tooltip_9",
+		  "Scourge_tooltip_10",
+		  "Scourge_tooltip_11"
+         ],
+         "hero_class_requirements":
+         [
+		 "Scourge"
+         ],
+		 "rarity" : "rare",
+         "visual_rarity" : "rare",
+         "price" : 15000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "attack_skill_additional_effects": 
+		  [
+		  "Scourge Summon PT",
+		  "Scourge Tri NO TrueDMG",
+		  "Scourge Tri TrueDamage 5",
+		  "Scourge Tri DMGRecDEBuff"
+		  ]
+      },
+	  {
+         "id" : "Scourge_4",
+         "buffs" : 
+         [
+		  "Scourge_DisDaze10000",
+		  "Scourge_SPD4",
+		  "Scourge_tooltip_12",
+		  "Scourge_tooltip_13",
+		  "Scourge_tooltip_14",
+		  "Scourge_tooltip_39",
+		  "Scourge_tooltip_15"
+         ],
+         "hero_class_requirements":
+         [
+		 "Scourge"
+         ],
+		 "rarity" : "very_rare",
+         "visual_rarity" : "very_rare",
+         "price" : 25000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "attack_skill_additional_effects": 
+		  [
+		  "Scourge Tri DeBuff 1",
+		  "Scourge Tri Buff 1",
+		  "Scourge Clear Guard Target",
+		  "Scourge Clear Guard Performer",
+		  "Scourge Tri Guard 2"
+		  ]
+      },
+	  {
+         "id" : "Scourge_5",
+         "buffs" : 
+         [
+		  "Scourge_DMGRec25",
+		  "Scourge_DMGHL85Rip",
+		  "Scourge_DMGLL85Rip",
+		  "Scourge_tooltip_16",
+		  "Scourge_tooltip_17"
+         ],
+         "hero_class_requirements":
+         [
+		 "Scourge"
+         ],
+		 "set_id" : "Scourge_Set_0",
+		 "rarity" : "crimson_court",
+         "visual_rarity" : "crimson_court",
+         "price" : 50000,
+         "limit" : 1,
+         "origin_dungeon" : "courtyard",
+		 "attack_skill_additional_effects": 
+		  [
+		  "Scourge Tri Riposte 1",
+		  "Scourge Tri Heal 2"
+		  ]
+      },
+	  {
+         "id" : "Scourge_6",
+         "buffs" : 
+         [
+		  "Scourge_DMGF25Tri",
+		  "Scourge_PROTL35",
+		  "Scourge_tooltip_18"
+         ],
+         "hero_class_requirements":
+         [
+		 "Scourge"
+         ],
+		 "set_id" : "Scourge_Set_0",
+		 "rarity" : "crimson_court",
+         "visual_rarity" : "crimson_court",
+         "price" : 50000,
+         "limit" : 1,
+         "origin_dungeon" : "courtyard",
+		 "attack_skill_additional_effects": 
+		  [
+		  "Scourge Tri Re"
+		  ]
+      },
+	  {
+         "id" : "Scourge_7",
+         "buffs" : 
+         [
+		  "Scourge_DMGH15SK1",
+		  "Scourge_DMGL15SK1",
+		  "Scourge_DMGH15SK2",
+		  "Scourge_DMGL15SK2",
+		  "Scourge_DMGH15SK3",
+		  "Scourge_DMGL15SK3",
+		  "Scourge_DMGHL20SK4",
+		  "Scourge_DMGLL20SK4",
+		  "Scourge_DMGHL20SK5",
+		  "Scourge_DMGLL20SK5",
+		  "Scourge_DMGHL20SK6",
+		  "Scourge_DMGLL20SK6",
+		  "Scourge_tooltip_19",
+		  "Scourge_tooltip_20",
+		  "Scourge_tooltip_39",
+		  "Scourge_tooltip_22"
+         ],
+         "hero_class_requirements":
+         [
+		 "Scourge"
+         ],
+		 "rarity" : "comet",
+         "visual_rarity" : "comet",
+         "shard" : 80,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "attack_skill_additional_effects": 
+		  [
+		  "Scourge Stun 99",
+		  "Scourge Clear Guard Target",
+		  "Scourge Clear Guard Performer",
+		  "Scourge Tri Guard 2"
+		  ]
+      },
+	  {
+         "id" : "Scourge_8",
+         "buffs" : 
+         [
+		  "Scourge_DMGH2",
+		  "Scourge_DMGL2",
+		  "Scourge_PoisonAmount33",
+		  "Scourge_BleedAmount33",
+		  "Scourge_tooltip_28",
+		  "Scourge_tooltip_23",
+		  "Scourge_tooltip_24",
+		  "Scourge_tooltip_25",
+		  "Scourge_tooltip_26",
+		  "Scourge_tooltip_27"
+         ],
+         "hero_class_requirements":
+         [
+		 "Scourge","deovolente","Mesmer","orca"
+         ],
+		 "rarity" : "comet",
+         "visual_rarity" : "comet",
+         "shard" : 140,
+         "limit" : 5,
+         "origin_dungeon" : "",
+		 "attack_skill_additional_effects": 
+		  [
+		  "Scourge Tri DeBuff 3",
+		  "Scourge Tri DeBuff 4",
+		  "Scourge Tri 1Turn",
+		  "Scourge Tri Buff 2"
+		  ],
+		 "friendly_skill_additional_effects": 
+		  [
+		  "Scourge Tri DeBuff 3",
+		  "Scourge Tri DeBuff 4",
+		  "Scourge Tri 1Turn",
+		  "Scourge Tri Buff 2"
+		  ]
+      },
+	  {
+         "id" : "Scourge_9",
+         "buffs" : 
+         [
+		  "Scourge_Heal50",
+		  "Scourge_tooltip_29",
+		  "Scourge_tooltip_39",
+		  "Scourge_tooltip_30",
+		  "Scourge_tooltip_31",
+		  "Scourge_tooltip_32"
+         ],
+         "hero_class_requirements":
+         [
+		 "Scourge"
+         ],
+		 "rarity" : "ancestral",
+         "visual_rarity" : "ancestral",
+         "price" : 50000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "attack_skill_additional_effects": 
+		  [
+		  "Scourge Summon PT2",
+		  "Scourge Tri DeBuff 5",
+		  "Scourge Tri NO TrueDMG",
+		  "Scourge Tri TrueDamage 7P",
+		  "Scourge Clear Guard Target",
+		  "Scourge Clear Guard Performer",
+		  "Scourge Tri Guard 2"
+		  ]
+      },
+	  {
+         "id" : "Scourge_10",
+         "buffs" : 
+         [
+		  "Scourge_DMGHL25SK1",
+		  "Scourge_DMGLL25SK1",
+		  "Scourge_DMGHL25SK2",
+		  "Scourge_DMGLL25SK2",
+		  "Scourge_DMGHL25SK3",
+		  "Scourge_DMGLL25SK3",
+		  "Scourge_DMGH35SK4",
+		  "Scourge_DMGL35SK4",
+		  "Scourge_DMGH35SK5",
+		  "Scourge_DMGL35SK5",
+		  "Scourge_DMGH35SK6",
+		  "Scourge_DMGL35SK6",
+		  "Scourge_DMGH10VsBleed",
+		  "Scourge_DMGL10VsBleed",
+		  "Scourge_tooltip_33",
+		  "Scourge_tooltip_34",
+		  "Scourge_tooltip_35",
+		  "Scourge_tooltip_36",
+		  "Scourge_tooltip_37",
+		  "Scourge_tooltip_38"
+         ],
+         "hero_class_requirements":
+         [
+		 "Scourge"
+         ],
+		 "rarity" : "ancestral",
+         "visual_rarity" : "ancestral",
+         "price" : 50000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "attack_skill_additional_effects": 
+		  [
+		  "Scourge Tri DeBuff 6"
+		  ]
+      }
+   ]
+}

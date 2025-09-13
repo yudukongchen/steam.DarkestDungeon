@@ -1,0 +1,13 @@
+commonfx: .deathfx death_medium
+
+skill: .id "Nikesi_Mode0_ShoukuSKA" .anim "attackSKA" .area_pos_offset 0 -200
+skill: .id "Nikesi_Mode0_ShoukuSKB" .anim "attackSKA" .area_pos_offset 0 -200
+skill: .id "Nikesi_Mode0_ShoukuSKC" .anim "attackSKA" .area_pos_offset 0 -200
+skill: .id "Nikesi_Mode0_ShoukuSKD" .anim "attackSKA" .area_pos_offset 0 -200
+skill: .id "Nikesi_Mode0_ShoukuSKE" .anim "attackSKA"  .area_pos_offset 0 -200
+
+defending_area_pos_offset: .offset 0 -200
+
+battle_stage: .id heart_of_the_world
+display_modifier: .use_centre_skill_announcement true .show_spawn_fx false
+

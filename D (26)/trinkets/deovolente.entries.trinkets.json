@@ -1,0 +1,195 @@
+{
+   "entries":
+   [
+   {
+         "id" : "Deo_tome_of_strahd",
+         "buffs" : 
+         [
+            "TRINKET_Deo_bleed_resis",
+			"TRINKET_Deo_bleed_chance"
+         ],
+         "hero_class_requirements":
+         [
+            "deovolente"
+         ],
+         "rarity" : "crimson_court",
+		 "set_id" : "cc_deovolente",
+         "price" : 25000,
+		 "shard" : 0,
+         "limit" : 1,
+         "origin_dungeon" : "courtyard",
+		 "kill_all_monsters_additional_effects" : [
+			"Deo_bleed_damage"
+			],
+		 "kill_all_heroes_additional_effects" : [
+			"Deo_healstress"
+			]
+      },
+	  {
+		"id" : "Deo_saint_Markovias_thighbone",
+		"buffs" : 
+		[
+		 "TRINKET_Deo_crit",
+		 "TRINKET_Deo_healper",
+         "TRINKET_Deo_vs_vam_H",
+		 "TRINKET_Deo_vs_vam_L"
+		],
+		"hero_class_requirements":
+		[
+			"deovolente"
+		],
+		"rarity" : "crimson_court",
+		"set_id" : "cc_deovolente",
+		"price" : 25000,
+		"shard" : 0,
+		"limit" : 1,
+		"origin_dungeon" : "courtyard"
+		
+	},
+	{
+		"id" : "Deo_ring_of_mind_shielding",
+		"buffs" : 
+		[
+		 "TRINKET_Deo_des_ring_of_mind_shielding",
+		 "TRINKET_Deo_stress",
+		 "TRINKET_Deo_scout",
+		 "TRINKET_Deo_party_suprise",
+		 "TRINKET_Deo_heal_stress",
+		 "Deo_ROM_spdDONW",
+		 "Deo_ROM_criDONW"
+		],
+		"hero_class_requirements":
+		[
+			"deovolente"
+		],
+		"rarity" : "common",
+		"price" : 7500,
+		"shard" : 0,
+		"limit" : 1,
+		"origin_dungeon" : ""
+		
+	},
+		{
+		"id" : "Deo_ioun_stone_protection",
+		"buffs" : 
+		[
+			"TRINKET_Deo_des_ioun_stone_protection",
+			"TRINKET_Deo_death",
+			"TRINKET_Dep_pro",
+			"TRINKET_Deo_bleed_res",
+			"TRINKET_Deo_poison_res"
+		],
+		"hero_class_requirements":
+		[
+			"deovolente"
+		],
+		"rarity" : "uncommon",
+		"price" : 10000,
+		"shard" : 0,
+		"limit" : 1,
+		"origin_dungeon" : "",
+		"attack_skill_additional_effects" : [
+			"Deo_self_protect",
+			"Deo_save_block",
+			"Deo_self_hurt",
+			"Deo_save_block_des"
+		]
+	},
+	  
+   {
+         "id" : "Deo_ioun_stone_leadership",
+         "buffs" : 
+         [	
+			"TRINKET_Deo_des_ioun_stone_leadership",
+		    "TRINKET_Deo_dmg_L",
+			"TRINKET_Deo_dmg_H",
+			"TRINKET_Deo_crit_ioun",
+			"TRINKET_Deo_spd_ioun",
+			"TRINKET_Deo_bleed_resis_ioun",
+			"TRINKET_Deo_ISLstress"
+         ],
+         "hero_class_requirements":
+         [
+			"deovolente"
+         ],
+         "rarity" : "rare",
+         "price" : 15000,
+         "limit" : 0,
+         "origin_dungeon" : ""
+     },
+	{
+		"id" : "Deo_letter_with_fingerprints",
+		"buffs" : 
+		[
+			"TTdeovolente_letter_with_fingerprints",
+			"TRINKET_Deo_blight",
+			"Deo_LWF_DMGl",
+			"Deo_LWF_DMGh"
+		],
+		"hero_class_requirements":
+		[
+			"deovolente"
+		],
+		"rarity" : "very_rare",
+		"price" : 25000,
+		"limit" : 1,
+		"origin_dungeon" : "",
+		"attack_skill_additional_effects" : [
+			"deovolente_party_heal",
+			"deovolente_party_heal2",
+			"Deo_refresh",
+			"deovolente_party_stress_heal"
+		]
+	},
+	 {
+    
+	"id" : "Deo_hourglass_of_lifespark",
+         "buffs" : 
+         [
+		 "TRINKET_Deo_des_hourglass_of_lifespark",
+		 "TRINKET_Deo_life_bleed_res",
+		 "TRINKET_Deo_life_bleed_chance",
+		 "TRINKET_Deo_life_vs_bleed_l",
+		 "TRINKET_Deo_life_vs_bleed_h",
+		 "TRINKET_Deo_life_dmg_H",
+		 "TRINKET_Deo_life_dmg_L",
+		 "TRINKET_Deo_life_crit",
+		 "TRINKET_Deo_HOLhealR"
+         ],
+         "hero_class_requirements":
+         [
+			"deovolente"
+         ],
+         "rarity" : "very_rare",
+         "price" : 15000,
+         "limit" : 0,
+         "origin_dungeon" : "",
+		"attack_skill_additional_effects" : [
+			"TRINKET_Deo_ASMark"
+		]
+     },
+	 {
+    
+	"id" : "com_Deo_tube_with_madness",
+         "buffs" : 
+         [
+		 "TTdeovolente_test_tube_with_madness",
+		 "TTdeovolente_test_tube_with_madness_des",
+		 "TRINKET_Deo_poison",
+		 "TRINKET_Deo_bleed"
+         ],
+         "hero_class_requirements":
+         [
+			"deovolente"
+         ],
+         "rarity" : "comet",
+         "shard" : 0,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "riposte_skill_additional_effects" : [
+		 "TRINKET_Deo_Tadd",
+		 "TRINKET_Deo_rip_disable"
+		 ]
+     }
+   ]
+}

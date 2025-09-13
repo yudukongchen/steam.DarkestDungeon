@@ -1,0 +1,2224 @@
+{
+   "entries":
+   [
+     {
+         "id" : "NightAlpha_0",
+         "buffs" : 
+         [
+		 "NightAlpha_DODGE_25_NoDes",
+		 "NightAlpha_tooltip_23",
+		 "NightAlpha_tooltip_21",
+		 "NightAlpha_tooltip_22"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+         "set_id" : "NightAlpha_Set_0",
+		 "rarity" : "very_rare",
+         "visual_rarity" : "NightAlpha_StarnightSY",
+         "price" : 75000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "attack_skill_additional_effects":
+         [
+            "NightAlpha Clear Guard Target",
+			"NightAlpha Clear Guard Performer",
+			"NightAlpha Guard 2"
+         ],
+		 "was_hit_additional_effects":
+         [
+			"NightAlpha Stealth 1"
+         ]
+      },
+	 {
+         "id" : "NightAlpha_1",
+         "buffs" : 
+         [
+            "NightAlpha_Deathblow_15",
+            "NightAlpha_Strheal_35",
+			"NightAlpha_tooltip_1",
+			"NightAlpha_tooltip_2"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+		 "set_id" : "NightAlpha_Set_1",
+         "rarity" : "rare",
+         "visual_rarity" : "NightAlpha_StarnightYG",
+         "price" : 50000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+         "attack_skill_additional_effects":
+         [
+			"NightAlpha Hpdotheal 1"
+         ],
+		 "friendly_skill_additional_effects":
+         [
+			"NightAlpha Hpdotheal 1"
+         ]
+      },
+	  {
+         "id" : "NightAlpha_2",
+         "buffs" : 
+         [
+            "NightAlpha_ACC_10",
+            "NightAlpha_hp_heal_amount_35",
+			"NightAlpha_tooltip_3",
+			"NightAlpha_tooltip_4"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+		 "set_id" : "NightAlpha_Set_1",
+         "rarity" : "rare",
+         "visual_rarity" : "NightAlpha_StarnightYG",
+         "price" : 50000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+         "attack_skill_additional_effects":
+         [
+            "NightAlpha Stressheal 1"
+         ],
+		 "friendly_skill_additional_effects":
+         [
+            "NightAlpha Stressheal 1"
+         ]
+      },
+	  {
+         "id" : "NightAlpha_5",
+         "buffs" : 
+         [
+			"NightAlpha_Scout_25",
+			"NightAlpha_tooltip_10",
+			"NightAlpha_tooltip_11"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+		 "set_id" : "NightAlpha_Set_3",
+         "rarity" : "ancestral",
+         "visual_rarity" : "NightAlpha_StarnightPX",
+         "price" : 135000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "attack_skill_additional_effects":
+         [
+            "NightAlpha Turn Target 15"
+         ],
+		 "friendly_skill_additional_effects":
+         [
+            "NightAlpha Turn Performer 15"
+         ]
+      },
+	  {
+         "id" : "NightAlpha_6",
+         "buffs" : 
+         [
+			"NightAlpha_MonsterSurprise_25"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+		 "set_id" : "NightAlpha_Set_3",
+         "rarity" : "very_rare",
+         "visual_rarity" : "NightAlpha_StarnightSY",
+         "price" : 75000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "attack_skill_additional_effects":
+         [
+            "NightAlpha 15 DMG Rec"
+         ],
+		 "friendly_skill_additional_effects":
+         [
+            "NightAlpha 15 DMG"
+         ],
+		 "was_hit_additional_effects":
+         [
+            "NightAlpha Space"
+         ],
+		 "kill_performer_additional_effects":
+         [
+			"NightAlpha Space"
+         ]
+      },
+	  {
+         "id" : "NightAlpha_7",
+         "buffs" : 
+         [
+			"NightAlpha_HealRec20_StressL50",
+			"NightAlpha_StressHeal35_StressH50",
+			"NightAlpha_RedMist_hp20",
+			"NightAlpha_RedMist_DMGH1",
+			"NightAlpha_RedMist_DMGL1",
+			"NightAlpha_RedMist_BleedH15"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+		 "set_id" : "NightAlpha_Set_4",
+         "rarity" : "NightAlpha_Sephirah1",
+         "visual_rarity" : "NightAlpha_Sephirah1",
+         "price" : 75000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "attack_skill_additional_effects":
+         [
+            "NightAlpha Self Stressheal 5"
+         ],
+		 "kill_performer_additional_effects":
+         [
+            "NightAlpha healgroup 1"
+         ]
+      },
+	  {
+         "id" : "NightAlpha_8",
+         "buffs" : 
+         [
+			"NightAlpha_HealSkill35_HPL50",
+			"NightAlpha_StressHealRec20_HPH50"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+		 "set_id" : "NightAlpha_Set_4",
+         "rarity" : "NightAlpha_Sephirah2",
+         "visual_rarity" : "NightAlpha_Sephirah2",
+         "price" : 75000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "attack_skill_additional_effects":
+         [
+            "NightAlpha healgroup 1"
+         ],
+		 "kill_performer_additional_effects":
+         [
+            "NightAlpha Group Stressheal 3"
+         ]
+      },
+	  {
+         "id" : "NightAlpha_9",
+         "buffs" : 
+         [
+			"NightAlpha_Vit_D20",
+			"NightAlpha_tooltip_15",
+			"NightAlpha_tooltip_16",
+			"NightAlpha_tooltip_17"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+		 "set_id" : "NightAlpha_Set_5",
+         "rarity" : "rare",
+         "visual_rarity" : "NightAlpha_StarnightYG",
+         "price" : 50000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "friendly_skill_additional_effects":
+         [
+            "NightAlpha Hpdotheal 2",
+			"NightAlpha Bleed 1"
+         ]
+      },
+	  {
+         "id" : "NightAlpha_10",
+         "buffs" : 
+         [
+			"NightAlpha_Vit_D20",
+			"NightAlpha_tooltip_18",
+			"NightAlpha_tooltip_19",
+			"NightAlpha_tooltip_20"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+		 "set_id" : "NightAlpha_Set_5",
+         "rarity" : "very_rare",
+         "visual_rarity" : "NightAlpha_StarnightSY",
+         "price" : 75000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "friendly_skill_additional_effects":
+         [
+            "NightAlpha Target Stressheal 5",
+			"NightAlpha Horror 1"
+         ]
+      },
+	  {
+         "id" : "NightAlpha_11",
+         "buffs" : 
+         [
+            "NightAlphaA_speedup2",
+            "NightAlphaA_defup15",
+            "NightAlphaA_crtblup25",
+            "NightAlpha_tooltip_moon_1_1",
+            "NightAlpha_tooltip_moon_1_2"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+         "set_id" : "NightAlpha_Set_6",
+         "rarity" : "ancestral",
+         "visual_rarity" : "NightAlpha_StarnightPurityPX",
+         "price" : 135000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+         "attack_skill_additional_effects":
+         [
+            "NightAlphaA stealth 2",
+            "NightAlphaA Darkness 100"
+         ]
+      },
+      {
+         "id" : "NightAlpha_12",
+         "buffs" : 
+         [
+            "NightAlphaA_speedup2",
+            "NightAlphaA_crtup7",
+            "NightAlphaA_defblup25",
+            "NightAlpha_tooltip_moon_2_1",
+            "NightAlpha_tooltip_moon_2_2"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+         "set_id" : "NightAlpha_Set_6",
+         "rarity" : "ancestral",
+         "visual_rarity" : "NightAlpha_StarnightPurityPX",
+         "price" : 135000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+         "attack_crit_additional_effects":
+         [
+            "NightAlphaA 1Turn",
+            "NightAlpha YZBuff3"
+         ],
+         "attack_skill_additional_effects":
+         [
+            "NightAlphaA Darkness 100"
+         ]
+      },
+	        {
+         "id" : "NightAlpha_13",
+         "buffs" : 
+         [
+            "NightAlphaA_accup7",
+            "NightAlphaA_crtup7",
+			"NightAlpha_tooltip_sword_1_1",
+			"NightAlpha_tooltip_sword_1_2",
+			"NightAlpha_tooltip_sword_1_3"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+         "set_id" : "NightAlpha_Set_7",
+         "rarity" : "very_rare",
+         "visual_rarity" : "NightAlpha_StarnightPuritySY",
+         "price" : 75000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+         "attack_crit_additional_effects":
+         [
+            "NightAlphaA Dotheal 1"
+         ],
+         "attack_skill_additional_effects":
+         [
+            "NightAlphaA Bleed 1"
+         ]
+      },
+	        {
+         "id" : "NightAlpha_14",
+         "buffs" : 
+         [
+            "NightAlphaA_accup7",
+            "NightAlphaA_crtup7",
+			"NightAlpha_tooltip_sword_2_1",
+			"NightAlpha_tooltip_sword_2_2",
+			"NightAlpha_tooltip_sword_2_3"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+         "set_id" : "NightAlpha_Set_7",
+         "rarity" : "very_rare",
+         "visual_rarity" : "NightAlpha_StarnightPuritySY",
+         "price" : 75000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+         "attack_crit_additional_effects":
+         [
+            "NightAlphaA Push 3",
+            "NightAlphaA shoushangup15"
+         ],
+         "attack_skill_additional_effects":
+         [
+            "NightAlphaA Stun 1"
+         ]
+      },
+	  {
+         "id" : "NightAlpha_15",
+         "buffs" : 
+         [
+            "NightAlpha_DMGH15_NoDes",
+			"NightAlpha_DMGL15_NoDes",
+			"NightAlpha_Dodge10_NoDes",
+			"NightAlpha_SPD2_NoDes",
+			"NightAlpha_tooltip_24",
+			"NightAlpha_DMGRec10",
+			"NightAlpha_tooltip_25",
+			"NightAlpha_tooltip_26",
+			"NightAlpha_tooltip_27"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+         "set_id" : "NightAlpha_Set_8",
+         "rarity" : "very_rare",
+         "visual_rarity" : "NightAlpha_StarnightPuritySY",
+         "price" : 75000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+         "attack_skill_additional_effects":
+         [
+           "NightAlpha GroupOnHitBuff 1",
+		   "NightAlpha SelfOnHitBuff 1"
+         ],
+         "attack_crit_additional_effects":
+         [
+            "NightAlpha Hpheal MAX10 Once"
+         ]
+      },
+	  {
+         "id" : "NightAlpha_16",
+         "buffs" : 
+         [
+            "NightAlpha_PROT15_NoDes",
+            "NightAlpha_ACC10_NoDes",
+			"NightAlpha_SPD2_NoDes",
+			"NightAlpha_tooltip_28",
+			"NightAlpha_Stress20",
+			"NightAlpha_tooltip_29",
+			"NightAlpha_tooltip_30",
+			"NightAlpha_tooltip_31"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+         "set_id" : "NightAlpha_Set_8",
+         "rarity" : "very_rare",
+         "visual_rarity" : "NightAlpha_StarnightPuritySY",
+         "price" : 75000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+         "friendly_skill_additional_effects":
+         [
+            "NightAlpha GroupOnHitBuff 2",
+			"NightAlpha SelfOnHitBuff 2"
+         ],
+         "attack_skill_additional_effects":
+         [
+            "NightAlpha Self Stress 5",
+			"NightAlpha GroupOnHitBuff 2",
+			"NightAlpha SelfOnHitBuff 2"
+         ]
+      },
+	  {
+         "id" : "NightAlpha_17",
+         "buffs" : 
+         [
+            "NightAlpha_DMGDH35",
+			"NightAlpha_DMGDL35"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+         "set_id" : "NightAlpha_Set_9",
+         "rarity" : "ancestral",
+         "visual_rarity" : "NightAlpha_StarnightPurityPX",
+         "price" : 75000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+         "attack_skill_additional_effects":
+         [
+           "NightAlpha Poison 1"
+         ],
+         "kill_all_monsters_additional_effects":
+         [
+            "NightAlpha Poison 1"
+         ]
+      },
+	  {
+         "id" : "NightAlpha_18",
+         "buffs" : 
+         [
+            "NightAlpha_PROTD35"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+         "set_id" : "NightAlpha_Set_9",
+		 "rarity" : "very_rare",
+         "visual_rarity" : "NightAlpha_StarnightPuritySY",
+         "price" : 135000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+         "was_hit_additional_effects":
+         [
+           "NightAlpha Hpdotheal 3"
+         ],
+         "friendly_skill_additional_effects":
+         [
+            "NightAlpha Hpdotheal 4"
+         ]
+      },
+	  {
+         "id" : "NightAlpha_19",
+         "buffs" : 
+         [
+            "NightAlpha_DODGE_20"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+		 "set_id" : "NightAlpha_Set_10",
+         "rarity" : "very_rare",
+         "visual_rarity" : "NightAlpha_StarnightSY",
+         "price" : 75000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+         "attack_skill_additional_effects":
+         [
+           "NightAlpha SelfOnHitBuff 3",
+		   "NightAlpha SelfOnHitBuff 4"
+         ],
+		 "friendly_skill_additional_effects":
+         [
+		   "NightAlpha GroupOnHitBuff 3"
+         ],
+		 "was_hit_additional_effects":
+         [
+           "NightAlpha SelfOnHitDeBuff 1"
+         ]
+      },
+	  {
+         "id" : "NightAlpha_20",
+         "buffs" : 
+         [
+			"NightAlpha_tooltip_41",
+			"NightAlpha_tooltip_43",
+			"NightAlpha_tooltip_45",
+			"NightAlpha_tooltip_46"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+         "rarity" : "comet",
+         "visual_rarity" : "NightAlpha_StarnightPurityYG",
+         "shard" : 0,
+         "limit" : 1,
+         "origin_dungeon" : "",
+         "attack_skill_additional_effects":
+         [
+         ]
+      },
+	  {
+         "id" : "NightAlpha_21",
+         "buffs" : 
+         [
+			"NightAlpha_Stress30"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+		 "set_id" : "NightAlpha_Set_11",
+         "rarity" : "NightAlpha_Sephirah3",
+         "visual_rarity" : "NightAlpha_Sephirah3",
+         "price" : 75000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+         "kill_performer_additional_effects":
+         [
+		 "NightAlpha Aegis 1"
+         ],
+		 "was_hit_additional_effects":
+         [
+		 "NightAlpha SelfOnHitBuff 5",
+		 "NightAlpha GroupStressheal 2"
+         ],
+		 "friendly_skill_additional_effects":
+         [
+		 "NightAlpha Target Stressheal 2"
+         ]
+      },
+	  {
+         "id" : "NightAlpha_22",
+         "buffs" : 
+         [
+			"NightAlpha_DMGRec20"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+		 "set_id" : "NightAlpha_Set_11",
+         "rarity" : "NightAlpha_Sephirah3",
+         "visual_rarity" : "NightAlpha_Sephirah3",
+         "price" : 75000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "was_hit_additional_effects":
+         [
+		 "NightAlpha SelfOnHitBuff 7",
+		 "NightAlpha SelfOnHitBuff 6",
+		 "NightAlpha GroupOnHitBuff 4"
+         ],
+		 "friendly_skill_additional_effects":
+         [
+		 "NightAlpha Target heal 2"
+         ]
+      },
+	  {
+         "id" : "NightAlpha_23",
+         "buffs" : 
+         [
+			"NightAlpha_DMGH_50",
+			"NightAlpha_DMGL_50",
+			"NightAlpha_tooltip_40",
+			"NightAlpha_tooltip_47",
+			"NightAlpha_tooltip_58",
+			"NightAlpha_tooltip_36",
+			"NightAlpha_tooltip_37",
+			"NightAlpha_tooltip_38",
+			"NightAlpha_NoCrit",
+			"NightAlpha_NoDodge",
+			"NightAlpha_NoProt",
+			"NightAlpha_NoResiStun",
+			"NightAlpha_NoResiMove",
+			"NightAlpha_NoResiPoison",
+			"NightAlpha_NoResiBleed",
+			"NightAlpha_NoResiDisease",
+			"NightAlpha_NoResiDebuff",
+			"NightAlpha_NoResiDeathBlow",
+			"NightAlpha_NoResiTrap"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+		 "set_id" : "NightAlpha_Set_12",
+         "rarity" : "rare",
+         "visual_rarity" : "NightAlpha_StarnightYG",
+         "price" : 50000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "attack_skill_additional_effects":
+         [
+		 "NightAlpha Target Bleed 1",
+		 "NightAlpha Target Poison 1",
+		 "NightAlpha SelfDamage 1"
+         ],
+		 "was_hit_additional_effects":
+         [
+		 "NightAlpha Horror 2"
+         ]
+      },
+	  {
+         "id" : "NightAlpha_24",
+         "buffs" : 
+         [
+		 "NightAlpha_SPD4",
+		 "NightAlpha_DMGRecL15",
+		 "NightAlpha_StressDot_TurnD",
+		 "NightAlpha_tooltip_13",
+		 "NightAlpha_tooltip_39"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+		 "set_id" : "NightAlpha_Set_12",
+         "rarity" : "ancestral",
+         "visual_rarity" : "NightAlpha_StarnightPX",
+         "price" : 135000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "attack_skill_additional_effects":
+         [
+		 "NightAlpha SelfProtect 1"
+         ]
+      },
+	  {
+         "id" : "NightAlpha_25",
+         "buffs" : 
+         [
+		 "NightAlpha_tooltip_49",
+		 "NightAlpha_tooltip_50",
+		 "NightAlpha_tooltip_51",
+		 "NightAlpha_tooltip_52",
+		 "NightAlpha_DMGMELEEH20_NoDes",
+		 "NightAlpha_Crit_15",
+		 "NightAlpha_MaxHp20_NoDes",
+		 "NightAlpha_DMGH80_NA26_NoDes",
+		 "NightAlpha_DMGL80_NA26_NoDes",
+		 "NightAlpha_DMGRec80_NA26_NoDes",
+		 "NightAlpha_HealRec100_NA26_NoDes"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+		 "set_id" : "NightAlpha_Set_13",
+         "rarity" : "very_rare",
+         "visual_rarity" : "NightAlpha_StarnightSY",
+         "price" : 75000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "kill_performer_additional_effects":
+         [
+		 "NightAlpha Hpheal MAX15"
+         ]
+      },
+	  {
+         "id" : "NightAlpha_26",
+         "buffs" : 
+         [
+		 "NightAlpha_tooltip_53",
+		 "NightAlpha_tooltip_54",
+		 "NightAlpha_tooltip_55",
+		 "NightAlpha_tooltip_56",
+		 "NightAlpha_SPD3_NoDes",
+		 "NightAlpha_ACC_15",
+		 "NightAlpha_DODGE15_NA25_NoDes",
+		 "NightAlpha_PartySurpriseL50"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+		 "set_id" : "NightAlpha_Set_13",
+         "rarity" : "very_rare",
+         "visual_rarity" : "NightAlpha_StarnightSY",
+         "price" : 75000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "attack_skill_additional_effects":
+         [
+		 "NightAlpha GroupOnHitBuff 5"
+         ]
+      },
+	  {
+         "id" : "NightAlpha_27",
+         "buffs" : 
+         [
+		 "NightAlpha_SPD3_NoDes",
+		 "NightAlpha_Crit5_Nodes",
+		 "NightAlpha_DODGEL_10_NoDes",
+		 "NightAlpha_tooltip_59",
+		 "NightAlpha_tooltip_60",
+		 "NightAlpha_tooltip_61"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+		 "set_id" : "NightAlpha_Set_14",
+         "rarity" : "very_rare",
+         "visual_rarity" : "NightAlpha_StarnightSY",
+         "price" : 75000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "attack_skill_additional_effects":
+         [
+		 "NightAlpha GroupOnHitBuff 6"
+         ],
+		 "friendly_skill_additional_effects":
+         [
+		 "NightAlpha GroupOnHitBuff 6"
+         ]
+      },
+	  {
+         "id" : "NightAlpha_28",
+         "buffs" : 
+         [
+		 "NightAlpha_ACC_15",
+		 "NightAlpha_DMGH5_Nodes",
+		 "NightAlpha_DMGL5_Nodes",
+		 "NightAlpha_MaxHpL10_NoDes",
+		 "NightAlpha_tooltip_62",
+		 "NightAlpha_tooltip_63",
+		 "NightAlpha_tooltip_64"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+		 "set_id" : "NightAlpha_Set_14",
+         "rarity" : "very_rare",
+         "visual_rarity" : "NightAlpha_StarnightSY",
+         "price" : 75000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "attack_skill_additional_effects":
+         [
+		 "NightAlpha GroupOnHitBuff 7"
+         ],
+		 "friendly_skill_additional_effects":
+         [
+		 "NightAlpha GroupOnHitBuff 7"
+         ]
+      },
+	  {
+         "id" : "NightAlpha_29",
+         "buffs" : 
+         [
+		 "NightAlpha_HealRecL50",
+		 "NightAlpha_MaxHp50",
+		 "NightAlpha_MaxHpL75First",
+		 "NightAlpha_DMGHA4",
+		 "NightAlpha_DMGLA4",
+		 "NightAlpha_DMGHLA3First",
+		 "NightAlpha_DMGLLA3First",
+		 "NightAlpha_DMGHLA3HPL80",
+		 "NightAlpha_DMGLLA3HPL80",
+		 "NightAlpha_tooltip_65",
+		 "NightAlpha_tooltip_66"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+         "rarity" : "ancestral",
+         "visual_rarity" : "NightAlpha_StarnightPX",
+         "price" : 50000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "attack_skill_additional_effects":
+         [
+		 "NightAlpha TrueDamage 2"
+         ]
+      },
+	  {
+         "id" : "NightAlpha_30",
+         "buffs" : 
+         [
+		 "NightAlpha_DODGE20",
+		 "NightAlpha_Crit_8",
+		 "NightAlpha_tooltip_67"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+         "set_id" : "NightAlpha_Set_15",
+		 "rarity" : "rare",
+         "visual_rarity" : "NightAlpha_StarnightYG",
+         "price" : 50000,
+         "limit" : 1,
+         "origin_dungeon" : ""
+      },
+	  {
+         "id" : "NightAlpha_31",
+         "buffs" : 
+         [
+		 "NightAlpha_ACC15",
+		 "NightAlpha_Crit_8",
+		 "NightAlpha_tooltip_68"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+         "set_id" : "NightAlpha_Set_15",
+		 "rarity" : "very_rare",
+         "visual_rarity" : "NightAlpha_StarnightSY",
+         "price" : 75000,
+         "limit" : 1,
+         "origin_dungeon" : ""
+      },
+	  {
+         "id" : "NightAlpha_32",
+         "buffs" : 
+         [
+		 "NightAlpha_DMGH25NoDes",
+		 "NightAlpha_DMGL25NoDes",
+		 "NightAlpha_Crit15_Nodes",
+		 "NightAlpha_SPD2_NoDes",
+		 "NightAlpha_ACCL5NoDes",
+		 "NightAlpha_DODGEL5NoDes",
+		 "NightAlpha_tooltip_71",
+		 "NightAlpha_tooltip_72",
+		 "NightAlpha_tooltip_73",
+		 "NightAlpha_tooltip_74"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+         "set_id" : "NightAlpha_Set_16",
+		 "rarity" : "rare",
+         "visual_rarity" : "NightAlpha_StarnightYG",
+         "price" : 50000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "attack_skill_additional_effects":
+         [
+		 "NightAlpha TrueDamage 3"
+         ]
+      },
+	  {
+         "id" : "NightAlpha_33",
+         "buffs" : 
+         [
+		 "NightAlpha_PROT15_NoDes",
+		 "NightAlpha_HealRec15NoDes",
+		 "NightAlpha_MaxHpL20_NoDes",
+		 "NightAlpha_OnCritL5NoDes",
+		 "NightAlpha_tooltip_75",
+		 "NightAlpha_tooltip_76",
+		 "NightAlpha_tooltip_77",
+		 "NightAlpha_tooltip_78"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+         "set_id" : "NightAlpha_Set_16",
+		 "rarity" : "rare",
+         "visual_rarity" : "NightAlpha_StarnightYG",
+         "price" : 50000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "attack_skill_additional_effects":
+         [
+		 "NightAlpha Tag Target"
+         ]
+      },
+	  {
+         "id" : "NightAlpha_34",
+         "buffs" : 
+         [
+		 "NightAlpha_DMGHL_50",
+		 "NightAlpha_DMGLL_50"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+         "set_id" : "NightAlpha_Set_17",
+		 "rarity" : "NightAlpha_Sephirah4",
+         "visual_rarity" : "NightAlpha_Sephirah4",
+         "price" : 75000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "attack_skill_additional_effects":
+         [
+		 "NightAlpha SelfOnHitBuff 10"
+         ],
+		 "was_hit_additional_effects":
+         [
+		 "NightAlpha Hpdotheal 5"
+         ],
+		 "friendly_skill_additional_effects":
+         [
+		 "NightAlpha Hpdotheal 6",
+		 "NightAlpha GroupOnHitBuff 8"
+         ]
+      },
+	  {
+         "id" : "NightAlpha_35",
+         "buffs" : 
+         [
+		 "NightAlpha_DMGHL_50",
+		 "NightAlpha_DMGLL_50",
+		 "NightAlpha_XP100"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+         "set_id" : "NightAlpha_Set_17",
+		 "rarity" : "NightAlpha_Sephirah5",
+         "visual_rarity" : "NightAlpha_Sephirah5",
+         "price" : 75000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "attack_skill_additional_effects":
+         [
+		 "NightAlpha OnHitBuff 1",
+		 "NightAlpha OnHitBuff 2"
+         ]
+      },
+	  {
+         "id" : "NightAlpha_36",
+         "buffs" : 
+         [
+		 "NightAlphaB_tooltip_59",
+		 "NightAlpha_SPDL13",
+		 "NightAlpha_DMGRec20",
+		 "NightAlpha_tooltip_79"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+		 "set_id" : "NightAlpha_Set_18",
+		 "rarity" : "ancestral",
+         "visual_rarity" : "NightAlpha_StarnightPurityPX",
+         "price" : 135000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "was_hit_additional_effects":
+         [
+		 "NightAlpha TrueDamage 4",
+		 "NightAlpha SelfOnHitBuff 8"
+         ],
+		 "attack_skill_additional_effects":
+         [
+		 "NightAlpha SelfOnHitBuff 9",
+		 "NightAlpha SelfOnHitBuff 11"
+		 ]
+      },
+	  {
+          "id" : "NightAlpha_37",
+          "buffs" :
+          [	
+		   "Trinkets_Cudgel_Eldritch_LDmg30_B1",
+		   "Trinkets_Cudgel_Eldritch_HDmg30_B1",
+		   "Trinkets_Cudgel_Unholy_Crit15_B1",
+		   "Trinkets_Cudgel_Beast_Atk20_B1",
+		   "Trinkets_Cudgel_Man_Spd7_B1",
+		   "Trinkets_Cudgel_def15_D1"
+          ],
+          "hero_class_requirements":
+          [
+          ],
+		  "set_id" : "NightAlpha_Set_19",
+          "rarity" : "rare",
+          "visual_rarity" : "NightAlpha_StarnightPurityYG",
+          "price" : 50000,
+          "limit" : 1,
+          "origin_dungeon" : "",
+		  "attack_skill_additional_effects": 
+		  [
+		  "Trinkets_MkCudgel_B1"
+		  ]
+        },
+		{
+         "id" : "NightAlpha_38",
+         "buffs" : 
+         [
+		 "NightAlpha_DMGH10NoDes",
+		 "NightAlpha_DMGL10NoDes",
+		 "NightAlpha_CRIT10NoDes",
+		 "NightAlpha_SPD10NoDes",
+		 "NightAlpha_StressL10NoDes",
+		 "NightAlpha_PROTL5NoDes",
+		 "NightAlpha_MaxHpL5NoDes",
+		 "NightAlpha_DODGEL5NoDes",
+		 "NightAlpha_tooltip_83",
+		 "NightAlpha_tooltip_84",
+		 "NightAlpha_tooltip_85"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+		 "rarity" : "rare",
+         "visual_rarity" : "NightAlpha_StarnightYG",
+         "price" : 50000,
+         "limit" : 1,
+         "origin_dungeon" : ""
+      },
+	  {
+         "id" : "NightAlpha_39",
+         "buffs" : 
+         [
+		 "NightAlpha_StressL30",
+		 "NightAlpha_HealRec20",
+		 "NightAlpha_tooltip_86"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+		 "set_id" : "NightAlpha_Set_20",
+		 "rarity" : "rare",
+         "visual_rarity" : "NightAlpha_StarnightYG",
+         "price" : 50000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "attack_skill_additional_effects": 
+		  [
+		  "NightAlpha GroupOnHitBuff 9"
+		  ],
+		 "friendly_skill_additional_effects": 
+		  [
+		  "NightAlpha GroupOnHitBuff 9"
+		  ]
+      },
+	  {
+         "id" : "NightAlpha_40",
+         "buffs" : 
+         [
+		 "NightAlphaB_tooltip_68",
+		 "NightAlpha_HYSPD4",
+		 "NightAlpha_HYSPD100",
+		 "NightAlpha_HYStun40",
+		 "NightAlpha_HYIGNP",
+		 "NightAlpha_HYDMGHL5",
+		 "NightAlpha_HYDMGLL5",
+		 "NightAlpha_HYNOCRIT",
+		 "NightAlpha_tooltip_87",
+		 "NightAlpha_tooltip_88",
+		 "NightAlpha_tooltip_89",
+		 "NightAlpha_tooltip_90",
+		 "NightAlpha_tooltip_91"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+		 "rarity" : "very_rare",
+         "visual_rarity" : "NightAlpha_StarnightSY",
+         "price" : 75000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "kill_performer_additional_effects": 
+		  [
+		  "NightAlpha HY tooltip 1",
+		  "NightAlpha OnHitBuff 3",
+		  "NightAlpha OnHitBuff 4"
+		  ]
+      },
+	  {
+         "id" : "NightAlpha_41",
+         "buffs" : 
+         [
+		 "SPD5",
+		 "NightAlpha_tooltip_92",
+		 "NightAlpha_tooltip_93",
+		 "NightAlpha_tooltip_94",
+		 "NightAlpha_tooltip_95"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+		 "set_id" : "NightAlpha_Set_21",
+		 "rarity" : "very_rare",
+         "visual_rarity" : "NightAlpha_StarnightPuritySY",
+         "price" : 75000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "kill_performer_additional_effects": 
+		  [
+		  "NightAlpha OnKillBuff 1",
+		  "NightAlpha Turn Performer 5"
+		  ],
+		 "attack_crit_additional_effects": 
+		  [
+		  "NightAlpha CritBuff 1"
+		  ]
+      },
+	  {
+         "id" : "NightAlpha_42",
+         "buffs" : 
+         [
+		 "SPD5",
+		 "NightAlpha_tooltip_96",
+		 "NightAlpha_tooltip_97",
+		 "NightAlpha_tooltip_98",
+		 "NightAlpha_tooltip_99"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+		 "set_id" : "NightAlpha_Set_21",
+		 "rarity" : "ancestral",
+         "visual_rarity" : "NightAlpha_StarnightPurityPX",
+         "price" : 135000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "attack_skill_additional_effects": 
+		  [
+		  "NightAlpha OnKillBuff 2",
+		  "NightAlpha Turn Performer 5"
+		  ],
+		 "attack_crit_additional_effects": 
+		  [
+		  "NightAlpha CritBuff 1"
+		  ]
+      },
+	  {
+         "id" : "NightAlpha_43",
+         "buffs" : 
+         [
+		 "NightAlpha_Crit20",
+		 "NightAlpha_Stress100",
+		 "NightAlphaB_tooltip_1",
+		 "NightAlphaB_tooltip_2",
+		 "NightAlphaB_tooltip_3",
+		 "NightAlphaB_tooltip_4"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+		 "set_id" : "NightAlpha_Set_22",
+		 "rarity" : "very_rare",
+         "visual_rarity" : "NightAlpha_StarnightPuritySY",
+         "price" : 75000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "attack_crit_additional_effects": 
+		  [
+		  "NightAlpha Poison 2",
+		  "NightAlpha Stress 1",
+		  "NightAlpha OnCritBuff 1"
+		  ]
+      },
+	  {
+         "id" : "NightAlpha_44",
+         "buffs" : 
+         [
+		 "NightAlpha_OnCritL1000",
+		 "NightAlphaB_tooltip_5",
+		 "NightAlphaB_tooltip_6",
+		 "NightAlphaB_tooltip_7",
+		 "NightAlphaB_tooltip_8"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+		 "set_id" : "NightAlpha_Set_22",
+		 "rarity" : "ancestral",
+         "visual_rarity" : "NightAlpha_StarnightPurityPX",
+         "price" : 75000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "attack_skill_additional_effects": 
+		  [
+		  "NightAlpha Stun 1",
+		  "NightAlpha Stun 2"
+		  ],
+		 "friendly_skill_additional_effects": 
+		  [
+		  "NightAlpha Stun 2"
+		  ]
+      },
+	  {
+         "id" : "NightAlpha_45",
+         "buffs" : 
+         [
+		 "NightAlphaB_tooltip_10"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+		 "set_id" : "NightAlpha_Set_23",
+		 "rarity" : "comet",
+         "visual_rarity" : "NightAlpha_StarnightPurityYG",
+         "shard" : 0,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "attack_skill_additional_effects": 
+		  [
+		  "NightAlpha GroupBuff 1"
+		  ],
+		 "friendly_skill_additional_effects": 
+		  [
+		  "NightAlpha GroupBuff 1"
+		  ]
+      },
+	  {
+         "id" : "NightAlpha_46",
+         "buffs" : 
+         [
+		 "NightAlpha_DMGH25NoDes",
+		 "NightAlpha_DMGL25NoDes",
+		 "NightAlpha_ACC25NoDes",
+		 "NightAlpha_CRIT25NoDes",
+		 "NightAlphaB_tooltip_11",
+		 "NightAlphaB_tooltip_12",
+		 "NightAlphaB_tooltip_14"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+		 "set_id" : "NightAlpha_Set_24",
+		 "rarity" : "ancestral",
+         "visual_rarity" : "NightAlpha_StarnightPurityPX",
+         "price" : 135000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "attack_skill_additional_effects": 
+		  [
+		  "NightAlpha Target Bleed 2",
+		  "NightAlpha Performer Bleed 2"
+		  ]
+      },
+	  {
+         "id" : "NightAlpha_47",
+         "buffs" : 
+         [
+		 "NightAlpha_DMGH25NoDes",
+		 "NightAlpha_DMGL25NoDes",
+		 "NightAlpha_ACC25NoDes",
+		 "NightAlpha_CRIT25NoDes",
+		 "NightAlphaB_tooltip_11",
+		 "NightAlphaB_tooltip_13",
+		 "NightAlphaB_tooltip_15"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+		 "set_id" : "NightAlpha_Set_24",
+		 "rarity" : "ancestral",
+         "visual_rarity" : "NightAlpha_StarnightPurityPX",
+         "price" : 135000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "attack_skill_additional_effects": 
+		  [
+		  "NightAlpha Target Poison 2",
+		  "NightAlpha Performer Poison 2"
+		  ]
+      },
+	  {
+         "id" : "NightAlpha_48",
+         "buffs" : 
+         [
+		 "NightAlphaB_tooltip_59",
+		 "NightAlpha_MaxHpL100_NoDes",
+		 "NightAlpha_DMGH100NoDes",
+		 "NightAlpha_DMGL100NoDes",
+		 "NightAlpha_SPD10NoDes",
+		 "NightAlpha_Crit20NoDes",
+		 "NightAlphaB_tooltip_18",
+		 "NightAlpha_tooltip_70",
+		 "NightAlpha_IGNP",
+		 "NightAlpha_IGGD",
+		 "NightAlpha_IGST",
+		 "NightAlphaB_tooltip_16",
+		 "NightAlphaB_tooltip_19"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+		 "rarity" : "ancestral",
+         "visual_rarity" : "NightAlpha_StarnightPurityPX",
+         "price" : 135000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "was_hit_additional_effects": 
+		  [
+		  "NightAlpha SelfDamage 2",
+		  "NightAlpha Stun 3"
+		  ]
+      },
+	  {
+         "id" : "NightAlpha_49",
+         "buffs" : 
+         [
+		 "NightAlpha_DMGHA7",
+		 "NightAlpha_DMGLA7",
+		 "SPD-5",
+		 "NightAlpha_DMGRec70",
+		 "NightAlpha_GuardBlocked",
+		 "NightAlphaB_tooltip_21"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+		 "rarity" : "ancestral",
+         "visual_rarity" : "NightAlpha_StarnightPurityPX",
+         "price" : 75000,
+         "limit" : 1,
+         "origin_dungeon" : ""
+      },
+	  {
+         "id" : "NightAlpha_50",
+         "buffs" : 
+         [
+		 "NightAlphaB_tooltip_34",
+		 "NightAlpha_DMGH30NoDes",
+		 "NightAlpha_DMGL30NoDes",
+		 "NightAlpha_PROT30_NoDes",
+		 "NightAlphaB_tooltip_22",
+		 "NightAlpha_DODGEL100",
+		 "NightAlphaB_tooltip_23"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+		 "set_id" : "NightAlpha_Set_28",
+		 "rarity" : "very_rare",
+         "visual_rarity" : "NightAlpha_StarnightPuritySY",
+         "price" : 75000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "was_hit_additional_effects": 
+		  [
+		  "NightAlpha Stun 4"
+		  ],
+		 "attack_crit_additional_effects": 
+		  [
+		  "NightAlpha Aegis 2",
+		  "NightAlpha Dotheal 1",
+		  "NightAlpha YZBuff2"
+		  ]
+      },
+	  {
+         "id" : "NightAlpha_51",
+         "buffs" : 
+         [
+		 "NightAlpha_DMGHA2Melee",
+		 "NightAlpha_DMGLA2Melee",
+		 "NightAlpha_CRIT15Melee",
+		 "NightAlphaB_tooltip_24",
+		 "NightAlphaB_tooltip_25"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+		 "set_id" : "NightAlpha_Set_25",
+		 "rarity" : "ancestral",
+         "visual_rarity" : "NightAlpha_StarnightPurityPX",
+         "price" : 135000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "attack_crit_additional_effects": 
+		  [
+		  "NightAlpha StealBuff 1",
+		  "NightAlpha StealBuff 2"
+		  ],
+		 "kill_performer_additional_effects": 
+		  [
+		  "NightAlpha StealBuff 3"
+		  ]
+      },
+	  {
+         "id" : "NightAlpha_52",
+         "buffs" : 
+         [
+		 "NightAlphaB_tooltip_34",
+		 "NightAlphaB_tooltip_26",
+		 "NightAlpha_DMGH10NoDes",
+		 "NightAlpha_DMGL10NoDes",
+		 "NightAlpha_DODGE20NoDes",
+		 "NightAlpha_SPD3_NoDes",
+		 "NightAlpha_OneResiDeathBlow",
+		 "NightAlphaB_tooltip_27",
+		 "NightAlphaB_tooltip_28"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+		 "set_id" : "NightAlpha_Set_26",
+		 "rarity" : "ancestral",
+         "visual_rarity" : "NightAlpha_StarnightPurityPX",
+         "price" : 135000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "attack_crit_additional_effects": 
+		  [
+		  "NightAlpha Refresh 30",
+		  "NightAlpha SelfBleed 1",
+		  "NightAlpha YZBuff2"
+		  ]
+      },
+	  {
+         "id" : "NightAlpha_53",
+         "buffs" : 
+         [
+		 "NightAlpha_ImmunePinch",
+		 "NightAlphaB_tooltip_29"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+		 "set_id" : "NightAlpha_Set_27",
+		 "rarity" : "rare",
+         "visual_rarity" : "NightAlpha_StarnightPurityYG",
+         "price" : 50000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "attack_crit_additional_effects": 
+		  [
+		  "NightAlpha Bleed 2"
+		  ]
+      },
+	  {
+         "id" : "NightAlpha_54",
+         "buffs" : 
+         [
+		 "Nikesi_ResStun500Nikesi",
+		 "Nikesi_ResMove500Nikesi",
+		 "Nikesi_ResBleed500Nikesi",
+		 "Nikesi_ResPoison500Nikesi",
+		 "Nikesi_ResDebuff500Nikesi",
+		 "Nikesi_DEF500Nikesi",
+		 "Nikesi_PROT500Nikesi",
+		 "NightAlphaB_tooltip_31"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+		 "rarity" : "rare",
+         "visual_rarity" : "NightAlpha_StarnightPurityYG",
+         "price" : 50000,
+         "limit" : 3,
+         "origin_dungeon" : ""
+      },
+	  {
+         "id" : "NightAlpha_55",
+         "buffs" : 
+         [
+		 "NightAlpha_DMGH20Ranged",
+		 "NightAlpha_DMGL20Ranged",
+		 "NightAlpha_ACCH10Ranged",
+		 "NightAlphaB_tooltip_65",
+		 "NightAlphaB_tooltip_66"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+		 "rarity" : "rare",
+         "visual_rarity" : "NightAlpha_StarnightYG",
+         "price" : 50000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "kill_performer_additional_effects": 
+		  [
+		  "NightAlpha Shuffle TargetGroup",
+		  "NightAlpha Shuffle PerformerGroup"
+		  ]
+      },
+	  {
+         "id" : "NightAlpha_56",
+         "buffs" : 
+         [
+		 "NightAlpha_IGNP",
+		 "NightAlpha_DMGH20Vs100HP",
+		 "NightAlpha_DMGL20Vs100HP",
+		 "NightAlpha_DMGH100Stealth",
+		 "NightAlpha_DMGL100Stealth",
+		 "NightAlpha_CRITH100Stealth"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+		 "set_id" : "NightAlpha_Set_34",
+		 "rarity" : "very_rare",
+         "visual_rarity" : "NightAlpha_StarnightSY",
+         "price" : 75000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "attack_skill_additional_effects": 
+		  [
+		  "NightAlpha Destealth"
+		  ],
+		 "kill_performer_additional_effects": 
+		  [
+		  "NightAlpha Stealth2"
+		  ]
+      },
+	  {
+         "id" : "NightAlpha_57",
+         "buffs" : 
+         [
+		 "NightAlphaB_tooltip_60",
+		 "NightAlphaB_tooltip_61",
+		 "NightAlphaB_tooltip_62"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+		 "rarity" : "comet",
+         "visual_rarity" : "NightAlpha_StarnightYG",
+         "shard" : 0,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "kill_performer_additional_effects": 
+		  [
+		  "NightAlpha Summon2"
+		  ]
+      },
+	  {
+         "id" : "NightAlpha_58",
+         "buffs" : 
+         [
+		 "NightAlphaB_tooltip_52",
+		 "NightAlpha_IGGD",
+		 "NightAlphaB_tooltip_53"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+		 "rarity" : "very_rare",
+         "visual_rarity" : "NightAlpha_StarnightSY",
+         "price" : 50000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "attack_skill_additional_effects": 
+		  [
+		  "NightAlpha ClearRip"
+		  ]
+      },
+	  {
+         "id" : "NightAlpha_59",
+         "buffs" : 
+         [
+		 "NightAlphaB_tooltip_32",
+		 "NightAlpha_SPD5First",
+		 "NightAlphaB_tooltip_33"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+		 "set_id" : "NightAlpha_Set_29",
+		 "rarity" : "very_rare",
+         "visual_rarity" : "NightAlpha_StarnightSY",
+         "price" : 75000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "attack_skill_additional_effects": 
+		  [
+		  "NightAlpha JHBuff 1",
+		  "NightAlpha JHBuff 2",
+		  "NightAlpha JHBuff 3",
+		  "NightAlpha GZ15",
+		  "NightAlpha GZBuff"
+		  ]
+      },
+	  {
+         "id" : "NightAlpha_60",
+         "buffs" : 
+         [
+		 "NightAlphaB_tooltip_32",
+		 "NightAlphaB_tooltip_39"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+		 "set_id" : "NightAlpha_Set_30",
+		 "rarity" : "ancestral",
+         "visual_rarity" : "NightAlpha_StarnightPX",
+         "price" : 135000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "attack_skill_additional_effects": 
+		  [
+		  "NightAlpha JHBuff 4",
+		  "NightAlpha GZ15",
+		  "NightAlpha GZBuff"
+		  ]
+      },
+	  {
+         "id" : "NightAlpha_61",
+         "buffs" : 
+         [
+		 "NightAlphaB_tooltip_34",
+		 "NightAlpha_DMGH40Stealth",
+		 "NightAlpha_DMGL40Stealth",
+		 "NightAlpha_DODGE40Stealth",
+		 "NightAlphaB_tooltip_35",
+		 "NightAlphaB_tooltip_37",
+		 "NightAlphaB_tooltip_38"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+		 "set_id" : "NightAlpha_Set_29",
+		 "rarity" : "very_rare",
+         "visual_rarity" : "NightAlpha_StarnightSY",
+         "price" : 75000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "attack_crit_additional_effects": 
+		  [
+		  "NightAlpha Stealth2NoDes",
+		  "NightAlpha YZBuff2"
+		  ],
+		 "attack_skill_additional_effects": 
+		  [
+		  "NightAlpha DestealthNoDes"
+		  ]
+      },
+	  {
+         "id" : "NightAlpha_62",
+         "buffs" : 
+         [
+		 "NightAlphaB_tooltip_45",
+		 "NightAlpha_DMGH75",
+		 "NightAlpha_DMGL75",
+		 "NightAlpha_MaxHp75",
+		 "NightAlphaB_tooltip_46"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+		 "set_id" : "NightAlpha_Set_32",
+		 "rarity" : "very_rare",
+         "visual_rarity" : "NightAlpha_StarnightSY",
+         "price" : 75000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "attack_skill_additional_effects": 
+		  [
+		  "NightAlpha ZGBuff 1"
+		  ],
+		 "was_killed_all_heroes_additional_effects": 
+		  [
+		  "NightAlpha ZGStun"
+		  ]
+      },
+	  {
+         "id" : "NightAlpha_63",
+         "buffs" : 
+         [
+		 "NightAlpha_DotHpHeal10",
+		 "NightAlphaB_tooltip_41",
+		 "NightAlphaB_tooltip_42"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+		 "rarity" : "ancestral",
+         "visual_rarity" : "NightAlpha_StarnightPX",
+         "price" : 135000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "friendly_skill_additional_effects": 
+		  [
+		  "Nikesi Clear DeBuff",
+		  "NightAlpha QDBuff 1"
+		  ]
+      },
+	  {
+         "id" : "NightAlpha_64",
+         "buffs" : 
+         [
+		 "DEF-5",
+		 "NightAlpha_OnCritL10",
+		 "NightAlpha_HealDotAmountRec30",
+		 "NightAlpha_HealDotTimeRec30",
+		 "NightAlphaB_tooltip_55",
+		 "NightAlphaB_tooltip_56"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+		 "set_id" : "NightAlpha_Set_33",
+		 "rarity" : "NightAlpha_TriZY1",
+         "visual_rarity" : "NightAlpha_StarnightYG",
+         "price" : 1,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "was_hit_additional_effects": 
+		  [
+		  "NightAlpha Shuffle Target"
+		  ]
+      },
+	  {
+         "id" : "NightAlpha_65",
+         "buffs" : 
+         [
+		 "NightAlphaB_tooltip_54",
+		 "PROT20",
+		 "NightAlpha_DMGH10Melee",
+		 "NightAlpha_DMGL10Melee",
+		 "STRESSDMG20",
+		 "NightAlphaB_tooltip_57",
+		 "NightAlphaB_tooltip_58"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+		 "set_id" : "NightAlpha_Set_33",
+		 "rarity" : "rare",
+         "visual_rarity" : "NightAlpha_StarnightYG",
+         "price" : 50000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "was_hit_additional_effects": 
+		  [
+		  "NightAlpha Hpdotheal 7"
+		  ],
+		 "attack_skill_additional_effects": 
+		  [
+		  "NightAlpha Summon1"
+		  ]
+      },
+	  {
+         "id" : "NightAlpha_66",
+         "buffs" : 
+         [
+		 "NightAlpha_DMGH40Hp99NoDes",
+		 "NightAlpha_DMGL40Hp99NoDes",
+		 "NightAlpha_CRIT100Hp99NoDes",
+		 "NightAlpha_CRITL100Hp98NoDes",
+		 "NightAlphaB_tooltip_49",
+		 "NightAlphaB_tooltip_50",
+		 "NightAlphaB_tooltip_51"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+		 "rarity" : "very_rare",
+         "visual_rarity" : "NightAlpha_StarnightSY",
+         "price" : 75000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "friendly_skill_additional_effects": 
+		  [
+		  "NightAlpha Selfheal 1"
+		  ]
+      },
+	  {
+         "id" : "NightAlpha_67",
+         "buffs" : 
+         [
+		 "NightAlphaB_tooltip_32",
+		 "NightAlphaB_tooltip_40"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+		 "set_id" : "NightAlpha_Set_30",
+		 "rarity" : "very_rare",
+         "visual_rarity" : "NightAlpha_StarnightSY",
+         "price" : 75000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "attack_skill_additional_effects": 
+		  [
+		  "NightAlpha JHBuff 5",
+		  "NightAlpha GZ15",
+		  "NightAlpha GZBuff"
+		  ]
+      },
+	  {
+         "id" : "NightAlpha_68",
+         "buffs" : 
+         [
+		 "NightAlpha_DMGHL2000IfNOGold",
+		 "NightAlpha_DMGLL2000IfNOGold",
+		 "NightAlpha_DMGH5Ifgemjade",
+		 "NightAlpha_DMGL5Ifgemjade",
+		 "NightAlpha_DMGH7Ifgemonyx",
+		 "NightAlpha_DMGL7Ifgemonyx",
+		 "NightAlpha_DMGH10Ifgememerald",
+		 "NightAlpha_DMGL10Ifgememerald",
+		 "NightAlpha_DMGH15Ifgemsapphire",
+		 "NightAlpha_DMGL15Ifgemsapphire",
+		 "NightAlpha_DMGH25Ifgemruby",
+		 "NightAlpha_DMGL25Ifgemruby",
+		 "NightAlpha_DMGH35Ifgemtrapezohedron",
+		 "NightAlpha_DMGL35Ifgemtrapezohedron",
+		 "NightAlphaB_tooltip_77",
+		 "NightAlphaB_tooltip_78",
+		 "NightAlphaB_tooltip_79",
+		 "NightAlphaB_tooltip_80",
+		 "NightAlphaB_tooltip_81",
+		 "NightAlphaB_tooltip_82",
+		 "NightAlphaB_tooltip_83",
+		 "NightAlphaB_tooltip_63",
+		 "NightAlphaB_tooltip_64"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+		 "rarity" : "collector",
+         "visual_rarity" : "collector",
+         "price" : 15000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "kill_performer_additional_effects": 
+		  [
+		  "NightAlpha Summon3"
+		  ]
+      },
+	  {
+         "id" : "NightAlpha_70",
+         "buffs" : 
+         [
+		 "NightAlphaB_tooltip_43",
+		 "NightAlphaB_tooltip_44"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+		 "set_id" : "NightAlpha_Set_31",
+		 "rarity" : "rare",
+         "visual_rarity" : "NightAlpha_StarnightYG",
+         "price" : 50000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "attack_skill_additional_effects": 
+		  [
+		  "NightAlpha Group HealStress 5"
+		  ],
+		 "friendly_skill_additional_effects": 
+		  [
+		  "NightAlpha Group HealStress 5"
+		  ]
+      },
+	  {
+         "id" : "NightAlpha_71",
+         "buffs" : 
+         [
+		 "NightAlphaB_tooltip_43",
+		 "NightAlphaB_tooltip_44"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+		 "set_id" : "NightAlpha_Set_31",
+		 "rarity" : "rare",
+         "visual_rarity" : "NightAlpha_StarnightYG",
+         "price" : 50000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "attack_skill_additional_effects": 
+		  [
+		  "NightAlpha Group HealStress 5"
+		  ],
+		 "friendly_skill_additional_effects": 
+		  [
+		  "NightAlpha Group HealStress 5"
+		  ]
+      },
+	  {
+         "id" : "NightAlpha_72",
+         "buffs" : 
+         [
+		 "NightAlphaB_tooltip_47",
+		 "NightAlphaB_tooltip_48"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+		 "rarity" : "very_rare",
+         "visual_rarity" : "NightAlpha_StarnightSY",
+         "price" : 75000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "attack_skill_additional_effects": 
+		  [
+		  "NightAlpha ClearDisease",
+		  "NightAlpha JHBuff 6"
+		  ]
+      },
+	  {
+         "id" : "NightAlpha_73",
+         "buffs" : 
+         [
+		 "NightAlphaB_tooltip_67",
+		 "NightAlphaB_tooltip_61",
+		 "NightAlphaB_tooltip_62"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+		 "rarity" : "ancestral",
+         "visual_rarity" : "NightAlpha_StarnightPX",
+         "price" : 135000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "kill_performer_additional_effects": 
+		  [
+		  "NightAlpha Summon4"
+		  ]
+      },
+	  {
+         "id" : "NightAlpha_74",
+         "buffs" : 
+         [
+		 "NightAlphaB_tooltip_69",
+		 "NightAlpha_StunChance25",
+		 "NightAlpha_DMGH20Melee",
+		 "NightAlpha_DMGL20Melee",
+		 "NightAlpha_CRITH5Melee",
+		 "NightAlphaB_tooltip_70",
+		 "NightAlphaB_tooltip_71"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+		 "rarity" : "NightAlpha_TriZY2",
+         "visual_rarity" : "NightAlpha_StarnightSY",
+         "price" : 1,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "melee_attack_skill_additional_effects": 
+		  [
+		  "NightAlpha MaxStun 1",
+		  "NightAlpha Summon5"
+		  ]
+      },
+	  {
+         "id" : "NightAlpha_75",
+         "buffs" : 
+         [
+		 "NightAlphaB_tooltip_69",
+		 "NightAlpha_StunChance25",
+		 "NightAlpha_DMGH20Melee",
+		 "NightAlpha_DMGL20Melee",
+		 "NightAlpha_CRITH5Melee",
+		 "NightAlphaB_tooltip_70",
+		 "NightAlphaB_tooltip_71"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+		 "rarity" : "NightAlpha_TriZY3",
+         "visual_rarity" : "NightAlpha_StarnightSY",
+         "price" : 1,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "melee_attack_skill_additional_effects": 
+		  [
+		  "NightAlpha MaxStun 1",
+		  "NightAlpha Summon5"
+		  ]
+      },
+	  {
+         "id" : "NightAlpha_76",
+         "buffs" : 
+         [
+		 "NightAlphaB_tooltip_69",
+		 "NightAlpha_StunChance25",
+		 "NightAlpha_DMGH20Melee",
+		 "NightAlpha_DMGL20Melee",
+		 "NightAlpha_CRITH5Melee",
+		 "NightAlphaB_tooltip_70",
+		 "NightAlphaB_tooltip_71"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+		 "rarity" : "NightAlpha_TriZY3",
+         "visual_rarity" : "NightAlpha_StarnightSY",
+         "price" : 1,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "melee_attack_skill_additional_effects": 
+		  [
+		  "NightAlpha MaxStun 1",
+		  "NightAlpha Summon5"
+		  ]
+      },
+	  {
+         "id" : "NightAlpha_77",
+         "buffs" : 
+         [
+		 "NightAlphaB_tooltip_69",
+		 "NightAlpha_StunChance25",
+		 "NightAlpha_DMGH20Melee",
+		 "NightAlpha_DMGL20Melee",
+		 "NightAlpha_CRITH5Melee",
+		 "NightAlphaB_tooltip_70",
+		 "NightAlphaB_tooltip_71"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+		 "rarity" : "NightAlpha_TriZY3",
+         "visual_rarity" : "NightAlpha_StarnightSY",
+         "price" : 1,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "melee_attack_skill_additional_effects": 
+		  [
+		  "NightAlpha MaxStun 1",
+		  "NightAlpha Summon5"
+		  ]
+      },
+	  {
+         "id" : "NightAlpha_78",
+         "buffs" : 
+         [
+		 "NightAlpha_Heal20Ifmiko",
+		 "NightAlpha_StressHeal20Ifmiko",
+		 "NightAlpha_DMGH20Nomiko",
+		 "NightAlpha_DMGL20Nomiko",
+		 "NightAlpha_CRIT10Nomiko",
+		 "NightAlpha_Stress20Nomiko",
+		 "NightAlpha_StressL20IfCoin",
+		 "NightAlphaB_tooltip_72",
+		 "NightAlphaB_tooltip_73",
+		 "NightAlphaB_tooltip_74",
+		 "NightAlphaB_tooltip_75",
+		 "NightAlphaB_tooltip_84",
+		 "NightAlphaB_tooltip_76"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+		 "set_id" : "NightAlpha_Set_35",
+		 "rarity" : "collector",
+         "visual_rarity" : "collector",
+         "price" : 15000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "attack_skill_additional_effects": 
+		  [
+		  "NightAlpha Summon7"
+		  ],
+		 "kill_performer_additional_effects": 
+		  [
+		  "NightAlpha Summon6"
+		  ]
+      },
+	  {
+         "id" : "NightAlpha_79",
+         "buffs" : 
+         [
+		 "NightAlpha_DMGH100Death",
+		 "NightAlpha_DMGL100Death",
+		 "NightAlpha_CRIT15Death",
+		 "NightAlpha_SPD10Death",
+		 "NightAlpha_Stress30Death",
+		 "NightAlpha_DeathRecL50",
+		 "NightAlphaB_tooltip_85",
+		 "NightAlphaB_tooltip_86",
+		 "NightAlphaB_tooltip_87"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+		 "set_id" : "NightAlpha_Set_36",
+		 "rarity" : "very_rare",
+         "visual_rarity" : "NightAlpha_StarnightSY",
+         "price" : 75000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "attack_skill_additional_effects": 
+		  [
+		  "NightAlpha Steal DeathDoor 1"
+		  ],
+		 "friendly_skill_additional_effects": 
+		  [
+		  "NightAlpha Steal DeathDoor 1"
+		  ]
+      },
+	  {
+         "id" : "NightAlpha_80",
+         "buffs" : 
+         [
+		 "NightAlpha_Heal20",
+		 "NightAlpha_StressHeal20",
+		 "NightAlphaB_tooltip_88",
+		 "NightAlphaB_tooltip_89",
+		 "NightAlphaB_tooltip_90"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+		 "set_id" : "NightAlpha_Set_29",
+		 "rarity" : "ancestral",
+         "visual_rarity" : "NightAlpha_StarnightPX",
+         "price" : 135000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "attack_skill_additional_effects": 
+		  [
+		  "NightAlpha Dotheal 2",
+		  "NightAlpha Group HealStress 15"
+		  ],
+		 "friendly_skill_additional_effects": 
+		  [
+		  "NightAlpha Dotheal 2",
+		  "NightAlpha Group HealStress 15"
+		  ]
+      },
+	  {
+         "id" : "NightAlpha_81",
+         "buffs" : 
+         [
+		 "NightAlphaB_tooltip_91",
+		 "NightAlpha_PROT30",
+		 "NightAlphaB_tooltip_92",
+		 "NightAlpha_BleedRec50",
+		 "NightAlpha_PoisonRec50",
+		 "NightAlpha_StunRec50"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+		 "set_id" : "NightAlpha_Set_37",
+		 "rarity" : "very_rare",
+         "visual_rarity" : "NightAlpha_StarnightSY",
+         "price" : 75000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "was_hit_additional_effects": 
+		  [
+		  "NightAlpha Self Buff",
+		  "NightAlpha Self HealStress 10",
+		  "NightAlpha ZGBuff 2"
+		  ]
+      },
+	  {
+         "id" : "NightAlpha_82",
+         "buffs" : 
+         [
+		 "NightAlpha_SPD6First",
+		 "NightAlpha_SPD6On1",
+		 "NightAlpha_SPDL6On3",
+		 "NightAlpha_SPDL6On4",
+		 "NightAlpha_CritRecL30On1",
+		 "NightAlphaB_tooltip_95",
+		 "NightAlphaB_tooltip_96",
+		 "NightAlphaC_tooltip_1"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+		 "set_id" : "NightAlpha_Set_38",
+		 "rarity" : "very_rare",
+         "visual_rarity" : "NightAlpha_StarnightSY",
+         "price" : 75000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "attack_skill_additional_effects": 
+		  [
+		  "NightAlpha Pull 3"
+		  ]
+      },
+	  {
+         "id" : "NightAlpha_83",
+         "buffs" : 
+         [
+		 "NightAlpha_IGNPOn1",
+		 "NightAlpha_DMGH30On1",
+		 "NightAlpha_DMGL30On1",
+		 "NightAlpha_DMGHL30On3",
+		 "NightAlpha_DMGLL30On3",
+		 "NightAlpha_DMGHL30On4",
+		 "NightAlpha_DMGLL30On4",
+		 "NightAlpha_CRITL30On3",
+		 "NightAlpha_CRITL30On4",
+		 "NightAlphaB_tooltip_97",
+		 "NightAlphaB_tooltip_98",
+		 "NightAlphaC_tooltip_2"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+		 "set_id" : "NightAlpha_Set_38",
+		 "rarity" : "very_rare",
+         "visual_rarity" : "NightAlpha_StarnightSY",
+         "price" : 75000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "attack_skill_additional_effects": 
+		  [
+		  "NightAlpha TrueDamage 5_1",
+		  "NightAlpha TrueDamage 5_2",
+		  "NightAlpha TrueDamage 5_3",
+		  "NightAlpha TrueDamage 5_4",
+		  "NightAlpha TrueDamage 5_5",
+		  "NightAlpha TrueDamage 5_6"
+		  ]
+      },
+	  {
+         "id" : "NightAlpha_84",
+         "buffs" : 
+         [
+		 "NightAlpha_StressL20",
+		 "NightAlpha_FoodHeal200",
+		 "NightAlphaC_tooltip_3"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+		 "rarity" : "comet",
+         "visual_rarity" : "NightAlpha_StarnightYG",
+         "shard" : 0,
+         "limit" : 1,
+         "origin_dungeon" : ""
+      }
+   ]
+}

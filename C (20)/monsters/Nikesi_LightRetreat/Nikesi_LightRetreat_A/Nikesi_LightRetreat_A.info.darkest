@@ -1,0 +1,13 @@
+display: .size 1
+enemy_type: .id "cosmic"
+stats: .hp 800 .def 0% .prot 0 .spd 0 .stun_resist 0% .poison_resist 0% .bleed_resist 0% .debuff_resist 0% .move_resist 0%
+
+death_class:
+
+tag: .id "boss"
+loot: .code "NightAlpha_NikesiYG" .count 3
+personality: .prefskill -1
+initiative: .number_of_turns_per_round 0
+monster_brain: .id default_A
+battle_modifier: .accelerate_stall_penalty true .disable_stall_penalty false .can_surprise true .can_be_surprised true .always_surprise false .always_be_surprised false
+wave_spawning: .prefers_front True

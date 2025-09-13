@@ -1,0 +1,22 @@
+effect: .name "xcdy_Light_1" .target "global" .chance 100% .curio_result_type "positive" .torch_increase 5	.on_hit true .on_miss true .apply_once true .queue true .has_description false
+effect: .name "xcdy_shuffle_1" .target "performer" .curio_result_type "negative" .chance 1000% .shuffletarget .duration 1 .buff_duration_type combat_end .on_hit true .on_miss true .can_apply_on_death true .apply_once true .has_description false
+effect: .name "xcdy_shuffle_2" .target "performer" .chance 1000% .dotShuffle 1 .duration -1 .on_hit true .on_miss false .queue true .has_description false
+effect: .name "xcdy_Summon1" .target "performer" .chance 100% .summon_count 1 .summon_can_spawn_loot true .summon_monsters Aigram_Ondead_A .summon_chances 1 .summon_limits 1 .summon_ranks 1234 .on_hit true .on_miss false .has_description false .summon_does_roll_initiatives 0 .apply_once true
+effect: .name "xcdy_damage_1" .target "target"  .chance 100% .health_damage 2 .on_hit true .on_miss false .queue true .crit_doesnt_apply_to_roll true .has_description false
+effect: .name "xcdy_damage_2" .target "target"  .chance 35% .health_damage 1 .on_hit true .on_miss false .queue true .crit_doesnt_apply_to_roll true .has_description false
+effect: .name "xcdy_damage_3" .target "target"  .chance 35% .health_damage 1 .on_hit true .on_miss false .queue true .crit_doesnt_apply_to_roll true .has_description false
+effect: .name "xcdy_damage_4" .target "target"  .chance 35% .health_damage 1 .on_hit true .on_miss false .queue true .crit_doesnt_apply_to_roll true .has_description false
+effect: .name "xcdy_Stun_1" .target "target" .curio_result_type "negative" .chance 100% .stun 1 .on_hit true .on_miss false .queue true .has_description false
+effect: .name "xcdy_buff_1" .target "performer_group" .chance 100% .curio_result_type "positive" .buff_ids "xcdy_CRIrc_1" .duration 2 .on_hit true .on_miss true .buff_source_type bsrc_item .apply_once true .queue true .has_description false
+effect: .name "xcdy_debuff_1" .target "target" .chance 100% .curio_result_type "positive" .buff_ids "xcdy_SPD_D5" "xcdy_D10_DMGL" "xcdy_D10_DMGH" .duration 2 .on_hit true .on_miss true .buff_source_type bsrc_item .apply_once true .queue true .has_description false
+effect: .name "xcdy_buff_2" .target "performer_group" .chance 100% .curio_result_type "positive" .buff_ids "xcdy_PROT_5" .duration 2 .on_hit true .on_miss true .buff_source_type bsrc_item .apply_once true .queue true .has_description false
+effect: .name "xcdy_debuff_2" .target "target" .chance 100% .curio_result_type "positive" .buff_ids "xcdy_DMGRCV_1" "xcdy_CRIrc_2" .duration 2 .on_hit true .on_miss true .buff_source_type bsrc_item .apply_once true .queue true .has_description false
+effect: .name "xcdy_buff_3" .target "performer" .chance 100% .curio_result_type "positive" .buff_ids "xcdy_exp_1" .duration 1 .on_hit true .on_miss true .buff_duration_type quest_end .buff_source_type bsrc_town_event .apply_once true .queue true .has_description false
+effect: .name "xcdy_DotStress_Clear" .target "performer_group" .chance 100% .clearDotStress 1 .on_hit true .on_miss true  .apply_once true .has_description false
+effect: .name "xcdy_Clear_Stun" .target "target" .chance 100% .unstun 1 .on_hit true .on_miss false .queue true .has_description false
+effect: .name "xcdy_Stressheal_1" .target "target"  .chance 100% .healstress 3 .on_hit true .on_miss false  .queue true .apply_once true .has_description false
+effect: .name "xcdy_Clear_Guard Target" .target "target" .chance 100% .clearguarding 1 .clearguarded 1 .on_hit true .on_miss true .has_description false
+effect: .name "xcdy_Clear_Guard Performer" .target "performer_group" .chance 100% .clearguarding 1 .clearguarded 1 .on_hit true .on_miss true .has_description false
+effect: .name "xcdy_Guard_1"  .target "performer_group_other" .curio_result_type "positive" .guard 1 .on_hit true .on_miss false .duration 1 .queue true .has_description false
+
+

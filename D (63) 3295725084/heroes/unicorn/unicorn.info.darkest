@@ -1,0 +1,439 @@
+resistances: .stun 60% .poison 50% .bleed 40% .disease 95% .move 500% .debuff 70% .death_blow 67% .trap 60%
+crit: .effects "unicorn_crit" "unicorn_heal1_heal1"
+
+//Weapon Skills
+weapon: .name "unicorn_weapon_0" .atk 8% .dmg 3 5 .crit 0% .spd 10
+weapon: .name "unicorn_weapon_1" .atk 11% .dmg 4 6 .crit 2% .spd 11 .upgradeRequirementCode 0
+weapon: .name "unicorn_weapon_2" .atk 14% .dmg 5 7 .crit 4% .spd 12 .upgradeRequirementCode 1
+weapon: .name "unicorn_weapon_3" .atk 17% .dmg 6 8 .crit 6% .spd 13 .upgradeRequirementCode 2
+weapon: .name "unicorn_weapon_4" .atk 20% .dmg 7 9 .crit 8% .spd 14 .upgradeRequirementCode 3
+
+//Weapon Skills
+armour: .name "unicorn_armour_0" .def 10% .prot 0 .hp 16 .spd 0
+armour: .name "unicorn_armour_1" .def 15% .prot 0 .hp 19 .spd 0 .upgradeRequirementCode 0
+armour: .name "unicorn_armour_2" .def 20% .prot 0 .hp 22 .spd 0 .upgradeRequirementCode 1
+armour: .name "unicorn_armour_3" .def 25% .prot 0 .hp 25 .spd 0 .upgradeRequirementCode 2
+armour: .name "unicorn_armour_4" .def 30% .prot 0 .hp 28 .spd 0 .upgradeRequirementCode 3
+
+//Combat Skills
+
+//小小的星之歌姬
+
+//冷却模式
+combat_skill: .id "unicorn_1" .level 0 .type "ranged"  .atk 100%  .dmg -80% .crit 0% .launch 432 .target ~1234 .can_be_riposted false .is_crit_valid True .ignore_stealth True  .effect "unicorn_skill_tooltip_0_0" "unicorn_skill_tooltip_1_1" "unicorn_skill_tooltip_1_12" "unicorn_skill_tooltip_1_17"  "unicorn_skill_tooltip_1_2" "unicorn_ignore_stealth_guard" "unicorn_clear_st_cl_de" 
+combat_skill: .id "unicorn_1" .level 1 .type "ranged"  .atk 105%  .dmg -78% .crit 0% .launch 432 .target ~1234 .can_be_riposted false .is_crit_valid True .ignore_stealth True  .effect "unicorn_skill_tooltip_0_0" "unicorn_skill_tooltip_1_1" "unicorn_skill_tooltip_1_13" "unicorn_skill_tooltip_1_17"  "unicorn_skill_tooltip_1_3" "unicorn_ignore_stealth_guard" "unicorn_clear_st_cl_de" 
+combat_skill: .id "unicorn_1" .level 2 .type "ranged"  .atk 110%  .dmg -75% .crit 0% .launch 432 .target ~1234 .can_be_riposted false .is_crit_valid True .ignore_stealth True  .effect "unicorn_skill_tooltip_0_0" "unicorn_skill_tooltip_1_1" "unicorn_skill_tooltip_1_14" "unicorn_skill_tooltip_1_17"  "unicorn_skill_tooltip_1_4" "unicorn_ignore_stealth_guard" "unicorn_clear_st_cl_de" 
+combat_skill: .id "unicorn_1" .level 3 .type "ranged"  .atk 115%  .dmg -73% .crit 0% .launch 432 .target ~1234 .can_be_riposted false .is_crit_valid True .ignore_stealth True  .effect "unicorn_skill_tooltip_0_0" "unicorn_skill_tooltip_1_1" "unicorn_skill_tooltip_1_15" "unicorn_skill_tooltip_1_17"  "unicorn_skill_tooltip_1_5" "unicorn_ignore_stealth_guard" "unicorn_clear_st_cl_de" 
+combat_skill: .id "unicorn_1" .level 4 .type "ranged"  .atk 120%  .dmg -70% .crit 0% .launch 432 .target ~1234 .can_be_riposted false .is_crit_valid True .ignore_stealth True  .effect "unicorn_skill_tooltip_0_0" "unicorn_skill_tooltip_1_1" "unicorn_skill_tooltip_1_16" "unicorn_skill_tooltip_1_17"  "unicorn_skill_tooltip_1_6" "unicorn_ignore_stealth_guard" "unicorn_clear_st_cl_de" 
+
+combat_skill: .id "unicorn_1" .level 0  .valid_modes unicornB  .unicornB_effects "uni_DMG20DMGrec15_125_3" "uni_stun_50_1" "uni_spd12red_500_1" "uni_modes_C0"
+combat_skill: .id "unicorn_1" .level 1  .valid_modes unicornB  .unicornB_effects "uni_DMG20DMGrec15_135_3" "uni_stun_58_1" "uni_spd12red_500_1" "uni_modes_C0"
+combat_skill: .id "unicorn_1" .level 2  .valid_modes unicornB  .unicornB_effects "uni_DMG20DMGrec15_145_3" "uni_stun_65_1" "uni_spd12red_500_1" "uni_modes_C0"
+combat_skill: .id "unicorn_1" .level 3  .valid_modes unicornB  .unicornB_effects "uni_DMG20DMGrec15_155_3" "uni_stun_73_1" "uni_spd12red_500_1" "uni_modes_C0"
+combat_skill: .id "unicorn_1" .level 4  .valid_modes unicornB  .unicornB_effects "uni_DMG20DMGrec15_165_3" "uni_stun_80_1" "uni_spd12red_500_1" "uni_modes_C0"
+
+
+//常规模式
+combat_skill: .id "unicorn_1" .level 0  .valid_modes unicornC0  .unicornC0_effects "uni_modes_C0" "uni_DMG20DMGrec15_125_3" "uni_stun_50_1" "uni_spd12red_500_1"
+combat_skill: .id "unicorn_1" .level 1  .valid_modes unicornC0  .unicornC0_effects "uni_modes_C0" "uni_DMG20DMGrec15_135_3" "uni_stun_58_1" "uni_spd12red_500_1"
+combat_skill: .id "unicorn_1" .level 2  .valid_modes unicornC0  .unicornC0_effects "uni_modes_C0" "uni_DMG20DMGrec15_145_3" "uni_stun_65_1" "uni_spd12red_500_1"
+combat_skill: .id "unicorn_1" .level 3  .valid_modes unicornC0  .unicornC0_effects "uni_modes_C0" "uni_DMG20DMGrec15_155_3" "uni_stun_73_1" "uni_spd12red_500_1"
+combat_skill: .id "unicorn_1" .level 4  .valid_modes unicornC0  .unicornC0_effects "uni_modes_C0" "uni_DMG20DMGrec15_165_3" "uni_stun_80_1" "uni_spd12red_500_1"
+
+combat_skill: .id "unicorn_1" .level 0 .valid_modes unicornC1 unicornC2  .unicornC1_effects "uni_DMG20DMGrec15_125_3" "uni_stun_50_1" "uni_spd12red_500_1" .unicornC2_effects "uni_DMG20DMGrec15_125_3" "uni_stun_50_1" "uni_spd12red_500_1"
+combat_skill: .id "unicorn_1" .level 1 .valid_modes unicornC1 unicornC2  .unicornC1_effects "uni_DMG20DMGrec15_135_3" "uni_stun_58_1" "uni_spd12red_500_1" .unicornC2_effects "uni_DMG20DMGrec15_135_3" "uni_stun_58_1" "uni_spd12red_500_1"
+combat_skill: .id "unicorn_1" .level 2 .valid_modes unicornC1 unicornC2  .unicornC1_effects "uni_DMG20DMGrec15_145_3" "uni_stun_65_1" "uni_spd12red_500_1" .unicornC2_effects "uni_DMG20DMGrec15_145_3" "uni_stun_65_1" "uni_spd12red_500_1"
+combat_skill: .id "unicorn_1" .level 3 .valid_modes unicornC1 unicornC2  .unicornC1_effects "uni_DMG20DMGrec15_155_3" "uni_stun_73_1" "uni_spd12red_500_1" .unicornC2_effects "uni_DMG20DMGrec15_155_3" "uni_stun_73_1" "uni_spd12red_500_1"
+combat_skill: .id "unicorn_1" .level 4 .valid_modes unicornC1 unicornC2  .unicornC1_effects "uni_DMG20DMGrec15_165_3" "uni_stun_80_1" "uni_spd12red_500_1" .unicornC2_effects "uni_DMG20DMGrec15_165_3" "uni_stun_80_1" "uni_spd12red_500_1"
+
+combat_skill: .id "unicorn_1" .level 0 .valid_modes  unicornC3 unicornC4  .unicornC3_effects "uni_DMG20DMGrec15_125_3" "uni_stun_50_1" "uni_spd12red_500_1" .unicornC4_effects "uni_DMG20DMGrec15_125_3" "uni_stun_50_1" "uni_spd12red_500_1"
+combat_skill: .id "unicorn_1" .level 1 .valid_modes  unicornC3 unicornC4  .unicornC3_effects "uni_DMG20DMGrec15_135_3" "uni_stun_58_1" "uni_spd12red_500_1" .unicornC4_effects "uni_DMG20DMGrec15_135_3" "uni_stun_58_1" "uni_spd12red_500_1"
+combat_skill: .id "unicorn_1" .level 2 .valid_modes  unicornC3 unicornC4  .unicornC3_effects "uni_DMG20DMGrec15_145_3" "uni_stun_65_1" "uni_spd12red_500_1" .unicornC4_effects "uni_DMG20DMGrec15_145_3" "uni_stun_65_1" "uni_spd12red_500_1"
+combat_skill: .id "unicorn_1" .level 3 .valid_modes  unicornC3 unicornC4  .unicornC3_effects "uni_DMG20DMGrec15_155_3" "uni_stun_73_1" "uni_spd12red_500_1" .unicornC4_effects "uni_DMG20DMGrec15_155_3" "uni_stun_73_1" "uni_spd12red_500_1"
+combat_skill: .id "unicorn_1" .level 4 .valid_modes  unicornC3 unicornC4  .unicornC3_effects "uni_DMG20DMGrec15_165_3" "uni_stun_80_1" "uni_spd12red_500_1" .unicornC4_effects "uni_DMG20DMGrec15_165_3" "uni_stun_80_1" "uni_spd12red_500_1"
+
+combat_skill: .id "unicorn_1" .level 0 .valid_modes unicornC1 unicornC2 unicornC3 unicornC4 .unicornC4_effects "uni_modes_C4" .unicornC3_effects "uni_modes_C3" .unicornC2_effects "uni_modes_C2"  .unicornC1_effects "uni_modes_C1" 
+combat_skill: .id "unicorn_1" .level 1 .valid_modes unicornC1 unicornC2 unicornC3 unicornC4 .unicornC4_effects "uni_modes_C4" .unicornC3_effects "uni_modes_C3" .unicornC2_effects "uni_modes_C2"  .unicornC1_effects "uni_modes_C1" 
+combat_skill: .id "unicorn_1" .level 2 .valid_modes unicornC1 unicornC2 unicornC3 unicornC4 .unicornC4_effects "uni_modes_C4" .unicornC3_effects "uni_modes_C3" .unicornC2_effects "uni_modes_C2"  .unicornC1_effects "uni_modes_C1" 
+combat_skill: .id "unicorn_1" .level 3 .valid_modes unicornC1 unicornC2 unicornC3 unicornC4 .unicornC4_effects "uni_modes_C4" .unicornC3_effects "uni_modes_C3" .unicornC2_effects "uni_modes_C2"  .unicornC1_effects "uni_modes_C1" 
+combat_skill: .id "unicorn_1" .level 4 .valid_modes unicornC1 unicornC2 unicornC3 unicornC4 .unicornC4_effects "uni_modes_C4" .unicornC3_effects "uni_modes_C3" .unicornC2_effects "uni_modes_C2"  .unicornC1_effects "uni_modes_C1" 
+
+
+//毁灭模式
+combat_skill: .id "unicorn_1" .level 0  .valid_modes unicornD0 .effect "unicorn_skill_tooltip_1_18" "unicorn_skill_tooltip_1_7" "unicorn_U200BZWS" .unicornD0_effects "uni_modes_D0" "uni_DOTrec20HEAL15_125_4" "uni_stun_50_1" "uni_spd12red_500_1"
+combat_skill: .id "unicorn_1" .level 1  .valid_modes unicornD0 .effect "unicorn_skill_tooltip_1_18" "unicorn_skill_tooltip_1_8" "unicorn_U200BZWS" .unicornD0_effects "uni_modes_D0" "uni_DOTrec20HEAL15_135_4" "uni_stun_58_1" "uni_spd12red_500_1"
+combat_skill: .id "unicorn_1" .level 2  .valid_modes unicornD0 .effect "unicorn_skill_tooltip_1_18" "unicorn_skill_tooltip_1_9" "unicorn_U200BZWS" .unicornD0_effects "uni_modes_D0" "uni_DOTrec20HEAL15_145_4" "uni_stun_65_1" "uni_spd12red_500_1"
+combat_skill: .id "unicorn_1" .level 3  .valid_modes unicornD0 .effect "unicorn_skill_tooltip_1_18" "unicorn_skill_tooltip_1_10" "unicorn_U200BZWS" .unicornD0_effects "uni_modes_D0" "uni_DOTrec20HEAL15_155_4" "uni_stun_73_1" "uni_spd12red_500_1"
+combat_skill: .id "unicorn_1" .level 4  .valid_modes unicornD0 .effect "unicorn_skill_tooltip_1_18" "unicorn_skill_tooltip_1_11" "unicorn_U200BZWS" .unicornD0_effects "uni_modes_D0" "uni_DOTrec20HEAL15_165_4" "uni_stun_80_1" "uni_spd12red_500_1"
+
+combat_skill: .id "unicorn_1" .level 0 .valid_modes unicornD1 unicornD2  .unicornD1_effects "uni_DOTrec20HEAL15_125_4" "uni_stun_50_1" "uni_spd12red_500_1" .unicornD2_effects "uni_DOTrec20HEAL15_125_4" "uni_stun_50_1" "uni_spd12red_500_1"
+combat_skill: .id "unicorn_1" .level 1 .valid_modes unicornD1 unicornD2  .unicornD1_effects "uni_DOTrec20HEAL15_135_4" "uni_stun_58_1" "uni_spd12red_500_1" .unicornD2_effects "uni_DOTrec20HEAL15_135_4" "uni_stun_58_1" "uni_spd12red_500_1"
+combat_skill: .id "unicorn_1" .level 2 .valid_modes unicornD1 unicornD2  .unicornD1_effects "uni_DOTrec20HEAL15_145_4" "uni_stun_65_1" "uni_spd12red_500_1" .unicornD2_effects "uni_DOTrec20HEAL15_145_4" "uni_stun_65_1" "uni_spd12red_500_1"
+combat_skill: .id "unicorn_1" .level 3 .valid_modes unicornD1 unicornD2  .unicornD1_effects "uni_DOTrec20HEAL15_155_4" "uni_stun_73_1" "uni_spd12red_500_1" .unicornD2_effects "uni_DOTrec20HEAL15_155_4" "uni_stun_73_1" "uni_spd12red_500_1"
+combat_skill: .id "unicorn_1" .level 4 .valid_modes unicornD1 unicornD2  .unicornD1_effects "uni_DOTrec20HEAL15_165_4" "uni_stun_80_1" "uni_spd12red_500_1" .unicornD2_effects "uni_DOTrec20HEAL15_165_4" "uni_stun_80_1" "uni_spd12red_500_1"
+
+combat_skill: .id "unicorn_1" .level 0 .valid_modes  unicornD3 unicornD4  .unicornD3_effects "uni_DOTrec20HEAL15_125_4" "uni_stun_50_1" "uni_spd12red_500_1" .unicornD4_effects "uni_DOTrec20HEAL15_125_4" "uni_stun_50_1" "uni_spd12red_500_1"
+combat_skill: .id "unicorn_1" .level 1 .valid_modes  unicornD3 unicornD4  .unicornD3_effects "uni_DOTrec20HEAL15_135_4" "uni_stun_58_1" "uni_spd12red_500_1" .unicornD4_effects "uni_DOTrec20HEAL15_135_4" "uni_stun_58_1" "uni_spd12red_500_1"
+combat_skill: .id "unicorn_1" .level 2 .valid_modes  unicornD3 unicornD4  .unicornD3_effects "uni_DOTrec20HEAL15_145_4" "uni_stun_65_1" "uni_spd12red_500_1" .unicornD4_effects "uni_DOTrec20HEAL15_145_4" "uni_stun_65_1" "uni_spd12red_500_1"
+combat_skill: .id "unicorn_1" .level 3 .valid_modes  unicornD3 unicornD4  .unicornD3_effects "uni_DOTrec20HEAL15_155_4" "uni_stun_73_1" "uni_spd12red_500_1" .unicornD4_effects "uni_DOTrec20HEAL15_155_4" "uni_stun_73_1" "uni_spd12red_500_1"
+combat_skill: .id "unicorn_1" .level 4 .valid_modes  unicornD3 unicornD4  .unicornD3_effects "uni_DOTrec20HEAL15_165_4" "uni_stun_80_1" "uni_spd12red_500_1" .unicornD4_effects "uni_DOTrec20HEAL15_165_4" "uni_stun_80_1" "uni_spd12red_500_1"
+
+combat_skill: .id "unicorn_1" .level 0 .valid_modes unicornD1 unicornD2 unicornD3 unicornD4 .unicornD4_effects "uni_modes_D4" .unicornD3_effects "uni_modes_D3"   .unicornD2_effects "uni_modes_D2"   .unicornD1_effects "uni_modes_D1"  
+combat_skill: .id "unicorn_1" .level 1 .valid_modes unicornD1 unicornD2 unicornD3 unicornD4 .unicornD4_effects "uni_modes_D4" .unicornD3_effects "uni_modes_D3"   .unicornD2_effects "uni_modes_D2"   .unicornD1_effects "uni_modes_D1"  
+combat_skill: .id "unicorn_1" .level 2 .valid_modes unicornD1 unicornD2 unicornD3 unicornD4 .unicornD4_effects "uni_modes_D4" .unicornD3_effects "uni_modes_D3"   .unicornD2_effects "uni_modes_D2"   .unicornD1_effects "uni_modes_D1"  
+combat_skill: .id "unicorn_1" .level 3 .valid_modes unicornD1 unicornD2 unicornD3 unicornD4 .unicornD4_effects "uni_modes_D4" .unicornD3_effects "uni_modes_D3"   .unicornD2_effects "uni_modes_D2"   .unicornD1_effects "uni_modes_D1"  
+combat_skill: .id "unicorn_1" .level 4 .valid_modes unicornD1 unicornD2 unicornD3 unicornD4 .unicornD4_effects "uni_modes_D4" .unicornD3_effects "uni_modes_D3"   .unicornD2_effects "uni_modes_D2"   .unicornD1_effects "uni_modes_D1"  
+
+
+//祈愿的雪与梅
+
+//冷却模式
+combat_skill: .id "unicorn_2" .level 0 .launch 4321 .target @~1234 .move 2 0 .valid_modes unicornB .effect "unicorn_skill_tooltip_0_0" "unicorn_skill_tooltip_1_17" "unicorn_skill_tooltip_2_1" .unicornB_effects "uni_SPD2DEF8PR6MOVE24_4" "uni_IGN18DMG21_3" "25uni_turn_1" "uni_modes_C0"
+combat_skill: .id "unicorn_2" .level 1 .launch 4321 .target @~1234 .move 2 0 .valid_modes unicornB .effect "unicorn_skill_tooltip_0_0" "unicorn_skill_tooltip_1_17" "unicorn_skill_tooltip_2_2" .unicornB_effects "uni_SPD3DEF9PR6MOVE27_4" "uni_IGN18DMG21_3" "25uni_turn_1" "uni_modes_C0"
+combat_skill: .id "unicorn_2" .level 2 .launch 4321 .target @~1234 .move 2 0 .valid_modes unicornB .effect "unicorn_skill_tooltip_0_0" "unicorn_skill_tooltip_1_17" "unicorn_skill_tooltip_2_3" .unicornB_effects "uni_SPD3DEF10PR7MOVE30_5" "uni_IGN18DMG21_3" "25uni_turn_1" "uni_modes_C0"
+combat_skill: .id "unicorn_2" .level 3 .launch 4321 .target @~1234 .move 2 0 .valid_modes unicornB .effect "unicorn_skill_tooltip_0_0" "unicorn_skill_tooltip_1_17" "unicorn_skill_tooltip_2_4" .unicornB_effects "uni_SPD3DEF11PR8MOVE33_5" "uni_IGN18DMG21_3" "25uni_turn_1" "uni_modes_C0"
+combat_skill: .id "unicorn_2" .level 4 .launch 4321 .target @~1234 .move 2 0 .valid_modes unicornB .effect "unicorn_skill_tooltip_0_0" "unicorn_skill_tooltip_1_17" "unicorn_skill_tooltip_2_5" .unicornB_effects "uni_SPD3DEF12PR9MOVE36_5" "uni_IGN18DMG21_3" "25uni_turn_1" "uni_modes_C0"
+
+//常规模式
+combat_skill: .id "unicorn_2" .level 0  .valid_modes unicornC0 .unicornC0_effects "uni_modes_C0" "uni_SPD2DEF8PR6MOVE24_4" "uni_IGN18DMG21_3" "25uni_turn_1"
+combat_skill: .id "unicorn_2" .level 1  .valid_modes unicornC0 .unicornC0_effects "uni_modes_C0" "uni_SPD3DEF9PR6MOVE27_4" "uni_IGN18DMG21_3" "25uni_turn_1"
+combat_skill: .id "unicorn_2" .level 2  .valid_modes unicornC0 .unicornC0_effects "uni_modes_C0" "uni_SPD3DEF10PR7MOVE30_5" "uni_IGN18DMG21_3" "25uni_turn_1"
+combat_skill: .id "unicorn_2" .level 3  .valid_modes unicornC0 .unicornC0_effects "uni_modes_C0" "uni_SPD3DEF11PR8MOVE33_5" "uni_IGN18DMG21_3" "25uni_turn_1"
+combat_skill: .id "unicorn_2" .level 4  .valid_modes unicornC0 .unicornC0_effects "uni_modes_C0" "uni_SPD3DEF12PR9MOVE36_5" "uni_IGN18DMG21_3" "25uni_turn_1"
+
+combat_skill: .id "unicorn_2" .level 0 .valid_modes unicornC1 unicornC2  .unicornC1_effects "uni_SPD2DEF8PR6MOVE24_4" "uni_IGN18DMG21_3" "25uni_turn_1" .unicornC2_effects "uni_SPD2DEF8PR6MOVE24_4" "uni_IGN18DMG21_3" "25uni_turn_1"
+combat_skill: .id "unicorn_2" .level 1 .valid_modes unicornC1 unicornC2  .unicornC1_effects "uni_SPD3DEF9PR6MOVE27_4" "uni_IGN18DMG21_3" "25uni_turn_1" .unicornC2_effects "uni_SPD3DEF9PR6MOVE27_4" "uni_IGN18DMG21_3" "25uni_turn_1"
+combat_skill: .id "unicorn_2" .level 2 .valid_modes unicornC1 unicornC2  .unicornC1_effects "uni_SPD3DEF10PR7MOVE30_5" "uni_IGN18DMG21_3" "25uni_turn_1" .unicornC2_effects "uni_SPD3DEF10PR7MOVE30_5" "uni_IGN18DMG21_3" "25uni_turn_1"
+combat_skill: .id "unicorn_2" .level 3 .valid_modes unicornC1 unicornC2  .unicornC1_effects "uni_SPD3DEF11PR8MOVE33_5" "uni_IGN18DMG21_3" "25uni_turn_1" .unicornC2_effects "uni_SPD3DEF11PR8MOVE33_5" "uni_IGN18DMG21_3" "25uni_turn_1"
+combat_skill: .id "unicorn_2" .level 4 .valid_modes unicornC1 unicornC2  .unicornC1_effects "uni_SPD3DEF12PR9MOVE36_5" "uni_IGN18DMG21_3" "25uni_turn_1" .unicornC2_effects "uni_SPD3DEF12PR9MOVE36_5" "uni_IGN18DMG21_3" "25uni_turn_1"
+
+combat_skill: .id "unicorn_2" .level 0 .valid_modes  unicornC3 unicornC4  .unicornC3_effects "uni_SPD2DEF8PR6MOVE24_4" "uni_IGN18DMG21_3" "25uni_turn_1" .unicornC4_effects "uni_SPD2DEF8PR6MOVE24_4" "uni_IGN18DMG21_3" "25uni_turn_1"
+combat_skill: .id "unicorn_2" .level 1 .valid_modes  unicornC3 unicornC4  .unicornC3_effects "uni_SPD3DEF9PR6MOVE27_4" "uni_IGN18DMG21_3" "25uni_turn_1" .unicornC4_effects "uni_SPD3DEF9PR6MOVE27_4" "uni_IGN18DMG21_3" "25uni_turn_1"
+combat_skill: .id "unicorn_2" .level 2 .valid_modes  unicornC3 unicornC4  .unicornC3_effects "uni_SPD3DEF10PR7MOVE30_5" "uni_IGN18DMG21_3" "25uni_turn_1" .unicornC4_effects "uni_SPD3DEF10PR7MOVE30_5" "uni_IGN18DMG21_3" "25uni_turn_1"
+combat_skill: .id "unicorn_2" .level 3 .valid_modes  unicornC3 unicornC4  .unicornC3_effects "uni_SPD3DEF11PR8MOVE33_5" "uni_IGN18DMG21_3" "25uni_turn_1" .unicornC4_effects "uni_SPD3DEF11PR8MOVE33_5" "uni_IGN18DMG21_3" "25uni_turn_1"
+combat_skill: .id "unicorn_2" .level 4 .valid_modes  unicornC3 unicornC4  .unicornC3_effects "uni_SPD3DEF12PR9MOVE36_5" "uni_IGN18DMG21_3" "25uni_turn_1" .unicornC4_effects "uni_SPD3DEF12PR9MOVE36_5" "uni_IGN18DMG21_3" "25uni_turn_1"
+
+combat_skill: .id "unicorn_2" .level 0 .valid_modes unicornC1 unicornC2 unicornC3 unicornC4 .unicornC4_effects "uni_modes_C4" .unicornC3_effects "uni_modes_C3"   .unicornC2_effects "uni_modes_C2"   .unicornC1_effects "uni_modes_C1"  
+combat_skill: .id "unicorn_2" .level 1 .valid_modes unicornC1 unicornC2 unicornC3 unicornC4 .unicornC4_effects "uni_modes_C4" .unicornC3_effects "uni_modes_C3"   .unicornC2_effects "uni_modes_C2"   .unicornC1_effects "uni_modes_C1"  
+combat_skill: .id "unicorn_2" .level 2 .valid_modes unicornC1 unicornC2 unicornC3 unicornC4 .unicornC4_effects "uni_modes_C4" .unicornC3_effects "uni_modes_C3"   .unicornC2_effects "uni_modes_C2"   .unicornC1_effects "uni_modes_C1"  
+combat_skill: .id "unicorn_2" .level 3 .valid_modes unicornC1 unicornC2 unicornC3 unicornC4 .unicornC4_effects "uni_modes_C4" .unicornC3_effects "uni_modes_C3"   .unicornC2_effects "uni_modes_C2"   .unicornC1_effects "uni_modes_C1"  
+combat_skill: .id "unicorn_2" .level 4 .valid_modes unicornC1 unicornC2 unicornC3 unicornC4 .unicornC4_effects "uni_modes_C4" .unicornC3_effects "uni_modes_C3"   .unicornC2_effects "uni_modes_C2"   .unicornC1_effects "uni_modes_C1"  
+
+
+//毁灭模式
+combat_skill: .id "unicorn_2" .level 0  .valid_modes  unicornD0 .effect "unicorn_skill_tooltip_1_18" "unicorn_skill_tooltip_2_6" "unicorn_U200BZWS" .unicornD0_effects "uni_modes_D0" "uni_IGN16DMG18CIT8_4" "uni_SPD3DEF9_3" "25uni_turn_1"
+combat_skill: .id "unicorn_2" .level 1  .valid_modes  unicornD0 .effect "unicorn_skill_tooltip_1_18" "unicorn_skill_tooltip_2_7" "unicorn_U200BZWS" .unicornD0_effects "uni_modes_D0" "uni_IGN18DMG20CIT9_4" "uni_SPD3DEF9_3" "25uni_turn_1"
+combat_skill: .id "unicorn_2" .level 2  .valid_modes  unicornD0 .effect "unicorn_skill_tooltip_1_18" "unicorn_skill_tooltip_2_8" "unicorn_U200BZWS" .unicornD0_effects "uni_modes_D0" "uni_IGN20DMG22CIT10_5" "uni_SPD3DEF9_3" "25uni_turn_1"
+combat_skill: .id "unicorn_2" .level 3  .valid_modes  unicornD0 .effect "unicorn_skill_tooltip_1_18" "unicorn_skill_tooltip_2_9" "unicorn_U200BZWS" .unicornD0_effects "uni_modes_D0" "uni_IGN22DMG24CIT11_5" "uni_SPD3DEF9_3" "25uni_turn_1"
+combat_skill: .id "unicorn_2" .level 4  .valid_modes  unicornD0 .effect "unicorn_skill_tooltip_1_18" "unicorn_skill_tooltip_2_10" "unicorn_U200BZWS" .unicornD0_effects "uni_modes_D0" "uni_IGN24DMG27CIT12_5" "uni_SPD3DEF9_3" "25uni_turn_1"
+
+combat_skill: .id "unicorn_2" .level 0 .valid_modes unicornD1 unicornD2  .unicornD1_effects "uni_IGN16DMG18CIT8_4" "uni_SPD3DEF9_3" "25uni_turn_1" .unicornD2_effects "uni_IGN16DMG18CIT8_4" "uni_SPD3DEF9_3" "25uni_turn_1"
+combat_skill: .id "unicorn_2" .level 1 .valid_modes unicornD1 unicornD2  .unicornD1_effects "uni_IGN18DMG20CIT9_4" "uni_SPD3DEF9_3" "25uni_turn_1" .unicornD2_effects "uni_IGN18DMG20CIT9_4" "uni_SPD3DEF9_3" "25uni_turn_1"
+combat_skill: .id "unicorn_2" .level 2 .valid_modes unicornD1 unicornD2  .unicornD1_effects "uni_IGN20DMG22CIT10_5" "uni_SPD3DEF9_3" "25uni_turn_1" .unicornD2_effects "uni_IGN20DMG22CIT10_5" "uni_SPD3DEF9_3" "25uni_turn_1"
+combat_skill: .id "unicorn_2" .level 3 .valid_modes unicornD1 unicornD2  .unicornD1_effects "uni_IGN22DMG24CIT11_5" "uni_SPD3DEF9_3" "25uni_turn_1" .unicornD2_effects "uni_IGN22DMG24CIT11_5" "uni_SPD3DEF9_3" "25uni_turn_1"
+combat_skill: .id "unicorn_2" .level 4 .valid_modes unicornD1 unicornD2  .unicornD1_effects "uni_IGN24DMG27CIT12_5" "uni_SPD3DEF9_3" "25uni_turn_1" .unicornD2_effects "uni_IGN24DMG27CIT12_5" "uni_SPD3DEF9_3" "25uni_turn_1"
+
+combat_skill: .id "unicorn_2" .level 0 .valid_modes  unicornD3 unicornD4  .unicornD3_effects "uni_IGN16DMG18CIT8_4" "uni_SPD3DEF9_3" "25uni_turn_1" .unicornD4_effects "uni_IGN16DMG18CIT8_4" "uni_SPD3DEF9_3" "25uni_turn_1"
+combat_skill: .id "unicorn_2" .level 1 .valid_modes  unicornD3 unicornD4  .unicornD3_effects "uni_IGN18DMG20CIT9_4" "uni_SPD3DEF9_3" "25uni_turn_1" .unicornD4_effects "uni_IGN18DMG20CIT9_4" "uni_SPD3DEF9_3" "25uni_turn_1"
+combat_skill: .id "unicorn_2" .level 2 .valid_modes  unicornD3 unicornD4  .unicornD3_effects "uni_IGN20DMG22CIT10_5" "uni_SPD3DEF9_3" "25uni_turn_1" .unicornD4_effects "uni_IGN20DMG22CIT10_5" "uni_SPD3DEF9_3" "25uni_turn_1"
+combat_skill: .id "unicorn_2" .level 3 .valid_modes  unicornD3 unicornD4  .unicornD3_effects "uni_IGN22DMG24CIT11_5" "uni_SPD3DEF9_3" "25uni_turn_1" .unicornD4_effects "uni_IGN22DMG24CIT11_5" "uni_SPD3DEF9_3" "25uni_turn_1"
+combat_skill: .id "unicorn_2" .level 4 .valid_modes  unicornD3 unicornD4  .unicornD3_effects "uni_IGN24DMG27CIT12_5" "uni_SPD3DEF9_3" "25uni_turn_1" .unicornD4_effects "uni_IGN24DMG27CIT12_5" "uni_SPD3DEF9_3" "25uni_turn_1"
+
+combat_skill: .id "unicorn_2" .level 0 .valid_modes unicornD1 unicornD2 unicornD3 unicornD4 .unicornD4_effects "uni_modes_D4" .unicornD3_effects "uni_modes_D3"   .unicornD2_effects "uni_modes_D2"   .unicornD1_effects "uni_modes_D1"  
+combat_skill: .id "unicorn_2" .level 1 .valid_modes unicornD1 unicornD2 unicornD3 unicornD4 .unicornD4_effects "uni_modes_D4" .unicornD3_effects "uni_modes_D3"   .unicornD2_effects "uni_modes_D2"   .unicornD1_effects "uni_modes_D1"  
+combat_skill: .id "unicorn_2" .level 2 .valid_modes unicornD1 unicornD2 unicornD3 unicornD4 .unicornD4_effects "uni_modes_D4" .unicornD3_effects "uni_modes_D3"   .unicornD2_effects "uni_modes_D2"   .unicornD1_effects "uni_modes_D1"  
+combat_skill: .id "unicorn_2" .level 3 .valid_modes unicornD1 unicornD2 unicornD3 unicornD4 .unicornD4_effects "uni_modes_D4" .unicornD3_effects "uni_modes_D3"   .unicornD2_effects "uni_modes_D2"   .unicornD1_effects "uni_modes_D1"  
+combat_skill: .id "unicorn_2" .level 4 .valid_modes unicornD1 unicornD2 unicornD3 unicornD4 .unicornD4_effects "uni_modes_D4" .unicornD3_effects "uni_modes_D3"   .unicornD2_effects "uni_modes_D2"   .unicornD1_effects "uni_modes_D1"  
+
+
+//幸福乐章
+
+//冷却模式
+combat_skill: .id "unicorn_3" .level 0 .launch 432 .target @1234 .self_target_valid false  .valid_modes unicornB  .effect "unicorn_skill_tooltip_0_0" "unicorn_skill_tooltip_1_17" "unicorn_skill_tooltip_3_1" .unicornB_effects "@uni_cure_dot" "@uni_turn_1_po" "@uni_DMG3ATK20_1" "uni_modes_C0"
+combat_skill: .id "unicorn_3" .level 1 .launch 432 .target @1234 .self_target_valid false  .valid_modes unicornB  .effect "unicorn_skill_tooltip_0_0" "unicorn_skill_tooltip_1_17" "unicorn_skill_tooltip_3_2" .unicornB_effects "@uni_cure_dot" "@uni_turn_1_po" "@uni_DMG4ATK25_1" "uni_modes_C0"
+combat_skill: .id "unicorn_3" .level 2 .launch 432 .target @1234 .self_target_valid false  .valid_modes unicornB  .effect "unicorn_skill_tooltip_0_0" "unicorn_skill_tooltip_1_17" "unicorn_skill_tooltip_3_3" .unicornB_effects "@uni_cure_dot" "@uni_turn_1_po" "@uni_DMG5ATK30_1" "uni_modes_C0"
+combat_skill: .id "unicorn_3" .level 3 .launch 432 .target @1234 .self_target_valid false  .valid_modes unicornB  .effect "unicorn_skill_tooltip_0_0" "unicorn_skill_tooltip_1_17" "unicorn_skill_tooltip_3_4" .unicornB_effects "@uni_cure_dot" "@uni_turn_1_po" "@uni_DMG6ATK35_1" "uni_modes_C0"
+combat_skill: .id "unicorn_3" .level 4 .launch 432 .target @1234 .self_target_valid false  .valid_modes unicornB  .effect "unicorn_skill_tooltip_0_0" "unicorn_skill_tooltip_1_17" "unicorn_skill_tooltip_3_5" .unicornB_effects "@uni_cure_dot" "@uni_turn_1_po" "@uni_DMG7ATK40_1" "uni_modes_C0"
+
+//常规模式
+combat_skill: .id "unicorn_3" .level 0   .valid_modes  unicornC0  .unicornC0_effects "uni_modes_C0" "@uni_cure_dot" "@uni_turn_1_po" "@uni_DMG3ATK20_1"  
+combat_skill: .id "unicorn_3" .level 1   .valid_modes  unicornC0  .unicornC0_effects "uni_modes_C0" "@uni_cure_dot" "@uni_turn_1_po" "@uni_DMG4ATK25_1"  
+combat_skill: .id "unicorn_3" .level 2   .valid_modes  unicornC0  .unicornC0_effects "uni_modes_C0" "@uni_cure_dot" "@uni_turn_1_po" "@uni_DMG5ATK30_1"  
+combat_skill: .id "unicorn_3" .level 3   .valid_modes  unicornC0  .unicornC0_effects "uni_modes_C0" "@uni_cure_dot" "@uni_turn_1_po" "@uni_DMG6ATK35_1"  
+combat_skill: .id "unicorn_3" .level 4   .valid_modes  unicornC0  .unicornC0_effects "uni_modes_C0" "@uni_cure_dot" "@uni_turn_1_po" "@uni_DMG7ATK40_1"  
+
+combat_skill: .id "unicorn_3" .level 0 .valid_modes unicornC1 unicornC2  .unicornC1_effects "@uni_cure_dot" "@uni_turn_1_po" "@uni_DMG3ATK20_1" .unicornC2_effects "@uni_cure_dot" "@uni_turn_1_po" "@uni_DMG3ATK20_1"
+combat_skill: .id "unicorn_3" .level 1 .valid_modes unicornC1 unicornC2  .unicornC1_effects "@uni_cure_dot" "@uni_turn_1_po" "@uni_DMG4ATK25_1" .unicornC2_effects "@uni_cure_dot" "@uni_turn_1_po" "@uni_DMG4ATK25_1"
+combat_skill: .id "unicorn_3" .level 2 .valid_modes unicornC1 unicornC2  .unicornC1_effects "@uni_cure_dot" "@uni_turn_1_po" "@uni_DMG5ATK30_1" .unicornC2_effects "@uni_cure_dot" "@uni_turn_1_po" "@uni_DMG5ATK30_1"
+combat_skill: .id "unicorn_3" .level 3 .valid_modes unicornC1 unicornC2  .unicornC1_effects "@uni_cure_dot" "@uni_turn_1_po" "@uni_DMG6ATK35_1" .unicornC2_effects "@uni_cure_dot" "@uni_turn_1_po" "@uni_DMG6ATK35_1"
+combat_skill: .id "unicorn_3" .level 4 .valid_modes unicornC1 unicornC2  .unicornC1_effects "@uni_cure_dot" "@uni_turn_1_po" "@uni_DMG7ATK40_1" .unicornC2_effects "@uni_cure_dot" "@uni_turn_1_po" "@uni_DMG7ATK40_1"
+
+combat_skill: .id "unicorn_3" .level 0 .valid_modes  unicornC3 unicornC4  .unicornC3_effects "@uni_cure_dot" "@uni_turn_1_po" "@uni_DMG3ATK20_1" .unicornC4_effects "@uni_cure_dot" "@uni_turn_1_po" "@uni_DMG3ATK20_1"
+combat_skill: .id "unicorn_3" .level 1 .valid_modes  unicornC3 unicornC4  .unicornC3_effects "@uni_cure_dot" "@uni_turn_1_po" "@uni_DMG4ATK25_1" .unicornC4_effects "@uni_cure_dot" "@uni_turn_1_po" "@uni_DMG4ATK25_1"
+combat_skill: .id "unicorn_3" .level 2 .valid_modes  unicornC3 unicornC4  .unicornC3_effects "@uni_cure_dot" "@uni_turn_1_po" "@uni_DMG5ATK30_1" .unicornC4_effects "@uni_cure_dot" "@uni_turn_1_po" "@uni_DMG5ATK30_1"
+combat_skill: .id "unicorn_3" .level 3 .valid_modes  unicornC3 unicornC4  .unicornC3_effects "@uni_cure_dot" "@uni_turn_1_po" "@uni_DMG6ATK35_1" .unicornC4_effects "@uni_cure_dot" "@uni_turn_1_po" "@uni_DMG6ATK35_1"
+combat_skill: .id "unicorn_3" .level 4 .valid_modes  unicornC3 unicornC4  .unicornC3_effects "@uni_cure_dot" "@uni_turn_1_po" "@uni_DMG7ATK40_1" .unicornC4_effects "@uni_cure_dot" "@uni_turn_1_po" "@uni_DMG7ATK40_1"
+
+combat_skill: .id "unicorn_3" .level 0 .valid_modes unicornC1 unicornC2 unicornC3 unicornC4 .unicornC4_effects "uni_modes_C4" .unicornC3_effects "uni_modes_C3"   .unicornC2_effects "uni_modes_C2"   .unicornC1_effects "uni_modes_C1"  
+combat_skill: .id "unicorn_3" .level 1 .valid_modes unicornC1 unicornC2 unicornC3 unicornC4 .unicornC4_effects "uni_modes_C4" .unicornC3_effects "uni_modes_C3"   .unicornC2_effects "uni_modes_C2"   .unicornC1_effects "uni_modes_C1"  
+combat_skill: .id "unicorn_3" .level 2 .valid_modes unicornC1 unicornC2 unicornC3 unicornC4 .unicornC4_effects "uni_modes_C4" .unicornC3_effects "uni_modes_C3"   .unicornC2_effects "uni_modes_C2"   .unicornC1_effects "uni_modes_C1"  
+combat_skill: .id "unicorn_3" .level 3 .valid_modes unicornC1 unicornC2 unicornC3 unicornC4 .unicornC4_effects "uni_modes_C4" .unicornC3_effects "uni_modes_C3"   .unicornC2_effects "uni_modes_C2"   .unicornC1_effects "uni_modes_C1"  
+combat_skill: .id "unicorn_3" .level 4 .valid_modes unicornC1 unicornC2 unicornC3 unicornC4 .unicornC4_effects "uni_modes_C4" .unicornC3_effects "uni_modes_C3"   .unicornC2_effects "uni_modes_C2"   .unicornC1_effects "uni_modes_C1"  
+
+
+//毁灭模式
+combat_skill: .id "unicorn_3" .level 0   .valid_modes  unicornD0 .effect "unicorn_skill_tooltip_1_18" "unicorn_skill_tooltip_3_6" "unicorn_U200BZWS" .unicornD0_effects "@uni_cure_dot" "uni_turn_2" "@uni_DMG1ATK10_1" "uni_Daze_CD"  
+combat_skill: .id "unicorn_3" .level 0   .valid_modes  unicornD0 .unicornD0_effects "uni_NO_1"
+combat_skill: .id "unicorn_3" .level 1   .valid_modes  unicornD0 .effect "unicorn_skill_tooltip_1_18" "unicorn_skill_tooltip_3_7" "unicorn_U200BZWS" .unicornD0_effects "@uni_cure_dot" "uni_turn_2" "@uni_DMG1ATK12_1" "uni_Daze_CD"  
+combat_skill: .id "unicorn_3" .level 1   .valid_modes  unicornD0 .unicornD0_effects "uni_NO_1"
+combat_skill: .id "unicorn_3" .level 2   .valid_modes  unicornD0 .effect "unicorn_skill_tooltip_1_18" "unicorn_skill_tooltip_3_8" "unicorn_U200BZWS" .unicornD0_effects "@uni_cure_dot" "uni_turn_2" "@uni_DMG2ATK15_1" "uni_Daze_CD"  
+combat_skill: .id "unicorn_3" .level 2   .valid_modes  unicornD0 .unicornD0_effects "uni_NO_1"
+combat_skill: .id "unicorn_3" .level 3   .valid_modes  unicornD0 .effect "unicorn_skill_tooltip_1_18" "unicorn_skill_tooltip_3_9" "unicorn_U200BZWS" .unicornD0_effects "@uni_cure_dot" "uni_turn_2" "@uni_DMG2ATK17_1" "uni_Daze_CD"  
+combat_skill: .id "unicorn_3" .level 3   .valid_modes  unicornD0 .unicornD0_effects "uni_NO_1"
+combat_skill: .id "unicorn_3" .level 4   .valid_modes  unicornD0 .effect "unicorn_skill_tooltip_1_18" "unicorn_skill_tooltip_3_10" "unicorn_U200BZWS" .unicornD0_effects "@uni_cure_dot" "uni_turn_2" "@uni_DMG3ATK20_1" "uni_Daze_CD"  
+combat_skill: .id "unicorn_3" .level 4   .valid_modes  unicornD0 .unicornD0_effects "uni_NO_1"
+
+combat_skill: .id "unicorn_3" .level 0 .valid_modes unicornD1   .unicornD1_effects "@uni_cure_dot" "uni_turn_2" "@uni_DMG1ATK10_1" "uni_Daze_CD" "uni_NO_1" 
+combat_skill: .id "unicorn_3" .level 1 .valid_modes unicornD1   .unicornD1_effects "@uni_cure_dot" "uni_turn_2" "@uni_DMG1ATK12_1" "uni_Daze_CD" "uni_NO_1" 
+combat_skill: .id "unicorn_3" .level 2 .valid_modes unicornD1   .unicornD1_effects "@uni_cure_dot" "uni_turn_2" "@uni_DMG2ATK15_1" "uni_Daze_CD" "uni_NO_1" 
+combat_skill: .id "unicorn_3" .level 3 .valid_modes unicornD1   .unicornD1_effects "@uni_cure_dot" "uni_turn_2" "@uni_DMG2ATK17_1" "uni_Daze_CD" "uni_NO_1" 
+combat_skill: .id "unicorn_3" .level 4 .valid_modes unicornD1   .unicornD1_effects "@uni_cure_dot" "uni_turn_2" "@uni_DMG3ATK20_1" "uni_Daze_CD" "uni_NO_1" 
+
+combat_skill: .id "unicorn_3" .level 0 .valid_modes  unicornD2  .unicornD2_effects "@uni_cure_dot" "uni_turn_2" "@uni_DMG1ATK10_1" "uni_Daze_CD" "uni_NO_1" 
+combat_skill: .id "unicorn_3" .level 1 .valid_modes  unicornD2  .unicornD2_effects "@uni_cure_dot" "uni_turn_2" "@uni_DMG1ATK12_1" "uni_Daze_CD" "uni_NO_1" 
+combat_skill: .id "unicorn_3" .level 2 .valid_modes  unicornD2  .unicornD2_effects "@uni_cure_dot" "uni_turn_2" "@uni_DMG2ATK15_1" "uni_Daze_CD" "uni_NO_1" 
+combat_skill: .id "unicorn_3" .level 3 .valid_modes  unicornD2  .unicornD2_effects "@uni_cure_dot" "uni_turn_2" "@uni_DMG2ATK17_1" "uni_Daze_CD" "uni_NO_1" 
+combat_skill: .id "unicorn_3" .level 4 .valid_modes  unicornD2  .unicornD2_effects "@uni_cure_dot" "uni_turn_2" "@uni_DMG3ATK20_1" "uni_Daze_CD" "uni_NO_1" 
+
+combat_skill: .id "unicorn_3" .level 0 .valid_modes  unicornD3   .unicornD3_effects "@uni_cure_dot" "uni_turn_2" "@uni_DMG1ATK10_1" "uni_Daze_CD" "uni_NO_1"
+combat_skill: .id "unicorn_3" .level 1 .valid_modes  unicornD3   .unicornD3_effects "@uni_cure_dot" "uni_turn_2" "@uni_DMG1ATK12_1" "uni_Daze_CD" "uni_NO_1"
+combat_skill: .id "unicorn_3" .level 2 .valid_modes  unicornD3   .unicornD3_effects "@uni_cure_dot" "uni_turn_2" "@uni_DMG2ATK15_1" "uni_Daze_CD" "uni_NO_1"
+combat_skill: .id "unicorn_3" .level 3 .valid_modes  unicornD3   .unicornD3_effects "@uni_cure_dot" "uni_turn_2" "@uni_DMG2ATK17_1" "uni_Daze_CD" "uni_NO_1"
+combat_skill: .id "unicorn_3" .level 4 .valid_modes  unicornD3   .unicornD3_effects "@uni_cure_dot" "uni_turn_2" "@uni_DMG3ATK20_1" "uni_Daze_CD" "uni_NO_1"
+
+combat_skill: .id "unicorn_3" .level 0 .valid_modes   unicornD4  .unicornD4_effects "@uni_cure_dot" "uni_turn_2" "@uni_DMG1ATK10_1" "uni_Daze_CD" "uni_NO_1"
+combat_skill: .id "unicorn_3" .level 1 .valid_modes   unicornD4  .unicornD4_effects "@uni_cure_dot" "uni_turn_2" "@uni_DMG1ATK12_1" "uni_Daze_CD" "uni_NO_1"
+combat_skill: .id "unicorn_3" .level 2 .valid_modes   unicornD4  .unicornD4_effects "@uni_cure_dot" "uni_turn_2" "@uni_DMG2ATK15_1" "uni_Daze_CD" "uni_NO_1"
+combat_skill: .id "unicorn_3" .level 3 .valid_modes   unicornD4  .unicornD4_effects "@uni_cure_dot" "uni_turn_2" "@uni_DMG2ATK17_1" "uni_Daze_CD" "uni_NO_1"
+combat_skill: .id "unicorn_3" .level 4 .valid_modes   unicornD4  .unicornD4_effects "@uni_cure_dot" "uni_turn_2" "@uni_DMG3ATK20_1" "uni_Daze_CD" "uni_NO_1"
+
+combat_skill: .id "unicorn_3" .level 0 .valid_modes unicornD1 unicornD2 unicornD3 unicornD4 .unicornD4_effects "uni_modes_D4" .unicornD3_effects "uni_modes_D3"   .unicornD2_effects "uni_modes_D2"   .unicornD1_effects "uni_modes_D1"  
+combat_skill: .id "unicorn_3" .level 1 .valid_modes unicornD1 unicornD2 unicornD3 unicornD4 .unicornD4_effects "uni_modes_D4" .unicornD3_effects "uni_modes_D3"   .unicornD2_effects "uni_modes_D2"   .unicornD1_effects "uni_modes_D1"  
+combat_skill: .id "unicorn_3" .level 2 .valid_modes unicornD1 unicornD2 unicornD3 unicornD4 .unicornD4_effects "uni_modes_D4" .unicornD3_effects "uni_modes_D3"   .unicornD2_effects "uni_modes_D2"   .unicornD1_effects "uni_modes_D1"  
+combat_skill: .id "unicorn_3" .level 3 .valid_modes unicornD1 unicornD2 unicornD3 unicornD4 .unicornD4_effects "uni_modes_D4" .unicornD3_effects "uni_modes_D3"   .unicornD2_effects "uni_modes_D2"   .unicornD1_effects "uni_modes_D1"  
+combat_skill: .id "unicorn_3" .level 4 .valid_modes unicornD1 unicornD2 unicornD3 unicornD4 .unicornD4_effects "uni_modes_D4" .unicornD3_effects "uni_modes_D3"   .unicornD2_effects "uni_modes_D2"   .unicornD1_effects "uni_modes_D1"  
+
+
+//天使降临之夜
+
+//冷却模式
+combat_skill: .id "unicorn_4" .level 0 .type "ranged"  .atk 110%  .dmg -20% .crit -5%    .launch 43 .target 1234  .valid_modes unicornB  .effect "unicorn_skill_tooltip_0_0" "unicorn_skill_tooltip_1_17" "unicorn_skill_tooltip_4_1" "uni_guardian_angel" "unicorn_skill_tooltip_4_11" .unicornB_effects "uni_sese_125" "uni_DEF20RES40_140_4"  "uni_modes_C0" 
+combat_skill: .id "unicorn_4" .level 1 .type "ranged"  .atk 115%  .dmg -15% .crit -4%    .launch 43 .target 1234  .valid_modes unicornB  .effect "unicorn_skill_tooltip_0_0" "unicorn_skill_tooltip_1_17" "unicorn_skill_tooltip_4_2" "uni_guardian_angel" "unicorn_skill_tooltip_4_12" .unicornB_effects "uni_sese_135" "uni_DEF20RES40_150_4"  "uni_modes_C0" 
+combat_skill: .id "unicorn_4" .level 2 .type "ranged"  .atk 120%  .dmg -10% .crit -3%    .launch 43 .target 1234  .valid_modes unicornB  .effect "unicorn_skill_tooltip_0_0" "unicorn_skill_tooltip_1_17" "unicorn_skill_tooltip_4_3" "uni_guardian_angel" "unicorn_skill_tooltip_4_13" .unicornB_effects "uni_sese_145" "uni_DEF20RES40_160_4"  "uni_modes_C0" 
+combat_skill: .id "unicorn_4" .level 3 .type "ranged"  .atk 125%  .dmg -5% .crit -2%    .launch 43 .target 1234  .valid_modes unicornB  .effect "unicorn_skill_tooltip_0_0" "unicorn_skill_tooltip_1_17" "unicorn_skill_tooltip_4_4" "uni_guardian_angel" "unicorn_skill_tooltip_4_14" .unicornB_effects "uni_sese_155" "uni_DEF20RES40_170_4"  "uni_modes_C0" 
+combat_skill: .id "unicorn_4" .level 4 .type "ranged"  .atk 130%  .dmg 0% .crit 0%    .launch 43 .target 1234  .valid_modes unicornB  .effect "unicorn_skill_tooltip_0_0" "unicorn_skill_tooltip_1_17" "unicorn_skill_tooltip_4_5" "uni_guardian_angel" "unicorn_skill_tooltip_4_15" .unicornB_effects "uni_sese_165" "uni_DEF20RES40_180_4"  "uni_modes_C0" 
+
+//常规模式
+combat_skill: .id "unicorn_4" .level 0   .valid_modes  unicornC0  .unicornC0_effects "uni_modes_C0" "uni_sese_125" "uni_DEF20RES40_140_4" 
+combat_skill: .id "unicorn_4" .level 1   .valid_modes  unicornC0  .unicornC0_effects "uni_modes_C0" "uni_sese_135" "uni_DEF20RES40_150_4" 
+combat_skill: .id "unicorn_4" .level 2   .valid_modes  unicornC0  .unicornC0_effects "uni_modes_C0" "uni_sese_145" "uni_DEF20RES40_160_4" 
+combat_skill: .id "unicorn_4" .level 3   .valid_modes  unicornC0  .unicornC0_effects "uni_modes_C0" "uni_sese_155" "uni_DEF20RES40_170_4" 
+combat_skill: .id "unicorn_4" .level 4   .valid_modes  unicornC0  .unicornC0_effects "uni_modes_C0" "uni_sese_165" "uni_DEF20RES40_180_4" 
+
+combat_skill: .id "unicorn_4" .level 0 .valid_modes unicornC1 unicornC2  .unicornC1_effects "uni_sese_125" "uni_DEF20RES40_140_4"  .unicornC2_effects "uni_sese_125" "uni_DEF20RES40_140_4" 
+combat_skill: .id "unicorn_4" .level 1 .valid_modes unicornC1 unicornC2  .unicornC1_effects "uni_sese_135" "uni_DEF20RES40_150_4"  .unicornC2_effects "uni_sese_135" "uni_DEF20RES40_150_4" 
+combat_skill: .id "unicorn_4" .level 2 .valid_modes unicornC1 unicornC2  .unicornC1_effects "uni_sese_145" "uni_DEF20RES40_160_4"  .unicornC2_effects "uni_sese_145" "uni_DEF20RES40_160_4" 
+combat_skill: .id "unicorn_4" .level 3 .valid_modes unicornC1 unicornC2  .unicornC1_effects "uni_sese_155" "uni_DEF20RES40_170_4"  .unicornC2_effects "uni_sese_155" "uni_DEF20RES40_170_4" 
+combat_skill: .id "unicorn_4" .level 4 .valid_modes unicornC1 unicornC2  .unicornC1_effects "uni_sese_165" "uni_DEF20RES40_180_4"  .unicornC2_effects "uni_sese_165" "uni_DEF20RES40_180_4" 
+
+combat_skill: .id "unicorn_4" .level 0 .valid_modes  unicornC3 unicornC4 .unicornC3_effects "uni_sese_125" "uni_DEF20RES40_140_4"  .unicornC4_effects "uni_sese_125" "uni_DEF20RES40_140_4" 
+combat_skill: .id "unicorn_4" .level 1 .valid_modes  unicornC3 unicornC4 .unicornC3_effects "uni_sese_135" "uni_DEF20RES40_150_4"  .unicornC4_effects "uni_sese_135" "uni_DEF20RES40_150_4" 
+combat_skill: .id "unicorn_4" .level 2 .valid_modes  unicornC3 unicornC4 .unicornC3_effects "uni_sese_145" "uni_DEF20RES40_160_4"  .unicornC4_effects "uni_sese_145" "uni_DEF20RES40_160_4" 
+combat_skill: .id "unicorn_4" .level 3 .valid_modes  unicornC3 unicornC4 .unicornC3_effects "uni_sese_155" "uni_DEF20RES40_170_4"  .unicornC4_effects "uni_sese_155" "uni_DEF20RES40_170_4" 
+combat_skill: .id "unicorn_4" .level 4 .valid_modes  unicornC3 unicornC4 .unicornC3_effects "uni_sese_165" "uni_DEF20RES40_180_4"  .unicornC4_effects "uni_sese_165" "uni_DEF20RES40_180_4" 
+
+combat_skill: .id "unicorn_4" .level 0 .valid_modes unicornC1 unicornC2 unicornC3 unicornC4 .unicornC4_effects "uni_modes_C4" .unicornC3_effects "uni_modes_C3"   .unicornC2_effects "uni_modes_C2"   .unicornC1_effects "uni_modes_C1"  
+combat_skill: .id "unicorn_4" .level 1 .valid_modes unicornC1 unicornC2 unicornC3 unicornC4 .unicornC4_effects "uni_modes_C4" .unicornC3_effects "uni_modes_C3"   .unicornC2_effects "uni_modes_C2"   .unicornC1_effects "uni_modes_C1"  
+combat_skill: .id "unicorn_4" .level 2 .valid_modes unicornC1 unicornC2 unicornC3 unicornC4 .unicornC4_effects "uni_modes_C4" .unicornC3_effects "uni_modes_C3"   .unicornC2_effects "uni_modes_C2"   .unicornC1_effects "uni_modes_C1"  
+combat_skill: .id "unicorn_4" .level 3 .valid_modes unicornC1 unicornC2 unicornC3 unicornC4 .unicornC4_effects "uni_modes_C4" .unicornC3_effects "uni_modes_C3"   .unicornC2_effects "uni_modes_C2"   .unicornC1_effects "uni_modes_C1"  
+combat_skill: .id "unicorn_4" .level 4 .valid_modes unicornC1 unicornC2 unicornC3 unicornC4 .unicornC4_effects "uni_modes_C4" .unicornC3_effects "uni_modes_C3"   .unicornC2_effects "uni_modes_C2"   .unicornC1_effects "uni_modes_C1"  
+
+
+//毁灭模式
+combat_skill: .id "unicorn_4" .level 0    .effect "unicorn_skill_tooltip_1_18" "unicorn_skill_tooltip_4_16" "unicorn_skill_tooltip_4_6" "unicorn_skill_tooltip_4_17" "unicorn_skill_tooltip_4_11" "unicorn_U200BZWS"
+combat_skill: .id "unicorn_4" .level 1    .effect "unicorn_skill_tooltip_1_18" "unicorn_skill_tooltip_4_16" "unicorn_skill_tooltip_4_7" "unicorn_skill_tooltip_4_17" "unicorn_skill_tooltip_4_12" "unicorn_U200BZWS"
+combat_skill: .id "unicorn_4" .level 2    .effect "unicorn_skill_tooltip_1_18" "unicorn_skill_tooltip_4_16" "unicorn_skill_tooltip_4_8" "unicorn_skill_tooltip_4_17" "unicorn_skill_tooltip_4_13" "unicorn_U200BZWS"
+combat_skill: .id "unicorn_4" .level 3    .effect "unicorn_skill_tooltip_1_18" "unicorn_skill_tooltip_4_16" "unicorn_skill_tooltip_4_9" "unicorn_skill_tooltip_4_17" "unicorn_skill_tooltip_4_14" "unicorn_U200BZWS"
+combat_skill: .id "unicorn_4" .level 4    .effect "unicorn_skill_tooltip_1_18" "unicorn_skill_tooltip_4_16" "unicorn_skill_tooltip_4_10" "unicorn_skill_tooltip_4_17" "unicorn_skill_tooltip_4_15" "unicorn_U200BZWS"
+
+combat_skill: .id "unicorn_4" .level 0   .valid_modes  unicornD0  .unicornD0_effects "uni_modes_D0" "uni_pull_3_120" "uni_tag_immobilize_2" "uni_DEF20RES40_140_4" 
+combat_skill: .id "unicorn_4" .level 1   .valid_modes  unicornD0  .unicornD0_effects "uni_modes_D0" "uni_pull_3_130" "uni_tag_immobilize_2" "uni_DEF20RES40_150_4" 
+combat_skill: .id "unicorn_4" .level 2   .valid_modes  unicornD0  .unicornD0_effects "uni_modes_D0" "uni_pull_3_140" "uni_tag_immobilize_2" "uni_DEF20RES40_160_4" 
+combat_skill: .id "unicorn_4" .level 3   .valid_modes  unicornD0  .unicornD0_effects "uni_modes_D0" "uni_pull_3_150" "uni_tag_immobilize_2" "uni_DEF20RES40_170_4" 
+combat_skill: .id "unicorn_4" .level 4   .valid_modes  unicornD0  .unicornD0_effects "uni_modes_D0" "uni_pull_3_160" "uni_tag_immobilize_2" "uni_DEF20RES40_180_4" 
+
+combat_skill: .id "unicorn_4" .level 0 .valid_modes unicornD1 unicornD2  .unicornD1_effects "uni_pull_3_120" "uni_tag_immobilize_2" "uni_DEF20RES40_140_4"  .unicornD2_effects "uni_pull_3_120" "uni_tag_immobilize_2" "uni_DEF20RES40_140_4"
+combat_skill: .id "unicorn_4" .level 1 .valid_modes unicornD1 unicornD2  .unicornD1_effects "uni_pull_3_130" "uni_tag_immobilize_2" "uni_DEF20RES40_150_4"  .unicornD2_effects "uni_pull_3_130" "uni_tag_immobilize_2" "uni_DEF20RES40_150_4"
+combat_skill: .id "unicorn_4" .level 2 .valid_modes unicornD1 unicornD2  .unicornD1_effects "uni_pull_3_140" "uni_tag_immobilize_2" "uni_DEF20RES40_160_4"  .unicornD2_effects "uni_pull_3_140" "uni_tag_immobilize_2" "uni_DEF20RES40_160_4"
+combat_skill: .id "unicorn_4" .level 3 .valid_modes unicornD1 unicornD2  .unicornD1_effects "uni_pull_3_150" "uni_tag_immobilize_2" "uni_DEF20RES40_170_4"  .unicornD2_effects "uni_pull_3_150" "uni_tag_immobilize_2" "uni_DEF20RES40_170_4"
+combat_skill: .id "unicorn_4" .level 4 .valid_modes unicornD1 unicornD2  .unicornD1_effects "uni_pull_3_160" "uni_tag_immobilize_2" "uni_DEF20RES40_180_4"  .unicornD2_effects "uni_pull_3_160" "uni_tag_immobilize_2" "uni_DEF20RES40_180_4"
+
+combat_skill: .id "unicorn_4" .level 0 .valid_modes  unicornD3 unicornD4 .unicornD3_effects "uni_pull_3_120" "uni_tag_immobilize_2" "uni_DEF20RES40_140_4"  .unicornD4_effects "uni_pull_3_120" "uni_tag_immobilize_2" "uni_DEF20RES40_140_4" 
+combat_skill: .id "unicorn_4" .level 1 .valid_modes  unicornD3 unicornD4 .unicornD3_effects "uni_pull_3_130" "uni_tag_immobilize_2" "uni_DEF20RES40_150_4"  .unicornD4_effects "uni_pull_3_130" "uni_tag_immobilize_2" "uni_DEF20RES40_150_4" 
+combat_skill: .id "unicorn_4" .level 2 .valid_modes  unicornD3 unicornD4 .unicornD3_effects "uni_pull_3_140" "uni_tag_immobilize_2" "uni_DEF20RES40_160_4"  .unicornD4_effects "uni_pull_3_140" "uni_tag_immobilize_2" "uni_DEF20RES40_160_4" 
+combat_skill: .id "unicorn_4" .level 3 .valid_modes  unicornD3 unicornD4 .unicornD3_effects "uni_pull_3_150" "uni_tag_immobilize_2" "uni_DEF20RES40_170_4"  .unicornD4_effects "uni_pull_3_150" "uni_tag_immobilize_2" "uni_DEF20RES40_170_4" 
+combat_skill: .id "unicorn_4" .level 4 .valid_modes  unicornD3 unicornD4 .unicornD3_effects "uni_pull_3_160" "uni_tag_immobilize_2" "uni_DEF20RES40_180_4"  .unicornD4_effects "uni_pull_3_160" "uni_tag_immobilize_2" "uni_DEF20RES40_180_4" 
+
+combat_skill: .id "unicorn_4" .level 0 .valid_modes unicornD1 unicornD2 unicornD3 unicornD4 .unicornD4_effects "uni_modes_D4" .unicornD3_effects "uni_modes_D3"   .unicornD2_effects "uni_modes_D2"   .unicornD1_effects "uni_modes_D1"  
+combat_skill: .id "unicorn_4" .level 1 .valid_modes unicornD1 unicornD2 unicornD3 unicornD4 .unicornD4_effects "uni_modes_D4" .unicornD3_effects "uni_modes_D3"   .unicornD2_effects "uni_modes_D2"   .unicornD1_effects "uni_modes_D1"  
+combat_skill: .id "unicorn_4" .level 2 .valid_modes unicornD1 unicornD2 unicornD3 unicornD4 .unicornD4_effects "uni_modes_D4" .unicornD3_effects "uni_modes_D3"   .unicornD2_effects "uni_modes_D2"   .unicornD1_effects "uni_modes_D1"  
+combat_skill: .id "unicorn_4" .level 3 .valid_modes unicornD1 unicornD2 unicornD3 unicornD4 .unicornD4_effects "uni_modes_D4" .unicornD3_effects "uni_modes_D3"   .unicornD2_effects "uni_modes_D2"   .unicornD1_effects "uni_modes_D1"  
+combat_skill: .id "unicorn_4" .level 4 .valid_modes unicornD1 unicornD2 unicornD3 unicornD4 .unicornD4_effects "uni_modes_D4" .unicornD3_effects "uni_modes_D3"   .unicornD2_effects "uni_modes_D2"   .unicornD1_effects "uni_modes_D1"  
+
+
+//火力限制解除
+combat_skill: .id "unicorn_5" .level 0 .launch 4321 .target .valid_modes unicornB .effect "unicorn_skill_tooltip_5_1"    .is_continue_turn true 
+combat_skill: .id "unicorn_5" .level 1 .launch 4321 .target .valid_modes unicornB .effect "unicorn_skill_tooltip_5_2" "unicorn_skill_tooltip_5_3" "unicorn_skill_tooltip_5_4" "uni_health_dmg10" "uni_def15_crit30_1combat" "uni_modes_D"      
+
+//护理时间
+
+//常规模式
+combat_skill: .id "unicorn_6" .level 0   .launch 432 .target     .effect "unicorn_skill_tooltip_0_0" "unicorn_skill_tooltip_6_13" "unicorn_skill_tooltip_1_20" "unicorn_skill_tooltip_6_9" "unicorn_skill_tooltip_6_1" 
+combat_skill: .id "unicorn_6" .level 1   .launch 432 .target     .effect "unicorn_skill_tooltip_0_0" "unicorn_skill_tooltip_6_14" "unicorn_skill_tooltip_1_20" "unicorn_skill_tooltip_6_9" "unicorn_skill_tooltip_6_2"
+combat_skill: .id "unicorn_6" .level 2   .launch 432 .target     .effect "unicorn_skill_tooltip_0_0" "unicorn_skill_tooltip_6_14" "unicorn_skill_tooltip_1_20" "unicorn_skill_tooltip_6_9" "unicorn_skill_tooltip_6_3"
+combat_skill: .id "unicorn_6" .level 3   .launch 432 .target     .effect "unicorn_skill_tooltip_0_0" "unicorn_skill_tooltip_6_15" "unicorn_skill_tooltip_1_20" "unicorn_skill_tooltip_6_9" "unicorn_skill_tooltip_6_4"
+combat_skill: .id "unicorn_6" .level 4   .launch 432 .target     .effect "unicorn_skill_tooltip_0_0" "unicorn_skill_tooltip_6_15" "unicorn_skill_tooltip_1_20" "unicorn_skill_tooltip_6_9" "unicorn_skill_tooltip_6_5"
+ 
+combat_skill: .id "unicorn_6" .level 0  .valid_modes unicornC0  .unicornC0_effects "uni_modes_C0" "uni_Heal1_1" "uni_HealA3/3_3" "uni_HealPup300_HealAdowm80_hplow40_1" "uni_DOTres40_5"  
+combat_skill: .id "unicorn_6" .level 1  .valid_modes unicornC0  .unicornC0_effects "uni_modes_C0" "uni_Heal2_2" "uni_HealA3/3_3" "uni_HealPup300_HealAdowm80_hplow40_2" "uni_DOTres40_5"  
+combat_skill: .id "unicorn_6" .level 2  .valid_modes unicornC0  .unicornC0_effects "uni_modes_C0" "uni_Heal2_2" "uni_HealA4/3_3" "uni_HealPup300_HealAdowm80_hplow40_2" "uni_DOTres40_5"  
+combat_skill: .id "unicorn_6" .level 3  .valid_modes unicornC0  .unicornC0_effects "uni_modes_C0" "uni_Heal3_3" "uni_HealA4/3_3" "uni_HealPup300_HealAdowm80_hplow40_3" "uni_DOTres40_5"  
+combat_skill: .id "unicorn_6" .level 4  .valid_modes unicornC0  .unicornC0_effects "uni_modes_C0" "uni_Heal3_3" "uni_HealA5/3_3" "uni_HealPup300_HealAdowm80_hplow40_3" "uni_DOTres40_5" 
+
+combat_skill: .id "unicorn_6" .level 0 .valid_modes unicornC1 unicornC2  .unicornC1_effects "uni_Heal1_1" "uni_HealA3/3_3" "uni_HealPup300_HealAdowm80_hplow40_1" "uni_DOTres40_5"   .unicornC2_effects "uni_Heal1_1" "uni_HealA3/3_3" "uni_HealPup300_HealAdowm80_hplow40_1" "uni_DOTres40_5"
+combat_skill: .id "unicorn_6" .level 1 .valid_modes unicornC1 unicornC2  .unicornC1_effects "uni_Heal2_2" "uni_HealA3/3_3" "uni_HealPup300_HealAdowm80_hplow40_2" "uni_DOTres40_5"   .unicornC2_effects "uni_Heal2_2" "uni_HealA3/3_3" "uni_HealPup300_HealAdowm80_hplow40_2" "uni_DOTres40_5"
+combat_skill: .id "unicorn_6" .level 2 .valid_modes unicornC1 unicornC2  .unicornC1_effects "uni_Heal2_2" "uni_HealA4/3_3" "uni_HealPup300_HealAdowm80_hplow40_2" "uni_DOTres40_5"   .unicornC2_effects "uni_Heal2_2" "uni_HealA4/3_3" "uni_HealPup300_HealAdowm80_hplow40_2" "uni_DOTres40_5"
+combat_skill: .id "unicorn_6" .level 3 .valid_modes unicornC1 unicornC2  .unicornC1_effects "uni_Heal3_3" "uni_HealA4/3_3" "uni_HealPup300_HealAdowm80_hplow40_3" "uni_DOTres40_5"   .unicornC2_effects "uni_Heal3_3" "uni_HealA4/3_3" "uni_HealPup300_HealAdowm80_hplow40_3" "uni_DOTres40_5"
+combat_skill: .id "unicorn_6" .level 4 .valid_modes unicornC1 unicornC2  .unicornC1_effects "uni_Heal3_3" "uni_HealA5/3_3" "uni_HealPup300_HealAdowm80_hplow40_3" "uni_DOTres40_5"   .unicornC2_effects "uni_Heal3_3" "uni_HealA5/3_3" "uni_HealPup300_HealAdowm80_hplow40_3" "uni_DOTres40_5"
+
+combat_skill: .id "unicorn_6" .level 0 .valid_modes  unicornC3 unicornC4 .unicornC3_effects "uni_Heal1_1" "uni_HealA3/3_3" "uni_HealPup300_HealAdowm80_hplow40_1" "uni_DOTres40_5"   .unicornC4_effects "uni_Heal1_1" "uni_HealA3/3_3" "uni_HealPup300_HealAdowm80_hplow40_1" "uni_DOTres40_5"  
+combat_skill: .id "unicorn_6" .level 1 .valid_modes  unicornC3 unicornC4 .unicornC3_effects "uni_Heal2_2" "uni_HealA3/3_3" "uni_HealPup300_HealAdowm80_hplow40_2" "uni_DOTres40_5"   .unicornC4_effects "uni_Heal2_2" "uni_HealA3/3_3" "uni_HealPup300_HealAdowm80_hplow40_2" "uni_DOTres40_5"  
+combat_skill: .id "unicorn_6" .level 2 .valid_modes  unicornC3 unicornC4 .unicornC3_effects "uni_Heal2_2" "uni_HealA4/3_3" "uni_HealPup300_HealAdowm80_hplow40_2" "uni_DOTres40_5"   .unicornC4_effects "uni_Heal2_2" "uni_HealA4/3_3" "uni_HealPup300_HealAdowm80_hplow40_2" "uni_DOTres40_5"  
+combat_skill: .id "unicorn_6" .level 3 .valid_modes  unicornC3 unicornC4 .unicornC3_effects "uni_Heal3_3" "uni_HealA4/3_3" "uni_HealPup300_HealAdowm80_hplow40_3" "uni_DOTres40_5"   .unicornC4_effects "uni_Heal3_3" "uni_HealA4/3_3" "uni_HealPup300_HealAdowm80_hplow40_3" "uni_DOTres40_5"  
+combat_skill: .id "unicorn_6" .level 4 .valid_modes  unicornC3 unicornC4 .unicornC3_effects "uni_Heal3_3" "uni_HealA5/3_3" "uni_HealPup300_HealAdowm80_hplow40_3" "uni_DOTres40_5"   .unicornC4_effects "uni_Heal3_3" "uni_HealA5/3_3" "uni_HealPup300_HealAdowm80_hplow40_3" "uni_DOTres40_5"  
+
+combat_skill: .id "unicorn_6" .level 0 .valid_modes unicornC1 unicornC2 unicornC3 unicornC4 .unicornC4_effects "uni_modes_C4" .unicornC3_effects "uni_modes_C3"   .unicornC2_effects "uni_modes_C2"   .unicornC1_effects "uni_modes_C1"  
+combat_skill: .id "unicorn_6" .level 1 .valid_modes unicornC1 unicornC2 unicornC3 unicornC4 .unicornC4_effects "uni_modes_C4" .unicornC3_effects "uni_modes_C3"   .unicornC2_effects "uni_modes_C2"   .unicornC1_effects "uni_modes_C1"  
+combat_skill: .id "unicorn_6" .level 2 .valid_modes unicornC1 unicornC2 unicornC3 unicornC4 .unicornC4_effects "uni_modes_C4" .unicornC3_effects "uni_modes_C3"   .unicornC2_effects "uni_modes_C2"   .unicornC1_effects "uni_modes_C1"  
+combat_skill: .id "unicorn_6" .level 3 .valid_modes unicornC1 unicornC2 unicornC3 unicornC4 .unicornC4_effects "uni_modes_C4" .unicornC3_effects "uni_modes_C3"   .unicornC2_effects "uni_modes_C2"   .unicornC1_effects "uni_modes_C1"  
+combat_skill: .id "unicorn_6" .level 4 .valid_modes unicornC1 unicornC2 unicornC3 unicornC4 .unicornC4_effects "uni_modes_C4" .unicornC3_effects "uni_modes_C3"   .unicornC2_effects "uni_modes_C2"   .unicornC1_effects "uni_modes_C1"  
+
+
+//毁灭模式
+combat_skill: .id "unicorn_6" .level 0   .effect "unicorn_skill_tooltip_1_18" "unicorn_skill_tooltip_6_6" "unicorn_skill_tooltip_6_7" "unicorn_skill_tooltip_6_8" "unicorn_U200BZWS"
+combat_skill: .id "unicorn_6" .level 1   .effect "unicorn_skill_tooltip_1_18" "unicorn_skill_tooltip_6_6" "unicorn_skill_tooltip_6_7" "unicorn_skill_tooltip_6_8" "unicorn_U200BZWS"
+combat_skill: .id "unicorn_6" .level 2   .effect "unicorn_skill_tooltip_1_18" "unicorn_skill_tooltip_6_6" "unicorn_skill_tooltip_6_7" "unicorn_skill_tooltip_6_8" "unicorn_U200BZWS"
+combat_skill: .id "unicorn_6" .level 3   .effect "unicorn_skill_tooltip_1_18" "unicorn_skill_tooltip_6_6" "unicorn_skill_tooltip_6_7" "unicorn_skill_tooltip_6_8" "unicorn_U200BZWS"
+combat_skill: .id "unicorn_6" .level 4   .effect "unicorn_skill_tooltip_1_18" "unicorn_skill_tooltip_6_6" "unicorn_skill_tooltip_6_7" "unicorn_skill_tooltip_6_8" "unicorn_U200BZWS"
+
+combat_skill: .id "unicorn_6" .level 0   .valid_modes unicornD0 .unicornD0_effects "uni_modes_D0" "uni_Heal1_1" "uni_HealPup300" "uni_DOTcure"
+combat_skill: .id "unicorn_6" .level 1   .valid_modes unicornD0 .unicornD0_effects "uni_modes_D0" "uni_Heal2_2" "uni_HealPup300" "uni_DOTcure"
+combat_skill: .id "unicorn_6" .level 2   .valid_modes unicornD0 .unicornD0_effects "uni_modes_D0" "uni_Heal2_2" "uni_HealPup300" "uni_DOTcure"
+combat_skill: .id "unicorn_6" .level 3   .valid_modes unicornD0 .unicornD0_effects "uni_modes_D0" "uni_Heal3_3" "uni_HealPup300" "uni_DOTcure"
+combat_skill: .id "unicorn_6" .level 4   .valid_modes unicornD0 .unicornD0_effects "uni_modes_D0" "uni_Heal3_3" "uni_HealPup300" "uni_DOTcure"
+
+combat_skill: .id "unicorn_6" .level 0 .valid_modes unicornD1 unicornD2  .unicornD1_effects "uni_Heal1_1" "uni_HealPup300" "uni_DOTcure" .unicornD2_effects "uni_Heal1_1" "uni_HealPup300" "uni_DOTcure"
+combat_skill: .id "unicorn_6" .level 1 .valid_modes unicornD1 unicornD2  .unicornD1_effects "uni_Heal2_2" "uni_HealPup300" "uni_DOTcure" .unicornD2_effects "uni_Heal2_2" "uni_HealPup300" "uni_DOTcure"
+combat_skill: .id "unicorn_6" .level 2 .valid_modes unicornD1 unicornD2  .unicornD1_effects "uni_Heal2_2" "uni_HealPup300" "uni_DOTcure" .unicornD2_effects "uni_Heal2_2" "uni_HealPup300" "uni_DOTcure"
+combat_skill: .id "unicorn_6" .level 3 .valid_modes unicornD1 unicornD2  .unicornD1_effects "uni_Heal3_3" "uni_HealPup300" "uni_DOTcure" .unicornD2_effects "uni_Heal3_3" "uni_HealPup300" "uni_DOTcure"
+combat_skill: .id "unicorn_6" .level 4 .valid_modes unicornD1 unicornD2  .unicornD1_effects "uni_Heal3_3" "uni_HealPup300" "uni_DOTcure" .unicornD2_effects "uni_Heal3_3" "uni_HealPup300" "uni_DOTcure"
+
+combat_skill: .id "unicorn_6" .level 0 .valid_modes  unicornD3 unicornD4 .unicornD3_effects "uni_Heal1_1" "uni_HealPup300" "uni_DOTcure" .unicornD4_effects "uni_Heal1_1" "uni_HealPup300" "uni_DOTcure"
+combat_skill: .id "unicorn_6" .level 1 .valid_modes  unicornD3 unicornD4 .unicornD3_effects "uni_Heal2_2" "uni_HealPup300" "uni_DOTcure" .unicornD4_effects "uni_Heal2_2" "uni_HealPup300" "uni_DOTcure"
+combat_skill: .id "unicorn_6" .level 2 .valid_modes  unicornD3 unicornD4 .unicornD3_effects "uni_Heal2_2" "uni_HealPup300" "uni_DOTcure" .unicornD4_effects "uni_Heal2_2" "uni_HealPup300" "uni_DOTcure"
+combat_skill: .id "unicorn_6" .level 3 .valid_modes  unicornD3 unicornD4 .unicornD3_effects "uni_Heal3_3" "uni_HealPup300" "uni_DOTcure" .unicornD4_effects "uni_Heal3_3" "uni_HealPup300" "uni_DOTcure"
+combat_skill: .id "unicorn_6" .level 4 .valid_modes  unicornD3 unicornD4 .unicornD3_effects "uni_Heal3_3" "uni_HealPup300" "uni_DOTcure" .unicornD4_effects "uni_Heal3_3" "uni_HealPup300" "uni_DOTcure"
+
+combat_skill: .id "unicorn_6" .level 0 .valid_modes unicornD1 unicornD2 unicornD3 unicornD4 .unicornD4_effects "uni_modes_D4" .unicornD3_effects "uni_modes_D3"   .unicornD2_effects "uni_modes_D2"   .unicornD1_effects "uni_modes_D1"  
+combat_skill: .id "unicorn_6" .level 1 .valid_modes unicornD1 unicornD2 unicornD3 unicornD4 .unicornD4_effects "uni_modes_D4" .unicornD3_effects "uni_modes_D3"   .unicornD2_effects "uni_modes_D2"   .unicornD1_effects "uni_modes_D1"  
+combat_skill: .id "unicorn_6" .level 2 .valid_modes unicornD1 unicornD2 unicornD3 unicornD4 .unicornD4_effects "uni_modes_D4" .unicornD3_effects "uni_modes_D3"   .unicornD2_effects "uni_modes_D2"   .unicornD1_effects "uni_modes_D1"  
+combat_skill: .id "unicorn_6" .level 3 .valid_modes unicornD1 unicornD2 unicornD3 unicornD4 .unicornD4_effects "uni_modes_D4" .unicornD3_effects "uni_modes_D3"   .unicornD2_effects "uni_modes_D2"   .unicornD1_effects "uni_modes_D1"  
+combat_skill: .id "unicorn_6" .level 4 .valid_modes unicornD1 unicornD2 unicornD3 unicornD4 .unicornD4_effects "uni_modes_D4" .unicornD3_effects "uni_modes_D3"   .unicornD2_effects "uni_modes_D2"   .unicornD1_effects "uni_modes_D1"  
+
+
+//悠久之翼
+combat_skill: .id "unicorn_7" .level 0 .type "ranged"  .atk 100%  .dmg -60% .crit -25% .launch 4321 .target ~1234 .can_be_riposted false .ignore_stealth True .valid_modes unicornA .effect "unicorn_ignore_stealth_guard" "unicorn_skill_tooltip_7_1" "uni_Heal35_DMGbok" "uni_StressHeal8_AD" "uni_StressHealAD_tooltip" "uni_Air_supremacy_tooltip_1" "uni_DMG12DMGrec6ATK5_1" "uni_modes_B" 
+combat_skill: .id "unicorn_7" .level 0  .effect "uni_turn_1_100"
+
+combat_skill: .id "unicorn_7" .level 1 .type "ranged"  .atk 105%  .dmg -57% .crit -23% .launch 4321 .target ~1234 .can_be_riposted false .ignore_stealth True .valid_modes unicornA .effect "unicorn_ignore_stealth_guard" "unicorn_skill_tooltip_7_1" "uni_Heal35_DMGbok" "uni_StressHeal8_AD" "uni_StressHealAD_tooltip" "uni_Air_supremacy_tooltip_1" "uni_DMG12DMGrec6ATK5_1" "uni_modes_B" 
+combat_skill: .id "unicorn_7" .level 1  .effect "uni_turn_1_100"
+
+combat_skill: .id "unicorn_7" .level 2 .type "ranged"  .atk 110%  .dmg -54% .crit -21% .launch 4321 .target ~1234 .can_be_riposted false .ignore_stealth True .valid_modes unicornA .effect "unicorn_ignore_stealth_guard" "unicorn_skill_tooltip_7_1" "uni_Heal35_DMGbok" "uni_StressHeal8_AD" "uni_StressHealAD_tooltip" "uni_Air_supremacy_tooltip_1" "uni_DMG12DMGrec6ATK5_1" "uni_modes_B" 
+combat_skill: .id "unicorn_7" .level 2  .effect "uni_turn_1_100"
+
+combat_skill: .id "unicorn_7" .level 3 .type "ranged"  .atk 115%  .dmg -51% .crit -19% .launch 4321 .target ~1234 .can_be_riposted false .ignore_stealth True .valid_modes unicornA .effect "unicorn_ignore_stealth_guard" "unicorn_skill_tooltip_7_2" "uni_Heal35_DMGbok" "uni_StressHeal12_AD" "uni_StressHealAD2_tooltip" "uni_Air_supremacy_tooltip_2" "uni_DMG20DMGrec10ATK10_1" "uni_modes_B" 
+combat_skill: .id "unicorn_7" .level 3  .effect "uni_turn_1_100"
+
+combat_skill: .id "unicorn_7" .level 4 .type "ranged"  .atk 120%  .dmg -48% .crit -17% .launch 4321 .target ~1234 .can_be_riposted false .ignore_stealth True .valid_modes unicornA .effect "unicorn_ignore_stealth_guard" "unicorn_skill_tooltip_7_2" "uni_Heal35_DMGbok" "uni_StressHeal12_AD" "uni_StressHealAD2_tooltip" "uni_Air_supremacy_tooltip_2" "uni_DMG20DMGrec10ATK10_1" "uni_modes_B" 
+combat_skill: .id "unicorn_7" .level 4  .effect "uni_turn_1_100"
+
+
+//移动
+combat_move_skill: .id "unicorn_move" .level 0 .type "move" .move 2 2 .launch 4321  .effect "uni_modes_A"  "uni_Heal35_death_2" "uni_Heal35_death_1" "uni_Heal35_death_3"
+
+//反击
+riposte_skill: .id "riposte1" .level 0 .type "melee" .atk 110% .dmg -50% .crit 0% .launch 4321 .target 1234  .is_crit_valid True
+
+//标签id重型或者轻型
+tag: .id "heavy"
+//标签id信教或者不信
+tag: .id "religious"
+//标签id受到何种建筑加成
+tag: .id "altar_of_light"
+tag: .id "outsiders_bonfire"
+
+//额外战利品
+extra_battle_loot: .code "unicorn_loot_1" .count 1
+extra_curio_loot: .code "unicorn_loot_1" .count 1
+
+//不能同队
+incompatible_party_member: .id unicorn_limit .hero_tag unicorn
+//死亡效果
+death_reaction: .target_allies true .target_enemies false .effects "unicorn_Last_Gift"
+//死门
+deaths_door: .buffs deathsdoorACCDebuff deathsdoorDMGLowDebuff deathsdoorDMGHighDebuff deathsdoorSPDDebuff deathsdoorSRDebuff .recovery_buffs mortalityACCDebuff mortalityDMGLowDebuff mortalityDMGHighDebuff mortalitySPDDebuff mortalitySRDebuff .recovery_heart_attack_buffs heartattackACCDebuff heartattackDMGLowDebuff heartattackDMGHighDebuff heartattackSPDDebuff heartattackSRDebuff
+//推荐站位
+controlled: .target_rank 4
+//美德与痛苦的几率
+overstressed_modifier: .override_trait_type_ids unicorn_Virtue .override_trait_type_chances 0.25
+overstressed_modifier: .override_trait_type_ids unicorn_Affliction .override_trait_type_chances 0.75
+//英雄编号
+id_index: .index 1587
+//技能个数
+skill_selection: .can_select_combat_skills false .number_of_selected_combat_skills_max 7
+//可用的城镇活动
+activity_modifier: .override_valid_activity_ids meditation prayer treatment disease_treatment .override_stress_removal_amount_low 100 .override_stress_removal_amount_high 100
+
+//不兼容的怪癖（一行十个）
+quirk_modifier: .incompatible_class_ids Nagato_vow
+
+//模式
+//A起手模式（战斗结束后进入的形态，第一回合才有的形态）（combat动画）
+mode: .id unicornA .is_raid_default true
+//B冷却模式（A后的形态）（combat1动画）
+mode: .id unicornB .battle_complete_combat_skill_id unicorn_move
+//C常规模式（只能从B进入）（combat动画）
+mode: .id unicornC0 .battle_complete_combat_skill_id unicorn_move
+mode: .id unicornC1 .battle_complete_combat_skill_id unicorn_move
+mode: .id unicornC2 .battle_complete_combat_skill_id unicorn_move
+mode: .id unicornC3 .battle_complete_combat_skill_id unicorn_move
+mode: .id unicornC4 .battle_complete_combat_skill_id unicorn_move
+//D毁灭模式（只能从B进入）（combat2动画）
+mode: .id unicornD0 .battle_complete_combat_skill_id unicorn_move
+mode: .id unicornD1 .battle_complete_combat_skill_id unicorn_move
+mode: .id unicornD2 .battle_complete_combat_skill_id unicorn_move
+mode: .id unicornD3 .battle_complete_combat_skill_id unicorn_move
+mode: .id unicornD4 .battle_complete_combat_skill_id unicorn_move
+
+//初始技能/怪癖/扎营技能数量
+generation: .is_generation_enabled true .number_of_positive_quirks_min 1 .number_of_positive_quirks_max 2 .number_of_negative_quirks_min 1 .number_of_negative_quirks_max 2 .number_of_class_specific_camping_skills 4 .number_of_shared_camping_skills 0 .number_of_random_combat_skills 7 .number_of_cards_in_deck 6 .card_chance 1.0

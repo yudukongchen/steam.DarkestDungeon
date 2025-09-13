@@ -1,0 +1,29 @@
+commonfx: .deathfx death_medium
+
+weapon: .name "unicorn_weapon_0" .icon "unicorn_weapon_0.png"
+weapon: .name "unicorn_weapon_1" .icon "unicorn_weapon_1.png"
+weapon: .name "unicorn_weapon_2" .icon "unicorn_weapon_2.png"
+weapon: .name "unicorn_weapon_3" .icon "unicorn_weapon_3.png"
+weapon: .name "unicorn_weapon_4" .icon "unicorn_weapon_4.png"
+
+armour: .name "unicorn_armour_0" .icon "unicorn_armour_0.png"
+armour: .name "unicorn_armour_1" .icon "unicorn_armour_1.png"
+armour: .name "unicorn_armour_2" .icon "unicorn_armour_2.png"
+armour: .name "unicorn_armour_3" .icon "unicorn_armour_3.png"
+armour: .name "unicorn_armour_4" .icon "unicorn_armour_4.png"
+
+combat_skill: .id "unicorn_1" .icon "1" .anim "attack_skill1" .targchestfx "blood_splatter" .area_pos_offset 100 0 .target_area_pos_offset -200 
+combat_skill: .id "unicorn_2" .icon "2" .anim "attack_skill3"
+combat_skill: .id "unicorn_3" .icon "3" .anim "attack_skill2" .targfx "divine_grace_target"
+combat_skill: .id "unicorn_4" .icon "4" .anim "attack_skill4"
+combat_skill: .id "unicorn_5" .icon "5" .anim "attack_skill2"
+combat_skill: .id "unicorn_6" .icon "6" .anim "attack_skill6"
+combat_skill: .id "unicorn_7" .icon "7" .anim "attack_skill7" .targchestfx "blood_splatter" .area_pos_offset 100 0 .target_area_pos_offset -200 
+
+
+//移动动画
+combat_move_skill: .id "unicorn_move" .icon "generic_move" .anim "idle"
+//反击动画
+riposte_skill: .id "unicorn_riposte1" .anim "attack_skill4"
+//攻击队友动画
+act_out_display: .attack_friendly_anim "attack_skill4"

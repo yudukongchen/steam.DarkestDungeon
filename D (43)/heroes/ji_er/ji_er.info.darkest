@@ -1,0 +1,115 @@
+resistances: .stun 50% .poison 30% .bleed 30% .disease 30% .move 10% .debuff 30% .death_blow 50% .trap 40%
+
+crit: .effects "gele_critBUFF"
+
+weapon: .name "ji_er_weapon_0" .atk 0% .dmg 6 10 .crit 4% .spd 6
+weapon: .name "ji_er_weapon_1" .atk 0% .dmg 7 12 .crit 5% .spd 6 .upgradeRequirementCode 0
+weapon: .name "ji_er_weapon_2" .atk 0% .dmg 8 13 .crit 6% .spd 7 .upgradeRequirementCode 1
+weapon: .name "ji_er_weapon_3" .atk 0% .dmg 9 15 .crit 7% .spd 8 .upgradeRequirementCode 2
+weapon: .name "ji_er_weapon_4" .atk 0% .dmg 11 17 .crit 8% .spd 9 .upgradeRequirementCode 3
+armour: .name "ji_er_armour_0" .def 5%  .prot 0 .hp 28 .spd 0
+armour: .name "ji_er_armour_1" .def 10% .prot 0 .hp 32 .spd 0 .upgradeRequirementCode 0
+armour: .name "ji_er_armour_2" .def 15% .prot 0 .hp 35 .spd 0 .upgradeRequirementCode 1
+armour: .name "ji_er_armour_3" .def 20% .prot 0 .hp 40 .spd 0 .upgradeRequirementCode 2
+armour: .name "ji_er_armour_4" .def 25% .prot 0 .hp 45 .spd 0 .upgradeRequirementCode 3
+
+combat_skill: .id "collect_bounty" .level 0 .type "melee" .atk 90%  .dmg 15% .crit 6% .move 1 0 .launch 21 .target 123 .is_crit_valid True .valid_modes geleTA .ignore_stealth true .effect "gele_man_cribuff" "gele_hp100_dmgbuff"
+combat_skill: .id "collect_bounty" .level 1 .type "melee" .atk 95%  .dmg 15% .crit 7% .move 1 0 .launch 21 .target 123 .is_crit_valid True .valid_modes geleTA .ignore_stealth true .effect "gele_man_cribuff" "gele_hp100_dmgbuff"
+combat_skill: .id "collect_bounty" .level 2 .type "melee" .atk 100% .dmg 15% .crit 8% .move 1 0 .launch 21 .target 123 .is_crit_valid True .valid_modes geleTA .ignore_stealth true .effect "gele_man_cribuff" "gele_hp100_dmgbuff"
+combat_skill: .id "collect_bounty" .level 3 .type "melee" .atk 105% .dmg 15% .crit 9% .move 1 0 .launch 21 .target 123 .is_crit_valid True .valid_modes geleTA .ignore_stealth true .effect "gele_man_cribuff" "gele_hp100_dmgbuff"
+combat_skill: .id "collect_bounty" .level 4 .type "melee" .atk 110% .dmg 15% .crit 10% .move 1 0 .launch 21 .target 123 .is_crit_valid True .valid_modes geleTA .ignore_stealth true .effect "gele_man_cribuff" "gele_hp100_dmgbuff"
+
+combat_skill: .id "come_hither" .level 0 .type "ranged" .atk 90%  .dmg -80% .crit 0% .launch 32 .target ~1234 .is_crit_valid True .valid_modes geleTA .effect "BH Mark Debuff 1" "gele_man_cribuff" "gele_hp100_dmgbuff""ji_er_skill_2_add"
+combat_skill: .id "come_hither" .level 1 .type "ranged" .atk 95%  .dmg -80% .crit 1% .launch 32 .target ~1234 .is_crit_valid True .valid_modes geleTA .effect "BH Mark Debuff 2" "gele_man_cribuff" "gele_hp100_dmgbuff""ji_er_skill_2_add"
+combat_skill: .id "come_hither" .level 2 .type "ranged" .atk 100%  .dmg -80% .crit 2% .launch 32 .target ~1234 .is_crit_valid True .valid_modes geleTA .effect "BH Mark Debuff 3" "gele_man_cribuff" "gele_hp100_dmgbuff""ji_er_skill_2_add"
+combat_skill: .id "come_hither" .level 3 .type "ranged" .atk 105% .dmg -80% .crit 3% .launch 32 .target ~1234 .is_crit_valid True .valid_modes geleTA .effect "BH Mark Debuff 4" "gele_man_cribuff" "gele_hp100_dmgbuff""ji_er_skill_2_add"
+combat_skill: .id "come_hither" .level 4 .type "ranged" .atk 110% .dmg -80% .crit 4% .launch 32 .target ~1234 .is_crit_valid True .valid_modes geleTA .effect "BH Mark Debuff 5" "gele_man_cribuff" "gele_hp100_dmgbuff""ji_er_skill_2_add"
+
+combat_skill: .id "flashbang" .level 0 .type "ranged" .atk 90%  .dmg 0% .crit 6%.move 0 1  .launch 43 .target 234 .is_crit_valid True .valid_modes geleTA .effect "gele_man_cribuff" "gele_hp100_dmgbuff" "Caltrops Prey Debuff 1"
+combat_skill: .id "flashbang" .level 1 .type "ranged" .atk 95%  .dmg 0% .crit 7%.move 0 1  .launch 43 .target 234 .is_crit_valid True .valid_modes geleTA .effect "gele_man_cribuff" "gele_hp100_dmgbuff" "Caltrops Prey Debuff 2"
+combat_skill: .id "flashbang" .level 2 .type "ranged" .atk 100% .dmg 0% .crit 8%.move 0 1  .launch 43 .target 234 .is_crit_valid True .valid_modes geleTA .effect "gele_man_cribuff" "gele_hp100_dmgbuff" "Caltrops Prey Debuff 3"
+combat_skill: .id "flashbang" .level 3 .type "ranged" .atk 105% .dmg 0% .crit 9%.move 0 1  .launch 43 .target 234 .is_crit_valid True .valid_modes geleTA .effect "gele_man_cribuff" "gele_hp100_dmgbuff" "Caltrops Prey Debuff 4"
+combat_skill: .id "flashbang" .level 4 .type "ranged" .atk 110% .dmg 0% .crit 10%.move 0 1 .launch 43 .target 234 .is_crit_valid True .valid_modes geleTA .effect "gele_man_cribuff" "gele_hp100_dmgbuff" "Caltrops Prey Debuff 5"
+
+
+combat_skill: .id "uppercut" .level 0 .launch 4321 .target .required_performer_hp_range 0 0.40   .geleTA_effects "ji_er_other_Hpdmg1""ji_er_speed""gele_SwitchStyle_B" "gele_hot4""ji_er_Other_DotStress1".valid_modes geleTA geleTB
+combat_skill: .id "uppercut" .level 1 .launch 4321 .target .required_performer_hp_range 0 0.45   .geleTA_effects "ji_er_other_Hpdmg1""ji_er_speed""gele_SwitchStyle_B" "gele_hot5""ji_er_Other_DotStress1".valid_modes geleTA geleTB
+combat_skill: .id "uppercut" .level 2 .launch 4321 .target .required_performer_hp_range 0 0.50   .geleTA_effects "ji_er_other_Hpdmg2""ji_er_speed""gele_SwitchStyle_B" "gele_hot5""ji_er_Other_DotStress1".valid_modes geleTA geleTB
+combat_skill: .id "uppercut" .level 3 .launch 4321 .target .required_performer_hp_range 0 0.55   .geleTA_effects "ji_er_other_Hpdmg3""ji_er_speed""gele_SwitchStyle_B" "gele_hot6""ji_er_Other_DotStress1".valid_modes geleTA geleTB
+combat_skill: .id "uppercut" .level 4 .launch 4321 .target .required_performer_hp_range 0 0.60   .geleTA_effects "ji_er_other_Hpdmg4""ji_er_speed""gele_SwitchStyle_B" "gele_hot7""ji_er_Other_DotStress1".valid_modes geleTA geleTB
+
+
+combat_skill: .id "uppercut" .level 0  .geleTB_effects"ji_er_loot_1""ji_er_Cure_disease""gele_SwitchStyle_A" .valid_modes geleTA geleTB  .anim attack_point
+combat_skill: .id "uppercut" .level 1  .geleTB_effects"ji_er_loot_1""ji_er_Cure_disease""gele_SwitchStyle_A" .valid_modes geleTA geleTB .anim attack_point
+combat_skill: .id "uppercut" .level 2  .geleTB_effects"ji_er_loot_1""ji_er_Cure_disease""gele_SwitchStyle_A" .valid_modes geleTA geleTB .anim attack_point
+combat_skill: .id "uppercut" .level 3  .geleTB_effects"ji_er_loot_1""ji_er_Cure_disease""gele_SwitchStyle_A" .valid_modes geleTA geleTB .anim attack_point
+combat_skill: .id "uppercut" .level 4  .geleTB_effects"ji_er_loot_1""ji_er_Cure_disease""gele_SwitchStyle_A" .valid_modes geleTA geleTB .anim attack_point
+
+combat_skill: .id "uppercut" .level 0 .effect "ji_er Daze CD""ji_er_initiative""gele_quirk_4""gele_quirk_3""gele_quirk_2""gele_quirk_1".per_battle_limit 2
+combat_skill: .id "uppercut" .level 1 .effect "ji_er Daze CD""ji_er_initiative""gele_quirk_4""gele_quirk_3""gele_quirk_2""gele_quirk_1".per_battle_limit 2
+combat_skill: .id "uppercut" .level 2 .effect "ji_er Daze CD""ji_er_initiative""gele_quirk_4""gele_quirk_3""gele_quirk_2""gele_quirk_1".per_battle_limit 2
+combat_skill: .id "uppercut" .level 3 .effect "ji_er Daze CD""ji_er_initiative""gele_quirk_4""gele_quirk_3""gele_quirk_2""gele_quirk_1".per_battle_limit 2
+combat_skill: .id "uppercut" .level 4 .effect "ji_er Daze CD""ji_er_initiative""gele_quirk_4""gele_quirk_3""gele_quirk_2""gele_quirk_1".per_battle_limit 2
+
+
+combat_skill: .id "ji_er_skill_1" .level 0 .type "ranged" .atk 105%  .dmg -25% .crit 8% .launch 4321 .target ~1234 .is_crit_valid True .valid_modes geleTB .effect  "gele_SwitchStyle_A" "gele_tagKiller" "gele_bledKiller" "gele_poiKiller" "gele_stunKiller" "gele_guded_Killer" "gele_gudin_Killer" "gele_steal_Killer"
+combat_skill: .id "ji_er_skill_1" .level 1 .type "ranged" .atk 110%  .dmg -25% .crit 9% .launch 4321 .target ~1234 .is_crit_valid True .valid_modes geleTB .effect  "gele_SwitchStyle_A" "gele_tagKiller" "gele_bledKiller" "gele_poiKiller" "gele_stunKiller" "gele_guded_Killer" "gele_gudin_Killer" "gele_steal_Killer"
+combat_skill: .id "ji_er_skill_1" .level 2 .type "ranged" .atk 115%  .dmg -25% .crit 10% .launch 4321 .target ~1234 .is_crit_valid True .valid_modes geleTB .effect  "gele_SwitchStyle_A" "gele_tagKiller" "gele_bledKiller" "gele_poiKiller" "gele_stunKiller" "gele_guded_Killer" "gele_gudin_Killer" "gele_steal_Killer"
+combat_skill: .id "ji_er_skill_1" .level 3 .type "ranged" .atk 120% .dmg -25% .crit 12% .launch 4321 .target ~1234 .is_crit_valid True .valid_modes geleTB .effect "gele_SwitchStyle_A" "gele_tagKiller" "gele_bledKiller" "gele_poiKiller" "gele_stunKiller" "gele_guded_Killer" "gele_gudin_Killer" "gele_steal_Killer"
+combat_skill: .id "ji_er_skill_1" .level 4 .type "ranged" .atk 125% .dmg -25% .crit 14% .launch 4321 .target ~1234 .is_crit_valid True .valid_modes geleTB .effect "gele_SwitchStyle_A" "gele_tagKiller" "gele_bledKiller" "gele_poiKiller" "gele_stunKiller" "gele_guded_Killer" "gele_gudin_Killer" "gele_steal_Killer"
+
+combat_skill: .id "ji_er_skill_1" .level 0 .effect"ji_er_tooltip_5""ji_er Dis Daze""ji_er_tooltip_105"
+combat_skill: .id "ji_er_skill_1" .level 1 .effect"ji_er_tooltip_5""ji_er Dis Daze""ji_er_tooltip_105"
+combat_skill: .id "ji_er_skill_1" .level 2 .effect"ji_er_tooltip_5""ji_er Dis Daze""ji_er_tooltip_105"
+combat_skill: .id "ji_er_skill_1" .level 3 .effect"ji_er_tooltip_5""ji_er Dis Daze""ji_er_tooltip_105"
+combat_skill: .id "ji_er_skill_1" .level 4 .effect"ji_er_tooltip_5""ji_er Dis Daze""ji_er_tooltip_105"
+
+combat_skill: .id "ji_er_skill_2" .level 0 .type "ranged" .atk 105%  .dmg -80% .crit 7%  .launch 4321 .target ~1234 .is_crit_valid True .valid_modes geleTB .effect "ji_er Stun 1"  "gele_JYdmgbuff1" "gele_SwitchStyle_A""ji_erBleed1" "ji_erPoison1""gele_HealselfJY""ji_er Dis Daze"
+combat_skill: .id "ji_er_skill_2" .level 1 .type "ranged" .atk 110% .dmg -80% .crit 8%  .launch 4321 .target ~1234 .is_crit_valid True .valid_modes geleTB .effect "ji_er Stun 2" "gele_JYdmgbuff2" "gele_SwitchStyle_A""ji_erBleed2" "ji_erPoison2""gele_HealselfJY""ji_er Dis Daze"
+combat_skill: .id "ji_er_skill_2" .level 2 .type "ranged" .atk 115% .dmg -80% .crit 9%  .launch 4321 .target ~1234 .is_crit_valid True .valid_modes geleTB .effect "ji_er Stun 3" "gele_JYdmgbuff3" "gele_SwitchStyle_A""ji_erBleed3" "ji_erPoison3""gele_HealselfJY""ji_er Dis Daze"
+combat_skill: .id "ji_er_skill_2" .level 3 .type "ranged" .atk 120% .dmg -80% .crit 10%  .launch 4321 .target ~1234 .is_crit_valid True .valid_modes geleTB .effect "ji_er Stun 4"  "gele_JYdmgbuff4" "gele_SwitchStyle_A""ji_erBleed4" "ji_erPoison4""gele_HealselfJY""ji_er Dis Daze"
+combat_skill: .id "ji_er_skill_2" .level 4 .type "ranged" .atk 125% .dmg -80% .crit 11% .launch 4321 .target ~1234 .is_crit_valid True .valid_modes geleTB .effect "ji_er Stun 5"   "gele_JYdmgbuff5" "gele_SwitchStyle_A""ji_erBleed5" "ji_erPoison5""gele_HealselfJY""ji_er Dis Daze"
+
+combat_skill: .id "ji_er_skill_2" .level 0 .effect"ji_er_tooltip_6""ji_er_tooltip_105"
+combat_skill: .id "ji_er_skill_2" .level 1 .effect"ji_er_tooltip_6""ji_er_tooltip_105"
+combat_skill: .id "ji_er_skill_2" .level 2 .effect"ji_er_tooltip_6""ji_er_tooltip_105"
+combat_skill: .id "ji_er_skill_2" .level 3 .effect"ji_er_tooltip_6""ji_er_tooltip_105"
+combat_skill: .id "ji_er_skill_2" .level 4 .effect"ji_er_tooltip_6""ji_er_tooltip_105"
+
+combat_skill: .id "ji_er_skill_3" .level 0 .type "ranged" .atk 500% .dmg 100% .crit 12% .launch 4321 .target 1234 .is_crit_valid True .valid_modes geleTB .ignore_protection true .ignore_guard true .effect "gele_SwitchStyle_A" "gele_SwitchStyle_A" "gele_tagKiller" "gele_bledKiller" "gele_poiKiller" "gele_stunKiller" "gele_guded_Killer" "gele_gudin_Killer" "gele_steal_Killer""ji_er_Other_DotStress1".is_stall_invalidating false
+combat_skill: .id "ji_er_skill_3" .level 1 .type "ranged" .atk 500% .dmg 105% .crit 14% .launch 4321 .target 1234 .is_crit_valid True .valid_modes geleTB .ignore_protection true .ignore_guard true .effect "gele_SwitchStyle_A" "gele_SwitchStyle_A" "gele_tagKiller" "gele_bledKiller" "gele_poiKiller" "gele_stunKiller" "gele_guded_Killer" "gele_gudin_Killer" "gele_steal_Killer""ji_er_Other_DotStress1".is_stall_invalidating false
+combat_skill: .id "ji_er_skill_3" .level 2 .type "ranged" .atk 500% .dmg 110% .crit 16% .launch 4321 .target 1234 .is_crit_valid True .valid_modes geleTB .ignore_protection true .ignore_guard true .effect "gele_SwitchStyle_A" "gele_SwitchStyle_A" "gele_tagKiller" "gele_bledKiller" "gele_poiKiller" "gele_stunKiller" "gele_guded_Killer" "gele_gudin_Killer" "gele_steal_Killer""ji_er_Other_DotStress1".is_stall_invalidating false
+combat_skill: .id "ji_er_skill_3" .level 3 .type "ranged" .atk 500% .dmg 115% .crit 18% .launch 4321 .target 1234 .is_crit_valid True .valid_modes geleTB .ignore_protection true .ignore_guard true .effect "gele_SwitchStyle_A" "gele_SwitchStyle_A" "gele_tagKiller" "gele_bledKiller" "gele_poiKiller" "gele_stunKiller" "gele_guded_Killer" "gele_gudin_Killer" "gele_steal_Killer""ji_er_Other_DotStress1".is_stall_invalidating false
+combat_skill: .id "ji_er_skill_3" .level 4 .type "ranged" .atk 500% .dmg 120% .crit 20% .launch 4321 .target 1234 .is_crit_valid True .valid_modes geleTB .ignore_protection true .ignore_guard true .effect "gele_SwitchStyle_A" "gele_SwitchStyle_A" "gele_tagKiller" "gele_bledKiller" "gele_poiKiller" "gele_stunKiller" "gele_guded_Killer" "gele_gudin_Killer" "gele_steal_Killer""ji_er_Other_DotStress1".is_stall_invalidating false
+
+combat_skill: .id "ji_er_skill_3" .level 0 .effect"ji_er_tooltip_7""ji_er Dis Daze""ji_er_tooltip_105"
+combat_skill: .id "ji_er_skill_3" .level 1 .effect"ji_er_tooltip_7""ji_er Dis Daze""ji_er_tooltip_105"
+combat_skill: .id "ji_er_skill_3" .level 2 .effect"ji_er_tooltip_7""ji_er Dis Daze""ji_er_tooltip_105"
+combat_skill: .id "ji_er_skill_3" .level 3 .effect"ji_er_tooltip_7""ji_er Dis Daze""ji_er_tooltip_105"
+combat_skill: .id "ji_er_skill_3" .level 4 .effect"ji_er_tooltip_7""ji_er Dis Daze""ji_er_tooltip_105"
+
+combat_move_skill: .id "move" .level 0 .type "move" .move 1 1 .launch 4321
+
+
+mode: .id geleTA .is_raid_default true
+mode: .id geleTB .is_raid_default true
+
+
+hp_reaction: .hp_ratio 0.7 .is_under true .effects "gele_hp70_dmgbuff"
+hp_reaction: .hp_ratio 0.5 .is_under true .effects "gele_hp50_dmgbuff"
+hp_reaction: .hp_ratio 0.3 .is_under true .effects "gele_hp30_dmgbuff"
+
+tag: .id "light"
+tag: .id "non-religious"
+tag: .id "outsiders_bonfire"
+
+incompatible_party_member: .id ji_er_limit .hero_tag ji_er
+
+deaths_door: .buffs .recovery_heart_attack_buffs heartattackACCDebuff heartattackDMGLowDebuff heartattackDMGHighDebuff heartattackSPDDebuff heartattackSRDebuff.enter_effects"gele_SwitchStyle_B""ji_er_Cure""ji_er_death_door_1""ji_er_death_door_2""ji_er_death_door_3""ji_er_hp_block"
+controlled: .target_rank 1
+id_index: .index 5112
+skill_selection: .can_select_combat_skills false .number_of_selected_combat_skills_max 7
+generation: .is_generation_enabled true .number_of_positive_quirks_min 0 .number_of_positive_quirks_max 0 .number_of_negative_quirks_min 0 .number_of_negative_quirks_max 0 .number_of_class_specific_camping_skills 2 .number_of_shared_camping_skills 1 .number_of_random_combat_skills 7 .number_of_cards_in_deck 2 .card_chance 1.0
+
+overstressed_modifier: .override_trait_type_ids ji_er_virtue .override_trait_type_chances 0.25
+overstressed_modifier: .override_trait_type_ids ji_er_affliction .override_trait_type_chances 0.75

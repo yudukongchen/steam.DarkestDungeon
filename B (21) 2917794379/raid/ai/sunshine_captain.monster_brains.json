@@ -1,0 +1,78 @@
+{
+	"monster_brains": [{
+			"id": "drowned_anchored",
+			"skill_cooldowns": [],
+			"skill_selection_desires": [{
+				"type": "specific_skill",
+				"data": {
+					"base_chance": 1.0,
+					"combat_skill_id": "sunshine_grapple"
+				}
+			}],
+			"target_selection_desires": [{
+				"type": "random_target",
+				"data": {
+					"base_chance": 1.0,
+					"specific_combat_skill_id": "",
+					"is_exclusive_desire": false,
+					"is_enemy_target_desire": true,
+					"is_friendly_target_desire": true
+				}
+			}],
+			"bonus_initiative_desires": []
+		},
+		{
+			"id": "sunshine_anchor",
+			"skill_cooldowns": [],
+			"skill_selection_desires": [{
+					"type": "fill_ally_captor_empty_skill",
+					"data": {
+						"base_chance": 10000.0,
+						"can_target_deaths_door": false,
+						"can_target_last_hero": false,
+						"first_initiative_only": true
+					}
+				},
+				{
+					"type": "specific_skill",
+					"data": {
+						"base_chance": 1.0,
+						"combat_skill_id": "sunshine_grapple"
+					}
+				},
+				{
+					"type": "performing_turn_skill",
+					"data": {
+						"base_chance": -100000000.0,
+						"combat_skill_id": "anchor_grapple",
+						"performing_turn": 1
+					}
+				}
+			],
+			"target_selection_desires": [{
+					"type": "fill_ally_captor_empty_target",
+					"data": {
+						"base_chance": 100.0,
+						"specific_combat_skill_id": "anchor_grapple",
+						"is_exclusive_desire": true,
+						"is_enemy_target_desire": true,
+						"is_friendly_target_desire": false,
+						"can_target_deaths_door": false,
+						"can_target_last_hero": false
+					}
+				},
+				{
+					"type": "random_target",
+					"data": {
+						"base_chance": 1.0,
+						"specific_combat_skill_id": "",
+						"is_exclusive_desire": false,
+						"is_enemy_target_desire": true,
+						"is_friendly_target_desire": true
+					}
+				}
+			],
+			"bonus_initiative_desires": []
+		}
+	]
+}

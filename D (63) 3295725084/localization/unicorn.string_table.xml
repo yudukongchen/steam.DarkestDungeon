@@ -1,0 +1,2050 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<root>
+  <language id="english">
+  </language>
+  <language id="schinese">
+	<!-- <英雄>// -->
+	<entry id="hero_class_name_Shinano"><![CDATA[信浓]]></entry>
+	<entry id="hero_class_name_unicorn"><![CDATA[独角兽]]></entry>
+    <entry id="str_dlc_title_unicorn"><![CDATA[独角兽]]></entry>
+    <entry id="str_confirm_dlc_details_unicorn"><![CDATA[“独角兽”添加新英雄:探险家们在海湾的最深处发现了一颗璀璨的蓝色方石，就在你将其拿起端详时，方石突然发出耀眼的光芒！
+	当光芒散去，一位陌生的少女出现在了你的眼前，她还称呼你为……哥哥？]]></entry>
+    <entry id="str_confirm_dlc_unicorn"><![CDATA[是否启用“独角兽”?]]></entry>
+    <entry id="str_confirm_dlc_unicorn_yes"><![CDATA[启用]]></entry>
+    <entry id="str_confirm_dlc_unicorn_no"><![CDATA[取消]]></entry>
+    <!-- <工会描述>// -->
+	<entry id="action_verbose_body_guild_unicorn"><![CDATA[	据独角兽说，其职业是“见习神官”，但她使用的技艺却超出了这个时代所有人对神官的理解。
+	除了基本的术法，也有人见过她召唤钢铁巨鸟在天空中呼啸而过，而那些提着火铳小刀的强盗土匪只能高呼“这是神罚”随后葬身在爆炸中。
+	
+	Q-302-MI：
+	从已观测到的心智魔方与舰装的相互影响中，试图以可控并且稳定的方式寻找……
+	
+	{colour_start|yellow}空域状态-制空权优势{colour_end}
+	全队：行动后{colour_start|stress}-8压力{colour_end}
+	{colour_start|yellow}空域状态-制空权确保{colour_end}
+	全队：行动后{colour_start|stress}-12压力{colour_end}]]></entry>
+	<!-- <铁匠描述>// -->
+	<entry id="action_verbose_body_blacksmith_unicorn"><![CDATA[	来自皇家海军的支援空母，却诞生自哈姆雷特，称呼领主为哥哥。
+	本应与这个世界毫无交集，心智魔方的到来让彼此的命运交错，而命定相遇之人终将于星空下相会。
+	如今，哈姆雷特镇的壁垒已经被打破，想必未来会有更多产物流入此处吧。
+	
+	D-718-MI：
+	心智魔方能够具象化人类对于某一事物的认知集合，如果能够……
+	
+	{colour_start|UNICORN}星屑{colour_end}
+	每层提高25%的再次行动几率，最多4层。
+	触发时{colour_start|healhp}治疗{colour_end}其他英雄8%生命，层数清零]]></entry>
+    <!-- <营地描述>// -->
+	<entry id="action_verbose_body_camping_trainer_unicorn"><![CDATA[	“这才是我想要的妹妹！”任何人见到独角兽时，都会发出类似的感慨。
+	外表柔弱惹人怜爱，内里坚韧值得依赖，从运输支援到空袭轰炸无所不能，让人忍不住想和她怀里的玩偶交换一下位置——顺便一提，这只玩偶的名字叫做“优酱”。]]></entry>
+	
+	<!-- <来访事件>// -->
+	<entry id="town_event_title_first_unicorn"><![CDATA[初次见面]]></entry>
+	<entry id="town_event_description_first_unicorn"><![CDATA[探险家们在海湾的最深处发现了一颗璀璨的蓝色方石，就在你将其拿起端详时，方石突然发出耀眼的光芒！
+	当光芒散去，一位陌生的少女出现在了你的眼前，她还称呼你为……哥哥？]]></entry>
+	
+	<entry id="town_event_title_unicorn_level_up"><![CDATA[独自练习]]></entry>
+	<entry id="town_event_description_unicorn_level_up"><![CDATA[独角兽似乎学会了更高级的神术？]]></entry>
+	
+	<entry id="town_event_title_unicorn_Resuscitation"><![CDATA[神秘的神官]]></entry>
+	<entry id="town_event_description_unicorn_Resuscitation"><![CDATA[小镇新来的那位神官可以复活死亡的佣兵，我们需要谨慎使用这股力量。
+	你可以从名单中选择一人，将其带回这个世界。]]></entry>
+	
+	<entry id="town_event_title_unicorn_Dream1"><![CDATA[遥远的梦.其一]]></entry>
+	<entry id="town_event_description_unicorn_Dream1"><![CDATA[与平日里做的任何梦境都不相同，无数记忆在脑中闪回，在这些动荡的画面中，是一些你从未见过的东西。
+	巨大的灯塔拔地而起，宏伟的建筑如积木堆叠错落，这里是港区，舰娘的家。]]></entry>
+	
+	<entry id="town_event_title_unicorn_Dream2"><![CDATA[遥远的梦.其二]]></entry>
+	<entry id="town_event_description_unicorn_Dream2"><![CDATA[无数的舰队正在集结，你看到独角兽正站在出击队列中。“为了哥哥……独角兽，要更勇敢些…”你正想说些什么，一道光从天而降，那是炮弹划破长空，带来了无尽的光和热。]]></entry>
+	
+	<entry id="town_event_title_unicorn_Dream3"><![CDATA[跨越烽烟战火]]></entry>
+	<entry id="town_event_description_unicorn_Dream3"><![CDATA[这次的梦比上次更加清晰，你看到部下们节节败退，你看到自己穿上装甲亲自作战，你看到黑色舰队淹没了一切。画面的最后，自那漆黑的大海上升起了一轮黑日，而后，毁灭与坍缩也蜂拥而至。]]></entry>
+	
+	<entry id="town_event_title_unicorn_Dream4"><![CDATA[终将于海上重逢]]></entry>
+	<entry id="town_event_description_unicorn_Dream4"><![CDATA[探险队这次有了新的发现，那是一个坚硬的蓝色方盒，被海浪裹挟冲上岸边，一只巨大的乌鸦叼走了它。
+	根据探险队的描述，你似乎在梦中见过那个盒子，里面装着一枚银色的戒指。]]></entry>
+	
+	<entry id="town_event_title_unicorn_Dream5"><![CDATA[奇怪的猫耳商贩]]></entry>
+	<entry id="town_event_description_unicorn_Dream5"><![CDATA[一个带着猫耳头蓬看不清面容的神秘商贩敲响了你的房门。
+	“指……领主大人，我这里有那只大乌鸦的情报喵。”]]></entry>
+	
+	
+	<entry id="str_UnicornCoin_Bark"><![CDATA[哇哦！]]></entry>
+	<entry id="str_UnicornCoin_Bark"><![CDATA[哇哦~！]]></entry>
+	<entry id="str_UnicornGem_Bark"><![CDATA[哇哦！]]></entry>
+	<entry id="str_UnicornGem_Bark"><![CDATA[哇哦~！]]></entry>
+	
+	
+	<entry id="str_inventory_title_estateUnicorn_Coin"><![CDATA[{colour_start|notable}物资{colour_end}]]></entry>
+	<entry id="str_inventory_description_estateUnicorn_Coin"><![CDATA[物资是港区的通用货币，给舰娘使用可以增加25%改造进度，也可以送给英雄]]></entry>
+	<entry id="str_inventory_title_estateUnicorn_Gem"><![CDATA[{colour_start|notable}红钻{colour_end}]]></entry>
+	<entry id="str_inventory_description_estateUnicorn_Gem"><![CDATA[红钻是港区的贵重货币，给舰娘使用可以增加50%改造进度，也可以送给英雄]]></entry>
+	
+	<entry id="str_inventory_title_supplyuni_b"><![CDATA[{colour_start|notable}户外补给包{colour_end}]]></entry>
+	<entry id="str_inventory_description_supplyuni_b"><![CDATA[包含了野外扎营的全部道具，可以当做柴火使用。
+	{colour_start|bleed}请不要在走廊或战斗中使用{colour_end}]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_100exp_tooltip"><![CDATA[{colour_start|notable}心情：非常开心{colour_end}
+	历练值+100%%]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_50exp_tooltip"><![CDATA[{colour_start|notable}心情：开心{colour_end}
+	历练值+50%%]]></entry>
+	
+	<!-- <技能名称>// -->
+	
+	<entry id="combat_skill_name_unicorn_unicorn_1"><![CDATA[小小的星之歌姬]]></entry>
+	<entry id="combat_skill_name_unicorn_unicorn_2"><![CDATA[祈愿的雪与梅]]></entry>
+    <entry id="combat_skill_name_unicorn_unicorn_3"><![CDATA[幸福乐章]]></entry>
+   	<entry id="combat_skill_name_unicorn_unicorn_4"><![CDATA[天使降临之夜]]></entry>
+	<entry id="combat_skill_name_unicorn_unicorn_5"><![CDATA[火力限制解除]]></entry>
+    <entry id="combat_skill_name_unicorn_unicorn_6"><![CDATA[护理时间]]></entry>
+   	<entry id="combat_skill_name_unicorn_unicorn_7"><![CDATA[悠久之翼]]></entry>
+    <entry id="combat_skill_name_unicorn_unicorn_move"><![CDATA[移动]]></entry>
+	
+	<!-- <升级技能树名称>// -->
+	
+    <entry id="upgrade_tree_name_unicorn.unicorn_1"><![CDATA[小小的星之歌姬]]></entry>
+    <entry id="upgrade_tree_name_unicorn.unicorn_2"><![CDATA[祈愿的雪与梅]]></entry>
+    <entry id="upgrade_tree_name_unicorn.unicorn_3"><![CDATA[幸福乐章]]></entry>
+	<entry id="upgrade_tree_name_unicorn.unicorn_4"><![CDATA[天使降临之夜]]></entry>
+	<entry id="upgrade_tree_name_unicorn.unicorn_5"><![CDATA[火力限制解除]]></entry>
+    <entry id="upgrade_tree_name_unicorn.unicorn_6"><![CDATA[护理时间]]></entry>
+   	<entry id="upgrade_tree_name_unicorn.unicorn_7"><![CDATA[悠久之翼]]></entry>
+	
+	<!-- <buff技能描述>// -->
+	
+   	<entry id="party_name_8560401"><![CDATA[辣条催更队]]></entry>
+   	<entry id="party_name_8560402"><![CDATA[辣条催更队]]></entry>
+   	<entry id="party_name_8560403"><![CDATA[辣条催更队]]></entry>
+   	<entry id="party_name_8560404"><![CDATA[辣条催更队]]></entry>
+   	<entry id="party_name_8560405"><![CDATA[辣条催更队]]></entry>
+   	<entry id="party_name_8560406"><![CDATA[辣条催更队]]></entry>
+	
+	<!-- <形态名称>// -->
+	
+	<entry id="str_skill_mode_info_unicornA"><![CDATA[{colour_start|notable}起手模式{colour_end}]]></entry>
+	<entry id="str_skill_mode_info_unicornB"><![CDATA[ ]]></entry>
+	<entry id="str_skill_mode_info_unicornC0"><![CDATA[ ]]></entry>
+	<entry id="str_skill_mode_info_unicornC1"><![CDATA[ ]]></entry>
+	<entry id="str_skill_mode_info_unicornC2"><![CDATA[ ]]></entry>
+	<entry id="str_skill_mode_info_unicornC3"><![CDATA[ ]]></entry>
+	<entry id="str_skill_mode_info_unicornC4"><![CDATA[ ]]></entry>
+	<entry id="str_skill_mode_info_unicornD0"><![CDATA[ ]]></entry>
+	<entry id="str_skill_mode_info_unicornD1"><![CDATA[ ]]></entry>
+	<entry id="str_skill_mode_info_unicornD2"><![CDATA[ ]]></entry>
+	<entry id="str_skill_mode_info_unicornD3"><![CDATA[ ]]></entry>
+	<entry id="str_skill_mode_info_unicornD4"><![CDATA[ ]]></entry>
+	
+	<!-- <武器护甲名称>// -->
+	
+	<entry id="unicorn_weapon_0"><![CDATA[「破损的木棒」]]></entry>
+	<entry id="unicorn_weapon_1"><![CDATA[「精致的法杖」]]></entry>
+    <entry id="unicorn_weapon_2"><![CDATA[「降魔六合杖」]]></entry>
+    <entry id="unicorn_weapon_3"><![CDATA[「般若奔雷杖」]]></entry>
+    <entry id="unicorn_weapon_4"><![CDATA[「+12精·天崩地裂般若奔雷杖」]]></entry>
+	
+    <entry id="upgrade_tree_name_unicorn.weapon"><![CDATA[法杖]]></entry>
+	
+    <entry id="unicorn_armour_0"><![CDATA[「邂逅」]]></entry>
+    <entry id="unicorn_armour_1"><![CDATA[「春之礼」]]></entry>
+    <entry id="unicorn_armour_2"><![CDATA[「憧憬的约会日」]]></entry>
+    <entry id="unicorn_armour_3"><![CDATA[「独角兽.改」]]></entry>
+    <entry id="unicorn_armour_4"><![CDATA[「梦想的纯白誓约」]]></entry>
+	
+    <entry id="upgrade_tree_name_unicorn.armour"><![CDATA[衣物]]></entry>
+	
+	<!-- <饰品名称>// -->
+   
+   
+   
+   <entry id="trinket_rarity_unicorn_try"><![CDATA[{colour_start|Kenshi_RAY}试做{colour_end}{colour_start|Kenshi_SP}舰装{colour_end}]]></entry>
+   <entry id="trinket_rarity_unicorn_META"><![CDATA[{colour_start|Kenshi_META}META{colour_end}{colour_start|Kenshi_SP}舰装{colour_end}]]></entry>
+   <entry id="trinket_rarity_unicorn_T0"><![CDATA[{colour_start|very_rare}传奇{colour_end}{colour_start|Kenshi_SP}舰装{colour_end}]]></entry>
+   <entry id="trinket_rarity_unicorn_T1"><![CDATA[{colour_start|rare}稀有{colour_end}{colour_start|Kenshi_SP}舰装{colour_end}]]></entry>
+   <entry id="trinket_rarity_unicorn_T2"><![CDATA[{colour_start|very_common}精良{colour_end}{colour_start|Kenshi_SP}舰装{colour_end}]]></entry>
+   <entry id="trinket_rarity_unicorn_T3"><![CDATA[{colour_start|common}普通{colour_end}{colour_start|Kenshi_SP}舰装{colour_end}]]></entry>
+   <entry id="trinket_rarity_unicorn_Muses"><![CDATA[{colour_start|Kenshi_MUSES}缪斯{colour_end}{colour_start|Kenshi_SP}舰装{colour_end}]]></entry>
+   <entry id="trinket_rarity_unicorn_research"><![CDATA[{colour_start|ancestral}研发{colour_end}{colour_start|Kenshi_SP}舰装{colour_end}]]></entry>
+   <entry id="trinket_rarity_unicorn_otherworld"><![CDATA[{colour_start|ancestral}异界{colour_end}{colour_start|Kenshi_SP}舰装{colour_end}]]></entry>
+   <entry id="trinket_rarity_unicorn_embers"><![CDATA[{colour_start|ancestral}余烬{colour_end}{colour_start|Kenshi_SP}舰装{colour_end}]]></entry>
+   <entry id="trinket_rarity_unicorn_Siren"><![CDATA[{colour_start|ancestral}塞壬{colour_end}{colour_start|Kenshi_SP}舰装{colour_end}]]></entry>
+   
+   
+   <entry id="str_inventory_title_trinketunicorn_Trinket_1"><![CDATA[彩云]]></entry>
+   <entry id="str_inventory_title_trinketunicorn_Trinket_2"><![CDATA[F6F地狱猫HVAR搭载型T0]]></entry>
+   <entry id="str_inventory_title_trinketunicorn_Trinket_3"><![CDATA[Ju-87;D-4T0]]></entry>
+   <entry id="str_inventory_title_trinketunicorn_Trinket_4"><![CDATA[飞龙]]></entry>
+   <entry id="str_inventory_title_trinketunicorn_Trinket_5"><![CDATA[星云舞裙]]></entry>
+   <entry id="str_inventory_title_trinketunicorn_Trinket_6"><![CDATA[重力舞鞋]]></entry>
+   <entry id="str_inventory_title_trinketunicorn_Trinket_7"><![CDATA[异世界冒险终端]]></entry>
+   <entry id="str_inventory_title_trinketunicorn_Trinket_8"><![CDATA[VF-17海盗中队]]></entry>
+   <entry id="str_inventory_title_trinketunicorn_Trinket_9"><![CDATA[试作舰载型FW-190;A-6/R6]]></entry>
+   <entry id="str_inventory_title_trinketunicorn_Trinket_10"><![CDATA[开拓者奖章]]></entry>
+   <entry id="str_inventory_title_trinketunicorn_Trinket_11"><![CDATA[液压弹射装置]]></entry>
+   <entry id="str_inventory_title_trinketunicorn_Trinket_12"><![CDATA[维修工具]]></entry>
+   <entry id="str_inventory_title_trinketunicorn_Trinket_13"><![CDATA[VH装甲钢板T0]]></entry>
+   <entry id="str_inventory_title_trinketunicorn_Trinket_14"><![CDATA[高性能舵机]]></entry>
+   <entry id="str_inventory_title_trinketunicorn_Trinket_15"><![CDATA[小海狸中队队徽]]></entry>
+   <entry id="str_inventory_title_trinketunicorn_Trinket_16"><![CDATA[归航信标]]></entry>
+   <entry id="str_inventory_title_trinketunicorn_Trinket_17"><![CDATA[灭火器]]></entry>
+   <entry id="str_inventory_title_trinketunicorn_Trinket_18"><![CDATA[海军迷彩]]></entry>
+   <entry id="str_inventory_title_trinketunicorn_Trinket_19"><![CDATA[誓约之戒]]></entry>
+   <entry id="str_inventory_title_trinketunicorn_Trinket_20"><![CDATA[机甲模型]]></entry>
+   <entry id="str_inventory_title_trinketunicorn_Trinket_21"><![CDATA[]]></entry>
+   <entry id="str_inventory_title_trinketunicorn_Trinket_22"><![CDATA[]]></entry>
+   <entry id="str_inventory_title_trinketunicorn_Trinket_23"><![CDATA[]]></entry>
+   <entry id="str_inventory_title_trinketunicorn_Trinket_24"><![CDATA[]]></entry>
+   
+   
+   <entry id="str_inventory_set_title_unicorn_set_1"><![CDATA[
+   {colour_start|Kenshi_SP}援护空袭{colour_end}]]></entry>
+   <entry id="str_inventory_set_title_unicorn_set_2"><![CDATA[
+   {colour_start|Kenshi_SP}开幕雷击{colour_end}]]></entry>
+   <entry id="str_inventory_set_title_unicorn_set_3"><![CDATA[
+   {colour_start|Kenshi_SP}演唱开始{colour_end}]]></entry>
+   <entry id="str_inventory_set_title_unicorn_set_4"><![CDATA[
+   {colour_start|Kenshi_SP}先锋中队{colour_end}]]></entry>
+   <entry id="str_inventory_set_title_unicorn_set_5"><![CDATA[
+   {colour_start|Kenshi_SP}舰体稳定性改装{colour_end}]]></entry>
+   <entry id="str_inventory_set_title_unicorn_set_6"><![CDATA[{colour_start|UNICORN}“这么…重要的…独角兽真的…可以吗…？”{colour_end}]]></entry>
+   
+   <entry id="str_inventory_set_title_unicorn_set_996"><![CDATA[{colour_start|notable}“…独角兽是乖孩子吧？有派上用场吧？”{colour_end}]]></entry>
+   <entry id="str_inventory_set_title_unicorn_set_997"><![CDATA[{colour_start|notable}“这么…重要的…独角兽真的…可以吗…？”{colour_end}]]></entry>
+   <entry id="str_inventory_set_title_unicorn_set_998"><![CDATA[{colour_start|notable}“独角兽的歌…要是能传达给每一个人就好了呢~”{colour_end}]]></entry>
+   <entry id="str_inventory_set_title_unicorn_set_999"><![CDATA[{colour_start|notable}“这孩子叫做优酱…是我的挚友喔…嘻嘻…”{colour_end}]]></entry>
+   
+   
+   <entry id="buff_stat_tooltip_upgrade_discount_unicorn_Tri_set_1"><![CDATA[命中时：{colour_start|bleed}流血{colour_end}4，持续5回合（165%%概率）
+   暴击时：目标{colour_start|bleed}流血{colour_end}抗性-500%%，2回合]]></entry>
+   <entry id="buff_stat_tooltip_upgrade_discount_unicorn_Tri_set_2"><![CDATA[+180%%伤害对满血敌人]]></entry>
+   <entry id="buff_stat_tooltip_upgrade_discount_unicorn_Tri_set_2_1"><![CDATA[-35%%受到的{colour_start|healhp}治疗{colour_end}量]]></entry>
+   <entry id="buff_stat_tooltip_upgrade_discount_unicorn_Tri_set_3"><![CDATA[免疫{colour_start|debuff}减益{colour_end}
+   友军技能：全队：受到{colour_start|healhp}治疗{colour_end}量+15%%，4回合]]></entry>
+   <entry id="buff_stat_tooltip_upgrade_discount_unicorn_Tri_set_4"><![CDATA[第一回合：+100%%暴击率]]></entry>
+   <entry id="buff_stat_tooltip_upgrade_discount_unicorn_Tri_set_5"><![CDATA[无法被暴击]]></entry>
+   <entry id="buff_stat_tooltip_upgrade_discount_unicorn_Tri_set_6"><![CDATA[{colour_start|UNICORN}“独角兽…会加油的…因为…最喜欢哥哥了”{colour_end}]]></entry>
+   
+   <entry id="buff_stat_tooltip_upgrade_discount_unicorn_trinket_1_1"><![CDATA[{colour_start|notable}“C6N1-B”{colour_end}]]></entry>
+   <entry id="buff_stat_tooltip_upgrade_discount_unicorn_trinket_1_2"><![CDATA[掠夺基础战利品的概率大幅增加
+   攻击：{colour_start|bleed}标记{colour_end}目标（5回合）]]></entry>
+   <entry id="buff_stat_tooltip_upgrade_discount_unicorn_trinket_2_1"><![CDATA[{colour_start|notable}“2”{colour_end}]]></entry>
+   <entry id="buff_stat_tooltip_upgrade_discount_unicorn_trinket_2_2"><![CDATA[+15精准/20%%伤害对体型1
+   +50%%{colour_start|stun}眩晕{colour_end}/{colour_start|debuff}减益{colour_end}技能概率]]></entry>
+   <entry id="buff_stat_tooltip_upgrade_discount_unicorn_trinket_2_3"><![CDATA[攻击：{colour_start|debuff}减益目标{colour_end}：-20%%{colour_start|stun}眩晕{colour_end}抗性（5回合）]]></entry>
+   <entry id="buff_stat_tooltip_upgrade_discount_unicorn_trinket_3_1"><![CDATA[{colour_start|notable}“3”{colour_end}]]></entry>
+   <entry id="buff_stat_tooltip_upgrade_discount_unicorn_trinket_4_1"><![CDATA[{colour_start|notable}“4”{colour_end}]]></entry>
+   <entry id="buff_stat_tooltip_upgrade_discount_unicorn_trinket_4_2"><![CDATA[+15精准/+25%%伤害/+5%%暴击]]></entry>
+   <entry id="buff_stat_tooltip_upgrade_discount_unicorn_trinket_5_1"><![CDATA[{colour_start|notable}“5”{colour_end}]]></entry>
+   <entry id="buff_stat_tooltip_upgrade_discount_unicorn_trinket_5_2"><![CDATA[所有英雄：{colour_start|healhp}治愈疾病{colour_end}]]></entry>
+   <entry id="buff_stat_tooltip_upgrade_discount_unicorn_trinket_6_1"><![CDATA[{colour_start|notable}“6”{colour_end}]]></entry>
+   <entry id="buff_stat_tooltip_upgrade_discount_unicorn_trinket_7_1"><![CDATA[{colour_start|notable}“7”{colour_end}]]></entry>
+   <entry id="buff_stat_tooltip_upgrade_discount_unicorn_trinket_7_2"><![CDATA[造成1伤害，触发3次]]></entry>
+   <entry id="buff_stat_tooltip_upgrade_discount_unicorn_trinket_7_3"><![CDATA[其他英雄：{colour_start|healhp}治疗{colour_end}1生命，触发3次]]></entry>
+   <entry id="buff_stat_tooltip_upgrade_discount_unicorn_trinket_8_1"><![CDATA[{colour_start|notable}“8”{colour_end}]]></entry>
+   <entry id="buff_stat_tooltip_upgrade_discount_unicorn_trinket_8_2"><![CDATA[+30%%伤害/+15精准/穿甲
+   攻击：{colour_start|buff}增益队伍：{colour_end}+15%%伤害（3回合）]]></entry>
+   <entry id="buff_stat_tooltip_upgrade_discount_unicorn_trinket_8_3"><![CDATA[击杀怪物：{colour_start|buff}增益自身：{colour_end}+1%%暴击（一场任务）]]></entry>
+   <entry id="buff_stat_tooltip_upgrade_discount_unicorn_trinket_9_1"><![CDATA[{colour_start|notable}“9”{colour_end}]]></entry>
+   <entry id="buff_stat_tooltip_upgrade_discount_unicorn_trinket_9_2"><![CDATA[永久反击
+   -50%%反击伤害]]></entry>
+   <entry id="buff_stat_tooltip_upgrade_discount_unicorn_trinket_10_1"><![CDATA[+3伤害/+10精准 远程技能]]></entry>
+   <entry id="buff_stat_tooltip_upgrade_discount_unicorn_trinket_11_1"><![CDATA[+25精准/-25%%伤害]]></entry>
+   <entry id="buff_stat_tooltip_upgrade_discount_unicorn_trinket_12_1"><![CDATA[永续{colour_start|healhp}愈合{colour_end} 4
+   受到的{colour_start|bleed}流血{colour_end}/{colour_start|blight}腐蚀{colour_end}量-50%%]]></entry>
+   <entry id="buff_stat_tooltip_upgrade_discount_unicorn_trinket_13_1"><![CDATA[{colour_start|notable}“你说这是谁专武？”{colour_end}]]></entry>
+   <entry id="buff_stat_tooltip_upgrade_discount_unicorn_trinket_14_1"><![CDATA[+10闪避
+   +50%%{colour_start|stun}眩晕{colour_end}抗性
+   +50%%闪避倍率]]></entry>
+   <entry id="buff_stat_tooltip_upgrade_discount_unicorn_trinket_15_1"><![CDATA[{colour_start|notable}“15”{colour_end}]]></entry>
+   <entry id="buff_stat_tooltip_upgrade_discount_unicorn_trinket_16_1"><![CDATA[{colour_start|notable}“16”{colour_end}]]></entry>
+   <entry id="buff_stat_tooltip_upgrade_discount_unicorn_trinket_17_1"><![CDATA[{colour_start|notable}“17”{colour_end}]]></entry>
+   <entry id="buff_stat_tooltip_upgrade_discount_unicorn_trinket_18_1"><![CDATA[{colour_start|notable}“18”{colour_end}]]></entry>
+   <entry id="buff_stat_tooltip_upgrade_discount_unicorn_trinket_19_1"><![CDATA[{colour_start|UNICORN_vow}“背负两人祈愿的未来抵达终点的证明”{colour_end}
+   独角兽装备时获得誓约特质]]></entry>
+   <entry id="buff_stat_tooltip_upgrade_discount_unicorn_trinket_19_2"><![CDATA[{colour_start|buff}全基础属性提高12%%{colour_end}]]></entry>
+   <entry id="buff_stat_tooltip_upgrade_discount_unicorn_trinket_21_1"><![CDATA[{colour_start|notable}“20”{colour_end}]]></entry>
+   <entry id="buff_stat_tooltip_upgrade_discount_unicorn_trinket_22_1"><![CDATA[{colour_start|notable}“20”{colour_end}]]></entry>
+   <entry id="buff_stat_tooltip_upgrade_discount_unicorn_trinket_23_1"><![CDATA[{colour_start|notable}“20”{colour_end}]]></entry>
+	
+	
+	<!-- <扎营技能名称>// -->
+	
+	<entry id="camping_skill_name_unicorn_campskill_1"><![CDATA[爱心便当]]></entry>
+	<entry id="camping_skill_name_unicorn_campskill_2"><![CDATA[可能性之兽]]></entry>
+	<entry id="camping_skill_name_unicorn_campskill_3"><![CDATA[清凉阅读时光]]></entry>
+	<entry id="camping_skill_name_unicorn_campskill_4"><![CDATA[独角兽的应援]]></entry>
+	
+	<!-- <扎营技能自定义描述>// -->
+	
+	<entry id="camping_skill_effect_loot_unicorn_loot_research"><![CDATA[获得一件饰品
+	概率获得{colour_start|ancestral}研发{colour_end}{colour_start|Kenshi_SP}舰装{colour_end}]]></entry>
+	
+	<!-- <怪癖自定义描述>// -->
+	
+	<entry id="str_quirk_name_unicorn_guardian_angel"><![CDATA[{colour_start|UNICORN_a}纯白的守护天使{colour_end}]]></entry>
+	<entry id="str_quirk_description_unicorn_guardian_angel"><![CDATA[免疫血病侵蚀；战斗结束时治疗濒死的队友；提
+	供空中侦查；每件舰装+5舰体完整度；位于队尾
+	获得减伤；危险时启动损害管制；第一回合无视
+	禁疗]]></entry>
+	
+	<entry id="str_quirk_name_unicorn_Gem25"><![CDATA[{colour_start|UNICORN_g}改造进度25% {colour_end}]]></entry>
+	<entry id="str_quirk_description_unicorn_Gem25"><![CDATA[+5%生命；+5%生命/压力治疗量；+10%愈合量
+	；暴击时治疗全队1生命]]></entry>
+	
+	<entry id="quirk_transition_unicorn_Gem25_to_unicorn_Gem50"><![CDATA[*改造成功，当前进度50% *]]></entry>
+	<entry id="quirk_transition_unicorn_Gem25_to_unicorn_Gem75"><![CDATA[*改造成功，当前进度75% *]]></entry>
+	
+	<entry id="str_quirk_name_unicorn_Gem50"><![CDATA[{colour_start|UNICORN_g}改造进度50% {colour_end}]]></entry>
+	<entry id="str_quirk_description_unicorn_Gem50"><![CDATA[+8%生命；+8%生命/压力治疗量；+13%愈合量
+	；暴击时治疗全队1生命]]></entry>
+	
+	<entry id="quirk_transition_unicorn_Gem50_to_unicorn_Gem75"><![CDATA[*改造成功，当前进度75% *]]></entry>
+	<entry id="quirk_transition_unicorn_Gem50_to_unicorn_Gem"><![CDATA[独角兽，改造完成了…这样就能帮上哥哥，还有大家更多的忙了…！]]></entry>
+	
+	<entry id="str_quirk_name_unicorn_Gem75"><![CDATA[{colour_start|UNICORN_g}改造进度75% {colour_end}]]></entry>
+	<entry id="str_quirk_description_unicorn_Gem75"><![CDATA[+10%生命；+10%生命/压力治疗量；+20%愈合量
+	；暴击时治疗全队2生命]]></entry>
+	
+	<entry id="quirk_transition_unicorn_Gem75_to_unicorn_Gem"><![CDATA[独角兽，改造完成了…这样就能帮上哥哥，还有大家更多的忙了…！]]></entry>
+	
+	<entry id="str_quirk_name_unicorn_Gem"><![CDATA[{colour_start|UNICORN_g}独角兽.改{colour_end}]]></entry>
+	<entry id="str_quirk_description_unicorn_Gem"><![CDATA[战斗开始时直接完成1次空中支援加载，并且为
+	队友提供保护；+10%生命；+10%生命/压力治疗量
+	；+20%愈合量；暴击时治疗全队2生命；随机提供
+	更多支援]]></entry>
+	
+	<entry id="str_quirk_name_unicorn_Gem_b"><![CDATA[{colour_start|UNICORN_g}独角兽.改{colour_end}]]></entry>
+	<entry id="str_quirk_description_unicorn_Gem_b"><![CDATA[战斗开始时直接完成1次空中支援加载，并且为
+	队友提供保护；+10%生命；+10%生命/压力治疗量
+	；+20%愈合量；暴击时治疗全队2生命；随机提供
+	更多支援]]></entry>
+	
+	<entry id="quirk_transition_unicorn_Gem_to_unicorn_Gem_b"><![CDATA[]]></entry>
+	
+	<entry id="quirk_transition_unicorn_Gem_b_to_unicorn_Gem"><![CDATA[]]></entry>
+	
+	<entry id="str_mark_self_unicorn_Gem"><![CDATA[…这样就能帮上大家的忙了…！]]></entry>
+	<entry id="str_mark_self_unicorn_Gem"><![CDATA[独角兽……会努力的！]]></entry>
+	<entry id="str_mark_self_unicorn_Gem"><![CDATA[独角兽…要保护大家！]]></entry>
+	
+	<entry id="str_mark_self_unicorn_Gem_b"><![CDATA[…这样就能帮上大家的忙了…！]]></entry>
+	<entry id="str_mark_self_unicorn_Gem_b"><![CDATA[独角兽……会努力的！]]></entry>
+	<entry id="str_mark_self_unicorn_Gem_b"><![CDATA[独角兽…要保护大家！]]></entry>
+	
+	<entry id="str_quirk_name_unicorn_vow"><![CDATA[{colour_start|UNICORN_vow}誓约{colour_end}]]></entry>
+	<entry id="str_quirk_description_unicorn_vow"><![CDATA[{colour_start|UNICORN_vow2}     爱为引路之灯，情乃系心之线
+	    期盼对方之笑容，祈愿对方之期盼
+	相互尊重、相互信任、相互守望，直到永远
+	    至此，命运结而为一，誓约成立{colour_end}]]></entry>
+	
+	<entry id="str_quirk_name_unicorn_vow_0"><![CDATA[{colour_start|UNICORN_vow}誓约{colour_end}]]></entry>
+	<entry id="str_quirk_description_unicorn_vow_0"><![CDATA[{colour_start|UNICORN_vow2}     爱为引路之灯，情乃系心之线
+	    期盼对方之笑容，祈愿对方之期盼
+	相互尊重、相互信任、相互守望，直到永远
+	    至此，命运结而为一，誓约成立{colour_end}]]></entry>
+	<entry id="quirk_transition_unicorn_vow_to_unicorn_vow_0"><![CDATA[哥哥……差劲……]]></entry>
+	
+	<entry id="buff_stat_tooltip_quirk_tag_evolution_duration_unicorn_vow"><![CDATA[攻击/友方技能命中时: {colour_start|UNICORN_vow}誓约{colour_end}
+	{colour_start|UNICORN_vow}誓约{colour_end}时: {colour_start|riposte}追加攻击{colour_end}]]></entry>
+	
+	<entry id="unicorn_vow"><![CDATA[这么…重要的…独角兽真的…可以吗…？独角兽…会加油的…因为…最喜欢哥哥了]]></entry>
+	
+	
+	<!-- <台词部分>// -->
+   
+	<!-- <扎营技能>// -->
+   
+	<!-- <技能自定义描述>// -->
+	
+	<entry id="buff_rule_tooltip_is_actor_status_false"><![CDATA[%s]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_uni_sese_tooltip"><![CDATA[{colour_start|UNICORN_a}魅惑：失去行动能力{colour_end}]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_Air_supremacy_1"><![CDATA[{colour_start|yellow}空域状态-制空权优势{colour_end}
+	伤害+12%%/受伤-6%%/精准+5（一整场战斗）]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Air_supremacy_2"><![CDATA[{colour_start|yellow}空域状态-制空权确保{colour_end}
+	伤害+20%%/受伤-10%%/精准+10（一整场战斗）]]></entry>
+	<entry id="tray_icon_tooltip_buff_duration_till_removed_format"><![CDATA[%s]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_0_0"><![CDATA[{colour_start|UNICORN}获得一层星屑{colour_end}]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_1_1"><![CDATA[{colour_start|stealth}破隐{colour_end}，{colour_start|guard}破守{colour_end}，清除尸骸]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_1_2"><![CDATA[{colour_start|debuff}敌方全体：{colour_end}
+	闪避-20/防御-20%%（125%%概率）3回合]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_1_3"><![CDATA[{colour_start|debuff}敌方全体：{colour_end}
+	闪避-20/防御-20%%（135%%概率）3回合]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_1_4"><![CDATA[{colour_start|debuff}敌方全体：{colour_end}
+	闪避-20/防御-20%%（145%%概率）3回合]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_1_5"><![CDATA[{colour_start|debuff}敌方全体：{colour_end}
+	闪避-20/防御-20%%（155%%概率）3回合]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_1_6"><![CDATA[{colour_start|debuff}敌方全体：{colour_end}
+	闪避-20/防御-20%%（165%%概率）3回合]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_1_7"><![CDATA[{colour_start|debuff}敌方全体：{colour_end}
+	受到的{colour_start|bleed}流血{colour_end}/{colour_start|blight}腐蚀{colour_end}量+20%%/受治疗量-15%%（125%%概率）4回合]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_1_8"><![CDATA[{colour_start|debuff}敌方全体：{colour_end}
+	受到的{colour_start|bleed}流血{colour_end}/{colour_start|blight}腐蚀{colour_end}量+20%%/受治疗量-15%%（135%%概率）4回合]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_1_9"><![CDATA[{colour_start|debuff}敌方全体：{colour_end}
+	受到的{colour_start|bleed}流血{colour_end}/{colour_start|blight}腐蚀{colour_end}量+20%%/受治疗量-15%%（145%%概率）4回合]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_1_10"><![CDATA[{colour_start|debuff}敌方全体：{colour_end}
+	受到的{colour_start|bleed}流血{colour_end}/{colour_start|blight}腐蚀{colour_end}量+20%%/受治疗量-15%%（155%%概率）4回合]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_1_11"><![CDATA[{colour_start|debuff}敌方全体：{colour_end}
+	受到的{colour_start|bleed}流血{colour_end}/{colour_start|blight}腐蚀{colour_end}量+20%%/受治疗量-15%%（165%%概率）4回合]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_1_12"><![CDATA[{colour_start|stun}眩晕{colour_end}（50%%概率），失败则速度-12（1回合）]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_1_13"><![CDATA[{colour_start|stun}眩晕{colour_end}（58%%概率），失败则速度-12（1回合）]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_1_14"><![CDATA[{colour_start|stun}眩晕{colour_end}（65%%概率），失败则速度-12（1回合）]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_1_15"><![CDATA[{colour_start|stun}眩晕{colour_end}（73%%概率），失败则速度-12（1回合）]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_1_16"><![CDATA[{colour_start|stun}眩晕{colour_end}（80%%概率），失败则速度-12（1回合）]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_1_17"><![CDATA[
+	{colour_start|notable}冷却/常规模式：{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_1_18"><![CDATA[
+	{colour_start|notable}毁灭模式：{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_1_19"><![CDATA[{colour_start|notable}冷却模式：{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_1_20"><![CDATA[
+	{colour_start|notable}常规模式：{colour_end}]]></entry>
+	
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_2_1"><![CDATA[{colour_start|buff}我方全体：{colour_end}
+	速度+2/闪避+8/防御+6%%/眩晕抗性+24%%（2回合）]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_2_2"><![CDATA[{colour_start|buff}我方全体：{colour_end}
+	速度+3/闪避+9/防御+6%%/眩晕抗性+27%%（2回合）]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_2_3"><![CDATA[{colour_start|buff}我方全体：{colour_end}
+	速度+3/闪避+10/防御+7%%/眩晕抗性+30%%（2回合）]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_2_4"><![CDATA[{colour_start|buff}我方全体：{colour_end}
+	速度+3/闪避+11/防御+8%%/眩晕抗性+33%%（2回合）]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_2_5"><![CDATA[{colour_start|buff}我方全体：{colour_end}
+	速度+3/闪避+12/防御+9%%/眩晕抗性+36%%（2回合）]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_2_6"><![CDATA[{colour_start|buff}我方全体：{colour_end}
+	穿甲+16%%/伤害+18%%/暴击+8%%（2回合）
+	50%%概率：速度+3/闪避+9（2回合）]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_2_7"><![CDATA[{colour_start|buff}我方全体：{colour_end}
+	穿甲+18%%/伤害+20%%/暴击+9%%（2回合）
+	50%%概率：速度+3/闪避+9（2回合）]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_2_8"><![CDATA[{colour_start|buff}我方全体：{colour_end}
+	穿甲+20%%/伤害+22%%/暴击+10%%（2回合）
+	50%%概率：速度+3/闪避+9（2回合）]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_2_9"><![CDATA[{colour_start|buff}我方全体：{colour_end}
+	穿甲+22%%/伤害+24%%/暴击+11%%（2回合）
+	50%%概率：速度+3/闪避+9（2回合）]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_2_10"><![CDATA[{colour_start|buff}我方全体：{colour_end}
+	穿甲+24%%/伤害+27%%/暴击+12%%（2回合）
+	50%%概率：速度+3/闪避+9（2回合）]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_2_11"><![CDATA[25%%概率：{colour_start|notable}返还1回合{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_2_12"><![CDATA[50%%概率：穿甲+18%%/伤害+21%%（2回合）]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_3_1"><![CDATA[伤害+3/精准+20，1回合]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_3_2"><![CDATA[伤害+4/精准+25，1回合]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_3_3"><![CDATA[伤害+5/精准+30，1回合]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_3_4"><![CDATA[伤害+6/精准+35，1回合]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_3_5"><![CDATA[伤害+7/精准+40，1回合]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_3_6"><![CDATA[{colour_start|notable}+2行动点，CD3回合{colour_end}
+	伤害+1/精准+10，2回合{colour_start|U200BZWS}​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_3_7"><![CDATA[{colour_start|notable}+2行动点，CD3回合{colour_end}
+	伤害+1/精准+12，2回合{colour_start|U200BZWS}​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_3_8"><![CDATA[{colour_start|notable}+2行动点，CD3回合{colour_end}
+	伤害+2/精准+15，2回合{colour_start|U200BZWS}​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_3_9"><![CDATA[{colour_start|notable}+2行动点，CD3回合{colour_end}
+	伤害+2/精准+17，2回合{colour_start|U200BZWS}​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_3_10"><![CDATA[{colour_start|notable}+2行动点，CD3回合{colour_end}
+	伤害+3/精准+20，2回合{colour_start|U200BZWS}​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_3_11"><![CDATA[{colour_start|buff}我方单体：{colour_end}
+	解除{colour_start|bleed}流血{colour_end}/{colour_start|blight}腐蚀{colour_end}/{colour_start|stun}眩晕{colour_end}
+	{colour_start|notable}+1行动点{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_3_12"><![CDATA[{colour_start|buff}我方单体：{colour_end}
+	解除{colour_start|bleed}流血{colour_end}/{colour_start|blight}腐蚀{colour_end}/{colour_start|stun}眩晕{colour_end}]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_4_1"><![CDATA[{colour_start|debuff}敌方单体：{colour_end}
+	{colour_start|UNICORN_a}魅惑{colour_end}（125%%概率）1回合]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_4_2"><![CDATA[{colour_start|debuff}敌方单体：{colour_end}
+	{colour_start|UNICORN_a}魅惑{colour_end}（135%%概率）1回合]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_4_3"><![CDATA[{colour_start|debuff}敌方单体：{colour_end}
+	{colour_start|UNICORN_a}魅惑{colour_end}（145%%概率）1回合]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_4_4"><![CDATA[{colour_start|debuff}敌方单体：{colour_end}
+	{colour_start|UNICORN_a}魅惑{colour_end}（155%%概率）1回合]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_4_5"><![CDATA[{colour_start|debuff}敌方单体：{colour_end}
+	{colour_start|UNICORN_a}魅惑{colour_end}（165%%概率）1回合]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_4_6"><![CDATA[{colour_start|move}拉前{colour_end}3（120%%概率）]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_4_7"><![CDATA[{colour_start|move}拉前{colour_end}3（130%%概率）]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_4_8"><![CDATA[{colour_start|move}拉前{colour_end}3（140%%概率）]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_4_9"><![CDATA[{colour_start|move}拉前{colour_end}3（150%%概率）]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_4_10"><![CDATA[{colour_start|move}拉前{colour_end}3（160%%概率）]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_4_11"><![CDATA[受伤+15%%全抗性-40%%（140%%概率）4回合]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_4_12"><![CDATA[受伤+15%%全抗性-40%%（150%%概率）4回合]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_4_13"><![CDATA[受伤+15%%全抗性-40%%（160%%概率）4回合]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_4_14"><![CDATA[受伤+15%%全抗性-40%%（170%%概率）4回合]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_4_15"><![CDATA[受伤+15%%全抗性-40%%（180%%概率）4回合]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_4_16"><![CDATA[{colour_start|debuff}敌方单体：{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_4_17"><![CDATA[{colour_start|bleed}标记{colour_end}/禁锢（165%%概率）3回合]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_5_1"><![CDATA[权限不足，无法访问
+	{colour_start|bleed}如果升级的话……{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_5_2"><![CDATA[{colour_start|buff}自身：{colour_end}
+	承受10点伤害
+	{colour_start|move}精神立场{colour_end}/{colour_start|trap}感应立场{colour_end}，一场战斗]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_5_3"><![CDATA[{colour_start|move}精神立场{colour_end}/{colour_start|trap}感应立场{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_5_4"><![CDATA[进入{colour_start|notable}毁灭模式{colour_end}，所有技能获得新效果]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_6_1"><![CDATA[{colour_start|healhp}愈合{colour_end}3生命（3回合）
+	目标生命低于40%%：{colour_start|healhp}治疗{colour_end}量+300%%，{colour_start|healhp}愈合{colour_end}量-80%% ]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_6_2"><![CDATA[{colour_start|healhp}愈合{colour_end}3生命（3回合）
+	目标生命低于40%%：{colour_start|healhp}治疗{colour_end}量+300%%，{colour_start|healhp}愈合{colour_end}量-80%% ）]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_6_3"><![CDATA[{colour_start|healhp}愈合{colour_end}4生命（3回合）
+	目标生命低于40%%：{colour_start|healhp}治疗{colour_end}量+300%%，{colour_start|healhp}愈合{colour_end}量-80%% ]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_6_4"><![CDATA[{colour_start|healhp}愈合{colour_end}4生命（3回合）
+	目标生命低于40%%：{colour_start|healhp}治疗{colour_end}量+300%%，{colour_start|healhp}愈合{colour_end}量-80%% ]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_6_5"><![CDATA[{colour_start|healhp}愈合{colour_end}5生命（3回合）
+	目标生命低于40%%：{colour_start|healhp}治疗{colour_end}量+300%%，{colour_start|healhp}愈合{colour_end}量-80%% ]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_6_6"><![CDATA[{colour_start|buff}我方全体：{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_6_7"><![CDATA[治愈{colour_start|bleed}流血{colour_end}/{colour_start|blight}腐蚀{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_6_8"><![CDATA[{colour_start|healhp}治疗{colour_end}量+300%%{colour_start|U200BZWS}​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_6_9"><![CDATA[{colour_start|buff}我方全体：{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_6_10"><![CDATA[]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_6_11"><![CDATA[{colour_start|bleed}流血{colour_end}/{colour_start|blight}腐蚀{colour_end}抗性+40%%，5回合]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_6_12"><![CDATA[ ]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_6_13"><![CDATA[{colour_start|healhp}治疗{colour_end}1生命]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_6_14"><![CDATA[{colour_start|healhp}治疗{colour_end}2生命]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_6_15"><![CDATA[{colour_start|healhp}治疗{colour_end}3生命]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_6_16"><![CDATA[ ]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_6_17"><![CDATA[ ]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_7_1"><![CDATA[
+	{colour_start|notable}返还1回合{colour_end}，进入冷却模式]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_7_2"><![CDATA[
+	{colour_start|notable}返还1回合{colour_end}，进入冷却模式]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_7_3"><![CDATA[{colour_start|buff}我方全体：{colour_end}
+	{colour_start|healhp}治疗{colour_end}35%%生命，{colour_start|stress}压力{colour_end}-12]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_uni_StressHealAD_tooltip"><![CDATA[{colour_start|yellow}空域状态-制空权优势{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_uni_StressHealAD2_tooltip"><![CDATA[{colour_start|yellow}空域状态-制空权确保{colour_end}]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_U200BZWS"><![CDATA[{colour_start|U200BZWS}​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​{colour_end}]]></entry>
+	
+	
+		
+	<!-- <英雄具体专属扎营台词>// -->
+	<!-- <格式：str_bark_接具体扎营ID，注意不需要添加英雄ID前缀>// -->
+	
+	<!-- <自定义扎营技能1>// -->
+    <entry id="unicorn+str_bark_unicorn_campskill_1"><![CDATA[不只是战斗，还有别的地方，也想帮上哥哥……独角兽，会加油的…！]]></entry>
+	<entry id="unicorn+str_bark_unicorn_campskill_1"><![CDATA[哥哥…可以试着依赖一下独角兽的哦……？]]></entry>
+	
+	<!-- <自定义扎营技能2>// -->
+	<entry id="unicorn+str_bark_unicorn_campskill_2"><![CDATA[独角兽…任性一点也没关系吗…？]]></entry>
+	<entry id="unicorn+str_bark_unicorn_campskill_2"><![CDATA[哥哥…诶嘿嘿，是坏孩子呢]]></entry>
+	
+	<!-- <自定义扎营技能3>// -->
+	<entry id="unicorn+str_bark_unicorn_campskill_3"><![CDATA[哥哥…来陪独角兽一起看书吗？太好了…]]></entry>
+	
+	<!-- <自定义扎营技能4>// -->
+	<entry id="unicorn+str_bark_unicorn_campskill_4"><![CDATA[后方支援就交给我吧…独角兽…会加油的…]]></entry>
+	<entry id="unicorn+str_bark_unicorn_campskill_4"><![CDATA[作战辛苦了…那个…哥哥，有没有什么不舒服的地方…？]]></entry>
+	
+	
+
+	<!-- <夜袭台词0~3>// -->
+	<!-- <注意！夜袭台词不遵循常规的同条多行写法，而是必须0123逐条>// -->
+	<entry id="unicorn+str_night_ambush_bark_0"><![CDATA[*打哈欠*呜……]]></entry>
+    <entry id="unicorn+str_night_ambush_bark_1"><![CDATA[*打哈欠*呜……]]></entry>
+    <entry id="unicorn+str_night_ambush_bark_2"><![CDATA[是怪物！大家，提起精神。]]></entry>
+    <entry id="unicorn+str_night_ambush_bark_3"><![CDATA[是怪物！大家，提起精神。]]></entry>
+	
+	<!-- <休息>// -->
+	<entry id="unicorn+str_bark_rest"><![CDATA[累了的话，可以躺在独角兽这里的哦…？(小声)想多看看…哥哥的睡脸…]]></entry>
+    <entry id="unicorn+str_bark_rest"><![CDATA[可以哦...哥哥...]]></entry>
+	
+	
+	<!-- <技能反馈台词：理论上所有怪物技能均可进行反馈，但目前官方仅包含以下部分>// -->
+	<!-- <技能反馈台词：死灵法师：基本技能>// -->
+    <entry id="unicorn+str_monster_attack_unholy_smite"><![CDATA[虽然独角兽不是很懂...但既然是会伤害到哥哥和优酱的话！...]]></entry>
+    <entry id="unicorn+str_monster_attack_unholy_judgement"><![CDATA[独角兽...不会害怕的！...]]></entry>
+    <entry id="unicorn+str_monster_attack_unholy_curse"><![CDATA[会...会没事的！...只要等治愈魔法...]]></entry>
+	<!-- <技能反馈台词：塞壬：心控施展、心控返回>// -->
+    <entry id="unicorn+str_control_before_turn_siren"><![CDATA[是...哥哥？...]]></entry>
+    <entry id="unicorn+str_control_return_siren"><![CDATA[哥哥…独角兽...刚刚做了什么？]]></entry>
+	<!-- <技能反馈台词：溺水船员：勾锚生效中、美德阻挡勾锚>// -->
+	<!-- <注意！任何自定义美德均需要额外添加对应的美德阻挡勾锚台词>// -->
+    <entry id="unicorn+str_prisoner_damage_drowned_anchored"><![CDATA[哥哥……好痛……]]></entry>
+    <entry id="unicorn+str_prisoner_damage_drowned_anchored"><![CDATA[不行...独角兽...必须想想办法……]]></entry>
+    <entry id="unicorn+str_block_effect_AAAAAAA"><![CDATA[呜哇！...]]></entry>
+	<!-- <技能反馈台词：先知：落石预标记>// -->
+    <entry id="unicorn+str_monster_attack_prophet_mark"><![CDATA[大家小心！...]]></entry>
+    <entry id="unicorn+str_monster_attack_prophet_mark"><![CDATA[是落石！优酱快避开！...]]></entry>
+    <entry id="unicorn+str_monster_attack_prophet_mark"><![CDATA[哥哥！...快避开！...]]></entry>
+    <entry id="unicorn+str_monster_attack_prophet_mark"><![CDATA[独角兽不会怕的！...尽管来吧！]]></entry>
+	<!-- <技能反馈台词：大炮：点火成功>// -->
+    <entry id="unicorn+str_monster_attack_light_fuse"><![CDATA[炮击要来了！...大家快散开！]]></entry>
+	<!-- <技能反馈台词：猪王：暴怒预警(攻击威尔伯时)>// -->
+    <entry id="unicorn+str_monster_attack_obliterate_enraged"><![CDATA[它是在...保护着什么么……]]></entry>
+    <entry id="unicorn+str_monster_attack_obliterate_enraged"><![CDATA[呜！...它要生气了！...]]></entry>
+	<!-- <技能反馈台词：巫婆：英雄处于锅中>// -->
+    <entry id="unicorn+str_prisoner_damage_cauldron_full"><![CDATA[不要！…哥、哥哥！…]]></entry>
+    <entry id="unicorn+str_prisoner_damage_cauldron_full"><![CDATA[优酱！...帮帮我！]]></entry>
+    <entry id="unicorn+str_prisoner_damage_cauldron_full"><![CDATA[好烫...不要！...]]></entry>
+	<!-- <技能反馈台词：先祖：点名剧情杀>// -->
+    <entry id="unicorn+str_monster_user_selected_targets_kill_pill"><![CDATA[哥...哥…]]></entry>
+    <entry id="unicorn+str_monster_user_selected_targets_kill_pill"><![CDATA[只要...哥哥能没事的话...]]></entry>
+    <entry id="unicorn+str_monster_user_selected_targets_kill_pill"><![CDATA[哥哥...对不起..]]></entry>
+
+
+
+	<!-- <以下为哈姆雷特小镇台词>// -->
+	<!-- <确认进入酒馆>// -->
+    <entry id="unicorn+str_bar_committed"><![CDATA[独角兽不能进入酒馆]]></entry>
+    <entry id="unicorn+str_bar_committed"><![CDATA[独角兽不能进入酒馆]]></entry>
+	<!-- <确认进入赌场>// -->
+    <entry id="unicorn+str_gambling_committed"><![CDATA[独角兽不能进入赌场]]></entry>
+    <entry id="unicorn+str_gambling_committed"><![CDATA[独角兽不能进入赌场]]></entry>
+	<!-- <确认进入妓院>// -->
+    <entry id="unicorn+str_brothel_committed"><![CDATA[独角兽不能进入妓院]]></entry>
+    <entry id="unicorn+str_brothel_committed"><![CDATA[独角兽不能进入妓院]]></entry>
+	<!-- <确认进入冥想>// -->
+    <entry id="unicorn+str_meditation_committed"><![CDATA[哥哥…？刚才的小号声，是独角兽在练习……那个，哥哥觉得怎么样…？如果哥哥能喜欢的话就好了……]]></entry>
+    <entry id="unicorn+str_meditation_committed"><![CDATA[哥哥…要不要来和独角兽偷一会懒？这是不挠姐姐教我的…坏孩子会做的事…诶嘿嘿…]]></entry>
+	<!-- <确认进入祈祷>// -->
+    <entry id="unicorn+str_prayer_committed"><![CDATA[独角兽…有一天也能变成光辉姐姐那样成熟的大人吗…？]]></entry>
+    <entry id="unicorn+str_prayer_committed"><![CDATA[即便独角兽不会成为光辉姐姐那样成熟的大人，哥哥也会一直在独角兽身边…吧？]]></entry>
+	<!-- <确认进入鞭挞>// -->
+    <entry id="unicorn+str_flagellation_committed"><![CDATA[独角兽不能进入鞭挞]]></entry>
+    <entry id="unicorn+str_flagellation_committed"><![CDATA[独角兽不能进入鞭挞]]></entry>
+	<!-- <确认进入病房(怪癖治疗)>// -->
+    <entry id="unicorn+str_treatment_committed"><![CDATA[独角兽……不是坏孩子……]]></entry>
+    <entry id="unicorn+str_treatment_committed"><![CDATA[为了哥哥……独角兽，要更勇敢些…！]]></entry>
+	<!-- <确认进入病房(疾病治疗)>// -->
+    <entry id="unicorn+str_disease_treatment_committed"><![CDATA[呜呜…在哥哥面前…要坚强…]]></entry>
+    <entry id="unicorn+str_disease_treatment_committed"><![CDATA[哥哥……好痛……]]></entry>
+	
+	
+	
+	<!-- <alcoholism怪癖：当自身仅能进入酒馆而尝试进入其他活动时>// -->
+    <entry id="unicorn+str_alcoholism_gambling_rejection"><![CDATA[独角兽……不明白……]]></entry>
+    <entry id="unicorn+str_alcoholism_brothel_rejection"><![CDATA[独角兽……不明白……]]></entry>
+    <entry id="unicorn+str_alcoholism_meditation_rejection"><![CDATA[独角兽……不明白……]]></entry>
+    <entry id="unicorn+str_alcoholism_prayer_rejection"><![CDATA[独角兽……不明白……]]></entry>
+    <entry id="unicorn+str_alcoholism_flagellation_rejection"><![CDATA[独角兽……不明白……]]></entry>
+	<!-- <gambler怪癖：当自身仅能进入赌场而尝试进入其他活动时>// -->
+    <entry id="unicorn+str_gambler_bar_rejection"><![CDATA[独角兽……不明白……]]></entry>
+    <entry id="unicorn+str_gambler_brothel_rejection"><![CDATA[独角兽……不明白……]]></entry>
+    <entry id="unicorn+str_gambler_meditation_rejection"><![CDATA[独角兽……不明白……]]></entry>
+    <entry id="unicorn+str_gambler_prayer_rejection"><![CDATA[独角兽……不明白……]]></entry>
+    <entry id="unicorn+str_gambler_flagellation_rejection"><![CDATA[独角兽……不明白……]]></entry>
+	<!-- <love_interest怪癖：当自身仅能进入妓院而尝试进入其他活动时>// -->
+    <entry id="unicorn+str_love_interest_gambling_rejection"><![CDATA[不会进入妓院]]></entry>
+    <entry id="unicorn+str_love_interest_bar_rejection"><![CDATA[不会进入妓院]]]></entry>
+    <entry id="unicorn+str_love_interest_meditation_rejection"><![CDATA[不会进入妓院]]></entry>
+    <entry id="unicorn+str_love_interest_prayer_rejection"><![CDATA[不会进入妓院]]></entry>
+    <entry id="unicorn+str_love_interest_flagellation_rejection"><![CDATA[不会进入妓院]]></entry>
+	<!-- <enlightened怪癖：当自身仅能进入冥想而尝试进入其他活动时>// -->
+    <entry id="unicorn+str_enlightened_bar_rejection"><![CDATA[]]></entry>
+    <entry id="unicorn+str_enlightened_gambling_rejection"><![CDATA[独角兽……不明白……]]></entry>
+    <entry id="unicorn+str_enlightened_brothel_rejection"><![CDATA[独角兽……不明白……]]></entry>
+    <entry id="unicorn+str_enlightened_prayer_rejection"><![CDATA[独角兽……不明白……]]></entry>
+    <entry id="unicorn+str_enlightened_flagellation_rejection"><![CDATA[独角兽……不明白……]]></entry>
+	<!-- <god_fearing怪癖：当自身仅能进入祈祷而尝试进入其他活动时>// -->
+    <entry id="unicorn+str_god_fearing_bar_rejection"><![CDATA[独角兽……不明白……]]></entry>
+    <entry id="unicorn+str_god_fearing_gambling_rejection"><![CDATA[独角兽……不明白……]]></entry>
+    <entry id="unicorn+str_god_fearing_brothel_rejection"><![CDATA[独角兽……不明白……]]></entry>
+    <entry id="unicorn+str_god_fearing_meditation_rejection"><![CDATA[独角兽……不明白……]]></entry>
+    <entry id="unicorn+str_god_fearing_flagellation_rejection"><![CDATA[独角兽……不明白……]]></entry>
+	<!-- <flagellant怪癖：当自身仅能进入鞭挞而尝试进入其他活动时>// -->
+    <entry id="unicorn+str_flagellant_gambling_rejection"><![CDATA[独角兽……不明白……]]></entry>
+    <entry id="unicorn+str_flagellant_bar_rejection"><![CDATA[独角兽……不明白……]]></entry>
+    <entry id="unicorn+str_flagellant_meditation_rejection"><![CDATA[独角兽……不明白……]]></entry>
+    <entry id="unicorn+str_flagellant_prayer_rejection"><![CDATA[独角兽……不明白……]]></entry>
+    <entry id="unicorn+str_flagellant_brothel_rejection"><![CDATA[独角兽……不明白……]]></entry>
+	
+	<!-- <resolution怪癖：当自身禁止进入酒馆而仍然尝试进入该活动时>// -->
+    <entry id="unicorn+str_resolution_bar_rejection"><![CDATA[光辉姐姐说过独角兽不能喝酒的……]]></entry>
+	<entry id="unicorn+str_resolution_bar_rejection"><![CDATA[喝酒？不行哦…独角兽不能成为坏孩子…]]></entry>
+	<!-- <known_cheat怪癖：当自身禁止进入赌场而仍然尝试进入该活动时>// -->
+    <entry id="unicorn+str_known_cheat_gambling_rejection"><![CDATA[不行哦…独角兽不能成为坏孩子…]]></entry>
+    <entry id="unicorn+str_known_cheat_gambling_rejection"><![CDATA[这种事情……果然还是不行的……]]></entry>
+	<!-- <deviant_tastes怪癖：当自身禁止进入妓院而仍然尝试进入该活动时>// -->
+    <entry id="unicorn+str_deviant_tastes_brothel_rejection"><![CDATA[不会进入妓院]]></entry>
+    <entry id="unicorn+str_deviant_tastes_brothel_rejection"><![CDATA[不会进入妓院]]></entry>
+	<!-- <unquiet_mind怪癖：当自身禁止进入冥想而仍然尝试进入该活动时>// -->
+    <entry id="unicorn+str_unquiet_mind_meditation_rejection"><![CDATA[哥哥……你在哪……]]></entry>
+    <entry id="unicorn+str_unquiet_mind_meditation_rejection"><![CDATA[不要……独角兽讨厌这样的……]]></entry>
+	<!-- <witness怪癖：当自身禁止进入祈祷而仍然尝试进入该活动时(注意！本条怪癖与下一条同为禁止祈祷，但怪癖及原由完全不同，本条为目击古神)>// -->
+    <entry id="unicorn+str_witness_prayer_rejection"><![CDATA[唔？……]]></entry>
+    <entry id="unicorn+str_witness_prayer_rejection"><![CDATA[今天……可能不适合来这里呢……]]></entry>
+	<!-- <faithless怪癖：当自身禁止进入祈祷而仍然尝试进入该活动时(注意！本条怪癖与上一条同为禁止祈祷，但怪癖及原由完全不同，本条为不信神明)>// -->
+    <entry id="unicorn+str_faithless_prayer_rejection"><![CDATA[嗯姆……独角兽不想去]]></entry>
+    <entry id="unicorn+str_faithless_prayer_rejection"><![CDATA[不要……我更相信哥哥哦]]></entry>
+	<!-- <faithless怪癖：当自身禁止进入鞭挞而仍然尝试进入该活动时(注意！本条怪癖与上一条为同一怪癖，但针对的禁止活动不同)>// -->
+    <entry id="unicorn+str_faithless_flagellation_rejection"><![CDATA[哥哥……差劲……]]></entry>
+    <entry id="unicorn+str_faithless_flagellation_rejection"><![CDATA[哥哥……差劲……]]></entry>
+	
+	<!-- <通用活动受限拒绝台词(注意！当info下直接编写活动受限时需使用本条，否则部分受限台词会采用上述怪癖部分，导致文不对题)>// -->
+    <entry id="unicorn+str_override_invalid_rejection"><![CDATA[外面…好可怕…独角兽可以回家吗]]></entry>
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	<!-- <城镇闲置台词：自身在病房时(怪癖治疗)>// -->
+    <entry id="unicorn+str_roster_list_treatment_bark"><![CDATA[要是能快点结束就好了……]]></entry>
+    <entry id="unicorn+str_roster_list_treatment_bark"><![CDATA[唔诶？……我也中“魅惑”了吗……]]></entry>
+	<!-- <城镇闲置台词：自身在病房时(疾病治疗)>// -->
+	<entry id="unicorn+str_roster_list_disease_treatment_bark"><![CDATA[药好苦……呜……]]></entry>
+	<entry id="unicorn+str_roster_list_disease_treatment_bark"><![CDATA[独角兽……要快点好起来……]]></entry>	
+	
+	
+	<!-- <城镇闲置台词：自身低压力>// -->
+    <entry id="unicorn+str_roster_list_low_stress_bark"><![CDATA[哥哥……今天也要出击吗？]]></entry>
+    <entry id="unicorn+str_roster_list_low_stress_bark"><![CDATA[嗯！独角兽也要和哥哥一起去]]></entry>
+	<!-- <城镇闲置台词：自身中压力>// -->
+    <entry id="unicorn+str_roster_list_medium_stress_bark"><![CDATA[诶？不累哦，哥哥在的话……没问题的……]]></entry>
+    <entry id="unicorn+str_roster_list_medium_stress_bark"><![CDATA[唔……独角兽……没问题的……]]></entry>
+	<!-- <城镇闲置台词：自身高压力>// -->
+    <entry id="unicorn+str_roster_list_high_stress_bark"><![CDATA[呜...没问题的……]]></entry>
+    <entry id="unicorn+str_roster_list_high_stress_bark"><![CDATA[哥哥……唔……没事！……]]></entry>
+	<!-- <城镇闲置台词：自身曾经前往过暗黑地牢区域(自DD本归来，该英雄已目睹真相，且不再计入兵营英雄数量上限)>// -->
+    <entry id="unicorn+str_roster_list_darkest_dungeon_survivor_bark"><![CDATA[不要，独角兽才不回去]]></entry>
+    <entry id="unicorn+str_roster_list_darkest_dungeon_survivor_bark"><![CDATA[那个地方，独角兽不想再感受第二次了……]]></entry>
+    <entry id="unicorn+str_roster_list_darkest_dungeon_survivor_bark"><![CDATA[不想回去……不想再离开哥哥了……]]></entry>
+	
+	<!-- <马车闲置台词(招募列表台词)>// -->
+    <entry id="unicorn+str_stagecoach_idle"><![CDATA[唔？……是哥哥吗……]]></entry>
+    <entry id="unicorn+str_stagecoach_idle"><![CDATA[哥哥的话……可以哦？……]]></entry>
+	<!-- <兵营满员台词(招募列表台词)>// -->
+	<entry id="unicorn+str_stagecoach_roster_full_rejection"><![CDATA[好多人……]]></entry>
+	<!-- <地图出发界面台词：选定的副本难度与英雄等级差距过大>// -->
+	<entry id="unicorn+str_quest_too_hard"><![CDATA[就算是辅助，也是需要磨砺的哦？……]]></entry>
+	<entry id="unicorn+str_quest_too_easy"><![CDATA[优酱好像不想去那里……所以独角兽也不想去……]]></entry>
+	
+	<!-- <地图出发界面台词：英雄互斥>// -->
+	<!-- <注意！英雄互斥于info下定义，并非只能实现自身互斥，亦可实现已知不同英雄互斥，且可设定多种互斥>// -->
+    <entry id="str_incompatible_party_unicorn_limit"><![CDATA[*呆*]]></entry>
+    <entry id="str_incompatible_party_member_unicorn_limit"><![CDATA[是幻觉吗……]]></entry>
+
+	
+	<!-- <下述内容为英雄于城镇界面右侧列表闲置时的弹出式台词>// -->
+	<!-- <城镇闲置台词：自身在酒馆时>// -->
+    <entry id="unicorn+str_roster_list_bar_bark"><![CDATA[NーTーD？对不起…独角兽不知道哥哥在说什么]]></entry>
+    <entry id="unicorn+str_roster_list_bar_bark"><![CDATA[毁灭模式什么的，是不存在的哦，哥哥。]]></entry>
+	
+
+	
+	
+	
+	
+	<!-- <以下为副本台词(探索及战斗)>// -->
+	<!-- <战斗台词：自身暴击>// -->
+  
+	<entry id="unicorn+str_critbyhero"><![CDATA[嘿呀！……]]></entry>
+	<entry id="unicorn+str_critbyhero"><![CDATA[就交给我吧…！]]></entry>
+	<entry id="unicorn+str_critbyhero"><![CDATA[就用这招！…]]></entry>
+	<entry id="unicorn+str_critbyhero"><![CDATA[独角兽…这次有帮上哥哥的忙了！]]></entry>
+	<!-- <战斗台词：被击退(包括自身和友方造成的击退)>// -->
+    <entry id="unicorn+str_combat_knockback"><![CDATA[呜哇哇……]]></entry>
+	<!-- <探索台词：开始移动>// -->
+    <entry id="unicorn+str_bark_startmoving"><![CDATA[哥哥，跟在独角兽身后哦。]]></entry>
+    <entry id="unicorn+str_bark_startmoving"><![CDATA[大家小心……不要走散了]]></entry>
+    <entry id="unicorn+str_bark_startmoving"><![CDATA[这条路……通向哪里呢……]]></entry>
+    <entry id="unicorn+str_bark_startmoving"><![CDATA[嗯……出发吧]]></entry>
+	<!-- <探索台词：停止移动>// -->
+    <entry id="unicorn+str_bark_stopmoving"><![CDATA[哥哥累了？要休息一会儿吗？]]></entry>
+    <entry id="unicorn+str_bark_stopmoving"><![CDATA[累了吗……要靠着独角兽休息一会儿吗？]]></entry>
+	<!-- <探索台词：后退移动>// -->
+    <entry id="unicorn+str_bark_backingup"><![CDATA[诶？走错地方了吗……]]></entry>
+    <entry id="unicorn+str_bark_backingup"><![CDATA[要撤退吗，嗯…身后就交给我吧！……]]></entry>
+	<!-- <探索台词：触发陷阱>// -->
+    <entry id="unicorn+str_comment_trap_triggered"><![CDATA[……咕啊！……]]></entry>
+    <entry id="unicorn+str_comment_trap_triggered"><![CDATA[独角兽……没事的……]]></entry>
+	<!-- <探索及战斗台词：自身压力提升>// -->
+    <entry id="unicorn+str_bark_increasingstress"><![CDATA[哥哥……呜……]]></entry>
+    <entry id="unicorn+str_bark_increasingstress"><![CDATA[呜！……]]></entry>
+    <entry id="unicorn+str_bark_increasingstress"><![CDATA[独角兽……没事的……]]></entry>
+    <entry id="unicorn+str_bark_increasingstress"><![CDATA[放心……独角兽没问题的！]]></entry>
+    <entry id="unicorn+str_bark_increasingstress"><![CDATA[嗯……]]></entry>
+	<!-- <战斗台词：自身承受重伤>// -->
+    <entry id="unicorn+str_bark_bigwound"><![CDATA[优酱……！]]></entry>
+    <entry id="unicorn+str_bark_bigwound"><![CDATA[咳……咳咳……有点…疼…]]></entry>
+    <entry id="unicorn+str_bark_bigwound"><![CDATA[对独角兽来说……这还差得远呢……]]></entry>
+    <entry id="unicorn+str_bark_bigwound"><![CDATA[哥哥……呜……]]></entry>
+    <entry id="unicorn+str_bark_bigwound"><![CDATA[独角兽……要坚强……]]></entry>
+	<!-- <战斗台词：友方承受重伤>// -->
+    <entry id="unicorn+str_bark_bigwound_ally"><![CDATA[不要欺负我的朋友！]]></entry>
+    <entry id="unicorn+str_bark_bigwound_ally"><![CDATA[不要欺负我的朋友！]]></entry>
+    <entry id="unicorn+str_bark_bigwound_ally"><![CDATA[坚持住！独角兽这就治愈你！]]></entry>
+	<!-- <战斗台词：自身死门>// -->
+    <entry id="unicorn+str_bark_deathsdoor"><![CDATA[现在…还不行…]]></entry>
+    <entry id="unicorn+str_bark_deathsdoor"><![CDATA[独角兽……能坚持住的……]]></entry>
+    <entry id="unicorn+str_bark_deathsdoor"><![CDATA[哥哥……独角兽……有点困……]]></entry>	<!-- <战斗台词：自身心衰(注意官方原版是存在单独且非折磨的心衰台词，意味不明)>// -->
+	<entry id="unicorn+str_heart_attack"><![CDATA[呜！……]]></entry>
+	<entry id="unicorn+str_heart_attack"><![CDATA[咕！……]]></entry>
+	<!-- <战斗台词：友方死门>// -->
+    <entry id="unicorn+str_bark_deathsdoor_ally"><![CDATA[坚持一下！独角兽……马上就能准备好了！……]]></entry>
+	<!-- <战斗台词：自身脱离死门>// -->
+    <entry id="unicorn+str_bark_deathsdoorsurvive"><![CDATA[可别小看独角兽！……]]></entry>
+    <entry id="unicorn+str_bark_deathsdoorsurvive"><![CDATA[优酱……还可以继续战斗。]]></entry>
+    <entry id="unicorn+str_bark_deathsdoorsurvive"><![CDATA[嗯！没问题了！]]></entry>
+	<!-- <战斗台词：友方脱离死门>// -->
+    <entry id="unicorn+str_bark_deathsdoorsurvive_ally"><![CDATA[还能继续战斗吗？不要勉强的说……]]></entry>
+    <entry id="unicorn+str_bark_deathsdoorsurvive_ally"><![CDATA[……没事真是太好了。]]></entry>
+    <entry id="unicorn+str_bark_deathsdoorsurvive_ally"><![CDATA[……没关系的……优酱，会保护大家的！]]></entry>
+	<!-- <战斗台词：自身腐蚀生效>// -->
+    <entry id="unicorn+str_bark_poisondot"><![CDATA[好烫……这是……]]></entry>
+    <entry id="unicorn+str_bark_poisondot"><![CDATA[疼……要快点处理一下……]]></entry>
+	<!-- <战斗台词：自身流血生效>// -->
+    <entry id="unicorn+str_bark_bleeddot"><![CDATA[哇哇哇……流血了……]]></entry>
+    <entry id="unicorn+str_bark_bleeddot"><![CDATA[唔……]]></entry>
+	<!-- <战斗台词：自身愈合生效>// -->
+	<entry id="unicorn+str_bark_hp_heal_dot"><![CDATA[HP开始恢复了……太好了……]]></entry>
+	<!-- <战斗台词：拖延时间导致增援触发警告>// -->
+    <entry id="unicorn+str_combat_wastingtime"><![CDATA[这声音是……]]></entry>
+    <entry id="unicorn+str_combat_wastingtime"><![CDATA[时间拖得太久了……优酱！准备迎击增员！……]]></entry>
+    <entry id="unicorn+str_combat_wastingtime"><![CDATA[又有……新的敌人了吗……]]></entry>
+		
+	<!-- <亮度降低台词>// -->
+    <entry id="unicorn+str_bark_torch_0"><![CDATA[有点黑下来了……是外面到晚上了吗……]]></entry>
+    <entry id="unicorn+str_bark_torch_0"><![CDATA[有点黑下来了……是到晚上了吗……]]></entry>
+    <entry id="unicorn+str_bark_torch_1"><![CDATA[*躲在哥哥身后*独角兽……没事……]]></entry>
+    <entry id="unicorn+str_bark_torch_1"><![CDATA[*躲在哥哥身后*独角兽……没事……]]></entry>
+    <entry id="unicorn+str_bark_torch_2"><![CDATA[*抱紧优酱*呜……]]></entry>
+    <entry id="unicorn+str_bark_torch_2"><![CDATA[*抱紧优酱*呜……*躲在哥哥身后*]]></entry>
+    <entry id="unicorn+str_bark_torch0"><![CDATA[*紧握法杖*没……没问题……独角兽你可以的！……]]></entry>
+    <entry id="unicorn+str_bark_torch0"><![CDATA[*紧握法杖*没……没问题……独角兽你可以的！……]]></entry>
+		
+	<!-- <奇物互动台词>// -->
+	<!-- <奇物互动正面结果>// -->
+    <entry id="unicorn+str_bark_curiogood"><![CDATA[是宝箱呢，会有什么好东西呢。]]></entry>
+    <entry id="unicorn+str_bark_curiogood"><![CDATA[哇啊……哥哥……好多好东西！……]]></entry>
+    <entry id="unicorn+str_bark_curiogood"><![CDATA[独角兽，帮上哥哥了呢…欸嘿嘿~]]></entry>
+	<!-- <奇物互动负面结果>// -->
+    <entry id="unicorn+str_bark_curiobad"><![CDATA[咿？！……]]></entry>
+    <entry id="unicorn+str_bark_curiobad"><![CDATA[好吓人……]]></entry>
+    <entry id="unicorn+str_bark_curiobad"><![CDATA[呜哇……]]></entry>
+	<!-- <奇物互动无事发生>// -->
+    <entry id="unicorn+str_bark_curiomeh"><![CDATA[啊……]]></entry>
+    <entry id="unicorn+str_bark_curiomeh"><![CDATA[没事的啦……哥哥不用沮丧……]]></entry>
+    <entry id="unicorn+str_bark_curiomeh"><![CDATA[下一个……一定会有好东西的哦？……]]></entry>
+	
+	<!-- <（非必要）手贱时>// -->
+    <entry id="unicorn+str_bark_hobby"><![CDATA[*好奇的凑上去*]]></entry>
+	
+	<!-- <以下为扎营台词>// -->
+	<!-- <队伍平均压力糟糕(压力高)>// -->
+    <entry id="unicorn+str_bark_stress_partyhigh"><![CDATA[大家……要好好休息一下……]]></entry>
+	<!-- <队伍平均压力良好(压力低)>// -->
+    <entry id="unicorn+str_bark_stress_partylow"><![CDATA[想听独角兽的歌吗…哥哥？]]></entry>
+	
+	<!-- <队伍平均血量糟糕(血量低)>// -->
+    <entry id="unicorn+str_bark_hp_partylow"><![CDATA[大家…没问题吧？…独角兽马上就来治愈…]]></entry>
+	<!-- <队伍平均血量良好(血量高)>// -->
+    <entry id="unicorn+str_bark_hp_partyhigh"><![CDATA[哥哥的回复道具够吗……？不够的话，独角兽这里还有很多哦……？]]></entry>
+	
+	<!-- <自身压力糟糕(压力高)>// -->
+    <entry id="unicorn+str_bark_stress_selfhigh"><![CDATA[嗯……啊！……只是…在发呆…]]></entry>
+    <entry id="unicorn+str_bark_stress_selfhigh"><![CDATA[独角兽……有些累了。]]></entry>
+	<!-- <自身压力良好(压力低)>// -->
+    <entry id="unicorn+str_bark_stress_selflow"><![CDATA[哼哼哼~♪……啊……*脸红*]]></entry>
+    <entry id="unicorn+str_bark_stress_selflow"><![CDATA[有哥哥在……果然都很轻松呢？……]]></entry>
+	<!-- <自身血量糟糕(血量低)>// -->
+    <entry id="unicorn+str_bark_hp_selflow"><![CDATA[这种程度的伤……]]></entry>
+    <entry id="unicorn+str_bark_hp_selflow"><![CDATA[没事的……]]></entry>
+	<!-- <自身血量良好(血量高)>// -->
+    <entry id="unicorn+str_bark_hp_selfhigh"><![CDATA[嗯？……没问题哦……]]></entry>
+    <entry id="unicorn+str_bark_hp_selfhigh"><![CDATA[希望接下来都能这么顺利呢……]]></entry>
+
+	<!-- <队伍状态糟糕>// -->
+    <entry id="unicorn+str_bark_party_poor_condition"><![CDATA[哥哥状态好像很差……要先撤退吗]]></entry>
+    <entry id="unicorn+str_bark_party_poor_condition"><![CDATA[大家……哥哥？……也许我们该考虑撤退了。]]></entry>
+    <entry id="unicorn+str_bark_party_poor_condition"><![CDATA[这样下去的话……]]></entry>
+	<!-- <队伍状态良好>// -->
+    <entry id="unicorn+str_bark_party_great_condition"><![CDATA[优酱好像也自信满满呢……诶嘿嘿~……]]></entry>
+    <entry id="unicorn+str_bark_party_great_condition"><![CDATA[很好……完全没问题！…]]></entry>
+
+	<!-- <营火储备不足>// -->
+    <entry id="unicorn+str_bark_firewood_low"><![CDATA[没有柴火了……]]></entry>
+    <entry id="unicorn+str_bark_firewood_low"><![CDATA[啊……看来还是没做好准备……]]></entry>
+	<!-- <营火储备富余>// -->
+    <entry id="unicorn+str_bark_firewood_high"><![CDATA[准备万全！]]></entry>
+	
+	<!-- <食物储备不足>// -->
+    <entry id="unicorn+str_bark_provisions_low"><![CDATA[食物不够了……独家兽不饿哦？……]]></entry>
+    <entry id="unicorn+str_bark_provisions_low"><![CDATA[没关系的…独角兽这份给哥哥吃。]]></entry>
+	<!-- <食物储备富余>// -->
+    <entry id="unicorn+str_bark_provisions_high"><![CDATA[食物很充足，诶嘿嘿~哥哥准备的很充分呢。]]></entry>
+    <entry id="unicorn+str_bark_provisions_high"><![CDATA[这下……应该没什么问题了吧……]]></entry>
+	
+	<!-- <扎营友谊聊天(扎营收尾时)>// -->
+    <entry id="unicorn+str_bark_companionship"><![CDATA[在独角兽这里休息的好吗~哥哥]]></entry>
+
+	
+	
+	<!-- <以下为COM相关机制新增台词>// -->
+	<!-- <无尽本：刷新波次>// -->
+    <entry id="unicorn+str_wave_spawn_mash"><![CDATA[支援的过来吗？独角兽没问题的！]]></entry>
+    <entry id="unicorn+str_wave_spawn_mash"><![CDATA[*调整呼吸*]]></entry>
+    <entry id="unicorn+str_wave_spawn_mash"><![CDATA[又要来新的敌人了。大家，准备好！]]></entry>
+    <entry id="unicorn+str_wave_spawn_mash"><![CDATA[好像有点头晕……]]></entry>
+	<!-- <无尽本：抵达房间>// -->
+    <entry id="unicorn+str_wave_curio_room"><![CDATA[这个地方没有敌人呢……终于可以好好休息一下了，哥哥。]]></entry>
+	<!-- <无尽本：时空转移：荒野>// -->
+    <entry id="unicorn+str_wave_dungeon_weald"><![CDATA[哇啊？……地方瞬间变换了]]></entry>
+	<!-- <无尽本：时空转移：兽窟>// -->
+    <entry id="unicorn+str_wave_dungeon_warrens"><![CDATA[这是……哪里……。]]></entry>
+	<!-- <无尽本：时空转移：遗迹>// -->
+    <entry id="unicorn+str_wave_dungeon_crypts"><![CDATA[这次又是哪里……]]></entry>
+	<!-- <无尽本：时空转移：海湾>// -->
+    <entry id="unicorn+str_wave_dungeon_cove"><![CDATA[海风和怪物……好熟悉的感觉……]]></entry>
+	<!-- <无尽本：时空转移：极暗地牢>// -->
+    <entry id="unicorn+str_wave_dungeon_darkestdungeon"><![CDATA[这个地方……好讨厌……]]></entry>
+	<!-- <无尽本：时空转移：小镇>// -->
+    <entry id="unicorn+str_wave_dungeon_town"><![CDATA[这里是……！]]></entry>
+	<!-- <无尽本：副本开始>// -->
+    <entry id="unicorn+str_wave_dungeon_farm"><![CDATA[嗯姆！准备好了！……]]></entry>
+    <entry id="unicorn+str_wave_dungeon_farm"><![CDATA[好像……有种奇怪的感觉……]]></entry>
+    <entry id="unicorn+str_wave_dungeon_farm"><![CDATA[仿佛在梦中一样……]]></entry>
+	<!-- <无尽本：农场主收割：英雄已装备米尔德里德的坠饰>// -->
+    <entry id="unicorn+str_boss_miller_sadness"><![CDATA[你已经不用再挣扎了！……]]></entry>
+    <entry id="unicorn+str_boss_miller_sadness"><![CDATA[……好可怜……]]></entry>
+	
+	
+	
+	
+	<!-- <城镇闲置台词：自身自定义折磨>// -->
+	<entry id="str_roster_list_unicorn_Affliction_bark"><![CDATA[呜呜……]]></entry>
+	
+	
+	
+	<!-- <美德折磨相关>// -->
+	
+	<!-- <第1个自定义美德/折磨的骚话>// -->
+	
+	<entry id="str_virtue_name_unicorn_Virtue"><![CDATA[认知觉醒]]></entry>
+	
+	<!-- <进入美德时所说的话>// -->
+	<entry id="str_virtued_unicorn_Virtue"><![CDATA[独角兽…也可以和大家并肩战斗…！]]></entry>
+	
+	<!-- <友军随机减压>// -->
+    <entry id="unicorn+str_buff_random_party_member_unicorn_Virtue"><![CDATA[独角兽…要保护大家！]]></entry>	
+	
+	<!-- <友军随机治疗>// -->
+	
+	<entry id="unicorn+str_stress_heal_party_unicorn_Virtue"><![CDATA[独角兽…要保护大家！]]></entry>	
+	
+	<!-- <（必要）回合开始骚话>// -->
+	<entry id="unicorn+str_bark_stress_unicorn_Virtue"><![CDATA[这就是，独角兽的力量！]]></entry>
+	<entry id="unicorn+str_bark_stress_unicorn_Virtue"><![CDATA[独角兽也要成为哥哥的骑士！]]></entry>
+	<entry id="unicorn+str_bark_stress_unicorn_Virtue"><![CDATA[独角兽也是会成长的！]]></entry>
+	<entry id="unicorn+str_bark_stress_unicorn_Virtue"><![CDATA[哥哥，握紧独角兽的手。]]></entry>
+	<entry id="unicorn+str_bark_stress_unicorn_Virtue"><![CDATA[独角兽会一直陪着哥哥的。]]></entry>
+	<entry id="unicorn+str_bark_stress_unicorn_Virtue"><![CDATA[独角兽也是能保护哥哥的！]]></entry>
+	
+	<!-- <第2个自定义美德/折磨的骚话>// -->
+	
+	<entry id="str_affliction_name_unicorn_Affliction"><![CDATA[怯懦]]></entry>
+	
+	<!-- <进入折磨时所说的话>// -->
+	<entry id="str_afflicted_unicorn_Affliction"><![CDATA[哥哥，你在哪……]]></entry>
+	
+	<!-- <治疗自己>// -->
+	<entry id="unicorn+str_heal_self_unicorn_Affliction"><![CDATA[不要……哥哥……]]></entry>
+	
+	<!-- <友军随机加压>// -->
+    <entry id="unicorn+str_buff_random_party_member_unicorn_Affliction"><![CDATA[哥哥……讨厌独角兽了吗……]]></entry>
+	
+	<!-- <（必要）回合开始骚话>// -->
+	<entry id="unicorn+str_bark_stress_unicorn_Affliction"><![CDATA[独角兽……有点不安……]]></entry>
+	<entry id="unicorn+str_bark_stress_unicorn_Affliction"><![CDATA[不要……哥哥……]]></entry>
+	<entry id="unicorn+str_bark_stress_unicorn_Affliction"><![CDATA[哥哥……又要走了吗……]]></entry>
+	<entry id="unicorn+str_bark_stress_unicorn_Affliction"><![CDATA[哥哥没有独角兽……也没关系吧……]]></entry>
+	<entry id="unicorn+str_bark_stress_unicorn_Affliction"><![CDATA[独角兽……是坏孩子吗……]]></entry>
+	<entry id="unicorn+str_bark_stress_unicorn_Affliction"><![CDATA[哥哥觉得……独角兽不是乖孩子吗？……]]></entry>
+	
+	<!-- <被命中时所说的话>// -->
+    <entry id="unicorn+str_comment_self_hit_unicorn_Affliction"><![CDATA[哥哥……不要离开独角兽……]]></entry>
+    <entry id="unicorn+str_comment_self_hit_unicorn_Virtue"><![CDATA[哥哥……不要离开独角兽……]]></entry>
+	
+	<entry id="str_comment_self_hit_unicorn_Gem"><![CDATA[唔，不用担心我…]]></entry>
+	<entry id="str_comment_self_hit_unicorn_Gem"><![CDATA[啊，要稳住平衡。]]></entry>
+	
+	<entry id="str_comment_self_hit_unicorn_Gem_b"><![CDATA[唔，不用担心我…]]></entry>
+	<entry id="str_comment_self_hit_unicorn_Gem_b"><![CDATA[啊，要稳住平衡。]]></entry>
+	
+	<!-- <不同的原版折磨下未被命中时所说的话>// -->
+    <entry id="unicorn+str_comment_self_missed_unicorn_Affliction"><![CDATA[哥哥……不要离开独角兽……]]></entry>
+    <entry id="unicorn+str_comment_self_missed_unicorn_Virtue"><![CDATA[哥哥……不要离开独角兽……]]></entry>
+	
+	<!-- <友军命中时骚话>// -->
+    <entry id="unicorn+str_comment_ally_attack_hit_unicorn_Affliction"><![CDATA[……]]></entry>
+    <entry id="unicorn+str_comment_ally_attack_hit_unicorn_Virtue"><![CDATA[……]]></entry>
+	
+    <entry id="unicorn+str_comment_ally_attack_hit_unicorn_vow"><![CDATA[为了哥哥……独角兽，要全力以赴！]]></entry>
+    <entry id="unicorn+str_comment_ally_attack_hit_unicorn_vow"><![CDATA[独角兽，要帮上哥哥！]]></entry>
+    <entry id="unicorn+str_comment_ally_attack_hit_unicorn_vow"><![CDATA[空袭支援……开始！]]></entry>
+	
+	<!-- <友军未命中时骚话>// -->
+	<entry id="unicorn+str_comment_ally_attack_missed_unicorn_Affliction"><![CDATA[如果有哥哥在的话……]]></entry>
+	<entry id="unicorn+str_comment_ally_attack_missed_unicorn_Virtue"><![CDATA[如果有哥哥在的话……]]></entry>
+	
+	<!-- <友军被命中时骚话（并没有>// -->
+    <entry id="unicorn+str_comment_ally_hit_unicorn_Affliction"><![CDATA[没有哥哥在的话……]]></entry>
+    <entry id="unicorn+str_comment_ally_hit_unicorn_Virtue"><![CDATA[没有哥哥在的话……]]></entry>
+	
+	<entry id="str_comment_ally_hit_unicorn_Gem"><![CDATA[别急，我来了。]]></entry>
+	<entry id="str_comment_ally_hit_unicorn_Gem_b"><![CDATA[别急，我来了。]]></entry>
+	
+	<!-- <友军未被命中时骚话（并没有>// -->
+    <entry id="unicorn+str_comment_ally_missed_unicorn_Affliction"><![CDATA[讨厌被独角兽治愈么……]]></entry>
+    <entry id="unicorn+str_comment_ally_missed_unicorn_Virtue"><![CDATA[讨厌被独角兽治愈么……]]></entry>
+	
+	<!-- <标记自身时所说的话>// -->
+    <entry id="unicorn+str_mark_self_unicorn_Affliction"><![CDATA[独角兽不会标记自身]]></entry>
+    <entry id="unicorn+str_mark_self_unicorn_Virtue"><![CDATA[独角兽不会标记自身]]></entry>
+	
+	
+	<!-- <产生位移所说的话（并没有>// -->
+    <entry id="unicorn+str_change_pos_back_unicorn_Affliction"><![CDATA[姆……]]></entry>
+	
+   <!-- <自己乱放技能骚话（并没有>// -->
+    <entry id="unicorn+str_random_command_unicorn_Affliction"><![CDATA[身体……自己动来了……]]></entry>
+	
+	<!-- <攻击友军时骚话>// -->
+    <entry id="unicorn+str_attack_friendly_unicorn_Affliction"><![CDATA[不要阻拦我……]]></entry>
+	
+	<!-- <拒绝友方治疗时骚话>// -->
+    <entry id="unicorn+str_block_heal_unicorn_Affliction"><![CDATA[不要靠近我……！]]></entry>
+	
+
+	<!-- <联动>// -->
+	
+    <entry id="str_inventory_set_title_SBK_unicorn"><![CDATA["接住我，指挥官"]]></entry>
+    <entry id="buff_stat_tooltip_upgrade_discount_SBK_Unicorn_2"><![CDATA[{colour_start|notable}毁灭模式{colour_end}时：+50%%暴击]]></entry>
+    <entry id="buff_stat_tooltip_upgrade_discount_unicorn_trinket_20_1"><![CDATA[{colour_start|notable}毁灭模式{colour_end}时：+4伤害/-500%%{colour_start|healhp}治疗{colour_end}量]]></entry>
+	
+	
+	
+	
+	<entry id="unicorn+str_bark_stress_camp_unicorn_Virtue"><![CDATA[血液在沸腾，字面意思上的。]]></entry>
+	<entry id="unicorn+str_bark_stress_camp_unicorn_Affliction"><![CDATA[血液在沸腾，字面意思上的。]]></entry>
+	
+  </language>	  
+	  
+  <language id="russian">
+
+	<!-- <Hero>// -->
+	<entry id="hero_class_name_Shinano"><![CDATA[Шинано]]></entry>
+	<entry id="hero_class_name_unicorn"><![CDATA[Единорог]]></entry>
+    <entry id="str_dlc_title_unicorn"><![CDATA[Единорог]]></entry>
+    <entry id="str_confirm_dlc_details_unicorn"><![CDATA[Новый герой «Единорог»: Искатели приключений обнаружили в глубинах Бухты ослепительно голубой драгоценный камень. Когда вы берете его в руки, чтобы рассмотреть, камень внезапно ярко засветился! Когда свет рассеялся, перед вашими глазами предстала незнакомая девушка, которая называет вас... братом?]]></entry>
+    <entry id="str_confirm_dlc_unicorn"><![CDATA[Вы хотите включить «Единорога»?]]></entry>
+    <entry id="str_confirm_dlc_unicorn_yes"><![CDATA[Включить]]></entry>
+    <entry id="str_confirm_dlc_unicorn_no"><![CDATA[Отмена]]></entry>
+
+    <!-- <Guild Description>// -->
+
+	<entry id="action_verbose_body_guild_unicorn"><![CDATA[По словам Единорога, ее профессия - «ученик священника», но навыки, которые она использует, находятся за пределами понимания каждого священника в эту эпоху.
+	В дополнение к основным приемам, некоторые люди видели, как она вызывала гигантскую стальную птицу, которая с ревом проносилась мимо в небе, а бандиты с пушками и мечами могли только кричать «Это божественная кара», а затем быть погребенными под взрывами.
+
+    Q-302-MI:
+    Исходя из наблюдаемого взаимодействия между кубиком Рубика и корабельным оборудованием, мы пытаемся найти контролируемый и стабильный способ...
+
+    {colour_start|yellow}статус воздушного пространства - превосходство в воздухе{colour_end}
+    Группа: После действия {colour_start|stress}-8 Стресса{colour_end}
+    {colour_start|yellow}Статус воздушного пространства - Господство в воздухе обеспечено{colour_end}
+    Группа: После действия {colour_start|stress}-12 Стресса{colour_end}]]></entry>
+
+	<!-- <Blacksmith Description>// -->
+
+	<entry id="action_verbose_body_blacksmith_unicorn"><![CDATA[Служащая вспомогательного корабля Королевского флота, но родившаяся в Городе, называла лорда «братом».
+    Она не должна была пересекаться с этим миром, но появление ментального куба переплело их судьбы, и те, кому суждено встретиться, в конце концов встретятся под звездами.
+    Теперь барьеры города разрушены, и в будущем сюда будет стекаться все больше товаров.
+
+    D-718-MI:
+    Ментальный куб может материализовать коллективное человеческое познание определенной вещи, если бы это было возможно...
+
+    {colour_start|UNICORN}Звездная пыль{colour_end}
+    Увеличивает вероятность ответного удара на 25%, до 4 раз.
+    При срабатывании, {colour_start|healhp}исцеляет{colour_end} другим героям 8% ОЗ, слои сбрасываются.]]></entry>
+
+    <!-- <Camp Description>// -->
+
+	<entry id="action_verbose_body_camping_trainer_unicorn"><![CDATA["Вот такая сестра мне нужна!" Любой, кто встретит единорога, проникнется подобными чувствами. 
+	Внешне она слаба и привлекательна, внутри жесткая и заслуживающая доверия, способная на все, от транспортной поддержки до бомбардировки с воздуха, люди не могут удержаться от желания поменяться местами с куклой на руках - кстати, куклу зовут "Юу-тян".]]></entry>
+	
+	<!-- <来访事件>// -->
+	<entry id="town_event_title_first_unicorn"><![CDATA[Первая встреча]]></entry>
+	<entry id="town_event_description_first_unicorn"><![CDATA[Исследователи обнаружили в глубине залива блестящий голубой драгоценный камень. Когда вы подняли его, чтобы рассмотреть, камень внезапно ярко засиял! Когда свет рассеялся, перед вашими глазами предстала незнакомая девушка, и она назвала вас... братом?]]></entry>
+	
+	<entry id="town_event_title_unicorn_level_up"><![CDATA[Тренировка в одиночку]]></entry>
+	<entry id="town_event_description_unicorn_level_up"><![CDATA[единорог, кажется, изучила более продвинутые магические навыки?]]></entry>
+	
+	<entry id="town_event_title_unicorn_Resuscitation"><![CDATA[Таинственный священник]]></entry>
+	<entry id="town_event_description_unicorn_Resuscitation"><![CDATA[Новый священник в городе может воскрешать мертвых наемников, и нам нужно осторожно использовать эту силу.
+	Вы можете выбрать одного человека из списка и вернуть его в этот мир.]]></entry>
+	
+	<entry id="town_event_title_unicorn_Dream1"><![CDATA[Далекий сон. Часть первая]]></entry>
+	<entry id="town_event_description_unicorn_Dream1"><![CDATA[В отличие от любого другого сна, который вы видели раньше, в вашем сознании вспыхивают бесчисленные воспоминания. Среди хаотичных сцен есть то, чего вы никогда не видели. Возвышается гигантский маяк, величественные здания громоздятся, как блоки. Это Азур-Лейн, дом девушек с корабля.]]></entry>
+	
+	<entry id="town_event_title_unicorn_Dream2"><![CDATA[Далекий сон. Часть вторая]]></entry>
+	<entry id="town_event_description_unicorn_Dream2"><![CDATA[Собираются бесчисленные флоты, вы видете единорога, стоящего в боевом порядке. "Будь храбрее ради своего брата … Единорог..." Когда вы собираетесь что-то сказать, как тут с неба падает свет - это пушечное ядро, которое прорезает небо, неся с собой бесконечный свет и тепло.]]></entry>
+	
+	<entry id="town_event_title_unicorn_Dream3"><![CDATA[Сквозь дым и пламя войны]]></entry>
+	<entry id="town_event_description_unicorn_Dream3"><![CDATA[Этот сон более четкий, чем предыдущий. Вы видите, как ваши подчиненные отступают,  вы видите себя облаченным в доспехи лично сражаетесь, вы видите, как черный флот затапливает все вокруг. В финальной сцене из темного моря поднимается черное солнце, а вслед за ним - разрушение и крах.]]></entry>
+	
+	<entry id="town_event_title_unicorn_Dream4"><![CDATA[Мы встретимся в море.]]></entry>
+	<entry id="town_event_description_unicorn_Dream4"><![CDATA[Исследовательская группа сделала новое открытие: волны вынесли на берег твердую синюю коробку, которую унес гигантский ворон. Судя по описанию исследователей, вы, кажется, видели эту коробку во сне, в ней было серебряное кольцо.]]></entry>
+	
+	<entry id="town_event_title_unicorn_Dream5"><![CDATA[Странный продавец с кошачьими ушами]]></entry>
+	<entry id="town_event_description_unicorn_Dream5"><![CDATA[Таинственный торговец с кошачьими ушами, лица которого не видно, стучится в дверь вашей комнаты.
+	"Господин Фингер ......, у меня есть информация о том большом вороне"]]></entry>
+	
+	
+	<entry id="str_UnicornCoin_Bark"><![CDATA[Вау!]]></entry>
+	<entry id="str_UnicornCoin_Bark"><![CDATA[Вау~！]]></entry>
+	<entry id="str_UnicornGem_Bark"><![CDATA[Вау!]]></entry>
+	<entry id="str_UnicornGem_Bark"><![CDATA[Вау~！]]></entry>
+	
+	
+	<entry id="str_inventory_title_estateUnicorn_Coin"><![CDATA[{colour_start|notable}Припасы{colour_end}]]></entry>
+	<entry id="str_inventory_description_estateUnicorn_Coin"><![CDATA[Припасы являются обычной валютой Азур Лэйн. Их можно отдать девушке-корабельщице, чтобы увеличить прогресс модификации на 25%, или отдать героям.]]></entry>
+	<entry id="str_inventory_title_estateUnicorn_Gem"><![CDATA[{colour_start|notable}Красный самоцвет{colour_end}]]></entry>
+	<entry id="str_inventory_description_estateUnicorn_Gem"><![CDATA[Красные самоцветы - ценная валюта в Азур Лейн. Их можно использовать для увеличения прогресса модификации на 50 %, также их можно давать героям.]]></entry>
+	
+	<entry id="str_inventory_title_supplyuni_b"><![CDATA[{colour_start|notable}Наружный комплект принадлежностей{colour_end}]]></entry>
+	<entry id="str_inventory_description_supplyuni_b"><![CDATA[Содержит все предметы, необходимые для кемпинга в дикой природе, и может быть использован в качестве дров.
+	{colour_start|bleed}Пожалуйста, не используйте в коридорах или в бою!{colour_end}]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_100exp_tooltip"><![CDATA[{colour_start|notable}Настроение: Очень счастливое{colour_end}
+	Опыт +100%%]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_50exp_tooltip"><![CDATA[{colour_start|notable}Настроение: Счастливое{colour_end}
+	Опыт +50%%]]></entry>
+	
+	<!-- <Skill Names>// -->
+	
+	<entry id="combat_skill_name_unicorn_unicorn_1"><![CDATA[Маленькая звездная дива]]></entry>
+	<entry id="combat_skill_name_unicorn_unicorn_2"><![CDATA[Молитва о снеге и сливе]]></entry>
+    <entry id="combat_skill_name_unicorn_unicorn_3"><![CDATA[Веселая музыка]]></entry>
+   	<entry id="combat_skill_name_unicorn_unicorn_4"><![CDATA[Ночь сошествия Ангела]]></entry>
+	<entry id="combat_skill_name_unicorn_unicorn_5"><![CDATA[Снятие ограничителя огневой мощи]]></entry>
+    <entry id="combat_skill_name_unicorn_unicorn_6"><![CDATA[Время кормления]]></entry>
+   	<entry id="combat_skill_name_unicorn_unicorn_7"><![CDATA[Крылья вечности]]></entry>
+    <entry id="combat_skill_name_unicorn_unicorn_move"><![CDATA[Переместить]]></entry>
+	
+	<!-- <Upgrade Skill Tree Names>// -->
+	
+    <entry id="upgrade_tree_name_unicorn.unicorn_1"><![CDATA[Маленькая звезда Голики]]></entry>
+    <entry id="upgrade_tree_name_unicorn.unicorn_2"><![CDATA[Молитва о снеге и сливе]]></entry>
+    <entry id="upgrade_tree_name_unicorn.unicorn_3"><![CDATA[Веселая музыка]]></entry>
+	<entry id="upgrade_tree_name_unicorn.unicorn_4"><![CDATA[Ночь сошествия Ангела]]></entry>
+	<entry id="upgrade_tree_name_unicorn.unicorn_5"><![CDATA[Снятие ограничителя огневой мощи]]></entry>
+    <entry id="upgrade_tree_name_unicorn.unicorn_6"><![CDATA[Время кормления]]></entry>
+   	<entry id="upgrade_tree_name_unicorn.unicorn_7"><![CDATA[Вечные крылья]]></entry>
+	
+	<!-- <buff技能描述>// -->
+	
+   	<entry id="party_name_8560401"><![CDATA[Hot Rods Rush Team]]></entry>
+   	<entry id="party_name_8560402"><![CDATA[Hot Rods Rush Team]]></entry>
+   	<entry id="party_name_8560403"><![CDATA[Hot Rods Rush Team]]></entry>
+   	<entry id="party_name_8560404"><![CDATA[Hot Rods Rush Team]]></entry>
+   	<entry id="party_name_8560405"><![CDATA[Hot Rods Rush Team]]></entry>
+   	<entry id="party_name_8560406"><![CDATA[Hot Rods Rush Team]]></entry>
+	
+	<!-- <形态名称>// -->
+	
+	<entry id="str_skill_mode_info_unicornA"><![CDATA[{colour_start|notable}Режим запуска{colour_end}]]></entry>
+	<entry id="str_skill_mode_info_unicornB"><![CDATA[ ]]></entry>
+	<entry id="str_skill_mode_info_unicornC0"><![CDATA[ ]]></entry>
+	<entry id="str_skill_mode_info_unicornC1"><![CDATA[ ]]></entry>
+	<entry id="str_skill_mode_info_unicornC2"><![CDATA[ ]]></entry>
+	<entry id="str_skill_mode_info_unicornC3"><![CDATA[ ]]></entry>
+	<entry id="str_skill_mode_info_unicornC4"><![CDATA[ ]]></entry>
+	<entry id="str_skill_mode_info_unicornD0"><![CDATA[ ]]></entry>
+	<entry id="str_skill_mode_info_unicornD1"><![CDATA[ ]]></entry>
+	<entry id="str_skill_mode_info_unicornD2"><![CDATA[ ]]></entry>
+	<entry id="str_skill_mode_info_unicornD3"><![CDATA[ ]]></entry>
+	<entry id="str_skill_mode_info_unicornD4"><![CDATA[ ]]></entry>
+	
+	<!-- <Weapon and Armor Names>// -->
+	
+	<entry id="unicorn_weapon_0"><![CDATA[「Сломанная деревянная палка」]]></entry>
+	<entry id="unicorn_weapon_1"><![CDATA[「Изысканный персонал」]]></entry>
+    <entry id="unicorn_weapon_2"><![CDATA[「Посох "Шесть путей изгнания демонов"」]]></entry>
+    <entry id="unicorn_weapon_3"><![CDATA[「Громовой жезл Праджни」]]></entry>
+    <entry id="unicorn_weapon_4"><![CDATA[「+12 Сущность - Небесный раскалывающий посох грома」]]></entry>
+	
+    <entry id="upgrade_tree_name_unicorn.weapon"><![CDATA[Персонал]]></entry>
+	
+    <entry id="unicorn_armour_0"><![CDATA[「Столкновение」]]></entry>
+    <entry id="unicorn_armour_1"><![CDATA[「Весенний подарок」]]></entry>
+    <entry id="unicorn_armour_2"><![CDATA[「День тоски」]]></entry>
+    <entry id="unicorn_armour_3"><![CDATA[「Единорог. Улучшенный」]]></entry>
+    <entry id="unicorn_armour_4"><![CDATA[「Чистый белый обет мечты」]]></entry>
+	
+    <entry id="upgrade_tree_name_unicorn.armour"><![CDATA[Одежда]]></entry>
+	
+	<!-- <Trinket Name>// -->
+   
+   
+   
+   <entry id="trinket_rarity_unicorn_try"><![CDATA[{colour_start|Kenshi_RAY}Пробный{colour_end} {colour_start|Kenshi_SP}запуск{colour_end}]]></entry>
+   <entry id="trinket_rarity_unicorn_META"><![CDATA[{colour_start|Kenshi_META}META{colour_end} {colour_start|Kenshi_SP}корабль{colour_end}]]></entry>
+   <entry id="trinket_rarity_unicorn_T0"><![CDATA[{colour_start|very_rare}Легендарное{colour_end}{colour_start|Kenshi_SP}Судовое оборудование{colour_end}]]></entry>
+   <entry id="trinket_rarity_unicorn_T1"><![CDATA[{colour_start|rare}Редкое{colour_end}{colour_start|Kenshi_SP}Судовое оборудование{colour_end}]]></entry>
+   <entry id="trinket_rarity_unicorn_T2"><![CDATA[{colour_start|very_common}Превосходное{colour_end}{colour_start|Kenshi_SP}Судовое оборудование{colour_end}]]></entry>
+   <entry id="trinket_rarity_unicorn_T3"><![CDATA[{colour_start|common}Обычное{colour_end}{colour_start|Kenshi_SP}Судовое оборудование{colour_end}]]></entry>
+   <entry id="trinket_rarity_unicorn_Muses"><![CDATA[{colour_start|Kenshi_SP}Судовое оборудование{colour_end} {colour_start|Kenshi_MUSES}Музы{colour_end}]]></entry>
+   <entry id="trinket_rarity_unicorn_research"><![CDATA[{colour_start|ancestral}Исследование{colour_end}{colour_start|Kenshi_SP}Судового оборудования{colour_end}]]></entry>
+   <entry id="trinket_rarity_unicorn_otherworld"><![CDATA[{colour_start|ancestral}Снаряжение инопланетного{colour_end} {colour_start|Kenshi_SP}корабля{colour_end}]]></entry>
+   <entry id="trinket_rarity_unicorn_embers"><![CDATA[{colour_start|Kenshi_SP}Снаряжение корабля{colour_end} {colour_start|ancestral}Эмбер{colour_end}]]></entry>
+   <entry id="trinket_rarity_unicorn_Siren"><![CDATA[{colour_start|ancestral}Сирена{colour_end}{colour_start|Kenshi_SP}Судового оборудования{colour_end}]]></entry>
+   
+   
+   <entry id="str_inventory_title_trinketunicorn_Trinket_1"><![CDATA[Розовые облака]]></entry>
+   <entry id="str_inventory_title_trinketunicorn_Trinket_2"><![CDATA[F6F Хеллкэт HVAR Экипированный T0]]></entry>
+   <entry id="str_inventory_title_trinketunicorn_Trinket_3"><![CDATA[Ju-87;D-4T0]]></entry>
+   <entry id="str_inventory_title_trinketunicorn_Trinket_4"><![CDATA[Дракон]]></entry>
+   <entry id="str_inventory_title_trinketunicorn_Trinket_5"><![CDATA[Танцевальная юбка "Туманность"]]></entry>
+   <entry id="str_inventory_title_trinketunicorn_Trinket_6"><![CDATA[Танцевальная обувь Гравитация]]></entry>
+   <entry id="str_inventory_title_trinketunicorn_Trinket_7"><![CDATA[Терминал приключений в потустороннем мире]]></entry>
+   <entry id="str_inventory_title_trinketunicorn_Trinket_8"><![CDATA[VF-17 Пиратская эскадра]]></entry>
+   <entry id="str_inventory_title_trinketunicorn_Trinket_9"><![CDATA[Прототип носителя FW-190;A-6/R6]]></entry>
+   <entry id="str_inventory_title_trinketunicorn_Trinket_10"><![CDATA[Медаль исследователя]]></entry>
+   <entry id="str_inventory_title_trinketunicorn_Trinket_11"><![CDATA[Гидравлическая система выброса]]></entry>
+   <entry id="str_inventory_title_trinketunicorn_Trinket_12"><![CDATA[Инструменты для ремонта]]></entry>
+   <entry id="str_inventory_title_trinketunicorn_Trinket_13"><![CDATA[VH Броневая плита T0]]></entry>
+   <entry id="str_inventory_title_trinketunicorn_Trinket_14"><![CDATA[Высокопроизводительный сервопривод]]></entry>
+   <entry id="str_inventory_title_trinketunicorn_Trinket_15"><![CDATA[Эмблема эскадрильи "Маленький бобер"]]></entry>
+   <entry id="str_inventory_title_trinketunicorn_Trinket_16"><![CDATA[Маяк возврата]]></entry>
+   <entry id="str_inventory_title_trinketunicorn_Trinket_17"><![CDATA[Огнетушитель]]></entry>
+   <entry id="str_inventory_title_trinketunicorn_Trinket_18"><![CDATA[Камуфляж ВМФ]]></entry>
+   <entry id="str_inventory_title_trinketunicorn_Trinket_19"><![CDATA[Кольцо клятвы]]></entry>
+   <entry id="str_inventory_title_trinketunicorn_Trinket_20"><![CDATA[Механическая модель]]></entry>
+   <entry id="str_inventory_title_trinketunicorn_Trinket_21"><![CDATA[]]></entry>
+   <entry id="str_inventory_title_trinketunicorn_Trinket_22"><![CDATA[]]></entry>
+   <entry id="str_inventory_title_trinketunicorn_Trinket_23"><![CDATA[]]></entry>
+   <entry id="str_inventory_title_trinketunicorn_Trinket_24"><![CDATA[]]></entry>
+   
+   
+   <entry id="str_inventory_set_title_unicorn_set_1"><![CDATA[
+   {colour_start|Kenshi_SP}Поддержка авиаудара{colour_end}]]></entry>
+   <entry id="str_inventory_set_title_unicorn_set_2"><![CDATA[
+   {colour_start|Kenshi_SP}Открывающий удар грома{colour_end}]]></entry>
+   <entry id="str_inventory_set_title_unicorn_set_3"><![CDATA[
+   {colour_start|Kenshi_SP}Начало исполнения{colour_end}]]></entry>
+   <entry id="str_inventory_set_title_unicorn_set_4"><![CDATA[
+   {colour_start|Kenshi_SP}Эскадрилья авангарда{colour_end}]]></entry>
+   <entry id="str_inventory_set_title_unicorn_set_5"><![CDATA[
+   {colour_start|Kenshi_SP}Изменения устойчивости корпуса{colour_end}]]></entry>
+   <entry id="str_inventory_set_title_unicorn_set_6"><![CDATA[{colour_start|UNICORN}"Это действительно... нормально для такого... важного единорога?"{colour_end}]]></entry>
+   
+   <entry id="str_inventory_set_title_unicorn_set_996"><![CDATA[{colour_start|notable}“Разве единорог не хороший ребенок? Это, должно быть, полезно?”{colour_end}]]></entry>
+   <entry id="str_inventory_set_title_unicorn_set_997"><![CDATA[{colour_start|notable}“Разве можно иметь такого... важного единорога?”{colour_end}]]></entry>
+   <entry id="str_inventory_set_title_unicorn_set_998"><![CDATA[{colour_start|notable}“Если бы только песня единорога могла донестись до каждого~”{colour_end}]]></entry>
+   <entry id="str_inventory_set_title_unicorn_set_999"><![CDATA[{colour_start|notable}“Этого ребенка зовут Юу-тян... она моя дорогая подруга... хе-хе...”{colour_end}]]></entry>
+   
+   
+   <entry id="buff_stat_tooltip_upgrade_discount_unicorn_Tri_set_1"><![CDATA[При попадании: {colour_start|bleed}Кровотечение{colour_end} 4 очк {colour_start|G1}(5 раундов) (шанс 165%%){colour_end} 
+   При крите: Сопротивление {colour_start|bleed}Кровотечению{colour_end} -500%%, 2 хода]]></entry>
+   <entry id="buff_stat_tooltip_upgrade_discount_unicorn_Tri_set_2"><![CDATA[+180%% Урон, наносимый врагам с полным здоровьем]]></entry>
+   <entry id="buff_stat_tooltip_upgrade_discount_unicorn_Tri_set_2_1"><![CDATA[-35%% Полученное количество {colour_start|healhp}исцеления{colour_end}]]></entry>
+   <entry id="buff_stat_tooltip_upgrade_discount_unicorn_Tri_set_3"><![CDATA[Иммунитет к {colour_start|debuff}Ослаблениям{colour_end}
+   Навык союзника: Вся группа: {colour_start|healhp}Исцеление{colour_end} +15%%, 4 хода]]></entry>
+   <entry id="buff_stat_tooltip_upgrade_discount_unicorn_Tri_set_4"><![CDATA[Первый раунд: +100%% Шанс к КРТ]]></entry>
+   <entry id="buff_stat_tooltip_upgrade_discount_unicorn_Tri_set_5"><![CDATA[Не может получить КРТ урон]]></entry>
+   <entry id="buff_stat_tooltip_upgrade_discount_unicorn_Tri_set_6"><![CDATA[{colour_start|UNICORN}"Единорог... будет продолжать попытки... потому что... больше всего любит старшего брата"{colour_end}]]></entry>
+   
+   <entry id="buff_stat_tooltip_upgrade_discount_unicorn_trinket_1_1"><![CDATA[{colour_start|notable}“C6N1-B”{colour_end}]]></entry>
+   <entry id="buff_stat_tooltip_upgrade_discount_unicorn_trinket_1_2"><![CDATA[Вероятность получения базового лута значительно увеличена
+   Атака: {colour_start|bleed}Отмечает{colour_end} цель (5 ходов)]]></entry>
+   <entry id="buff_stat_tooltip_upgrade_discount_unicorn_trinket_2_1"><![CDATA[{colour_start|notable}“2”{colour_end}]]></entry>
+   <entry id="buff_stat_tooltip_upgrade_discount_unicorn_trinket_2_2"><![CDATA[+15 МТК / 20%% урон по размеру 1
+   шанс навыка на {colour_start|stun}Оглушение{colour_end}/{colour_start|debuff}Сопротивление{colour_end} +50%%]]></entry>
+   <entry id="buff_stat_tooltip_upgrade_discount_unicorn_trinket_2_3"><![CDATA[Атака: {colour_start|debuff}Ослабляет{colour_end} цель: -20%% сопротивление {colour_start|stun}оглушению{colour_end} (5 ходов)]]></entry>
+
+   <entry id="buff_stat_tooltip_upgrade_discount_unicorn_trinket_3_1"><![CDATA[{colour_start|notable}“3”{colour_end}]]></entry>
+   <entry id="buff_stat_tooltip_upgrade_discount_unicorn_trinket_4_1"><![CDATA[{colour_start|notable}“4”{colour_end}]]></entry>
+   <entry id="buff_stat_tooltip_upgrade_discount_unicorn_trinket_4_2"><![CDATA[+15 МТК/+25%% Урон/+5%% КРТ]]></entry>
+   <entry id="buff_stat_tooltip_upgrade_discount_unicorn_trinket_5_1"><![CDATA[{colour_start|notable}“5”{colour_end}]]></entry>
+   <entry id="buff_stat_tooltip_upgrade_discount_unicorn_trinket_5_2"><![CDATA[Все герои: {colour_start|healhp}Вылечат болезни{colour_end}]]></entry>
+   <entry id="buff_stat_tooltip_upgrade_discount_unicorn_trinket_6_1"><![CDATA[{colour_start|notable}“6”{colour_end}]]></entry>
+   <entry id="buff_stat_tooltip_upgrade_discount_unicorn_trinket_7_1"><![CDATA[{colour_start|notable}“7”{colour_end}]]></entry>
+   <entry id="buff_stat_tooltip_upgrade_discount_unicorn_trinket_7_2"><![CDATA[Наносит 1 урон, срабатывает 3 раза]]></entry>
+   <entry id="buff_stat_tooltip_upgrade_discount_unicorn_trinket_7_3"><![CDATA[Все герои: {colour_start|healhp}Лечат{colour_end} 1 ОЗ, срабатывает 3 раза]]></entry>
+   <entry id="buff_stat_tooltip_upgrade_discount_unicorn_trinket_8_1"><![CDATA[{colour_start|notable}“8”{colour_end}]]></entry>
+   <entry id="buff_stat_tooltip_upgrade_discount_unicorn_trinket_8_2"><![CDATA[+30%% Урон/+15 МТК/Пробивание
+   Атака: {colour_start|buff}Усиление групппы:{colour_end} +15%% урон (3 хода)]]></entry>
+
+   <entry id="buff_stat_tooltip_upgrade_discount_unicorn_trinket_8_3"><![CDATA[Убивая монстров: {colour_start|buff}Увеличить:{colour_end} +1%% КРТ шанс （за задание）]]></entry>
+   <entry id="buff_stat_tooltip_upgrade_discount_unicorn_trinket_9_1"><![CDATA[{colour_start|notable}“9”{colour_end}]]></entry>
+   <entry id="buff_stat_tooltip_upgrade_discount_unicorn_trinket_9_2"><![CDATA[Постоянный ответный удар
+   -50%% урона от ответного удара]]></entry>
+   <entry id="buff_stat_tooltip_upgrade_discount_unicorn_trinket_10_1"><![CDATA[+3 Урон / +10 МТК для дальнобойных навыков]]></entry>
+   <entry id="buff_stat_tooltip_upgrade_discount_unicorn_trinket_11_1"><![CDATA[+25 МТК / -25%% Урон]]></entry>
+   <entry id="buff_stat_tooltip_upgrade_discount_unicorn_trinket_12_1"><![CDATA[Постоянное {colour_start|healhp}Лечение{colour_end} 4
+   Количество {colour_start|bleed}кровотечения{colour_end}/{colour_start|blight}Отравления{colour_end} полученно -50%%]]></entry>
+   <entry id="buff_stat_tooltip_upgrade_discount_unicorn_trinket_13_1"><![CDATA[{colour_start|notable}“Чье это эксклюзивное оружие?”{colour_end}]]></entry>
+   <entry id="buff_stat_tooltip_upgrade_discount_unicorn_trinket_14_1"><![CDATA[+10 УКЛ
+   +50%% сопротивление {colour_start|stun}оглушению{colour_end}
+   +50%% Множитель уклонения]]></entry>
+
+   <entry id="buff_stat_tooltip_upgrade_discount_unicorn_trinket_15_1"><![CDATA[{colour_start|notable}“15”{colour_end}]]></entry>
+   <entry id="buff_stat_tooltip_upgrade_discount_unicorn_trinket_16_1"><![CDATA[{colour_start|notable}“16”{colour_end}]]></entry>
+   <entry id="buff_stat_tooltip_upgrade_discount_unicorn_trinket_17_1"><![CDATA[{colour_start|notable}“17”{colour_end}]]></entry>
+   <entry id="buff_stat_tooltip_upgrade_discount_unicorn_trinket_18_1"><![CDATA[{colour_start|notable}“18”{colour_end}]]></entry>
+   <entry id="buff_stat_tooltip_upgrade_discount_unicorn_trinket_19_1"><![CDATA[{colour_start|UNICORN_vow}“Доказательство достижения конца будущего, в котором исполняются желания двух людей”{colour_end} Получает черту Клятва, если надет брелок с единорогом]]></entry>
+   <entry id="buff_stat_tooltip_upgrade_discount_unicorn_trinket_19_2"><![CDATA[{colour_start|buff}Увеличивает все базовые характеристики на 12%%{colour_end}]]></entry>
+   <entry id="buff_stat_tooltip_upgrade_discount_unicorn_trinket_21_1"><![CDATA[{colour_start|notable}“20”{colour_end}]]></entry>
+   <entry id="buff_stat_tooltip_upgrade_discount_unicorn_trinket_22_1"><![CDATA[{colour_start|notable}“20”{colour_end}]]></entry>
+   <entry id="buff_stat_tooltip_upgrade_discount_unicorn_trinket_23_1"><![CDATA[{colour_start|notable}“20”{colour_end}]]></entry>
+	
+	
+	<!-- <Camping Skill Names>// -->
+	
+	<entry id="camping_skill_name_unicorn_campskill_1"><![CDATA[Любовный бенто]]></entry>
+	<entry id="camping_skill_name_unicorn_campskill_2"><![CDATA[Зверь возможностей]]></entry>
+	<entry id="camping_skill_name_unicorn_campskill_3"><![CDATA[Освежающее чтение]]></entry>
+	<entry id="camping_skill_name_unicorn_campskill_4"><![CDATA[Ответ единорога]]></entry>
+	
+	<!-- <Camping Skill Custom Description>// -->
+	
+	<entry id="camping_skill_effect_loot_unicorn_loot_research"><![CDATA[Дает безделушке
+        Шанс получить {colour_start|ancestral}Исследование{colour_end} {colour_start|Kenshi_SP}Корабельного снаряжения{colour_end}]]></entry>
+	
+	<!-- <Quirk Custom Description>// -->
+	
+	<entry id="str_quirk_name_unicorn_guardian_angel"><![CDATA[{colour_start|UNICORN_a}Чистый Белый Ангел-хранитель{colour_end}]]></entry>
+	<entry id="str_quirk_description_unicorn_guardian_angel"><![CDATA[Невосприимчива к порче крови; Исцеляет умирающих союзников в конце битвы; 
+        Обеспечивает воздушную разведку; +5 к целостности корабля за единицу снаряжения; 
+        Находится в тылу группы; обеспечивает снижение урона;
+        Активирует контроль урона в случае опасности; Игнорирует запреты на лечение в первом раунде]]></entry>
+	
+	<entry id="str_quirk_name_unicorn_Gem25"><![CDATA[{colour_start|UNICORN_g}Прогресс обновления 25% {colour_end}]]></entry>
+	<entry id="str_quirk_description_unicorn_Gem25"><![CDATA[+5% ОЗ; +5% ОЗ/Исцеление от стресса; +10% Количество исцеления
+        ; Восстанавливает 1 единицу ОЗ всей группе при критическом ударе]]></entry>
+	
+	<entry id="quirk_transition_unicorn_Gem25_to_unicorn_Gem50"><![CDATA[*Обновление успешно, текущий прогресс 50% *]]></entry>
+	<entry id="quirk_transition_unicorn_Gem25_to_unicorn_Gem75"><![CDATA[*Обновление успешно, текущий прогресс 75% *]]></entry>
+	
+	<entry id="str_quirk_name_unicorn_Gem50"><![CDATA[{colour_start|UNICORN_g}Прогресс обновления 50%%{colour_end}]]></entry>
+	<entry id="str_quirk_description_unicorn_Gem50"><![CDATA[+8% ОЗ; +8% ОЗ/Исцеление от стресса; +13% Количество исцеления
+        ; Восстанавливает 1 единицу ОЗ всей группе при критическом ударе]]></entry>
+	
+	<entry id="quirk_transition_unicorn_Gem50_to_unicorn_Gem75"><![CDATA[*Обновление успешно, текущий прогресс 75% *]]></entry>
+	<entry id="quirk_transition_unicorn_Gem50_to_unicorn_Gem"><![CDATA[Единорог, обновление завершено... Теперь это может принести еще больше пользы старшему брату и всем остальным...!]]></entry>
+	
+	<entry id="str_quirk_name_unicorn_Gem75"><![CDATA[{colour_start|UNICORN_g}Прогресс обновления 75% {colour_end}]]></entry>
+	<entry id="str_quirk_description_unicorn_Gem75"><![CDATA[+10% ОЗ; +10% ОЗ/Исцеление от стресса; +20% healing amount
+        ; Восстанавливает 2 единицы ОЗ всей группе при критическом ударе]]></entry>
+	
+	<entry id="quirk_transition_unicorn_Gem75_to_unicorn_Gem"><![CDATA[Обновление единорога завершено… Теперь он может еще больше помочь моему брату и всем остальным…!]]></entry>
+	
+	<entry id="str_quirk_name_unicorn_Gem"><![CDATA[{colour_start|UNICORN_g}Единорог.Обновление{colour_end}]]></entry>
+	<entry id="str_quirk_description_unicorn_Gem"><![CDATA[В начале боя мгновенно выполните 1 воздушную поддержку и обеспечьте защиту товарищам по команде
+        ; +10% ОЗ; +10% ОЗ/Исцеление от стресса; +20% Количество исцеления 
+        ; Исцеляет всю команду на 2 ОЗ при критических попаданиях; шанс оказывать дополнительную поддержку]]></entry>
+	
+	<entry id="str_quirk_name_unicorn_Gem_b"><![CDATA[{colour_start|UNICORN_g}Единорог. Обновленный{colour_end}]]></entry>
+	<entry id="str_quirk_description_unicorn_Gem_b"><![CDATA[В начале боя немедленно выполняет 1 воздушную поддержку и обеспечивает защиту товарищей по команде
+        ; +10% Макс ОЗ; +10% ОЗ/Исцеление от стресса; +20% Количество исцеления
+        ; Исцеляет всю команду на 2 ОЗ при критических попаданиях; шанс оказывать дополнительную поддержку]]></entry>
+	
+	<entry id="quirk_transition_unicorn_Gem_to_unicorn_Gem_b"><![CDATA[]]></entry>
+	
+	<entry id="quirk_transition_unicorn_Gem_b_to_unicorn_Gem"><![CDATA[]]></entry>
+	
+	<entry id="str_mark_self_unicorn_Gem"><![CDATA[...Это поможет всем...!]]></entry>
+	<entry id="str_mark_self_unicorn_Gem"><![CDATA[Единорог... сделает все возможное!]]></entry>
+	<entry id="str_mark_self_unicorn_Gem"><![CDATA[Единорог... защитит всех!]]></entry>
+	
+	<entry id="str_mark_self_unicorn_Gem_b"><![CDATA[...Это поможет всем...!]]></entry>
+	<entry id="str_mark_self_unicorn_Gem_b"><![CDATA[Единорог... сделает все возможное!]]></entry>
+	<entry id="str_mark_self_unicorn_Gem_b"><![CDATA[Единорог... защитит всех!]]></entry>
+	
+	<entry id="str_quirk_name_unicorn_vow"><![CDATA[{colour_start|UNICORN_vow}Клятва{colour_end}]]></entry>
+	<entry id="str_quirk_description_unicorn_vow"><![CDATA[{colour_start|UNICORN_vow2}     Любовь - это путеводный свет, а привязанность - это нить, связывающая сердца.
+        Мечтая об улыбках друг друга, мечтая о надеждах друг друга.
+        Взаимное уважение, взаимное доверие, взаимная бдительность, навсегда.
+        Так соединяются судьбы, и дается клятва.{colour_end}]]></entry>
+	
+	<entry id="str_quirk_name_unicorn_vow_0"><![CDATA[{colour_start|UNICORN_vow}Клятва{colour_end}]]></entry>
+	<entry id="str_quirk_description_unicorn_vow_0"><![CDATA[{colour_start|UNICORN_vow2}     Любовь - это путеводный свет, а привязанность - нить, связывающая сердца.
+        Мечтая об улыбках друг друга, мечтая о надеждах друг друга
+        Взаимное уважение, взаимное доверие, взаимная бдительность, навсегда.
+        Так соединяются судьбы, и дается клятва.{colour_end}]]></entry>
+	<entry id="quirk_transition_unicorn_vow_to_unicorn_vow_0"><![CDATA[Брат... разочарован...]]></entry>
+	
+	<entry id="buff_stat_tooltip_quirk_tag_evolution_duration_unicorn_vow"><![CDATA[При атаке/дружественном ударе: {colour_start|UNICORN_vow}Клятва{colour_end}
+	{colour_start|UNICORN_vow}Клятва{colour_end}: {colour_start|riposte}Дополнительная атака{colour_end}]]></entry>
+	
+	<entry id="unicorn_vow"><![CDATA[Это действительно нормально для такого… важного... единорога? единорог… сделает все, что в его силах... потому что… он больше всего любит своего брата]]></entry>
+	
+	
+	<!-- <Dialog Section>// -->
+   
+	<!-- <Camping Skills>// -->
+   
+	<!-- <Skill Custom Descriptions>// -->
+	
+	<entry id="buff_rule_tooltip_is_actor_status_false"><![CDATA[%s]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_uni_sese_tooltip"><![CDATA[{colour_start|UNICORN_a}Очарование: теряет способность действовать{colour_end}]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_Air_supremacy_1"><![CDATA[{colour_start|yellow}Статус воздушного пространства - преимущество воздушного превосходства{colour_end}
+	Урон +12%% / Травма -6%% / МТК +5 (за всю битву)]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Air_supremacy_2"><![CDATA[{colour_start|yellow}Статус воздушного пространства - преимущество воздушного превосходства{colour_end}
+	Урон +20%% / Травма -10%% / МТК +10 (за всю битву)]]></entry>
+	<entry id="tray_icon_tooltip_buff_duration_till_removed_format"><![CDATA[%s]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_0_0"><![CDATA[{colour_start|UNICORN}Нанесите один слой звездной пыли{colour_end}]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_1_1"><![CDATA[{colour_start|stealth}Разрушить скрытность{colour_end}，{colour_start|guard}Сломать защиту{colour_end}，Убрать трупы]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_1_2"><![CDATA[{colour_start|debuff}Все враги: {colour_end}
+	УКЛ -20/ЗАЩ -20%% (шанс 125%%) 3 хода]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_1_3"><![CDATA[{colour_start|debuff}Все враги: {colour_end}
+	УКЛ -20/ЗАЩ -20%% (шанс 135%%) 3 хода]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_1_4"><![CDATA[{colour_start|debuff}Все враги: {colour_end}
+	УКЛ -20/ЗАЩ -20%% (шанс 145%%) 3 хода]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_1_5"><![CDATA[{colour_start|debuff}Все враги: {colour_end}
+	УКЛ -20/ЗАЩ -20%% (шанс 155%%) 3 хода]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_1_6"><![CDATA[{colour_start|debuff}Все враги: {colour_end}
+	УКЛ -20/ЗАЩ -20%% (шанс 165%%) 3 хода]]></entry>
+
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_1_7"><![CDATA[{colour_start|debuff}Все враги:{colour_end}
+	увеличение получения {colour_start|bleed}Кровотечение{colour_end}/{colour_start|blight}Отравление{colour_end} на 20%%/Полученное исцеление уменьшается на 15%% (шанс 125%%) на 4 раунда]]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_1_8"><![CDATA[{colour_start|debuff}Все враги:{colour_end}
+	увеличение получения {colour_start|bleed}Кровотечение{colour_end}/{colour_start|blight}Отравление{colour_end} на 20%%/Полученное исцеление уменьшается на 15%% (шанс 135%%) на 4 раунда]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_1_9"><![CDATA[{colour_start|debuff}Все враги:{colour_end}
+	увеличение получения {colour_start|bleed}Кровотечение{colour_end}/{colour_start|blight}Отравление{colour_end} на 20%%/Полученное исцеление уменьшается на 15%% (шанс 145%%) на 4 раунда]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_1_10"><![CDATA[{colour_start|debuff}Все враги:{colour_end}
+	увеличение получения {colour_start|bleed}Кровотечение{colour_end}/{colour_start|blight}Отравление{colour_end} на 20%%/Полученное исцеление уменьшается на 15%% (шанс 155%%) на 4 раунда]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_1_11"><![CDATA[{colour_start|debuff}Все враги:{colour_end}
+	увеличение получения {colour_start|bleed}Кровотечение{colour_end}/{colour_start|blight}Отравление{colour_end} на 20%%/Полученное исцеление уменьшается на 15%% (шанс 165%%) на 4 раунда]]></entry>
+
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_1_12"><![CDATA[{colour_start|stun}Оглушение{colour_end} (50%% шанс), неудача приводит к -12 скорости (1 ход)]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_1_13"><![CDATA[{colour_start|stun}Оглушение{colour_end} (58%% шанс), неудача приводит к -12 скорости (1 ход)]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_1_14"><![CDATA[{colour_start|stun}Оглушение{colour_end} (65%% шанс), неудача приводит к -12 скорости (1 ход)]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_1_15"><![CDATA[{colour_start|stun}Оглушение{colour_end} (73%% шанс), неудача приводит к -12 скорости (1 ход)]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_1_16"><![CDATA[{colour_start|stun}Оглушение{colour_end} (80%% шанс), неудача приводит к -12 скорости (1 ход)]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_1_17"><![CDATA[
+	{colour_start|notable}Перезарядка/Обычный режим: {colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_1_18"><![CDATA[
+	{colour_start|notable}Режим уничтожения: {colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_1_19"><![CDATA[{colour_start|notable}Режим перезарядки: {colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_1_20"><![CDATA[
+	{colour_start|notable}Обычный режим: {colour_end}]]></entry>
+	
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_2_1"><![CDATA[{colour_start|buff}Все союзники: {colour_end}
+	СКР +2 / УКЛ +8 / ЗАЩ +6%% / Сопротивление оглушению +24%% (2 хода)]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_2_2"><![CDATA[{colour_start|buff}Все союзники: {colour_end}
+	СКР +3 / УКЛ +9 / ЗАЩ +6%% / Сопротивление оглушению +27%% (2 хода)]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_2_3"><![CDATA[{colour_start|buff}Все союзники: {colour_end}
+	СКР +3 / УКЛ +10 / ЗАЩ +7%% / Сопротивление оглушению +30%% (2 хода)]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_2_4"><![CDATA[{colour_start|buff}Все союзники: {colour_end}
+	СКР +3 / УКЛ +11 / ЗАЩ +8%% / Сопротивление оглушению +33%% (2 хода)）]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_2_5"><![CDATA[{colour_start|buff}Все союзники: {colour_end}
+	СКР +3 / УКЛ +12 / ЗАЩ +9%% / Сопротивление оглушению +36%% (2 хода)]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_2_6"><![CDATA[{colour_start|buff}Все союзники: {colour_end}
+	Пробитие брони +16%% / УРН +18%% / КРТ +8%% (2 хода)
+        50%% шанс: СКР +3 / УКЛ +9 (2 хода)]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_2_7"><![CDATA[{colour_start|buff}Все союзники: {colour_end}
+	Пробитие брони +18%% / УРН +20%% / КРТ +9%% (2 хода)
+        50%% шанс: СКР +3 / УКЛ +9 (2 хода)]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_2_8"><![CDATA[{colour_start|buff}Все союзники: {colour_end}
+	Пробитие брони +20%% / УРН +22%% / КРТ +10%% (2 хода)
+        50%% шанс: СКР +3 / УКЛ +9 (2 хода)]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_2_9"><![CDATA[{colour_start|buff}Все союзники: {colour_end}
+	Пробитие брони +22%% / УРН +24%% / КРТ +11%% (2 хода)
+        50%% шанс: СКР +3 / УКЛ +9 (2 хода)]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_2_10"><![CDATA[{colour_start|buff}Все союзники: {colour_end}
+	Пробитие брони +24%% / УРН +27%% / КРТ +12%% (2 хода)
+        50%% шанс: СКР +3 / УКЛ +9 (2 хода)]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_2_11"><![CDATA[25%% шанс: {colour_start|notable}Вернуть 1 ход{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_2_12"><![CDATA[50%% шанс: Пробитие брони +18%% / УРН +21%% (1 turn)]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_3_1"><![CDATA[УРН +3 / МТК +20, 1 ход]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_3_2"><![CDATA[УРН +4 / МТК +25, 1 ход]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_3_3"><![CDATA[УРН +5 / МТК +30, 1 ход]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_3_4"><![CDATA[УРН +6 / МТК +35, 1 ход]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_3_5"><![CDATA[УРН +7 / МТК +40, 1 ход]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_3_6"><![CDATA[УРН +1 / МТК +10, 2 хода{colour_start|U200BZWS}​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_3_7"><![CDATA[УРН +1 / МТК +12, 2 хода{colour_start|U200BZWS}​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_3_8"><![CDATA[УРН +2 / МТК +15, 2 хода{colour_start|U200BZWS}​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_3_9"><![CDATA[УРН +2 / МТК +17, 2 хода{colour_start|U200BZWS}​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_3_10"><![CDATA[УРН +3 / МТК +20, 2 хода{colour_start|U200BZWS}​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_3_11"><![CDATA[{colour_start|buff}Один союзник:{colour_end}
+	Убирает {colour_start|bleed}Кровотечение{colour_end}/{colour_start|blight}Отравление{colour_end}/{colour_start|stun}Оглушение{colour_end}
+	{colour_start|notable}+1 Action Point{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_3_12"><![CDATA[{colour_start|buff}Один союзник:{colour_end}
+	Убирает {colour_start|bleed}Кровотечение{colour_end}/{colour_start|blight}Отравление{colour_end}/{colour_start|stun}Оглушение{colour_end}
+	{colour_start|notable}+2 Очков действия, CD 3 хода{colour_end}]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_4_1"><![CDATA[{colour_start|debuff}Один враг: {colour_end}
+	{colour_start|UNICORN_a}Очарование{colour_end} (125%% шанс) 1 ход]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_4_2"><![CDATA[{colour_start|debuff}Один враг: {colour_end}
+	{colour_start|UNICORN_a}Очарование{colour_end} (135%% шанс) 1 ход]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_4_3"><![CDATA[{colour_start|debuff}Один враг: {colour_end}
+	{colour_start|UNICORN_a}Очарование{colour_end} (145%% шанс) 1 ход]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_4_4"><![CDATA[{colour_start|debuff}Один враг: {colour_end}
+	{colour_start|UNICORN_a}Очарование{colour_end} (155%% шанс) 1 ход]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_4_5"><![CDATA[{colour_start|debuff}Один враг: {colour_end}
+	{colour_start|UNICORN_a}Очарование{colour_end} (165%% шанс) 1 ход]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_4_6"><![CDATA[{colour_start|move}Потянуть вперед{colour_end} 3 (120%% шанс)]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_4_7"><![CDATA[{colour_start|move}Потянуть вперед{colour_end} 3 (130%% шанс)]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_4_8"><![CDATA[{colour_start|move}Потянуть вперед{colour_end} 3 (140%% шанс)]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_4_9"><![CDATA[{colour_start|move}Потянуть вперед{colour_end} 3 (150%% шанс)]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_4_10"><![CDATA[{colour_start|move}Потянуть вперед{colour_end} 3 (160%% шанс)]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_4_11"><![CDATA[УРН +15%% Все сопротивления -40%% (140%% шанс) 4 хода]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_4_12"><![CDATA[УРН +15%% Все сопротивления -40%% (150%% шанс) 4 хода]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_4_13"><![CDATA[УРН +15%% Все сопротивления -40%% (160%% шанс) 4 хода]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_4_14"><![CDATA[УРН +15%% Все сопротивления -40%% (170%% шанс) 4 хода]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_4_15"><![CDATA[УРН +15%% Все сопротивления -40%% (180%% шанс) 4 хода]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_4_16"><![CDATA[{colour_start|debuff}Один враг: {colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_4_17"><![CDATA[{colour_start|bleed}Отметить{colour_end}/Удерживать (165%% шанс) 3 хода]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_5_1"><![CDATA[Недостаточно привилегий для доступа
+	{colour_start|bleed}Если обновить...{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_5_2"><![CDATA[{colour_start|buff}Себе: {colour_end}
+	Получить 10 урона
+	{colour_start|move}Ментальная позиция{colour_end}/{colour_start|trap}Чувство позиции{colour_end}，на битву]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_5_3"><![CDATA[{colour_start|move}Ментальная позиция{colour_end}/{colour_start|trap}Чувство позиции{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_5_4"><![CDATA[Активировать {colour_start|notable}Режим уничтожения{colour_end}, все навыки приобретают новые эффекты]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_6_1"><![CDATA[{colour_start|healhp}Лечение{colour_end} 3 ОЗ (3 раунда)
+	Если значение ОЗ цели ниже 40%%: {colour_start|healhp}Исцеление{colour_end} +300%%，{colour_start|healhp}Лечение{colour_end} -80%%]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_6_2"><![CDATA[{colour_start|healhp}Лечение{colour_end} 3 ОЗ (3 раунда)
+	Если значение ОЗ цели ниже 40%%:{colour_start|healhp}Исцеление{colour_end} +300%%，{colour_start|healhp}Лечение{colour_end} -80%%]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_6_3"><![CDATA[{colour_start|healhp}Лечение{colour_end} 4 ОЗ (3 раунда)
+	Если значение ОЗ цели ниже 40%%:{colour_start|healhp}Исцеление{colour_end} +300%%，{colour_start|healhp}Лечение{colour_end} -80%%]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_6_4"><![CDATA[{colour_start|healhp}Лечение{colour_end} 4 ОЗ (3 раунда)
+	Если значение ОЗ цели ниже 40%%:{colour_start|healhp}Исцеление{colour_end} +300%%，{colour_start|healhp}Лечение{colour_end} -80%%]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_6_5"><![CDATA[{colour_start|healhp}Лечение{colour_end} 5 ОЗ (3 раунда)
+	Если значение ОЗ цели ниже 40%%:{colour_start|healhp}Исцеление{colour_end} +300%%，{colour_start|healhp}Лечение{colour_end} -80%%]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_6_6"><![CDATA[{colour_start|buff}Все союзники: {colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_6_7"><![CDATA[Исцеляет {colour_start|bleed}Кровотечение{colour_end}/{colour_start|blight}Отравление{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_6_8"><![CDATA[{colour_start|healhp}Исцеление{colour_end} +300%%{colour_start|U200BZWS}​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_6_9"><![CDATA[{colour_start|buff}Все союзники: {colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_6_10"><![CDATA[]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_6_11"><![CDATA[Сопротивление {colour_start|bleed}Кровотечению{colour_end}/{colour_start|blight}Отравлению{colour_end} +40%%, 5 раундов]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_6_12"><![CDATA[ ]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_6_13"><![CDATA[{colour_start|healhp}Лечение{colour_end}1 ОЗ]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_6_14"><![CDATA[{colour_start|healhp}Лечение{colour_end}2 ОЗ]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_6_15"><![CDATA[{colour_start|healhp}Лечение{colour_end}3 ОЗ]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_6_16"><![CDATA[ ]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_6_17"><![CDATA[ ]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_7_1"><![CDATA[
+	{colour_start|notable}Возврат 1 хода{colour_end}，переходит в режим перезарядки]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_7_2"><![CDATA[
+	{colour_start|notable}Возврат 1 хода{colour_end}，переходит в режим перезарядки]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_skill_tooltip_7_3"><![CDATA[{colour_start|buff}Все союзники: {colour_end}
+	{colour_start|healhp}Лечение{colour_end} 35%% ОЗ,{colour_start|stress}стресс{colour_end} -12]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_uni_StressHealAD_tooltip"><![CDATA[{colour_start|yellow}Статус воздушного пространства - преимущество воздушного превосходства{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_uni_StressHealAD2_tooltip"><![CDATA[{colour_start|yellow}Статус воздушного пространства - воздушное превосходство обеспечено{colour_end}]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_unicorn_U200BZWS"><![CDATA[{colour_start|U200BZWS}​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​​​​​​​​​​​﻿​​​​​{colour_end}]]></entry>
+	
+	
+		
+	<!-- <英雄具体专属扎营台词>// -->
+	<!-- <格式：str_bark_接具体扎营ID，注意不需要添加英雄ID前缀>// -->
+	
+	<!-- <自定义扎营技能1>// -->
+    <entry id="unicorn+str_bark_unicorn_campskill_1"><![CDATA[Я хочу помочь тебе не только в бою, но и в других делах, старший брат... Единорог сделает все что в его силах...!]]></entry>
+	<entry id="unicorn+str_bark_unicorn_campskill_1"><![CDATA[Большой брат... может быть, ты мог бы немного положиться на единорога?.. ?]]></entry>
+	
+	<!-- <自定义扎营技能2>// -->
+	<entry id="unicorn+str_bark_unicorn_campskill_2"><![CDATA[Единорог... это нормально - быть немного своенравной?..?]]></entry>
+	<entry id="unicorn+str_bark_unicorn_campskill_2"><![CDATA[Большой брат... хи-хи, я немного доставляю неприятности]]></entry>
+	
+	<!-- <自定义扎营技能3>// -->
+	<entry id="unicorn+str_bark_unicorn_campskill_3"><![CDATA[Большой брат... хотели бы вы почитать книгу с единорогом? Это было бы замечательно...]]></entry>
+	
+	<!-- <自定义扎营技能4>// -->
+	<entry id="unicorn+str_bark_unicorn_campskill_4"><![CDATA[Предоставьте поддержку сзади... Единорог сделает все, что в его силах...]]></entry>
+	<entry id="unicorn+str_bark_unicorn_campskill_4"><![CDATA[Ты усердно трудился в бою... эм... старший брат, здесь что-то неприятное...?]]></entry>
+	
+	
+
+	<!-- <夜袭台词0~3>// -->
+	<!-- <注意！夜袭台词不遵循常规的同条多行写法，而是必须0123逐条>// -->
+	<entry id="unicorn+str_night_ambush_bark_0"><![CDATA[*Зевает* Ух...]]></entry>
+        <entry id="unicorn+str_night_ambush_bark_1"><![CDATA[*Зевает* Ух...]]></entry>
+        <entry id="unicorn+str_night_ambush_bark_2"><![CDATA[Это монстры! Всем быть начеку.]]></entry>
+        <entry id="unicorn+str_night_ambush_bark_3"><![CDATA[Это монстры! Всем быть начеку.]]></entry>
+	
+	<!-- <休息>// -->
+	<entry id="unicorn+str_bark_rest"><![CDATA[Если ты устал, можешь прилечь здесь, с единорогом... (шепотом) Я хочу еще раз увидеть... лицо спящего брата...]]></entry>
+        <entry id="unicorn+str_bark_rest"><![CDATA[Все в порядке... брат...]]></entry>
+	
+	
+	<!-- <技能反馈台词：理论上所有怪物技能均可进行反馈，但目前官方仅包含以下部分>// -->
+	<!-- <技能反馈台词：死灵法师：基本技能>// -->
+        <entry id="unicorn+str_monster_attack_unholy_smite"><![CDATA[Хотя единорог не очень понимает... Но раз уж это причинит боль брату и Юу-тян! ...]]></entry>
+        <entry id="unicorn+str_monster_attack_unholy_judgement"><![CDATA[единорог... не бойся! ...]]></entry>
+        <entry id="unicorn+str_monster_attack_unholy_curse"><![CDATA[Все... все будет хорошо! ... Просто дождитесь исцеляющей магии...]]></entry>
+	<!-- <技能反馈台词：塞壬：心控施展、心控返回>// -->
+        <entry id="unicorn+str_control_before_turn_siren"><![CDATA[Это... брат? ...]]></entry>
+        <entry id="unicorn+str_control_return_siren"><![CDATA[Брат… Единорог… что ты только что сделал?]]></entry>
+	<!-- <技能反馈台词：溺水船员：勾锚生效中、美德阻挡勾锚>// -->
+	<!-- <注意！任何自定义美德均需要额外添加对应的美德阻挡勾锚台词>// -->
+        <entry id="unicorn+str_prisoner_damage_drowned_anchored"><![CDATA[Брат… больно…]]></entry>
+        <entry id="unicorn+str_prisoner_damage_drowned_anchored"><![CDATA[Нет... Единорог... надо что-то придумать…]]></entry>
+        <entry id="unicorn+str_block_effect_AAAAAAA"><![CDATA[Уваа! ...]]></entry>
+	<!-- <技能反馈台词：先知：落石预标记>// -->
+        <entry id="unicorn+str_monster_attack_prophet_mark"><![CDATA[Все, будьте осторожны!...]]></entry>
+        <entry id="unicorn+str_monster_attack_prophet_mark"><![CDATA[Это падают камни! Ю-тян, уворачивайся!...]]></entry>
+        <entry id="unicorn+str_monster_attack_prophet_mark"><![CDATA[Брат!... уворачивайся!...]]></entry>
+        <entry id="unicorn+str_monster_attack_prophet_mark"><![CDATA[Единорог не боится!... Вперед!]]></entry>
+	<!-- <技能反馈台词：大炮：点火成功>// -->
+        <entry id="unicorn+str_monster_attack_light_fuse"><![CDATA[Начинается бомбардировка!... Всем разойтись!]]></entry>
+	<!-- <技能反馈台词：猪王：暴怒预警(攻击威尔伯时)>// -->
+        <entry id="unicorn+str_monster_attack_obliterate_enraged"><![CDATA[Это... защита чего-то...]]></entry>
+        <entry id="unicorn+str_monster_attack_obliterate_enraged"><![CDATA[Ух!... Он начинает злиться!...]]></entry>
+	<!-- <技能反馈台词：巫婆：英雄处于锅中>// -->
+        <entry id="unicorn+str_prisoner_damage_cauldron_full"><![CDATA[Нет!... Брат!...]]></entry>
+        <entry id="unicorn+str_prisoner_damage_cauldron_full"><![CDATA[Ю-тян!.. Помоги мне!]]></entry>
+        <entry id="unicorn+str_prisoner_damage_cauldron_full"><![CDATA[Здесь так жарко... Нет!...]]></entry>
+	<!-- <技能反馈台词：先祖：点名剧情杀>// -->
+        <entry id="unicorn+str_monster_user_selected_targets_kill_pill"><![CDATA[Брат...]]></entry>
+        <entry id="unicorn+str_monster_user_selected_targets_kill_pill"><![CDATA[Пока... Брат в порядке...]]></entry>
+        <entry id="unicorn+str_monster_user_selected_targets_kill_pill"><![CDATA[Брат... Прости меня....]]></entry>
+
+
+
+	<!-- <以下为哈姆雷特小镇台词>// -->
+	<!-- <确认进入酒馆>// -->
+    <entry id="unicorn+str_bar_committed"><![CDATA[Единорог не может войти в таверну]]></entry>
+    <entry id="unicorn+str_bar_committed"><![CDATA[Единорог не может войти в таверну]]></entry>
+	<!-- <确认进入赌场>// -->
+    <entry id="unicorn+str_gambling_committed"><![CDATA[Единорог не может войти в игорный зал]]></entry>
+    <entry id="unicorn+str_gambling_committed"><![CDATA[Единорог не может войти в игорный зал]]></entry>
+	<!-- <确认进入妓院>// -->
+    <entry id="unicorn+str_brothel_committed"><![CDATA[Единорог не может войти в бордель]]></entry>
+    <entry id="unicorn+str_brothel_committed"><![CDATA[Единорог не может войти в бордель]]></entry>
+	<!-- <确认进入冥想>// -->
+    <entry id="unicorn+str_meditation_committed"><![CDATA[Брат...? Только что прозвучал звук трубы, единорог тренировался... Итак, что думает брат? Было бы здорово, если бы брату это понравилось...]]></entry>
+    <entry id="unicorn+str_meditation_committed"><![CDATA[Брат... Не хочешь ли немного отдохнуть с единорогом? Вот чему научила меня неукротимая сестра... Так поступают плохие дети... Хе-хе...]]></entry>
+	<!-- <确认进入祈祷>// -->
+    <entry id="unicorn+str_prayer_committed"><![CDATA[Станет ли единорог когда-нибудь такой же взрослой, как сияющая сестра?..?]]></entry>
+    <entry id="unicorn+str_prayer_committed"><![CDATA[Даже если единорог не станет такой взрослой, как сияющая сестра, брат всегда будет рядом с ней... верно?]]></entry>
+	<!-- <确认进入鞭挞>// -->
+    <entry id="unicorn+str_flagellation_committed"><![CDATA[Единорог не может участвовать в бичевании]]></entry>
+    <entry id="unicorn+str_flagellation_committed"><![CDATA[Единорог не может участвовать в бичевании]]></entry>
+	<!-- <确认进入病房(怪癖治疗)>// -->
+    <entry id="unicorn+str_treatment_committed"><![CDATA[Единорог... это неплохой ребенок...]]></entry>
+    <entry id="unicorn+str_treatment_committed"><![CDATA[Для брата... единорог должен быть смелее...!]]></entry>
+	<!-- <确认进入病房(疾病治疗)>// -->
+    <entry id="unicorn+str_disease_treatment_committed"><![CDATA[Рыдание... перед братом... нужно держаться...]]></entry>
+    <entry id="unicorn+str_disease_treatment_committed"><![CDATA[Брат... больно...]]></entry>
+	
+	
+	
+	<!-- <alcoholism怪癖：当自身仅能进入酒馆而尝试进入其他活动时>// -->
+    <entry id="unicorn+str_alcoholism_gambling_rejection"><![CDATA[Единорог... не понимает...]]></entry>
+    <entry id="unicorn+str_alcoholism_brothel_rejection"><![CDATA[Единорог... не понимает...]]></entry>
+    <entry id="unicorn+str_alcoholism_meditation_rejection"><![CDATA[Единорог... не понимает...]]></entry>
+    <entry id="unicorn+str_alcoholism_prayer_rejection"><![CDATA[Единорог... не понимает...]]></entry>
+    <entry id="unicorn+str_alcoholism_flagellation_rejection"><![CDATA[Единорог... не понимает...]]></entry>
+	<!-- <gambler怪癖：当自身仅能进入赌场而尝试进入其他活动时>// -->
+    <entry id="unicorn+str_gambler_bar_rejection"><![CDATA[Единорог... не понимает...]]></entry>
+    <entry id="unicorn+str_gambler_brothel_rejection"><![CDATA[Единорог... не понимает...]]></entry>
+    <entry id="unicorn+str_gambler_meditation_rejection"><![CDATA[Единорог... не понимает...]]></entry>
+    <entry id="unicorn+str_gambler_prayer_rejection"><![CDATA[Единорог... не понимает...]]></entry>
+    <entry id="unicorn+str_gambler_flagellation_rejection"><![CDATA[Единорог... не понимает...]]></entry>
+	<!-- <love_interest怪癖：当自身仅能进入妓院而尝试进入其他活动时>// -->
+    <entry id="unicorn+str_love_interest_gambling_rejection"><![CDATA[Не войдет в бордель]]></entry>
+    <entry id="unicorn+str_love_interest_bar_rejection"><![CDATA[Не войдет в бордель]]]></entry>
+    <entry id="unicorn+str_love_interest_meditation_rejection"><![CDATA[Не войдет в бордель]]></entry>
+    <entry id="unicorn+str_love_interest_prayer_rejection"><![CDATA[Не войдет в бордель]]></entry>
+    <entry id="unicorn+str_love_interest_flagellation_rejection"><![CDATA[Не войдет в бордель]]></entry>
+	<!-- <enlightened怪癖：当自身仅能进入冥想而尝试进入其他活动时>// -->
+    <entry id="unicorn+str_enlightened_bar_rejection"><![CDATA[]]></entry>
+    <entry id="unicorn+str_enlightened_gambling_rejection"><![CDATA[Единорог... не понимает...]]></entry>
+    <entry id="unicorn+str_enlightened_brothel_rejection"><![CDATA[Единорог... не понимает...]]></entry>
+    <entry id="unicorn+str_enlightened_prayer_rejection"><![CDATA[Единорог... не понимает...]]></entry>
+    <entry id="unicorn+str_enlightened_flagellation_rejection"><![CDATA[Единорог... не понимает...]]></entry>
+	<!-- <god_fearing怪癖：当自身仅能进入祈祷而尝试进入其他活动时>// -->
+    <entry id="unicorn+str_god_fearing_bar_rejection"><![CDATA[Единорог... не понимает...]]></entry>
+    <entry id="unicorn+str_god_fearing_gambling_rejection"><![CDATA[Единорог... не понимает...]]></entry>
+    <entry id="unicorn+str_god_fearing_brothel_rejection"><![CDATA[Единорог... не понимает...]]></entry>
+    <entry id="unicorn+str_god_fearing_meditation_rejection"><![CDATA[Единорог... не понимает...]]></entry>
+    <entry id="unicorn+str_god_fearing_flagellation_rejection"><![CDATA[Единорог... не понимает...]]></entry>
+	<!-- <flagellant怪癖：当自身仅能进入鞭挞而尝试进入其他活动时>// -->
+    <entry id="unicorn+str_flagellant_gambling_rejection"><![CDATA[Единорог... не понимает...]]></entry>
+    <entry id="unicorn+str_flagellant_bar_rejection"><![CDATA[Единорог... не понимает...]]></entry>
+    <entry id="unicorn+str_flagellant_meditation_rejection"><![CDATA[Единорог... не понимает...]]></entry>
+    <entry id="unicorn+str_flagellant_prayer_rejection"><![CDATA[Единорог... не понимает...]]></entry>
+    <entry id="unicorn+str_flagellant_brothel_rejection"><![CDATA[Единорог... не понимает...]]></entry>
+	
+	<!-- <resolution怪癖：当自身禁止进入酒馆而仍然尝试进入该活动时>// -->
+    <entry id="unicorn+str_resolution_bar_rejection"><![CDATA[Сестра Рэдианс сказала, что единороги не пьют...]]></entry>
+	<entry id="unicorn+str_resolution_bar_rejection"><![CDATA[Выпить? Нет... Единороги не могут быть плохими детьми...]]></entry>
+	<!-- <known_cheat怪癖：当自身禁止进入赌场而仍然尝试进入该活动时>// -->
+    <entry id="unicorn+str_known_cheat_gambling_rejection"><![CDATA[Нет... Единороги не могут быть плохими детьми...]]></entry>
+    <entry id="unicorn+str_known_cheat_gambling_rejection"><![CDATA[Такого рода вещи... все еще не в порядке...]]></entry>
+	<!-- <deviant_tastes怪癖：当自身禁止进入妓院而仍然尝试进入该活动时>// -->
+    <entry id="unicorn+str_deviant_tastes_brothel_rejection"><![CDATA[Не войдет в бордель]]></entry>
+    <entry id="unicorn+str_deviant_tastes_brothel_rejection"><![CDATA[Не войдет в бордель]]></entry>
+	<!-- <unquiet_mind怪癖：当自身禁止进入冥想而仍然尝试进入该活动时>// -->
+    <entry id="unicorn+str_unquiet_mind_meditation_rejection"><![CDATA[Брат... где ты...]]></entry>
+    <entry id="unicorn+str_unquiet_mind_meditation_rejection"><![CDATA[Нет... единороги это ненавидят...]]></entry>
+	<!-- <witness怪癖：当自身禁止进入祈祷而仍然尝试进入该活动时(注意！本条怪癖与下一条同为禁止祈祷，但怪癖及原由完全不同，本条为目击古神)>// -->
+    <entry id="unicorn+str_witness_prayer_rejection"><![CDATA[Хмм?...]]></entry>
+    <entry id="unicorn+str_witness_prayer_rejection"><![CDATA[Сегодня... возможно, не самый удачный день для этого...]]></entry>
+	<!-- <faithless怪癖：当自身禁止进入祈祷而仍然尝试进入该活动时(注意！本条怪癖与上一条同为禁止祈祷，但怪癖及原由完全不同，本条为不信神明)>// -->
+    <entry id="unicorn+str_faithless_prayer_rejection"><![CDATA[Хмм... Единороги не хотят идти]]></entry>
+    <entry id="unicorn+str_faithless_prayer_rejection"><![CDATA[Нет... Я больше доверяю своему брату]]></entry>
+	<!-- <faithless怪癖：当自身禁止进入鞭挞而仍然尝试进入该活动时(注意！本条怪癖与上一条为同一怪癖，但针对的禁止活动不同)>// -->
+    <entry id="unicorn+str_faithless_flagellation_rejection"><![CDATA[Брат... страшно...]]></entry>
+    <entry id="unicorn+str_faithless_flagellation_rejection"><![CDATA[Брат... страшно...]]></entry>
+	
+	<!-- <通用活动受限拒绝台词(注意！当info下直接编写活动受限时需使用本条，否则部分受限台词会采用上述怪癖部分，导致文不对题)>// -->
+    <entry id="unicorn+str_override_invalid_rejection"><![CDATA[Снаружи... так страшно... может единорог пойти домой?]]></entry>
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	<!-- <城镇闲置台词：自身在病房时(怪癖治疗)>// -->
+    <entry id="unicorn+str_roster_list_treatment_bark"><![CDATA[Надеюсь, это скоро закончится...]]></entry>
+    <entry id="unicorn+str_roster_list_treatment_bark"><![CDATA[А?... Неужели на меня тоже наложено заклинание «очарования»...]]></entry>
+	<!-- <城镇闲置台词：自身在病房时(疾病治疗)>// -->
+	<entry id="unicorn+str_roster_list_disease_treatment_bark"><![CDATA[Лекарство такое горькое... ух...]]></entry>
+	<entry id="unicorn+str_roster_list_disease_treatment_bark"><![CDATA[Единорог... должен поскорее поправиться...]]></entry>	
+	
+	
+	<!-- <城镇闲置台词：自身低压力>// -->
+    <entry id="unicorn+str_roster_list_low_stress_bark"><![CDATA[Старший брат... Мы тоже сегодня пойдем гулять?]]></entry>
+    <entry id="unicorn+str_roster_list_low_stress_bark"><![CDATA[Да! Единорог тоже хочет пойти со старшим братом.]]></entry>
+	<!-- <城镇闲置台词：自身中压力>// -->
+    <entry id="unicorn+str_roster_list_medium_stress_bark"><![CDATA[Э? Не устаю, пока старший брат здесь... It's okay...]]></entry>
+    <entry id="unicorn+str_roster_list_medium_stress_bark"><![CDATA[Хм... Единорог... Все нормально...]]></entry>
+	<!-- <城镇闲置台词：自身高压力>// -->
+    <entry id="unicorn+str_roster_list_high_stress_bark"><![CDATA[Ух... Все нормально...]]></entry>
+    <entry id="unicorn+str_roster_list_high_stress_bark"><![CDATA[Старший брат... Эм... Все в порядке!...]]></entry>
+	<!-- <城镇闲置台词：自身曾经前往过暗黑地牢区域(自DD本归来，该英雄已目睹真相，且不再计入兵营英雄数量上限)>// -->
+    <entry id="unicorn+str_roster_list_darkest_dungeon_survivor_bark"><![CDATA[Нет, Единорог не хочет возвращаться.]]></entry>
+    <entry id="unicorn+str_roster_list_darkest_dungeon_survivor_bark"><![CDATA[Это место, Единорог не хочет пережить его снова...]]></entry>
+    <entry id="unicorn+str_roster_list_darkest_dungeon_survivor_bark"><![CDATA[Не хочу возвращаться... Не хочу снова покидать старшего брата...]]></entry>
+	
+	<!-- <马车闲置台词(招募列表台词)>// -->
+    <entry id="unicorn+str_stagecoach_idle"><![CDATA[Хмм? ... Это ты, старший брат? …]]></entry>
+    <entry id="unicorn+str_stagecoach_idle"><![CDATA[Если это старший брат … Я думаю, все в порядке? …]]></entry>
+	<!-- <兵营满员台词(招募列表台词)>// -->
+	<entry id="unicorn+str_stagecoach_roster_full_rejection"><![CDATA[Так много людей …]]></entry>
+	<!-- <地图出发界面台词：选定的副本难度与英雄等级差距过大>// -->
+	<entry id="unicorn+str_quest_too_hard"><![CDATA[Даже в качестве поддержки, она нуждается в оттачивании, понимаете? …]]></entry>
+	<entry id="unicorn+str_quest_too_easy"><![CDATA[Похоже, Ю-тян не хочет туда идти... и единорог тоже не хочет. …]]></entry>
+	
+	<!-- <地图出发界面台词：英雄互斥>// -->
+	<!-- <注意！英雄互斥于info下定义，并非只能实现自身互斥，亦可实现已知不同英雄互斥，且可设定多种互斥>// -->
+    <entry id="str_incompatible_party_unicorn_limit"><![CDATA[*Ошарашенная*]]></entry>
+    <entry id="str_incompatible_party_member_unicorn_limit"><![CDATA[Это иллюзия …]]></entry>
+
+	
+	<!-- <下述内容为英雄于城镇界面右侧列表闲置时的弹出式台词>// -->
+	<!-- <城镇闲置台词：自身在酒馆时>// -->
+    <entry id="unicorn+str_roster_list_bar_bark"><![CDATA[Н-Т-Д? Прости... Единорог не понимает, что говорит старший брат.]]></entry>
+    <entry id="unicorn+str_roster_list_bar_bark"><![CDATA[Режим разрушения или что-то в этом роде не существует, старший брат.]]></entry>
+	
+
+	
+	
+	
+	
+	<!-- <以下为副本台词(探索及战斗)>// -->
+	<!-- <战斗台词：自身暴击>// -->
+  
+	<entry id="unicorn+str_critbyhero"><![CDATA[Привет! …]]></entry>
+	<entry id="unicorn+str_critbyhero"><![CDATA[Предоставь это мне…!！]]></entry>
+	<entry id="unicorn+str_critbyhero"><![CDATA[Используй этот ход! …]]></entry>
+	<entry id="unicorn+str_critbyhero"><![CDATA[Единорог… На этот раз я смогла помочь старшему брату!]]></entry>
+	<!-- <战斗台词：被击退(包括自身和友方造成的击退)>// -->
+    <entry id="unicorn+str_combat_knockback"><![CDATA[Воах…]]></entry>
+	<!-- <探索台词：开始移动>// -->
+    <entry id="unicorn+str_bark_startmoving"><![CDATA[Старший брат, следуй за единорогом.]]></entry>
+    <entry id="unicorn+str_bark_startmoving"><![CDATA[Все, будьте осторожны... не разделяйтесь.]]></entry>
+    <entry id="unicorn+str_bark_startmoving"><![CDATA[Этот путь… куда он ведет…]]></entry>
+    <entry id="unicorn+str_bark_startmoving"><![CDATA[Хмм… давайте отправляться в путь.]]></entry>
+	<!-- <探索台词：停止移动>// -->
+    <entry id="unicorn+str_bark_stopmoving"><![CDATA[Старший брат, ты устал? Хочешь отдохнуть?]]></entry>
+    <entry id="unicorn+str_bark_stopmoving"><![CDATA[Устала... не хочешь отдохнуть с единорогом?]]></entry>
+	<!-- <探索台词：后退移动>// -->
+    <entry id="unicorn+str_bark_backingup"><![CDATA[Э? Мы пошли не туда…]]></entry>
+    <entry id="unicorn+str_bark_backingup"><![CDATA[Нужно отступать, хух… предоставь прикрытие мне! …]]></entry>
+	<!-- <探索台词：触发陷阱>// -->
+    <entry id="unicorn+str_comment_trap_triggered"><![CDATA[…Ух!…]]></entry>
+    <entry id="unicorn+str_comment_trap_triggered"><![CDATA[Единорог… Я в порядке…]]></entry>
+	<!-- <探索及战斗台词：自身压力提升>// -->
+    <entry id="unicorn+str_bark_increasingstress"><![CDATA[Старший брат... ух…]]></entry>
+    <entry id="unicorn+str_bark_increasingstress"><![CDATA[Ух!…]]></entry>
+    <entry id="unicorn+str_bark_increasingstress"><![CDATA[Единорог… Я в порядке…]]></entry>
+    <entry id="unicorn+str_bark_increasingstress"><![CDATA[Не волнуйся... удинорог в порядке!]]></entry>
+    <entry id="unicorn+str_bark_increasingstress"><![CDATA[Хмм…]]></entry>
+
+
+	<!-- <战斗台词：自身承受重伤>// -->
+    <entry id="unicorn+str_bark_bigwound"><![CDATA[Ю-тян...!]]></entry>
+    <entry id="unicorn+str_bark_bigwound"><![CDATA[Кхе... кхе... Немного больно...]]></entry>
+    <entry id="unicorn+str_bark_bigwound"><![CDATA[Для единорога... это еще далеко не конец...]]></entry>
+    <entry id="unicorn+str_bark_bigwound"><![CDATA[Большой брат... UwU...]]></entry>
+    <entry id="unicorn+str_bark_bigwound"><![CDATA[Единорог... должна быть сильным...]]></entry>
+	<!-- <战斗台词：友方承受重伤>// -->
+    <entry id="unicorn+str_bark_bigwound_ally"><![CDATA[Не задирай моего друга!]]></entry>
+    <entry id="unicorn+str_bark_bigwound_ally"><![CDATA[Не задирай моего друга!]]></entry>
+    <entry id="unicorn+str_bark_bigwound_ally"><![CDATA[Держись! единорог исцелит тебя прямо сейчас!]]></entry>
+	<!-- <战斗台词：自身死门>// -->
+    <entry id="unicorn+str_bark_deathsdoor"><![CDATA[Еще нет... Я не могу...]]></entry>
+    <entry id="unicorn+str_bark_deathsdoor"><![CDATA[Единорог... может держаться...]]></entry>
+    <entry id="unicorn+str_bark_deathsdoor"><![CDATA[Большой брат... Единорог... чувствует себя немного сонной...]]></entry>	
+        <!-- <战斗台词：自身心衰(注意官方原版是存在单独且非折磨的心衰台词，意味不明)>// -->
+	<entry id="unicorn+str_heart_attack"><![CDATA[UwU......]]></entry>
+	<entry id="unicorn+str_heart_attack"><![CDATA[Ух!......]]></entry>
+	<!-- <战斗台词：友方死门>// -->
+    <entry id="unicorn+str_bark_deathsdoor_ally"><![CDATA[Продержись еще немного! Единорог... скоро будет готов!......]]></entry>
+	<!-- <战斗台词：自身脱离死门>// -->
+    <entry id="unicorn+str_bark_deathsdoorsurvive"><![CDATA[Не стоит недооценивать единорога!......]]></entry>
+    <entry id="unicorn+str_bark_deathsdoorsurvive"><![CDATA[Ю-тян... все еще может сражаться.]]></entry>
+    <entry id="unicorn+str_bark_deathsdoorsurvive"><![CDATA[Да! Теперь все в порядке!]]></entry>
+	<!-- <战斗台词：友方脱离死门>// -->
+    <entry id="unicorn+str_bark_deathsdoorsurvive_ally"><![CDATA[Ты все еще можешь бороться? Не дави на себя...]]></entry>
+    <entry id="unicorn+str_bark_deathsdoorsurvive_ally"><![CDATA[...Это действительно хорошо, что с тобой все в порядке.]]></entry>
+    <entry id="unicorn+str_bark_deathsdoorsurvive_ally"><![CDATA[...Все в порядке... Ю-тян защитит всех!]]></entry>
+	<!-- <战斗台词：自身腐蚀生效>// -->
+    <entry id="unicorn+str_bark_poisondot"><![CDATA[Так горячо... Что это...]]></entry>
+    <entry id="unicorn+str_bark_poisondot"><![CDATA[Это больно... нужно быстро с этим разобраться...]]></entry>
+	<!-- <战斗台词：自身流血生效>// -->
+    <entry id="unicorn+str_bark_bleeddot"><![CDATA[Вау вау вау... кровотечение...]]></entry>
+    <entry id="unicorn+str_bark_bleeddot"><![CDATA[Ух...]]></entry>
+	<!-- <战斗台词：自身愈合生效>// -->
+	<entry id="unicorn+str_bark_hp_heal_dot"><![CDATA[Здоровье начинает восстанавливаться... Это здорово...]]></entry>
+	<!-- <战斗台词：拖延时间导致增援触发警告>// -->
+    <entry id="unicorn+str_combat_wastingtime"><![CDATA[Что это за звук...]]></entry>
+    <entry id="unicorn+str_combat_wastingtime"><![CDATA[Время идет... Ю-тян! Приготовься встретить подкрепление!]]></entry>
+    <entry id="unicorn+str_combat_wastingtime"><![CDATA[Здесь... новые враги...]]></entry>
+		
+	<!-- <亮度降低台词>// -->
+    <entry id="unicorn+str_bark_torch_0"><![CDATA[Уже темнеет... На улице что, ночь...?]]></entry>
+    <entry id="unicorn+str_bark_torch_0"><![CDATA[Уже темнеет... Сейчас ночь...?]]></entry>
+    <entry id="unicorn+str_bark_torch_1"><![CDATA[*Прячется за старшего брата* Единорог... Я в порядке...]]></entry>
+    <entry id="unicorn+str_bark_torch_1"><![CDATA[*Прячется за старшего брата* Единорог... Я в порядке...]]></entry>
+    <entry id="unicorn+str_bark_torch_2"><![CDATA[*Обнимает Ю-тян* Уууу...]]></entry>
+    <entry id="unicorn+str_bark_torch_2"><![CDATA[*Обнимает Ю-тян* Уууу... *прячется за старшего брата*]]></entry>
+    <entry id="unicorn+str_bark_torch0"><![CDATA[*Сжимает посох* Н-Нет проблем... Единорог, ты можешь это сделать!...]]></entry>
+    <entry id="unicorn+str_bark_torch0"><![CDATA[*Сжимающий посох* Н-Нет проблем... Единорог, ты можешь это сделать!...]]></entry>
+		
+	<!-- <奇物互动台词>// -->
+	<!-- <奇物互动正面结果>// -->
+    <entry id="unicorn+str_bark_curiogood"><![CDATA[Это сундук с сокровищами, интересно, что там внутри такого интересного?]]></entry>
+    <entry id="unicorn+str_bark_curiogood"><![CDATA[Ничего себе... старший брат... так много сокровищ!]]></entry>
+    <entry id="unicorn+str_bark_curiogood"><![CDATA[Единорог, помогает старшему брату... Хе-хе~]]></entry>
+	<!-- <奇物互动负面结果>// -->
+    <entry id="unicorn+str_bark_curiobad"><![CDATA[Э?!...]]></entry>
+    <entry id="unicorn+str_bark_curiobad"><![CDATA[Так страшно...]]></entry>
+    <entry id="unicorn+str_bark_curiobad"><![CDATA[Вах...]]></entry>
+	<!-- <奇物互动无事发生>// -->
+    <entry id="unicorn+str_bark_curiomeh"><![CDATA[Ах...]]></entry>
+    <entry id="unicorn+str_bark_curiomeh"><![CDATA[Все в порядке... Старший брат не должен унывать...]]></entry>
+    <entry id="unicorn+str_bark_curiomeh"><![CDATA[В следующий раз... обязательно будет что-то хорошее, хорошо?]]></entry>
+	
+	<!-- <（非必要）手贱时>// -->
+    <entry id="unicorn+str_bark_hobby"><![CDATA[*Любопытные подходы*]]></entry>
+	
+	<!-- <以下为扎营台词>// -->
+	<!-- <队伍平均压力糟糕(压力高)>// -->
+    <entry id="unicorn+str_bark_stress_partyhigh"><![CDATA[Все... должны хорошо отдохнуть...]]></entry>
+	<!-- <队伍平均压力良好(压力低)>// -->
+    <entry id="unicorn+str_bark_stress_partylow"><![CDATA[Хотите послушать песню единорога... брат?]]></entry>
+	
+	<!-- <队伍平均血量糟糕(血量低)>// -->
+    <entry id="unicorn+str_bark_hp_partylow"><![CDATA[Все... вы в порядке?... Единорог скоро вас вылечит...]]></entry>
+	<!-- <队伍平均血量良好(血量高)>// -->
+    <entry id="unicorn+str_bark_hp_partyhigh"><![CDATA[Достаточно ли у тебя лечебных предметов, брат...? Если нет, то у единорога здесь полно...]]></entry>
+	
+	<!-- <自身压力糟糕(压力高)>// -->
+    <entry id="unicorn+str_bark_stress_selfhigh"><![CDATA[Хм... Ах!... Просто... мечтаю...]]></entry>
+    <entry id="unicorn+str_bark_stress_selfhigh"><![CDATA[Единорог... слегка устал.]]></entry>
+	<!-- <自身压力良好(压力低)>// -->
+    <entry id="unicorn+str_bark_stress_selflow"><![CDATA[Хм~♪... Ах... *краснеет*]]></entry>
+    <entry id="unicorn+str_bark_stress_selflow"><![CDATA[Когда мой брат рядом... это так расслабляет, не так ли?...]]></entry>
+	<!-- <自身血量糟糕(血量低)>// -->
+    <entry id="unicorn+str_bark_hp_selflow"><![CDATA[Такой уровень травматизма...]]></entry>
+    <entry id="unicorn+str_bark_hp_selflow"><![CDATA[Все в порядке...]]></entry>
+	<!-- <自身血量良好(血量高)>// -->
+    <entry id="unicorn+str_bark_hp_selfhigh"><![CDATA[Хм?... Без проблем...]]></entry>
+    <entry id="unicorn+str_bark_hp_selfhigh"><![CDATA[Надеюсь, в остальном все пройдет гладко...]]></entry>
+
+	<!-- <队伍状态糟糕>// -->
+    <entry id="unicorn+str_bark_party_poor_condition"><![CDATA[Состояние кажется действительно тяжелым... Не пора ли нам отступить?]]></entry>
+    <entry id="unicorn+str_bark_party_poor_condition"><![CDATA[Все... брат?.. Может быть, нам стоит подумать об отступлении.]]></entry>
+    <entry id="unicorn+str_bark_party_poor_condition"><![CDATA[Если так будет продолжаться дальше...]]></entry>
+	<!-- <队伍状态良好>// -->
+    <entry id="unicorn+str_bark_party_great_condition"><![CDATA[Ю-тян тоже выглядит довольно уверенной... Хехе~...]]></entry>
+    <entry id="unicorn+str_bark_party_great_condition"><![CDATA[Отлично... Никаких проблем!]]></entry>
+
+	<!-- <营火储备不足>// -->
+    <entry id="unicorn+str_bark_firewood_low"><![CDATA[Дров не осталось...]]></entry>
+    <entry id="unicorn+str_bark_firewood_low"><![CDATA[Ах... Похоже, мы были не совсем готовы...]]></entry>
+	<!-- <营火储备富余>// -->
+    <entry id="unicorn+str_bark_firewood_high"><![CDATA[Полностью готовы!]]></entry>
+	
+	<!-- <食物储备不足>// -->
+    <entry id="unicorn+str_bark_provisions_low"><![CDATA[Не хватает еды... Единорог не голоден?]]></entry>
+    <entry id="unicorn+str_bark_provisions_low"><![CDATA[Все в порядке... Единорог передаст это брату.]]></entry>
+	<!-- <食物储备富余>// -->
+    <entry id="unicorn+str_bark_provisions_high"><![CDATA[Много еды, хе-хе~ Брат хорошо подготовился.]]></entry>
+    <entry id="unicorn+str_bark_provisions_high"><![CDATA[Теперь... проблем быть не должно...]]></entry>
+	
+	<!-- <扎营友谊聊天(扎营收尾时)>// -->
+    <entry id="unicorn+str_bark_companionship"><![CDATA[Хорошо ли ты отдохнул с единорогом~ брат?]]></entry>
+
+	
+	
+	<!-- <以下为COM相关机制新增台词>// -->
+	<!-- <无尽本：刷新波次>// -->
+    <entry id="unicorn+str_wave_spawn_mash"><![CDATA[Сможет ли поддержка сделать это? Единорогу это не составит труда!]]></entry>
+    <entry id="unicorn+str_wave_spawn_mash"><![CDATA[*Регулирует дыхание*]]></entry>
+    <entry id="unicorn+str_wave_spawn_mash"><![CDATA[Приближаются новые враги. Всем быть готовыми!]]></entry>
+    <entry id="unicorn+str_wave_spawn_mash"><![CDATA[У меня немного кружится голова...]]></entry>
+	<!-- <无尽本：抵达房间>// -->
+    <entry id="unicorn+str_wave_curio_room"><![CDATA[Здесь нет врагов... Наконец-то мы можем как следует отдохнуть, брат.]]></entry>
+	<!-- <无尽本：时空转移：荒野>// -->
+    <entry id="unicorn+str_wave_dungeon_weald"><![CDATA[Ого? ... Обстановка мгновенно изменилась]]></entry>
+	<!-- <无尽本：时空转移：兽窟>// -->
+    <entry id="unicorn+str_wave_dungeon_warrens"><![CDATA[Где это...]]></entry>
+	<!-- <无尽本：时空转移：遗迹>// -->
+    <entry id="unicorn+str_wave_dungeon_crypts"><![CDATA[Еще раз, где находится это место...]]></entry>
+	<!-- <无尽本：时空转移：海湾>// -->
+    <entry id="unicorn+str_wave_dungeon_cove"><![CDATA[Морской бриз и монстры... такое знакомое чувство...]]></entry>
+	<!-- <无尽本：时空转移：极暗地牢>// -->
+    <entry id="unicorn+str_wave_dungeon_darkestdungeon"><![CDATA[Это место... такое неприятное...]]></entry>
+	<!-- <无尽本：时空转移：小镇>// -->
+    <entry id="unicorn+str_wave_dungeon_town"><![CDATA[Это...!]]></entry>
+	<!-- <无尽本：副本开始>// -->
+    <entry id="unicorn+str_wave_dungeon_farm"><![CDATA[Хм! Готово! ...]]></entry>
+    <entry id="unicorn+str_wave_dungeon_farm"><![CDATA[Кажется... у меня какое-то странное чувство...]]></entry>
+    <entry id="unicorn+str_wave_dungeon_farm"><![CDATA[Такое чувство, что я нахожусь во сне...]]></entry>
+	<!-- <无尽本：农场主收割：英雄已装备米尔德里德的坠饰>// -->
+    <entry id="unicorn+str_boss_miller_sadness"><![CDATA[Тебе больше не нужно бороться! ...]]></entry>
+    <entry id="unicorn+str_boss_miller_sadness"><![CDATA[...Такой жалкий...]]></entry>
+	
+	
+	
+	
+	<!-- <城镇闲置台词：自身自定义折磨>// -->
+	<entry id="str_roster_list_unicorn_Affliction_bark"><![CDATA[UwU...]]></entry>
+	
+	
+	
+	<!-- <美德折磨相关>// -->
+	
+	<!-- <第1个自定义美德/折磨的骚话>// -->
+	
+	<entry id="str_virtue_name_unicorn_Virtue"><![CDATA[Пробуждение познания]]></entry>
+	
+	<!-- <进入美德时所说的话>// -->
+	<entry id="str_virtued_unicorn_Virtue"><![CDATA[Единорог... может сражаться бок о бок со всеми...!]]></entry>
+	
+	<!-- <友军随机减压>// -->
+    <entry id="unicorn+str_buff_random_party_member_unicorn_Virtue"><![CDATA[Единорог... защитит всех!]]></entry>	
+	
+	<!-- <友军随机治疗>// -->
+	<entry id="unicorn+str_stress_heal_party_unicorn_Virtue"><![CDATA[Единорог... защитит всех!]]></entry>	
+	
+	<!-- <（必要）回合开始骚话>// -->
+	<entry id="unicorn+str_bark_stress_unicorn_Virtue"><![CDATA[В этом сила единорога!]]></entry>
+	<entry id="unicorn+str_bark_stress_unicorn_Virtue"><![CDATA[единорог также станет рыцарем старшего брата!]]></entry>
+	<entry id="unicorn+str_bark_stress_unicorn_Virtue"><![CDATA[единорог тоже вырастет!]]></entry>
+	<entry id="unicorn+str_bark_stress_unicorn_Virtue"><![CDATA[Брат, держись крепче за руку единорога.]]></entry>
+	<entry id="unicorn+str_bark_stress_unicorn_Virtue"><![CDATA[единорог всегда будет с тобой, брат.]]></entry>
+	<entry id="unicorn+str_bark_stress_unicorn_Virtue"><![CDATA[единорог тоже может защитить тебя, брат!]]></entry>
+	
+	<!-- <第2个自定义美德/折磨的骚话>// -->
+	
+	<entry id="str_affliction_name_unicorn_Affliction"><![CDATA[Трусость]]></entry>
+	
+	<!-- <进入折磨时所说的话>// -->
+	<entry id="str_afflicted_unicorn_Affliction"><![CDATA[Брат, где ты…]]></entry>
+	
+	<!-- <友军随机加压>// -->
+    <entry id="unicorn+str_buff_random_party_member_unicorn_Affliction"><![CDATA[Брат… тебе не нравится единорог…]]></entry>
+	
+	<!-- <（必要）回合开始骚话>// -->
+	<entry id="unicorn+str_bark_stress_unicorn_Affliction"><![CDATA[Единорог... чувствую себя немного неловко...]]></entry>
+	<entry id="unicorn+str_bark_stress_unicorn_Affliction"><![CDATA[Не надо... брат...]]></entry>
+	<entry id="unicorn+str_bark_stress_unicorn_Affliction"><![CDATA[Брат... ты снова уходишь?..?]]></entry>
+	<entry id="unicorn+str_bark_stress_unicorn_Affliction"><![CDATA[У брата нет единорога... это нормально...?]]></entry>
+	<entry id="unicorn+str_bark_stress_unicorn_Affliction"><![CDATA[Единорог... это плохой ребенок...?]]></entry>
+	<entry id="unicorn+str_bark_stress_unicorn_Affliction"><![CDATA[Неужели брат думает, что единорог - нехороший ребенок...?]]></entry>
+	
+	<!-- <被命中时所说的话>// -->
+    <entry id="unicorn+str_comment_self_hit_unicorn_Affliction"><![CDATA[Брат... не оставляй единорога...]]></entry>
+    <entry id="unicorn+str_comment_self_hit_unicorn_Virtue"><![CDATA[Брат... не оставляй единорога...]]></entry>
+	
+	<entry id="str_comment_self_hit_unicorn_Gem"><![CDATA[Хм, не беспокойся обо мне...]]></entry>
+	<entry id="str_comment_self_hit_unicorn_Gem"><![CDATA[Ах, надо сохранять равновесие.]]></entry>
+	
+	<entry id="str_comment_self_hit_unicorn_Gem_b"><![CDATA[Хм, не беспокойся обо мне...]]></entry>
+	<entry id="str_comment_self_hit_unicorn_Gem_b"><![CDATA[Ах, надо сохранять равновесие.]]></entry>
+	
+	<!-- <不同的原版折磨下未被命中时所说的话>// -->
+    <entry id="unicorn+str_comment_self_missed_unicorn_Affliction"><![CDATA[Брат... не оставляй единорога...]]></entry>
+    <entry id="unicorn+str_comment_self_missed_unicorn_Virtue"><![CDATA[Брат... не оставляй единорога...]]></entry>
+	
+	<!-- <友军命中时骚话>// -->
+    <entry id="unicorn+str_comment_ally_attack_hit_unicorn_Affliction"><![CDATA[……]]></entry>
+    <entry id="unicorn+str_comment_ally_attack_hit_unicorn_Virtue"><![CDATA[……]]></entry>
+	
+    <entry id="unicorn+str_comment_ally_attack_hit_unicorn_vow"><![CDATA[Ради моего брата... Единорог, выкладывайся по полной!]]></entry>
+    <entry id="unicorn+str_comment_ally_attack_hit_unicorn_vow"><![CDATA[Единорог, помоги моему брату!]]></entry>
+    <entry id="unicorn+str_comment_ally_attack_hit_unicorn_vow"><![CDATA[Поддержка воздушных налетов... Начинаем!]]></entry>
+	
+	<!-- <友军未命中时骚话>// -->
+	<entry id="unicorn+str_comment_ally_attack_missed_unicorn_Affliction"><![CDATA[Если бы только мой брат был здесь...]]></entry>
+	<entry id="unicorn+str_comment_ally_attack_missed_unicorn_Virtue"><![CDATA[Если бы только мой брат был здесь...]]></entry>
+	
+	<!-- <友军被命中时骚话（并没有>// -->
+    <entry id="unicorn+str_comment_ally_hit_unicorn_Affliction"><![CDATA[Если бы только мой брат был здесь...]]></entry>
+    <entry id="unicorn+str_comment_ally_hit_unicorn_Virtue"><![CDATA[Если бы только мой брат был здесь...]]></entry>
+	
+	<entry id="str_comment_ally_hit_unicorn_Gem"><![CDATA[Не волнуйся, я иду.]]></entry>
+	<entry id="str_comment_ally_hit_unicorn_Gem_b"><![CDATA[Не волнуйся, я иду.]]></entry>
+	
+	<!-- <友军未被命中时骚话（并没有>// -->
+    <entry id="unicorn+str_comment_ally_missed_unicorn_Affliction"><![CDATA[Тебе не нравится, когда тебя лечит Единорог...?]]></entry>
+    <entry id="unicorn+str_comment_ally_missed_unicorn_Virtue"><![CDATA[Тебе не нравится, когда тебя лечит Единорог?..?]]></entry>
+	
+	<!-- <标记自身时所说的话>// -->
+    <entry id="unicorn+str_mark_self_unicorn_Affliction"><![CDATA[Единорог не будет метить себя]]></entry>
+    <entry id="unicorn+str_mark_self_unicorn_Virtue"><![CDATA[Единорог не будет метить себя]]></entry>
+	
+	
+	<!-- <产生位移所说的话（并没有>// -->
+    <entry id="unicorn+str_change_pos_back_unicorn_Affliction"><![CDATA[Хмм...]]></entry>
+	
+   <!-- <自己乱放技能骚话（并没有>// -->
+    <entry id="unicorn+str_random_command_unicorn_Affliction"><![CDATA[Тело... движется само по себе...]]></entry>
+	
+	<!-- <攻击友军时骚话>// -->
+    <entry id="unicorn+str_attack_friendly_unicorn_Affliction"><![CDATA[Не мешайте мне...]]></entry>
+	
+	<!-- <拒绝友方治疗时骚话>// -->
+    <entry id="unicorn+str_block_heal_unicorn_Affliction"><![CDATA[Не подходи ко мне...!]]></entry>
+	
+
+	<!-- <联动>// -->
+	
+    <entry id="str_inventory_set_title_SBK_unicorn"><![CDATA["Лови, командир"]]></entry>
+    <entry id="buff_stat_tooltip_upgrade_discount_SBK_Unicorn_2"><![CDATA[{colour_start|notable}В течение{colour_end} Режима уничтожения: +50%% КРТ]]></entry>
+    <entry id="buff_stat_tooltip_upgrade_discount_unicorn_trinket_20_1"><![CDATA[{colour_start|notable}В течение{colour_end} Режима уничтожения: +4 УРН / -500%%
+{colour_start|healhp} Лечения{colour_end}]]></entry>
+	
+	
+	
+	
+	<entry id="unicorn+str_bark_stress_camp_unicorn_Virtue"><![CDATA[Кровь буквально кипит.]]></entry>
+	<entry id="unicorn+str_bark_stress_camp_unicorn_Affliction"><![CDATA[Кровь буквально кипит.]]></entry>
+	
+	  </language>
+</root>
+

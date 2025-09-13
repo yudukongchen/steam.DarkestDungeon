@@ -1,0 +1,220 @@
+resistances: .stun 50% .poison 20% .bleed 20% .disease 100% .move 50% .debuff 0% .death_blow 67% .trap 0%
+
+crit: .effects "redlotus On Crit"
+
+weapon: .name "redlotus_weapon_0" .atk 0% .dmg 4 9 .crit 0% .spd 6
+weapon: .name "redlotus_weapon_1" .atk 0% .dmg 5 10 .crit 0% .spd 6 .upgradeRequirementCode 0
+weapon: .name "redlotus_weapon_2" .atk 0% .dmg 6 11 .crit 0% .spd 6 .upgradeRequirementCode 1
+weapon: .name "redlotus_weapon_3" .atk 0% .dmg 7 12 .crit 0% .spd 6 .upgradeRequirementCode 2
+weapon: .name "redlotus_weapon_4" .atk 5% .dmg 8 13 .crit 0% .spd 6 .upgradeRequirementCode 3
+
+armour: .name "redlotus_armour_0" .def 0% .prot 0 .hp 34 .spd 0
+armour: .name "redlotus_armour_1" .def 2% .prot 0 .hp 40 .spd 0 .upgradeRequirementCode 0
+armour: .name "redlotus_armour_2" .def 4% .prot 0 .hp 46 .spd 0 .upgradeRequirementCode 1
+armour: .name "redlotus_armour_3" .def 6% .prot 0 .hp 52 .spd 0 .upgradeRequirementCode 2
+armour: .name "redlotus_armour_4" .def 8% .prot 0 .hp 58 .spd 0 .upgradeRequirementCode 3
+
+
+
+combat_skill: .id "redlotus_Ranged_1" .level 0 .type "melee" .atk 65% .dmg -33% .crit -4% .move 2 0 .launch 12 .target ~12 .is_crit_valid True .effect "redlotus SKABuff 1" "redlotus_SKA_tooltip_1_1" "redlotus_SKA_tooltip_1_2" .valid_modes lotus0 lotusA lotusB lotusC
+combat_skill: .id "redlotus_Ranged_1" .level 0 .lotus0_effects "redlotus AD 1" "redlotus Mode A" .valid_modes lotus0
+combat_skill: .id "redlotus_Ranged_1" .level 0 .lotusA_effects "redlotus_SKA_tooltip_1_4" "redlotus Mode B 33" .valid_modes lotusA
+combat_skill: .id "redlotus_Ranged_1" .level 0 .lotusB_effects "redlotus_SKA_tooltip_1_5" "redlotus Mode C 20" .valid_modes lotusB
+
+combat_skill: .id "redlotus_Ranged_1" .level 1 .type "melee" .atk 70% .dmg -33% .crit -3% .move 2 0 .launch 12 .target ~12 .is_crit_valid True .effect "redlotus SKABuff 1" "redlotus_SKA_tooltip_1_1" "redlotus_SKA_tooltip_1_2_1" .valid_modes lotus0 lotusA lotusB lotusC
+combat_skill: .id "redlotus_Ranged_1" .level 1 .lotus0_effects "redlotus AD 2" "redlotus Mode A" .valid_modes lotus0
+combat_skill: .id "redlotus_Ranged_1" .level 1 .lotusA_effects "redlotus_SKA_tooltip_1_4" "redlotus Mode B 33" .valid_modes lotusA
+combat_skill: .id "redlotus_Ranged_1" .level 1 .lotusB_effects "redlotus_SKA_tooltip_1_5" "redlotus Mode C 20" .valid_modes lotusB
+
+combat_skill: .id "redlotus_Ranged_1" .level 2 .type "melee" .atk 75% .dmg -33% .crit -2% .move 2 0 .launch 12 .target ~12 .is_crit_valid True .effect "redlotus SKABuff 1" "redlotus_SKA_tooltip_1_1" "redlotus_SKA_tooltip_1_2_2" .valid_modes lotus0 lotusA lotusB lotusC
+combat_skill: .id "redlotus_Ranged_1" .level 2 .lotus0_effects "redlotus AD 3" "redlotus Mode A" .valid_modes lotus0
+combat_skill: .id "redlotus_Ranged_1" .level 2 .lotusA_effects "redlotus_SKA_tooltip_1_4" "redlotus Mode B 33" .valid_modes lotusA
+combat_skill: .id "redlotus_Ranged_1" .level 2 .lotusB_effects "redlotus_SKA_tooltip_1_5" "redlotus Mode C 20" .valid_modes lotusB
+
+combat_skill: .id "redlotus_Ranged_1" .level 3 .type "melee" .atk 80% .dmg -33% .crit -1% .move 2 0 .launch 12 .target ~12 .is_crit_valid True .effect "redlotus SKABuff 1" "redlotus_SKA_tooltip_1_1" "redlotus_SKA_tooltip_1_2_3" .valid_modes lotus0 lotusA lotusB lotusC
+combat_skill: .id "redlotus_Ranged_1" .level 3 .lotus0_effects "redlotus AD 4" "redlotus Mode A" .valid_modes lotus0
+combat_skill: .id "redlotus_Ranged_1" .level 3 .lotusA_effects "redlotus_SKA_tooltip_1_4" "redlotus Mode B 33" .valid_modes lotusA
+combat_skill: .id "redlotus_Ranged_1" .level 3 .lotusB_effects "redlotus_SKA_tooltip_1_5" "redlotus Mode C 20" .valid_modes lotusB
+
+combat_skill: .id "redlotus_Ranged_1" .level 4 .type "melee" .atk 85% .dmg -33% .crit 0% .move 2 0 .launch 12 .target ~12 .is_crit_valid True .effect "redlotus SKABuff 1" "redlotus_SKA_tooltip_1_1" "redlotus_SKA_tooltip_1_2_4" .valid_modes lotus0 lotusA lotusB lotusC
+combat_skill: .id "redlotus_Ranged_1" .level 4 .lotus0_effects "redlotus AD 5" "redlotus Mode A" .valid_modes lotus0
+combat_skill: .id "redlotus_Ranged_1" .level 4 .lotusA_effects "redlotus_SKA_tooltip_1_4" "redlotus Mode B 33" .valid_modes lotusA
+combat_skill: .id "redlotus_Ranged_1" .level 4 .lotusB_effects "redlotus_SKA_tooltip_1_5" "redlotus Mode C 20" .valid_modes lotusB
+
+
+
+combat_skill: .id "redlotus_Ranged_2" .level 0 .type "ranged" .atk 75% .dmg 0% .crit 2% .launch 34 .target 1234 .is_crit_valid True .effect "redlotus SKBBuff 1" "redlotus SKBSelf Buff 1" "redlotus_SKB_tooltip_1_1" "redlotus_SKB_tooltip_1_2" "redlotus_SKA_tooltip_1_2" .valid_modes lotus0 lotusA lotusB lotusC
+combat_skill: .id "redlotus_Ranged_2" .level 0 .lotus0_effects "redlotus AD 1" "redlotus Mode A" .valid_modes lotus0
+combat_skill: .id "redlotus_Ranged_2" .level 0 .lotusA_effects "redlotus_SKB_tooltip_1_4" "redlotus Mode B 25" .valid_modes lotusA
+combat_skill: .id "redlotus_Ranged_2" .level 0 .lotusB_effects "redlotus_SKB_tooltip_1_5" "redlotus Mode C 17" .valid_modes lotusB
+
+combat_skill: .id "redlotus_Ranged_2" .level 1 .type "ranged" .atk 80% .dmg 0% .crit 3% .launch 34 .target 1234 .is_crit_valid True .effect "redlotus SKBBuff 2" "redlotus SKBSelf Buff 1" "redlotus_SKB_tooltip_1_1_1" "redlotus_SKB_tooltip_1_2" "redlotus_SKA_tooltip_1_2_1" .valid_modes lotus0 lotusA lotusB lotusC
+combat_skill: .id "redlotus_Ranged_2" .level 1 .lotus0_effects "redlotus AD 2" "redlotus Mode A" .valid_modes lotus0
+combat_skill: .id "redlotus_Ranged_2" .level 1 .lotusA_effects "redlotus_SKB_tooltip_1_4" "redlotus Mode B 25" .valid_modes lotusA
+combat_skill: .id "redlotus_Ranged_2" .level 1 .lotusB_effects "redlotus_SKB_tooltip_1_5" "redlotus Mode C 17" .valid_modes lotusB
+
+combat_skill: .id "redlotus_Ranged_2" .level 2 .type "ranged" .atk 85% .dmg 0% .crit 4% .launch 34 .target 1234 .is_crit_valid True .effect "redlotus SKBBuff 3" "redlotus SKBSelf Buff 1" "redlotus_SKB_tooltip_1_1_2" "redlotus_SKB_tooltip_1_2" "redlotus_SKA_tooltip_1_2_2" .valid_modes lotus0 lotusA lotusB lotusC
+combat_skill: .id "redlotus_Ranged_2" .level 2 .lotus0_effects "redlotus AD 3" "redlotus Mode A" .valid_modes lotus0
+combat_skill: .id "redlotus_Ranged_2" .level 2 .lotusA_effects "redlotus_SKB_tooltip_1_4" "redlotus Mode B 25" .valid_modes lotusA
+combat_skill: .id "redlotus_Ranged_2" .level 2 .lotusB_effects "redlotus_SKB_tooltip_1_5" "redlotus Mode C 17" .valid_modes lotusB
+
+combat_skill: .id "redlotus_Ranged_2" .level 3 .type "ranged" .atk 90% .dmg 0% .crit 5% .launch 34 .target 1234 .is_crit_valid True .effect "redlotus SKBBuff 4" "redlotus SKBSelf Buff 1" "redlotus_SKB_tooltip_1_1_3" "redlotus_SKB_tooltip_1_2" "redlotus_SKA_tooltip_1_2_3" .valid_modes lotus0 lotusA lotusB lotusC
+combat_skill: .id "redlotus_Ranged_2" .level 3 .lotus0_effects "redlotus AD 4" "redlotus Mode A" .valid_modes lotus0
+combat_skill: .id "redlotus_Ranged_2" .level 3 .lotusA_effects "redlotus_SKB_tooltip_1_4" "redlotus Mode B 25" .valid_modes lotusA
+combat_skill: .id "redlotus_Ranged_2" .level 3 .lotusB_effects "redlotus_SKB_tooltip_1_5" "redlotus Mode C 17" .valid_modes lotusB
+
+combat_skill: .id "redlotus_Ranged_2" .level 4 .type "ranged" .atk 95% .dmg 0% .crit 6% .launch 34 .target 1234 .is_crit_valid True .effect "redlotus SKBBuff 5" "redlotus SKBSelf Buff 1" "redlotus_SKB_tooltip_1_1_4" "redlotus_SKB_tooltip_1_2" "redlotus_SKA_tooltip_1_2_4" .valid_modes lotus0 lotusA lotusB lotusC
+combat_skill: .id "redlotus_Ranged_2" .level 4 .lotus0_effects "redlotus AD 5" "redlotus Mode A" .valid_modes lotus0
+combat_skill: .id "redlotus_Ranged_2" .level 4 .lotusA_effects "redlotus_SKB_tooltip_1_4" "redlotus Mode B 25" .valid_modes lotusA
+combat_skill: .id "redlotus_Ranged_2" .level 4 .lotusB_effects "redlotus_SKB_tooltip_1_5" "redlotus Mode C 17" .valid_modes lotusB
+
+
+
+combat_skill: .id "redlotus_Ranged_3" .level 0 .atk 90% .dmg -85% .crit 10% .launch 234 .target ~1234 .is_crit_valid true .can_be_riposted false .effect "redlotus 1Turn" "redlotus SKCBuff 1" "redlotus SKC DeBuff 1" "redlotus SKCSelf Buff 1" "redlotus Daze CD" "redlotus Dis Daze" .valid_modes lotus0 lotusA lotusB lotusC
+combat_skill: .id "redlotus_Ranged_3" .level 0 .atk 90% .dmg -85% .crit 10% .launch 234 .target ~1234 .is_crit_valid true .can_be_riposted false .effect "redlotus_SKC_tooltip_1_1" "redlotus_SKC_tooltip_1_2" "redlotus_SKC_tooltip_1_3" "redlotus_SKA_tooltip_1_2" .valid_modes lotus0 lotusA lotusB lotusC
+combat_skill: .id "redlotus_Ranged_3" .level 0 .lotus0_effects "redlotus AD 1" "redlotus Mode A" .valid_modes lotus0
+combat_skill: .id "redlotus_Ranged_3" .level 0 .lotusA_effects "redlotus_SKC_tooltip_1_4" "redlotus Mode B 20" .valid_modes lotusA
+combat_skill: .id "redlotus_Ranged_3" .level 0 .lotusB_effects "redlotus_SKB_tooltip_1_5" "redlotus Mode C 17" .valid_modes lotusB
+
+combat_skill: .id "redlotus_Ranged_3" .level 1 .atk 95% .dmg -85% .crit 10% .launch 234 .target ~1234 .is_crit_valid true .can_be_riposted false .effect "redlotus 1Turn" "redlotus SKCBuff 1" "redlotus SKC DeBuff 1" "redlotus SKCSelf Buff 1" "redlotus Daze CD" "redlotus Dis Daze" .valid_modes lotus0 lotusA lotusB lotusC
+combat_skill: .id "redlotus_Ranged_3" .level 1 .atk 95% .dmg -85% .crit 10% .launch 234 .target ~1234 .is_crit_valid true .can_be_riposted false .effect "redlotus_SKC_tooltip_1_1" "redlotus_SKC_tooltip_1_2" "redlotus_SKC_tooltip_1_3" "redlotus_SKA_tooltip_1_2_1" .valid_modes lotus0 lotusA lotusB lotusC
+combat_skill: .id "redlotus_Ranged_3" .level 1 .lotus0_effects "redlotus AD 2" "redlotus Mode A" .valid_modes lotus0
+combat_skill: .id "redlotus_Ranged_3" .level 1 .lotusA_effects "redlotus_SKC_tooltip_1_4" "redlotus Mode B 20" .valid_modes lotusA
+combat_skill: .id "redlotus_Ranged_3" .level 1 .lotusB_effects "redlotus_SKB_tooltip_1_5" "redlotus Mode C 17" .valid_modes lotusB
+
+combat_skill: .id "redlotus_Ranged_3" .level 2 .atk 100% .dmg -85% .crit 10% .launch 234 .target ~1234 .is_crit_valid true .can_be_riposted false .effect "redlotus 1Turn" "redlotus SKCBuff 1" "redlotus SKC DeBuff 1" "redlotus SKCSelf Buff 1" "redlotus Daze CD" "redlotus Dis Daze" .valid_modes lotus0 lotusA lotusB lotusC
+combat_skill: .id "redlotus_Ranged_3" .level 2 .atk 100% .dmg -85% .crit 10% .launch 234 .target ~1234 .is_crit_valid true .can_be_riposted false .effect "redlotus_SKC_tooltip_1_1" "redlotus_SKC_tooltip_1_2" "redlotus_SKC_tooltip_1_3" "redlotus_SKA_tooltip_1_2_2" .valid_modes lotus0 lotusA lotusB lotusC
+combat_skill: .id "redlotus_Ranged_3" .level 2 .lotus0_effects "redlotus AD 3" "redlotus Mode A" .valid_modes lotus0
+combat_skill: .id "redlotus_Ranged_3" .level 2 .lotusA_effects "redlotus_SKC_tooltip_1_4" "redlotus Mode B 20" .valid_modes lotusA
+combat_skill: .id "redlotus_Ranged_3" .level 2 .lotusB_effects "redlotus_SKB_tooltip_1_5" "redlotus Mode C 17" .valid_modes lotusB
+
+combat_skill: .id "redlotus_Ranged_3" .level 3 .atk 105% .dmg -85% .crit 10% .launch 234 .target ~1234 .is_crit_valid true .can_be_riposted false .effect "redlotus 1Turn" "redlotus SKCBuff 1" "redlotus SKC DeBuff 1" "redlotus SKCSelf Buff 1" "redlotus Daze CD" "redlotus Dis Daze" .valid_modes lotus0 lotusA lotusB lotusC
+combat_skill: .id "redlotus_Ranged_3" .level 3 .atk 105% .dmg -85% .crit 10% .launch 234 .target ~1234 .is_crit_valid true .can_be_riposted false .effect "redlotus_SKC_tooltip_1_1" "redlotus_SKC_tooltip_1_2" "redlotus_SKC_tooltip_1_3" "redlotus_SKA_tooltip_1_2_3" .valid_modes lotus0 lotusA lotusB lotusC
+combat_skill: .id "redlotus_Ranged_3" .level 3 .lotus0_effects "redlotus AD 4" "redlotus Mode A" .valid_modes lotus0
+combat_skill: .id "redlotus_Ranged_3" .level 3 .lotusA_effects "redlotus_SKC_tooltip_1_4" "redlotus Mode B 20" .valid_modes lotusA
+combat_skill: .id "redlotus_Ranged_3" .level 3 .lotusB_effects "redlotus_SKB_tooltip_1_5" "redlotus Mode C 17" .valid_modes lotusB
+
+combat_skill: .id "redlotus_Ranged_3" .level 4 .atk 110% .dmg -85% .crit 10% .launch 234 .target ~1234 .is_crit_valid true .can_be_riposted false .effect "redlotus 1Turn" "redlotus SKCBuff 1" "redlotus SKC DeBuff 1" "redlotus SKCSelf Buff 1" "redlotus Daze CD" "redlotus Dis Daze" .valid_modes lotus0 lotusA lotusB lotusC
+combat_skill: .id "redlotus_Ranged_3" .level 4 .atk 110% .dmg -85% .crit 10% .launch 234 .target ~1234 .is_crit_valid true .can_be_riposted false .effect "redlotus_SKC_tooltip_1_1" "redlotus_SKC_tooltip_1_2" "redlotus_SKC_tooltip_1_3" "redlotus_SKA_tooltip_1_2_4" .valid_modes lotus0 lotusA lotusB lotusC
+combat_skill: .id "redlotus_Ranged_3" .level 4 .lotus0_effects "redlotus AD 5" "redlotus Mode A" .valid_modes lotus0
+combat_skill: .id "redlotus_Ranged_3" .level 4 .lotusA_effects "redlotus_SKC_tooltip_1_4" "redlotus Mode B 20" .valid_modes lotusA
+combat_skill: .id "redlotus_Ranged_3" .level 4 .lotusB_effects "redlotus_SKB_tooltip_1_5" "redlotus Mode C 17" .valid_modes lotusB
+
+
+
+combat_skill: .id "redlotus_Ranged_4" .level 0 .launch 1234 .target @ .self_target_valid true .per_battle_limit 1 .effect "redlotus SKD Buff 1" "redlotus SKD Stun" "redlotus_SKD_tooltip_1_3"  "redlotus_SKD_tooltip_1_1" "redlotus_SKD_tooltip_1_4" "redlotus_SKD_tooltip_1_2" "redlotus_SKD_tooltip_1_5" .valid_modes lotus0 lotusA lotusB lotusC
+combat_skill: .id "redlotus_Ranged_4" .level 0 .lotus0_effects "redlotus AD 1" "redlotus Mode A2" .valid_modes lotus0
+combat_skill: .id "redlotus_Ranged_4" .level 0 .lotusA_effects "redlotus Mode A2" .valid_modes lotusA
+combat_skill: .id "redlotus_Ranged_4" .level 0 .lotusB_effects "redlotus Mode B2" .valid_modes lotusB
+combat_skill: .id "redlotus_Ranged_4" .level 0 .lotusC_effects "redlotus Mode C2" .valid_modes lotusC
+
+combat_skill: .id "redlotus_Ranged_4" .level 1 .launch 1234 .target @ .self_target_valid true .per_battle_limit 1 .effect "redlotus SKD Buff 1" "redlotus SKD Stun" "redlotus_SKD_tooltip_1_3"  "redlotus_SKD_tooltip_1_1" "redlotus_SKD_tooltip_1_4" "redlotus_SKD_tooltip_1_2" "redlotus_SKD_tooltip_1_5" .valid_modes lotus0 lotusA lotusB lotusC
+combat_skill: .id "redlotus_Ranged_4" .level 1 .lotus0_effects "redlotus AD 2" "redlotus Mode A2" .valid_modes lotus0
+combat_skill: .id "redlotus_Ranged_4" .level 1 .lotusA_effects "redlotus Mode A2" .valid_modes lotusA
+combat_skill: .id "redlotus_Ranged_4" .level 1 .lotusB_effects "redlotus Mode B2" .valid_modes lotusB
+combat_skill: .id "redlotus_Ranged_4" .level 1 .lotusC_effects "redlotus Mode C2" .valid_modes lotusC
+
+combat_skill: .id "redlotus_Ranged_4" .level 2 .launch 1234 .target @ .self_target_valid true .per_battle_limit 2 .effect "redlotus SKD Buff 1" "redlotus SKD Stun" "redlotus_SKD_tooltip_1_3"  "redlotus_SKD_tooltip_1_1" "redlotus_SKD_tooltip_1_4" "redlotus_SKD_tooltip_1_2" "redlotus_SKD_tooltip_1_5" .valid_modes lotus0 lotusA lotusB lotusC
+combat_skill: .id "redlotus_Ranged_4" .level 2 .lotus0_effects "redlotus AD 3" "redlotus Mode A2" .valid_modes lotus0
+combat_skill: .id "redlotus_Ranged_4" .level 2 .lotusA_effects "redlotus Mode A2" .valid_modes lotusA
+combat_skill: .id "redlotus_Ranged_4" .level 2 .lotusB_effects "redlotus Mode B2" .valid_modes lotusB
+combat_skill: .id "redlotus_Ranged_4" .level 2 .lotusC_effects "redlotus Mode C2" .valid_modes lotusC
+
+combat_skill: .id "redlotus_Ranged_4" .level 3 .launch 1234 .target @ .self_target_valid true .per_battle_limit 2 .effect "redlotus SKD Buff 1" "redlotus SKD Stun" "redlotus_SKD_tooltip_1_3"  "redlotus_SKD_tooltip_1_1" "redlotus_SKD_tooltip_1_4" "redlotus_SKD_tooltip_1_2" "redlotus_SKD_tooltip_1_5" .valid_modes lotus0 lotusA lotusB lotusC
+combat_skill: .id "redlotus_Ranged_4" .level 3 .lotus0_effects "redlotus AD 4" "redlotus Mode A2" .valid_modes lotus0
+combat_skill: .id "redlotus_Ranged_4" .level 3 .lotusA_effects "redlotus Mode A2" .valid_modes lotusA
+combat_skill: .id "redlotus_Ranged_4" .level 3 .lotusB_effects "redlotus Mode B2" .valid_modes lotusB
+combat_skill: .id "redlotus_Ranged_4" .level 3 .lotusC_effects "redlotus Mode C2" .valid_modes lotusC
+
+combat_skill: .id "redlotus_Ranged_4" .level 4 .launch 1234 .target @ .self_target_valid true .per_battle_limit 3 .effect "redlotus SKD Buff 1" "redlotus SKD Stun" "redlotus_SKD_tooltip_1_3"  "redlotus_SKD_tooltip_1_1" "redlotus_SKD_tooltip_1_4" "redlotus_SKD_tooltip_1_2" "redlotus_SKD_tooltip_1_5" .valid_modes lotus0 lotusA lotusB lotusC
+combat_skill: .id "redlotus_Ranged_4" .level 4 .lotus0_effects "redlotus AD 5" "redlotus Mode A2" .valid_modes lotus0
+combat_skill: .id "redlotus_Ranged_4" .level 4 .lotusA_effects "redlotus Mode A2" .valid_modes lotusA
+combat_skill: .id "redlotus_Ranged_4" .level 4 .lotusB_effects "redlotus Mode B2" .valid_modes lotusB
+combat_skill: .id "redlotus_Ranged_4" .level 4 .lotusC_effects "redlotus Mode C2" .valid_modes lotusC
+
+
+
+combat_skill: .id "redlotus_Ranged_5" .level 0 .type "redlotus" .atk 80% .dmg 0% .crit 2% .launch 1234 .target ~1234 .is_crit_valid True .ignore_protection true .can_be_riposted false .effect "redlotus SKE Steel" "redlotus SKE Stun1" "redlotus SKE Bleed" "redlotus SKE Poison" "redlotus_SKE_tooltip_1_1" "redlotus_SKE_tooltip_1_2" "redlotus_SKA_tooltip_1_2" .valid_modes lotusA2 lotusB2 lotusC2
+combat_skill: .id "redlotus_Ranged_5" .level 0 .lotusA2_effects "redlotus Mode A" .valid_modes lotusA2
+combat_skill: .id "redlotus_Ranged_5" .level 0 .lotusB2_effects "redlotus Mode B" .valid_modes lotusB2
+combat_skill: .id "redlotus_Ranged_5" .level 0 .lotusC2_effects "redlotus Mode C" .valid_modes lotusC2
+
+combat_skill: .id "redlotus_Ranged_5" .level 1 .type "redlotus" .atk 85% .dmg 0% .crit 3% .launch 1234 .target ~1234 .is_crit_valid True .ignore_protection true .can_be_riposted false .effect "redlotus SKE Steel" "redlotus SKE Stun2" "redlotus SKE Bleed" "redlotus SKE Poison" "redlotus_SKE_tooltip_1_1_1" "redlotus_SKE_tooltip_1_2" "redlotus_SKA_tooltip_1_2_1" .valid_modes lotusA2 lotusB2 lotusC2
+combat_skill: .id "redlotus_Ranged_5" .level 1 .lotusA2_effects "redlotus Mode A" .valid_modes lotusA2
+combat_skill: .id "redlotus_Ranged_5" .level 1 .lotusB2_effects "redlotus Mode B" .valid_modes lotusB2
+combat_skill: .id "redlotus_Ranged_5" .level 1 .lotusC2_effects "redlotus Mode C" .valid_modes lotusC2
+
+combat_skill: .id "redlotus_Ranged_5" .level 2 .type "redlotus" .atk 90% .dmg 0% .crit 4% .launch 1234 .target ~1234 .is_crit_valid True .ignore_protection true .can_be_riposted false .effect "redlotus SKE Steel" "redlotus SKE Stun3" "redlotus SKE Bleed" "redlotus SKE Poison" "redlotus_SKE_tooltip_1_1_2" "redlotus_SKE_tooltip_1_2" "redlotus_SKA_tooltip_1_2_2" .valid_modes lotusA2 lotusB2 lotusC2
+combat_skill: .id "redlotus_Ranged_5" .level 2 .lotusA2_effects "redlotus Mode A" .valid_modes lotusA2
+combat_skill: .id "redlotus_Ranged_5" .level 2 .lotusB2_effects "redlotus Mode B" .valid_modes lotusB2
+combat_skill: .id "redlotus_Ranged_5" .level 2 .lotusC2_effects "redlotus Mode C" .valid_modes lotusC2
+
+combat_skill: .id "redlotus_Ranged_5" .level 3 .type "redlotus" .atk 95% .dmg 0% .crit 5% .launch 1234 .target ~1234 .is_crit_valid True .ignore_protection true .can_be_riposted false .effect "redlotus SKE Steel" "redlotus SKE Stun4" "redlotus SKE Bleed" "redlotus SKE Poison" "redlotus_SKE_tooltip_1_1_3" "redlotus_SKE_tooltip_1_2" "redlotus_SKA_tooltip_1_2_3" .valid_modes lotusA2 lotusB2 lotusC2
+combat_skill: .id "redlotus_Ranged_5" .level 3 .lotusA2_effects "redlotus Mode A" .valid_modes lotusA2
+combat_skill: .id "redlotus_Ranged_5" .level 3 .lotusB2_effects "redlotus Mode B" .valid_modes lotusB2
+combat_skill: .id "redlotus_Ranged_5" .level 3 .lotusC2_effects "redlotus Mode C" .valid_modes lotusC2
+
+combat_skill: .id "redlotus_Ranged_5" .level 4 .type "redlotus" .atk 100% .dmg 0% .crit 6% .launch 1234 .target ~1234 .is_crit_valid True .ignore_protection true .can_be_riposted false .effect "redlotus SKE Steel" "redlotus SKE Stun5" "redlotus SKE Bleed" "redlotus SKE Poison" "redlotus_SKE_tooltip_1_1_4" "redlotus_SKE_tooltip_1_2" "redlotus_SKA_tooltip_1_2_4" .valid_modes lotusA2 lotusB2 lotusC2
+combat_skill: .id "redlotus_Ranged_5" .level 4 .lotusA2_effects "redlotus Mode A" .valid_modes lotusA2
+combat_skill: .id "redlotus_Ranged_5" .level 4 .lotusB2_effects "redlotus Mode B" .valid_modes lotusB2
+combat_skill: .id "redlotus_Ranged_5" .level 4 .lotusC2_effects "redlotus Mode C" .valid_modes lotusC2
+
+
+
+combat_skill: .id "redlotus_Ranged_6" .level 0 .type "redlotus" .atk 95% .dmg -25% .crit 1% .launch 34 .target ~234 .per_battle_limit 1 .is_crit_valid True .ignore_protection true .can_be_riposted false .effect "redlotus SKFBuff 1" "redlotus SKFSelf Buff 1" "redlotus_SKF_tooltip_1_1" "redlotus_SKF_tooltip_1_2" "redlotus_SKF_tooltip_1_3" "redlotus_SKF_tooltip_1_4"  "redlotus_SKA_tooltip_1_2" .valid_modes lotusB
+combat_skill: .id "redlotus_Ranged_6" .level 1 .type "redlotus" .atk 100% .dmg -25% .crit 2% .launch 34 .target ~234 .per_battle_limit 1 .is_crit_valid True .ignore_protection true .can_be_riposted false .effect "redlotus SKFBuff 1" "redlotus SKFSelf Buff 1" "redlotus_SKF_tooltip_1_1" "redlotus_SKF_tooltip_1_2" "redlotus_SKF_tooltip_1_3" "redlotus_SKF_tooltip_1_4"  "redlotus_SKA_tooltip_1_2_1" .valid_modes lotusB
+combat_skill: .id "redlotus_Ranged_6" .level 2 .type "redlotus" .atk 105% .dmg -25% .crit 3% .launch 34 .target ~234 .per_battle_limit 1 .is_crit_valid True .ignore_protection true .can_be_riposted false .effect "redlotus SKFBuff 1" "redlotus SKFSelf Buff 1" "redlotus_SKF_tooltip_1_1" "redlotus_SKF_tooltip_1_2" "redlotus_SKF_tooltip_1_3" "redlotus_SKF_tooltip_1_4"  "redlotus_SKA_tooltip_1_2_2" .valid_modes lotusB
+combat_skill: .id "redlotus_Ranged_6" .level 3 .type "redlotus" .atk 110% .dmg -25% .crit 4% .launch 34 .target ~234 .per_battle_limit 1 .is_crit_valid True .ignore_protection true .can_be_riposted false .effect "redlotus SKFBuff 1" "redlotus SKFSelf Buff 1" "redlotus_SKF_tooltip_1_1" "redlotus_SKF_tooltip_1_2" "redlotus_SKF_tooltip_1_3" "redlotus_SKF_tooltip_1_4"  "redlotus_SKA_tooltip_1_2_3" .valid_modes lotusB
+combat_skill: .id "redlotus_Ranged_6" .level 4 .type "redlotus" .atk 115% .dmg -25% .crit 5% .launch 34 .target ~234 .per_battle_limit 1 .is_crit_valid True .ignore_protection true .can_be_riposted false .effect "redlotus SKFBuff 1" "redlotus SKFSelf Buff 1" "redlotus_SKF_tooltip_1_1" "redlotus_SKF_tooltip_1_2" "redlotus_SKF_tooltip_1_3" "redlotus_SKF_tooltip_1_4"  "redlotus_SKA_tooltip_1_2_4" .valid_modes lotusB
+
+combat_skill: .id "redlotus_Ranged_6" .level 0 .type "redlotus" .atk 95% .dmg -25% .crit 1% .launch 34 .target ~234 .per_battle_limit 1 .is_crit_valid True .ignore_protection true .can_be_riposted false .effect "redlotus Tag CD"  .valid_modes lotusB
+combat_skill: .id "redlotus_Ranged_6" .level 1 .type "redlotus" .atk 100% .dmg -25% .crit 2% .launch 34 .target ~234 .per_battle_limit 1 .is_crit_valid True .ignore_protection true .can_be_riposted false .effect "redlotus Tag CD" .valid_modes lotusB
+combat_skill: .id "redlotus_Ranged_6" .level 2 .type "redlotus" .atk 105% .dmg -25% .crit 3% .launch 34 .target ~234 .per_battle_limit 1 .is_crit_valid True .ignore_protection true .can_be_riposted false .effect "redlotus Tag CD" .valid_modes lotusB
+combat_skill: .id "redlotus_Ranged_6" .level 3 .type "redlotus" .atk 110% .dmg -25% .crit 4% .launch 34 .target ~234 .per_battle_limit 1 .is_crit_valid True .ignore_protection true .can_be_riposted false .effect "redlotus Tag CD" .valid_modes lotusB
+combat_skill: .id "redlotus_Ranged_6" .level 4 .type "redlotus" .atk 115% .dmg -25% .crit 5% .launch 34 .target ~234 .per_battle_limit 1 .is_crit_valid True .ignore_protection true .can_be_riposted false .effect "redlotus Tag CD" .valid_modes lotusB
+
+
+
+combat_skill: .id "redlotus_Ranged_7" .level 0 .type "redlotus" .atk 100% .dmg 0% .crit 2% .launch 4 .target ~1234 .per_battle_limit 1 .is_crit_valid True .ignore_protection true .can_be_riposted false .effect "redlotus SKG Refresh 1" "redlotus Tag CD" "redlotus SKGBuff 1" "redlotus SKGSelf Buff 1" "redlotus Mode A" .valid_modes lotusC
+combat_skill: .id "redlotus_Ranged_7" .level 0 .atk 100% .dmg 15% .crit 2% .launch 4 .target ~1234 .per_battle_limit 1 .is_crit_valid True .ignore_protection true .can_be_riposted false .effect "redlotus_SKF_tooltip_1_1" "redlotus_SKG_tooltip_1_2" "redlotus_SKG_tooltip_1_3" "redlotus_SKG_tooltip_1_4" "redlotus_SKG_tooltip_1_5" "redlotus_SKA_tooltip_1_2" .valid_modes lotusC
+
+combat_skill: .id "redlotus_Ranged_7" .level 1 .type "redlotus" .atk 105% .dmg 0% .crit 4% .launch 4 .target ~1234 .per_battle_limit 1 .is_crit_valid True .ignore_protection true .can_be_riposted false .effect "redlotus SKG Refresh 1" "redlotus Tag CD" "redlotus SKGBuff 1" "redlotus SKGSelf Buff 1" "redlotus Mode A" .valid_modes lotusC
+combat_skill: .id "redlotus_Ranged_7" .level 1 .atk 105% .dmg 15% .crit 4% .launch 4 .target ~1234 .per_battle_limit 1 .is_crit_valid True .ignore_protection true .can_be_riposted false .effect "redlotus_SKF_tooltip_1_1" "redlotus_SKG_tooltip_1_2" "redlotus_SKG_tooltip_1_3" "redlotus_SKG_tooltip_1_4" "redlotus_SKG_tooltip_1_5" "redlotus_SKA_tooltip_1_2_1" .valid_modes lotusC
+
+combat_skill: .id "redlotus_Ranged_7" .level 2 .type "redlotus" .atk 110% .dmg 0% .crit 6% .launch 4 .target ~1234 .per_battle_limit 1 .is_crit_valid True .ignore_protection true .can_be_riposted false .effect "redlotus SKG Refresh 1" "redlotus Tag CD" "redlotus SKGBuff 1" "redlotus SKGSelf Buff 1" "redlotus Mode A" .valid_modes lotusC
+combat_skill: .id "redlotus_Ranged_7" .level 2 .atk 110% .dmg 15% .crit 6% .launch 4 .target ~1234 .per_battle_limit 1 .is_crit_valid True .ignore_protection true .can_be_riposted false .effect "redlotus_SKF_tooltip_1_1" "redlotus_SKG_tooltip_1_2" "redlotus_SKG_tooltip_1_3" "redlotus_SKG_tooltip_1_4" "redlotus_SKG_tooltip_1_5" "redlotus_SKA_tooltip_1_2_2" .valid_modes lotusC
+
+combat_skill: .id "redlotus_Ranged_7" .level 3 .type "redlotus" .atk 115% .dmg 0% .crit 8% .launch 4 .target ~1234 .per_battle_limit 1 .is_crit_valid True .ignore_protection true .can_be_riposted false .effect "redlotus SKG Refresh 1" "redlotus Tag CD" "redlotus SKGBuff 1" "redlotus SKGSelf Buff 1" "redlotus Mode A" .valid_modes lotusC
+combat_skill: .id "redlotus_Ranged_7" .level 3 .atk 115% .dmg 15% .crit 8% .launch 4 .target ~1234 .per_battle_limit 1 .is_crit_valid True .ignore_protection true .can_be_riposted false .effect "redlotus_SKF_tooltip_1_1" "redlotus_SKG_tooltip_1_2" "redlotus_SKG_tooltip_1_3" "redlotus_SKG_tooltip_1_4" "redlotus_SKG_tooltip_1_5" "redlotus_SKA_tooltip_1_2_3" .valid_modes lotusC
+
+combat_skill: .id "redlotus_Ranged_7" .level 4 .type "redlotus" .atk 120% .dmg 0% .crit 10% .launch 4 .target ~1234 .per_battle_limit 1 .is_crit_valid True .ignore_protection true .can_be_riposted false .effect "redlotus SKG Refresh 1" "redlotus Tag CD" "redlotus SKGBuff 1" "redlotus SKGSelf Buff 1" "redlotus Mode A" .valid_modes lotusC
+combat_skill: .id "redlotus_Ranged_7" .level 4 .atk 120% .dmg 15% .crit 10% .launch 4 .target ~1234 .per_battle_limit 1 .is_crit_valid True .ignore_protection true .can_be_riposted false .effect "redlotus_SKF_tooltip_1_1" "redlotus_SKG_tooltip_1_2" "redlotus_SKG_tooltip_1_3" "redlotus_SKG_tooltip_1_4" "redlotus_SKG_tooltip_1_5" "redlotus_SKA_tooltip_1_2_4" .valid_modes lotusC
+
+
+
+combat_move_skill: .id "move" .level 0 .type "move" .move 1 1 .launch 4321 .effect "redlotus Mode 0"
+
+activity_modifier: .override_valid_activity_ids meditation treatment disease_treatment
+
+mode: .id lotus0 .is_raid_default true
+
+mode: .id lotusA .battle_complete_combat_skill_id move
+mode: .id lotusA2 .battle_complete_combat_skill_id move .is_targetable false
+
+mode: .id lotusB .battle_complete_combat_skill_id move
+mode: .id lotusB2 .battle_complete_combat_skill_id move .is_targetable false
+
+mode: .id lotusC .battle_complete_combat_skill_id move
+mode: .id lotusC2 .battle_complete_combat_skill_id move .is_targetable false
+
+tag: .id "heavy"
+tag: .id "non-religious"
+tag: .id "library"
+
+incompatible_party_member: .id redlotus_limit .hero_tag redlotus
+
+deaths_door: .buffs deathsdoorACCDebuff deathsdoorDMGLowDebuff deathsdoorDMGHighDebuff deathsdoorSPDDebuff deathsdoorSRDebuff .recovery_buffs mortalityACCDebuff mortalityDMGLowDebuff mortalityDMGHighDebuff mortalitySPDDebuff mortalitySRDebuff .recovery_heart_attack_buffs heartattackACCDebuff heartattackDMGLowDebuff heartattackDMGHighDebuff heartattackSPDDebuff heartattackSRDebuff
+controlled: .target_rank 3
+id_index: .index 10
+skill_selection: .can_select_combat_skills false .number_of_selected_combat_skills_max 7
+generation: .is_generation_enabled true .number_of_positive_quirks_min 1 .number_of_positive_quirks_max 2 .number_of_negative_quirks_min 1 .number_of_negative_quirks_max 2 .number_of_class_specific_camping_skills 2 .number_of_shared_camping_skills 1 .number_of_random_combat_skills 4 .number_of_cards_in_deck 6 .card_chance 1.0

@@ -1,0 +1,15 @@
+{
+   "loot_tables" :
+   [
+      {
+         "id" : "ji_er_loot",
+         "difficulty" : 0,
+         "dungeon" : "",
+         "entries" :
+         [
+            { "type" : "item", "chances" : 100, "data" : { "type" : "supply", "id" : "ji_er_magic_crystal", "amount" : 1 }}
+         ]
+      }
+
+   ]
+}

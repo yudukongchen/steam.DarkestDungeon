@@ -1,0 +1,434 @@
+{
+   "buffs":
+   [  
+      {
+         "id" : "xcdy_set_tooltip_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "xcdy_set_tooltip_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "xcdy_tooltip_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "xcdy_tooltip_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "xcdy_tooltip_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "xcdy_tooltip_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "xcdy_tooltip_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "xcdy_tooltip_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "xcdy_tooltip_4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "xcdy_tooltip_4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "xcdy_tooltip_5",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "xcdy_tooltip_5",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "xcdy_tooltip_6",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "xcdy_tooltip_6",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "xcdy_tooltip_7",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "xcdy_tooltip_7",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "xcdy_tooltip_8",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "xcdy_tooltip_8",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "xcdy_tooltip_9",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "xcdy_tooltip_9",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "xcdy_tooltip_10",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "xcdy_tooltip_10",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "xcdy_tooltip_11",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "xcdy_tooltip_11",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "xcdy_tooltip_12",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "xcdy_tooltip_12",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "xcdy_tooltip_13",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "xcdy_tooltip_13",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "xcdy_tooltip_14",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "xcdy_tooltip_14",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "xcdy_tooltip_15",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "xcdy_tooltip_15",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "xcdy_tooltip_16",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "xcdy_tooltip_16",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "xcdy_tooltip_17",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "xcdy_tooltip_17",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "xcdy_tooltip_18",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "xcdy_tooltip_18",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "xcdy_tooltip_19",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "xcdy_tooltip_19",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "xcdy_tooltip_20",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "xcdy_tooltip_20",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "xcdy_tooltip_21",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "xcdy_tooltip_21",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "xcdy_tooltip_22",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "xcdy_tooltip_22",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "xcdy_tooltip_23",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "xcdy_tooltip_23",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "xcdy_tooltip_24",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "xcdy_tooltip_24",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "xcdy_tooltip_25",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "xcdy_tooltip_25",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "xcdy_tooltip_26",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "xcdy_tooltip_26",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "xcdy_tooltip_27",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "xcdy_tooltip_27",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "xcdy_tooltip_28",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "xcdy_tooltip_28",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "xcdy_tooltip_29",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "xcdy_tooltip_29",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "xcdy_tooltip_30",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "xcdy_tooltip_30",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "xcdy_tooltip_31",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "xcdy_tooltip_31",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "xcdy_tooltip_32",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "xcdy_tooltip_32",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      }
+   ]
+}

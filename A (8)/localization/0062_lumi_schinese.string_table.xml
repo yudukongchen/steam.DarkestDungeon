@@ -1,0 +1,1320 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+  <language id="schinese">
+	
+<!--
+       Names, Tooltips, etc
+	                          -->	
+    <entry id="hero_class_name_lumi"><![CDATA[蜡炬骑士]]></entry>
+
+    <entry id="combat_skill_name_lumi_sever"><![CDATA[切断阴影]]></entry>
+    <entry id="combat_skill_name_lumi_halo"><![CDATA[至高之环]]></entry>
+    <entry id="combat_skill_name_lumi_charge"><![CDATA[朝圣者行军]]></entry>
+    <entry id="combat_skill_name_lumi_flare"><![CDATA[拥抱光明]]></entry>
+    <entry id="combat_skill_name_lumi_torch"><![CDATA[闪烁]]></entry>
+    <entry id="combat_skill_name_lumi_blade"><![CDATA[圣人之刃]]></entry>
+    <entry id="combat_skill_name_lumi_remold"><![CDATA[重塑]]></entry>
+    <entry id="combat_skill_name_lumi_move"><![CDATA[移动]]></entry>
+	
+    <entry id="upgrade_tree_name_lumi.sever"><![CDATA[切断阴影]]></entry>
+    <entry id="upgrade_tree_name_lumi.halo"><![CDATA[至高之环]]></entry>
+    <entry id="upgrade_tree_name_lumi.charge"><![CDATA[朝圣者行军]]></entry>
+    <entry id="upgrade_tree_name_lumi.flare"><![CDATA[拥抱光明]]></entry>
+    <entry id="upgrade_tree_name_lumi.torch"><![CDATA[闪烁]]></entry>
+    <entry id="upgrade_tree_name_lumi.blade"><![CDATA[圣人之刃]]></entry>
+    <entry id="upgrade_tree_name_lumi.remold"><![CDATA[重塑]]></entry>
+
+    <entry id="str_inventory_title_trinketlumi_steady_candle_holder"><![CDATA[稳定的烛台]]></entry>
+    <entry id="str_inventory_title_trinketlumi_perforated_snuffer"><![CDATA[穿孔型鼻烟器]]></entry>
+    <entry id="str_inventory_title_trinketlumi_extra_wax_shell"><![CDATA[额外的蜡壳]]></entry>
+    <entry id="str_inventory_title_trinketlumi_blessed_kindling"><![CDATA[祝福的火种]]></entry>
+    <entry id="str_inventory_title_trinketlumi_ember_of_the_first_flame"><![CDATA[第一束火焰的余烬]]></entry>
+    <entry id="str_inventory_title_trinketlumi_black_candle"><![CDATA[黑蜡烛]]></entry>
+    <entry id="str_inventory_title_trinketlumi_bloosdtained_incense_bundle"><![CDATA[血迹斑斑的香包]]></entry>
+    <entry id="str_inventory_title_trinketlumi_prismatic_void"><![CDATA[破碎的棱镜]]></entry>
+	<entry id="str_inventory_title_trinketmod_lumi_head"><![CDATA[亚当的头]]></entry>
+	<entry id="str_inventory_title_trinketlumi_ancient_wax_kit"><![CDATA[蜡罐]]></entry>
+    <entry id="str_inventory_set_title_cc_lumi"><![CDATA["浸在罪中，点燃救赎的火焰。"]]></entry>
+	
+    <entry id="lumi_weapon_0"><![CDATA[磨损的双手剑]]></entry>
+    <entry id="lumi_weapon_1"><![CDATA[翻新的双手剑]]></entry>
+    <entry id="lumi_weapon_2"><![CDATA[闪亮的双手剑]]></entry>
+    <entry id="lumi_weapon_3"><![CDATA[黑钢的双手剑]]></entry>
+    <entry id="lumi_weapon_4"><![CDATA["蜡炬之剑"]]></entry>
+    <entry id="upgrade_tree_name_lumi.weapon"><![CDATA[钢铁十字]]></entry>
+
+    <entry id="lumi_armour_0"><![CDATA[压抑的盔甲]]></entry>
+    <entry id="lumi_armour_1"><![CDATA[闪烁的盔甲]]></entry>
+    <entry id="lumi_armour_2"><![CDATA[炽热的盔甲]]></entry>
+    <entry id="lumi_armour_3"><![CDATA[呼啸的盔甲]]></entry>
+    <entry id="lumi_armour_4"><![CDATA["永恒之火"]]></entry>
+    <entry id="upgrade_tree_name_lumi.armour"><![CDATA[镀金盔甲]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_sever_dmg_one"><![CDATA[+7%% 伤害 每 25 {colour_start|notable}亮度{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_sever_dmg_two"><![CDATA[+8%% 伤害 每 25 {colour_start|notable}亮度{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_sever_dmg_three"><![CDATA[+8%% 伤害 每 25 {colour_start|notable}亮度{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_sever_dmg_four"><![CDATA[+9%% 伤害 每 25 {colour_start|notable}亮度{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_sever_dmg_five"><![CDATA[+9%% 伤害 每 25 {colour_start|notable}亮度{colour_end}]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_sever_acc_one"><![CDATA[+4 精准 每 25 {colour_start|trap}黑暗{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_sever_acc_two"><![CDATA[+5 精准 每 25 {colour_start|trap}黑暗{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_sever_acc_three"><![CDATA[+6 精准 每 25 {colour_start|trap}黑暗{colour_end}]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_sever_melt_one"><![CDATA[-0/-1/-2/-3 生命 当 0/26/51/76 {colour_start|notable}亮度{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_sever_melt_two"><![CDATA[-0/-1/-3/-5 生命 当 0/26/51/76 {colour_start|notable}亮度{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_sever_melt_three"><![CDATA[-0/-2/-4/-6 生命 当 0/26/51/76 {colour_start|notable}亮度{colour_end}]]></entry>
+	
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_halo_crit_one"><![CDATA[+2%% 暴击 每 25 {colour_start|notable}亮度{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_halo_crit_two"><![CDATA[+3%% 暴击 每 25 {colour_start|notable}亮度{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_halo_crit_three"><![CDATA[+4%% 暴击 每 25 {colour_start|notable}亮度{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_halo_crit_four"><![CDATA[+5%% 暴击 每 25 {colour_start|notable}亮度{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_halo_crit_five"><![CDATA[+6%% 暴击 每 25 {colour_start|notable}亮度{colour_end}]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_halo_melt_one"><![CDATA[-0/-1 生命 当 0/76 {colour_start|notable}亮度{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_halo_melt_two"><![CDATA[-0/-1/-2/-3 生命 当 0/26/51/76 {colour_start|notable}亮度{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_halo_melt_three"><![CDATA[-0/-1/-3/-5 生命 当 0/26/51/76 {colour_start|notable}亮度{colour_end}]]></entry>
+	
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_march_reflect_one"><![CDATA[伤害反弹 15/25%% 当 51/76 {colour_start|notable}亮度{colour_end} (持续 3 回合)]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_march_reflect_two"><![CDATA[伤害反弹 15/30%% 当 51/76 {colour_start|notable}亮度{colour_end} (持续 3 回合)]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_march_reflect_three"><![CDATA[伤害反弹 20/35%% 当 51/76 {colour_start|notable}亮度{colour_end} (持续 3 回合)]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_march_reflect_four"><![CDATA[伤害反弹 20/40%% 当 51/76 {colour_start|notable}亮度{colour_end} (持续 3 回合)]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_march_reflect_five"><![CDATA[伤害反弹 25/50%% 当 51/76 {colour_start|notable}亮度{colour_end} (持续 3 回合)]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_march_prot_one"><![CDATA[防御 +5/+10%% 当 50/25 {colour_start|trap}黑暗{colour_end} (持续 3 回合)]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_march_prot_two"><![CDATA[防御 +7/+14%% 当 50/25 {colour_start|trap}黑暗{colour_end} (持续 3 回合)]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_march_prot_three"><![CDATA[防御 +10/+20%% 当 50/25 {colour_start|trap}黑暗{colour_end} (持续 3 回合)]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_march_prot_four"><![CDATA[防御 +12/+24%% 当 50/25 {colour_start|trap}黑暗{colour_end} (持续 3 回合)]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_march_prot_five"><![CDATA[防御 +15/+30%% 当 50/25 {colour_start|trap}黑暗{colour_end} (持续 3 回合)]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_march_melt_one"><![CDATA[-1/-2/-3/-4 生命 当 0/26/51/76 {colour_start|notable}亮度{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_march_melt_two"><![CDATA[-2/-3/-5/-6 生命 当 0/26/51/76 {colour_start|notable}亮度{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_march_melt_three"><![CDATA[-2/-4/-6/-8 生命 当 0/26/51/76 {colour_start|notable}亮度{colour_end}]]></entry>
+	
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_flare_stun"><![CDATA[+25%% {colour_start|stun}眩晕{colour_end}技能概率 每 25 {colour_start|notable}亮度{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_lumi_debuff"><![CDATA[+25%% {colour_start|debuff}减益{colour_end}技能概率 每 25 {colour_start|trap}黑暗{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_flare_cooldown"><![CDATA[冷却: 2 回合]]></entry>
+	<entry id="buff_stat_tooltip_stress_dot_amount_received_percent"><![CDATA[%+d%% 所受{colour_start|stress}惊恐{colour_end}伤害]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_flicker_variant"><![CDATA[+10/+20/+30/+0/-10 亮度 当 0/36/51/71/76 {colour_start|notable}亮度{colour_end}]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_lumi_self_stun"><![CDATA[自身 {colour_start|stun}眩晕{colour_end}概率 140%%]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_blade_resist_one"><![CDATA[队伍: -5/-10%% 所受{colour_start|stress}压力{colour_end} 当 51/76 {colour_start|notable}亮度{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_blade_resist_two"><![CDATA[队伍: -5/-11%% 所受{colour_start|stress}压力{colour_end} 当 51/76 {colour_start|notable}亮度{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_blade_resist_three"><![CDATA[队伍: -5/-12%% 所受{colour_start|stress}压力{colour_end} 当 51/76 {colour_start|notable}亮度{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_blade_resist_four"><![CDATA[队伍: -5/-13%% 所受{colour_start|stress}压力{colour_end} 当 51/76 {colour_start|notable}亮度{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_blade_resist_five"><![CDATA[队伍: -6/-15%% 所受{colour_start|stress}压力{colour_end} 当 51/76 {colour_start|notable}亮度{colour_end}]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_blade_heal_one"><![CDATA[队伍: 治疗 1/1 {colour_start|stress}压力{colour_end} 当 50/25 {colour_start|trap}黑暗{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_blade_heal_two"><![CDATA[队伍: 治疗 1/2 {colour_start|stress}压力{colour_end} 当 50/25 {colour_start|trap}黑暗{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_blade_heal_three"><![CDATA[队伍: 治疗 1/2 {colour_start|stress}压力{colour_end} 当 50/25 {colour_start|trap}黑暗{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_blade_heal_four"><![CDATA[队伍: 治疗 2/4 {colour_start|stress}压力{colour_end} 当 50/25 {colour_start|trap}黑暗{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_blade_heal_five"><![CDATA[队伍: 治疗 2/4 {colour_start|stress}压力{colour_end} 当 50/25 {colour_start|trap}黑暗{colour_end}]]></entry>
+	
+    <entry id="trinket_rarity_sakura"><![CDATA[太阳]]></entry>
+	<entry id="trinket_was_hit_additional_effects"><![CDATA[被命中: ]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_prismatic_void_crit"><![CDATA[攻击暴击: {colour_start|buff}增益自身:{colour_end} +10%% 暴击 当亮度处于 26-75 时]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_prismatic_void_heal"><![CDATA[+100%% 通过暴击得到的{colour_start|healhp}治疗{colour_end} 当亮度处于 26-75 时]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_prismatic_void_sheal"><![CDATA[+100%% 通过暴击得到的压力治疗当亮度处于 26-75 时]]></entry>
+	<entry id="buff_stat_tooltip_stress_heal_percent_hero_crit"><![CDATA[%+d%% 额外{colour_start|stress}压力{colour_end}治疗 (因暴击)]]></entry>
+	
+	<entry id="buff_stat_tooltip_torchlight_burn_percent"><![CDATA[%+d%% 火把燃烧速率]]></entry>
+	
+	<entry id="buff_stat_tooltip_torch_increase_percent"><![CDATA[%+d%% {colour_start|wos_rarity}火炬增加{colour_end}技能]]></entry>
+	
+	<entry id="buff_rule_data_tooltip_flicker"><![CDATA[闪烁]]></entry>
+	<entry id="str_death_effect_effect"><![CDATA[被自己的火焰吞没。]]></entry>
+
+<!--
+       Combat, Camp, etc. Barks
+	                              -->
+    <entry id="lumi+str_bark_deathsdoor"><![CDATA[(Flame Flickers)]]></entry>
+
+    <entry id="lumi+str_bark_deathsdoor"><![CDATA[(火焰闪烁)]]></entry>
+
+    <entry id="lumi+str_critbyhero"><![CDATA[(眼睛闪闪发光)]]></entry>
+    <entry id="lumi+str_critbyhero"><![CDATA[(接待圣疗术)]]></entry>
+    <entry id="lumi+str_critbyhero"><![CDATA[…]]></entry>
+    <entry id="lumi+str_critbyhero"><![CDATA[(黑暗消失)]]></entry>
+
+    <entry id="camping_skill_name_pray_to_the_flame"><![CDATA[向火焰祈祷]]></entry>
+    <entry id="camping_skill_name_candlelight_vigil"><![CDATA[烛光守夜]]></entry>
+    <entry id="camping_skill_name_brace_against_foulness"><![CDATA[抵御邪恶]]></entry>
+    <entry id="camping_skill_name_dedication_to_the_light"><![CDATA[献身于光]]></entry>
+
+    <entry id="lumi+str_bark_encourage"><![CDATA[(抬起下巴)]]></entry>
+    <entry id="lumi+str_bark_encourage"><![CDATA[(把手放在肩膀上)]]></entry>
+    <entry id="lumi+str_bark_encourage"><![CDATA[(融化的笑容)]]></entry>
+
+    <entry id="lumi+str_bark_first_aid"><![CDATA[(包装)]]></entry>
+    <entry id="lumi+str_bark_first_aid"><![CDATA[(填蜡)]]></entry>
+    <entry id="lumi+str_bark_first_aid"><![CDATA[(烧灼伤口)]]></entry>
+
+    <entry id="lumi+str_bark_pep_talk"><![CDATA[（退回）]]></entry>
+    <entry id="lumi+str_bark_pep_talk"><![CDATA[（火光熊熊燃烧）]]></entry>
+    <entry id="lumi+str_bark_pep_talk"><![CDATA[（放心地点头）]]></entry>
+	
+	<entry id="str_inventory_title_supplylumi_candle"><![CDATA[祈祷蜡烛]]></entry> 
+	<entry id="str_inventory_description_supplylumi_candle"><![CDATA[用光带来的温暖和安全祝福使用者。]]></entry>
+	
+	<entry id="camping_skill_effect_loot_LUMI_CAMP"><![CDATA[制造 1 个{colour_start|notable}祈祷蜡烛{colour_end}]]></entry>
+
+	<entry id="effect_tooltip_cure_debuff"><![CDATA[清除{colour_start|debuff}减益{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_disable_combat_skill_attribute_stress"><![CDATA[%+d%% 几率压力技能被禁用]]></entry>
+	<entry id="buff_stat_tooltip_disable_combat_skill_attribute_tag"><![CDATA[%+d%% 几率标记技能被禁用]]></entry>
+
+    <entry id="str_bark_pray_to_the_flame"><![CDATA[(跪下默默地祈祷)]]></entry>
+
+    <entry id="str_bark_candlelight_vigil"><![CDATA[(在一个愈合的圆圈里点燃蜡烛)]]></entry>
+
+    <entry id="str_bark_brace_against_foulness"><![CDATA[(强烈地注视着火焰)]]></entry>
+	
+    <entry id="str_bark_dedication_to_the_light"><![CDATA[(制造了蜡烛)]]></entry>
+	
+    <entry id="lumi+str_monster_user_selected_targets_kill_pill"><![CDATA[神圣的火焰,永恒!]]></entry>
+
+<!-- Party Names
+	                            -->	
+    <entry id="party_name_Lumi0"><![CDATA[蜡烛制造商]]></entry>
+    <entry id="party_name_Lumi1"><![CDATA[第一个火焰]]></entry>
+    <entry id="party_name_Lumi2"><![CDATA[蜡像馆]]></entry>
+    <entry id="party_name_Lumi3"><![CDATA[神圣的朝圣之旅]]></entry>
+    <entry id="party_name_Lumi4"><![CDATA[点燃的蜡烛]]></entry>
+    <entry id="party_name_Lumi5"><![CDATA[点燃导火索!]]></entry>
+    <entry id="party_name_Lumi6"><![CDATA[二元性]]></entry>
+    <entry id="party_name_Lumi7"><![CDATA[烤鸡]]></entry>
+    <entry id="party_name_Lumi8"><![CDATA[土匪和圣徒]]></entry>
+    <entry id="party_name_Lumi9"><![CDATA[复活]]></entry>
+    <entry id="party_name_Lumi10"><![CDATA[在夜间工作]]></entry>
+    <entry id="party_name_Lumi11"><![CDATA[暗光]]></entry>
+    <entry id="party_name_Lumi12"><![CDATA[生日女孩]]></entry>
+    <entry id="party_name_Lumi13"><![CDATA[生日男孩]]></entry>
+<!--
+       Noncombat (Town) Barks
+	                            -->	
+								
+<!--
+       Verbose Bodies & Town Events
+	                                  -->
+    <entry id="action_verbose_body_guild_lumi"><![CDATA[光明的殉道者，挥舞着巨大火焰的力量，烧掉家族的恐怖黑暗。站在正前方，从不后退，并负责牺牲自己的身体来驱逐黑暗。蜡炬骑士是地牢里神圣毁灭的灯塔，准备以死来削弱邪恶的控制。]]></entry>
+    <entry id="action_verbose_body_blacksmith_lumi"><![CDATA[被赋予精良的铠甲并刻上神圣的符文，照亮者是光的堡垒，盔甲可以抵挡恐怖，但抵挡不了他自己的火焰。他强大的利刃引导着圣骑士的神圣之火，可以带来毁灭性的打击，带来各种各样的恐怖。]]></entry>
+    <entry id="action_verbose_body_camping_trainer_lumi"><![CDATA[当一切平静下来，点燃篝火时，照亮者进入到光中祈祷，邀请他的同伴加入到精神治疗中。他做好了迎接斗争的准备，把自己的一部分雕刻成蜡烛，献给光明。]]></entry>
+									  
+<!-- 
+       Affliction/Virtue Barks 
+	                             -->
+    <entry id="lumi+str_afflicted_fearful"><![CDATA[(退了一步)]]></entry>
+    <entry id="lumi+str_afflicted_paranoid"><![CDATA[(转身疯狂)]]></entry>
+    <entry id="lumi+str_afflicted_masochistic"><![CDATA[(字符的手臂)]]></entry>
+    <entry id="lumi+str_afflicted_abusive"><![CDATA[(刀锋指向盟友)]]></entry>
+    <entry id="lumi+str_afflicted_selfish"><![CDATA[(保持自我的火焰)]]></entry>
+    <entry id="lumi+str_afflicted_depressed"><![CDATA[(盯着双手)]]></entry>
+    <entry id="lumi+str_afflicted_irrational"><![CDATA[(抓着自己的脸)]]></entry>
+
+    <entry id="lumi+str_virtued_stalwart"><![CDATA[(火焰熊熊燃烧!)]]></entry>
+    <entry id="lumi+str_virtued_courageous"><![CDATA[(平静的光)]]></entry>
+    <entry id="lumi+str_virtued_focused"><![CDATA[(稳定火焰)]]></entry>
+    <entry id="lumi+str_virtued_powerful"><![CDATA[(神圣光照)]]></entry>
+    <entry id="lumi+str_virtued_vigorous"><![CDATA[(咆哮)]]></entry>
+
+    <entry id="lumi+str_stress_heal_self_stalwart"><![CDATA[(蜡滴)]]></entry>
+    <entry id="lumi+str_stress_heal_party_courageous"><![CDATA[(平静的举止)]]></entry>
+    <entry id="lumi+str_buff_random_party_member_focused"><![CDATA[(光线的照射)]]></entry>
+
+    <entry id="lumi+str_buff_party_powerful"><![CDATA[(决心的涌动)]]></entry>
+    <entry id="lumi+str_buff_party_powerful"><![CDATA[(伸出援手)]]></entry>
+
+    <entry id="lumi+str_heal_self_vigorous"><![CDATA[(火上浇油)]]></entry>
+    <entry id="lumi+str_heal_self_vigorous"><![CDATA[(光的祝福)]]></entry>
+
+    <entry id="lumi+str_bark_stress_fearful"><![CDATA[(手颤抖)]]></entry>
+    <entry id="lumi+str_bark_stress_fearful"><![CDATA[...]]></entry>
+    <entry id="lumi+str_bark_stress_fearful"><![CDATA[(斜着瞥一眼)]]></entry>
+
+    <entry id="lumi+str_bark_stress_paranoid"><![CDATA[(火焰不断转换)]]></entry>
+    <entry id="lumi+str_bark_stress_paranoid"><![CDATA[...]]></entry>
+    <entry id="lumi+str_bark_stress_paranoid"><![CDATA[(检查胸口)]]></entry>
+
+    <entry id="lumi+str_bark_stress_masochistic"><![CDATA[(比平时更容易融化)]]></entry>
+    <entry id="lumi+str_bark_stress_masochistic"><![CDATA[...]]></entry>
+    <entry id="lumi+str_bark_stress_masochistic"><![CDATA[(溅水)]]></entry>
+
+    <entry id="lumi+str_bark_stress_abusive"><![CDATA[(下刀无处不在)]]></entry>
+    <entry id="lumi+str_bark_stress_abusive"><![CDATA[...]]></entry>
+    <entry id="lumi+str_bark_stress_abusive"><![CDATA[(脸上的蜡蝇)]]></entry>
+
+    <entry id="lumi+str_bark_stress_selfish"><![CDATA[(持有角关闭)]]></entry>
+    <entry id="lumi+str_bark_stress_selfish"><![CDATA[...]]></entry>
+    <entry id="lumi+str_bark_stress_selfish"><![CDATA[(储备火把)]]></entry>
+
+    <entry id="lumi+str_bark_stress_depressed"><![CDATA[(剑的握力减弱)]]></entry>
+    <entry id="lumi+str_bark_stress_depressed"><![CDATA[...]]></entry>
+    <entry id="lumi+str_bark_stress_depressed"><![CDATA[(可怜的火焰)]]></entry>
+
+    <entry id="lumi+str_bark_stress_irrational"><![CDATA[(棍棒手放在嘴里)]]></entry>
+    <entry id="lumi+str_bark_stress_irrational"><![CDATA[...]]></entry>
+    <entry id="lumi+str_bark_stress_irrational"><![CDATA[(选择“耳朵”)]]></entry>
+
+    <entry id="lumi+str_change_pos_back_fearful"><![CDATA[(眼睛变黑)]]></entry>
+    <entry id="lumi+str_change_pos_back_fearful"><![CDATA[(下降)]]></entry>
+    <entry id="lumi+str_change_pos_back_fearful"><![CDATA[...]]></entry>
+
+    <entry id="lumi+str_change_pos_back_paranoid"><![CDATA[(爪脸)]]></entry>
+    <entry id="lumi+str_change_pos_back_paranoid"><![CDATA[...]]></entry>
+    <entry id="lumi+str_change_pos_back_paranoid"><![CDATA[(摇在恐惧中)]]></entry>
+
+    <entry id="lumi+str_change_pos_fwd_masochistic"><![CDATA[(使火焰)]]></entry>
+    <entry id="lumi+str_change_pos_fwd_masochistic"><![CDATA[...]]></entry>
+    <entry id="lumi+str_change_pos_fwd_masochistic"><![CDATA[(推)]]></entry>
+
+    <entry id="lumi+str_change_pos_fwd_irrational"><![CDATA[...]]></entry>
+    <entry id="lumi+str_change_pos_fwd_irrational"><![CDATA[(指向前进牌汽车)]]></entry>
+    <entry id="lumi+str_change_pos_fwd_irrational"><![CDATA[(含漱剂)]]></entry>
+
+    <entry id="lumi+str_change_pos_back_irrational"><![CDATA[(玩蜡)]]></entry>
+    <entry id="lumi+str_change_pos_back_irrational"><![CDATA[...]]></entry>
+    <entry id="lumi+str_change_pos_back_irrational"><![CDATA[(抓住芯)]]></entry>
+
+    <entry id="lumi+str_change_pos_fwd_depressed"><![CDATA[耸了耸肩]]></entry>
+    <entry id="lumi+str_change_pos_fwd_depressed"><![CDATA[...]]></entry>
+    <entry id="lumi+str_change_pos_fwd_depressed"><![CDATA[(轻声咕哝着)]]></entry>
+
+    <entry id="lumi+str_change_pos_back_depressed"><![CDATA[坐了下来]]></entry>
+    <entry id="lumi+str_change_pos_back_depressed"><![CDATA[...]]></entry>
+    <entry id="lumi+str_change_pos_back_depressed"><![CDATA[画在地面上]]></entry>
+
+    <entry id="lumi+str_change_pos_fwd_selfish"><![CDATA[(推,将)]]></entry>
+    <entry id="lumi+str_change_pos_fwd_selfish"><![CDATA[(桶)]]></entry>
+    <entry id="lumi+str_change_pos_fwd_selfish"><![CDATA[...]]></entry>
+
+    <entry id="lumi+str_change_pos_back_selfish"><![CDATA[(打和推)]]></entry>
+    <entry id="lumi+str_change_pos_back_selfish"><![CDATA[...]]></entry>
+    <entry id="lumi+str_change_pos_back_selfish"><![CDATA[(猛拉,推动)]]></entry>
+
+    <entry id="lumi+str_ignore_command_fearful"><![CDATA[(变化的“眼睛”)]]></entry>
+    <entry id="lumi+str_ignore_command_fearful"><![CDATA[(潺潺尖叫)]]></entry>
+    <entry id="lumi+str_ignore_command_fearful"><![CDATA[...]]></entry>
+
+    <entry id="lumi+str_ignore_command_paranoid"><![CDATA[(积极的姿态)]]></entry>
+    <entry id="lumi+str_ignore_command_paranoid"><![CDATA[重塑剑]]></entry>
+    <entry id="lumi+str_ignore_command_paranoid"><![CDATA[...]]></entry>
+
+    <entry id="lumi+str_ignore_command_selfish"><![CDATA[（地面）]]></entry>
+    <entry id="lumi+str_ignore_command_selfish"><![CDATA[(波)]]></entry>
+    <entry id="lumi+str_ignore_command_selfish"><![CDATA[...]]></entry>
+
+    <entry id="lumi+str_ignore_command_depressed"><![CDATA[(叹息)]]></entry>
+    <entry id="lumi+str_ignore_command_depressed"><![CDATA[(盯着进入太空)]]></entry>
+    <entry id="lumi+str_ignore_command_depressed"><![CDATA[...]]></entry>
+
+    <entry id="lumi+str_ignore_command_irrational"><![CDATA[(喃喃自语)]]></entry>
+    <entry id="lumi+str_ignore_command_irrational"><![CDATA[(插入芯)]]></entry>
+    <entry id="lumi+str_ignore_command_irrational"><![CDATA[...]]></entry>
+
+    <entry id="lumi+str_random_command_paranoid"><![CDATA[...]]></entry>
+    <entry id="lumi+str_random_command_paranoid"><![CDATA[(移动“眼睛”)]]></entry>
+    <entry id="lumi+str_random_command_paranoid"><![CDATA[(疯狂挥剑)]]></entry>
+
+    <entry id="lumi+str_random_command_masochistic"><![CDATA[(轻弹一团蜡)]]></entry>
+    <entry id="lumi+str_random_command_masochistic"><![CDATA[...]]></entry>
+    <entry id="lumi+str_random_command_masochistic"><![CDATA[(伤痕累累)]]></entry>
+
+    <entry id="lumi+str_random_command_abusive"><![CDATA[(手指)]]></entry>
+    <entry id="lumi+str_random_command_abusive"><![CDATA[...]]></entry>
+    <entry id="lumi+str_random_command_abusive"><![CDATA[(嘲弄盟友的手势)]]></entry>
+
+    <entry id="lumi+str_random_command_selfish"><![CDATA[(抽签)]]></entry>
+    <entry id="lumi+str_random_command_selfish"><![CDATA[(火焰长亮)]]></entry>
+    <entry id="lumi+str_random_command_selfish"><![CDATA[...]]></entry>
+
+    <entry id="lumi+str_random_command_depressed"><![CDATA[(弱持有剑)]]></entry>
+    <entry id="lumi+str_random_command_depressed"><![CDATA[...]]></entry>
+    <entry id="lumi+str_random_command_depressed"><![CDATA[(眼睛变得无效)]]></entry>
+
+    <entry id="lumi+str_random_command_irrational"><![CDATA[(剑杂耍)]]></entry>
+    <entry id="lumi+str_random_command_irrational"><![CDATA[(按摩蜡)]]></entry>
+    <entry id="lumi+str_random_command_irrational"><![CDATA[...]]></entry>
+
+    <entry id="lumi+str_bark_stress_camp_fearful"><![CDATA[(指责盟友是叛徒)]]></entry>
+    <entry id="lumi+str_bark_stress_camp_fearful"><![CDATA[(与剑一起睡)]]></entry>
+    <entry id="lumi+str_bark_stress_camp_fearful"><![CDATA[...]]></entry>
+
+    <entry id="lumi+str_bark_stress_camp_paranoid"><![CDATA[...]]></entry>
+    <entry id="lumi+str_bark_stress_camp_paranoid"><![CDATA[(在他的床边放上蜡烛)]]></entry>
+    <entry id="lumi+str_bark_stress_camp_paranoid"><![CDATA[(在营地各处放置宗教文献)]]></entry>
+
+    <entry id="lumi+str_bark_stress_camp_masochistic"><![CDATA[(篝火里的树枝)]]></entry>
+    <entry id="lumi+str_bark_stress_camp_masochistic"><![CDATA[(抓去一些蜡)]]></entry>
+    <entry id="lumi+str_bark_stress_camp_masochistic"><![CDATA[...]]></entry>
+
+    <entry id="lumi+str_bark_stress_camp_abusive"><![CDATA[...]]></entry>
+    <entry id="lumi+str_bark_stress_camp_abusive"><![CDATA[(做了一个侮辱性的手势)]]></entry>
+    <entry id="lumi+str_bark_stress_camp_abusive"><![CDATA[(试图用首锤猛击队友)]]></entry>
+
+    <entry id="lumi+str_bark_stress_camp_selfish"><![CDATA[(囤积所有的枕头和毯子)]]></entry>
+    <entry id="lumi+str_bark_stress_camp_selfish"><![CDATA[...]]></entry>
+    <entry id="lumi+str_bark_stress_camp_selfish"><![CDATA[(停止供应)]]></entry>
+
+    <entry id="lumi+str_bark_stress_camp_depressed"><![CDATA[(蜷缩成球，不愿移动)]]></entry>
+    <entry id="lumi+str_bark_stress_camp_depressed"><![CDATA[(散发出黑暗的气息)]]></entry>
+    <entry id="lumi+str_bark_stress_camp_depressed"><![CDATA[...]]></entry>
+
+    <entry id="lumi+str_bark_stress_camp_irrational"><![CDATA[(穿上芯)]]></entry>
+    <entry id="lumi+str_bark_stress_camp_irrational"><![CDATA[(沾满泥土的波兰剑)]]></entry>
+    <entry id="lumi+str_bark_stress_camp_irrational"><![CDATA[...]]></entry>
+
+    <entry id="lumi+str_mark_self_masochistic"><![CDATA[(“在这里”的手势)]]></entry>
+    <entry id="lumi+str_mark_self_masochistic"><![CDATA[(冲洗)]]></entry>
+    <entry id="lumi+str_mark_self_masochistic"><![CDATA[...]]></entry>
+
+    <entry id="lumi+str_mark_self_depressed"><![CDATA[(抱怨许多事情)]]></entry>
+    <entry id="lumi+str_mark_self_depressed"><![CDATA[...]]></entry>
+
+    <entry id="lumi+str_mark_self_irrational"><![CDATA[(亵渎神明祈祷)]]></entry>
+    <entry id="lumi+str_mark_self_irrational"><![CDATA[...]]></entry>
+
+    <entry id="lumi+str_attack_self_masochistic"><![CDATA[(试图抽血)]]></entry>
+    <entry id="lumi+str_attack_self_masochistic"><![CDATA[...]]></entry>
+
+    <entry id="lumi+str_attack_self_depressed"><![CDATA[(让灯芯熄灭)]]></entry>
+    <entry id="lumi+str_attack_self_depressed"><![CDATA[...]]></entry>
+
+    <entry id="lumi+str_attack_self_irrational"><![CDATA[(歪曲他的剑)]]></entry>
+    <entry id="lumi+str_attack_self_irrational"><![CDATA[...]]></entry>
+
+    <entry id="lumi+str_block_combat_retreat_paranoid"><![CDATA[(担心更大的热浪即将来临)]]></entry>
+    <entry id="lumi+str_block_combat_retreat_paranoid"><![CDATA[...]]></entry>
+
+    <entry id="lumi+str_block_combat_retreat_depressed"><![CDATA[(仍然不动)]]></entry>
+    <entry id="lumi+str_block_combat_retreat_depressed"><![CDATA[...]]></entry>
+
+    <entry id="lumi+str_block_combat_retreat_masochistic"><![CDATA[(渴望挨打)]]></entry>
+    <entry id="lumi+str_block_combat_retreat_masochistic"><![CDATA[...]]></entry>
+
+    <entry id="lumi+str_block_combat_retreat_irrational"><![CDATA[(拒绝自我保护)]]></entry>
+    <entry id="lumi+str_block_combat_retreat_irrational"><![CDATA[...]]></entry>
+
+    <entry id="lumi+str_comment_self_hit_fearful"><![CDATA[(结束他悲惨的生活)]]></entry>
+    <entry id="lumi+str_comment_self_hit_fearful"><![CDATA[...]]></entry>
+
+    <entry id="lumi+str_comment_self_hit_paranoid"><![CDATA[(尖叫)]]></entry>
+    <entry id="lumi+str_comment_self_hit_paranoid"><![CDATA[...]]></entry>
+
+    <entry id="lumi+str_comment_self_hit_selfish"><![CDATA[(不满的反驳)]]></entry>
+    <entry id="lumi+str_comment_self_hit_selfish"><![CDATA[...]]></entry>
+
+    <entry id="lumi+str_comment_self_hit_masochistic"><![CDATA[(满意度的脸)]]></entry>
+    <entry id="lumi+str_comment_self_hit_masochistic"><![CDATA[...]]></entry>
+
+    <entry id="lumi+str_comment_self_hit_irrational"><![CDATA[(“哭泣”出蜡)]]></entry>
+    <entry id="lumi+str_comment_self_hit_irrational"><![CDATA[(看起来在侮辱人)]]></entry>
+    <entry id="lumi+str_comment_self_hit_irrational"><![CDATA[(好奇的脸)]]></entry>
+    <entry id="lumi+str_comment_self_hit_irrational"><![CDATA[...]]></entry>
+
+    <entry id="lumi+str_comment_self_missed_fearful"><![CDATA[(怀疑)]]></entry>
+    <entry id="lumi+str_comment_self_missed_fearful"><![CDATA[...]]></entry>
+
+    <entry id="lumi+str_comment_self_missed_paranoid"><![CDATA[(冲洗)]]></entry>
+    <entry id="lumi+str_comment_self_missed_paranoid"><![CDATA[...]]></entry>
+
+    <entry id="lumi+str_comment_self_missed_masochistic"><![CDATA[(盯着刀刃)]]></entry>
+    <entry id="lumi+str_comment_self_missed_masochistic"><![CDATA[...]]></entry>
+
+    <entry id="lumi+str_comment_self_missed_irrational"><![CDATA[(哼着摇篮曲)]]></entry>
+    <entry id="lumi+str_comment_self_missed_irrational"><![CDATA[...]]></entry>
+
+    <entry id="lumi+str_comment_ally_attack_hit_selfish"><![CDATA[(不耐烦地呻吟)]]></entry>
+    <entry id="lumi+str_comment_ally_attack_hit_selfish"><![CDATA[...]]></entry>
+
+    <entry id="lumi+str_comment_ally_attack_hit_abusive"><![CDATA[(被运气吓到了)]]></entry>
+    <entry id="lumi+str_comment_ally_attack_hit_abusive"><![CDATA[...]]></entry>
+
+    <entry id="lumi+str_comment_ally_attack_hit_irrational"><![CDATA[(耸肩)]]></entry>
+    <entry id="lumi+str_comment_ally_attack_hit_irrational"><![CDATA[...]]></entry>
+
+    <entry id="lumi+str_comment_ally_attack_missed_fearful"><![CDATA[(哭泣的眼)]]></entry>
+    <entry id="lumi+str_comment_ally_attack_missed_fearful"><![CDATA[...]]></entry>
+
+    <entry id="lumi+str_comment_ally_attack_missed_paranoid"><![CDATA[(怀疑)]]></entry>
+    <entry id="lumi+str_comment_ally_attack_missed_paranoid"><![CDATA[...]]></entry>
+
+    <entry id="lumi+str_comment_ally_attack_missed_abusive"><![CDATA[(生气地捶打他的手)]]></entry>
+    <entry id="lumi+str_comment_ally_attack_missed_abusive"><![CDATA[...]]></entry>
+
+    <entry id="lumi+str_comment_ally_attack_missed_selfish"><![CDATA[(幸灾乐祸)]]></entry>
+    <entry id="lumi+str_comment_ally_attack_missed_selfish"><![CDATA[...]]></entry>
+
+    <entry id="lumi+str_comment_ally_attack_missed_irrational"><![CDATA[(展示正确的姿势)]]></entry>
+    <entry id="lumi+str_comment_ally_attack_missed_irrational"><![CDATA[...]]></entry>
+
+    <entry id="lumi+str_comment_ally_hit_fearful"><![CDATA[(在恐惧中颤抖)]]></entry>
+    <entry id="lumi+str_comment_ally_hit_fearful"><![CDATA[...]]></entry>
+
+    <entry id="lumi+str_comment_ally_hit_paranoid"><![CDATA[(笑声)]]></entry>
+    <entry id="lumi+str_comment_ally_hit_paranoid"><![CDATA[...]]></entry>
+
+    <entry id="lumi+str_comment_ally_hit_masochistic"><![CDATA[(充满嫉妒的双眼)]]></entry>
+    <entry id="lumi+str_comment_ally_hit_masochistic"><![CDATA[...]]></entry>
+
+    <entry id="lumi+str_comment_ally_hit_abusive"><![CDATA[(攻击盟友)]]></entry>
+    <entry id="lumi+str_comment_ally_hit_abusive"><![CDATA[...]]></entry>
+
+    <entry id="lumi+str_comment_ally_hit_irrational"><![CDATA[(随机手势和动作)]]></entry>
+    <entry id="lumi+str_comment_ally_hit_irrational"><![CDATA[...]]></entry>
+
+    <entry id="lumi+str_comment_ally_missed_fearful"><![CDATA[(恐慌接管了一切)]]></entry>
+    <entry id="lumi+str_comment_ally_missed_fearful"><![CDATA[...]]></entry>
+
+    <entry id="lumi+str_comment_ally_missed_paranoid"><![CDATA[(眼中充满恐惧)]]></entry>
+    <entry id="lumi+str_comment_ally_missed_paranoid"><![CDATA[...]]></entry>
+
+    <entry id="lumi+str_comment_ally_missed_irrational"><![CDATA[(打呵欠)]]></entry>
+    <entry id="lumi+str_comment_ally_missed_irrational"><![CDATA[...]]></entry>
+
+    <entry id="lumi+str_block_move_fearful"><![CDATA[(紧张地摇头表示不同意)]]></entry>
+    <entry id="lumi+str_block_move_fearful"><![CDATA[...]]></entry>
+
+    <entry id="lumi+str_block_move_paranoid"><![CDATA[(仍然像石头)]]></entry>
+    <entry id="lumi+str_block_move_paranoid"><![CDATA[...]]></entry>
+
+    <entry id="lumi+str_block_move_masochistic"><![CDATA[(渴望痛苦)]]></entry>
+    <entry id="lumi+str_block_move_masochistic"><![CDATA[...]]></entry>
+
+    <entry id="lumi+str_block_move_abusive"><![CDATA[(向盟友吐出一团蜡)]]></entry>
+    <entry id="lumi+str_block_move_abusive"><![CDATA[...]]></entry>
+
+    <entry id="lumi+str_block_move_irrational"><![CDATA[(欣赏风景)]]></entry>
+    <entry id="lumi+str_block_move_irrational"><![CDATA[...]]></entry>
+
+    <entry id="lumi+str_block_item_paranoid"><![CDATA[(宁愿囤积然后使用)]]></entry>
+    <entry id="lumi+str_block_item_paranoid"><![CDATA[...]]></entry>
+
+    <entry id="lumi+str_block_item_masochistic"><![CDATA[(拒绝并让痛苦溃烂)]]></entry>
+    <entry id="lumi+str_block_item_masochistic"><![CDATA[...]]></entry>
+
+    <entry id="lumi+str_block_item_depressed"><![CDATA[(没有力气移动)]]></entry>
+    <entry id="lumi+str_block_item_depressed"><![CDATA[...]]></entry>
+
+    <entry id="lumi+str_block_item_irrational"><![CDATA[(咯咯的笑声)]]></entry>
+    <entry id="lumi+str_block_item_irrational"><![CDATA[...]]></entry>
+
+    <entry id="lumi+str_block_heal_paranoid"><![CDATA[(否认和拒绝)]]></entry>
+    <entry id="lumi+str_block_heal_paranoid"><![CDATA[...]]></entry>
+    <entry id="lumi+str_block_heal_paranoid"><![CDATA[(躲闪和逃避)]]></entry>
+
+    <entry id="lumi+str_block_heal_masochistic"><![CDATA[(更喜欢疼痛)]]></entry>
+    <entry id="lumi+str_block_heal_masochistic"><![CDATA[(眼睛闪烁着疼痛的光芒)]]></entry>
+    <entry id="lumi+str_block_heal_masochistic"><![CDATA[...]]></entry>
+
+    <entry id="lumi+str_block_heal_depressed"><![CDATA[“不”(运动)]]></entry>
+    <entry id="lumi+str_block_heal_depressed"><![CDATA[...]]></entry>
+    <entry id="lumi+str_block_heal_depressed"><![CDATA[(侧步)]]></entry>
+
+    <entry id="lumi+str_block_heal_irrational"><![CDATA[(悲伤的笑)]]></entry>
+    <entry id="lumi+str_block_heal_irrational"><![CDATA[(狼吹口哨)]]></entry>
+    <entry id="lumi+str_block_heal_irrational"><![CDATA[...]]></entry>
+
+    <entry id="lumi+str_block_buff_paranoid"><![CDATA[(害怕会毁了蜡)]]></entry>
+    <entry id="lumi+str_block_buff_paranoid"><![CDATA[(保护圣徒)]]></entry>
+    <entry id="lumi+str_block_buff_paranoid"><![CDATA[...]]></entry>
+
+    <entry id="lumi+str_block_buff_masochistic"><![CDATA[(把蜡献给光明)]]></entry>
+    <entry id="lumi+str_block_buff_masochistic"><![CDATA[(受苦使光明光明)]]></entry>
+    <entry id="lumi+str_block_buff_masochistic"><![CDATA[...]]></entry>
+
+    <entry id="lumi+str_block_buff_depressed"><![CDATA[(被怀疑和自我厌恶侵蚀)]]></entry>
+    <entry id="lumi+str_block_buff_depressed"><![CDATA[(浪费)]]></entry>
+    <entry id="lumi+str_block_buff_depressed"><![CDATA[...]]></entry>
+
+    <entry id="lumi+str_block_buff_irrational"><![CDATA[(读了一段神圣的经文)]]></entry>
+    <entry id="lumi+str_block_buff_irrational"><![CDATA[(对偏离光明的指控)]]></entry>
+    <entry id="lumi+str_block_buff_irrational"><![CDATA[...]]></entry>
+
+    <entry id="lumi+str_monster_attack_unholy_smite"><![CDATA[(蜡和披肩撕裂)]]></entry>
+    <entry id="lumi+str_monster_attack_unholy_judgement"><![CDATA[(被骨架虫群吞噬)]]></entry>
+    <entry id="lumi+str_monster_attack_unholy_curse"><![CDATA[(罪恶跑回来)]]></entry>
+
+    <entry id="lumi+str_block_camping_skill_performer_fearful"><![CDATA[(摇和结巴)]]></entry>
+    <entry id="lumi+str_block_camping_skill_performer_fearful"><![CDATA[(咯咯声“不”)]]></entry>
+    <entry id="lumi+str_block_camping_skill_performer_fearful"><![CDATA[...]]></entry>
+
+    <entry id="lumi+str_block_camping_skill_performer_paranoid"><![CDATA[(保留)]]></entry>
+    <entry id="lumi+str_block_camping_skill_performer_paranoid"><![CDATA[(把剑离自己更近)]]></entry>
+    <entry id="lumi+str_block_camping_skill_performer_paranoid"><![CDATA[...]]></entry>
+
+    <entry id="lumi+str_block_camping_skill_performer_masochistic"><![CDATA[(张开的手拿着灯)]]></entry>
+    <entry id="lumi+str_block_camping_skill_performer_masochistic"><![CDATA[(从帮助抑制)]]></entry>
+    <entry id="lumi+str_block_camping_skill_performer_masochistic"><![CDATA[...]]></entry>
+
+    <entry id="lumi+str_block_camping_skill_performer_abusive"><![CDATA[用剑指着他的盟友]]></entry>
+    <entry id="lumi+str_block_camping_skill_performer_abusive"><![CDATA[(嘲笑)]]></entry>
+    <entry id="lumi+str_block_camping_skill_performer_abusive"><![CDATA[...]]></entry>
+
+    <entry id="lumi+str_block_camping_skill_performer_selfish"><![CDATA[(保留帮助)]]></entry>
+    <entry id="lumi+str_block_camping_skill_performer_selfish"><![CDATA[(提供部分祝福)]]></entry>
+    <entry id="lumi+str_block_camping_skill_performer_selfish"><![CDATA[...]]></entry>
+
+    <entry id="lumi+str_block_camping_skill_performer_depressed"><![CDATA[(充满自我厌恶的)]]></entry>
+    <entry id="lumi+str_block_camping_skill_performer_depressed"><![CDATA[(没有力气移动或行动)]]></entry>
+    <entry id="lumi+str_block_camping_skill_performer_depressed"><![CDATA[...]]></entry>
+
+    <entry id="lumi+str_block_camping_skill_performer_irrational"><![CDATA[(用石头磨刀刃)]]></entry>
+    <entry id="lumi+str_block_camping_skill_performer_irrational"><![CDATA[(试图喂灯芯)]]></entry>
+    <entry id="lumi+str_block_camping_skill_performer_irrational"><![CDATA[...]]></entry>
+
+    <entry id="lumi+str_block_camping_skill_target_paranoid"><![CDATA[(更喜欢独自一人)]]></entry>
+    <entry id="lumi+str_block_camping_skill_target_paranoid"><![CDATA[...]]></entry>
+
+    <entry id="lumi+str_block_camping_skill_target_masochistic"><![CDATA[(拒绝玷污痛苦)]]></entry>
+    <entry id="lumi+str_block_camping_skill_target_masochistic"><![CDATA[...]]></entry>
+
+    <entry id="lumi+str_block_camping_skill_target_abusive"><![CDATA[(一种侮辱的手势)]]></entry>
+    <entry id="lumi+str_block_camping_skill_target_abusive"><![CDATA[...]]></entry>
+
+    <entry id="lumi+str_block_camping_skill_target_depressed"><![CDATA[(被怀疑和失败吞噬)]]></entry>
+    <entry id="lumi+str_block_camping_skill_target_depressed"><![CDATA[...]]></entry>
+
+    <entry id="lumi+str_block_camping_skill_target_irrational"><![CDATA[(拒绝提供)]]></entry>
+    <entry id="lumi+str_block_camping_skill_target_irrational"><![CDATA[...]]></entry>
+
+    <entry id="lumi+str_block_camping_meal_paranoid"><![CDATA[(认为食物中毒)]]></entry>
+    <entry id="lumi+str_block_camping_meal_paranoid"><![CDATA[...]]></entry>
+
+    <entry id="lumi+str_block_camping_meal_masochistic"><![CDATA[(似乎很喜欢听他肚子咕咕叫的声音)]]></entry>
+    <entry id="lumi+str_block_camping_meal_masochistic"><![CDATA[...]]></entry>
+
+    <entry id="lumi+str_block_camping_meal_depressed"><![CDATA[(没有足够的能量吃)]]></entry>
+    <entry id="lumi+str_block_camping_meal_depressed"><![CDATA[...]]></entry>
+
+    <entry id="lumi+str_block_camping_meal_irrational"><![CDATA[(不能通过蜡填充食物)]]></entry>
+    <entry id="lumi+str_block_camping_meal_irrational"><![CDATA[...]]></entry>
+
+    <entry id="lumi+str_attack_friendly_paranoid"><![CDATA[(冲动的罢工)]]></entry>
+    <entry id="lumi+str_attack_friendly_paranoid"><![CDATA[...]]></entry>
+
+    <entry id="lumi+str_attack_friendly_abusive"><![CDATA[(故意充满仇恨攻击)]]></entry>
+    <entry id="lumi+str_attack_friendly_abusive"><![CDATA[...]]></entry>
+
+    <entry id="lumi+str_attack_friendly_irrational"><![CDATA[(他绊了一下)]]></entry>
+    <entry id="lumi+str_attack_friendly_irrational"><![CDATA[...]]></entry>
+
+    <entry id="lumi+str_comment_curio_interaction_selfish"><![CDATA[...]]></entry>
+    <entry id="lumi+str_comment_curio_interaction_masochistic"><![CDATA[...]]></entry>
+    <entry id="lumi+str_comment_curio_interaction_fearful"><![CDATA[...]]></entry>
+    <entry id="lumi+str_comment_curio_interaction_irrational"><![CDATA[...]]></entry>
+
+    <entry id="lumi+str_heart_attack"><![CDATA[! ! !]]></entry>
+    <entry id="lumi+str_heart_attack_fearful"><![CDATA[! ! !]]></entry>
+    <entry id="lumi+str_heart_attack_paranoid"><![CDATA[! ! !]]></entry>
+    <entry id="lumi+str_heart_attack_masochistic"><![CDATA[! ! !]]></entry>
+    <entry id="lumi+str_heart_attack_abusive"><![CDATA[! ! !]]></entry>
+    <entry id="lumi+str_heart_attack_selfish"><![CDATA[! ! !]]></entry>
+    <entry id="lumi+str_heart_attack_depressed"><![CDATA[! ! !]]></entry>
+    <entry id="lumi+str_heart_attack_irrational"><![CDATA[! ! !]]></entry>
+
+    <entry id="lumi+trigger_curio_affliction_fearful"><![CDATA[...]]></entry>
+    <entry id="lumi+trigger_curio_affliction_paranoid"><![CDATA[...]]></entry>
+    <entry id="lumi+trigger_curio_affliction_masochistic"><![CDATA[...]]></entry>
+    <entry id="lumi+trigger_curio_affliction_abusive"><![CDATA[...]]></entry>
+    <entry id="lumi+trigger_curio_affliction_selfish"><![CDATA[...]]></entry>
+    <entry id="lumi+trigger_curio_affliction_depressed"><![CDATA[...]]></entry>
+    <entry id="lumi+trigger_curio_affliction_irrational"><![CDATA[...]]></entry>
+
+    <entry id="lumi+str_block_effect_vigorous"><![CDATA[...]]></entry>
+    <entry id="lumi+str_block_effect_powerful"><![CDATA[...]]></entry>
+    <entry id="lumi+str_block_effect_focused"><![CDATA[...]]></entry>
+    <entry id="lumi+str_block_effect_courageous"><![CDATA[...]]></entry>
+    <entry id="lumi+str_block_effect_stalwart"><![CDATA[...]]></entry>
+
+    <entry id="lumi+str_bark_stressdot"><![CDATA[...]]></entry>
+    <entry id="lumi+str_bark_accelerated_stall"><![CDATA[...!]]></entry>
+    <entry id="lumi+bark_effective_difficulty"><![CDATA[! ! !]]></entry>
+
+    <entry id="lumi+str_prisoner_damage_cauldron_full"><![CDATA[(围堵)]]></entry>
+
+    <entry id="lumi+str_control_before_turn_siren"><![CDATA[(眼睛眨眼)]]></entry>
+
+    <entry id="lumi+str_control_return_siren"><![CDATA[(摇头)]]></entry>
+
+    <entry id="lumi+str_prisoner_damage_drowned_anchored"><![CDATA[(持续紧张潺潺)]]></entry>
+
+    <entry id="lumi+str_bark_hp_heal_dot"><![CDATA[(蜡再生)]]></entry>
+
+    <entry id="lumi+str_combat_knockback"><![CDATA[(交叉)]]></entry>
+    <entry id="lumi+str_combat_knockback"><![CDATA[(失去的姿势)]]></entry>
+    <entry id="lumi+str_combat_knockback"><![CDATA[(往绷带)]]></entry>
+
+    <entry id="lumi+str_combat_wastingtime"><![CDATA[? ?]]></entry>
+
+    <entry id="lumi+str_monster_attack_obliterate_enraged"><![CDATA[...]]></entry>
+
+    <entry id="lumi+str_monster_attack_light_fuse"><![CDATA[...]]></entry>
+
+    <entry id="lumi+str_monster_attack_prophet_mark"><![CDATA[(眼前一闪而过)]]></entry>
+
+    <entry id="lumi+str_flashback_bark_shieldbreaker"><![CDATA[...]]></entry>
+	
+    <entry id="lumi+egg_increment_bark_1"><![CDATA[...]]></entry>
+    <entry id="lumi+egg_increment_bark_2"><![CDATA[...]]></entry>
+    <entry id="lumi+egg_increment_bark_3"><![CDATA[...]]></entry>
+	
+    <entry id="lumi+str_bark_shuffled"><![CDATA[...]]></entry>
+    <entry id="lumi+str_bark_shuffledot"><![CDATA[...]]></entry>	
+	
+    <entry id="lumi+quirk_evolution_death_disease_vampire_wasting"><![CDATA[...]]></entry>
+    <entry id="lumi+quirk_transition_disease_vampire_blood_lust_to_disease_vampire_passive"><![CDATA[...]]></entry>
+    <entry id="lumi+quirk_transition_disease_vampire_crave_to_disease_vampire_blood_lust"><![CDATA[...]]></entry>
+    <entry id="lumi+quirk_transition_disease_vampire_crave_to_disease_vampire_wasting"><![CDATA[...]]></entry>
+    <entry id="lumi+quirk_transition_disease_vampire_passive_to_disease_vampire_crave"><![CDATA[...]]></entry>
+    <entry id="lumi+quirk_transition_disease_vampire_wasting_to_disease_vampire_passive"><![CDATA[...]]></entry>	
+	<entry id="lumi+str_attack_friendly_disease_vampire_blood_lust"><![CDATA[...]]></entry>
+    <entry id="lumi+str_attack_friendly_disease_vampire_crave"><![CDATA[...]]></entry>
+    <entry id="lumi+str_attack_friendly_disease_vampire_wasting"><![CDATA[...]]></entry>
+    <entry id="lumi+str_bark_stress_disease_vampire_blood_lust"><![CDATA[...]]></entry>
+    <entry id="lumi+str_bark_stress_disease_vampire_crave"><![CDATA[...]]></entry>	
+    <entry id="lumi+str_bark_stress_disease_vampire_wasting"><![CDATA[...]]></entry>
+    <entry id="lumi+str_block_buff_disease_vampire_blood_lust"><![CDATA[...]]></entry>
+    <entry id="lumi+str_block_buff_disease_vampire_crave"><![CDATA[...]]></entry>
+    <entry id="lumi+str_block_buff_disease_vampire_wasting"><![CDATA[...]]></entry>	
+    <entry id="lumi+str_block_camping_meal_disease_vampire_crave"><![CDATA[...]]></entry>
+    <entry id="lumi+str_block_camping_meal_disease_vampire_wasting"><![CDATA[...]]></entry>
+    <entry id="lumi+str_block_combat_retreat_disease_vampire_blood_lust"><![CDATA[...]]></entry>
+    <entry id="lumi+str_block_heal_disease_vampire_blood_lust"><![CDATA[...]]></entry>	
+    <entry id="lumi+str_block_heal_disease_vampire_crave"><![CDATA[...]]></entry>
+    <entry id="lumi+str_block_heal_disease_vampire_wasting"><![CDATA[...]]></entry>	
+    <entry id="lumi+str_block_move_disease_vampire_wasting"><![CDATA[...]]></entry>
+    <entry id="lumi+str_change_pos_fwd_disease_vampire_blood_lust"><![CDATA[...]]></entry>
+    <entry id="lumi+str_change_pos_fwd_disease_vampire_crave"><![CDATA[...]]></entry>	
+	<entry id="lumi+str_comment_ally_hit_disease_vampire_blood_lust"><![CDATA[...]]></entry>
+    <entry id="lumi+str_comment_ally_hit_disease_vampire_crave"><![CDATA[...]]></entry>
+    <entry id="lumi+str_comment_curio_interaction_disease_vampire_crave"><![CDATA[...]]></entry>
+    <entry id="lumi+str_comment_curio_interaction_disease_vampire_wasting"><![CDATA[...]]></entry>	
+    <entry id="lumi+str_comment_trap_triggered_disease_vampire_crave"><![CDATA[...]]></entry>	
+    <entry id="lumi+str_comment_trap_triggered_disease_vampire_wasting"><![CDATA[...]]></entry>
+    <entry id="lumi+str_ignore_command_disease_vampire_blood_lust"><![CDATA[...]]></entry>
+    <entry id="lumi+str_ignore_command_disease_vampire_crave"><![CDATA[...]]></entry>
+    <entry id="lumi+str_ignore_command_disease_vampire_wasting"><![CDATA[...]]></entry>
+    <entry id="lumi+str_random_command_disease_vampire_blood_lust"><![CDATA[...]]></entry>
+
+    <entry id="lumi+str_wave_spawn_mash"><![CDATA[...]]></entry>
+    <entry id="lumi+str_wave_curio_room"><![CDATA[...]]></entry>
+    <entry id="lumi+str_wave_dungeon_weald"><![CDATA[...]]></entry>	
+    <entry id="lumi+str_wave_dungeon_warrens"><![CDATA[...]]></entry>
+    <entry id="lumi+str_wave_dungeon_crypts"><![CDATA[...?]]></entry>
+    <entry id="lumi+str_wave_dungeon_cove"><![CDATA[...]]></entry>
+    <entry id="lumi+str_wave_dungeon_farm"><![CDATA[...]]></entry>	
+    <entry id="lumi+str_boss_miller_harvest"><![CDATA[...]]></entry>
+    <entry id="lumi+str_boss_miller_grind"><![CDATA[...]]></entry>	
+    <entry id="lumi+str_boss_miller_sadness"><![CDATA[...]]></entry>
+    <entry id="lumi+str_wave_dungeon_darkestdungeon"><![CDATA[...]]></entry>	
+    <entry id="lumi+str_wave_dungeon_town"><![CDATA[...]]></entry>
+    <entry id="lumi+str_stagecoach_roster_limit_quirk_full_rejection"><![CDATA[...]]></entry>
+    <entry id="lumi+str_ignore_command_imposter_syndrome"><![CDATA[...]]></entry>
+    <entry id="lumi+str_quest_quirk"><![CDATA[...]]></entry>
+    <entry id="lumi+str_afflicted_color_madness"><![CDATA[...]]></entry>
+    <entry id="lumi+str_bark_stress_camp_color_madness"><![CDATA[...]]></entry>
+    <entry id="lumi+str_bark_stress_color_madness"><![CDATA[...]]></entry>	
+    <entry id="lumi+str_change_pos_back_color_madness"><![CDATA[...]]></entry>
+    <entry id="lumi+str_change_pos_fwd_color_madness"><![CDATA[...]]></entry>	
+    <entry id="lumi+str_ignore_command_color_madness"><![CDATA[...]]></entry>
+    <entry id="lumi+str_attack_friendly_color_madness"><![CDATA[...]]></entry>	
+    <entry id="lumi+str_attack_self_color_madness"><![CDATA[...]]></entry>
+    <entry id="lumi+str_mark_self_color_madness"><![CDATA[...]]></entry>	
+    <entry id="lumi+str_comment_self_hit_color_madness"><![CDATA[...]]></entry>
+    <entry id="lumi+str_comment_ally_hit_color_madness"><![CDATA[...]]></entry>	
+    <entry id="lumi+str_comment_ally_attack_hit_color_madness"><![CDATA[...]]></entry>
+    <entry id="lumi+str_comment_move_color_madness"><![CDATA[...]]></entry>	
+    <entry id="lumi+str_comment_curio_interaction_color_madness"><![CDATA[...]]></entry>
+    <entry id="lumi+str_comment_trap_triggered_color_madness"><![CDATA[...]]></entry>	
+    <entry id="lumi+str_block_camping_meal_color_madness"><![CDATA[...]]></entry>
+    <entry id="lumi+str_heart_attack_color_madness"><![CDATA[...]]></entry>	
+    <entry id="lumi+str_block_camping_skill_target_color_madness"><![CDATA[...]]></entry>
+    <entry id="lumi+str_block_camping_skill_performer_color_madness"><![CDATA[...]]></entry>
+    <entry id="lumi+str_block_heal_color_madness"><![CDATA[...]]></entry>
+    <entry id="lumi+str_block_buff_color_madness"><![CDATA[...]]></entry>
+    <entry id="lumi+str_block_effect_color_madness"><![CDATA[...]]></entry>
+    <entry id="lumi+str_consume_item_color_madness"><![CDATA[...]]></entry>	
+    <entry id="lumi+str_roster_list_color_madness_bark"><![CDATA[...]]></entry>
+	
+    <entry id="lumi+str_bark_startmoving"><![CDATA[...]]></entry>
+    <entry id="lumi+str_bark_stopmoving"><![CDATA[...]]></entry>	
+    <entry id="lumi+str_bark_backingup"><![CDATA[...]]></entry>
+    <entry id="lumi+str_bark_increasingstress"><![CDATA[...]]></entry>	
+    <entry id="lumi+str_bark_bigwound"><![CDATA[...]]></entry>
+    <entry id="lumi+str_bark_bigwound_ally"><![CDATA[...]]></entry>	
+    <entry id="lumi+str_bark_deathsdoor"><![CDATA[...]]></entry>
+    <entry id="lumi+str_bark_deathsdoor_ally"><![CDATA[...]]></entry>
+    <entry id="lumi+str_bark_deathsdoorsurvive"><![CDATA[...]]></entry>
+    <entry id="lumi+str_bark_deathsdoorsurvive_ally"><![CDATA[...]]></entry>
+    <entry id="lumi+str_bark_poisondot"><![CDATA[(Wax melts)]]></entry>
+    <entry id="lumi+str_bark_bleeddot"><![CDATA[(Leaks wax)]]></entry>	
+
+    <entry id="lumi+str_bark_torch_0"><![CDATA[...]]></entry>
+    <entry id="lumi+str_bark_torch_1"><![CDATA[...]]></entry>
+    <entry id="lumi+str_bark_torch_2"><![CDATA[...]]></entry>
+    <entry id="lumi+str_bark_torch_0"><![CDATA[...]]></entry>
+    <entry id="lumi+str_bark_torch_1"><![CDATA[...]]></entry>
+    <entry id="lumi+str_bark_torch_2"><![CDATA[...]]></entry>
+    <entry id="lumi+str_bark_torch_0"><![CDATA[...]]></entry>
+    <entry id="lumi+str_bark_torch_1"><![CDATA[...]]></entry>
+    <entry id="lumi+str_bark_torch_2"><![CDATA[...]]></entry>
+
+    <entry id="lumi+str_bark_curiogood"><![CDATA[...]]></entry>
+    <entry id="lumi+str_bark_curiobad"><![CDATA[...]]></entry>
+    <entry id="lumi+str_bark_curiomeh"><![CDATA[...]]></entry>
+	
+    <entry id="lumi+str_bar_committed"><![CDATA[...]]></entry>
+    <entry id="lumi+str_gambling_committed"><![CDATA[...]]></entry>	
+	<entry id="lumi+str_brothel_committed"><![CDATA[...]]></entry>	
+    <entry id="lumi+str_meditation_committed"><![CDATA[...]]></entry>
+    <entry id="lumi+str_prayer_committed"><![CDATA[...]]></entry>	
+    <entry id="lumi+str_flagellation_committed"><![CDATA[??????????????]]></entry>
+    <entry id="lumi+str_treatment_committed"><![CDATA[...]]></entry>
+    <entry id="lumi+str_disease_treatment_committed"><![CDATA[?????????????????????????]]></entry>
+    <entry id="lumi+str_alcoholism_gambling_rejection"><![CDATA[...]]></entry>
+    <entry id="lumi+str_alcoholism_brothel_rejection"><![CDATA[...]]></entry>
+    <entry id="lumi+str_alcoholism_meditation_rejection"><![CDATA[...]]></entry>
+    <entry id="lumi+str_alcoholism_prayer_rejection"><![CDATA[...]]></entry>
+    <entry id="lumi+str_alcoholism_flagellation_rejection"><![CDATA[...]]></entry>	
+    <entry id="lumi+str_gambler_bar_rejection"><![CDATA[...]]></entry>
+    <entry id="lumi+str_gambler_brothel_rejection"><![CDATA[...]]></entry>
+    <entry id="lumi+str_gambler_meditation_rejection"><![CDATA[...]]></entry>
+    <entry id="lumi+str_gambler_prayer_rejection"><![CDATA[...]]></entry>
+    <entry id="lumi+str_gambler_flagellation_rejection"><![CDATA[...]]></entry>
+    <entry id="lumi+str_love_interest_bar_rejection"><![CDATA[...]]></entry>
+    <entry id="lumi+str_love_interest_gambling_rejection"><![CDATA[...]]></entry>
+    <entry id="lumi+str_love_interest_meditation_rejection"><![CDATA[...]]></entry>
+    <entry id="lumi+str_love_interest_prayer_rejection"><![CDATA[...]]></entry>
+    <entry id="lumi+str_love_interest_flagellation_rejection"><![CDATA[...]]></entry>
+    <entry id="lumi+str_enlightened_bar_rejection"><![CDATA[...]]></entry>
+    <entry id="lumi+str_enlightened_gambling_rejection"><![CDATA[...]]></entry>
+    <entry id="lumi+str_enlightened_brothel_rejection"><![CDATA[...]]></entry>
+    <entry id="lumi+str_enlightened_prayer_rejection"><![CDATA[...]]></entry>
+    <entry id="lumi+str_enlightened_flagellation_rejection"><![CDATA[...]]></entry>
+    <entry id="lumi+str_god_fearing_bar_rejection"><![CDATA[...]]></entry>
+    <entry id="lumi+str_god_fearing_gambling_rejection"><![CDATA[...]]></entry>
+    <entry id="lumi_str_god_fearing_brothel_rejection"><![CDATA[...]]></entry>
+    <entry id="lumi+str_god_fearing_meditation_rejection"><![CDATA[...]]></entry>
+    <entry id="lumi+str_god_fearing_flagellation_rejection"><![CDATA[...]]></entry>
+    <entry id="lumi+str_flagellant_bar_rejection"><![CDATA[...]]></entry>
+    <entry id="lumi+str_flagellant_gambling_rejection"><![CDATA[...]]></entry>
+    <entry id="lumi+str_flagellant_brothel_rejection"><![CDATA[...]]></entry>
+    <entry id="lumi+str_flagellant_meditation_rejection"><![CDATA[...]]></entry>
+    <entry id="lumi+str_flagellant_prayer_rejection"><![CDATA[...]]></entry>
+    <entry id="lumi+str_resolution_bar_rejection"><![CDATA[...]]></entry>	
+    <entry id="lumi+str_known_cheat_gambling_rejection"><![CDATA[...]]></entry>
+    <entry id="lumi+str_deviant_tastes_brothel_rejection"><![CDATA[...]]></entry>
+    <entry id="lumi+str_unquiet_mind_meditation_rejection"><![CDATA[...]]></entry>
+    <entry id="lumi+str_witness_prayer_rejection"><![CDATA[...]]></entry>
+    <entry id="lumi+str_faithless_prayer_rejection"><![CDATA[...]]></entry>
+    <entry id="lumi+str_faithless_flagellation_rejection"><![CDATA[...]]></entry>
+
+    <entry id="lumi+str_stagecoach_idle"><![CDATA[...]]></entry>
+    <entry id="lumi+str_stagecoach_idle"><![CDATA[...]]></entry>
+    <entry id="lumi+str_stagecoach_idle"><![CDATA[...]]></entry>
+    <entry id="lumi+str_stagecoach_idle"><![CDATA[...]]></entry>
+    <entry id="lumi+str_stagecoach_idle"><![CDATA[...]]></entry>
+    <entry id="lumi+str_stagecoach_idle"><![CDATA[...]]></entry>
+    <entry id="lumi+str_stagecoach_idle"><![CDATA[...]]></entry>
+    <entry id="lumi+str_stagecoach_idle"><![CDATA[...]]></entry>
+    <entry id="lumi+str_stagecoach_idle"><![CDATA[...]]></entry>
+    <entry id="lumi+str_stagecoach_idle"><![CDATA[...]]></entry>
+    <entry id="lumi+str_stagecoach_idle"><![CDATA[...]]></entry>
+    <entry id="lumi+str_stagecoach_idle"><![CDATA[...]]></entry>
+    <entry id="lumi+str_stagecoach_idle"><![CDATA[...]]></entry>
+    <entry id="lumi+str_stagecoach_idle"><![CDATA[...]]></entry>
+    <entry id="lumi+str_stagecoach_idle"><![CDATA[...]]></entry>
+    <entry id="lumi+str_stagecoach_idle"><![CDATA[...]]></entry>
+    <entry id="lumi+str_stagecoach_idle"><![CDATA[...]]></entry>
+	
+    <entry id="lumi+str_roster_list_fearful_bark"><![CDATA[...]]></entry>
+    <entry id="lumi+str_roster_list_paranoid_bark"><![CDATA[...]]></entry>
+    <entry id="lumi+str_roster_list_depressed_bark"><![CDATA[...]]></entry>	
+    <entry id="lumi+str_roster_list_selfish_bark"><![CDATA[...]]></entry>
+    <entry id="lumi+str_roster_list_abusive_bark"><![CDATA[...]]></entry>
+    <entry id="lumi+str_roster_list_masochistic_bark"><![CDATA[...]]></entry>
+    <entry id="lumi+str_roster_list_irrational_bark"><![CDATA[...]]></entry>	
+	
+    <entry id="lumi+str_roster_list_low_stress_bark"><![CDATA[...]]></entry>
+    <entry id="lumi+str_roster_list_medium_stress_bark"><![CDATA[...]]></entry>
+    <entry id="lumi+str_roster_list_high_stress_bark"><![CDATA[...]]></entry>	
+    <entry id="lumi+str_roster_list_low_stress_bark"><![CDATA[...]]></entry>
+    <entry id="lumi+str_roster_list_medium_stress_bark"><![CDATA[...]]></entry>
+    <entry id="lumi+str_roster_list_high_stress_bark"><![CDATA[...]]></entry>	
+    <entry id="lumi+str_roster_list_low_stress_bark"><![CDATA[...]]></entry>
+    <entry id="lumi+str_roster_list_medium_stress_bark"><![CDATA[...]]></entry>
+    <entry id="lumi+str_roster_list_high_stress_bark"><![CDATA[...]]></entry>	
+    <entry id="lumi+str_roster_list_low_stress_bark"><![CDATA[...]]></entry>
+    <entry id="lumi+str_roster_list_medium_stress_bark"><![CDATA[...]]></entry>
+    <entry id="lumi+str_roster_list_high_stress_bark"><![CDATA[...]]></entry>	
+    <entry id="lumi+str_roster_list_low_stress_bark"><![CDATA[...]]></entry>
+    <entry id="lumi+str_roster_list_medium_stress_bark"><![CDATA[...]]></entry>
+    <entry id="lumi+str_roster_list_high_stress_bark"><![CDATA[...]]></entry>	
+    <entry id="lumi+str_roster_list_low_stress_bark"><![CDATA[...]]></entry>
+    <entry id="lumi+str_roster_list_medium_stress_bark"><![CDATA[...]]></entry>
+    <entry id="lumi+str_roster_list_high_stress_bark"><![CDATA[...]]></entry>	
+    <entry id="lumi+str_roster_list_low_stress_bark"><![CDATA[...]]></entry>
+    <entry id="lumi+str_roster_list_medium_stress_bark"><![CDATA[...]]></entry>
+    <entry id="lumi+str_roster_list_high_stress_bark"><![CDATA[...]]></entry>	
+    <entry id="lumi+str_roster_list_low_stress_bark"><![CDATA[...]]></entry>
+    <entry id="lumi+str_roster_list_medium_stress_bark"><![CDATA[...]]></entry>
+    <entry id="lumi+str_roster_list_high_stress_bark"><![CDATA[...]]></entry>	
+    <entry id="lumi+str_roster_list_low_stress_bark"><![CDATA[...]]></entry>
+    <entry id="lumi+str_roster_list_medium_stress_bark"><![CDATA[...]]></entry>
+    <entry id="lumi+str_roster_list_high_stress_bark"><![CDATA[...]]></entry>	
+    <entry id="lumi+str_roster_list_low_stress_bark"><![CDATA[...]]></entry>
+    <entry id="lumi+str_roster_list_medium_stress_bark"><![CDATA[...]]></entry>
+    <entry id="lumi+str_roster_list_high_stress_bark"><![CDATA[...]]></entry>	
+    <entry id="lumi+str_roster_list_low_stress_bark"><![CDATA[...]]></entry>
+    <entry id="lumi+str_roster_list_medium_stress_bark"><![CDATA[...]]></entry>
+    <entry id="lumi+str_roster_list_high_stress_bark"><![CDATA[...]]></entry>
+
+    <entry id="lumi+str_roster_list_bar_bark"><![CDATA[...]]></entry>
+    <entry id="lumi+str_roster_list_gambling_bark"><![CDATA[...]]></entry>
+    <entry id="lumi+str_roster_list_brothel_bark"><![CDATA[...]]></entry>
+    <entry id="lumi+str_roster_list_meditation_bark"><![CDATA[...]]></entry>	
+    <entry id="lumi+str_roster_list_prayer_bark"><![CDATA[...]]></entry>
+    <entry id="lumi+str_roster_list_flagellation_bark"><![CDATA[...]]></entry>	
+    <entry id="lumi+str_roster_list_treatment_bark"><![CDATA[...]]></entry>
+    <entry id="lumi+str_roster_list_disease_treatment_bark"><![CDATA[...]]></entry>
+	
+    <entry id="lumi+str_quest_too_hard"><![CDATA[...]]></entry>
+    <entry id="lumi+str_quest_too_hard"><![CDATA[...]]></entry>
+    <entry id="lumi+str_quest_too_hard"><![CDATA[...]]></entry>
+    <entry id="lumi+str_quest_too_hard"><![CDATA[...]]></entry>
+    <entry id="lumi+str_quest_too_hard"><![CDATA[...]]></entry>
+    <entry id="lumi+str_quest_too_hard"><![CDATA[...]]></entry>
+    <entry id="lumi+str_quest_too_hard"><![CDATA[...]]></entry>
+    <entry id="lumi+str_quest_too_hard"><![CDATA[...]]></entry>
+    <entry id="lumi+str_quest_too_hard"><![CDATA[...]]></entry>
+    <entry id="lumi+str_quest_too_hard"><![CDATA[...]]></entry>
+    <entry id="lumi+str_quest_too_hard"><![CDATA[...]]></entry>
+    <entry id="lumi+str_quest_too_hard"><![CDATA[...]]></entry>
+    <entry id="lumi+str_quest_too_hard"><![CDATA[...]]></entry>
+    <entry id="lumi+str_quest_too_hard"><![CDATA[...]]></entry>
+    <entry id="lumi+str_quest_too_hard"><![CDATA[...]]></entry>
+    <entry id="lumi+str_quest_too_hard"><![CDATA[...]]></entry>
+    <entry id="lumi+str_quest_too_hard"><![CDATA[...]]></entry>
+    <entry id="lumi+str_quest_too_hard"><![CDATA[...]]></entry>
+    <entry id="lumi+str_quest_too_hard"><![CDATA[...]]></entry>
+    <entry id="lumi+str_quest_too_hard"><![CDATA[...]]></entry>
+    <entry id="lumi+str_quest_too_easy"><![CDATA[...]]></entry>	
+    <entry id="lumi+str_quest_too_easy"><![CDATA[...]]></entry>	
+    <entry id="lumi+str_quest_too_easy"><![CDATA[...]]></entry>	
+    <entry id="lumi+str_quest_too_easy"><![CDATA[...]]></entry>	
+    <entry id="lumi+str_quest_too_easy"><![CDATA[...]]></entry>	
+    <entry id="lumi+str_quest_too_easy"><![CDATA[...]]></entry>	
+    <entry id="lumi+str_quest_too_easy"><![CDATA[...]]></entry>	
+    <entry id="lumi+str_quest_too_easy"><![CDATA[...]]></entry>	
+    <entry id="lumi+str_quest_too_easy"><![CDATA[...]]></entry>	
+    <entry id="lumi+str_quest_too_easy"><![CDATA[...]]></entry>	
+    <entry id="lumi+str_quest_too_easy"><![CDATA[...]]></entry>	
+    <entry id="lumi+str_quest_too_easy"><![CDATA[...]]></entry>	
+    <entry id="lumi+str_quest_too_easy"><![CDATA[...]]></entry>	
+    <entry id="lumi+str_quest_too_easy"><![CDATA[...]]></entry>	
+    <entry id="lumi+str_quest_too_easy"><![CDATA[...]]></entry>	
+    <entry id="lumi+str_quest_too_easy"><![CDATA[...]]></entry>	
+    <entry id="lumi+str_quest_too_easy"><![CDATA[...]]></entry>	
+    <entry id="lumi+str_quest_too_easy"><![CDATA[...]]></entry>	
+    <entry id="lumi+str_quest_too_easy"><![CDATA[...]]></entry>	
+    <entry id="lumi+str_quest_too_easy"><![CDATA[...]]></entry>	
+
+
+
+    <entry id="lumi+trigger_curio_quirk_compulsive"><![CDATA[...]]></entry>
+    <entry id="lumi+trigger_curio_quirk_curious"><![CDATA[...]]></entry>
+    <entry id="lumi+trigger_curio_quirk_dark_temptation"><![CDATA[...]]></entry>
+    <entry id="lumi+trigger_curio_quirk_guilty_conscience"><![CDATA[...]]></entry>
+    <entry id="lumi+trigger_curio_quirk_kleptomaniac"><![CDATA[...]]></entry>
+    <entry id="lumi+trigger_curio_quirk_bloodthirsty"><![CDATA[...]]></entry>
+    <entry id="lumi+trigger_curio_quirk_hieromania"><![CDATA[...]]></entry>
+    <entry id="lumi+trigger_curio_quirk_ablutomania"><![CDATA[...]]></entry>
+    <entry id="lumi+trigger_curio_quirk_dacnomania"><![CDATA[...]]></entry>
+    <entry id="lumi+trigger_curio_quirk_egomania"><![CDATA[...]]></entry>
+    <entry id="lumi+trigger_curio_quirk_hylomania"><![CDATA[...]]></entry>
+    <entry id="lumi+trigger_curio_quirk_sitiomania"><![CDATA[...]]></entry>
+    <entry id="lumi+trigger_curio_quirk_plutomania"><![CDATA[...]]></entry>
+    <entry id="lumi+trigger_curio_quirk_necromania"><![CDATA[...]]></entry>
+    <entry id="lumi+trigger_curio_quirk_dipsomania"><![CDATA[...]]></entry>
+    <entry id="lumi+trigger_curio_quirk_paranormania"><![CDATA[...]]></entry>
+    <entry id="lumi+trigger_curio_quirk_hagiomania"><![CDATA[...]]></entry>
+    <entry id="lumi+trigger_curio_quirk_demonomania"><![CDATA[...]]></entry>
+    <entry id="lumi+trigger_curio_quirk_tapeworm"><![CDATA[...]]></entry>
+    <entry id="lumi+str_keep_loot_string"><![CDATA[...]]></entry>	
+
+    <entry id="lumi+str_bark_rest"><![CDATA[...]]></entry>
+    <entry id="lumi+str_bark_stress_partyhigh"><![CDATA[...]]></entry>
+    <entry id="lumi+str_bark_stress_partylow"><![CDATA[...]]></entry>
+    <entry id="lumi+str_bark_hp_partylow"><![CDATA[...]]></entry>
+    <entry id="lumi+str_bark_hp_partyhigh"><![CDATA[...]]></entry>	
+    <entry id="lumi+str_bark_hp_selflow"><![CDATA[...]]></entry>
+    <entry id="lumi+str_bark_hp_selfhigh"><![CDATA[...]]></entry>
+    <entry id="lumi+str_bark_stress_selflow"><![CDATA[...]]></entry>
+    <entry id="lumi+str_bark_stress_selfhigh"><![CDATA[...]]></entry>
+    <entry id="lumi+str_bark_party_great_condition"><![CDATA[...]]></entry>
+    <entry id="lumi+str_bark_party_poor_condition"><![CDATA[...]]></entry>
+    <entry id="lumi+str_bark_firewood_low"><![CDATA[...]]></entry>
+    <entry id="lumi+str_bark_provisions_low"><![CDATA[...]]></entry>
+    <entry id="lumi+str_bark_provisions_high"><![CDATA[...]]></entry>
+    <entry id="lumi+str_bark_firewood_high"><![CDATA[...]]></entry>
+    <entry id="lumi+str_bark_companionship"><![CDATA[...]]></entry>
+	
+    <entry id="lumi+str_roster_list_darkest_dungeon_survivor_bark"><![CDATA[...]]></entry>
+    <entry id="lumi+str_roster_list_darkest_dungeon_survivor_bark"><![CDATA[...]]></entry>
+    <entry id="lumi+str_roster_list_darkest_dungeon_survivor_bark"><![CDATA[...]]></entry>
+    <entry id="lumi+str_roster_list_darkest_dungeon_survivor_bark"><![CDATA[...]]></entry>
+    <entry id="lumi+str_roster_list_darkest_dungeon_survivor_bark"><![CDATA[...]]></entry>
+    <entry id="lumi+str_roster_list_darkest_dungeon_survivor_bark"><![CDATA[...]]></entry>
+    <entry id="lumi+str_roster_list_darkest_dungeon_survivor_bark"><![CDATA[...]]></entry>
+    <entry id="lumi+str_roster_list_darkest_dungeon_survivor_bark"><![CDATA[...]]></entry>
+    <entry id="lumi+str_roster_list_darkest_dungeon_survivor_bark"><![CDATA[...]]></entry>
+    <entry id="lumi+str_roster_list_darkest_dungeon_survivor_bark"><![CDATA[...]]></entry>
+    <entry id="lumi+str_roster_list_darkest_dungeon_survivor_bark"><![CDATA[...]]></entry>
+    <entry id="lumi+str_roster_list_darkest_dungeon_survivor_bark"><![CDATA[...]]></entry>
+    <entry id="lumi+str_roster_list_darkest_dungeon_survivor_bark"><![CDATA[...]]></entry>
+    <entry id="lumi+str_roster_list_darkest_dungeon_survivor_bark"><![CDATA[...]]></entry>
+
+
+    <entry id="lumi+str_quest_darkest_dungeon"><![CDATA[!!!!!!!]]></entry>
+    <entry id="lumi+str_quest_darkest_dungeon"><![CDATA[!!!!!!!]]></entry>
+    <entry id="lumi+str_quest_darkest_dungeon"><![CDATA[!!!!!!!]]></entry>
+    <entry id="lumi+str_quest_darkest_dungeon"><![CDATA[!!!!!!!]]></entry>
+    <entry id="lumi+str_quest_darkest_dungeon"><![CDATA[!!!!!!!]]></entry>
+    <entry id="lumi+str_quest_darkest_dungeon"><![CDATA[!!!!!!!]]></entry>
+    <entry id="lumi+str_quest_darkest_dungeon"><![CDATA[!!!!!!!]]></entry>
+    <entry id="lumi+str_quest_darkest_dungeon"><![CDATA[!!!!!!!]]></entry>
+    <entry id="lumi+str_quest_darkest_dungeon"><![CDATA[!!!!!!!]]></entry>
+    <entry id="lumi+str_quest_darkest_dungeon"><![CDATA[!!!!!!!]]></entry>
+    <entry id="lumi+str_quest_darkest_dungeon"><![CDATA[!!!!!!!]]></entry>
+    <entry id="lumi+str_quest_darkest_dungeon"><![CDATA[!!!!!!!]]></entry>
+    <entry id="lumi+str_quest_darkest_dungeon"><![CDATA[!!!!!!!]]></entry>
+    <entry id="lumi+str_quest_darkest_dungeon"><![CDATA[!!!!!!!]]></entry>
+	
+	
+	<!--Mod Barks-->
+	<entry id="lumi+ph_bark_pocket_venom"><![CDATA[...]]></entry>
+	
+	<entry id="lumi+str_kcc_bats_sleep"><![CDATA[...]]></entry>
+	<entry id="lumi+str_monster_user_selected_targets_eyeball_capture"><![CDATA[...]]></entry>
+	<entry id="lumi+str_kcc_shriekling_mourn_bark"><![CDATA[...]]></entry>
+	<entry id="lumi+quirk_transition_watched_to_watched_evolved"><![CDATA[...]]></entry>	
+    <entry id="lumi+quirk_transition_watched_evolved_to_watched"><![CDATA[...]]></entry>	
+	<entry id="lumi+str_attack_friendly_fishman_disease"><![CDATA[...]]></entry>
+	<entry id="lumi+str_attack_friendly_fishman_quirk"><![CDATA[...]]></entry>
+	<entry id="lumi+str_bark_stress_fishman_disease"><![CDATA[...]]></entry>
+	<entry id="lumi+str_bark_stress_fishman_quirk"><![CDATA[...]]></entry>	
+    <entry id="lumi+str_roster_list_fishman_disease_bark"><![CDATA[...]]></entry>
+	<entry id="lumi+str_roster_list_fishman_quirk_bark"><![CDATA[...]]></entry>	
+	<entry id="lumi+quirk_transition_fishman_disease_to_fishman_quirk"><![CDATA[...]]></entry>
+	<entry id="lumi+quirk_transition_fishman_disease_to_fishman_quirk"><![CDATA[...]]></entry>
+	<entry id="lumi+str_bark_stress_fishman_disease"><![CDATA[...]]></entry>
+	<entry id="lumi+str_bark_stress_fishman_quirk"><![CDATA[...]]></entry>
+	<entry id="lumi+str_monster_user_selected_targets_eyeball_capture"><![CDATA[...]]></entry>
+	<entry id="lumi+quirk_transition_kcc_swine_blood_to_kcc_blood_disease_default"><![CDATA[...]]></entry>
+	<entry id="lumi+quirk_transition_kcc_fungal_blood_to_kcc_blood_disease_default"><![CDATA[...]]></entry>
+	<entry id="lumi+quirk_transition_kcc_deep_blood_to_kcc_blood_disease_default"><![CDATA[...]]></entry>
+	<entry id="lumi+quirk_transition_kcc_eldritch_blood_to_kcc_blood_disease_default"><![CDATA[...]]></entry>
+	<entry id="lumi+quirk_transition_fishman_disease_to_kcc_blood_disease_default"><![CDATA[...]]></entry>
+	<entry id="lumi+quirk_transition_fishman_quirk_to_kcc_blood_disease_default"><![CDATA[...]]></entry>
+	<entry id="lumi+quirk_transition_watched_to_kcc_blood_disease_default"><![CDATA[...]]></entry>
+	<entry id="lumi+quirk_transition_watched_evolved_to_kcc_blood_disease_default"><![CDATA[...]]></entry>
+	
+    <entry id="lumi+str_flashback_bark_bogatyr_tene"><![CDATA[...]]></entry>
+	
+   <entry id="lumi+trigger_curio_quirk_insane"><![CDATA[...]]></entry>
+   <entry id="lumi+trigger_curio_quirk_insane"><![CDATA[...]]></entry>
+   <entry id="lumi+trigger_curio_quirk_insane"><![CDATA[...]]></entry>
+ 	<entry id="lumi+str_buff_random_party_member_inspiring_ship"><![CDATA[...]]></entry>
+	<entry id="lumi+str_comment_ally_hit_inspiring_ship"><![CDATA[...]]></entry>
+	<entry id="lumi+str_comment_ally_attack_missed_inspiring_ship"><![CDATA[...]]></entry>  
+	<entry id="lumi+str_buff_party_ship_traumatized"><![CDATA[...]]></entry>
+	<entry id="lumi+str_stress_heal_self_ship_traumatized"><![CDATA[...]]></entry>
+	<entry id="lumi+str_stress_heal_self_taira_blessing"><![CDATA[{colour_start|the_fallen}我要报仇！{colour_end}]]></entry>
+	<entry id="lumi+str_stress_heal_self_taira_blessing"><![CDATA[{colour_start|the_fallen}这猪比源氏还脏{colour_end}]]></entry>
+	<entry id="lumi+str_stress_heal_self_taira_blessing"><![CDATA[...?]]></entry>	
+	<entry id="lumi+str_monster_attack_bozu_nothing"><![CDATA[...?]]></entry>
+	<entry id="lumi+str_monster_attack_catfish_wave"><![CDATA[...]]></entry>
+	<entry id="lumi+str_monster_attack_catfish_lunge"><![CDATA[...]]></entry>
+    <entry id="lumi+str_monster_attack_yurei_free"><![CDATA[...]]></entry>
+	<entry id="lumi+str_monster_attack_lion_cry"><![CDATA[...]]></entry>
+	<entry id="lumi+str_monster_user_selected_targets_lion_roar"><![CDATA[...]]></entry>
+
+	<entry id="lumi+str_cook_supply"><![CDATA[...]]></entry>
+    <entry id="lumi+str_cook_overfed"><![CDATA[...]]></entry>
+	
+	<entry id="lumi+notbm_bark_missing_record"><![CDATA[...]]></entry>
+	
+	<entry id="lumi+str_monster_user_selected_targets_prophet_prophecy"><![CDATA[!!!]]></entry>
+	
+    <entry id="lumi+Apo_Apoc_Texts"><![CDATA[...]]></entry>
+    <entry id="lumi+Apo_Apoc_Texts"><![CDATA[...]]></entry>
+    <entry id="lumi+Apo_Apoc_Texts"><![CDATA[...]]></entry>
+    <entry id="lumi+Apo_Apoc_Texts"><![CDATA[...]]></entry>
+    <entry id="lumi+Apo_Apoc_Texts"><![CDATA[*irritated glare*]]></entry>
+
+	<entry id="lumi+str_stress_heal_self_cho_portal_unstabilized"><![CDATA[...]]></entry>
+	<entry id="lumi+str_stress_heal_self_cho_portal_empyreal_ward"><![CDATA[...]]></entry>
+	<entry id="lumi+str_stress_heal_self_cho_portal_iron_defense"><![CDATA[...]]></entry>
+	<entry id="lumi+str_mark_self_cho_portal_spiteful"><![CDATA[...]]></entry>
+	<entry id="lumi+str_stress_heal_self_cho_portal_spiteful"><![CDATA[...]]></entry>
+	<entry id="lumi+str_buff_random_party_member_cho_portal_spiteful"><![CDATA[...]]></entry>
+	<entry id="lumi+str_heal_self_cho_portal_morphing"><![CDATA[...]]></entry>
+	<entry id="lumi+str_stress_heal_party_cho_portal_shantyman"><![CDATA[...]]></entry>
+	<entry id="lumi+str_comment_self_missed_cho_doot_elusive"><![CDATA[...]]></entry>
+    <entry id="lumi+str_control_before_turn_drowned_doot"><![CDATA[...]]></entry>
+    <entry id="lumi+str_control_return_drowned_doot"><![CDATA[...]]></entry>
+	<entry id="lumi+quirk_transition_cho_portal_unstable_to_cho_portal_unstabilized"><![CDATA[...]]></entry>
+	<entry id="lumi+quirk_transition_cho_portal_unstabilized_to_cho_portal_unstable"><![CDATA[...]]></entry>
+	<entry id="lumi+quirk_transition_cho_portal_metamorphed_to_cho_portal_morphing"><![CDATA[...]]></entry>
+	<entry id="lumi+quirk_transition_cho_portal_morphing_to_cho_portal_metamorphed"><![CDATA[...]]></entry>
+	<entry id="lumi+quirk_transition_cho_portal_empyreal_resistance_to_cho_portal_empyreal_ward"><![CDATA[...]]></entry>
+	<entry id="lumi+quirk_transition_cho_portal_empyreal_ward_to_cho_portal_empyreal_resistance"><![CDATA[...]]></entry>
+	<entry id="lumi+str_buff_random_party_member_cho_portal_inspiring"><![CDATA[...]]></entry>
+	<entry id="lumi+str_buff_random_party_member_cho_portal_spiteful"><![CDATA[...]]></entry>	
+	
+    <entry id="lumi+trigger_curio_quirk_artistic"><![CDATA[...]]></entry>	
+    <entry id="lumi+str_change_pos_fwd_eager_to_fight"><![CDATA[...]]></entry>	
+    <entry id="lumi+str_ignore_command_imposter_syndrome"><![CDATA[...]]></entry>	
+    <entry id="lumi+str_change_pos_back_quick_to_run"><![CDATA[...]]></entry>	
+    <entry id="lumi+str_attack_friendly_negligent"><![CDATA[...]]></entry>	
+    <entry id="lumi+str_stress_heal_party_cheerful"><![CDATA[...]]></entry>		
+    <entry id="lumi+str_bark_stress_gloomy"><![CDATA[...]]></entry>	
+    <entry id="lumi+str_mark_self_prowler"><![CDATA[...]]></entry>		
+    <entry id="lumi+str_mark_self_boastful"><![CDATA[...]]></entry>			
+    <entry id="lumi+str_stress_heal_self_optimist"><![CDATA[...]]></entry>	
+    <entry id="lumi+str_stress_heal_self_pessimist"><![CDATA[...]]></entry>	
+    <entry id="lumi+str_block_combat_retreat_arrogant"><![CDATA[...]]></entry>	
+    <entry id="lumi+str_block_move_stubborn"><![CDATA[...]]></entry>	
+    <entry id="lumi+str_block_heal_superstitious"><![CDATA[...]]></entry>	
+    <entry id="lumi+str_block_buff_uninspired"><![CDATA[...]]></entry>
+    <entry id="lumi+str_random_command_rebellious"><![CDATA[...]]></entry>	
+    <entry id="lumi+str_stress_heal_self_bipolar"><![CDATA[...]]></entry>	
+    <entry id="lumi+str_mark_self_bipolar"><![CDATA[...]]></entry>		
+    <entry id="lumi+str_consume_item_filcher"><![CDATA[...]]></entry>	
+    <entry id="lumi+trigger_curio_quirk_gluttonous"><![CDATA[...]]></entry>	
+    <entry id="lumi+str_mark_self_influx"><![CDATA[CONTACT SHAY IF YOU'RE READING THIS]]></entry>	
+    <entry id="lumi+str_ignore_command_mind_rot"><![CDATA[...]]></entry>			
+    <entry id="lumi+str_mark_self_paroxysm"><![CDATA[...]]></entry>			
+    <entry id="lumi+str_mark_self_pneumonia"><![CDATA[...]]></entry>	
+    <entry id="lumi+str_attack_friendly_psychosis"><![CDATA[...]]></entry>		
+    <entry id="lumi+str_bark_stress_tongue_tie"><![CDATA[h]]></entry>	
+    <entry id="lumi+str_mark_self_dancing_plague"><![CDATA[...]]></entry>			
+	
+    <entry id="lumi+trigger_curio_quirk_thief"><![CDATA[...]]></entry>
+    <entry id="lumi+str_random_command_dumb"><![CDATA[...]]></entry>
+    <entry id="lumi+str_attack_friendly_homicidal"><![CDATA[...]]></entry>
+    <entry id="lumi+str_stress_heal_party_motivational"><![CDATA[...]]></entry>
+    <entry id="lumi+str_stress_heal_self_protagonist"><![CDATA[...]]></entry>
+
+	<entry id="lumi+str_change_pos_cho_nausea"><![CDATA[...]]></entry>
+	<entry id="lumi+str_ignore_command_cho_nausea"><![CDATA[...]]></entry>
+	<entry id="lumi+str_bark_stress_cho_nausea"><![CDATA[...]]></entry>
+	<entry id="lumi+str_mark_self_cho_nausea"><![CDATA[...]]></entry>
+
+	<entry id="lumi+blix_bad_bark"><![CDATA[...]]></entry>
+	<entry id="lumi+blix_bad_bark_eye"><![CDATA[...]]></entry>
+	<entry id="lumi+blix_good_bonus"><![CDATA[...]]></entry>
+	<entry id="lumi+blix_good_refresh"><![CDATA[...]]></entry>
+	<entry id="lumi+succ_bark_PYG_target"><![CDATA[...]]></entry>
+
+	<entry id="lumi+str_block_camping_meal_VV_quirk_1"><![CDATA[{colour_start|voivode_colour}...{colour_end}]]></entry>
+    <entry id="lumi+str_block_camping_meal_VV_quirk_Rage"><![CDATA[{colour_start|voivode_colour}...{colour_end}]]></entry>
+	<entry id="lumi+str_block_camping_meal_VV_quirk_2"><![CDATA[{colour_start|voivode_colour}...{colour_end}]]></entry>
+    <entry id="lumi+str_block_camping_meal_VV_quirk_Rage"><![CDATA[{colour_start|voivode_colour}...{colour_end}]]></entry>
+    <entry id="lumi+str_bark_stress_VV_quirk_1"><![CDATA[{colour_start|voivode_colour}...{colour_end}]]></entry>
+    <entry id="lumi+str_bark_stress_VV_quirk_Rage"><![CDATA[{colour_start|voivode_colour}...{colour_end}]]></entry>
+	<entry id="lumi+str_bark_stress_VV_quirk_2"><![CDATA[{colour_start|voivode_colour}...{colour_end}]]></entry>
+	<entry id="lumi+str_heal_self_VV_quirk_Rage"><![CDATA[{colour_start|voivode_colour}...{colour_end}]]></entry>
+	<entry id="lumi+str_stress_heal_self_VV_quirk_Rage"><![CDATA[{colour_start|voivode_colour}...{colour_end}]]></entry>
+	<entry id="lumi+str_block_heal_VV_quirk_Rage"><![CDATA[{colour_start|voivode_colour}...{colour_end}]]></entry>
+	<entry id="lumi+str_random_command_VV_quirk_Rage"><![CDATA[{colour_start|voivode_colour}...{colour_end}]]></entry>
+    <entry id="lumi+str_comment_curio_interaction_VV_quirk_Rage"><![CDATA[{colour_start|voivode_colour}...{colour_end}]]></entry>
+	<entry id="lumi+str_comment_move_VV_quirk_Rage"><![CDATA[{colour_start|voivode_colour}...{colour_end}]]></entry>
+	<entry id="lumi+str_comment_self_hit_VV_quirk_Rage"><![CDATA[{colour_start|voivode_colour}...{colour_end}]]></entry>
+	<entry id="lumi+str_comment_ally_hit_VV_quirk_Rage"><![CDATA[{{colour_start|voivode_colour}...{colour_end}]]></entry>
+	<entry id="lumi+trigger_curio_VV_quirk_Rage"><![CDATA[{colour_start|voivode_colour}...{colour_end}]]></entry>
+	<entry id="lumi+trigger_curio_VV_quirk_2"><![CDATA[{colour_start|voivode_colour}...{colour_end}]]></entry>
+    <entry id="lumi+trigger_curio_VV_quirk_1"><![CDATA[{colour_start|voivode_colour}...{colour_end}]]></entry>
+	<entry id="lumi+Shadowplay_bark_target"><![CDATA[...]]></entry>
+
+	<entry id="lumi+str_monster_attack_hungry_eyes"><![CDATA[...]]></entry>
+	
+    <entry id="lumi+str_control_before_turn_succubus"><![CDATA[...]]></entry>
+    <entry id="lumi+str_control_return_succubus"><![CDATA[...]]></entry>	
+	
+	<entry id="lumi+str_attack_friendly_spice_addiction"><![CDATA[...]]></entry>
+	<entry id="lumi+str_consume_item_spice_addiction"><![CDATA[...]]></entry>
+
+	<entry id="lumi+quirk_transition_wos_quirk_1_to_wos_quirk_2"><![CDATA[...]]></entry>
+  	<entry id="lumi+quirk_transition_wos_quirk_2_to_wos_quirk_3"><![CDATA[...]]></entry>
+	<entry id="lumi+quirk_transition_wos_quirk_3_to_wos_quirk_4"><![CDATA[...]]></entry>
+	<entry id="lumi+quirk_transition_wos_quirk_4_to_wos_quirk_3"><![CDATA[...]]></entry>
+	<entry id="lumi+comic_bark"><![CDATA[...]]></entry>
+	<entry id="lumi+comic_bark_quirk"><![CDATA[...]]></entry>
+	<entry id="lumi+bark_praise_sun"><![CDATA[...]]></entry>
+	
+	<entry id="lumi+str_monster_skill_roaming_cultist_bark_1"><![CDATA[...]]></entry>
+	
+	<entry id="lumi+quirk_transition_sels_mind_corruption_I_to_sels_mind_corruption_II"><![CDATA[...]]></entry>
+	<entry id="lumi+quirk_transition_sels_mind_corruption_II_to_sels_mind_corruption_III"><![CDATA[...]]></entry>	
+	<entry id="lumi+sels_clan_leader_insult_barks"><![CDATA[...]]></entry>
+	<entry id="lumi+str_control_before_turn_mind_collector"><![CDATA[...]]></entry>
+	<entry id="lumi+str_control_return_mind_collector"><![CDATA[...]]></entry>	
+	
+    <entry id="lumi+quirk_transition_disease_fungal_passive_to_fungal_active"><![CDATA[...]]></entry>
+
+	<entry id="lumi+str_attack_friendly_pet_cemetery_quirk_04"><![CDATA[...]]></entry>
+ 	<entry id="lumi+str_attack_friendly_pet_cemetery_quirk_08"><![CDATA[...]]></entry>
+   <entry id="lumi+str_bark_pets_estate_flower_bouquet"><![CDATA[...]]></entry>
+	<entry id="lumi+bark_pets_estate_flower_dead"><![CDATA[...]]></entry>
+	<entry id="lumi+bark_pets_estate_flower_burned"><![CDATA[...]]></entry>
+
+	<entry id="lumi+HARL_bark_love"><![CDATA[...]]></entry>
+	<entry id="lumi+HARL_bark_cooties"><![CDATA[...]]></entry>
+	<entry id="lumi+HARL_bark_warts"><![CDATA[...]]></entry>
+	<entry id="lumi+bark_pets_supply_crab_meat"><![CDATA[...]]></entry>
+	
+	<entry id="lumi+pica_bark_trigger_1"><![CDATA[...]]></entry>
+	<entry id="lumi+pica_bark_trigger_2"><![CDATA[...]]></entry>
+	
+	<entry id="lumi+bark_sw_smoke_bomb"><![CDATA[...]]></entry>
+	
+	<entry id="lumi+resc_drink_barrel_1"><![CDATA[...]]></entry>
+
+	<entry id="lumi+pets_bark_trigger_1"><![CDATA[...]]></entry>
+	<entry id="lumi+pets_bark_trigger_2"><![CDATA[...]]></entry>
+	<entry id="lumi+pets_bark_trigger_3"><![CDATA[...]]></entry>
+	<entry id="lumi+pets_bark_trigger_4"><![CDATA[...]]></entry>	
+	
+	<entry id="lumi+barb_ale_item_3"><![CDATA[...]]></entry>
+	<entry id="lumi+barb_ale_item_2"><![CDATA[...]]></entry>
+	<entry id="lumi+barb_ale_item_1"><![CDATA[...]]></entry>	
+	
+    <entry id="lumi+str_comment_ally_hit_flesh_tank"><![CDATA[...]]></entry>
+    <entry id="lumi+str_stress_heal_party_flesh_purity"><![CDATA[...]]></entry>
+    <entry id="lumi+str_stress_heal_self_flesh_joker"><![CDATA[...]]></entry>
+    <entry id="lumi+str_buff_random_party_member_flesh_soother"><![CDATA[...]]></entry>
+    <entry id="lumi+str_buff_random_party_member_flesh_vexing"><![CDATA[...]]></entry>
+
+    <entry id="lumi+str_attack_friendly_flesh_rot"><![CDATA[{colour_start|bleed}...{colour_end}]]></entry>
+    <entry id="lumi+str_random_command_flesh_rot"><![CDATA[...]]></entry>
+    <entry id="lumi+str_stress_heal_self_flesh_rot"><![CDATA[...]]></entry>
+    <entry id="lumi+str_stress_heal_self_flesh_rot"><![CDATA[...]]></entry>	
+    <entry id="lumi+str_heal_self_flesh_rot"><![CDATA[...]]></entry>
+    <entry id="lumi+str_comment_ally_attack_hit_flesh_rot"><![CDATA[{colour_start|set_title}...{colour_end}]]></entry>	
+    <entry id="lumi+str_comment_ally_attack_missed_flesh_rot"><![CDATA[{colour_start|set_title}...{colour_end}]]></entry>
+
+	<entry id="lumi+str_buff_random_party_member_skill_mastery"><![CDATA[...]]></entry>
+	<entry id="lumi+str_buff_random_party_member_skill_mastery"><![CDATA[...]]></entry>		
+	<entry id="lumi+trigger_curio_quirk_scarlet_bloodrage"><![CDATA[...]]></entry>
+	<entry id="lumi+trigger_curio_quirk_scarlet_bloodrage_B"><![CDATA[...]]></entry>
+	<entry id="lumi+trigger_curio_quirk_scarlet_toughness"><![CDATA[...]]></entry>
+	<entry id="lumi+trigger_curio_quirk_scarlet_dexterity"><![CDATA[...]]></entry>
+	<entry id="lumi+trigger_curio_quirk_scarlet_sight"><![CDATA[...]]></entry>
+	<entry id="lumi+trigger_curio_quirk_scarlet_healing"><![CDATA[...]]></entry>
+	<entry id="lumi+trigger_curio_quirk_scarlet_protection"><![CDATA[...]]></entry>
+	<entry id="lumi+trigger_curio_quirk_scarlet_strength"><![CDATA[...]]></entry>
+	<entry id="lumi+trigger_curio_quirk_scarlet_finesse"><![CDATA[...]]></entry>
+	<entry id="lumi+trigger_curio_quirk_scarlet_toxicity"><![CDATA[...]]></entry>
+	<entry id="lumi+trigger_curio_quirk_scarlet_smarts"><![CDATA[...]]></entry>
+	<entry id="lumi+trigger_curio_quirk_red_corruption"><![CDATA[...]]></entry>
+	<entry id="lumi+trigger_curio_quirk_bloodthirsty"><![CDATA[...]]></entry>
+	<entry id="lumi+trigger_curio_quirk_bloodthirsty"><![CDATA[...]]></entry>
+	<entry id="lumi+str_buff_random_party_member_scarlet_bloodrage_evo"><![CDATA[{colour_start|ancestral}...{colour_end}]]></entry>
+	<entry id="lumi+str_buff_random_party_member_scarlet_bloodlight_evo"><![CDATA[{colour_start|ancestral}...{colour_end}]]></entry>
+	<entry id="lumi+str_buff_random_party_member_scarlet_resilience_evo"><![CDATA[{colour_start|ancestral}...{colour_end}]]></entry>
+	<entry id="lumi+str_buff_random_party_member_scarlet_agility_evo"><![CDATA[{colour_start|ancestral}...{colour_end}]]></entry>
+	<entry id="lumi+str_buff_random_party_member_scarlet_sight_evo"><![CDATA[{colour_start|ancestral}...{colour_end}]]></entry>
+	<entry id="lumi+str_buff_random_party_member_scarlet_healing_evo"><![CDATA[{colour_start|ancestral}...{colour_end}]]></entry>
+	<entry id="lumi+str_buff_random_party_member_scarlet_protection_evo"><![CDATA[{colour_start|ancestral}...{colour_end}]]></entry>
+	<entry id="lumi+str_buff_random_party_member_scarlet_strength_evo"><![CDATA[{colour_start|ancestral}...{colour_end}]]></entry>
+	<entry id="lumi+str_buff_random_party_member_scarlet_piercing_evo"><![CDATA[{colour_start|ancestral}...{colour_end}]]></entry>
+	<entry id="lumi+str_buff_random_party_member_scarlet_finesse_evo"><![CDATA[{colour_start|ancestral}...{colour_end}]]></entry>
+	<entry id="lumi+str_buff_random_party_member_scarlet_toxicity_evo"><![CDATA[{colour_start|ancestral}...{colour_end}]]></entry>
+	<entry id="lumi+str_buff_party_scarlet_protection_evo"><![CDATA[{colour_start|notable}...{colour_end}]]></entry>
+	<entry id="lumi+str_heal_self_scarlet_healing_evo"><![CDATA[{colour_start|notable}...{colour_end}]]></entry>
+	<entry id="lumi+str_stress_heal_self_scarlet_bloodrage_evo"><![CDATA[...]]></entry>
+	<entry id="lumi+str_stress_heal_self_scarlet_bloodlight_evo"><![CDATA[...]]></entry>
+	<entry id="lumi+str_stress_heal_self_scarlet_resilience_evo"><![CDATA[...]]></entry>
+	<entry id="lumi+str_stress_heal_self_scarlet_agility_evo"><![CDATA[...]]></entry>
+	<entry id="lumi+str_stress_heal_self_scarlet_healing_evo"><![CDATA[...]]></entry>
+	<entry id="lumi+str_stress_heal_self_scarlet_protection_evo"><![CDATA[...]]></entry>
+	<entry id="lumi+str_stress_heal_self_scarlet_sight_evo"><![CDATA[...]]></entry>
+	<entry id="lumi+str_stress_heal_self_scarlet_toxicity_evo"><![CDATA[...]]></entry>
+	<entry id="lumi+str_stress_heal_party_scarlet_bloodrage_evo"><![CDATA[...]]></entry>
+	<entry id="lumi+str_stress_heal_party_scarlet_toxicity_evo"><![CDATA[...]]></entry>
+	<entry id="lumi+str_buff_random_party_member_scarlet_healing_B"><![CDATA[{colour_start|notable}...{colour_end}]]></entry>
+	<entry id="lumi+shard_blight_bark"><![CDATA[...]]></entry>
+	
+	<entry id="lumi+quirk_transition_sels_destruction_rank_1_to_sels_destruction_rank_2"><![CDATA[...]]></entry>
+	<entry id="lumi+quirk_transition_sels_destruction_rank_1_to_sels_destruction_rank_2"><![CDATA[...]]></entry>
+	<entry id="lumi+quirk_transition_sels_destruction_rank_2_to_sels_destruction_rank_3"><![CDATA[...]]></entry>
+	<entry id="lumi+quirk_transition_sels_destruction_rank_2_to_sels_destruction_rank_3"><![CDATA[...]]></entry>
+	<entry id="lumi+quirk_transition_sels_destruction_rank_3_to_sels_destruction_rank_4"><![CDATA[...]]></entry>
+	<entry id="lumi+quirk_transition_sels_destruction_rank_3_to_sels_destruction_rank_4"><![CDATA[...]]></entry>
+	<entry id="lumi+quirk_transition_sels_conjuration_rank_1_to_sels_conjuration_rank_2"><![CDATA[...]]></entry>
+	<entry id="lumi+quirk_transition_sels_conjuration_rank_1_to_sels_conjuration_rank_2"><![CDATA[...]]></entry>
+	<entry id="lumi+quirk_transition_sels_conjuration_rank_2_to_sels_conjuration_rank_3"><![CDATA[...]]></entry>
+	<entry id="lumi+quirk_transition_sels_conjuration_rank_2_to_sels_conjuration_rank_3"><![CDATA[...]]></entry>
+	<entry id="lumi+quirk_transition_sels_conjuration_rank_3_to_sels_conjuration_rank_4"><![CDATA[...]]></entry>
+	<entry id="lumi+quirk_transition_sels_conjuration_rank_3_to_sels_conjuration_rank_4"><![CDATA[...]]></entry>
+	<entry id="lumi+quirk_transition_sels_restoration_rank_1_to_sels_restoration_rank_2"><![CDATA[...]]></entry>
+	<entry id="lumi+quirk_transition_sels_restoration_rank_1_to_sels_restoration_rank_2"><![CDATA[...]]></entry>
+	<entry id="lumi+quirk_transition_sels_restoration_rank_2_to_sels_restoration_rank_3"><![CDATA[...]]></entry>
+	<entry id="lumi+quirk_transition_sels_restoration_rank_2_to_sels_restoration_rank_3"><![CDATA[...]]></entry>
+	<entry id="lumi+quirk_transition_sels_restoration_rank_3_to_sels_restoration_rank_4"><![CDATA[...]]></entry>
+	<entry id="lumi+quirk_transition_sels_restoration_rank_3_to_sels_restoration_rank_4"><![CDATA[...]]></entry>
+	<entry id="lumi+quirk_transition_sels_vampiric_rank_1_to_sels_vampiric_rank_2"><![CDATA[...]]></entry>
+	<entry id="lumi+quirk_transition_sels_vampiric_rank_1_to_sels_vampiric_rank_2"><![CDATA[...]]></entry>
+	<entry id="lumi+quirk_transition_sels_vampiric_rank_2_to_sels_vampiric_rank_3"><![CDATA[...]]></entry>
+	<entry id="lumi+quirk_transition_sels_vampiric_rank_2_to_sels_vampiric_rank_3"><![CDATA[...]]></entry>
+	<entry id="lumi+quirk_transition_sels_vampiric_rank_3_to_sels_vampiric_rank_4"><![CDATA[...]]></entry>
+	<entry id="lumi+quirk_transition_sels_vampiric_rank_3_to_sels_vampiric_rank_4"><![CDATA[...]]></entry>
+	<entry id="lumi+quirk_transition_sels_alteration_rank_1_to_sels_alteration_rank_2"><![CDATA[...]]></entry>
+	<entry id="lumi+quirk_transition_sels_alteration_rank_1_to_sels_alteration_rank_2"><![CDATA[...]]></entry>
+	<entry id="lumi+quirk_transition_sels_alteration_rank_2_to_sels_alteration_rank_3"><![CDATA[...]]></entry>
+	<entry id="lumi+quirk_transition_sels_alteration_rank_2_to_sels_alteration_rank_3"><![CDATA[...]]></entry>
+	<entry id="lumi+quirk_transition_sels_alteration_rank_3_to_sels_alteration_rank_4"><![CDATA[...]]></entry>
+	<entry id="lumi+quirk_transition_sels_alteration_rank_3_to_sels_alteration_rank_4"><![CDATA[...]]></entry>
+	<entry id="lumi+quirk_transition_sels_illusion_rank_1_to_sels_illusion_rank_2"><![CDATA[...]]></entry>
+	<entry id="lumi+quirk_transition_sels_illusion_rank_1_to_sels_illusion_rank_2"><![CDATA[...]]></entry>
+	<entry id="lumi+quirk_transition_sels_illusion_rank_2_to_sels_illusion_rank_3"><![CDATA[...]]></entry>
+	<entry id="lumi+quirk_transition_sels_illusion_rank_2_to_sels_illusion_rank_3"><![CDATA[...]]></entry>
+	<entry id="lumi+quirk_transition_sels_illusion_rank_3_to_sels_illusion_rank_4"><![CDATA[...]]></entry>
+	<entry id="lumi+quirk_transition_sels_illusion_rank_3_to_sels_illusion_rank_4"><![CDATA[...]]></entry>
+	<entry id="lumi+quirk_transition_sels_mind_corruption_I_to_sels_mind_corruption_II"><![CDATA[...]]></entry>
+	<entry id="lumi+quirk_transition_sels_mind_corruption_I_to_sels_mind_corruption_II"><![CDATA[...]]></entry>
+	<entry id="lumi+quirk_transition_sels_mind_corruption_I_to_sels_mind_corruption_II"><![CDATA[...]]></entry>
+	<entry id="lumi+quirk_transition_sels_mind_corruption_II_to_sels_mind_corruption_III"><![CDATA[...]]></entry>
+	<entry id="lumi+quirk_transition_sels_mind_corruption_II_to_sels_mind_corruption_III"><![CDATA[...]]></entry>
+	<entry id="lumi+quirk_transition_sels_mind_corruption_II_to_sels_mind_corruption_III"><![CDATA[...]]></entry>
+	
+	<entry id="lumi+resc_drink_barrel_1"><![CDATA[...]]></entry>
+	
+	<entry id="lumi+quirk_transition_VV_quirk_1_to_vv_quirk_light"><![CDATA[{colour_start|voivode_colour}!!!{colour_end}]]></entry>
+	<entry id="lumi+quirk_transition_vv_quirk_light_to_VV_quirk_0"><![CDATA[{colour_start|virtue}...?{colour_end}]]></entry>
+	<entry id="lumi+VV_holywater_cleansing_bark_antivenom"><![CDATA[{colour_start|voivode_colour}...{colour_end}]]></entry>
+	<entry id="lumi+VV_holywater_cleansing_bark_laudanum"><![CDATA[{colour_start|voivode_colour}...{colour_end}]]></entry>
+	<entry id="lumi+quirk_transition_vv_quirk_light_to_VV_quirk_1"><![CDATA[{colour_start|voivode_colour...{colour_end}]]></entry>
+	<entry id="lumi+VV_holywater_cleansing_bark_0"><![CDATA[{colour_start|voivode_colour}!!!{colour_end}]]></entry>
+	<entry id="lumi+become_darkbrood_bark"><![CDATA[{colour_start|voivode_colour}...{colour_end}]]></entry>
+	<entry id="lumi+quirk_transition_VV_quirk_2_to_VV_quirk_1"><![CDATA[{colour_start|voivode_colour}!!!!!{colour_end}]]></entry>
+	<entry id="lumi+quirk_transition_VV_quirk_1_to_VV_quirk_2"><![CDATA[{colour_start|voivode_colour}...{colour_end}]]></entry>
+	<entry id="lumi+quirk_transition_VV_quirk_2_to_VV_quirk_Rage"><![CDATA[{colour_start|voivode_colour}...{colour_end}]]></entry>
+    <entry id="lumi+quirk_transition_VV_quirk_Rage_to_VV_quirk_2"><![CDATA[{colour_start|voivode_colour}...?{colour_end}]]></entry>
+	
+	<entry id="lumi+str_attack_friendly_reptilian_brain"><![CDATA[!!!]]></entry>	
+	
+	<entry id="lumi+str_si_tofu_attack"><![CDATA[?]]></entry>
+	<entry id="lumi+str_wave_dungeon_ship"><![CDATA[...]]></entry>
+	<entry id="lumi+str_wave_dungeon_town"><![CDATA[...]]></entry>
+	<entry id="lumi+str_wave_dungeon_town_wave"><![CDATA[...]]></entry>
+	
+  </language>
+
+</root>
+

@@ -1,0 +1,27 @@
+
+man_at_arms.sprite.heroic.png
+size: 2966,1131
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+background
+  rotate: false
+  xy: 2, 2
+  size: 1336, 1127
+  orig: 1336, 1127
+  offset: 0, 0
+  index: -1
+connerheor
+  rotate: true
+  xy: 1340, 425
+  size: 704, 1624
+  orig: 704, 1624
+  offset: 0, 0
+  index: -1
+halo
+  rotate: false
+  xy: 1340, 125
+  size: 309, 298
+  orig: 309, 298
+  offset: 0, 0
+  index: -1

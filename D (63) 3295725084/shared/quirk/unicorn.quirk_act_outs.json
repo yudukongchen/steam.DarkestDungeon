@@ -1,0 +1,33 @@
+{
+   "quirk_act_outs":
+   [
+      {
+         "quirk_id" : "unicorn_Gem",
+         "combat_start_turn_act_outs":
+         [
+		    { "id": "nothing", "data": { "number_value": 0.0, "string_value": "" }, "chance": 0},
+            { "id": "mark_self", "data": { "number_value": 0.0,"string_value": "unicorn_Gem_buff" }, "chance": 100}
+         ],
+         "reaction_act_outs":
+         [
+            { "id": "comment_ally_hit", "data":{ "effect": "unicorn_Gem_heal" }, "chance": 0.67},
+            { "id": "comment_self_hit", "data":{ "effect": "unicorn_dmgD1" }, "chance": 0.67}
+         ]
+      },
+      {
+         "quirk_id" : "unicorn_Gem_b",
+         "reaction_act_outs":
+         [
+            { "id": "comment_ally_hit", "data":{ "effect": "unicorn_Gem_heal" }, "chance": 0.67},
+            { "id": "comment_self_hit", "data":{ "effect": "unicorn_dmgD1" }, "chance": 0.67}
+         ]
+      },
+	  {
+         "quirk_id" : "unicorn_vow",
+         "reaction_act_outs":
+         [
+            { "id": "comment_ally_attack_hit", "data":{ "effect": "unicorn_Gem_atk" }, "chance": 0.25}
+         ]
+      }
+   ]
+}

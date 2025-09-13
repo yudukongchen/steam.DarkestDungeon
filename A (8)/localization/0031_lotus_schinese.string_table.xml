@@ -1,0 +1,238 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+ <language id="schinese">
+
+	<entry id="hero_class_name_lotus"><![CDATA[莲华]]></entry>
+
+	<entry id="action_verbose_body_guild_lotus"><![CDATA[莲华是行走的兵器，从小她就接受严酷的训练为国家执行暗杀任务。战争为父，钢铁为母，暴力是她唯一的归宿。]]></entry>
+    <entry id="action_verbose_body_blacksmith_lotus"><![CDATA[飞刀是莲华展现她杀戮艺术的首选工具，精致的工艺被赋予短暂的生命。武器对她而言仅仅是展现天赋和本能的工具。]]></entry>
+    <entry id="action_verbose_body_camping_trainer_lotus"><![CDATA[尽管她是一名独行专家，但莲华也懂得团体的力量。在屠杀的旅途中，同伴如同锻造出的装备一样能派上用场。]]></entry>	
+
+	<entry id="town_event_title_first_lotus"><![CDATA[外来干预]]></entry>
+	<entry id="town_event_description_first_lotus"><![CDATA[一位来自远方的代表已经抵达，她带着对腐败蔓延的担忧以及迅速结束腐败的信念。]]></entry>
+	<entry id="town_event_title_gourmets"><![CDATA[放出消息]]></entry>
+	<entry id="town_event_description_gourmets"><![CDATA[夜里人头攒动。你们或烤面包，或写律法，当对你们说:密谋不可不查，勾结不可不报。]]></entry>
+
+	<entry id="str_inventory_title_trinketlotus_sorc_boots"><![CDATA[法师之靴]]></entry>
+	<entry id="str_inventory_title_trinketlotus_veil"><![CDATA[女妖的面纱]]></entry>
+	<entry id="str_inventory_title_trinketlotus_book"><![CDATA[莫雷洛秘典]]></entry>
+	<entry id="str_inventory_title_trinketlotus_hourglass"><![CDATA[中娅沙漏]]></entry>
+	<entry id="str_inventory_title_trinketlotus_soulstealer"><![CDATA[梅贾的窃魂卷]]></entry>
+	<entry id="str_inventory_set_title_cc_lotus"><![CDATA[“诺克萨斯向你问好。”]]></entry>
+	<entry id="str_inventory_title_trinketlotus_gunblade"><![CDATA[海克斯科技枪刃]]></entry>
+	<entry id="str_inventory_title_trinketlotus_deathcap"><![CDATA[灭世者的死亡之帽]]></entry>
+	<entry id="str_inventory_title_trinketlotus_heart"><![CDATA[冰霜之心]]></entry>
+	<entry id="str_inventory_title_trinketlotus_head"><![CDATA[卡特琳娜的头颅]]></entry>
+	<entry id="str_inventory_title_trinketlotus_duskblade"><![CDATA[德拉克萨的暮刃]]></entry>
+
+    <entry id="combat_skill_name_lotus_sinister_steel"><![CDATA[不祥之刃]]></entry>
+    <entry id="combat_skill_name_lotus_shunpo"><![CDATA[瞬步]]></entry>
+    <entry id="combat_skill_name_lotus_bouncing_blade"><![CDATA[弹射之刃]]></entry>
+    <entry id="combat_skill_name_lotus_killer_instincts"><![CDATA[杀手本能]]></entry>
+    <entry id="combat_skill_name_lotus_death_lotus"><![CDATA[死亡莲华]]></entry>
+    <entry id="combat_skill_name_lotus_noxian_mutagen"><![CDATA[腐败药水]]></entry>
+    <entry id="combat_skill_name_lotus_red_potion"><![CDATA[生命药水]]></entry>
+    <entry id="combat_skill_name_lotus_move"><![CDATA[移动]]></entry>
+    <entry id="upgrade_tree_name_lotus.sinister_steel"><![CDATA[不祥之刃]]></entry>
+    <entry id="upgrade_tree_name_lotus.shunpo"><![CDATA[瞬步]]></entry>
+    <entry id="upgrade_tree_name_lotus.bouncing_blade"><![CDATA[弹射之刃]]></entry>
+    <entry id="upgrade_tree_name_lotus.killer_instincts"><![CDATA[杀手本能]]></entry>
+    <entry id="upgrade_tree_name_lotus.death_lotus"><![CDATA[死亡莲华]]></entry>
+    <entry id="upgrade_tree_name_lotus.noxian_mutagen"><![CDATA[腐败药水]]></entry>
+    <entry id="upgrade_tree_name_lotus.red_potion"><![CDATA[生命药水]]></entry>
+
+    <entry id="camping_skill_name_lotus_black_ops"><![CDATA[绝密指令]]></entry>
+    <entry id="camping_skill_name_lotus_green_ward"><![CDATA[侦查守卫]]></entry>
+    <entry id="camping_skill_name_lotus_pink_ward"><![CDATA[真视守卫]]></entry>
+    <entry id="camping_skill_name_lotus_encourage"><![CDATA[鼓舞]]></entry>
+    <entry id="camping_skill_name_lotus_first_aid"><![CDATA[处理伤口]]></entry>
+    <entry id="camping_skill_name_lotus_useful_fool"><![CDATA[忠诚仆从]]></entry>
+    <entry id="camping_skill_name_lotus_known_weaknesses"><![CDATA[洞察弱点]]></entry>
+	
+	<entry id="lotus_weapon_0"><![CDATA[石制飞刀]]></entry>
+    <entry id="lotus_weapon_1"><![CDATA[钢制飞刀]]></entry>
+    <entry id="lotus_weapon_2"><![CDATA[捕食者之刃]]></entry>
+    <entry id="lotus_weapon_3"><![CDATA[冥火之刃]]></entry>
+    <entry id="lotus_weapon_4"><![CDATA[“猩红女郎”]]></entry>
+    <entry id="upgrade_tree_name_lotus.weapon"><![CDATA[飞刀]]></entry>
+
+    <entry id="lotus_armour_0"><![CDATA[简单皮衣]]></entry>
+    <entry id="lotus_armour_1"><![CDATA[护垫皮衣]]></entry>
+    <entry id="lotus_armour_2"><![CDATA[定制皮衣]]></entry>
+    <entry id="lotus_armour_3"><![CDATA[强化皮衣]]></entry>
+    <entry id="lotus_armour_4"><![CDATA[“卡戎的冥思”]]></entry>
+    <entry id="upgrade_tree_name_lotus.armour"><![CDATA[皮衣]]></entry>
+
+    <entry id="actor_mode_name_nolotusing"><![CDATA[反击]]></entry>
+    <entry id="actor_mode_name_lotusing"><![CDATA[莲华]]></entry>
+    <entry id="str_skill_mode_info_nolotusing"><![CDATA[{colour_start|specificclass}反击: {colour_end}]]></entry>
+    <entry id="str_skill_mode_info_lotusing"><![CDATA[{colour_start|specificclass}莲华: {colour_end}]]></entry>
+	<entry id="buff_rule_data_tooltip_nolotusing"><![CDATA[反击]]></entry>
+	<entry id="buff_rule_data_tooltip_lotusing"><![CDATA[莲华]]></entry>
+	<entry id="buff_rule_tooltip_in_mode_false"><![CDATA[{?string1}%s 不在{?string}%s模式时]]></entry>
+
+	<entry id="effect_tooltip_target_enemy_group"><![CDATA[{colour_start|buff}敌方全体: {colour_end}]]></entry>
+    <entry id="buff_bsrc_notspecified"><![CDATA[]]></entry>
+  <entry id="buff_stat_tooltip_hp_dot_poison_amount_percent"><![CDATA[%+d%% {colour_start|blight}腐蚀{colour_end}伤害]]></entry>
+	<entry id="buff_stat_tooltip_hp_dot_bleed_amount_percent"><![CDATA[%+d%% {colour_start|bleed}流血{colour_end}伤害]]></entry>
+	<entry id="buff_stat_tooltip_hp_heal_dot_amount_percent"><![CDATA[%+d%% {colour_start|healhp}愈合{colour_end}效果]]></entry>
+	<entry id="buff_stat_tooltip_hp_heal_dot_duration_percent"><![CDATA[%+d%% {colour_start|healhp}愈合{colour_end}持续时间]]></entry>
+	<entry id="buff_stat_tooltip_hp_heal_dot_amount_received_percent"><![CDATA[%+d%% 所受{colour_start|healhp}愈合{colour_end}效果]]></entry>
+	<entry id="buff_stat_tooltip_hp_heal_dot_duration_received_percent"><![CDATA[%+d%% 所受{colour_start|healhp}愈合{colour_end}持续时间]]></entry>
+	<entry id="buff_rule_data_tooltip_maincourse"><![CDATA[主菜]]></entry>
+	<entry id="buff_rule_data_tooltip_butcher"><![CDATA[屠夫切割]]></entry>
+    <entry id="str_quirk_name_mutagen"><![CDATA[腐败药水]]></entry>
+    <entry id="str_quirk_name_killing_machine"><![CDATA[杀戮机器]]></entry>
+	<entry id="buff_rule_data_tooltip_binge"><![CDATA[过饱]]></entry>	
+
+	<entry id="buff_stat_tooltip_upgrade_discount_lotus_sinister_steel_tt"><![CDATA[必定暴击 对{colour_start|bleed}标记{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_lotus_ss_champ_tt"><![CDATA[{colour_start|notable}冠军: {colour_end} {colour_start|blight}腐蚀敌方全体{colour_end} {colour_start|skill_unselectable}(130%% 基础概率){colour_end} 3伤害/回合 持续3回合]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_lotus_shunpo_tt"><![CDATA[{colour_start|notable}下一次击杀: {colour_end}获得一个新回合]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_lotus_head_TT"><![CDATA[{colour_start|notable}下一次击杀: {colour_end}获得一个新回合]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_lotus_heart_TT"><![CDATA[{colour_start|notable}命中时: {colour_end}获得一个新回合]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_lotus_BB_Champ_tt"><![CDATA[{colour_start|notable}攻击命中: {colour_end}获得一个新回合{colour_start|skill_unselectable}(7%%){colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_lotus_hourglass_TT"><![CDATA[{colour_start|notable}攻击命中: {colour_end}获得一个新回合{colour_start|skill_unselectable}(10%%){colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_lotus_da_tt"><![CDATA[每命中一名敌人 +8压力]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_lotus_db_tt"><![CDATA[每命中一名敌人 -7%最大生命(效果持续到扎营)]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_lotus_free_action_TT"><![CDATA[{colour_start|notable}不结束回合{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_TT_MCourse_FinalBlight_2"><![CDATA[敌方全体: 
+	{colour_start|blight}腐蚀{colour_end} {colour_start|skill_unselectable}(100%% 基础概率){colour_end}
+	7伤害/回合 持续1回合]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_TT_MCourse_FinalBlight_3"><![CDATA[敌方全体: 
+	{colour_start|blight}腐蚀{colour_end} {colour_start|skill_unselectable}(110%% 基础概率){colour_end}
+	8伤害/回合 持续1回合]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_TT_MCourse_FinalBlight_4"><![CDATA[敌方全体: 
+	{colour_start|blight}腐蚀{colour_end} {colour_start|skill_unselectable}(120%% 基础概率){colour_end}
+	9伤害/回合 持续1回合]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_TT_MCourse_FinalBlight_5"><![CDATA[敌方全体: 
+	{colour_start|blight}腐蚀{colour_end} {colour_start|skill_unselectable}(130%% 基础概率){colour_end}
+	10伤害/回合 持续1回合]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_TT_Condiment_Cont"><![CDATA[{colour_start|notable}持续回合{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_TT_Condiment_2"><![CDATA[{colour_start|healhp}治疗{colour_end} 1-2治疗量/回合 持续2回合]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_TT_Condiment_4"><![CDATA[{colour_start|healhp}治疗{colour_end} 2-3治疗量/回合 持续2回合]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_TT_Entremet_2"><![CDATA[{colour_start|healhp}治疗{colour_end} 2-3治疗量/回合 持续3回合]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_TT_Entremet_4"><![CDATA[{colour_start|healhp}治疗{colour_end} 3-4治疗量/回合 持续3回合]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_TT_CPiece_EffRes"><![CDATA[%d%% 全部抗性]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_TT_T_Spices_Heal"><![CDATA[友方技能: {colour_start|healhp}治疗{colour_end} 0-2生命]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_TT_T_Pendant_DMG"><![CDATA[友方技能: 损失1-2生命]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_TT_T_Glasses_DDHeal"><![CDATA[%d%% 从技能中获得的{colour_start|healhp}治疗{colour_end}]]></entry>
+
+    <entry id="lotus+str_bark_lotus_encourage"><![CDATA[你在发抖。来吧，我会温暖你的。]]></entry>
+    <entry id="lotus+str_bark_lotus_encourage"><![CDATA[你这样的人在这里没什么好怕的。]]></entry>
+    <entry id="lotus+str_bark_lotus_encourage"><![CDATA[我信任的人很少，你算一个。]]></entry>
+    <entry id="lotus+str_bark_lotus_first_aid"><![CDATA[你还在流血；我须要帮你止血。]]></entry>
+    <entry id="lotus+str_bark_lotus_first_aid"><![CDATA[用这个止血带把伤口绑上。]]></entry>
+    <entry id="lotus+str_bark_lotus_first_aid"><![CDATA[你的手臂还能派上用场。包扎好，继续前进。]]></entry>
+
+    <entry id="lotus+str_bark_lotus_black_ops"><![CDATA[我们的目的比你想象的要深……]]></entry>
+	<entry id="lotus+str_bark_lotus_black_ops"><![CDATA[我们的第五个成员?他乘上了横渡冥河的船。]]></entry>
+	<entry id="lotus+str_bark_lotus_black_ops"><![CDATA[如你所见，并非所有的哈姆雷特人都与我们结盟…]]></entry>
+    <entry id="lotus+str_bark_lotus_green_ward"><![CDATA[知识就是力量。]]></entry>
+	<entry id="lotus+str_bark_lotus_green_ward"><![CDATA[视野确保胜利。]]></entry>
+	<entry id="lotus+str_bark_lotus_green_ward"><![CDATA[我知晓前进的道路。]]></entry>
+    <entry id="lotus+str_bark_lotus_pink_ward"><![CDATA[看看他们错过了什么。]]></entry>
+	<entry id="lotus+str_bark_lotus_pink_ward"><![CDATA[在你面前，它们无所遁形。]]></entry>
+	<entry id="lotus+str_bark_lotus_pink_ward"><![CDATA[看看那些阴影，死亡潜藏于此。]]></entry>
+    <entry id="lotus+str_bark_lotus_known_weaknesses"><![CDATA[它们的腹部很柔软。]]></entry>
+	<entry id="lotus+str_bark_lotus_known_weaknesses"><![CDATA[它们的关节缺乏保护。]]></entry>
+	<entry id="lotus+str_bark_lotus_known_weaknesses"><![CDATA[左侧是它们的盲区。]]></entry>
+	<entry id="lotus+str_bark_lotus_useful_fool"><![CDATA[采取行动，精进我们的水准。我们的敌人既软弱又笨拙。]]></entry>
+	<entry id="lotus+str_bark_lotus_useful_fool"><![CDATA[今天就证明你的勇气，今晚就能得到我的陪伴。]]></entry>
+	<entry id="lotus+str_bark_lotus_useful_fool"><![CDATA[没什么东西能杀了你。现在是时候把你的名字写入历史了!]]></entry>
+
+	<entry id="lotus+str_critbyhero"><![CDATA[多么可悲的反抗。]]></entry>
+    <entry id="lotus+str_critbyhero"><![CDATA[要让我把所有的事都做了吗？]]></entry>
+    <entry id="lotus+str_critbyhero"><![CDATA[尖叫，我最喜欢的声音。]]></entry>
+    <entry id="lotus+str_critbyhero"><![CDATA[暗杀是一项永恒的职业。]]></entry>
+    <entry id="lotus+str_critbyhero"><![CDATA[这些刀甚至可以割破上帝的喉咙。]]></entry>
+    <entry id="lotus+str_critbyhero"><![CDATA[你不是想吓唬我吗？]]></entry>
+    <entry id="lotus+str_critbyhero"><![CDATA[我打到了你什么很重要的东西吗？]]></entry>
+    <entry id="lotus+str_critbyhero"><![CDATA[看到没？它们砍起来和其他东西没什么两样。]]></entry>
+
+    <entry id="str_lotus_maincourse"><![CDATA[（法语）祝你好运！]]></entry>
+    <entry id="str_lotus_maincourse"><![CDATA[来吧。]]></entry>
+    <entry id="str_lotus_maincourse"><![CDATA[晚餐好了。]]></entry>
+    <entry id="str_lotus_maincourse"><![CDATA[小心，烫。]]></entry>
+    <entry id="str_lotus_maincourse"><![CDATA[算是厨师的一点敬意。]]></entry>
+    <entry id="str_lotus_maincourse"><![CDATA[吃的已经准备好了，找地方坐吧。]]></entry>
+    <entry id="str_lotus_maincourse"><![CDATA[来尝一小块。]]></entry>
+    <entry id="str_lotus_maincourse"><![CDATA[在说不好吃之前先来尝一口。]]></entry>
+
+    <entry id="str_mutagen"><![CDATA[它在燃烧…]]></entry>
+    <entry id="str_mutagen"><![CDATA[为什么？为什么？！]]></entry>
+    <entry id="str_mutagen"><![CDATA[不，不…我不能…]]></entry>
+    <entry id="str_mutagen"><![CDATA[我的…头…呃啊…]]></entry>
+    <entry id="str_mutagen"><![CDATA[救救我…求你了…]]></entry>
+    <entry id="str_mutagen"><![CDATA[请不要让我死去…]]></entry>
+
+<entry id="str_killing_machine"><![CDATA[去死！]]></entry>
+    <entry id="str_killing_machine"><![CDATA[流血吧！]]></entry>
+    <entry id="str_killing_machine"><![CDATA[燃烧吧！]]></entry>
+    <entry id="str_killing_machine"><![CDATA[尖叫吧！]]></entry>
+    <entry id="str_killing_machine"><![CDATA[哈哈哈哈！]]></entry>
+    <entry id="str_killing_machine"><![CDATA[为了诺克萨斯！]]></entry>
+
+        <entry id="quirk_transition_mutagen_to_killing_machine"><![CDATA[我重生了！]]></entry>
+	<entry id="quirk_transition_mutagen_to_killing_machine"><![CDATA[为了诺克萨斯！]]></entry>
+	<entry id="quirk_transition_mutagen_to_killing_machine"><![CDATA[此等力量！哈哈哈哈！]]></entry>
+	<entry id="quirk_transition_mutagen_to_killing_machine"><![CDATA[让老娘看看要杀谁！]]></entry>
+
+	<entry id="lotus+str_monster_user_selected_targets_kill_pill"><![CDATA[不！不要！别选我！我比其他人对你更有价值！]]></entry>
+    <entry id="lotus+str_bark_deathsdoor"><![CDATA[我…不能…呼吸了…]]></entry>
+
+    <entry id="lotus+str_afflicted_abusive"><![CDATA[软弱可悲的懒汉！]]></entry>
+	<entry id="lotus+str_afflicted_paranoid"><![CDATA[你也是！你也是叛徒的一员！]]></entry>
+    <entry id="lotus+str_afflicted_selfish"><![CDATA[像你离开时一样空荡荡地滚回哈姆雷特镇去！]]></entry>
+    <entry id="lotus+str_afflicted_depressed"><![CDATA[我失败了，我只是个失败者…]]></entry>
+    <entry id="lotus+str_afflicted_irrational"><![CDATA[如果能让我和那家伙单挑的话。]]></entry>
+    <entry id="lotus+str_afflicted_fearful"><![CDATA[不！我不能死在这！救救我，请救救我…]]></entry>
+    <entry id="lotus+str_afflicted_masochistic"><![CDATA[快给我一刀！让我感受那被撕裂的狂喜…]]></entry>
+
+	<entry id="str_inventory_title_supplylotus_common_A"><![CDATA[尸体蠕虫]]></entry>
+	<entry id="str_inventory_title_supplylotus_common_B"><![CDATA[恶臭胆汁]]></entry>
+	<entry id="str_inventory_title_supplylotus_common_C"><![CDATA[肾片]]></entry>
+	<entry id="str_inventory_title_supplylotus_crypts_A"><![CDATA[肱骨粉]]></entry>
+	<entry id="str_inventory_title_supplylotus_crypts_B"><![CDATA[衰老的毛发]]></entry>
+	<entry id="str_inventory_title_supplylotus_cove_A"><![CDATA[鱼眼]]></entry>
+	<entry id="str_inventory_title_supplylotus_cove_B"><![CDATA[鱼肝油]]></entry>
+	<entry id="str_inventory_title_supplylotus_warrens_A"><![CDATA[未受污染的排骨]]></entry>
+	<entry id="str_inventory_title_supplylotus_warrens_B"><![CDATA[猪尾]]></entry>
+	<entry id="str_inventory_title_supplylotus_weald_A"><![CDATA[突变羊肚菌]]></entry>
+	<entry id="str_inventory_title_supplylotus_weald_B"><![CDATA[变异蜜环菌]]></entry>
+	<entry id="str_inventory_title_supplylotus_courtyard_A"><![CDATA[水蛭]]></entry>
+	<entry id="str_inventory_title_supplylotus_courtyard_B"><![CDATA[奇怪的醋]]></entry>
+	<entry id="str_inventory_title_supplylotus_farm_A"><![CDATA[水晶胡萝卜]]></entry>
+	<entry id="str_inventory_title_supplylotus_farm_B"><![CDATA[宇宙果冻]]></entry>
+
+	<entry id="str_inventory_description_supplylotus_common_A"><![CDATA[看起来能吃，应该吧。]]></entry>
+	<entry id="str_inventory_description_supplylotus_common_B"><![CDATA[看起来能吃，应该吧。]]></entry>
+	<entry id="str_inventory_description_supplylotus_common_C"><![CDATA[看起来能吃，应该吧。]]></entry>
+	<entry id="str_inventory_description_supplylotus_crypts_A"><![CDATA[看起来能吃，应该吧。]]></entry>
+	<entry id="str_inventory_description_supplylotus_crypts_B"><![CDATA[看起来能吃，应该吧。]]></entry>
+	<entry id="str_inventory_description_supplylotus_cove_A"><![CDATA[看起来能吃，应该吧。]]></entry>
+	<entry id="str_inventory_description_supplylotus_cove_B"><![CDATA[看起来能吃，应该吧。]]></entry>
+	<entry id="str_inventory_description_supplylotus_warrens_A"><![CDATA[看起来能吃，应该吧。]]></entry>
+	<entry id="str_inventory_description_supplylotus_warrens_B"><![CDATA[看起来能吃，应该吧。]]></entry>
+	<entry id="str_inventory_description_supplylotus_weald_A"><![CDATA[看起来能吃，应该吧。]]></entry>
+	<entry id="str_inventory_description_supplylotus_weald_B"><![CDATA[看起来能吃，应该吧。]]></entry>
+	<entry id="str_inventory_description_supplylotus_courtyard_A"><![CDATA[看起来能吃，应该吧。]]></entry>
+	<entry id="str_inventory_description_supplylotus_courtyard_B"><![CDATA[看起来能吃，应该吧。]]></entry>
+	<entry id="str_inventory_description_supplylotus_farm_A"><![CDATA[看起来能吃，应该吧。]]></entry>
+	<entry id="str_inventory_description_supplylotus_farm_B"><![CDATA[看起来能吃，应该吧。]]></entry>
+
+	<entry id="str_lotus_supply"><![CDATA[我必须要吃那玩意吗？]]></entry>
+	<entry id="str_lotus_supply"><![CDATA[呃…我做不到。]]></entry>
+	<entry id="str_lotus_supply"><![CDATA[看上去很怪，但实际上还不错。]]></entry>
+	<entry id="str_lotus_supply"><![CDATA[黏糊糊的…但还算令人满意。]]></entry>
+	<entry id="str_lotus_supply"><![CDATA[哦…这实际上还不赖。]]></entry>
+	<entry id="str_lotus_supply"><![CDATA[恶。等等…我感觉好多了！]]></entry>
+	<entry id="str_lotus_supply"><![CDATA[我无法否认它能令人振奋。]]></entry>
+	<entry id="lotus+str_lotus_supply"><![CDATA[好吃！]]></entry>
+	<entry id="lotus+str_lotus_supply"><![CDATA[你不知道自己错过了什么。]]></entry>
+	<entry id="lotus+str_lotus_supply"><![CDATA[全是好菜！]]></entry>
+	<entry id="lotus+str_lotus_supply"><![CDATA[*咽* 下去！]]></entry>
+	<entry id="lotus+str_lotus_supply"><![CDATA[*咽* 哦…你也想来点？]]></entry>
+
+  </language>
+
+</root>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+	<language id="schinese">
+    <entry id="buff_rule_tooltip_is_guarding"><![CDATA[%s {colour_start|guard}守护{colour_end}时]]></entry>
+    <entry id="buff_stat_tooltip_damage_reflect_percent"><![CDATA[%d%% 伤害反弹]]></entry>
+    <entry id="buff_stat_tooltip_random_target_chance"><![CDATA[%d%%的几率随机选择目标]]></entry>
+    <entry id="buff_stat_tooltip_shard_consume_percent"><![CDATA[%+d%% 支付的{colour_start|comet}星晶碎片{colour_end}]]></entry>
+    <entry id="tray_icon_tooltip_guard_no_duration"><![CDATA[%s]]></entry>
+	<entry id="buff_stat_tooltip_shard_reward_percent"><![CDATA[%+d%% 获得的{colour_start|comet}星晶碎片{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_transfer_debuff_from_attacker_chance"><![CDATA[%+d%% 受到攻击时吸收{colour_start|debuff}减益{colour_end}几率]]></entry>
+	<entry id="buff_rule_data_tooltip_husk"><![CDATA[“糠秕”]]></entry>
+    <entry id="trinket_attack_skill_additional_effects_hit_miss"><![CDATA[攻击: ]]></entry>
+    <entry id="trinket_attack_skill_additional_effects_hit"><![CDATA[攻击命中: ]]></entry>
+    <entry id="trinket_attack_skill_additional_effects_miss"><![CDATA[攻击未中: ]]></entry>
+	<entry id="trinket_friendly_skill_additional_effects"><![CDATA[友军技能: ]]></entry>
+	<entry id="buff_stat_tooltip_random_target_attack_chance"><![CDATA[攻击: 随机目标几率为 %d%%]]></entry>
+  <entry id="buff_stat_tooltip_guard_duration_percent"><![CDATA[+%d%% {colour_start|guard}守护{colour_end}持续时间]]></entry>
+    <entry id="buff_rule_tooltip_has_item_id"><![CDATA[%s, 如果背包有%s]]></entry>
+    <entry id="str_applies_to_hero_types_9"><![CDATA[{colour_start|notable}{?hero_name}%s, %s, %s, %s, %s, %s, %s, %s, ...{colour_end}]]></entry>
+    <entry id="str_applies_to_hero_types_10"><![CDATA[{colour_start|notable}{?hero_name}%s, %s, %s, %s, %s, %s, %s, %s, ...{colour_end}]]></entry>
+    <entry id="str_applies_to_hero_types_11"><![CDATA[{colour_start|notable}{?hero_name}%s, %s, %s, %s, %s, %s, %s, %s, ...{colour_end}]]></entry>
+    <entry id="str_applies_to_hero_types_12"><![CDATA[{colour_start|notable}{?hero_name}%s, %s, %s, %s, %s, %s, %s, %s, ...{colour_end}]]></entry>
+    <entry id="str_applies_to_hero_types_13"><![CDATA[{colour_start|notable}{?hero_name}%s, %s, %s, %s, %s, %s, %s, %s, ...{colour_end}]]></entry>
+    <entry id="str_applies_to_hero_types_14"><![CDATA[{colour_start|notable}{?hero_name}%s, %s, %s, %s, %s, %s, %s, %s, ...{colour_end}]]></entry>
+    <entry id="str_applies_to_hero_types_15"><![CDATA[{colour_start|notable}{?hero_name}%s, %s, %s, %s, %s, %s, %s, %s, ...{colour_end}]]></entry>
+    <entry id="str_applies_to_hero_types_16"><![CDATA[{colour_start|notable}{?hero_name}%s, %s, %s, %s, %s, %s, %s, %s, ...{colour_end}]]></entry>	
+    <entry id="str_bark_shuffled"><![CDATA[我迷路了!]]></entry>
+    <entry id="str_bark_shuffled"><![CDATA[...我的脚!]]></entry>
+    <entry id="str_bark_shuffled"><![CDATA[什么？...我...]]></entry>
+    <entry id="str_bark_shuffledot"><![CDATA[无法保持平衡!]]></entry>
+    <entry id="str_bark_shuffledot"><![CDATA[我的脚麻了!]]></entry>
+    <entry id="str_bark_shuffledot"><![CDATA[我的脚不听使唤了!]]></entry>
+	<entry id="tray_icon_tooltip_shuffle_dot_format"><![CDATA[扰乱 (%d 每回合)]]></entry>	
+	</language>
+</root>

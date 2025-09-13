@@ -1,0 +1,412 @@
+{
+    "entries":
+    [
+        {
+            "id" : "Chizui",
+            "buffs" : 
+            [
+               "rffz_Chizui_1_tooltip",
+               "rffz_Chizui_2_tooltip",
+               "rffz_Chizui_3_tooltip",
+               "rffz_Chizui_4_tooltip",
+               "A27B_Chizui_buff_1",
+               "A27B_Chizui_buff_2",
+               "A27B_Chizui_buff_3"
+            ],
+            "hero_class_requirements":
+            [
+            ],
+            "rarity" : "6STAR",
+            "visual_rarity" : "SHYNZ",
+            "price" : 5000,
+            "limit" : 0,
+            "origin_dungeon" : "",
+            "attack_skill_additional_effects":[
+               "A27B_Chizui_att1_1",
+               "A27B_Chizui_att1_2"
+            ]
+         },
+         {
+            "id" : "Niyan",
+            "buffs" : 
+            [
+               "rffz_Niyan_1_tooltip",
+               "rffz_Niyan_2_tooltip",
+               "rffz_Niyan_3_tooltip",
+               "rffz_Niyan_4_tooltip",
+               "A27B_Niyan_buff_1",
+               "A27B_Niyan_buff_2",
+	            "A27B_Niyan_buff_3"
+            ],
+            "hero_class_requirements":
+            [
+            ],
+            "riposte_skill_additional_effects":[
+               "A27B_Niyan_rip1",
+               "A27B_Niyan_rip2"
+            ],
+            "rarity" : "6STAR",
+            "visual_rarity" : "SHYNZ",
+            "price" : 5000,
+            "limit" : 0,
+            "origin_dungeon" : ""
+         },
+         {
+            "id" : "Sangshen",
+            "buffs" : 
+            [
+               "rffz_Sangshen_1_tooltip",
+               "rffz_Sangshen_2_tooltip",
+               "A27B_Sangshen_buff_1",
+               "A27B_Sangshen_buff_2",
+               "A27B_Sangshen_buff_3",
+               "A27B_Sangshen_buff_4"
+            ],
+            "hero_class_requirements":
+            [
+            ],
+            "rarity" : "5STAR",
+            "visual_rarity" : "SHYNZ",
+            "price" : 5000,
+            "limit" : 0,
+            "origin_dungeon" : "",
+            "attack_skill_additional_effects":
+            [
+               "A27B_Sangshen_att1",
+	       "A27B_Sangshen_att2",
+	       "A27B_Sangshen_att3",
+		"A27B_Sangshen_att4",
+		"A27B_Sangshen_att5",
+		"A27B_Sangshen_att6"
+            ]
+         },
+         {
+            "id" : "CJAiyafala",
+            "buffs" : 
+            [
+               "rffz_CJAiyafala_1_tooltip",
+               "rffz_CJAiyafala_2_tooltip",
+               "rffz_CJAiyafala_3_tooltip",
+               "rffz_CJAiyafala_4_tooltip",
+               "A27B_CJAiyafala_buff_1",
+               "A27B_CJAiyafala_buff_2",
+               "A27B_CJAiyafala_buff_3",
+               "A27B_CJAiyafala_buff_4"
+            ],
+            "hero_class_requirements":
+            [
+            ],
+            "rarity" : "6STAR",
+            "visual_rarity" : "SHYNZ",
+            "price" : 5000,
+            "limit" : 0,
+            "origin_dungeon" : "",
+            "attack_skill_additional_effects":
+            [
+               "A27B_CJAiyafala_att1",
+               "A27B_CJAiyafala_att2",
+               "A27B_CJAiyafala_att3",
+		"A27B_CJAiyafala_att4",
+		"A27B_CJAiyafala_att5",
+		"A27B_CJAiyafala_att6",
+		"A27B_CJAiyafala_att7"
+            ]
+         },
+         {
+            "id" : "Nengtianshi",
+            "buffs" : 
+            [
+               "rffz_Nengtianshi_1_tooltip",
+               "rffz_Nengtianshi_2_tooltip",
+               "rffz_Nengtianshi_3_tooltip",
+               "rffz_Nengtianshi_4_tooltip",
+               "A27B_Nengtianshi_buff_1",
+               "A27B_Nengtianshi_buff_2"
+            ],
+            "hero_class_requirements":
+            [
+            ],
+            "rarity" : "6STAR",
+            "visual_rarity" : "SHYNZ",
+            "price" : 5000,
+            "limit" : 0,
+            "origin_dungeon" : "",
+            "attack_skill_additional_effects":
+            [
+               "A27B_Nengtianshi_att1",
+               "A27B_Nengtianshi_att2"
+            ]
+         },
+         {
+            "id" : "Landu",
+            "buffs" : 
+            [
+               "rffz_Landu_1_tooltip",
+               "rffz_Landu_2_tooltip",
+               "A27B_Landu_buff_1",
+               "A27B_Landu_buff_2"
+            ],
+            "hero_class_requirements":
+            [
+            ],
+            "rarity" : "5STAR",
+            "visual_rarity" : "SHYNZ",
+            "price" : 5000,
+            "limit" : 0,
+            "origin_dungeon" : "",
+            "attack_skill_additional_effects":
+            [
+               "A27B_Landu_att1"
+            ]
+         },
+         {
+            "id" : "Rendong",
+            "buffs" : 
+            [
+               "DMGH_15",
+               "DMGL_15",
+	            "Ignore_guard_50",
+	            "SPD_100_1",
+               "Rendong_1_tooltip"
+            ],
+            "hero_class_requirements":
+            [
+            ],
+            "attack_skill_additional_effects":[
+               "Rendong_att1",
+               "Rendong_att2"
+            ],
+            "riposte_skill_additional_effects":[
+               "Rendong_rip1"
+            ],
+	         "set_id" : "mrfz_Set_1",
+            "rarity" : "6STAR",
+            "visual_rarity" : "SHYNZ",
+            "price" : 5000,
+            "limit" : 0,
+            "origin_dungeon" : ""
+         },
+         {
+         "id" : "Linglan",
+         "buffs" : 
+         [
+           "SPD_4",
+           "Heal_25",
+           "Stressheal_25",
+           "Linglan_1_tooltip"
+           ],
+         "hero_class_requirements":
+         [
+           ],
+	      "set_id" : "mrfz_Set_1",
+         "rarity" : "6STAR",
+         "visual_rarity" : "SHYNZ",
+         "price" : 5000,
+         "limit" : 0,
+         "origin_dungeon" : "",
+         "attack_skill_additional_effects":
+           [
+               "Linglan_att1",
+               "Linglan_att2",
+               "Linglan_att3",
+               "Linglan_att4"
+           ]
+        },
+        {
+         "id" : "Xi",
+         "buffs" : 
+         [
+           "DMGL_2",
+           "DMGH_2",
+           "DMGL_20",
+           "DMGH_20",
+           "Ignore_guard_75",
+           "DMGL_30_50",
+           "DMGH_30_50",
+           "Xi_1_tooltip",
+           "Xi_2_tooltip"
+           ],
+         "hero_class_requirements":
+         [
+           ],
+         "rarity" : "6STAR",
+         "visual_rarity" : "SHYNZ",
+         "price" : 5000,
+         "limit" : 0,
+         "origin_dungeon" : "",
+         "attack_skill_additional_effects":
+           [
+               "Xi_att1",
+               "Xi_att2"
+           ],
+         "kill_performer_additional_effects":
+           [
+              "Xi_kill_1",
+              "Xi_kill_2"
+           ]
+        },
+        {
+         "id" : "Shu",
+         "buffs" : 
+         [
+           "PRO_20",
+           "DMGA_15",
+           "Shu_2_tooltip",
+           "Shu_1_tooltip"
+           ],
+         "hero_class_requirements":
+         [
+           ],
+         "rarity" : "6STAR",
+         "visual_rarity" : "SHYNZ",
+         "price" : 5000,
+         "limit" : 0,
+         "origin_dungeon" : "",
+         "friendly_skill_additional_effects":
+        [
+            "Shu_fri1",
+            "Shu_fri2",
+            "Shu_fri3",
+            "Shu_fri4"
+        ]
+        },
+        {
+         "id" : "Geleidiya",
+         "buffs" : 
+         [
+           "DMGL_20",
+           "DMGH_20",
+           "HOT_3",
+           "DMGL_S1_33",
+           "DMGH_S1_33",           
+           "Geleidiya_1_tooltip",
+           "Geleidiya_2_tooltip"
+           ],
+         "hero_class_requirements":
+         [
+           ],
+         "rarity" : "6STAR",
+         "visual_rarity" : "SHYNZ",
+         "price" : 5000,
+         "limit" : 0,
+         "origin_dungeon" : "",
+         "attack_skill_additional_effects":
+        [
+            "Geleidiya_att1",
+            "Geleidiya_att2",
+            "Geleidiya_att3"
+        ]
+        },
+        {
+         "id" : "Cimei",
+         "buffs" : 
+         [
+           "MAXHP_25",
+           "HEALR_25",
+           "REF_35",          
+           "Cimei_1_tooltip",
+           "Cimei_2_tooltip"
+           ],
+         "hero_class_requirements":
+         [
+           ],
+         "rarity" : "5STAR",
+         "visual_rarity" : "SHYNZ",
+         "price" : 5000,
+         "limit" : 0,
+         "origin_dungeon" : "",
+         "attack_skill_additional_effects":
+        [
+            "Cimei_att1",
+            "Cimei_att2"
+        ],
+         "was_hit_additional_effects":
+        [
+             "Cimei_heal"
+        ]
+        },
+        {
+         "id" : "Suocao",
+         "buffs" : 
+         [
+           "Heal_20",
+           "DMGA_20",
+           "Suocao_1_tooltip",
+           "Suocao_2_tooltip"
+           ],
+         "hero_class_requirements":
+         [
+           ],
+         "rarity" : "5STAR",
+         "visual_rarity" : "SHYNZ",
+         "price" : 5000,
+         "limit" : 0,
+         "origin_dungeon" : "",
+         "friendly_skill_additional_effects":
+         [
+             "Suocao_fri1",
+             "Suocao_fri2",
+             "Suocao_fri3",
+             "Suocao_fri4"
+         ]
+        },
+        {
+         "id" : "Teleixiya",
+         "buffs" : 
+         [
+           "HEAL_15", 
+           "HEAL_50_60",         
+           "Teleixiya_1_tooltip",
+           "Teleixiya_2_tooltip",
+           "Teleixiya_3_tooltip",
+           "Teleixiya_4_tooltip",
+           "Teleixiya_5_tooltip"
+           ],
+         "hero_class_requirements":
+         [
+           ],
+         "rarity" : "6STAR",
+         "visual_rarity" : "SHYNZ",
+         "price" : 5000,
+         "limit" : 0,
+         "origin_dungeon" : "",
+         "friendly_skill_additional_effects":
+         [
+             "Teleixiya_fri1",
+             "Teleixiya_fri2",
+             "Teleixiya_fri3"
+         ],
+         "was_hit_additional_effects":
+        [
+            "Teleixiya_heal",
+            "Teleixiya_guard"
+        ]
+        },
+        {
+         "id" : "Luobilata",
+         "buffs" : 
+         [
+           "PRO_20",     
+           "Luobilata_1_tooltip",
+           "Luobilata_2_tooltip",
+           "Luobilata_3_tooltip",
+           "Luobilata_4_tooltip"
+           ],
+         "hero_class_requirements":
+         [
+           ],
+         "rarity" : "5STAR",
+         "visual_rarity" : "SHYNZ",
+         "price" : 5000,
+         "limit" : 0,
+         "origin_dungeon" : "",
+         "friendly_skill_additional_effects":
+         [
+             "Luobilata_fri1",
+             "Luobilata_fri2",
+             "Luobilata_fri3",
+             "Luobilata_fri4"
+         ]
+        }                                                                                                    
+    ]
+}

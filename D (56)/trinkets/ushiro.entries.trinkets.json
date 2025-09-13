@@ -1,0 +1,226 @@
+{
+   "entries":
+   [
+      {
+        "id" : "ushiro_mask",
+        "buffs" : 
+        [
+           "ushiro_mask_surprise",
+           "ushiro_mask_crit",
+           "ushiro_mask_acc"
+        ],
+        "hero_class_requirements":
+        [
+        "ushiro"
+        ],
+        "rarity" : "uncommon",
+        "price" : 10000,
+        "limit" : 0,
+        "origin_dungeon" : ""
+     },
+     {
+       "id" : "ushiro_hand",
+       "buffs" : 
+       [
+         "ushiro_hand_dmgl",
+         "ushiro_hand_dmgh",
+         "ushiro_hand_debuff",
+         "ushiro_hand_tooltip"
+       ],
+       "hero_class_requirements":
+       [
+       "ushiro"
+       ],
+       "rarity" : "uncommon",
+       "price" : 10000,
+       "limit" : 0,
+       "origin_dungeon" : ""
+    },
+     {
+       "id" : "ushiro_beads",
+       "buffs" : 
+       [
+          "ushiro_beads_sheal",
+          "ushiro_beads_prot",
+          "ushiro_beads_dodge"
+       ],
+       "hero_class_requirements":
+       [
+       "ushiro"
+       ],
+       "rarity" : "common",
+       "price" : 7500,
+       "limit" : 0,
+       "origin_dungeon" : ""
+    },
+    {
+      "id" : "ushiro_seal",
+      "buffs" : 
+      [
+         "ushiro_seal_acc",
+         "ushiro_seal_dmgl",
+         "ushiro_seal_dmgh",
+         "ushiro_seal_block",
+         "ushiro_tooltip_seal"
+      ],
+      "hero_class_requirements":
+      [
+      "ushiro"
+      ],
+      "rarity" : "rare",
+      "price" : 15000,
+      "limit" : 0,
+      "origin_dungeon" : ""
+   },
+   {
+     "id" : "ushiro_orb",
+     "buffs" : 
+     [
+        "ushiro_orb_stress",
+        "ushiro_tooltip_trinket"
+     ],
+     "hero_class_requirements":
+     [
+     "ushiro"
+     ],
+     "rarity" : "very_rare",
+     "price" : 25000,
+     "limit" : 0,
+     "origin_dungeon" : "",
+     "kill_performer_additional_effects":
+     [
+       "Ushiro Orb Buff"
+     ]
+  },
+  {
+    "id" : "ushiro_sword",
+    "buffs" : 
+    [
+       "ushiro_sword_dmgl",
+       "ushiro_sword_dmgh",
+       "ushiro_sword_hp"
+    ],
+    "hero_class_requirements":
+    [
+    "ushiro"
+    ],
+    "rarity" : "comet",
+    "shard" : 65,
+    "limit" : 1,
+    "origin_dungeon" : "",
+    "friendly_skill_additional_effects":
+    [
+      "ushiro_riposte_tooltip",
+      "Ushiro Trinket Riposte"
+    ],
+    "attack_skill_additional_effects":
+    [
+      "Ushiro Trinket Stress"
+    ]
+ },
+  {
+    "id" : "ushiro_gag",
+    "buffs" : 
+    [
+       "ushiro_gag_dmgl",
+       "ushiro_gag_dmgh",
+       "ushiro_gag_crit",
+       "ushiro_gag_critrec"
+    ],
+    "hero_class_requirements":
+    [
+    "ushiro"
+    ],
+    "set_id" : "ushiro_cc",
+    "rarity" : "crimson_court",
+    "price" : 50000,
+    "limit" : 1,
+    "origin_dungeon" : "courtyard"
+ },
+ {
+   "id" : "ushiro_cloak",
+   "buffs" : 
+   [
+      "ushiro_cloak_stressres",
+      "ushiro_cloak_reflect"
+   ],
+   "hero_class_requirements":
+   [
+   "ushiro"
+   ],
+   "set_id" : "ushiro_cc",
+   "rarity" : "crimson_court",
+   "price" : 50000,
+   "limit" : 1,
+   "origin_dungeon" : "courtyard"
+},
+{
+  "id" : "ushiro_pet",
+  "buffs" : 
+  [
+     "ushiro_pet_dmgl_1",
+     "ushiro_pet_dmgh_1",
+     "ushiro_pet_dmgl_2",
+     "ushiro_pet_dmgh_2",
+     "ushiro_pet_dmgl_3",
+     "ushiro_pet_dmgh_3",
+     "ushiro_pet_dmgl_4",
+     "ushiro_pet_dmgh_4",
+     "ushiro_pet_dmgl_5",
+     "ushiro_pet_dmgh_5",
+     "ushiro_pet_dmgl_6",
+     "ushiro_pet_dmgh_6",
+     "ushiro_pet_dmgl_7",
+     "ushiro_pet_dmgh_7",
+     "ushiro_pet_dmgl_8",
+     "ushiro_pet_dmgh_8",
+     "ushiro_pet_dmgl_9",
+     "ushiro_pet_dmgh_9",
+     "ushiro_pet_dmgl_10",
+     "ushiro_pet_dmgh_10",
+     "ushiro_pet_tooltip",
+     "ushiro_pet_farm",
+     "ushiro_pet_cc"
+  ],
+  "hero_class_requirements":
+  [
+  "ushiro"
+  ],
+  "rarity" : "familiar",
+  "price" : 0,
+  "limit" : 1,
+  "origin_dungeon" : "",
+  "was_hit_additional_effects":
+  [
+    "Ushiro Trinket Light Up"
+  ],
+  "attack_skill_additional_effects":
+  [
+    "Ushiro Trinket Light Down"
+  ]
+},
+{
+  "id" : "ushiro_hat",
+  "buffs" : 
+  [
+     "ushiro_hat_stressres"
+  ],
+  "hero_class_requirements":
+  [
+  "ushiro"
+  ],
+  "rarity" : "sakura",
+  "price" : 50000,
+  "limit" : 1,
+  "origin_dungeon" : "ship",
+  "friendly_skill_additional_effects":
+  [
+    "Ushiro Hat Crit Buff"
+  ],
+  "attack_crit_additional_effects":
+  [
+    "Ushiro Hat Crit Debuff"
+  ]
+}
+   ]
+}

@@ -1,0 +1,176 @@
+//姬尔
+//quirks
+effect: .name "gele_quirk_1"  .target "performer" .curio_result_type "positive" .chance 300% .disease "gele_mad"  .on_hit true .on_miss true .has_description false
+effect: .name "gele_quirk_2"  .target "performer" .curio_result_type "positive" .chance 300% .disease "gele_uncontrol"  .on_hit true .on_miss true .has_description false
+effect: .name "gele_quirk_3"  .target "performer" .curio_result_type "positive" .chance 300% .disease "gele_quirk_3"  .on_hit true .on_miss true .has_description false
+effect: .name "gele_quirk_4"  .target "performer" .curio_result_type "positive" .chance 300% .disease "gele_quirk_4"  .on_hit true .on_miss true .has_description false
+
+
+
+effect: .name "gele_bark" .target "performer" .chance 50% .bark ji_er_bark_1 .on_hit true .on_miss true
+
+
+//skill
+effect: .name "ji_er Daze CD" .target "performer" .curio_result_type "negative" .chance 0%  .daze 1 .duration 3 .on_hit false .on_miss false .can_apply_on_death true .has_description false
+effect: .name "ji_er Dis Daze" .target "performer" .chance 100% .buff_ids "ji_er_DisDaze" .apply_once true .on_hit true .on_miss true .duration 3 .has_description false 
+effect: .name "ji_er Bleed CD" .target "performer" .curio_result_type "negative" .chance 0%  .dotBleed 1 .duration 1 .on_hit false .on_miss false .can_apply_on_death true .has_description false
+effect: .name "ji_er Dis Bleed" .target "performer" .chance 100% .buff_ids "ji_er_DisBleed" .apply_once true .on_hit true .on_miss true .duration 3.has_description false 
+effect: .name "ji_er_Other_DotStress1" .target "performer_group_other"  .chance 100% .dotStress 3 .duration 3 .apply_once true .on_hit true .on_miss true .has_description false
+effect: .name "ji_er_other_Hpdmg1" .target "performer_group" .chance 100% .health_damage 4 .on_hit true .on_miss false.apply_once true 
+effect: .name "ji_er_other_Hpdmg2" .target "performer_group" .chance 100% .health_damage 5 .on_hit true .on_miss false.apply_once true 
+effect: .name "ji_er_other_Hpdmg3" .target "performer_group" .chance 100% .health_damage 6 .on_hit true .on_miss false.apply_once true 
+effect: .name "ji_er_other_Hpdmg4" .target "performer_group" .chance 100% .health_damage 7 .on_hit true .on_miss false.apply_once true 
+effect: .name "ji_er_initiative" .target "performer" .chance 1000% .initiative_change 1 .on_hit true .on_miss true .has_description true
+effect: .name "ji_er_speed" .target "performer" .chance 100% .combat_stat_buff 1 .speed_rating_add 100000 .on_hit true .on_miss true.queue true .apply_once true .duration 2
+
+//skill2
+effect: .name "ji_er_skill_2_add" .target"performer" .chance 1000% .buff_ids "ji_er_skill_2_add_buff_1""ji_er_skill_2_add_buff_2".skill_instant true .on_hit true .on_miss true
+
+effect: .name "gele_SwitchStyle_A"   .target "performer" .set_mode geleTA .chance 100% .on_hit true .on_miss false .apply_once true
+effect: .name "gele_SwitchStyle_B"   .target "performer" .set_mode geleTB .chance 100% .on_hit true .on_miss false .apply_once true
+
+effect: .name "gele_self_Rdmg4" .target "performer" .chance 100% .health_damage 4 .on_hit true .on_miss false
+effect: .name "gele_self_Rdmg5" .target "performer" .chance 100% .health_damage 5 .on_hit true .on_miss false
+effect: .name "gele_self_Rdmg6" .target "performer" .chance 100% .health_damage 6 .on_hit true .on_miss false
+effect: .name "gele_self_Rdmg7" .target "performer" .chance 100% .health_damage 7 .on_hit true .on_miss false
+effect: .name "gele_self_Rdmg8" .target "performer" .chance 100% .health_damage 8 .on_hit true .on_miss false
+
+effect: .name "gele_hot4" .target "performer" .chance 100%  .dotHpHeal 1 .duration 4 .on_hit true .on_miss false
+effect: .name "gele_hot5" .target "performer" .chance 100%  .dotHpHeal 2 .duration 4 .on_hit true .on_miss false
+effect: .name "gele_hot6" .target "performer" .chance 100%  .dotHpHeal 3 .duration 4 .on_hit true .on_miss false
+effect: .name "gele_hot7" .target "performer" .chance 100%  .dotHpHeal 4 .duration 4 .on_hit true .on_miss false
+effect: .name "gele_hot8" .target "performer" .chance 100%  .dotHpHeal 5 .duration 5 .on_hit true .on_miss false
+
+effect: .name "ji_erPoison1" .target "target" .curio_result_type "negative" .chance 110%  .dotPoison 1 .duration 3	.on_hit true .on_miss false .can_apply_on_death true
+effect: .name "ji_erPoison2" .target "target" .curio_result_type "negative" .chance 120%  .dotPoison 2 .duration 3	.on_hit true .on_miss false .can_apply_on_death true
+effect: .name "ji_erPoison3" .target "target" .curio_result_type "negative" .chance 130%  .dotPoison 2 .duration 4	.on_hit true .on_miss false .can_apply_on_death true
+effect: .name "ji_erPoison4" .target "target" .curio_result_type "negative" .chance 140%  .dotPoison 3 .duration 5	.on_hit true .on_miss false .can_apply_on_death true
+effect: .name "ji_erPoison5" .target "target" .curio_result_type "negative" .chance 150%  .dotPoison 3 .duration 6	.on_hit true .on_miss false .can_apply_on_death true
+
+effect: .name "ji_erBleed1" .target "target" .curio_result_type "negative" .chance 110%  .dotBleed 1 .duration 3	.on_hit true .on_miss false .can_apply_on_death true
+effect: .name "ji_erBleed2" .target "target" .curio_result_type "negative" .chance 120%  .dotBleed 2 .duration 3	.on_hit true .on_miss false .can_apply_on_death true
+effect: .name "ji_erBleed3" .target "target" .curio_result_type "negative" .chance 130%  .dotBleed 2 .duration 4	.on_hit true .on_miss false .can_apply_on_death true
+effect: .name "ji_erBleed4" .target "target" .curio_result_type "negative" .chance 140%  .dotBleed 3 .duration 5	.on_hit true .on_miss false .can_apply_on_death true
+effect: .name "ji_erBleed5" .target "target" .curio_result_type "negative" .chance 150%  .dotBleed 3 .duration 6	.on_hit true .on_miss false .can_apply_on_death true
+
+effect: .name "ji_er Stun 1" .target "target" .curio_result_type "negative" .chance 110% .stun 1	.on_hit true .on_miss false .queue true
+effect: .name "ji_er Stun 2" .target "target" .curio_result_type "negative" .chance 120% .stun 1    .on_hit true .on_miss false .queue true
+effect: .name "ji_er Stun 3" .target "target" .curio_result_type "negative" .chance 130% .stun 1	.on_hit true .on_miss false .queue true
+effect: .name "ji_er Stun 4" .target "target" .curio_result_type "negative" .chance 140% .stun 1	.on_hit true .on_miss false .queue true
+effect: .name "ji_er Stun 5" .target "target" .curio_result_type "negative" .chance 150% .stun 1	.on_hit true .on_miss false .queue true
+
+effect: .name "gele_man_cribuff"  .target "performer" .chance 100% .skill_instant true .on_hit true .on_on_miss false .buff_ids "gele_man_cri10"
+effect: .name "gele_hp100_dmgbuff"  .target "performer" .chance 100% .skill_instant true .on_hit true .on_on_miss false .buff_ids "gele_Hp100_dmgL" "gele_Hp100_dmgH"
+
+effect: .name "gele_tagKiller"  .target "performer" .chance 100% .keyStatus "tagged" .combat_stat_buff 1 .damage_low_multiply 0.3 .damage_high_multiply 0.3 .on_hit true .on_miss false
+effect: .name "gele_bledKiller" .target "performer" .chance 100% .keyStatus "bleeding" .combat_stat_buff 1 .damage_low_multiply 0.3 .damage_high_multiply 0.3 .on_hit true .on_miss false
+effect: .name "gele_poiKiller"  .target "performer" .chance 100% .keyStatus "poisoned" .combat_stat_buff 1 .damage_low_multiply 0.3 .damage_high_multiply 0.3 .on_hit true .on_miss false
+effect: .name "gele_stunKiller" .target "performer" .chance 100% .keyStatus "stunned" .combat_stat_buff 1 .damage_low_multiply 0.3 .damage_high_multiply 0.3 .on_hit true .on_miss false
+effect: .name "gele_guded_Killer" .target "performer" .chance 100% .skill_instant true .on_hit true .on_on_miss false .buff_ids "gele_guded_dmgL" "gele_guded_dmgH"
+effect: .name "gele_gudin_Killer" .target "performer" .chance 100% .skill_instant true .on_hit true .on_on_miss false .buff_ids "gele_gudin_dmgL" "gele_gudin_dmgH"
+effect: .name "gele_steal_Killer" .target "performer" .chance 100% .skill_instant true .on_hit true .on_on_miss false .buff_ids "gele_steal_dmgL" "gele_steal_dmgH"
+effect: .name "gele_steal_Killer" .target "performer" .chance 100% .skill_instant true .on_hit true .on_on_miss false .buff_ids "gele_steal_dmgL" "gele_steal_dmgH"
+effect: .name "ji_er_Tagged_Killerone" .target "performer" .chance 100% .skill_instant true .on_hit true .on_on_miss false .buff_ids "ji_er_Tagged_Killer5_1""ji_er_Tagged_Killer5_2""ji_er_Tagged_Killer5_3"
+
+effect: .name "ji_er_Disorient 1" .target "target" .shuffletarget	.chance 120% .on_hit true .on_miss false 	.apply_once true .can_apply_on_death true
+effect: .name "ji_er_Disorient 2" .target "target" .shuffletarget	.chance 130% .on_hit true .on_miss false	.apply_once true .can_apply_on_death true
+effect: .name "ji_er_Disorient 3" .target "target" .shuffletarget	.chance 140% .on_hit true .on_miss false	.apply_once true .can_apply_on_death true
+effect: .name "ji_er_Disorient 4" .target "target" .shuffletarget	.chance 150% .on_hit true .on_miss false	.apply_once true .can_apply_on_death true
+effect: .name "ji_er_Disorient 5" .target "target" .shuffletarget	.chance 160% .on_hit true .on_miss false	.apply_once true .can_apply_on_death true
+effect: .name "ji_er_Disorient 6" .target "target" .shuffletarget	.chance 170% .on_hit true .on_miss false	.apply_once true .can_apply_on_death true
+
+effect: .name "gele_HealselfJY" .target "performer" .chance 100% .heal_percent 0.30 .on_hit true .on_miss false .queue false .source_heal_type hero_skill .apply_once true
+
+effect: .name "gele_JYdmgbuff1" .target "performer" .chance 100% .combat_stat_buff 1 .duration 4 .damage_low_multiply 0.6 .damage_high_multiply 0.6 .on_hit true .on_miss false.apply_once true
+effect: .name "gele_JYdmgbuff2" .target "performer" .chance 100% .combat_stat_buff 1 .duration 4 .damage_low_multiply 0.65 .damage_high_multiply 0.65 .on_hit true .on_miss false.apply_once true
+effect: .name "gele_JYdmgbuff3" .target "performer" .chance 100% .combat_stat_buff 1 .duration 4 .damage_low_multiply 0.7 .damage_high_multiply 0.7 .on_hit true .on_miss false.apply_once true
+effect: .name "gele_JYdmgbuff4" .target "performer" .chance 100% .combat_stat_buff 1 .duration 4 .damage_low_multiply 0.75 .damage_high_multiply 0.75 .on_hit true .on_miss false.apply_once true
+effect: .name "gele_JYdmgbuff5" .target "performer" .chance 100% .combat_stat_buff 1 .duration 4 .damage_low_multiply 0.8 .damage_high_multiply 0.8 .on_hit true .on_miss false.apply_once true
+
+effect: .name "gele_critBUFF" .target "performer" .chance 100% .on_hit true .on_miss false .buff_ids "gele_HP20" .apply_once true
+
+effect: .name "gele_hp70_dmgbuff" .target "performer" .chance 100% .combat_stat_buff 1 .duration 1 .damage_low_multiply 0.1 .damage_high_multiply 0.1 .on_hit true .on_miss false .apply_once true
+effect: .name "gele_hp50_dmgbuff" .target "performer" .chance 100% .combat_stat_buff 1 .duration 1 .damage_low_multiply 0.15 .damage_high_multiply 0.15 .on_hit true .on_miss false .apply_once true
+effect: .name "gele_hp30_dmgbuff" .target "performer" .chance 100% .combat_stat_buff 1 .duration 1 .damage_low_multiply 0.2 .damage_high_multiply 0.2 .on_hit true .on_miss false .apply_once true
+
+effect: .name "ji_er_Cure_disease" .target "performer_group" .chance 100% .cure_disease 1 .on_hit true .on_miss false
+effect: .name "ji_er_Cure" .target "performer_group" .chance 100% .cure 1 .on_hit true .on_miss false .queue true
+effect: .name "ji_er Other ClearHorror 1" .target "performer_group"  .chance 100% .clearDotStress 1 .apply_once true .on_hit true .on_miss true .has_description false
+effect: .name "ji_er_heal1"         .target "performer_group" .heal 1        .chance 100%  .on_hit true  .on_miss true   .queue true .can_crit_heal false .apply_once true
+effect: .name "ji_er_heal4"         .target "target" .heal 4        .chance 10%  .on_hit true  .on_miss true   .queue true .can_crit_heal false .apply_once true 
+effect: .name "ji_er_damage"         .target "performer" .health_damage 2        .chance 100%  .on_hit true  .on_miss true   .queue true .can_crit_heal false 
+
+
+effect: .name "ji_er_hp_block" .target performer .chance 100% .health_damage_blocks 1 .on_hit true .on_miss false .queue true
+effect: .name "ji_er_death_door_1" .target "performer" .chance 100% .buff_ids "ji_er_death_door_one" .duration 2.on_hit true .on_miss false.apply_once true 
+effect: .name "ji_er_death_door_2"         .target "performer_group_other" .heal 3        .chance 100%  .on_hit true  .on_miss true   .queue true .can_crit_heal true .apply_once true 
+effect: .name "ji_er_death_door_3" .target "performer" .chance 100% .buff_ids "ji_er_death_door_two" .duration 2.on_hit true .on_miss false.apply_once true 
+//loot
+effect: .name "ji_er_magic_crystal" .target "performer" .item 1 .chance 100% .health_damage_blocks 1 .buff_ids "ji_er_tooltip_105""ji_er_supply_2""ji_er_DisDaze".duration 4 .set_mode geleTB 
+
+effect: .name "ji_er_loot_1" .target "performer" .chance 100% .summon_count 1 .summon_can_spawn_loot true .summon_monsters ji_er_Loot_A  .summon_chances 1.0 .queue false .on_hit true .on_miss true
+effect: .name "ji_er_loot_2" .target "performer" .chance 10000% .kill_enemy_types ji_er_loot .on_hit true .on_miss true .queue true .can_apply_on_death true
+
+//supply
+effect: .name "ha_ni" .target "performer" .chance 100% .heal_percent 50% .chance 100% .health_damage_blocks 1 
+
+//trinkets
+effect: .name "ji_er_6_3_1" .target "performer" .chance 100% .buff_ids "ji_er_6_2" .duration 1.on_hit true .on_miss false.apply_once true
+effect: .name "ji_er_6_3_2" .target "performer" .chance 100% .buff_ids "ji_er_6_3" .duration 1.on_hit true .on_miss false.apply_once true
+effect: .name "ji_er_6_3_3" .target "performer" .chance 100% .buff_ids "ji_er_6_4" .duration 1.on_hit true .on_miss false.apply_once true
+effect: .name "ji_er_6_3_4" .target "performer" .chance 100% .buff_ids "ji_er_6_5" .duration 1.on_hit true .on_miss false.apply_once true
+effect: .name "ji_er_damage2".target "performer" .health_damage 4        .chance 100%  .on_hit true  .on_miss false   .queue true .can_crit_heal false .apply_once true
+effect: .name "ji_er_trinket_2_add" .target "performer_group" .healstress 2        .chance 75%  .on_hit true .on_miss false .queue true.apply_once true
+effect: .name "ji_er_trinket_6_add" .target "performer" .chance 100% .buff_ids "ji_er_trinket_6_1_add" .duration 1.on_hit true .on_miss false.apply_once true
+effect: .name "ji_er_trinket_6_add" .target "performer" .chance 100% .buff_ids "ji_er_trinket_6_2_add" .duration 1.on_hit true .on_miss false.apply_once true
+
+
+
+effect: .name "ji_er_7_1_1" .target "performer_group_other" .chance 100% .buff_ids "ji_er_7_1" .buff_duration_type quest_end.on_hit true .on_miss true .has_description false
+effect: .name "ji_er_7_1_2" .target "performer_group_other" .chance 100% .buff_ids "ji_er_7_2" .buff_duration_type quest_end.on_hit true .on_miss true .has_description false
+effect: .name "ji_er_7_1_3" .target "performer_group_other" .health_damage 10 .chance 100%  .on_hit true  .on_miss false   .queue true .can_crit_heal false .apply_once true .has_description false
+effect: .name "ji_er_7_1_4" .target "performer_group_other" .stress 10 .chance 100%  .on_hit true  .on_miss false   .queue true .can_crit_heal false .apply_once true .has_description false
+effect: .name "ji_er_7_1_5" .target "performer" .heal 5     .chance 100%  .on_hit true  .on_miss false   .queue true .can_crit_heal false
+effect: .name "ji_er_7_1_6" .target "performer" .chance 100% .buff_ids "ji_er_7_5" .buff_duration_type quest_complete.on_hit true .on_miss true 
+effect: .name "ji_er_7_1_7" .target "performer" .set_mode geleTB .chance 100% .on_hit true .on_miss true .has_description false
+effect: .name "ji_er_7_1_8" .target "performer" .chance 100% .buff_ids "ji_er_7_6" .buff_duration_type quest_complete.on_hit true .on_miss true
+effect: .name "ji_er_7_1_9" .target "performer" .chance 100% .buff_ids "ji_er_7_7" .buff_duration_type quest_complete.on_hit true .on_miss true
+effect: .name "ji_er_trinket_7_add" .target "performer"  .chance 100% .healstress 2	.chance 100% .on_hit true .on_miss false .queue true
+effect: .name "ji_er_7_1_10" .target "performer_group_other" .chance 100% .bark ji_er_bark_2 .on_hit true .on_miss true .apply_once true
+
+effect: .name "ji_er_7_1_12" .target "performer" .chance 100% .initiative_change 1 .on_hit true .on_miss false .queue false
+
+
+//trait
+effect: .name "ji_er_affliction_1" .target "performer" .chance 100% .stress 6 .chance 100%.on_hit true .on_miss false
+
+
+//tooltips
+effect: .name "ji_er_tooltip_1" .chance 100% .target "performer" .buff_ids "ji_er_tooltip_1_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "ji_er_tooltip_2" .chance 100% .target "performer" .buff_ids "ji_er_tooltip_1_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "ji_er_tooltip_3" .chance 100% .target "performer" .buff_ids "ji_er_tooltip_1_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "ji_er_tooltip_4" .chance 100% .target "performer" .buff_ids "ji_er_tooltip_1_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "ji_er_tooltip_5" .chance 100% .target "performer" .buff_ids "ji_er_tooltip_1_5" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "ji_er_tooltip_6" .chance 100% .target "performer" .buff_ids "ji_er_tooltip_1_6" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "ji_er_tooltip_7" .chance 100% .target "performer" .buff_ids "ji_er_tooltip_1_7" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "ji_er_tooltip_8" .chance 100% .target "performer" .buff_ids "ji_er_tooltip_1_8" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "ji_er_tooltip_9" .chance 100% .target "performer" .buff_ids "ji_er_tooltip_1_9" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "ji_er_tooltip_10" .chance 100% .target "performer" .buff_ids "ji_er_tooltip_1_10" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "ji_er_tooltip_11" .chance 100% .target "performer" .buff_ids "ji_er_tooltip_1_11" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "ji_er_tooltip_12" .chance 100% .target "performer" .buff_ids "ji_er_tooltip_1_12" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "ji_er_tooltip_101" .chance 100% .target "performer" .buff_ids "ji_er_tooltip_101" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "ji_er_tooltip_102" .chance 100% .target "performer" .buff_ids "ji_er_tooltip_102" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "ji_er_tooltip_103" .chance 100% .target "performer" .buff_ids "ji_er_tooltip_103" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "ji_er_tooltip_104" .chance 100% .target "performer" .buff_ids "ji_er_tooltip_104" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "ji_er_tooltip_105" .chance 100% .target "performer" .buff_ids "ji_er_tooltip_105" .on_hit true .on_miss true .duration 4 .skill_instant true  .apply_once true .has_description false
+
+
+
+
+
+
+
+
+
+
+

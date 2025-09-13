@@ -1,0 +1,669 @@
+{
+   "quirks":
+   [
+	  {
+         "id" : "Astraljk_Quirk1",
+         "show_explicit_buff_description" : false,
+         "show_flavor_description" : true,
+         "show_explicit_curio_tag_description" : false,
+		 "analytics_enabled" : false,
+		 "is_explicit_buff_description_valid_in_character_sheet" : false,
+         "is_flavor_description_valid_in_tray_icon" : false,
+		 "show_explicit_curio_tag_description" : false,
+         "random_chance" : 0.0,
+         "is_positive" : true,
+         "is_disease" : false,
+         "classification" : "physical",
+         "incompatible_quirks" : 
+         [
+		    "disease_vampire_passive", "disease_vampire_crave", "disease_vampire_wasting", "disease_vampire_blood_lust",
+			"Astraljk_Quirk2","Astraljk_Quirk3","Astraljk_Quirk4","Astraljk_Quirk5","Astraljk_Quirk6","Astraljk_Quirk7","Astraljk_Quirk8","Astraljk_Quirk9","Astraljk_Quirk10"
+		 ],
+         "curio_tag" : "",
+         "curio_tag_chance" : 0.0,
+         "keep_loot" : false,
+         "buffs" : 
+         [
+			"Astraljk_NOSup",
+			"Astraljk_QUIRK_DODGE_SIREN",
+			"Astraljk_Quirk_MaxHp1",
+			"Astraljk_Quirk_ACC1",
+			"Astraljk_Quirk_DEF1",
+			"Astraljk_Quirk_CRIT1",
+			"Astraljk_Quirk_PROT1",
+            "Astraljk_Quirk_DMGH1",
+            "Astraljk_Quirk_DMGL1",
+            "Astraljk_Quirk_HealRec1",
+            "Astraljk_Quirk_StressHealRec1",
+            "Astraljk_Quirk_SPD_BL1",
+            "Astraljk_Quirk_ACC_BL1",
+            "Astraljk_Quirk_DEF_BL1",
+            "Astraljk_Quirk_CRIT_BL1",
+            "Astraljk_Quirk_PROT_BL1",
+            "Astraljk_Quirk_Rec1Stun",
+            "Astraljk_Quirk_Rec1Move",
+            "Astraljk_Quirk_Rec1Poison",
+            "Astraljk_Quirk_Rec1Bleed",
+            "Astraljk_Quirk_Rec1Disease",
+            "Astraljk_Quirk_Rec1Debuff",
+            "Astraljk_Quirk_Rec1DeathBlow",
+            "Astraljk_Quirk_Rec1Trap"
+		 ],
+		  "tags":
+         [
+         "Astraljk_QuirkA"
+         ],
+         "evolution_duration_min" : 20,
+         "evolution_duration_max" : 30,
+         "evolution_town_progression_duration_change" : 0,		 
+         "evolution_class_id" : "Astraljk_Quirk2",
+         "can_modify_in_activity" : false,
+		 "can_remove_with_camping_skill" : false,
+         "can_be_replaced_by_new_quirk" : false,
+		 "slot_size" : 1
+      },
+	  {
+         "id" : "Astraljk_Quirk2",
+         "show_explicit_buff_description" : false,
+         "show_flavor_description" : true,
+         "show_explicit_curio_tag_description" : false,
+         "random_chance" : 0.0,
+         "is_positive" : true,
+         "is_disease" : false,
+         "classification" : "physical",
+         "incompatible_quirks" : 
+         [
+			"disease_vampire_passive", "disease_vampire_crave", "disease_vampire_wasting", "disease_vampire_blood_lust",
+			"Astraljk_Quirk1","Astraljk_Quirk3","Astraljk_Quirk4","Astraljk_Quirk5","Astraljk_Quirk6","Astraljk_Quirk7","Astraljk_Quirk8","Astraljk_Quirk9","Astraljk_Quirk10"
+         ],
+         "curio_tag" : "",
+         "curio_tag_chance" : 0.0,
+         "keep_loot" : false,
+         "buffs" : 
+         [
+			"Astraljk_NOSup",
+			"Astraljk_QUIRK_DODGE_SIREN",
+			"Astraljk_Quirk_MaxHp2",
+			"Astraljk_Quirk_ACC2",
+			"Astraljk_Quirk_DEF2",
+			"Astraljk_Quirk_CRIT2",
+			"Astraljk_Quirk_PROT2",
+            "Astraljk_Quirk_DMGH2",
+            "Astraljk_Quirk_DMGL2",
+            "Astraljk_Quirk_HealRec2",
+            "Astraljk_Quirk_StressHealRec2",
+            "Astraljk_Quirk_SPD_BL2",
+            "Astraljk_Quirk_ACC_BL2",
+            "Astraljk_Quirk_DEF_BL2",
+            "Astraljk_Quirk_CRIT_BL2",
+            "Astraljk_Quirk_PROT_BL2",
+            "Astraljk_Quirk_Rec2Stun",
+            "Astraljk_Quirk_Rec2Move",
+            "Astraljk_Quirk_Rec2Poison",
+            "Astraljk_Quirk_Rec2Bleed",
+            "Astraljk_Quirk_Rec2Disease",
+            "Astraljk_Quirk_Rec2Debuff",
+            "Astraljk_Quirk_Rec2DeathBlow",
+            "Astraljk_Quirk_Rec2Trap"
+         ],
+         "tags":
+         [
+		 "Astraljk_QuirkA"
+         ],
+         "evolution_duration_min" : 30,
+         "evolution_duration_max" : 40,
+         "evolution_town_progression_duration_change" : 0,		 
+         "evolution_class_id" : "Astraljk_Quirk3",
+         "can_modify_in_activity" : false,
+		 "can_remove_with_camping_skill" : false,
+         "can_be_replaced_by_new_quirk" : false
+      },
+	  {
+         "id" : "Astraljk_Quirk3",
+         "show_explicit_buff_description" : false,
+         "show_flavor_description" : true,
+         "show_explicit_curio_tag_description" : false,
+         "random_chance" : 0.0,
+         "is_positive" : true,
+         "is_disease" : false,
+         "classification" : "physical",
+         "incompatible_quirks" : 
+         [
+			"disease_vampire_passive", "disease_vampire_crave", "disease_vampire_wasting", "disease_vampire_blood_lust",
+			"Astraljk_Quirk1","Astraljk_Quirk2","Astraljk_Quirk4","Astraljk_Quirk5","Astraljk_Quirk6","Astraljk_Quirk7","Astraljk_Quirk8","Astraljk_Quirk9","Astraljk_Quirk10"
+         ],
+         "curio_tag" : "",
+         "curio_tag_chance" : 0.0,
+         "keep_loot" : false,
+         "buffs" : 
+         [
+			"Astraljk_NOSup",
+			"Astraljk_QUIRK_DODGE_SIREN",
+			"Astraljk_Quirk_MaxHp3",
+			"Astraljk_Quirk_ACC3",
+			"Astraljk_Quirk_DEF3",
+			"Astraljk_Quirk_CRIT3",
+			"Astraljk_Quirk_PROT3",
+            "Astraljk_Quirk_DMGH3",
+            "Astraljk_Quirk_DMGL3",
+            "Astraljk_Quirk_HealRec3",
+            "Astraljk_Quirk_StressHealRec3",
+            "Astraljk_Quirk_SPD_BL3",
+            "Astraljk_Quirk_ACC_BL3",
+            "Astraljk_Quirk_DEF_BL3",
+            "Astraljk_Quirk_CRIT_BL3",
+            "Astraljk_Quirk_PROT_BL3",
+            "Astraljk_Quirk_Rec3Stun",
+            "Astraljk_Quirk_Rec3Move",
+            "Astraljk_Quirk_Rec3Poison",
+            "Astraljk_Quirk_Rec3Bleed",
+            "Astraljk_Quirk_Rec3Disease",
+            "Astraljk_Quirk_Rec3Debuff",
+            "Astraljk_Quirk_Rec3DeathBlow",
+            "Astraljk_Quirk_Rec3Trap"
+         ],
+         "tags":
+         [
+		 "Astraljk_QuirkA"
+         ],
+         "evolution_duration_min" : 40,
+         "evolution_duration_max" : 50,
+         "evolution_town_progression_duration_change" : 0,		 
+         "evolution_class_id" : "Astraljk_Quirk4",
+         "can_modify_in_activity" : false,
+		 "can_remove_with_camping_skill" : false,
+         "can_be_replaced_by_new_quirk" : false
+      },
+	  {
+         "id" : "Astraljk_Quirk4",
+         "show_explicit_buff_description" : false,
+         "show_flavor_description" : true,
+         "show_explicit_curio_tag_description" : false,
+         "random_chance" : 0.0,
+         "is_positive" : true,
+         "is_disease" : false,
+         "classification" : "physical",
+         "incompatible_quirks" : 
+         [
+			"disease_vampire_passive", "disease_vampire_crave", "disease_vampire_wasting", "disease_vampire_blood_lust",
+			"Astraljk_Quirk1","Astraljk_Quirk2","Astraljk_Quirk3","Astraljk_Quirk5","Astraljk_Quirk6","Astraljk_Quirk7","Astraljk_Quirk8","Astraljk_Quirk9","Astraljk_Quirk10"
+         ],
+         "curio_tag" : "",
+         "curio_tag_chance" : 0.0,
+         "keep_loot" : false,
+         "buffs" : 
+         [
+			"Astraljk_NOSup",
+			"Astraljk_QUIRK_DODGE_SIREN",
+			"Astraljk_Quirk_MaxHp4",
+			"Astraljk_Quirk_ACC4",
+			"Astraljk_Quirk_DEF4",
+			"Astraljk_Quirk_CRIT4",
+			"Astraljk_Quirk_PROT4",
+            "Astraljk_Quirk_DMGH4",
+            "Astraljk_Quirk_DMGL4",
+            "Astraljk_Quirk_HealRec4",
+            "Astraljk_Quirk_StressHealRec4",
+            "Astraljk_Quirk_SPD_BL4",
+            "Astraljk_Quirk_ACC_BL4",
+            "Astraljk_Quirk_DEF_BL4",
+            "Astraljk_Quirk_CRIT_BL4",
+            "Astraljk_Quirk_PROT_BL4",
+            "Astraljk_Quirk_Rec4Stun",
+            "Astraljk_Quirk_Rec4Move",
+            "Astraljk_Quirk_Rec4Poison",
+            "Astraljk_Quirk_Rec4Bleed",
+            "Astraljk_Quirk_Rec4Disease",
+            "Astraljk_Quirk_Rec4Debuff",
+            "Astraljk_Quirk_Rec4DeathBlow",
+            "Astraljk_Quirk_Rec4Trap"
+         ],
+         "tags":
+         [
+		 "Astraljk_QuirkA"
+         ],
+         "evolution_duration_min" : 50,
+         "evolution_duration_max" : 60,
+         "evolution_town_progression_duration_change" : 0,		 
+         "evolution_class_id" : "Astraljk_Quirk5",
+         "can_modify_in_activity" : false,
+		 "can_remove_with_camping_skill" : false,
+         "can_be_replaced_by_new_quirk" : false
+      },
+	  {
+         "id" : "Astraljk_Quirk5",
+         "show_explicit_buff_description" : false,
+         "show_flavor_description" : true,
+         "show_explicit_curio_tag_description" : false,
+         "random_chance" : 0.0,
+         "is_positive" : true,
+         "is_disease" : false,
+         "classification" : "physical",
+         "incompatible_quirks" : 
+         [
+			"disease_vampire_passive", "disease_vampire_crave", "disease_vampire_wasting", "disease_vampire_blood_lust",
+			"Astraljk_Quirk1","Astraljk_Quirk2","Astraljk_Quirk3","Astraljk_Quirk4","Astraljk_Quirk6","Astraljk_Quirk7","Astraljk_Quirk8","Astraljk_Quirk9","Astraljk_Quirk10"
+         ],
+         "curio_tag" : "",
+         "curio_tag_chance" : 0.0,
+         "keep_loot" : false,
+         "buffs" : 
+         [
+			"Astraljk_NOSup",
+			"Astraljk_QUIRK_DODGE_SIREN",
+			"Astraljk_Quirk_MaxHp5",
+			"Astraljk_Quirk_ACC5",
+			"Astraljk_Quirk_DEF5",
+			"Astraljk_Quirk_CRIT5",
+			"Astraljk_Quirk_PROT5",
+            "Astraljk_Quirk_DMGH5",
+            "Astraljk_Quirk_DMGL5",
+            "Astraljk_Quirk_HealRec5",
+            "Astraljk_Quirk_StressHealRec5",
+            "Astraljk_Quirk_SPD_BL5",
+            "Astraljk_Quirk_ACC_BL5",
+            "Astraljk_Quirk_DEF_BL5",
+            "Astraljk_Quirk_CRIT_BL5",
+            "Astraljk_Quirk_PROT_BL5",
+            "Astraljk_Quirk_Rec5Stun",
+            "Astraljk_Quirk_Rec5Move",
+            "Astraljk_Quirk_Rec5Poison",
+            "Astraljk_Quirk_Rec5Bleed",
+            "Astraljk_Quirk_Rec5Disease",
+            "Astraljk_Quirk_Rec5Debuff",
+            "Astraljk_Quirk_Rec5DeathBlow",
+            "Astraljk_Quirk_Rec5Trap"
+         ],
+         "tags":
+         [
+		 "Astraljk_QuirkA"
+         ],
+         "evolution_duration_min" : 60,
+         "evolution_duration_max" : 70,
+         "evolution_town_progression_duration_change" : 0,		 
+         "evolution_class_id" : "Astraljk_Quirk6",
+         "can_modify_in_activity" : false,
+		 "can_remove_with_camping_skill" : false,
+         "can_be_replaced_by_new_quirk" : false
+      },
+	  {
+         "id" : "Astraljk_Quirk6",
+         "show_explicit_buff_description" : false,
+         "show_flavor_description" : true,
+         "show_explicit_curio_tag_description" : false,
+         "random_chance" : 0.0,
+         "is_positive" : true,
+         "is_disease" : false,
+         "classification" : "physical",
+         "incompatible_quirks" : 
+         [
+			"disease_vampire_passive", "disease_vampire_crave", "disease_vampire_wasting", "disease_vampire_blood_lust",
+			"Astraljk_Quirk1","Astraljk_Quirk2","Astraljk_Quirk3","Astraljk_Quirk4","Astraljk_Quirk5","Astraljk_Quirk7","Astraljk_Quirk8","Astraljk_Quirk9","Astraljk_Quirk10"
+         ],
+         "curio_tag" : "",
+         "curio_tag_chance" : 0.0,
+         "keep_loot" : false,
+         "buffs" : 
+         [
+			"Astraljk_NOSup",
+			"Astraljk_QUIRK_DODGE_SIREN",
+			"Astraljk_Quirk_MaxHp6",
+			"Astraljk_Quirk_ACC6",
+			"Astraljk_Quirk_DEF6",
+			"Astraljk_Quirk_CRIT6",
+			"Astraljk_Quirk_PROT6",
+            "Astraljk_Quirk_DMGH6",
+            "Astraljk_Quirk_DMGL6",
+            "Astraljk_Quirk_HealRec6",
+            "Astraljk_Quirk_StressHealRec6",
+            "Astraljk_Quirk_SPD_BL6",
+            "Astraljk_Quirk_ACC_BL6",
+            "Astraljk_Quirk_DEF_BL6",
+            "Astraljk_Quirk_CRIT_BL6",
+            "Astraljk_Quirk_PROT_BL6",
+            "Astraljk_Quirk_Rec6Stun",
+            "Astraljk_Quirk_Rec6Move",
+            "Astraljk_Quirk_Rec6Poison",
+            "Astraljk_Quirk_Rec6Bleed",
+            "Astraljk_Quirk_Rec6Disease",
+            "Astraljk_Quirk_Rec6Debuff",
+            "Astraljk_Quirk_Rec6DeathBlow",
+            "Astraljk_Quirk_Rec6Trap"
+         ],
+         "tags":
+         [
+		 "Astraljk_QuirkA"
+         ],
+         "evolution_duration_min" : 70,
+         "evolution_duration_max" : 80,
+         "evolution_town_progression_duration_change" : 0,		 
+         "evolution_class_id" : "Astraljk_Quirk7",
+         "can_modify_in_activity" : false,
+		 "can_remove_with_camping_skill" : false,
+         "can_be_replaced_by_new_quirk" : false
+      },
+	  {
+         "id" : "Astraljk_Quirk7",
+         "show_explicit_buff_description" : false,
+         "show_flavor_description" : true,
+         "show_explicit_curio_tag_description" : false,
+         "random_chance" : 0.0,
+         "is_positive" : true,
+         "is_disease" : false,
+         "classification" : "physical",
+         "incompatible_quirks" : 
+         [
+			"disease_vampire_passive", "disease_vampire_crave", "disease_vampire_wasting", "disease_vampire_blood_lust",
+			"Astraljk_Quirk1","Astraljk_Quirk2","Astraljk_Quirk3","Astraljk_Quirk4","Astraljk_Quirk5","Astraljk_Quirk6","Astraljk_Quirk8","Astraljk_Quirk9","Astraljk_Quirk10"
+         ],
+         "curio_tag" : "",
+         "curio_tag_chance" : 0.0,
+         "keep_loot" : false,
+         "buffs" : 
+         [
+			"Astraljk_NOSup",
+			"Astraljk_QUIRK_DODGE_SIREN",
+			"Astraljk_Quirk_MaxHp7",
+			"Astraljk_Quirk_ACC7",
+			"Astraljk_Quirk_DEF7",
+			"Astraljk_Quirk_CRIT7",
+			"Astraljk_Quirk_PROT7",
+            "Astraljk_Quirk_DMGH7",
+            "Astraljk_Quirk_DMGL7",
+            "Astraljk_Quirk_HealRec7",
+            "Astraljk_Quirk_StressHealRec7",
+            "Astraljk_Quirk_SPD_BL7",
+            "Astraljk_Quirk_ACC_BL7",
+            "Astraljk_Quirk_DEF_BL7",
+            "Astraljk_Quirk_CRIT_BL7",
+            "Astraljk_Quirk_PROT_BL7",
+            "Astraljk_Quirk_Rec7Stun",
+            "Astraljk_Quirk_Rec7Move",
+            "Astraljk_Quirk_Rec7Poison",
+            "Astraljk_Quirk_Rec7Bleed",
+            "Astraljk_Quirk_Rec7Disease",
+            "Astraljk_Quirk_Rec7Debuff",
+            "Astraljk_Quirk_Rec7DeathBlow",
+            "Astraljk_Quirk_Rec7Trap"
+         ],
+         "tags":
+         [
+		 "Astraljk_QuirkA"
+         ],
+         "evolution_duration_min" : 80,
+         "evolution_duration_max" : 90,
+         "evolution_town_progression_duration_change" : 0,		 
+         "evolution_class_id" : "Astraljk_Quirk8",
+         "can_modify_in_activity" : false,
+		 "can_remove_with_camping_skill" : false,
+         "can_be_replaced_by_new_quirk" : false
+      },
+	  {
+         "id" : "Astraljk_Quirk8",
+         "show_explicit_buff_description" : false,
+         "show_flavor_description" : true,
+         "show_explicit_curio_tag_description" : false,
+         "random_chance" : 0.0,
+         "is_positive" : true,
+         "is_disease" : false,
+         "classification" : "physical",
+         "incompatible_quirks" : 
+         [
+			"disease_vampire_passive", "disease_vampire_crave", "disease_vampire_wasting", "disease_vampire_blood_lust",
+			"Astraljk_Quirk1","Astraljk_Quirk2","Astraljk_Quirk3","Astraljk_Quirk4","Astraljk_Quirk5","Astraljk_Quirk6","Astraljk_Quirk7","Astraljk_Quirk9","Astraljk_Quirk10"
+         ],
+         "curio_tag" : "",
+         "curio_tag_chance" : 0.0,
+         "keep_loot" : false,
+         "buffs" : 
+         [
+			"Astraljk_NOSup",
+			"Astraljk_QUIRK_DODGE_SIREN",
+			"Astraljk_Quirk_MaxHp8",
+			"Astraljk_Quirk_ACC8",
+			"Astraljk_Quirk_DEF8",
+			"Astraljk_Quirk_CRIT8",
+			"Astraljk_Quirk_PROT8",
+            "Astraljk_Quirk_DMGH8",
+            "Astraljk_Quirk_DMGL8",
+            "Astraljk_Quirk_HealRec8",
+            "Astraljk_Quirk_StressHealRec8",
+            "Astraljk_Quirk_SPD_BL8",
+            "Astraljk_Quirk_ACC_BL8",
+            "Astraljk_Quirk_DEF_BL8",
+            "Astraljk_Quirk_CRIT_BL8",
+            "Astraljk_Quirk_PROT_BL8",
+            "Astraljk_Quirk_Rec8Stun",
+            "Astraljk_Quirk_Rec8Move",
+            "Astraljk_Quirk_Rec8Poison",
+            "Astraljk_Quirk_Rec8Bleed",
+            "Astraljk_Quirk_Rec8Disease",
+            "Astraljk_Quirk_Rec8Debuff",
+            "Astraljk_Quirk_Rec8DeathBlow",
+            "Astraljk_Quirk_Rec8Trap"
+         ],
+         "tags":
+         [
+		 "Astraljk_QuirkA"
+         ],
+         "evolution_duration_min" : 90,
+         "evolution_duration_max" : 100,
+         "evolution_town_progression_duration_change" : 0,		 
+         "evolution_class_id" : "Astraljk_Quirk9",
+         "can_modify_in_activity" : false,
+		 "can_remove_with_camping_skill" : false,
+         "can_be_replaced_by_new_quirk" : false
+      },
+	  {
+         "id" : "Astraljk_Quirk9",
+         "show_explicit_buff_description" : false,
+         "show_flavor_description" : true,
+         "show_explicit_curio_tag_description" : false,
+         "random_chance" : 0.0,
+         "is_positive" : true,
+         "is_disease" : false,
+         "classification" : "physical",
+         "incompatible_quirks" : 
+         [
+			"disease_vampire_passive", "disease_vampire_crave", "disease_vampire_wasting", "disease_vampire_blood_lust",
+			"Astraljk_Quirk1","Astraljk_Quirk2","Astraljk_Quirk3","Astraljk_Quirk4","Astraljk_Quirk5","Astraljk_Quirk6","Astraljk_Quirk7","Astraljk_Quirk8","Astraljk_Quirk10"
+         ],
+         "curio_tag" : "",
+         "curio_tag_chance" : 0.0,
+         "keep_loot" : false,
+         "buffs" : 
+         [
+			"Astraljk_NOSup",
+			"Astraljk_QUIRK_DODGE_SIREN",
+			"Astraljk_Quirk_MaxHp9",
+			"Astraljk_Quirk_ACC9",
+			"Astraljk_Quirk_DEF9",
+			"Astraljk_Quirk_CRIT9",
+			"Astraljk_Quirk_PROT9",
+            "Astraljk_Quirk_DMGH9",
+            "Astraljk_Quirk_DMGL9",
+            "Astraljk_Quirk_HealRec9",
+            "Astraljk_Quirk_StressHealRec9",
+            "Astraljk_Quirk_SPD_BL9",
+            "Astraljk_Quirk_ACC_BL9",
+            "Astraljk_Quirk_DEF_BL9",
+            "Astraljk_Quirk_CRIT_BL9",
+            "Astraljk_Quirk_PROT_BL9",
+            "Astraljk_Quirk_Rec9Stun",
+            "Astraljk_Quirk_Rec9Move",
+            "Astraljk_Quirk_Rec9Poison",
+            "Astraljk_Quirk_Rec9Bleed",
+            "Astraljk_Quirk_Rec9Disease",
+            "Astraljk_Quirk_Rec9Debuff",
+            "Astraljk_Quirk_Rec9DeathBlow",
+            "Astraljk_Quirk_Rec9Trap"
+         ],
+         "tags":
+         [
+		 "Astraljk_QuirkA"
+         ],
+         "evolution_duration_min" : 100,
+         "evolution_duration_max" : 120,
+         "evolution_town_progression_duration_change" : 0,		 
+         "evolution_class_id" : "Astraljk_Quirk10",
+         "can_modify_in_activity" : false,
+		 "can_remove_with_camping_skill" : false,
+         "can_be_replaced_by_new_quirk" : false
+      },
+	  {
+         "id" : "Astraljk_Quirk10",
+         "show_explicit_buff_description" : false,
+         "show_flavor_description" : true,
+         "show_explicit_curio_tag_description" : false,
+         "random_chance" : 0.0,
+         "is_positive" : true,
+         "is_disease" : false,
+         "classification" : "physical",
+         "incompatible_quirks" : 
+         [
+			"disease_vampire_passive", "disease_vampire_crave", "disease_vampire_wasting", "disease_vampire_blood_lust",
+			"Astraljk_Quirk1","Astraljk_Quirk2","Astraljk_Quirk3","Astraljk_Quirk4","Astraljk_Quirk5","Astraljk_Quirk6","Astraljk_Quirk7","Astraljk_Quirk8","Astraljk_Quirk9"
+         ],
+         "curio_tag" : "",
+         "curio_tag_chance" : 0.0,
+         "keep_loot" : false,
+         "buffs" : 
+         [
+			"Astraljk_NOSup",
+			"Astraljk_QUIRK_DODGE_SIREN",
+			"Astraljk_Quirk_MaxHp10",
+			"Astraljk_Quirk_ACC10",
+			"Astraljk_Quirk_DEF10",
+			"Astraljk_Quirk_CRIT10",
+			"Astraljk_Quirk_PROT10",
+            "Astraljk_Quirk_DMGH10",
+            "Astraljk_Quirk_DMGL10",
+            "Astraljk_Quirk_HealRec10",
+            "Astraljk_Quirk_StressHealRec10",
+            "Astraljk_Quirk_SPD_BL10",
+            "Astraljk_Quirk_ACC_BL10",
+            "Astraljk_Quirk_DEF_BL10",
+            "Astraljk_Quirk_CRIT_BL10",
+            "Astraljk_Quirk_PROT_BL10",
+            "Astraljk_Quirk_Rec10Stun",
+            "Astraljk_Quirk_Rec10Move",
+            "Astraljk_Quirk_Rec10Poison",
+            "Astraljk_Quirk_Rec10Bleed",
+            "Astraljk_Quirk_Rec10Disease",
+            "Astraljk_Quirk_Rec10Debuff",
+            "Astraljk_Quirk_Rec10DeathBlow",
+            "Astraljk_Quirk_Rec10Trap"
+         ],
+         "tags":
+         [
+		 "Astraljk_QuirkA"
+         ],
+         "can_modify_in_activity" : false,
+		 "can_remove_with_camping_skill" : false,
+         "can_be_replaced_by_new_quirk" : false
+      },
+	  {
+         "id" : "Astraljk_QuirkB1",
+         "show_explicit_buff_description" : false,
+         "show_flavor_description" : true,
+         "show_explicit_curio_tag_description" : false,
+		 "analytics_enabled" : false,
+		 "is_explicit_buff_description_valid_in_character_sheet" : false,
+         "is_flavor_description_valid_in_tray_icon" : false,
+		 "show_explicit_curio_tag_description" : false,
+         "random_chance" : 0.0,
+         "is_positive" : true,
+         "is_disease" : false,
+         "classification" : "physical",
+         "incompatible_quirks" : 
+         [
+		    "disease_vampire_passive", "disease_vampire_crave", "disease_vampire_wasting", "disease_vampire_blood_lust",
+			"Astraljk_QuirkB2"
+		 ],
+         "curio_tag" : "",
+         "curio_tag_chance" : 0.0,
+         "keep_loot" : false,
+         "buffs" : 
+         [
+			"Astraljk_QuirkEvoLight",
+			"Astraljk_DMGH2",
+			"Astraljk_DMGL2"
+		 ],
+		  "tags":
+         [
+         "Astraljk_QuirkB1"
+         ],
+         "evolution_duration_min" : 99999,
+         "evolution_duration_max" : 99999,
+         "evolution_town_progression_duration_change" : 0,		 
+         "evolution_class_id" : "Astraljk_QuirkB2",
+         "can_modify_in_activity" : false,
+		 "can_remove_with_camping_skill" : false,
+         "can_be_replaced_by_new_quirk" : false,
+		 "slot_size" : 1
+      },
+	  {
+         "id" : "Astraljk_QuirkB2",
+         "show_explicit_buff_description" : false,
+         "show_flavor_description" : true,
+         "show_explicit_curio_tag_description" : false,
+         "random_chance" : 0.0,
+         "is_positive" : true,
+         "is_disease" : false,
+         "classification" : "physical",
+         "incompatible_quirks" : 
+         [
+			"disease_vampire_passive", "disease_vampire_crave", "disease_vampire_wasting", "disease_vampire_blood_lust",
+			"Astraljk_QuirkB1"
+         ],
+         "curio_tag" : "",
+         "curio_tag_chance" : 0.0,
+         "keep_loot" : false,
+         "buffs" : 
+         [
+			"Astraljk_QuirkEvoNight",
+			"Astraljk_CRIT10"
+         ],
+         "tags":
+         [
+		 "Astraljk_QuirkB2"
+         ],
+         "evolution_duration_min" : 99999,
+         "evolution_duration_max" : 99999,
+         "evolution_town_progression_duration_change" : 0,		 
+         "evolution_class_id" : "Astraljk_QuirkB1",
+         "can_modify_in_activity" : false,
+		 "can_remove_with_camping_skill" : false,
+         "can_be_replaced_by_new_quirk" : false,
+		 "slot_size" : 1
+      },
+	  {
+         "id" : "Astraljk_QuirkC",
+         "show_explicit_buff_description" : false,
+         "show_flavor_description" : true,
+         "show_explicit_curio_tag_description" : false,
+         "random_chance" : 0.0,
+         "is_positive" : true,
+         "is_disease" : false,
+         "classification" : "physical",
+         "incompatible_quirks" : 
+         [
+         ],
+         "curio_tag" : "",
+         "curio_tag_chance" : 0.0,
+         "keep_loot" : false,
+         "buffs" : 
+         [
+		 "Astraljk_Heal30IfAstralSK6",
+		 "Astraljk_StressHeal30IfAstralSK7"
+         ],
+         "tags":
+         [
+         ],
+         "can_modify_in_activity" : false,
+		 "can_remove_with_camping_skill" : false,
+         "can_be_replaced_by_new_quirk" : false,
+		 "slot_size" : 1
+      }
+   ]
+}

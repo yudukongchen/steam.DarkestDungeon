@@ -1,0 +1,321 @@
+{
+  "buffs": [
+
+    {
+      "id": "skill_jmgy_ef_tooltip",
+      "stat_type": "upgrade_discount",
+      "stat_sub_type": "skill_jmgy_ef_tooltip",
+      "amount": 1,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "skill_cjdc_paisheng_tooltip_1",
+      "stat_type": "upgrade_discount",
+      "stat_sub_type": "skill_cjdc_paisheng_tooltip_1",
+      "amount": 1,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "skill_xhqp_paisheng_tooltip_1",
+      "stat_type": "upgrade_discount",
+      "stat_sub_type": "skill_xhqp_paisheng_tooltip_1",
+      "amount": 1,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "skill_jmgy_stun_tooltip",
+      "stat_type": "upgrade_discount",
+      "stat_sub_type": "skill_jmgy_stun_tooltip",
+      "amount": 1,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "skill_wuywgy_tooltip_0",
+      "stat_type": "upgrade_discount",
+      "stat_sub_type": "skill_wuywgy_tooltip_0",
+      "amount": 1,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "skill_wuywgy_tooltip_1",
+      "stat_type": "upgrade_discount",
+      "stat_sub_type": "skill_wuywgy_tooltip_1",
+      "amount": 1,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "skill_wuywgy_tooltip_2",
+      "stat_type": "upgrade_discount",
+      "stat_sub_type": "skill_wuywgy_tooltip_2",
+      "amount": 1,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "skill_wuywgy_tooltip_3",
+      "stat_type": "upgrade_discount",
+      "stat_sub_type": "skill_wuywgy_tooltip_3",
+      "amount": 1,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "skill_wuywgy_tooltip_4",
+      "stat_type": "upgrade_discount",
+      "stat_sub_type": "skill_wuywgy_tooltip_4",
+      "amount": 1,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "mtgh_MingLian_tooltip",
+      "stat_type": "upgrade_discount",
+      "stat_sub_type": "mtgh_MingLian_tooltip",
+      "amount": 1,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "skill_jcjf_ef_xingdong_tooltip",
+      "stat_type": "upgrade_discount",
+      "stat_sub_type": "skill_jcjf_ef_xingdong_tooltip",
+      "amount": 1,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "mtgh_quirk_SiQuTong_tooltip",
+      "stat_type": "upgrade_discount",
+      "stat_sub_type": "mtgh_quirk_SiQuTong_tooltip",
+      "amount": 1,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "mtgh_campingskill_tooltip",
+      "stat_type": "upgrade_discount",
+      "stat_sub_type": "mtgh_campingskill_tooltip",
+      "amount": 1,
+      "duration_type": "round",
+      "duration": 1,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "beidong_gm_qcst_tooltip",
+      "stat_type": "quirk_tag_evolution_duration",
+      "stat_sub_type": "beidong_gm_qcst_tooltip",
+      "amount": 1,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "beidong_gm_tooltip",
+      "stat_type": "quirk_tag_evolution_duration",
+      "stat_sub_type": "beidong_gm_tooltip",
+      "amount": 1,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "skill_tooltip_ef_cd_4",
+      "stat_type": "upgrade_discount",
+      "stat_sub_type": "skill_tooltip_ef_cd_4",
+      "amount": 1,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "skill_tooltip_ef_cd_3",
+      "stat_type": "upgrade_discount",
+      "stat_sub_type": "skill_tooltip_ef_cd_3",
+      "amount": 1,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "skill_tooltip_ef_cd_2",
+      "stat_type": "upgrade_discount",
+      "stat_sub_type": "skill_tooltip_ef_cd_2",
+      "amount": 1,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "beidong_mh_tooltip",
+      "stat_type": "upgrade_discount",
+      "stat_sub_type": "beidong_mh_tooltip",
+      "amount": 1,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "beidong_tooltip_sx_3",
+      "stat_type": "upgrade_discount",
+      "stat_sub_type": "beidong_tooltip_sx_3",
+      "amount": 1,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "beidong_tooltip_sx_4",
+      "stat_type": "upgrade_discount",
+      "stat_sub_type": "beidong_tooltip_sx_4",
+      "amount": 1,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "beidong_tooltip_sx_5",
+      "stat_type": "upgrade_discount",
+      "stat_sub_type": "beidong_tooltip_sx_5",
+      "amount": 1,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "beidong_tooltip_sx_6",
+      "stat_type": "upgrade_discount",
+      "stat_sub_type": "beidong_tooltip_sx_6",
+      "amount": 1,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "beidong_tooltip_sx_7",
+      "stat_type": "upgrade_discount",
+      "stat_sub_type": "beidong_tooltip_sx_7",
+      "amount": 1,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    }
+
+
+  ]
+}

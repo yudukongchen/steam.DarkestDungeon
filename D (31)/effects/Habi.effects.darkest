@@ -1,0 +1,646 @@
+
+effect: .name "Habi Rip ModeANODMG" .curio_result_type "positive" .target "performer" .chance 10000% .buff_ids Habi_DMGHL1000Rip Habi_DMGLL1000Rip .on_hit true .on_miss true .has_description false .skill_instant true
+effect: .name "Habi Rip NODMG" .curio_result_type "positive" .target "performer" .chance 10000% .buff_ids Habi_DMGHL100Rip Habi_DMGLL100Rip .on_hit true .on_miss true .has_description false .skill_instant true
+
+effect: .name "Habi DeathHeal" .target "performer" .curio_result_type "positive" .chance 100% .heal_percent 1	.on_hit true .on_miss true .queue false .has_description false .can_crit_heal false .apply_once true
+effect: .name "Habi DeathSteal" .target "performer" .curio_result_type "positive" .chance 100% .steal_buff_source_type bsrc_deathsdoor_recovery 1	.on_hit true .on_miss true .queue true .has_description false .can_crit_heal false .apply_once true
+effect: .name "Habi DeathStealth" .target "performer" .chance 10000% .stealth 1 .duration 2 .on_hit true .on_miss true 
+
+//--------------------------------------------------充能
+effect: .name "Habi Charge1" .curio_result_type "positive" .target "performer" .chance 10000% .buff_ids Habi_Charge_Up_1_Tooltip Habi_DazeL1 .duration 1 .buff_duration_type quest_end .buff_source_type bsrc_never_again .on_hit true .on_miss true .has_description false .apply_once true
+effect: .name "Habi Charge2" .curio_result_type "positive" .target "performer" .chance 10000% .buff_ids Habi_Charge_Up_2_Tooltip Habi_DazeL2 .duration 1 .buff_duration_type quest_end .buff_source_type bsrc_never_again .on_hit true .on_miss true .has_description false .apply_once true
+effect: .name "Habi Charge3" .curio_result_type "positive" .target "performer" .chance 10000% .buff_ids Habi_Charge_Up_3_Tooltip Habi_DazeL3 .duration 1 .buff_duration_type quest_end .buff_source_type bsrc_never_again .on_hit true .on_miss true .has_description false .apply_once true
+effect: .name "Habi Charge4" .curio_result_type "positive" .target "performer" .chance 10000% .buff_ids Habi_Charge_Up_4_Tooltip Habi_DazeL4 .duration 1 .buff_duration_type quest_end .buff_source_type bsrc_never_again .on_hit true .on_miss true .has_description false .apply_once true
+effect: .name "Habi Charge5" .curio_result_type "positive" .target "performer" .chance 10000% .buff_ids Habi_Charge_Up_5_Tooltip Habi_DazeL5 .duration 1 .buff_duration_type quest_end .buff_source_type bsrc_never_again .on_hit true .on_miss true .has_description false .apply_once true
+effect: .name "Habi Charge6" .curio_result_type "positive" .target "performer" .chance 10000% .buff_ids Habi_Charge_Up_6_Tooltip Habi_DazeL6 .duration 1 .buff_duration_type quest_end .buff_source_type bsrc_never_again .on_hit true .on_miss true .has_description false .apply_once true
+
+effect: .name "Habi steel Charge" .target "performer" .chance 100% .on_hit true .on_miss false .steal_buff_source_type bsrc_never_again .queue true .has_description false .apply_once true
+
+//--------------------------------------------------暴击
+
+effect: .name "Habi On Crit" .target "performer" .curio_result_type "positive" .chance 100% .buff_source_type bsrc_crit .buff_ids Habi_CRIT7 .duration 3 .on_hit true .on_miss false .apply_once true
+
+//--------------------------------------------------模式
+
+effect: .name "Habi Mode A" .target "performer" .set_mode Habi_A .chance 10000% .on_hit true .on_miss true .apply_once true .queue false .has_description false 
+effect: .name "Habi Mode B" .target "performer" .set_mode Habi_B .chance 10000% .on_hit true .on_miss true .apply_once true .queue false .has_description false 
+effect: .name "Habi Mode C" .target "performer" .set_mode Habi_C .chance 10000% .on_hit true .on_miss true .apply_once true .queue false .has_description false 
+
+effect: .name "Habi Mode AQ" .target "performer" .set_mode Habi_A .chance 10000% .on_hit true .on_miss true .apply_once true .queue true .has_description false 
+effect: .name "Habi Mode BQ" .target "performer" .set_mode Habi_B .chance 10000% .on_hit true .on_miss true .apply_once true .queue true .has_description false 
+effect: .name "Habi Mode CQ" .target "performer" .set_mode Habi_C .chance 10000% .on_hit true .on_miss true .apply_once true .queue true .has_description false 
+
+effect: .name "Habi Mode B 40" .target "performer" .set_mode Habi_B .chance 40% .on_hit true .on_miss true .apply_once true .queue false .has_description false 
+effect: .name "Habi Mode B 50" .target "performer" .set_mode Habi_B .chance 50% .on_hit true .on_miss true .apply_once true .queue false .has_description false 
+effect: .name "Habi Mode B 60" .target "performer" .set_mode Habi_B .chance 60% .on_hit true .on_miss true .apply_once true .queue false .has_description false 
+
+//--------------------------------------------------怪癖
+
+effect: .name "Habi Clear BleedPoison" .target "performer" .chance 50% .cure 1 .on_hit true .apply_once true .on_miss true .has_description false .queue true
+
+effect: .name "Habi Quirk Hpdotheal 1" .target "performer" .chance 100% .dotHpHeal 2 .duration 3 .on_hit true .on_miss true .has_description false .queue true .apply_once true
+effect: .name "Habi Quirk PartyDEFBuff" .curio_result_type "positive" .target "performer_group" .chance 10000% .buff_ids DEF10 .duration 3 .on_hit true .on_miss true .has_description false
+effect: .name "Habi Quirk PartyRecBuff" .curio_result_type "positive" .target "performer_group" .chance 10000% .buff_ids Habi_BleedRec10 Habi_PoisonRec10 Habi_DebuffRec10 .duration 3 .on_hit true .on_miss true .has_description false
+effect: .name "Habi Quirk Turn 1" .target "performer" .chance 100% .initiative_change 1 .on_hit true .on_miss true .has_description false .queue true .apply_once true
+effect: .name "Habi Quirk Mark target"	.target "performer" .curio_result_type "positive" .chance 100%	.tag 1  .duration 3	.on_hit true .on_miss false .has_description false
+
+effect: .name "Habi Quirk Hpdotheal 2" .target "performer" .chance 100% .dotHpHeal 1 .duration 5 .on_hit true .on_miss true .has_description false .queue true .apply_once true
+
+effect: .name "Habi BarkStress" .target "performer_group" .curio_result_type "negative" .chance 100% .stress 6	.on_hit true .on_miss false	.queue true .apply_once true
+
+//--------------------------------------------------CD
+
+effect: .name "Habi Daze CD" .target "performer" .curio_result_type "negative" .chance 0%  .daze 1 .duration 1 .on_hit false .on_miss false .can_apply_on_death true .has_description false
+effect: .name "Habi Dis Daze" .target "performer" .chance 100% .buff_ids "Habi_DisDaze" .apply_once true .on_hit true .on_miss true .duration 5 .has_description false 
+effect: .name "Habi Gain Daze" .target "performer" .chance 100% .buff_ids "Habi_GainDaze2" .apply_once true .on_hit true .on_miss true .duration 6 .has_description false 
+
+effect: .name "Habi Stress CD" .target "performer" .curio_result_type "negative" .chance 0%  .stress 1 .on_hit false .on_miss false .can_apply_on_death true .has_description false
+effect: .name "Habi Dis Stress" .target "performer" .chance 100% .buff_ids "Habi_DisStress" .apply_once true .on_hit true .on_miss true .duration 5 .has_description false 
+
+effect: .name "Habi Stun CD" .target "performer" .curio_result_type "negative" .chance 0%  .stun 1 .on_hit false .on_miss false .can_apply_on_death true .has_description false
+effect: .name "Habi Dis Stun 6" .target "performer" .chance 100% .buff_ids Habi_DisStun Habi_Des_3 .buff_source_type bsrc_companion .apply_once true .on_hit true .on_miss true .duration 7 .has_description false 
+effect: .name "Habi Dis Stun 7" .target "performer" .chance 100% .buff_ids Habi_DisStun Habi_Des_3 .buff_source_type bsrc_companion .apply_once true .on_hit true .on_miss true .duration 8 .has_description false 
+effect: .name "Habi Dis Stun 9" .target "performer" .chance 100% .buff_ids Habi_DisStun Habi_Des_3 .buff_source_type bsrc_companion .apply_once true .on_hit true .on_miss true .duration 10 .has_description false 
+
+effect: .name "Habi Bleed CD" .target "performer" .curio_result_type "negative" .chance 0%  .dotBleed 1 .duration 1 .on_hit false .on_miss false .can_apply_on_death true .has_description false
+effect: .name "Habi Dis Bleed" .target "performer" .chance 100% .buff_ids "Habi_DisBleed" .apply_once true .on_hit true .on_miss true .duration 1 .has_description false 
+
+effect: .name "Habi Poison CD" .target "performer" .curio_result_type "negative" .chance 0%  .dotPoison 1 .duration 1 .on_hit false .on_miss false .can_apply_on_death true .has_description false
+effect: .name "Habi Dis Poison 1" .target "performer" .chance 100% .buff_ids Habi_DisPoison .apply_once true .on_hit true .on_miss true .duration 1 .has_description false 
+effect: .name "Habi Dis Poison 2" .target "performer" .chance 100% .buff_ids Habi_DisPoison Habi_Des_2 .apply_once true .on_hit true .on_miss true .duration 5 .has_description false 
+
+effect: .name "Habi Guard CD" .target "performer" .curio_result_type "negative" .chance 0%  .guard 1 .duration 1 .on_hit false .on_miss false .can_apply_on_death true .has_description false
+effect: .name "Habi Dis Guard 1" .target "performer" .chance 100% .buff_ids Habi_DisGuard Habi_Des_1 .apply_once true .on_hit true .on_miss true .duration 6 .has_description false 
+effect: .name "Habi Dis Guard 2" .target "performer" .chance 100% .buff_ids Habi_DisGuard Habi_Des_1 .apply_once true .on_hit true .on_miss true .duration 5 .has_description false 
+
+effect: .name "Habi UnTag" .target "performer_group" .curio_result_type "positive" .chance 100% .untag 1 .on_hit true .on_miss false .has_description true
+effect: .name "Habi IGNP" .curio_result_type "positive" .target "performer" .chance 100% .buff_ids Habi_IGNP .on_hit true .on_miss false .has_description false .skill_instant true
+effect: .name "Habi Destealth" .target "target" .chance 100% .unstealth 1 .on_hit true .on_miss false .apply_once true .has_description false
+
+//怪癖
+effect: .name "Habi_HasQuirk1" .target "performer" .curio_result_type "positive" .chance 10000% .on_hit true .on_miss true .disease Habi_Quirk1 .apply_once true .has_description false
+
+//.individual_target_actor_rolls true .crit_doesnt_apply_to_roll true
+
+//--------------------------------------------------解魅惑
+
+effect: .name "Habi Uncontrol" .target "performer" .chance 10000% .uncontrol 1 .on_hit true .on_miss true .queue false .has_description false .apply_once true
+
+//--------------------------------------------------SK1
+
+effect: .name "Habi SK1Shuff 1" .target "target" .shuffletarget .chance 500% .on_hit true .on_miss false .can_apply_on_death true .has_description false
+
+effect: .name "Habi Lieshang 1" .target "target" .chance 100% .actor_dot "Habi_lieshang1" .on_hit true .on_miss false .queue false
+effect: .name "Habi Lieshang 2" .target "target" .chance 100% .actor_dot "Habi_lieshang2" .on_hit true .on_miss false .queue false
+effect: .name "Habi Lieshang 3" .target "target" .chance 100% .actor_dot "Habi_lieshang3" .on_hit true .on_miss false .queue false
+effect: .name "Habi Lieshang 4" .target "target" .chance 100% .actor_dot "Habi_lieshang4" .on_hit true .on_miss false .queue false
+effect: .name "Habi Lieshang 5" .target "target" .chance 100% .actor_dot "Habi_lieshang5" .on_hit true .on_miss false .queue false
+
+effect: .name "Habi ActorBleed 1" .target "target" .curio_result_type "negative" .chance 500%  .dotBleed 2 .duration 3	.on_hit true .on_miss true .can_apply_on_death true
+effect: .name "Habi ActorBleed 2" .target "target" .curio_result_type "negative" .chance 500%  .dotBleed 3 .duration 3	.on_hit true .on_miss true .can_apply_on_death true
+effect: .name "Habi ActorBleed 3" .target "target" .curio_result_type "negative" .chance 500%  .dotBleed 5 .duration 3	.on_hit true .on_miss true .can_apply_on_death true
+
+effect: .name "Habi ActorDeBuffA 1" .curio_result_type "negative" .target "target" .chance 500% .duration 2 .buff_ids Habi_DMGRec30IfBleed .on_hit true .on_miss true .has_description true
+effect: .name "Habi ActorDeBuffA 2" .curio_result_type "negative" .target "target" .chance 500% .duration 2 .buff_ids Habi_DMGRec35IfBleed .on_hit true .on_miss true .has_description true
+effect: .name "Habi ActorDeBuffA 3" .curio_result_type "negative" .target "target" .chance 500% .duration 2 .buff_ids Habi_DMGRec40IfBleed .on_hit true .on_miss true .has_description true
+effect: .name "Habi ActorDeBuffA 4" .curio_result_type "negative" .target "target" .chance 500% .duration 2 .buff_ids Habi_DMGRec45IfBleed .on_hit true .on_miss true .has_description true
+effect: .name "Habi ActorDeBuffA 5" .curio_result_type "negative" .target "target" .chance 500% .duration 2 .buff_ids Habi_DMGRec50IfBleed .on_hit true .on_miss true .has_description true
+
+//--------------------------------------------------SK2
+
+effect: .name "Habi SK2 SelfBuff 1" .curio_result_type "positive" .target "performer" .chance 10000% .buff_ids Habi_DMGH40VsBleed Habi_DMGL40VsBleed Habi_DMGH40VsTag Habi_DMGL40VsTag .on_hit true .on_miss false .has_description false .skill_instant true
+
+effect: .name "Habi SK2 Bleed 1" .target "target" .curio_result_type "negative" .chance 100%  .dotBleed 1 .duration 5	.on_hit true .on_miss false .can_apply_on_death true .queue false .has_description false
+effect: .name "Habi SK2 Bleed 2" .target "target" .curio_result_type "negative" .chance 110%  .dotBleed 1 .duration 5	.on_hit true .on_miss false .can_apply_on_death true .queue false .has_description false
+effect: .name "Habi SK2 Bleed 3" .target "target" .curio_result_type "negative" .chance 120%  .dotBleed 2 .duration 6	.on_hit true .on_miss false .can_apply_on_death true .queue false .has_description false
+effect: .name "Habi SK2 Bleed 4" .target "target" .curio_result_type "negative" .chance 130%  .dotBleed 2 .duration 6	.on_hit true .on_miss false .can_apply_on_death true .queue false .has_description false
+effect: .name "Habi SK2 Bleed 5" .target "target" .curio_result_type "negative" .chance 140%  .dotBleed 3 .duration 7	.on_hit true .on_miss false .can_apply_on_death true .queue false .has_description false
+
+//--------------------------------------------------SK3
+
+effect: .name "Habi SK3 SelfBuff 1" .curio_result_type "positive" .target "performer" .chance 10000% .buff_ids Habi_NoStun1 Habi_NoStun2 Habi_NoStun3 Habi_NoBleed1 Habi_NoBleed2 Habi_NoBleed3 .on_hit true .on_miss false .has_description false .skill_instant true
+effect: .name "Habi SK3 SelfBuff 2" .curio_result_type "positive" .target "performer" .chance 10000% .buff_ids Habi_NoDebuff1 Habi_NoDebuff2 Habi_ACC20If3 Habi_Crit20If4 Habi_DMGH100If4 Habi_DMGL100If4 .on_hit true .on_miss false .has_description false .skill_instant true
+
+effect: .name "Habi SK3Shuff" .target "target" .shuffletarget .chance 500% .on_hit true .on_miss false .can_apply_on_death true .has_description false
+effect: .name "Habi SK3Shuff Self" .target "performer" .shuffletarget .chance 500% .on_hit true .on_miss false .can_apply_on_death true .has_description false
+
+effect: .name "Habi SK3 Stun 1" .target "target" .stun 1 .chance 120% .on_hit true .on_miss false .can_apply_on_death true .has_description false
+effect: .name "Habi SK3 Stun 2" .target "target" .stun 1 .chance 130% .on_hit true .on_miss false .can_apply_on_death true .has_description false
+effect: .name "Habi SK3 Stun 3" .target "target" .stun 1 .chance 140% .on_hit true .on_miss false .can_apply_on_death true .has_description false
+effect: .name "Habi SK3 Stun 4" .target "target" .stun 1 .chance 150% .on_hit true .on_miss false .can_apply_on_death true .has_description false
+effect: .name "Habi SK3 Stun 5" .target "target" .stun 1 .chance 160% .on_hit true .on_miss false .can_apply_on_death true .has_description false
+
+effect: .name "Habi SK3 Bleed 1" .target "target" .chance 120%  .dotBleed 7 .duration 5	.on_hit true .on_miss false .can_apply_on_death true .queue false .has_description false
+effect: .name "Habi SK3 Bleed 2" .target "target" .chance 130%  .dotBleed 7 .duration 5	.on_hit true .on_miss false .can_apply_on_death true .queue false .has_description false
+effect: .name "Habi SK3 Bleed 3" .target "target" .chance 140%  .dotBleed 8 .duration 6	.on_hit true .on_miss false .can_apply_on_death true .queue false .has_description false
+effect: .name "Habi SK3 Bleed 4" .target "target" .chance 150%  .dotBleed 8 .duration 6	.on_hit true .on_miss false .can_apply_on_death true .queue false .has_description false
+effect: .name "Habi SK3 Bleed 5" .target "target" .chance 160%  .dotBleed 9 .duration 7	.on_hit true .on_miss false .can_apply_on_death true .queue false .has_description false
+
+effect: .name "Habi SK3 Tag 1" .target "target" .chance 120% .buff_ids Habi_SK3_Mark .duration 3 .on_hit true .on_miss false .can_apply_on_death true .queue false
+
+//--------------------------------------------------SK4
+
+effect: .name "Habi Mark Target"	.target "target" .curio_result_type "positive" .chance 100%	.tag 1  .duration 3	.on_hit true .on_miss false .has_description true
+
+effect: .name "Habi SK4 DeBuff 1" .target "target" .chance 100% .buff_ids Habi_BleedRecL20 Habi_ACCL12 .duration 3 .on_hit true .on_miss false .has_description true
+effect: .name "Habi SK4 DeBuff 2" .target "target" .chance 100% .buff_ids Habi_BleedRecL30 Habi_ACCL12 .duration 3 .on_hit true .on_miss false .has_description true
+effect: .name "Habi SK4 DeBuff 3" .target "target" .chance 100% .buff_ids Habi_BleedRecL40 Habi_ACCL12 .duration 3 .on_hit true .on_miss false .has_description true
+effect: .name "Habi SK4 DeBuff 4" .target "target" .chance 100% .buff_ids Habi_BleedRecL50 Habi_ACCL12 .duration 3 .on_hit true .on_miss false .has_description true
+effect: .name "Habi SK4 DeBuff 5" .target "target" .chance 100% .buff_ids Habi_BleedRecL60 Habi_ACCL12 .duration 3 .on_hit true .on_miss false .has_description true
+
+//--------------------------------------------------SK5
+
+effect: .name "Habi SK5 CureBleed" .target "target" .item 1 .chance 100% .cure_bleed 1 .apply_once true .has_description true
+
+effect: .name "Habi SK5 Heal 1" .target "target" .curio_result_type "positive" .chance 100% .heal 6	.on_hit true .on_miss false .queue true .apply_once true .has_description true
+effect: .name "Habi SK5 Heal 2" .target "target" .curio_result_type "positive" .chance 100% .heal 7	.on_hit true .on_miss false .queue true .apply_once true .has_description true
+effect: .name "Habi SK5 Heal 3" .target "target" .curio_result_type "positive" .chance 100% .heal 8	.on_hit true .on_miss false .queue true .apply_once true .has_description true
+effect: .name "Habi SK5 Heal 4" .target "target" .curio_result_type "positive" .chance 100% .heal 9	.on_hit true .on_miss false .queue true .apply_once true .has_description true
+effect: .name "Habi SK5 Heal 5" .target "target" .curio_result_type "positive" .chance 100% .heal 10	.on_hit true .on_miss false .queue true .apply_once true .has_description true
+
+effect: .name "Habi SK5 Buff 1" .target "target" .chance 100% .buff_ids Habi_DMGH20VsBleed Habi_DMGL20VsBleed .duration 3 .on_hit true .on_miss false .has_description true
+effect: .name "Habi SK5 Buff 2" .target "target" .chance 100% .buff_ids Habi_DMGH30VsBleed Habi_DMGL30VsBleed .duration 3 .on_hit true .on_miss false .has_description true
+effect: .name "Habi SK5 Buff 3" .target "target" .chance 100% .buff_ids Habi_DMGH40VsBleed Habi_DMGL40VsBleed .duration 3 .on_hit true .on_miss false .has_description true
+effect: .name "Habi SK5 Buff 4" .target "target" .chance 100% .buff_ids Habi_DMGH50VsBleed Habi_DMGL50VsBleed .duration 3 .on_hit true .on_miss false .has_description true
+effect: .name "Habi SK5 Buff 5" .target "target" .chance 100% .buff_ids Habi_DMGH60VsBleed Habi_DMGL60VsBleed .duration 3 .on_hit true .on_miss false .has_description true
+
+//--------------------------------------------------SK6
+
+effect: .name "Habi 1Turn" .target "performer" .chance 100% .initiative_change 1 .apply_once true .on_hit true .on_miss true .has_description false
+
+effect: .name "Habi SK6 Cure" .target "performer" .chance 100% .cure 1 .untag 1 .clearDotStress 1 .clear_debuff 1 .on_hit true .on_miss false .apply_once true .has_description false
+
+effect: .name "Habi SK6 HealStress" .target "performer_group_other" .curio_result_type "positive" .chance 100% .healstress 2	.on_hit true .on_miss false	.queue true .apply_once true .has_description false
+
+//--------------------------------------------------SK7
+
+effect: .name "Habi SK7Shuff" .target "target" .shuffleparty .chance 500% .on_hit true .on_miss false .can_apply_on_death true .has_description false
+
+effect: .name "Habi SK7 Stun 1" .target "target" .stun 1 .chance 120% .on_hit true .on_miss false .can_apply_on_death true .has_description true
+effect: .name "Habi SK7 Stun 2" .target "target" .stun 1 .chance 130% .on_hit true .on_miss false .can_apply_on_death true .has_description true
+effect: .name "Habi SK7 Stun 3" .target "target" .stun 1 .chance 140% .on_hit true .on_miss false .can_apply_on_death true .has_description true
+effect: .name "Habi SK7 Stun 4" .target "target" .stun 1 .chance 150% .on_hit true .on_miss false .can_apply_on_death true .has_description true
+effect: .name "Habi SK7 Stun 5" .target "target" .stun 1 .chance 160% .on_hit true .on_miss false .can_apply_on_death true .has_description true
+
+//--------------------------------------------------饰品
+effect: .name "Habi Tri Push 1" .target "performer" .push 1 .chance 50000% .on_hit true .on_miss true .can_apply_on_death true .has_description false
+
+effect: .name "Habi Tri HealStress 1" .target "performer" .curio_result_type "positive" .chance 100% .healstress 3	.on_hit true .on_miss true	.queue true .apply_once true .has_description false
+
+
+
+
+effect: .name "Habi Tri Riposte 1" .target "performer" .chance 100% .on_hit true .on_miss true .apply_once true .riposte 1 .riposte_on_hit_chance_add 100% .riposte_on_miss_chance_add 100% .duration 3 .attack_rating_add 0%  .damage_low_multiply 0%  .damage_high_multiply 0%  .crit_chance_add 0% .has_description true
+effect: .name "Habi Rip Stun" .target "target" .stun 1 .chance 100% .on_hit true .on_miss false .can_apply_on_death true .has_description true
+effect: .name "Habi Rip Bleed" .target "target" .curio_result_type "negative" .chance 140%  .dotBleed 3 .duration 3 .on_hit true .on_miss false .can_apply_on_death true .has_description true .queue true
+
+effect: .name "Habi Tri HealStress" .target "performer" .curio_result_type "positive" .chance 100% .healstress 3	.on_hit true .on_miss false	.queue true .apply_once true .has_description false
+
+effect: .name "Habi Tri Dothpheal" .target "performer" .chance 100% .dotHpHeal 2 .duration 2 .on_hit true .on_miss false .apply_once true .has_description false
+
+
+
+
+//Tooltip
+
+effect: .name "SK1_Habi_tooltip1" .chance 100% .target "performer" .buff_ids "SK1_Habi_BFTT1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK1_Habi_tooltip1_1" .chance 100% .target "performer" .buff_ids "SK1_Habi_BFTT1_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK1_Habi_tooltip1_2" .chance 100% .target "performer" .buff_ids "SK1_Habi_BFTT1_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK1_Habi_tooltip1_3" .chance 100% .target "performer" .buff_ids "SK1_Habi_BFTT1_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK1_Habi_tooltip1_4" .chance 100% .target "performer" .buff_ids "SK1_Habi_BFTT1_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK1_Habi_tooltip2" .chance 100% .target "performer" .buff_ids "SK1_Habi_BFTT2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK1_Habi_tooltip2_1" .chance 100% .target "performer" .buff_ids "SK1_Habi_BFTT2_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK1_Habi_tooltip2_2" .chance 100% .target "performer" .buff_ids "SK1_Habi_BFTT2_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK1_Habi_tooltip2_3" .chance 100% .target "performer" .buff_ids "SK1_Habi_BFTT2_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK1_Habi_tooltip2_4" .chance 100% .target "performer" .buff_ids "SK1_Habi_BFTT2_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK1_Habi_tooltip3" .chance 100% .target "performer" .buff_ids "SK1_Habi_BFTT3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK1_Habi_tooltip3_1" .chance 100% .target "performer" .buff_ids "SK1_Habi_BFTT3_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK1_Habi_tooltip3_2" .chance 100% .target "performer" .buff_ids "SK1_Habi_BFTT3_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK1_Habi_tooltip3_3" .chance 100% .target "performer" .buff_ids "SK1_Habi_BFTT3_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK1_Habi_tooltip3_4" .chance 100% .target "performer" .buff_ids "SK1_Habi_BFTT3_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK1_Habi_tooltip4" .chance 100% .target "performer" .buff_ids "SK1_Habi_BFTT4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK1_Habi_tooltip4_1" .chance 100% .target "performer" .buff_ids "SK1_Habi_BFTT4_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK1_Habi_tooltip4_2" .chance 100% .target "performer" .buff_ids "SK1_Habi_BFTT4_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK1_Habi_tooltip4_3" .chance 100% .target "performer" .buff_ids "SK1_Habi_BFTT4_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK1_Habi_tooltip4_4" .chance 100% .target "performer" .buff_ids "SK1_Habi_BFTT4_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK1_Habi_tooltip5" .chance 100% .target "performer" .buff_ids "SK1_Habi_BFTT5" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK1_Habi_tooltip5_1" .chance 100% .target "performer" .buff_ids "SK1_Habi_BFTT5_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK1_Habi_tooltip5_2" .chance 100% .target "performer" .buff_ids "SK1_Habi_BFTT5_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK1_Habi_tooltip5_3" .chance 100% .target "performer" .buff_ids "SK1_Habi_BFTT5_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK1_Habi_tooltip5_4" .chance 100% .target "performer" .buff_ids "SK1_Habi_BFTT5_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+
+effect: .name "SK2_Habi_tooltip1" .chance 100% .target "performer" .buff_ids "SK2_Habi_BFTT1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK2_Habi_tooltip1_1" .chance 100% .target "performer" .buff_ids "SK2_Habi_BFTT1_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK2_Habi_tooltip1_2" .chance 100% .target "performer" .buff_ids "SK2_Habi_BFTT1_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK2_Habi_tooltip1_3" .chance 100% .target "performer" .buff_ids "SK2_Habi_BFTT1_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK2_Habi_tooltip1_4" .chance 100% .target "performer" .buff_ids "SK2_Habi_BFTT1_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK2_Habi_tooltip2" .chance 100% .target "performer" .buff_ids "SK2_Habi_BFTT2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK2_Habi_tooltip2_1" .chance 100% .target "performer" .buff_ids "SK2_Habi_BFTT2_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK2_Habi_tooltip2_2" .chance 100% .target "performer" .buff_ids "SK2_Habi_BFTT2_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK2_Habi_tooltip2_3" .chance 100% .target "performer" .buff_ids "SK2_Habi_BFTT2_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK2_Habi_tooltip2_4" .chance 100% .target "performer" .buff_ids "SK2_Habi_BFTT2_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK2_Habi_tooltip3" .chance 100% .target "performer" .buff_ids "SK2_Habi_BFTT3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK2_Habi_tooltip3_1" .chance 100% .target "performer" .buff_ids "SK2_Habi_BFTT3_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK2_Habi_tooltip3_2" .chance 100% .target "performer" .buff_ids "SK2_Habi_BFTT3_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK2_Habi_tooltip3_3" .chance 100% .target "performer" .buff_ids "SK2_Habi_BFTT3_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK2_Habi_tooltip3_4" .chance 100% .target "performer" .buff_ids "SK2_Habi_BFTT3_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK2_Habi_tooltip4" .chance 100% .target "performer" .buff_ids "SK2_Habi_BFTT4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK2_Habi_tooltip4_1" .chance 100% .target "performer" .buff_ids "SK2_Habi_BFTT4_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK2_Habi_tooltip4_2" .chance 100% .target "performer" .buff_ids "SK2_Habi_BFTT4_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK2_Habi_tooltip4_3" .chance 100% .target "performer" .buff_ids "SK2_Habi_BFTT4_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK2_Habi_tooltip4_4" .chance 100% .target "performer" .buff_ids "SK2_Habi_BFTT4_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK2_Habi_tooltip5" .chance 100% .target "performer" .buff_ids "SK2_Habi_BFTT5" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK2_Habi_tooltip5_1" .chance 100% .target "performer" .buff_ids "SK2_Habi_BFTT5_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK2_Habi_tooltip5_2" .chance 100% .target "performer" .buff_ids "SK2_Habi_BFTT5_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK2_Habi_tooltip5_3" .chance 100% .target "performer" .buff_ids "SK2_Habi_BFTT5_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK2_Habi_tooltip5_4" .chance 100% .target "performer" .buff_ids "SK2_Habi_BFTT5_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+
+effect: .name "SK3_Habi_tooltip1" .chance 100% .target "performer" .buff_ids "SK3_Habi_BFTT1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK3_Habi_tooltip1_1" .chance 100% .target "performer" .buff_ids "SK3_Habi_BFTT1_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK3_Habi_tooltip1_2" .chance 100% .target "performer" .buff_ids "SK3_Habi_BFTT1_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK3_Habi_tooltip1_3" .chance 100% .target "performer" .buff_ids "SK3_Habi_BFTT1_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK3_Habi_tooltip1_4" .chance 100% .target "performer" .buff_ids "SK3_Habi_BFTT1_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK3_Habi_tooltip2" .chance 100% .target "performer" .buff_ids "SK3_Habi_BFTT2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK3_Habi_tooltip2_1" .chance 100% .target "performer" .buff_ids "SK3_Habi_BFTT2_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK3_Habi_tooltip2_2" .chance 100% .target "performer" .buff_ids "SK3_Habi_BFTT2_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK3_Habi_tooltip2_3" .chance 100% .target "performer" .buff_ids "SK3_Habi_BFTT2_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK3_Habi_tooltip2_4" .chance 100% .target "performer" .buff_ids "SK3_Habi_BFTT2_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK3_Habi_tooltip3" .chance 100% .target "performer" .buff_ids "SK3_Habi_BFTT3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK3_Habi_tooltip3_1" .chance 100% .target "performer" .buff_ids "SK3_Habi_BFTT3_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK3_Habi_tooltip3_2" .chance 100% .target "performer" .buff_ids "SK3_Habi_BFTT3_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK3_Habi_tooltip3_3" .chance 100% .target "performer" .buff_ids "SK3_Habi_BFTT3_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK3_Habi_tooltip3_4" .chance 100% .target "performer" .buff_ids "SK3_Habi_BFTT3_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK3_Habi_tooltip4" .chance 100% .target "performer" .buff_ids "SK3_Habi_BFTT4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK3_Habi_tooltip4_1" .chance 100% .target "performer" .buff_ids "SK3_Habi_BFTT4_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK3_Habi_tooltip4_2" .chance 100% .target "performer" .buff_ids "SK3_Habi_BFTT4_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK3_Habi_tooltip4_3" .chance 100% .target "performer" .buff_ids "SK3_Habi_BFTT4_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK3_Habi_tooltip4_4" .chance 100% .target "performer" .buff_ids "SK3_Habi_BFTT4_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK3_Habi_tooltip5" .chance 100% .target "performer" .buff_ids "SK3_Habi_BFTT5" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK3_Habi_tooltip5_1" .chance 100% .target "performer" .buff_ids "SK3_Habi_BFTT5_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK3_Habi_tooltip5_2" .chance 100% .target "performer" .buff_ids "SK3_Habi_BFTT5_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK3_Habi_tooltip5_3" .chance 100% .target "performer" .buff_ids "SK3_Habi_BFTT5_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK3_Habi_tooltip5_4" .chance 100% .target "performer" .buff_ids "SK3_Habi_BFTT5_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+
+effect: .name "SK4_Habi_tooltip1" .chance 100% .target "performer" .buff_ids "SK4_Habi_BFTT1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK4_Habi_tooltip1_1" .chance 100% .target "performer" .buff_ids "SK4_Habi_BFTT1_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK4_Habi_tooltip1_2" .chance 100% .target "performer" .buff_ids "SK4_Habi_BFTT1_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK4_Habi_tooltip1_3" .chance 100% .target "performer" .buff_ids "SK4_Habi_BFTT1_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK4_Habi_tooltip1_4" .chance 100% .target "performer" .buff_ids "SK4_Habi_BFTT1_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK4_Habi_tooltip2" .chance 100% .target "performer" .buff_ids "SK4_Habi_BFTT2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK4_Habi_tooltip2_1" .chance 100% .target "performer" .buff_ids "SK4_Habi_BFTT2_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK4_Habi_tooltip2_2" .chance 100% .target "performer" .buff_ids "SK4_Habi_BFTT2_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK4_Habi_tooltip2_3" .chance 100% .target "performer" .buff_ids "SK4_Habi_BFTT2_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK4_Habi_tooltip2_4" .chance 100% .target "performer" .buff_ids "SK4_Habi_BFTT2_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK4_Habi_tooltip3" .chance 100% .target "performer" .buff_ids "SK4_Habi_BFTT3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK4_Habi_tooltip3_1" .chance 100% .target "performer" .buff_ids "SK4_Habi_BFTT3_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK4_Habi_tooltip3_2" .chance 100% .target "performer" .buff_ids "SK4_Habi_BFTT3_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK4_Habi_tooltip3_3" .chance 100% .target "performer" .buff_ids "SK4_Habi_BFTT3_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK4_Habi_tooltip3_4" .chance 100% .target "performer" .buff_ids "SK4_Habi_BFTT3_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK4_Habi_tooltip4" .chance 100% .target "performer" .buff_ids "SK4_Habi_BFTT4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK4_Habi_tooltip4_1" .chance 100% .target "performer" .buff_ids "SK4_Habi_BFTT4_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK4_Habi_tooltip4_2" .chance 100% .target "performer" .buff_ids "SK4_Habi_BFTT4_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK4_Habi_tooltip4_3" .chance 100% .target "performer" .buff_ids "SK4_Habi_BFTT4_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK4_Habi_tooltip4_4" .chance 100% .target "performer" .buff_ids "SK4_Habi_BFTT4_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK4_Habi_tooltip5" .chance 100% .target "performer" .buff_ids "SK4_Habi_BFTT5" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK4_Habi_tooltip5_1" .chance 100% .target "performer" .buff_ids "SK4_Habi_BFTT5_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK4_Habi_tooltip5_2" .chance 100% .target "performer" .buff_ids "SK4_Habi_BFTT5_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK4_Habi_tooltip5_3" .chance 100% .target "performer" .buff_ids "SK4_Habi_BFTT5_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK4_Habi_tooltip5_4" .chance 100% .target "performer" .buff_ids "SK4_Habi_BFTT5_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+
+effect: .name "SK5_Habi_tooltip1" .chance 100% .target "performer" .buff_ids "SK5_Habi_BFTT1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK5_Habi_tooltip1_1" .chance 100% .target "performer" .buff_ids "SK5_Habi_BFTT1_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK5_Habi_tooltip1_2" .chance 100% .target "performer" .buff_ids "SK5_Habi_BFTT1_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK5_Habi_tooltip1_3" .chance 100% .target "performer" .buff_ids "SK5_Habi_BFTT1_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK5_Habi_tooltip1_4" .chance 100% .target "performer" .buff_ids "SK5_Habi_BFTT1_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK5_Habi_tooltip2" .chance 100% .target "performer" .buff_ids "SK5_Habi_BFTT2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK5_Habi_tooltip2_1" .chance 100% .target "performer" .buff_ids "SK5_Habi_BFTT2_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK5_Habi_tooltip2_2" .chance 100% .target "performer" .buff_ids "SK5_Habi_BFTT2_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK5_Habi_tooltip2_3" .chance 100% .target "performer" .buff_ids "SK5_Habi_BFTT2_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK5_Habi_tooltip2_4" .chance 100% .target "performer" .buff_ids "SK5_Habi_BFTT2_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK5_Habi_tooltip3" .chance 100% .target "performer" .buff_ids "SK5_Habi_BFTT3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK5_Habi_tooltip3_1" .chance 100% .target "performer" .buff_ids "SK5_Habi_BFTT3_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK5_Habi_tooltip3_2" .chance 100% .target "performer" .buff_ids "SK5_Habi_BFTT3_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK5_Habi_tooltip3_3" .chance 100% .target "performer" .buff_ids "SK5_Habi_BFTT3_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK5_Habi_tooltip3_4" .chance 100% .target "performer" .buff_ids "SK5_Habi_BFTT3_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK5_Habi_tooltip4" .chance 100% .target "performer" .buff_ids "SK5_Habi_BFTT4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK5_Habi_tooltip4_1" .chance 100% .target "performer" .buff_ids "SK5_Habi_BFTT4_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK5_Habi_tooltip4_2" .chance 100% .target "performer" .buff_ids "SK5_Habi_BFTT4_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK5_Habi_tooltip4_3" .chance 100% .target "performer" .buff_ids "SK5_Habi_BFTT4_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK5_Habi_tooltip4_4" .chance 100% .target "performer" .buff_ids "SK5_Habi_BFTT4_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK5_Habi_tooltip5" .chance 100% .target "performer" .buff_ids "SK5_Habi_BFTT5" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK5_Habi_tooltip5_1" .chance 100% .target "performer" .buff_ids "SK5_Habi_BFTT5_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK5_Habi_tooltip5_2" .chance 100% .target "performer" .buff_ids "SK5_Habi_BFTT5_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK5_Habi_tooltip5_3" .chance 100% .target "performer" .buff_ids "SK5_Habi_BFTT5_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK5_Habi_tooltip5_4" .chance 100% .target "performer" .buff_ids "SK5_Habi_BFTT5_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+
+effect: .name "SK6_Habi_tooltip1" .chance 100% .target "performer" .buff_ids "SK6_Habi_BFTT1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK6_Habi_tooltip1_1" .chance 100% .target "performer" .buff_ids "SK6_Habi_BFTT1_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK6_Habi_tooltip1_2" .chance 100% .target "performer" .buff_ids "SK6_Habi_BFTT1_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK6_Habi_tooltip1_3" .chance 100% .target "performer" .buff_ids "SK6_Habi_BFTT1_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK6_Habi_tooltip1_4" .chance 100% .target "performer" .buff_ids "SK6_Habi_BFTT1_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK6_Habi_tooltip2" .chance 100% .target "performer" .buff_ids "SK6_Habi_BFTT2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK6_Habi_tooltip2_1" .chance 100% .target "performer" .buff_ids "SK6_Habi_BFTT2_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK6_Habi_tooltip2_2" .chance 100% .target "performer" .buff_ids "SK6_Habi_BFTT2_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK6_Habi_tooltip2_3" .chance 100% .target "performer" .buff_ids "SK6_Habi_BFTT2_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK6_Habi_tooltip2_4" .chance 100% .target "performer" .buff_ids "SK6_Habi_BFTT2_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK6_Habi_tooltip3" .chance 100% .target "performer" .buff_ids "SK6_Habi_BFTT3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK6_Habi_tooltip3_1" .chance 100% .target "performer" .buff_ids "SK6_Habi_BFTT3_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK6_Habi_tooltip3_2" .chance 100% .target "performer" .buff_ids "SK6_Habi_BFTT3_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK6_Habi_tooltip3_3" .chance 100% .target "performer" .buff_ids "SK6_Habi_BFTT3_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK6_Habi_tooltip3_4" .chance 100% .target "performer" .buff_ids "SK6_Habi_BFTT3_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK6_Habi_tooltip4" .chance 100% .target "performer" .buff_ids "SK6_Habi_BFTT4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK6_Habi_tooltip4_1" .chance 100% .target "performer" .buff_ids "SK6_Habi_BFTT4_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK6_Habi_tooltip4_2" .chance 100% .target "performer" .buff_ids "SK6_Habi_BFTT4_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK6_Habi_tooltip4_3" .chance 100% .target "performer" .buff_ids "SK6_Habi_BFTT4_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK6_Habi_tooltip4_4" .chance 100% .target "performer" .buff_ids "SK6_Habi_BFTT4_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK6_Habi_tooltip5" .chance 100% .target "performer" .buff_ids "SK6_Habi_BFTT5" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK6_Habi_tooltip5_1" .chance 100% .target "performer" .buff_ids "SK6_Habi_BFTT5_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK6_Habi_tooltip5_2" .chance 100% .target "performer" .buff_ids "SK6_Habi_BFTT5_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK6_Habi_tooltip5_3" .chance 100% .target "performer" .buff_ids "SK6_Habi_BFTT5_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK6_Habi_tooltip5_4" .chance 100% .target "performer" .buff_ids "SK6_Habi_BFTT5_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+
+effect: .name "SK7_Habi_tooltip1" .chance 100% .target "performer" .buff_ids "SK7_Habi_BFTT1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK7_Habi_tooltip1_1" .chance 100% .target "performer" .buff_ids "SK7_Habi_BFTT1_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK7_Habi_tooltip1_2" .chance 100% .target "performer" .buff_ids "SK7_Habi_BFTT1_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK7_Habi_tooltip1_3" .chance 100% .target "performer" .buff_ids "SK7_Habi_BFTT1_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK7_Habi_tooltip1_4" .chance 100% .target "performer" .buff_ids "SK7_Habi_BFTT1_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK7_Habi_tooltip2" .chance 100% .target "performer" .buff_ids "SK7_Habi_BFTT2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK7_Habi_tooltip2_1" .chance 100% .target "performer" .buff_ids "SK7_Habi_BFTT2_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK7_Habi_tooltip2_2" .chance 100% .target "performer" .buff_ids "SK7_Habi_BFTT2_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK7_Habi_tooltip2_3" .chance 100% .target "performer" .buff_ids "SK7_Habi_BFTT2_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK7_Habi_tooltip2_4" .chance 100% .target "performer" .buff_ids "SK7_Habi_BFTT2_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK7_Habi_tooltip3" .chance 100% .target "performer" .buff_ids "SK7_Habi_BFTT3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK7_Habi_tooltip3_1" .chance 100% .target "performer" .buff_ids "SK7_Habi_BFTT3_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK7_Habi_tooltip3_2" .chance 100% .target "performer" .buff_ids "SK7_Habi_BFTT3_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK7_Habi_tooltip3_3" .chance 100% .target "performer" .buff_ids "SK7_Habi_BFTT3_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK7_Habi_tooltip3_4" .chance 100% .target "performer" .buff_ids "SK7_Habi_BFTT3_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK7_Habi_tooltip4" .chance 100% .target "performer" .buff_ids "SK7_Habi_BFTT4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK7_Habi_tooltip4_1" .chance 100% .target "performer" .buff_ids "SK7_Habi_BFTT4_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK7_Habi_tooltip4_2" .chance 100% .target "performer" .buff_ids "SK7_Habi_BFTT4_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK7_Habi_tooltip4_3" .chance 100% .target "performer" .buff_ids "SK7_Habi_BFTT4_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK7_Habi_tooltip4_4" .chance 100% .target "performer" .buff_ids "SK7_Habi_BFTT4_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK7_Habi_tooltip5" .chance 100% .target "performer" .buff_ids "SK7_Habi_BFTT5" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK7_Habi_tooltip5_1" .chance 100% .target "performer" .buff_ids "SK7_Habi_BFTT5_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK7_Habi_tooltip5_2" .chance 100% .target "performer" .buff_ids "SK7_Habi_BFTT5_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK7_Habi_tooltip5_3" .chance 100% .target "performer" .buff_ids "SK7_Habi_BFTT5_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK7_Habi_tooltip5_4" .chance 100% .target "performer" .buff_ids "SK7_Habi_BFTT5_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+
+effect: .name "SK8_Habi_tooltip1" .chance 100% .target "performer" .buff_ids "SK8_Habi_BFTT1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK8_Habi_tooltip1_1" .chance 100% .target "performer" .buff_ids "SK8_Habi_BFTT1_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK8_Habi_tooltip1_2" .chance 100% .target "performer" .buff_ids "SK8_Habi_BFTT1_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK8_Habi_tooltip1_3" .chance 100% .target "performer" .buff_ids "SK8_Habi_BFTT1_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK8_Habi_tooltip1_4" .chance 100% .target "performer" .buff_ids "SK8_Habi_BFTT1_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK8_Habi_tooltip2" .chance 100% .target "performer" .buff_ids "SK8_Habi_BFTT2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK8_Habi_tooltip2_1" .chance 100% .target "performer" .buff_ids "SK8_Habi_BFTT2_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK8_Habi_tooltip2_2" .chance 100% .target "performer" .buff_ids "SK8_Habi_BFTT2_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK8_Habi_tooltip2_3" .chance 100% .target "performer" .buff_ids "SK8_Habi_BFTT2_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK8_Habi_tooltip2_4" .chance 100% .target "performer" .buff_ids "SK8_Habi_BFTT2_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK8_Habi_tooltip3" .chance 100% .target "performer" .buff_ids "SK8_Habi_BFTT3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK8_Habi_tooltip3_1" .chance 100% .target "performer" .buff_ids "SK8_Habi_BFTT3_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK8_Habi_tooltip3_2" .chance 100% .target "performer" .buff_ids "SK8_Habi_BFTT3_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK8_Habi_tooltip3_3" .chance 100% .target "performer" .buff_ids "SK8_Habi_BFTT3_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK8_Habi_tooltip3_4" .chance 100% .target "performer" .buff_ids "SK8_Habi_BFTT3_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK8_Habi_tooltip4" .chance 100% .target "performer" .buff_ids "SK8_Habi_BFTT4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK8_Habi_tooltip4_1" .chance 100% .target "performer" .buff_ids "SK8_Habi_BFTT4_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK8_Habi_tooltip4_2" .chance 100% .target "performer" .buff_ids "SK8_Habi_BFTT4_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK8_Habi_tooltip4_3" .chance 100% .target "performer" .buff_ids "SK8_Habi_BFTT4_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK8_Habi_tooltip4_4" .chance 100% .target "performer" .buff_ids "SK8_Habi_BFTT4_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK8_Habi_tooltip5" .chance 100% .target "performer" .buff_ids "SK8_Habi_BFTT5" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK8_Habi_tooltip5_1" .chance 100% .target "performer" .buff_ids "SK8_Habi_BFTT5_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK8_Habi_tooltip5_2" .chance 100% .target "performer" .buff_ids "SK8_Habi_BFTT5_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK8_Habi_tooltip5_3" .chance 100% .target "performer" .buff_ids "SK8_Habi_BFTT5_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK8_Habi_tooltip5_4" .chance 100% .target "performer" .buff_ids "SK8_Habi_BFTT5_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+
+effect: .name "SK9_Habi_tooltip1" .chance 100% .target "performer" .buff_ids "SK9_Habi_BFTT1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK9_Habi_tooltip1_1" .chance 100% .target "performer" .buff_ids "SK9_Habi_BFTT1_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK9_Habi_tooltip1_2" .chance 100% .target "performer" .buff_ids "SK9_Habi_BFTT1_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK9_Habi_tooltip1_3" .chance 100% .target "performer" .buff_ids "SK9_Habi_BFTT1_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK9_Habi_tooltip1_4" .chance 100% .target "performer" .buff_ids "SK9_Habi_BFTT1_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK9_Habi_tooltip2" .chance 100% .target "performer" .buff_ids "SK9_Habi_BFTT2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK9_Habi_tooltip2_1" .chance 100% .target "performer" .buff_ids "SK9_Habi_BFTT2_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK9_Habi_tooltip2_2" .chance 100% .target "performer" .buff_ids "SK9_Habi_BFTT2_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK9_Habi_tooltip2_3" .chance 100% .target "performer" .buff_ids "SK9_Habi_BFTT2_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK9_Habi_tooltip2_4" .chance 100% .target "performer" .buff_ids "SK9_Habi_BFTT2_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK9_Habi_tooltip3" .chance 100% .target "performer" .buff_ids "SK9_Habi_BFTT3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK9_Habi_tooltip3_1" .chance 100% .target "performer" .buff_ids "SK9_Habi_BFTT3_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK9_Habi_tooltip3_2" .chance 100% .target "performer" .buff_ids "SK9_Habi_BFTT3_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK9_Habi_tooltip3_3" .chance 100% .target "performer" .buff_ids "SK9_Habi_BFTT3_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK9_Habi_tooltip3_4" .chance 100% .target "performer" .buff_ids "SK9_Habi_BFTT3_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK9_Habi_tooltip4" .chance 100% .target "performer" .buff_ids "SK9_Habi_BFTT4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK9_Habi_tooltip4_1" .chance 100% .target "performer" .buff_ids "SK9_Habi_BFTT4_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK9_Habi_tooltip4_2" .chance 100% .target "performer" .buff_ids "SK9_Habi_BFTT4_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK9_Habi_tooltip4_3" .chance 100% .target "performer" .buff_ids "SK9_Habi_BFTT4_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK9_Habi_tooltip4_4" .chance 100% .target "performer" .buff_ids "SK9_Habi_BFTT4_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK9_Habi_tooltip5" .chance 100% .target "performer" .buff_ids "SK9_Habi_BFTT5" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK9_Habi_tooltip5_1" .chance 100% .target "performer" .buff_ids "SK9_Habi_BFTT5_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK9_Habi_tooltip5_2" .chance 100% .target "performer" .buff_ids "SK9_Habi_BFTT5_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK9_Habi_tooltip5_3" .chance 100% .target "performer" .buff_ids "SK9_Habi_BFTT5_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK9_Habi_tooltip5_4" .chance 100% .target "performer" .buff_ids "SK9_Habi_BFTT5_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+
+effect: .name "SK10_Habi_tooltip1" .chance 100% .target "performer" .buff_ids "SK10_Habi_BFTT1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK10_Habi_tooltip1_1" .chance 100% .target "performer" .buff_ids "SK10_Habi_BFTT1_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK10_Habi_tooltip1_2" .chance 100% .target "performer" .buff_ids "SK10_Habi_BFTT1_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK10_Habi_tooltip1_3" .chance 100% .target "performer" .buff_ids "SK10_Habi_BFTT1_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK10_Habi_tooltip1_4" .chance 100% .target "performer" .buff_ids "SK10_Habi_BFTT1_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK10_Habi_tooltip2" .chance 100% .target "performer" .buff_ids "SK10_Habi_BFTT2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK10_Habi_tooltip2_1" .chance 100% .target "performer" .buff_ids "SK10_Habi_BFTT2_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK10_Habi_tooltip2_2" .chance 100% .target "performer" .buff_ids "SK10_Habi_BFTT2_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK10_Habi_tooltip2_3" .chance 100% .target "performer" .buff_ids "SK10_Habi_BFTT2_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK10_Habi_tooltip2_4" .chance 100% .target "performer" .buff_ids "SK10_Habi_BFTT2_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK10_Habi_tooltip3" .chance 100% .target "performer" .buff_ids "SK10_Habi_BFTT3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK10_Habi_tooltip3_1" .chance 100% .target "performer" .buff_ids "SK10_Habi_BFTT3_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK10_Habi_tooltip3_2" .chance 100% .target "performer" .buff_ids "SK10_Habi_BFTT3_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK10_Habi_tooltip3_3" .chance 100% .target "performer" .buff_ids "SK10_Habi_BFTT3_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK10_Habi_tooltip3_4" .chance 100% .target "performer" .buff_ids "SK10_Habi_BFTT3_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK10_Habi_tooltip4" .chance 100% .target "performer" .buff_ids "SK10_Habi_BFTT4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK10_Habi_tooltip4_1" .chance 100% .target "performer" .buff_ids "SK10_Habi_BFTT4_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK10_Habi_tooltip4_2" .chance 100% .target "performer" .buff_ids "SK10_Habi_BFTT4_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK10_Habi_tooltip4_3" .chance 100% .target "performer" .buff_ids "SK10_Habi_BFTT4_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK10_Habi_tooltip4_4" .chance 100% .target "performer" .buff_ids "SK10_Habi_BFTT4_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK10_Habi_tooltip5" .chance 100% .target "performer" .buff_ids "SK10_Habi_BFTT5" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK10_Habi_tooltip5_1" .chance 100% .target "performer" .buff_ids "SK10_Habi_BFTT5_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK10_Habi_tooltip5_2" .chance 100% .target "performer" .buff_ids "SK10_Habi_BFTT5_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK10_Habi_tooltip5_3" .chance 100% .target "performer" .buff_ids "SK10_Habi_BFTT5_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK10_Habi_tooltip5_4" .chance 100% .target "performer" .buff_ids "SK10_Habi_BFTT5_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+
+effect: .name "SK11_Habi_tooltip1" .chance 100% .target "performer" .buff_ids "SK11_Habi_BFTT1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK11_Habi_tooltip1_1" .chance 100% .target "performer" .buff_ids "SK11_Habi_BFTT1_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK11_Habi_tooltip1_2" .chance 100% .target "performer" .buff_ids "SK11_Habi_BFTT1_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK11_Habi_tooltip1_3" .chance 100% .target "performer" .buff_ids "SK11_Habi_BFTT1_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK11_Habi_tooltip1_4" .chance 100% .target "performer" .buff_ids "SK11_Habi_BFTT1_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK11_Habi_tooltip2" .chance 100% .target "performer" .buff_ids "SK11_Habi_BFTT2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK11_Habi_tooltip2_1" .chance 100% .target "performer" .buff_ids "SK11_Habi_BFTT2_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK11_Habi_tooltip2_2" .chance 100% .target "performer" .buff_ids "SK11_Habi_BFTT2_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK11_Habi_tooltip2_3" .chance 100% .target "performer" .buff_ids "SK11_Habi_BFTT2_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK11_Habi_tooltip2_4" .chance 100% .target "performer" .buff_ids "SK11_Habi_BFTT2_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK11_Habi_tooltip3" .chance 100% .target "performer" .buff_ids "SK11_Habi_BFTT3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK11_Habi_tooltip3_1" .chance 100% .target "performer" .buff_ids "SK11_Habi_BFTT3_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK11_Habi_tooltip3_2" .chance 100% .target "performer" .buff_ids "SK11_Habi_BFTT3_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK11_Habi_tooltip3_3" .chance 100% .target "performer" .buff_ids "SK11_Habi_BFTT3_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK11_Habi_tooltip3_4" .chance 100% .target "performer" .buff_ids "SK11_Habi_BFTT3_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK11_Habi_tooltip4" .chance 100% .target "performer" .buff_ids "SK11_Habi_BFTT4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK11_Habi_tooltip4_1" .chance 100% .target "performer" .buff_ids "SK11_Habi_BFTT4_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK11_Habi_tooltip4_2" .chance 100% .target "performer" .buff_ids "SK11_Habi_BFTT4_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK11_Habi_tooltip4_3" .chance 100% .target "performer" .buff_ids "SK11_Habi_BFTT4_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK11_Habi_tooltip4_4" .chance 100% .target "performer" .buff_ids "SK11_Habi_BFTT4_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK11_Habi_tooltip5" .chance 100% .target "performer" .buff_ids "SK11_Habi_BFTT5" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK11_Habi_tooltip5_1" .chance 100% .target "performer" .buff_ids "SK11_Habi_BFTT5_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK11_Habi_tooltip5_2" .chance 100% .target "performer" .buff_ids "SK11_Habi_BFTT5_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK11_Habi_tooltip5_3" .chance 100% .target "performer" .buff_ids "SK11_Habi_BFTT5_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK11_Habi_tooltip5_4" .chance 100% .target "performer" .buff_ids "SK11_Habi_BFTT5_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+
+effect: .name "SK12_Habi_tooltip1" .chance 100% .target "performer" .buff_ids "SK12_Habi_BFTT1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK12_Habi_tooltip1_1" .chance 100% .target "performer" .buff_ids "SK12_Habi_BFTT1_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK12_Habi_tooltip1_2" .chance 100% .target "performer" .buff_ids "SK12_Habi_BFTT1_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK12_Habi_tooltip1_3" .chance 100% .target "performer" .buff_ids "SK12_Habi_BFTT1_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK12_Habi_tooltip1_4" .chance 100% .target "performer" .buff_ids "SK12_Habi_BFTT1_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK12_Habi_tooltip2" .chance 100% .target "performer" .buff_ids "SK12_Habi_BFTT2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK12_Habi_tooltip2_1" .chance 100% .target "performer" .buff_ids "SK12_Habi_BFTT2_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK12_Habi_tooltip2_2" .chance 100% .target "performer" .buff_ids "SK12_Habi_BFTT2_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK12_Habi_tooltip2_3" .chance 100% .target "performer" .buff_ids "SK12_Habi_BFTT2_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK12_Habi_tooltip2_4" .chance 100% .target "performer" .buff_ids "SK12_Habi_BFTT2_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK12_Habi_tooltip3" .chance 100% .target "performer" .buff_ids "SK12_Habi_BFTT3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK12_Habi_tooltip3_1" .chance 100% .target "performer" .buff_ids "SK12_Habi_BFTT3_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK12_Habi_tooltip3_2" .chance 100% .target "performer" .buff_ids "SK12_Habi_BFTT3_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK12_Habi_tooltip3_3" .chance 100% .target "performer" .buff_ids "SK12_Habi_BFTT3_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK12_Habi_tooltip3_4" .chance 100% .target "performer" .buff_ids "SK12_Habi_BFTT3_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK12_Habi_tooltip4" .chance 100% .target "performer" .buff_ids "SK12_Habi_BFTT4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK12_Habi_tooltip4_1" .chance 100% .target "performer" .buff_ids "SK12_Habi_BFTT4_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK12_Habi_tooltip4_2" .chance 100% .target "performer" .buff_ids "SK12_Habi_BFTT4_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK12_Habi_tooltip4_3" .chance 100% .target "performer" .buff_ids "SK12_Habi_BFTT4_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK12_Habi_tooltip4_4" .chance 100% .target "performer" .buff_ids "SK12_Habi_BFTT4_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK12_Habi_tooltip5" .chance 100% .target "performer" .buff_ids "SK12_Habi_BFTT5" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK12_Habi_tooltip5_1" .chance 100% .target "performer" .buff_ids "SK12_Habi_BFTT5_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK12_Habi_tooltip5_2" .chance 100% .target "performer" .buff_ids "SK12_Habi_BFTT5_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK12_Habi_tooltip5_3" .chance 100% .target "performer" .buff_ids "SK12_Habi_BFTT5_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK12_Habi_tooltip5_4" .chance 100% .target "performer" .buff_ids "SK12_Habi_BFTT5_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+
+effect: .name "SK13_Habi_tooltip1" .chance 100% .target "performer" .buff_ids "SK13_Habi_BFTT1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK13_Habi_tooltip1_1" .chance 100% .target "performer" .buff_ids "SK13_Habi_BFTT1_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK13_Habi_tooltip1_2" .chance 100% .target "performer" .buff_ids "SK13_Habi_BFTT1_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK13_Habi_tooltip1_3" .chance 100% .target "performer" .buff_ids "SK13_Habi_BFTT1_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK13_Habi_tooltip1_4" .chance 100% .target "performer" .buff_ids "SK13_Habi_BFTT1_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK13_Habi_tooltip2" .chance 100% .target "performer" .buff_ids "SK13_Habi_BFTT2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK13_Habi_tooltip2_1" .chance 100% .target "performer" .buff_ids "SK13_Habi_BFTT2_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK13_Habi_tooltip2_2" .chance 100% .target "performer" .buff_ids "SK13_Habi_BFTT2_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK13_Habi_tooltip2_3" .chance 100% .target "performer" .buff_ids "SK13_Habi_BFTT2_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK13_Habi_tooltip2_4" .chance 100% .target "performer" .buff_ids "SK13_Habi_BFTT2_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK13_Habi_tooltip3" .chance 100% .target "performer" .buff_ids "SK13_Habi_BFTT3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK13_Habi_tooltip3_1" .chance 100% .target "performer" .buff_ids "SK13_Habi_BFTT3_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK13_Habi_tooltip3_2" .chance 100% .target "performer" .buff_ids "SK13_Habi_BFTT3_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK13_Habi_tooltip3_3" .chance 100% .target "performer" .buff_ids "SK13_Habi_BFTT3_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK13_Habi_tooltip3_4" .chance 100% .target "performer" .buff_ids "SK13_Habi_BFTT3_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK13_Habi_tooltip4" .chance 100% .target "performer" .buff_ids "SK13_Habi_BFTT4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK13_Habi_tooltip4_1" .chance 100% .target "performer" .buff_ids "SK13_Habi_BFTT4_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK13_Habi_tooltip4_2" .chance 100% .target "performer" .buff_ids "SK13_Habi_BFTT4_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK13_Habi_tooltip4_3" .chance 100% .target "performer" .buff_ids "SK13_Habi_BFTT4_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK13_Habi_tooltip4_4" .chance 100% .target "performer" .buff_ids "SK13_Habi_BFTT4_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK13_Habi_tooltip5" .chance 100% .target "performer" .buff_ids "SK13_Habi_BFTT5" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK13_Habi_tooltip5_1" .chance 100% .target "performer" .buff_ids "SK13_Habi_BFTT5_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK13_Habi_tooltip5_2" .chance 100% .target "performer" .buff_ids "SK13_Habi_BFTT5_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK13_Habi_tooltip5_3" .chance 100% .target "performer" .buff_ids "SK13_Habi_BFTT5_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK13_Habi_tooltip5_4" .chance 100% .target "performer" .buff_ids "SK13_Habi_BFTT5_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+
+effect: .name "SK14_Habi_tooltip1" .chance 100% .target "performer" .buff_ids "SK14_Habi_BFTT1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK14_Habi_tooltip1_1" .chance 100% .target "performer" .buff_ids "SK14_Habi_BFTT1_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK14_Habi_tooltip1_2" .chance 100% .target "performer" .buff_ids "SK14_Habi_BFTT1_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK14_Habi_tooltip1_3" .chance 100% .target "performer" .buff_ids "SK14_Habi_BFTT1_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK14_Habi_tooltip1_4" .chance 100% .target "performer" .buff_ids "SK14_Habi_BFTT1_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK14_Habi_tooltip2" .chance 100% .target "performer" .buff_ids "SK14_Habi_BFTT2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK14_Habi_tooltip2_1" .chance 100% .target "performer" .buff_ids "SK14_Habi_BFTT2_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK14_Habi_tooltip2_2" .chance 100% .target "performer" .buff_ids "SK14_Habi_BFTT2_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK14_Habi_tooltip2_3" .chance 100% .target "performer" .buff_ids "SK14_Habi_BFTT2_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK14_Habi_tooltip2_4" .chance 100% .target "performer" .buff_ids "SK14_Habi_BFTT2_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK14_Habi_tooltip3" .chance 100% .target "performer" .buff_ids "SK14_Habi_BFTT3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK14_Habi_tooltip3_1" .chance 100% .target "performer" .buff_ids "SK14_Habi_BFTT3_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK14_Habi_tooltip3_2" .chance 100% .target "performer" .buff_ids "SK14_Habi_BFTT3_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK14_Habi_tooltip3_3" .chance 100% .target "performer" .buff_ids "SK14_Habi_BFTT3_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK14_Habi_tooltip3_4" .chance 100% .target "performer" .buff_ids "SK14_Habi_BFTT3_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK14_Habi_tooltip4" .chance 100% .target "performer" .buff_ids "SK14_Habi_BFTT4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK14_Habi_tooltip4_1" .chance 100% .target "performer" .buff_ids "SK14_Habi_BFTT4_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK14_Habi_tooltip4_2" .chance 100% .target "performer" .buff_ids "SK14_Habi_BFTT4_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK14_Habi_tooltip4_3" .chance 100% .target "performer" .buff_ids "SK14_Habi_BFTT4_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK14_Habi_tooltip4_4" .chance 100% .target "performer" .buff_ids "SK14_Habi_BFTT4_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK14_Habi_tooltip5" .chance 100% .target "performer" .buff_ids "SK14_Habi_BFTT5" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK14_Habi_tooltip5_1" .chance 100% .target "performer" .buff_ids "SK14_Habi_BFTT5_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK14_Habi_tooltip5_2" .chance 100% .target "performer" .buff_ids "SK14_Habi_BFTT5_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK14_Habi_tooltip5_3" .chance 100% .target "performer" .buff_ids "SK14_Habi_BFTT5_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK14_Habi_tooltip5_4" .chance 100% .target "performer" .buff_ids "SK14_Habi_BFTT5_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+
+effect: .name "SK15_Habi_tooltip1" .chance 100% .target "performer" .buff_ids "SK15_Habi_BFTT1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK15_Habi_tooltip1_1" .chance 100% .target "performer" .buff_ids "SK15_Habi_BFTT1_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK15_Habi_tooltip1_2" .chance 100% .target "performer" .buff_ids "SK15_Habi_BFTT1_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK15_Habi_tooltip1_3" .chance 100% .target "performer" .buff_ids "SK15_Habi_BFTT1_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK15_Habi_tooltip1_4" .chance 100% .target "performer" .buff_ids "SK15_Habi_BFTT1_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK15_Habi_tooltip2" .chance 100% .target "performer" .buff_ids "SK15_Habi_BFTT2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK15_Habi_tooltip2_1" .chance 100% .target "performer" .buff_ids "SK15_Habi_BFTT2_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK15_Habi_tooltip2_2" .chance 100% .target "performer" .buff_ids "SK15_Habi_BFTT2_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK15_Habi_tooltip2_3" .chance 100% .target "performer" .buff_ids "SK15_Habi_BFTT2_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK15_Habi_tooltip2_4" .chance 100% .target "performer" .buff_ids "SK15_Habi_BFTT2_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK15_Habi_tooltip3" .chance 100% .target "performer" .buff_ids "SK15_Habi_BFTT3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK15_Habi_tooltip3_1" .chance 100% .target "performer" .buff_ids "SK15_Habi_BFTT3_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK15_Habi_tooltip3_2" .chance 100% .target "performer" .buff_ids "SK15_Habi_BFTT3_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK15_Habi_tooltip3_3" .chance 100% .target "performer" .buff_ids "SK15_Habi_BFTT3_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK15_Habi_tooltip3_4" .chance 100% .target "performer" .buff_ids "SK15_Habi_BFTT3_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK15_Habi_tooltip4" .chance 100% .target "performer" .buff_ids "SK15_Habi_BFTT4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK15_Habi_tooltip4_1" .chance 100% .target "performer" .buff_ids "SK15_Habi_BFTT4_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK15_Habi_tooltip4_2" .chance 100% .target "performer" .buff_ids "SK15_Habi_BFTT4_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK15_Habi_tooltip4_3" .chance 100% .target "performer" .buff_ids "SK15_Habi_BFTT4_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK15_Habi_tooltip4_4" .chance 100% .target "performer" .buff_ids "SK15_Habi_BFTT4_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK15_Habi_tooltip5" .chance 100% .target "performer" .buff_ids "SK15_Habi_BFTT5" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK15_Habi_tooltip5_1" .chance 100% .target "performer" .buff_ids "SK15_Habi_BFTT5_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK15_Habi_tooltip5_2" .chance 100% .target "performer" .buff_ids "SK15_Habi_BFTT5_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK15_Habi_tooltip5_3" .chance 100% .target "performer" .buff_ids "SK15_Habi_BFTT5_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK15_Habi_tooltip5_4" .chance 100% .target "performer" .buff_ids "SK15_Habi_BFTT5_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+
+effect: .name "SK16_Habi_tooltip1" .chance 100% .target "performer" .buff_ids "SK16_Habi_BFTT1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK16_Habi_tooltip1_1" .chance 100% .target "performer" .buff_ids "SK16_Habi_BFTT1_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK16_Habi_tooltip1_2" .chance 100% .target "performer" .buff_ids "SK16_Habi_BFTT1_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK16_Habi_tooltip1_3" .chance 100% .target "performer" .buff_ids "SK16_Habi_BFTT1_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK16_Habi_tooltip1_4" .chance 100% .target "performer" .buff_ids "SK16_Habi_BFTT1_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK16_Habi_tooltip2" .chance 100% .target "performer" .buff_ids "SK16_Habi_BFTT2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK16_Habi_tooltip2_1" .chance 100% .target "performer" .buff_ids "SK16_Habi_BFTT2_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK16_Habi_tooltip2_2" .chance 100% .target "performer" .buff_ids "SK16_Habi_BFTT2_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK16_Habi_tooltip2_3" .chance 100% .target "performer" .buff_ids "SK16_Habi_BFTT2_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK16_Habi_tooltip2_4" .chance 100% .target "performer" .buff_ids "SK16_Habi_BFTT2_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK16_Habi_tooltip3" .chance 100% .target "performer" .buff_ids "SK16_Habi_BFTT3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK16_Habi_tooltip3_1" .chance 100% .target "performer" .buff_ids "SK16_Habi_BFTT3_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK16_Habi_tooltip3_2" .chance 100% .target "performer" .buff_ids "SK16_Habi_BFTT3_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK16_Habi_tooltip3_3" .chance 100% .target "performer" .buff_ids "SK16_Habi_BFTT3_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK16_Habi_tooltip3_4" .chance 100% .target "performer" .buff_ids "SK16_Habi_BFTT3_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK16_Habi_tooltip4" .chance 100% .target "performer" .buff_ids "SK16_Habi_BFTT4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK16_Habi_tooltip4_1" .chance 100% .target "performer" .buff_ids "SK16_Habi_BFTT4_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK16_Habi_tooltip4_2" .chance 100% .target "performer" .buff_ids "SK16_Habi_BFTT4_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK16_Habi_tooltip4_3" .chance 100% .target "performer" .buff_ids "SK16_Habi_BFTT4_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK16_Habi_tooltip4_4" .chance 100% .target "performer" .buff_ids "SK16_Habi_BFTT4_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK16_Habi_tooltip5" .chance 100% .target "performer" .buff_ids "SK16_Habi_BFTT5" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK16_Habi_tooltip5_1" .chance 100% .target "performer" .buff_ids "SK16_Habi_BFTT5_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK16_Habi_tooltip5_2" .chance 100% .target "performer" .buff_ids "SK16_Habi_BFTT5_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK16_Habi_tooltip5_3" .chance 100% .target "performer" .buff_ids "SK16_Habi_BFTT5_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK16_Habi_tooltip5_4" .chance 100% .target "performer" .buff_ids "SK16_Habi_BFTT5_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+
+effect: .name "SK17_Habi_tooltip1" .chance 100% .target "performer" .buff_ids "SK17_Habi_BFTT1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK17_Habi_tooltip1_1" .chance 100% .target "performer" .buff_ids "SK17_Habi_BFTT1_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK17_Habi_tooltip1_2" .chance 100% .target "performer" .buff_ids "SK17_Habi_BFTT1_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK17_Habi_tooltip1_3" .chance 100% .target "performer" .buff_ids "SK17_Habi_BFTT1_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK17_Habi_tooltip1_4" .chance 100% .target "performer" .buff_ids "SK17_Habi_BFTT1_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK17_Habi_tooltip2" .chance 100% .target "performer" .buff_ids "SK17_Habi_BFTT2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK17_Habi_tooltip2_1" .chance 100% .target "performer" .buff_ids "SK17_Habi_BFTT2_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK17_Habi_tooltip2_2" .chance 100% .target "performer" .buff_ids "SK17_Habi_BFTT2_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK17_Habi_tooltip2_3" .chance 100% .target "performer" .buff_ids "SK17_Habi_BFTT2_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK17_Habi_tooltip2_4" .chance 100% .target "performer" .buff_ids "SK17_Habi_BFTT2_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK17_Habi_tooltip3" .chance 100% .target "performer" .buff_ids "SK17_Habi_BFTT3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK17_Habi_tooltip3_1" .chance 100% .target "performer" .buff_ids "SK17_Habi_BFTT3_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK17_Habi_tooltip3_2" .chance 100% .target "performer" .buff_ids "SK17_Habi_BFTT3_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK17_Habi_tooltip3_3" .chance 100% .target "performer" .buff_ids "SK17_Habi_BFTT3_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK17_Habi_tooltip3_4" .chance 100% .target "performer" .buff_ids "SK17_Habi_BFTT3_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK17_Habi_tooltip4" .chance 100% .target "performer" .buff_ids "SK17_Habi_BFTT4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK17_Habi_tooltip4_1" .chance 100% .target "performer" .buff_ids "SK17_Habi_BFTT4_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK17_Habi_tooltip4_2" .chance 100% .target "performer" .buff_ids "SK17_Habi_BFTT4_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK17_Habi_tooltip4_3" .chance 100% .target "performer" .buff_ids "SK17_Habi_BFTT4_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK17_Habi_tooltip4_4" .chance 100% .target "performer" .buff_ids "SK17_Habi_BFTT4_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK17_Habi_tooltip5" .chance 100% .target "performer" .buff_ids "SK17_Habi_BFTT5" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK17_Habi_tooltip5_1" .chance 100% .target "performer" .buff_ids "SK17_Habi_BFTT5_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK17_Habi_tooltip5_2" .chance 100% .target "performer" .buff_ids "SK17_Habi_BFTT5_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK17_Habi_tooltip5_3" .chance 100% .target "performer" .buff_ids "SK17_Habi_BFTT5_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK17_Habi_tooltip5_4" .chance 100% .target "performer" .buff_ids "SK17_Habi_BFTT5_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true

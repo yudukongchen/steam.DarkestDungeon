@@ -1,0 +1,16 @@
+{
+   "quirk_act_outs":
+   [
+	  {
+         "quirk_id" : "Suzuran_Quirk1",
+         "combat_start_turn_act_outs":
+         [
+		 ],
+         "reaction_act_outs":
+         [
+            { "id": "comment_self_hit", "data":{ "effect": "Suzuran Force Guard Ally" }, "chance": 0.10},
+            { "id": "comment_self_missed", "data":{ "effect": "Suzuran Force Guard Ally" }, "chance": 0.10}
+         ]
+      }
+   ]
+}

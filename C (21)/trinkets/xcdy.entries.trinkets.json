@@ -1,0 +1,287 @@
+{
+   "entries":
+   [
+      {
+         "id" : "xcdy_9",
+         "buffs" : 
+         [
+		    "xcdy_GCBLADE_TBLCK",
+			"xcdy_MAXHP_10",
+			"xcdy_HPPROT_1",
+			"xcdy_HPPROT_2",
+			"xcdy_HPPROT_3",
+			"xcdy_HPPROT_4",
+			"xcdy_HPPROT_5",
+			"xcdy_HPPROT_6",
+			"xcdy_HPheal_1",
+			"xcdy_HPheal_2",
+			"xcdy_HPheal_3",
+			"xcdy_HPheal_4",
+			"xcdy_HPheal_5",
+			"xcdy_HPheal_6",
+			"xcdy_tooltip_29",
+			"xcdy_tooltip_30",
+			"xcdy_tooltip_31",
+			"xcdy_tooltip_32"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+         "rarity" : "ancestral",
+		 "visual_rarity" : "xcdy_r1",
+         "price" : 50000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "was_hit_additional_effects":
+         [
+            "xcdy_Clear_Guard Target",
+			"xcdy_Clear_Guard Performer",
+			"xcdy_Guard_1"
+         ]
+      },
+      {
+         "id" : "xcdy_8",
+         "buffs" : 
+         [
+		    "xcdy_DEF_10",
+			"xcdy_HEALDONE_30",
+			"xcdy_tooltip_26",
+			"xcdy_tooltip_27"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+         "rarity" : "ancestral",
+		 "visual_rarity" : "xcdy_r1",
+		 "set_id" : "xcdy_set_4",
+         "price" : 50000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "was_hit_additional_effects":
+         [
+            "xcdy_DotStress_Clear"
+         ],
+		 "friendly_skill_additional_effects":
+         [
+            "xcdy_Clear_Stun",
+			"xcdy_Stressheal_1"
+         ]
+      },
+      {
+         "id" : "xcdy_7",
+         "buffs" : 
+         [
+		    "xcdy_iggua_1",
+		    "xcdy_trapR_15",
+			"xcdy_poiR_15",
+			"xcdy_bleedR_15",
+			"xcdy_debuffR_15",
+			"xcdy_moveR_15",
+			"xcdy_stunR_15",
+			"xcdy_diseaseR_15",
+			"xcdy_deathR_15",
+			"xcdy_DMGL_t1",
+			"xcdy_DMGH_t1",
+			"xcdy_DMGL_t2",
+			"xcdy_DMGH_t2",
+			"xcdy_DMGL_t3",
+			"xcdy_DMGH_t3",
+			"xcdy_DMGL_t4",
+			"xcdy_DMGH_t4",
+			"xcdy_tooltip_22",
+			"xcdy_tooltip_23",
+			"xcdy_tooltip_24"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+         "rarity" : "ancestral",
+		 "visual_rarity" : "xcdy_r1",
+		 "set_id" : "xcdy_set_3",
+         "price" : 50000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "attack_skill_additional_effects":
+         [
+            "xcdy_buff_3"
+         ],
+		 "friendly_skill_additional_effects":
+         [
+            "xcdy_buff_3"
+         ]
+      },
+      {
+         "id" : "xcdy_6",
+         "buffs" : 
+         [
+		    "xcdy_DotHpHea_1",
+			"xcdy_EATSASHALF_50",
+			"xcdy_tooltip_15",			
+			"xcdy_tooltip_19",
+			"xcdy_tooltip_20",
+			"xcdy_tooltip_21"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+         "rarity" : "ancestral",
+		 "visual_rarity" : "xcdy_r1",
+		 "set_id" : "xcdy_set_1",
+         "price" : 50000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "attack_skill_additional_effects":
+         [
+            "xcdy_debuff_2"
+         ],
+		 "was_hit_additional_effects":
+         [
+            "xcdy_buff_2"
+         ]
+      },
+      {
+         "id" : "xcdy_5",
+         "buffs" : 
+         [
+		    "xcdy_DotHpHea_1",
+			"xcdy_EATSASHALF_50",
+			"xcdy_tooltip_15",			
+			"xcdy_tooltip_16",
+			"xcdy_tooltip_17",
+			"xcdy_tooltip_18"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+         "rarity" : "ancestral",
+		 "visual_rarity" : "xcdy_r1",
+		 "set_id" : "xcdy_set_1",
+         "price" : 50000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "attack_skill_additional_effects":
+         [
+            "xcdy_debuff_1"
+         ],
+		 "was_hit_additional_effects":
+         [
+            "xcdy_buff_1"
+         ]
+      },
+      {
+         "id" : "xcdy_4",
+         "buffs" : 
+         [
+		    "xcdy_CRIT_10",
+			"xcdy_surprise_40",
+			"xcdy_unholy_DMGH_20",
+			"xcdy_unholy_DMGL_20",
+			"xcdy_igpro_20",
+			"xcdy_tooltip_12",
+			"xcdy_tooltip_13",
+			"xcdy_tooltip_14"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+         "rarity" : "ancestral",
+		 "visual_rarity" : "xcdy_r1",
+         "price" : 50000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "attack_skill_additional_effects":
+         [
+            "xcdy_damage_1",
+			"xcdy_damage_2",
+			"xcdy_damage_3",
+			"xcdy_damage_4",
+			"xcdy_damage_5",
+			"xcdy_Stun_1"
+         ]
+      },
+      {
+         "id" : "xcdy_3",
+         "buffs" : 
+         [
+		    "xcdy_Vit_20",
+			"xcdy_ambush_immune",
+			"xcdy_tooltip_9",
+			"xcdy_tooltip_10",
+			"xcdy_tooltip_11"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+         "rarity" : "comet",
+		 "visual_rarity" : "xcdy_r1",
+         "shard" : 100,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "kill_all_monsters_additional_effects":
+         [
+            "xcdy_Summon1"
+         ]
+      },
+      {
+         "id" : "xcdy_2",
+         "buffs" : 
+         [
+		    "xcdy_dmgl_rank1",
+			"xcdy_dmgh_rank1",
+			"xcdy_crit_rank1",
+			"xcdy_PROT_rank2",
+			"xcdy_acc_rank2",
+			"xcdy_dmgrf_rank3",
+			"xcdy_stunc_rank3",
+			"xcdy_hpeal_rank4",
+			"xcdy_def_rank4",
+			"xcdy_tooltip_3",
+			"xcdy_tooltip_4",
+			"xcdy_tooltip_5",
+			"xcdy_tooltip_6",
+			"xcdy_tooltip_7"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+         "rarity" : "ancestral",
+		 "visual_rarity" : "xcdy_r1",
+		 "set_id" : "xcdy_set_2",
+         "price" : 50000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "attack_skill_additional_effects":
+         [
+			"xcdy_shuffle_2"
+         ],
+		 "friendly_skill_additional_effects":
+         [
+			"xcdy_shuffle_2"
+         ]
+      },
+	  {
+         "id" : "xcdy_1",
+         "buffs" : 
+         [
+		    "xcdy_igst_1",
+			"xcdy_dmgl_10",
+			"xcdy_dmgh_10",
+			"xcdy_TORCHBURN_100",
+			"xcdy_tooltip_1",
+			"xcdy_tooltip_2"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+         "rarity" : "ancestral",
+		 "visual_rarity" : "xcdy_r1",
+         "price" : 50000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "attack_skill_additional_effects":
+         [
+            "xcdy_Light_1"
+         ]
+      }
+   ]
+}

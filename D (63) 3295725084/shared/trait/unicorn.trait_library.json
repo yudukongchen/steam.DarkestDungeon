@@ -1,0 +1,73 @@
+{
+   "traits":
+   [
+      {
+         "id" : "unicorn_Virtue",
+         "is_generated": false,
+         "overstress_type": "virtue",
+         "curio_tag" : "none",
+         "curio_tag_chance" : 0,
+         "keep_loot" : false,
+         "generate_chance_modifier" : 0.0,
+         "buff_ids" :  
+         [
+            "uni_disease25",
+            "uni_death25",
+            "uni_move25",
+			"uni_stun25",
+            "uni_debuff25",
+            "uni_bleed25",
+            "uni_poison25",
+			"uni_defense10",
+			"uni_protection15",
+			"uni_stress20"
+         ],
+         "combat_start_turn_act_outs":
+         [
+		    { "id": "nothing", "data": { "number_value": 0.0, "string_value": "" }, "chance": 6},
+            { "id": "stress_heal_self", "data": { "number_value": 0.0, "string_value": "HealStressVirtued" }, "chance": 1},
+            { "id": "stress_heal_party", "data": { "number_value": 0, "string_value": "HealStressVirtuedParty" }, "chance": 2},
+            { "id": "buff_party", "data": { "number_value": 0.0, "string_value": "uni_Heal30" }, "chance": 1}
+         ],
+         "reaction_act_outs":
+         [
+            { "id": "block_camping_skill_target", "data":{ "effect": "BarkStress" }, "chance": 0}
+         ]
+      },
+      {
+         "id" : "unicorn_Affliction",
+         "is_generated": false,
+         "overstress_type": "affliction",
+         "curio_tag" : "none",
+         "curio_tag_chance" : 0.5,
+         "keep_loot" : false,
+         "buff_ids" : 
+         [
+            "uni_aff_debuff60",
+			"uni_aff_stun20",
+			"uni_aff_bleed20",
+			"uni_aff_poison20",
+			"uni_aff_dmg15_h",
+			"uni_aff_dmg15_l",
+			"uni_aff_healp20"
+         ],
+         "combat_start_turn_act_outs":
+         [
+            { "id": "nothing", "data": { "number_value": 0.0, "string_value": "" }, "chance": 7},
+		    { "id": "bark_stress", "data": { "number_value": 0.0, "string_value": "BarkStress" }, "chance": 3},
+            { "id": "buff_random_party_member", "data": { "number_value": 0.0, "string_value": "unicorn_ProtectMe_Guard" }, "chance": 1},
+            { "id": "heal_self", "data": { "number_value": 0.1,"string_value": "" }, "chance": 1}
+         ],
+         "reaction_act_outs":
+         [
+            { "id": "block_move", "data":{ "effect": "" }, "chance": 0},
+            { "id": "block_heal", "data":{ "effect": "" }, "chance": 0},
+            { "id": "block_combat_retreat", "data":{ "effect": "" }, "chance": 0},
+            { "id": "comment_self_hit", "data":{ "effect": "BarkStress" }, "chance": 0},
+            { "id": "comment_ally_attack_hit", "data":{ "effect": "BarkStress" }, "chance": 0},
+            { "id": "comment_ally_attack_missed", "data":{ "effect": "BarkStress" }, "chance": 0},
+            { "id": "block_camping_skill_target", "data":{ "effect": "" }, "chance": 0}
+         ]
+      }
+   ]
+}

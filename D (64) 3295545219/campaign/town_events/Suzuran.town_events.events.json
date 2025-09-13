@@ -1,0 +1,147 @@
+{
+    "events": [
+        {
+            "id": "First_Suzuran",
+            "base_chance": 99999999.0,
+            "per_not_rolled_additional_chance": 99999999.0,
+            "cooldown": 0,
+            "is_unique" : true,
+            "priority":"highest",
+            "requirements": {
+                "minimum_week": 3,
+                "dead_heroes": 0,
+                "hero_level_counts": [ ],
+                "upgrades_purchased": [ ],
+                "trinket_storage_count": 0
+            },
+            "town_ambience_paramater_ids": [ ],
+            "tone": "good",
+            "sprite": "town_event_Suzuran",
+            "sprite_attachment": "statue",
+            "data": [
+                {
+                    "type": "bonus_recruit",
+                    "string_data": "Suzuran",
+                    "number_data": 1.0
+                }
+            ]
+        },
+        {
+            "id": "idle_resolve_level_Suzuran",
+            "base_chance": 2.0,
+            "per_not_rolled_additional_chance": 0.0,
+            "cooldown": 2,
+            "requirements": {
+                "minimum_week": 6,
+                "dead_heroes": 0,
+                "hero_level_counts": [],
+                "upgrades_purchased": [],
+                "trinket_storage_count": 0
+            },
+            "town_ambience_paramater_ids": [],
+            "tone": "neutral",
+            "sprite": "town_event_Suzuran",
+            "sprite_attachment": "statue",
+            "data": [
+                {
+                    "type": "idle_resolve_level",
+                    "string_data": "Suzuran",
+                    "number_data": 1.0
+                }
+            ]
+        },
+        {
+            "id": "Suzuran_Kaguramai",
+            "base_chance": 20.0,
+            "per_not_rolled_additional_chance": 20.0,
+            "cooldown": 15,
+            "requirements": {
+                "minimum_week": 15,
+                "dead_heroes": 0,
+                "hero_level_counts": [],
+                "upgrades_purchased": [],
+                "trinket_storage_count": 0
+            },
+            "town_ambience_paramater_ids": [],
+            "tone": "good",
+            "sprite": "town_event_Suzuran",
+            "sprite_attachment": "statue",
+            "data": [
+                {
+                    "type": "embark_party_buff",
+                    "string_data": "Suzuran_Kaguramai_buff",
+                    "number_data": 0.0
+                },
+                {
+                    "type": "idle_buff",
+                    "string_data": "SZR_EVNT_STRShealREC_B200",
+                    "number_data": 0.0
+                }
+            ]
+        },
+        {
+            "id": "Suzuran_Reunion",
+            "base_chance": 25.0,
+            "per_not_rolled_additional_chance": 25.0,
+            "cooldown": 25,
+            "requirements": {
+                "minimum_week": 25,
+                "dead_heroes": 0,
+                "hero_level_counts": [],
+                "upgrades_purchased": [],
+                "trinket_storage_count": 0
+            },
+            "town_ambience_paramater_ids": [],
+            "tone": "good",
+            "sprite": "town_event_Suzuran2",
+            "sprite_attachment": "statue",
+            "data": [
+                {
+                    "type": "embark_party_buff",
+                    "string_data": "Suzuran_Reunion_buff1",
+                    "number_data": 0.0
+                },
+                {
+                    "type": "embark_party_buff",
+                    "string_data": "Suzuran_Reunion_buff2",
+                    "number_data": 0.0
+                },
+                {
+                    "type": "embark_party_buff",
+                    "string_data": "Suzuran_Reunion_buff3",
+                    "number_data": 0.0
+                },
+                {
+                    "type": "embark_party_buff",
+                    "string_data": "Suzuran_Reunion_buff4",
+                    "number_data": 0.0
+                },
+                {
+                    "type": "embark_party_buff",
+                    "string_data": "Suzuran_Reunion_buff5",
+                    "number_data": 0.0
+                },
+                {
+                    "type": "embark_party_buff",
+                    "string_data": "Suzuran_Reunion_buff6",
+                    "number_data": 0.0
+                },
+                {
+                    "type": "embark_party_buff",
+                    "string_data": "Suzuran_Reunion_buff7",
+                    "number_data": 0.0
+                },
+                {
+                    "type": "embark_party_buff",
+                    "string_data": "Suzuran_Reunion_buff8",
+                    "number_data": 0.0
+                },
+                {
+                    "type": "embark_party_buff",
+                    "string_data": "Suzuran_Reunion_buff9",
+                    "number_data": 0.0
+                }
+            ]
+        }
+    ]
+}

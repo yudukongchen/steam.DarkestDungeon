@@ -1,0 +1,1280 @@
+{
+	"quirks": [{
+			"id": "Love_Grade_A",
+			"analytics_enabled": true,
+			"show_explicit_buff_description": false,
+			"show_flavor_description": true,
+			"is_explicit_buff_description_valid_in_character_sheet": false,
+			"is_flavor_description_valid_in_tray_icon": false,
+			"show_explicit_curio_tag_description": false,
+			"random_chance": 0.0,
+			"is_positive": true,
+			"is_disease": false,
+			"classification": "physical",
+			"incompatible_quirks": [],
+			"curio_tag": "",
+			"curio_tag_chance": 0.0,
+			"keep_loot": false,
+			"buffs": [
+				"LT_ACC1",
+				"LT_DEF1"
+			],
+			"tags": [
+				"cant_lock"
+			],
+			"can_modify_in_activity": true,
+			"can_remove_with_camping_skill": false,
+			"can_be_replaced_by_new_quirk": false,
+			"slot_size": 1,
+			"use_item_changes": [{
+					"item_type": "estate",
+					"item_id": "Love_Token_A",
+					"change_quirk_class_id": "Love_Grade_B"
+				},
+				{
+					"item_type": "estate",
+					"item_id": "Love_Token_B",
+					"change_quirk_class_id": "Love_Grade_D"
+				},
+				{
+					"item_type": "estate",
+					"item_id": "Love_Token_C",
+					"change_quirk_class_id": "Love_Grade_D"
+				},
+				{
+					"item_type": "estate",
+					"item_id": "Love_Token_D",
+					"change_quirk_class_id": "Love_Grade_D"
+				},
+				{
+					"item_type": "estate",
+					"item_id": "Love_Token_E",
+					"change_quirk_class_id": "Love_Grade_D"
+				},
+				{
+					"item_type": "estate",
+					"item_id": "Love_Token_G",
+					"change_quirk_class_id": "Love_Grade_D"
+				},
+				{
+					"item_type": "estate",
+					"item_id": "Love_Token_F",
+					"change_quirk_class_id": "Love_Grade_J"
+				}
+			],
+			"has_fx": false
+		},
+		{
+			"id": "Love_Grade_B",
+			"analytics_enabled": true,
+			"show_explicit_buff_description": false,
+			"show_flavor_description": true,
+			"is_explicit_buff_description_valid_in_character_sheet": false,
+			"is_flavor_description_valid_in_tray_icon": false,
+			"show_explicit_curio_tag_description": false,
+			"random_chance": 0.0,
+			"is_positive": true,
+			"is_disease": false,
+			"classification": "physical",
+			"incompatible_quirks": [],
+			"curio_tag": "",
+			"curio_tag_chance": 0.0,
+			"keep_loot": false,
+			"buffs": [
+				"LT_ACC1",
+				"LT_DEF1",
+				"LT_DMGL3",
+				"LT_DMGH3",
+				"LT_CRIT1"
+			],
+			"tags": [
+				"cant_lock"
+			],
+			"can_modify_in_activity": true,
+			"can_remove_with_camping_skill": false,
+			"can_be_replaced_by_new_quirk": false,
+			"slot_size": 1,
+			"use_item_changes": [{
+					"item_type": "estate",
+					"item_id": "Love_Token_A",
+					"change_quirk_class_id": "Love_Grade_C"
+				},
+				{
+					"item_type": "estate",
+					"item_id": "Love_Token_B",
+					"change_quirk_class_id": "Love_Grade_E"
+				},
+				{
+					"item_type": "estate",
+					"item_id": "Love_Token_C",
+					"change_quirk_class_id": "Love_Grade_E"
+				},
+				{
+					"item_type": "estate",
+					"item_id": "Love_Token_D",
+					"change_quirk_class_id": "Love_Grade_E"
+				},
+				{
+					"item_type": "estate",
+					"item_id": "Love_Token_E",
+					"change_quirk_class_id": "Love_Grade_E"
+				},
+				{
+					"item_type": "estate",
+					"item_id": "Love_Token_G",
+					"change_quirk_class_id": "Love_Grade_E"
+				},
+				{
+					"item_type": "estate",
+					"item_id": "Love_Token_F",
+					"change_quirk_class_id": "Love_Grade_J"
+				}
+			],
+			"has_fx": false
+		},
+		{
+			"id": "Love_Grade_C",
+			"analytics_enabled": true,
+			"show_explicit_buff_description": false,
+			"show_flavor_description": true,
+			"is_explicit_buff_description_valid_in_character_sheet": false,
+			"is_flavor_description_valid_in_tray_icon": false,
+			"show_explicit_curio_tag_description": false,
+			"random_chance": 0.0,
+			"is_positive": true,
+			"is_disease": false,
+			"classification": "physical",
+			"incompatible_quirks": [],
+			"curio_tag": "",
+			"curio_tag_chance": 0.0,
+			"keep_loot": false,
+			"buffs": [
+				"LT_ACC2",
+				"LT_DEF2",
+				"LT_DMGL3",
+				"LT_DMGH3",
+				"LT_CRIT1"
+			],
+			"tags": [
+				"cant_lock"
+			],
+			"can_modify_in_activity": true,
+			"can_remove_with_camping_skill": false,
+			"can_be_replaced_by_new_quirk": false,
+			"slot_size": 1,
+			"use_item_changes": [{
+					"item_type": "estate",
+					"item_id": "Love_Token_A",
+					"change_quirk_class_id": "Love_Grade_D"
+				},
+				{
+					"item_type": "estate",
+					"item_id": "Love_Token_B",
+					"change_quirk_class_id": "Love_Grade_F"
+				},
+				{
+					"item_type": "estate",
+					"item_id": "Love_Token_C",
+					"change_quirk_class_id": "Love_Grade_F"
+				},
+				{
+					"item_type": "estate",
+					"item_id": "Love_Token_D",
+					"change_quirk_class_id": "Love_Grade_F"
+				},
+				{
+					"item_type": "estate",
+					"item_id": "Love_Token_E",
+					"change_quirk_class_id": "Love_Grade_F"
+				},
+				{
+					"item_type": "estate",
+					"item_id": "Love_Token_G",
+					"change_quirk_class_id": "Love_Grade_F"
+				},
+				{
+					"item_type": "estate",
+					"item_id": "Love_Token_F",
+					"change_quirk_class_id": "Love_Grade_J"
+				}
+			],
+			"has_fx": false
+		},
+		{
+			"id": "Love_Grade_D",
+			"analytics_enabled": true,
+			"show_explicit_buff_description": false,
+			"show_flavor_description": true,
+			"is_explicit_buff_description_valid_in_character_sheet": false,
+			"is_flavor_description_valid_in_tray_icon": false,
+			"show_explicit_curio_tag_description": false,
+			"random_chance": 0.0,
+			"is_positive": true,
+			"is_disease": false,
+			"classification": "physical",
+			"incompatible_quirks": [],
+			"curio_tag": "",
+			"curio_tag_chance": 0.0,
+			"keep_loot": false,
+			"buffs": [
+				"LT_ACC2",
+				"LT_DEF2",
+				"LT_DMGL4",
+				"LT_DMGH4",
+				"LT_CRIT1"
+			],
+			"tags": [
+				"cant_lock"
+			],
+			"can_modify_in_activity": true,
+			"can_remove_with_camping_skill": false,
+			"can_be_replaced_by_new_quirk": false,
+			"slot_size": 1,
+			"use_item_changes": [{
+					"item_type": "estate",
+					"item_id": "Love_Token_A",
+					"change_quirk_class_id": "Love_Grade_E"
+				},
+				{
+					"item_type": "estate",
+					"item_id": "Love_Token_B",
+					"change_quirk_class_id": "Love_Grade_G"
+				},
+				{
+					"item_type": "estate",
+					"item_id": "Love_Token_C",
+					"change_quirk_class_id": "Love_Grade_G"
+				},
+				{
+					"item_type": "estate",
+					"item_id": "Love_Token_D",
+					"change_quirk_class_id": "Love_Grade_G"
+				},
+				{
+					"item_type": "estate",
+					"item_id": "Love_Token_E",
+					"change_quirk_class_id": "Love_Grade_G"
+				},
+				{
+					"item_type": "estate",
+					"item_id": "Love_Token_G",
+					"change_quirk_class_id": "Love_Grade_G"
+				},
+				{
+					"item_type": "estate",
+					"item_id": "Love_Token_F",
+					"change_quirk_class_id": "Love_Grade_J"
+				}
+			],
+			"has_fx": false
+		},
+		{
+			"id": "Love_Grade_E",
+			"analytics_enabled": true,
+			"show_explicit_buff_description": false,
+			"show_flavor_description": true,
+			"is_explicit_buff_description_valid_in_character_sheet": false,
+			"is_flavor_description_valid_in_tray_icon": false,
+			"show_explicit_curio_tag_description": false,
+			"random_chance": 0.0,
+			"is_positive": true,
+			"is_disease": false,
+			"classification": "physical",
+			"incompatible_quirks": [],
+			"curio_tag": "",
+			"curio_tag_chance": 0.0,
+			"keep_loot": false,
+			"buffs": [
+				"LT_ACC2",
+				"LT_DEF2",
+				"LT_DMGL4",
+				"LT_DMGH4",
+				"LT_CRIT2"
+			],
+			"tags": [
+				"cant_lock"
+			],
+			"can_modify_in_activity": true,
+			"can_remove_with_camping_skill": false,
+			"can_be_replaced_by_new_quirk": false,
+			"slot_size": 1,
+			"use_item_changes": [{
+					"item_type": "estate",
+					"item_id": "Love_Token_A",
+					"change_quirk_class_id": "Love_Grade_F"
+				},
+				{
+					"item_type": "estate",
+					"item_id": "Love_Token_B",
+					"change_quirk_class_id": "Love_Grade_H"
+				},
+				{
+					"item_type": "estate",
+					"item_id": "Love_Token_C",
+					"change_quirk_class_id": "Love_Grade_H"
+				},
+				{
+					"item_type": "estate",
+					"item_id": "Love_Token_D",
+					"change_quirk_class_id": "Love_Grade_H"
+				},
+				{
+					"item_type": "estate",
+					"item_id": "Love_Token_E",
+					"change_quirk_class_id": "Love_Grade_H"
+				},
+				{
+					"item_type": "estate",
+					"item_id": "Love_Token_G",
+					"change_quirk_class_id": "Love_Grade_H"
+				},
+				{
+					"item_type": "estate",
+					"item_id": "Love_Token_F",
+					"change_quirk_class_id": "Love_Grade_J"
+				}
+			],
+			"has_fx": false
+		},
+		{
+			"id": "Love_Grade_F",
+			"analytics_enabled": true,
+			"show_explicit_buff_description": false,
+			"show_flavor_description": true,
+			"is_explicit_buff_description_valid_in_character_sheet": false,
+			"is_flavor_description_valid_in_tray_icon": false,
+			"show_explicit_curio_tag_description": false,
+			"random_chance": 0.0,
+			"is_positive": true,
+			"is_disease": false,
+			"classification": "physical",
+			"incompatible_quirks": [],
+			"curio_tag": "",
+			"curio_tag_chance": 0.0,
+			"keep_loot": false,
+			"buffs": [
+				"LT_ACC2",
+				"LT_DEF2",
+				"LT_DMGL4",
+				"LT_DMGH4",
+				"LT_CRIT2",
+				"LT_SPD1"
+			],
+			"tags": [
+				"cant_lock"
+			],
+			"can_modify_in_activity": true,
+			"can_remove_with_camping_skill": false,
+			"can_be_replaced_by_new_quirk": false,
+			"slot_size": 1,
+			"use_item_changes": [{
+					"item_type": "estate",
+					"item_id": "Love_Token_A",
+					"change_quirk_class_id": "Love_Grade_G"
+				},
+				{
+					"item_type": "estate",
+					"item_id": "Love_Token_B",
+					"change_quirk_class_id": "Love_Grade_I"
+				},
+				{
+					"item_type": "estate",
+					"item_id": "Love_Token_C",
+					"change_quirk_class_id": "Love_Grade_I"
+				},
+				{
+					"item_type": "estate",
+					"item_id": "Love_Token_D",
+					"change_quirk_class_id": "Love_Grade_I"
+				},
+				{
+					"item_type": "estate",
+					"item_id": "Love_Token_E",
+					"change_quirk_class_id": "Love_Grade_I"
+				},
+				{
+					"item_type": "estate",
+					"item_id": "Love_Token_G",
+					"change_quirk_class_id": "Love_Grade_I"
+				},
+				{
+					"item_type": "estate",
+					"item_id": "Love_Token_F",
+					"change_quirk_class_id": "Love_Grade_J"
+				}
+			],
+			"has_fx": false
+		},
+		{
+			"id": "Love_Grade_G",
+			"analytics_enabled": true,
+			"show_explicit_buff_description": false,
+			"show_flavor_description": true,
+			"is_explicit_buff_description_valid_in_character_sheet": false,
+			"is_flavor_description_valid_in_tray_icon": false,
+			"show_explicit_curio_tag_description": false,
+			"random_chance": 0.0,
+			"is_positive": true,
+			"is_disease": false,
+			"classification": "physical",
+			"incompatible_quirks": [],
+			"curio_tag": "",
+			"curio_tag_chance": 0.0,
+			"keep_loot": false,
+			"buffs": [
+				"LT_ACC3",
+				"LT_DEF3",
+				"LT_DMGL4",
+				"LT_DMGH4",
+				"LT_CRIT2",
+				"LT_SPD1"
+			],
+			"tags": [
+				"cant_lock"
+			],
+			"can_modify_in_activity": true,
+			"can_remove_with_camping_skill": false,
+			"can_be_replaced_by_new_quirk": false,
+			"slot_size": 1,
+			"use_item_changes": [{
+					"item_type": "estate",
+					"item_id": "Love_Token_A",
+					"change_quirk_class_id": "Love_Grade_H"
+				},
+				{
+					"item_type": "estate",
+					"item_id": "Love_Token_B",
+					"change_quirk_class_id": "Love_Grade_J"
+				},
+				{
+					"item_type": "estate",
+					"item_id": "Love_Token_C",
+					"change_quirk_class_id": "Love_Grade_J"
+				},
+				{
+					"item_type": "estate",
+					"item_id": "Love_Token_D",
+					"change_quirk_class_id": "Love_Grade_J"
+				},
+				{
+					"item_type": "estate",
+					"item_id": "Love_Token_E",
+					"change_quirk_class_id": "Love_Grade_J"
+				},
+				{
+					"item_type": "estate",
+					"item_id": "Love_Token_G",
+					"change_quirk_class_id": "Love_Grade_J"
+				},
+				{
+					"item_type": "estate",
+					"item_id": "Love_Token_F",
+					"change_quirk_class_id": "Love_Grade_J"
+				}
+			],
+			"has_fx": false
+		},
+		{
+			"id": "Love_Grade_H",
+			"analytics_enabled": true,
+			"show_explicit_buff_description": false,
+			"show_flavor_description": true,
+			"is_explicit_buff_description_valid_in_character_sheet": false,
+			"is_flavor_description_valid_in_tray_icon": false,
+			"show_explicit_curio_tag_description": false,
+			"random_chance": 0.0,
+			"is_positive": true,
+			"is_disease": false,
+			"classification": "physical",
+			"incompatible_quirks": [],
+			"curio_tag": "",
+			"curio_tag_chance": 0.0,
+			"keep_loot": false,
+			"buffs": [
+				"LT_ACC3",
+				"LT_DEF3",
+				"LT_DMGL5",
+				"LT_DMGH5",
+				"LT_CRIT2",
+				"LT_SPD1"
+			],
+			"tags": [
+				"cant_lock"
+			],
+			"can_modify_in_activity": true,
+			"can_remove_with_camping_skill": false,
+			"can_be_replaced_by_new_quirk": false,
+			"slot_size": 1,
+			"use_item_changes": [{
+					"item_type": "estate",
+					"item_id": "Love_Token_A",
+					"change_quirk_class_id": "Love_Grade_I"
+				},
+				{
+					"item_type": "estate",
+					"item_id": "Love_Token_B",
+					"change_quirk_class_id": "Love_Grade_J"
+				},
+				{
+					"item_type": "estate",
+					"item_id": "Love_Token_C",
+					"change_quirk_class_id": "Love_Grade_J"
+				},
+				{
+					"item_type": "estate",
+					"item_id": "Love_Token_D",
+					"change_quirk_class_id": "Love_Grade_J"
+				},
+				{
+					"item_type": "estate",
+					"item_id": "Love_Token_E",
+					"change_quirk_class_id": "Love_Grade_J"
+				},
+				{
+					"item_type": "estate",
+					"item_id": "Love_Token_G",
+					"change_quirk_class_id": "Love_Grade_J"
+				},
+				{
+					"item_type": "estate",
+					"item_id": "Love_Token_F",
+					"change_quirk_class_id": "Love_Grade_J"
+				}
+			],
+			"has_fx": false
+		},
+		{
+			"id": "Love_Grade_I",
+			"analytics_enabled": true,
+			"show_explicit_buff_description": false,
+			"show_flavor_description": true,
+			"is_explicit_buff_description_valid_in_character_sheet": false,
+			"is_flavor_description_valid_in_tray_icon": false,
+			"show_explicit_curio_tag_description": false,
+			"random_chance": 0.0,
+			"is_positive": true,
+			"is_disease": false,
+			"classification": "physical",
+			"incompatible_quirks": [],
+			"curio_tag": "",
+			"curio_tag_chance": 0.0,
+			"keep_loot": false,
+			"buffs": [
+				"LT_ACC3",
+				"LT_DEF3",
+				"LT_DMGL5",
+				"LT_DMGH5",
+				"LT_CRIT3",
+				"LT_SPD1"
+			],
+			"tags": [
+				"cant_lock"
+			],
+			"can_modify_in_activity": true,
+			"can_remove_with_camping_skill": false,
+			"can_be_replaced_by_new_quirk": false,
+			"slot_size": 1,
+			"use_item_changes": [{
+					"item_type": "estate",
+					"item_id": "Love_Token_A",
+					"change_quirk_class_id": "Love_Grade_J"
+				},
+				{
+					"item_type": "estate",
+					"item_id": "Love_Token_B",
+					"change_quirk_class_id": "Love_Grade_J"
+				},
+				{
+					"item_type": "estate",
+					"item_id": "Love_Token_C",
+					"change_quirk_class_id": "Love_Grade_J"
+				},
+				{
+					"item_type": "estate",
+					"item_id": "Love_Token_D",
+					"change_quirk_class_id": "Love_Grade_J"
+				},
+				{
+					"item_type": "estate",
+					"item_id": "Love_Token_E",
+					"change_quirk_class_id": "Love_Grade_J"
+				},
+				{
+					"item_type": "estate",
+					"item_id": "Love_Token_G",
+					"change_quirk_class_id": "Love_Grade_J"
+				},
+				{
+					"item_type": "estate",
+					"item_id": "Love_Token_F",
+					"change_quirk_class_id": "Love_Grade_J"
+				}
+			],
+			"has_fx": false
+		},
+		{
+			"id": "Love_Grade_J",
+			"analytics_enabled": true,
+			"show_explicit_buff_description": false,
+			"show_flavor_description": true,
+			"is_explicit_buff_description_valid_in_character_sheet": false,
+			"is_flavor_description_valid_in_tray_icon": false,
+			"show_explicit_curio_tag_description": false,
+			"random_chance": 0.0,
+			"is_positive": true,
+			"is_disease": false,
+			"classification": "physical",
+			"incompatible_quirks": [
+				"Love_Grade_A"
+			],
+			"curio_tag": "",
+			"curio_tag_chance": 0.0,
+			"keep_loot": false,
+			"buffs": [
+				"LT_ACC3",
+				"LT_DEF3",
+				"LT_DMGL5",
+				"LT_DMGH5",
+				"LT_CRIT3",
+				"LT_SPD2"
+			],
+			"tags": [
+				"cant_lock"
+			],
+			"can_modify_in_activity": true,
+			"can_remove_with_camping_skill": false,
+			"can_be_replaced_by_new_quirk": false,
+			"slot_size": 1,
+			"use_item_changes": [{
+					"item_type": "estate",
+					"item_id": "Love_Token_B",
+					"change_quirk_class_id": "Love_Grade_X"
+				},
+				{
+					"item_type": "estate",
+					"item_id": "Love_Token_C",
+					"change_quirk_class_id": "Love_Grade_Y"
+				},
+				{
+					"item_type": "estate",
+					"item_id": "Love_Token_D",
+					"change_quirk_class_id": "Love_Grade_Z"
+				},
+				{
+					"item_type": "estate",
+					"item_id": "Love_Token_E",
+					"change_quirk_class_id": "Love_Grade_M"
+				},
+				{
+					"item_type": "estate",
+					"item_id": "Love_Token_G",
+					"change_quirk_class_id": "Love_Grade_O"
+				},
+				{
+					"item_type": "estate",
+					"item_id": "Love_Token_F",
+					"change_quirk_class_id": "Love_Grade_N"
+				}
+			],
+			"has_fx": false
+		},
+		{
+			"id": "Love_Grade_X",
+			"analytics_enabled": true,
+			"show_explicit_buff_description": false,
+			"show_flavor_description": true,
+			"is_explicit_buff_description_valid_in_character_sheet": false,
+			"is_flavor_description_valid_in_tray_icon": false,
+			"show_explicit_curio_tag_description": false,
+			"random_chance": 0.0,
+			"is_positive": true,
+			"is_disease": false,
+			"classification": "physical",
+			"incompatible_quirks": [
+				"Love_Grade_A", "Love_Grade_C", "Love_Grade_E"
+			],
+			"curio_tag": "",
+			"curio_tag_chance": 0.0,
+			"keep_loot": false,
+			"buffs": [
+				"LT_ACC3",
+				"LT_DEF3",
+				"LT_DMGL8",
+				"LT_DMGH8",
+				"LT_CRIT5",
+				"LT_SPD2",
+				"BLEEDRE_jian",
+				"POISONRE_jian",
+				"STUNRE_jian",
+				"DISEASERE_jian",
+				"MOVERE_jian",
+				"DEBUFFRE_jian",
+				"TRAPRE_jian"
+			],
+			"tags": [
+				"cant_lock"
+			],
+			"evolution_duration_min": 31,
+			"evolution_duration_max": 75,
+			"evolution_town_progression_duration_change": 0,
+			"evolution_class_id": "Love_Grade_X2",
+			"can_modify_in_activity": true,
+			"can_remove_with_camping_skill": false,
+			"can_be_replaced_by_new_quirk": false,
+			"slot_size": 1,
+			"has_fx": false
+		},
+		{
+			"id": "Love_Grade_X2",
+			"analytics_enabled": true,
+			"show_explicit_buff_description": true,
+			"show_flavor_description": true,
+			"is_explicit_buff_description_valid_in_character_sheet": false,
+			"is_flavor_description_valid_in_tray_icon": false,
+			"show_explicit_curio_tag_description": false,
+			"random_chance": 0.0,
+			"is_positive": true,
+			"is_disease": false,
+			"classification": "physical",
+			"incompatible_quirks": [
+				"Love_Grade_A", "Love_Grade_C", "Love_Grade_E"
+			],
+			"curio_tag": "",
+			"curio_tag_chance": 0.0,
+			"keep_loot": false,
+			"buffs": [
+				"LT_ACC3",
+				"LT_DEF3",
+				"LT_DMGL8",
+				"LT_DMGH8",
+				"LT_CRIT5",
+				"LT_SPD2",
+				"BLEEDRE_jian",
+				"POISONRE_jian",
+				"STUNRE_jian",
+				"DISEASERE_jian",
+				"MOVERE_jian",
+				"DEBUFFRE_jian",
+				"TRAPRE_jian",
+				"LT_IGNOREPROTECTION20",
+				"LT_HPDMGL999",
+				"LT_HPDMGH999",
+				"Love_Grade_X2_T1",
+				"Love_Grade_X2_T2"
+
+			],
+			"tags": [
+				"cant_lock", "Love_Grade"
+			],
+			"evolution_duration_min": 22,
+			"evolution_duration_max": 30,
+			"evolution_town_progression_duration_change": 0,
+			"evolution_class_id": "Love_Grade_X",
+			"can_modify_in_activity": true,
+			"can_remove_with_camping_skill": false,
+			"can_be_replaced_by_new_quirk": false,
+			"slot_size": 1,
+			"has_fx": false
+		},
+		{
+			"id": "Love_Grade_Y",
+			"analytics_enabled": true,
+			"show_explicit_buff_description": false,
+			"show_flavor_description": true,
+			"is_explicit_buff_description_valid_in_character_sheet": false,
+			"is_flavor_description_valid_in_tray_icon": false,
+			"show_explicit_curio_tag_description": false,
+			"random_chance": 0.0,
+			"is_positive": true,
+			"is_disease": false,
+			"classification": "physical",
+			"incompatible_quirks": [
+				"Love_Grade_A", "Love_Grade_C", "Love_Grade_E"
+			],
+			"curio_tag": "",
+			"curio_tag_chance": 0.0,
+			"keep_loot": false,
+			"buffs": [
+				"LT_ACC3",
+				"LT_DEF5",
+				"LT_DMGL5",
+				"LT_DMGH5",
+				"LT_CRIT3",
+				"LT_SPD2",
+				"LT_PROT10",
+				"BLEEDRE_dun",
+				"POISONRE_dun",
+				"STUNRE_dun",
+				"DISEASERE_dun",
+				"MOVERE_dun",
+				"DEBUFFRE_dun",
+				"TRAPRE_dun"
+			],
+			"tags": [
+				"cant_lock"
+			],
+			"evolution_duration_min": 31,
+			"evolution_duration_max": 75,
+			"evolution_town_progression_duration_change": 0,
+			"evolution_class_id": "Love_Grade_Y2",
+			"can_modify_in_activity": true,
+			"can_remove_with_camping_skill": false,
+			"can_be_replaced_by_new_quirk": false,
+			"slot_size": 1,
+			"has_fx": false
+		},
+		{
+			"id": "Love_Grade_Y2",
+			"analytics_enabled": true,
+			"show_explicit_buff_description": true,
+			"show_flavor_description": true,
+			"is_explicit_buff_description_valid_in_character_sheet": false,
+			"is_flavor_description_valid_in_tray_icon": false,
+			"show_explicit_curio_tag_description": false,
+			"random_chance": 0.0,
+			"is_positive": true,
+			"is_disease": false,
+			"classification": "physical",
+			"incompatible_quirks": [
+				"Love_Grade_A", "Love_Grade_C", "Love_Grade_E"
+			],
+			"curio_tag": "",
+			"curio_tag_chance": 0.0,
+			"keep_loot": false,
+			"buffs": [
+				"LT_ACC3",
+				"LT_DEF5",
+				"LT_DMGL5",
+				"LT_DMGH5",
+				"LT_CRIT3",
+				"LT_SPD2",
+				"LT_PROT10",
+				"BLEEDRE_dun",
+				"POISONRE_dun",
+				"STUNRE_dun",
+				"DISEASERE_dun",
+				"MOVERE_dun",
+				"DEBUFFRE_dun",
+				"TRAPRE_dun",
+				"LT_DEDMG10",
+				"LT_YUHE1",
+				"Love_Grade_Y2_T1",
+				"Love_Grade_Y2_T2"
+			],
+			"tags": [
+				"cant_lock", "Love_Grade"
+			],
+			"evolution_duration_min": 22,
+			"evolution_duration_max": 30,
+			"evolution_town_progression_duration_change": 0,
+			"evolution_class_id": "Love_Grade_Y",
+			"can_modify_in_activity": true,
+			"can_remove_with_camping_skill": false,
+			"can_be_replaced_by_new_quirk": false,
+			"slot_size": 1,
+			"has_fx": false
+		},
+		{
+			"id": "Love_Grade_Z",
+			"analytics_enabled": true,
+			"show_explicit_buff_description": false,
+			"show_flavor_description": true,
+			"is_explicit_buff_description_valid_in_character_sheet": false,
+			"is_flavor_description_valid_in_tray_icon": false,
+			"show_explicit_curio_tag_description": false,
+			"random_chance": 0.0,
+			"is_positive": true,
+			"is_disease": false,
+			"classification": "physical",
+			"incompatible_quirks": [
+				"Love_Grade_A", "Love_Grade_C", "Love_Grade_E"
+			],
+			"curio_tag": "",
+			"curio_tag_chance": 0.0,
+			"keep_loot": false,
+			"buffs": [
+				"LT_ACC3",
+				"LT_DEF3",
+				"LT_DMGL5",
+				"LT_DMGH5",
+				"LT_CRIT3",
+				"LT_SPD3",
+				"LT_STUNCHANCE10",
+				"LT_BLEEDCHANCE10",
+				"LT_POISONCHANCE10",
+				"BLEEDRE_zhang",
+				"POISONRE_zhang",
+				"STUNRE_zhang",
+				"DISEASERE_zhang",
+				"MOVERE_zhang",
+				"DEBUFFRE_zhang",
+				"TRAPRE_zhang"
+			],
+			"tags": [
+				"cant_lock"
+			],
+			"evolution_duration_min": 31,
+			"evolution_duration_max": 75,
+			"evolution_town_progression_duration_change": 0,
+			"evolution_class_id": "Love_Grade_Z2",
+			"can_modify_in_activity": true,
+			"can_remove_with_camping_skill": false,
+			"can_be_replaced_by_new_quirk": false,
+			"slot_size": 1,
+			"has_fx": false
+		},
+		{
+			"id": "Love_Grade_Z2",
+			"analytics_enabled": true,
+			"show_explicit_buff_description": true,
+			"show_flavor_description": true,
+			"is_explicit_buff_description_valid_in_character_sheet": false,
+			"is_flavor_description_valid_in_tray_icon": false,
+			"show_explicit_curio_tag_description": false,
+			"random_chance": 0.0,
+			"is_positive": true,
+			"is_disease": false,
+			"classification": "physical",
+			"incompatible_quirks": [
+				"Love_Grade_A", "Love_Grade_C", "Love_Grade_E"
+			],
+			"curio_tag": "",
+			"curio_tag_chance": 0.0,
+			"keep_loot": false,
+			"buffs": [
+				"LT_ACC3",
+				"LT_DEF3",
+				"LT_DMGL5",
+				"LT_DMGH5",
+				"LT_CRIT3",
+				"LT_SPD3",
+				"LT_STUNCHANCE10",
+				"LT_BLEEDCHANCE10",
+				"LT_POISONCHANCE10",
+				"BLEEDRE_zhang",
+				"POISONRE_zhang",
+				"STUNRE_zhang",
+				"DISEASERE_zhang",
+				"MOVERE_zhang",
+				"DEBUFFRE_zhang",
+				"TRAPRE_zhang",
+				"LT_STUNCHANCE10_FIRST",
+				"LT_BLEEDCHANCE10_FIRST",
+				"LT_POISONCHANCE10_FIRST",
+				"LT_SPD2",
+				"Love_Grade_Z2_T1",
+				"Love_Grade_Z2_T2"
+
+			],
+			"tags": [
+				"cant_lock", "Love_Grade"
+			],
+			"evolution_duration_min": 22,
+			"evolution_duration_max": 30,
+			"evolution_town_progression_duration_change": 0,
+			"evolution_class_id": "Love_Grade_Z",
+			"can_modify_in_activity": true,
+			"can_remove_with_camping_skill": false,
+			"can_be_replaced_by_new_quirk": false,
+			"slot_size": 1,
+			"has_fx": false
+		},
+		{
+			"id": "Love_Grade_M",
+			"analytics_enabled": true,
+			"show_explicit_buff_description": false,
+			"show_flavor_description": true,
+			"is_explicit_buff_description_valid_in_character_sheet": false,
+			"is_flavor_description_valid_in_tray_icon": false,
+			"show_explicit_curio_tag_description": false,
+			"random_chance": 0.0,
+			"is_positive": true,
+			"is_disease": false,
+			"classification": "physical",
+			"incompatible_quirks": [
+				"Love_Grade_A", "Love_Grade_C", "Love_Grade_E"
+			],
+			"curio_tag": "",
+			"curio_tag_chance": 0.0,
+			"keep_loot": false,
+			"buffs": [
+				"LT_ACC3",
+				"LT_DEF5",
+				"LT_DMGL5",
+				"LT_DMGH5",
+				"LT_CRIT3",
+				"LT_SPD2",
+				"LT_HPHEAL10",
+				"LT_STRESSHEAL10",
+				"LT_YUHEHEAL20",
+				"BLEEDRE_shu",
+				"POISONRE_shu",
+				"STUNRE_shu",
+				"DISEASERE_shu",
+				"MOVERE_shu",
+				"DEBUFFRE_shu",
+				"TRAPRE_shu"
+			],
+			"tags": [
+				"cant_lock"
+			],
+			"evolution_duration_min": 31,
+			"evolution_duration_max": 75,
+			"evolution_town_progression_duration_change": 0,
+			"evolution_class_id": "Love_Grade_M2",
+			"can_modify_in_activity": true,
+			"can_remove_with_camping_skill": false,
+			"can_be_replaced_by_new_quirk": false,
+			"slot_size": 1,
+			"has_fx": false
+		},
+		{
+			"id": "Love_Grade_M2",
+			"analytics_enabled": true,
+			"show_explicit_buff_description": true,
+			"show_flavor_description": true,
+			"is_explicit_buff_description_valid_in_character_sheet": false,
+			"is_flavor_description_valid_in_tray_icon": false,
+			"show_explicit_curio_tag_description": false,
+			"random_chance": 0.0,
+			"is_positive": true,
+			"is_disease": false,
+			"classification": "physical",
+			"incompatible_quirks": [
+				"Love_Grade_A", "Love_Grade_C", "Love_Grade_E"
+			],
+			"curio_tag": "",
+			"curio_tag_chance": 0.0,
+			"keep_loot": false,
+			"buffs": [
+				"LT_ACC3",
+				"LT_DEF5",
+				"LT_DMGL5",
+				"LT_DMGH5",
+				"LT_CRIT3",
+				"LT_SPD2",
+				"LT_HPHEAL10",
+				"LT_STRESSHEAL10",
+				"LT_YUHEHEAL20",
+				"BLEEDRE_shu",
+				"POISONRE_shu",
+				"STUNRE_shu",
+				"DISEASERE_shu",
+				"MOVERE_shu",
+				"DEBUFFRE_shu",
+				"TRAPRE_shu",
+				"LT_HPHEAL33_DEATH",
+				"LT_STRESSHEAL33_DEATH",
+				"LT_STRESS-20",
+				"Love_Grade_M2_T1",
+				"Love_Grade_M2_T2"
+			],
+			"tags": [
+				"cant_lock", "Love_Grade"
+			],
+			"evolution_duration_min": 22,
+			"evolution_duration_max": 30,
+			"evolution_town_progression_duration_change": 0,
+			"evolution_class_id": "Love_Grade_M",
+			"can_modify_in_activity": true,
+			"can_remove_with_camping_skill": false,
+			"can_be_replaced_by_new_quirk": false,
+			"slot_size": 1,
+			"has_fx": false
+		},
+		{
+			"id": "Love_Grade_O",
+			"analytics_enabled": true,
+			"show_explicit_buff_description": false,
+			"show_flavor_description": true,
+			"is_explicit_buff_description_valid_in_character_sheet": false,
+			"is_flavor_description_valid_in_tray_icon": false,
+			"show_explicit_curio_tag_description": false,
+			"random_chance": 0.0,
+			"is_positive": true,
+			"is_disease": false,
+			"classification": "physical",
+			"incompatible_quirks": [
+				"Love_Grade_A", "Love_Grade_C", "Love_Grade_E"
+			],
+			"curio_tag": "",
+			"curio_tag_chance": 0.0,
+			"keep_loot": false,
+			"buffs": [
+				"LT_ACC5",
+				"LT_DEF3",
+				"LT_DMGL5",
+				"LT_DMGH5",
+				"LT_CRIT3",
+				"LT_SPD2",
+				"LT_DEBUFFCHANCE10",
+				"LT_MOVECHANCE10",
+				"BLEEDRE_chi",
+				"POISONRE_chi",
+				"STUNRE_chi",
+				"DISEASERE_chi",
+				"MOVERE_chi",
+				"DEBUFFRE_chi",
+				"TRAPRE_chi"
+			],
+			"tags": [
+				"cant_lock"
+			],
+			"evolution_duration_min": 31,
+			"evolution_duration_max": 75,
+			"evolution_town_progression_duration_change": 0,
+			"evolution_class_id": "Love_Grade_O2",
+			"can_modify_in_activity": true,
+			"can_remove_with_camping_skill": false,
+			"can_be_replaced_by_new_quirk": false,
+			"slot_size": 1,
+			"has_fx": false
+		},
+		{
+			"id": "Love_Grade_O2",
+			"analytics_enabled": true,
+			"show_explicit_buff_description": true,
+			"show_flavor_description": true,
+			"is_explicit_buff_description_valid_in_character_sheet": false,
+			"is_flavor_description_valid_in_tray_icon": false,
+			"show_explicit_curio_tag_description": true,
+			"random_chance": 0.0,
+			"is_positive": true,
+			"is_disease": false,
+			"classification": "physical",
+			"incompatible_quirks": [
+				"Love_Grade_A", "Love_Grade_C", "Love_Grade_E"
+			],
+			"curio_tag": "",
+			"curio_tag_chance": 0.0,
+			"keep_loot": false,
+			"buffs": [
+				"LT_ACC5",
+				"LT_DEF3",
+				"LT_DMGL5",
+				"LT_DMGH5",
+				"LT_CRIT3",
+				"LT_SPD2",
+				"LT_DEBUFFCHANCE10",
+				"LT_MOVECHANCE10",
+				"LT_MEIDE10",
+				"BLEEDRE_chi",
+				"POISONRE_chi",
+				"STUNRE_chi",
+				"DISEASERE_chi",
+				"MOVERE_chi",
+				"DEBUFFRE_chi",
+				"TRAPRE_chi",
+				"Love_Grade_O2_T1",
+				"Love_Grade_O2_T2"
+			],
+			"tags": [
+				"cant_lock", "Love_Grade"
+			],
+			"evolution_duration_min": 22,
+			"evolution_duration_max": 30,
+			"evolution_town_progression_duration_change": 0,
+			"evolution_class_id": "Love_Grade_O",
+			"can_modify_in_activity": true,
+			"can_remove_with_camping_skill": false,
+			"can_be_replaced_by_new_quirk": false,
+			"slot_size": 1,
+			"has_fx": false
+		},
+		{
+			"id": "Love_Grade_N",
+			"analytics_enabled": true,
+			"show_explicit_buff_description": false,
+			"show_flavor_description": true,
+			"is_explicit_buff_description_valid_in_character_sheet": false,
+			"is_flavor_description_valid_in_tray_icon": false,
+			"show_explicit_curio_tag_description": false,
+			"random_chance": 0.0,
+			"is_positive": true,
+			"is_disease": false,
+			"classification": "physical",
+			"incompatible_quirks": [
+				"Love_Grade_A", "Love_Grade_C", "Love_Grade_E"
+			],
+			"curio_tag": "",
+			"curio_tag_chance": 0.0,
+			"keep_loot": false,
+			"buffs": [
+				"LT_ACC5",
+				"LT_DEF5",
+				"LT_DMGL8",
+				"LT_DMGH8",
+				"LT_CRIT5",
+				"LT_SPD3",
+				"BLEEDRE_gu",
+				"POISONRE_gu",
+				"STUNRE_gu",
+				"DISEASERE_gu",
+				"MOVERE_gu",
+				"DEBUFFRE_gu",
+				"TRAPRE_gu"
+			],
+			"tags": [
+				"cant_lock"
+			],
+			"evolution_duration_min": 31,
+			"evolution_duration_max": 75,
+			"evolution_town_progression_duration_change": 0,
+			"evolution_class_id": "Love_Grade_N2",
+			"can_modify_in_activity": true,
+			"can_remove_with_camping_skill": false,
+			"can_be_replaced_by_new_quirk": false,
+			"slot_size": 1,
+			"has_fx": false
+		},
+		{
+			"id": "Love_Grade_N2",
+			"analytics_enabled": true,
+			"show_explicit_buff_description": true,
+			"show_flavor_description": true,
+			"is_explicit_buff_description_valid_in_character_sheet": false,
+			"is_flavor_description_valid_in_tray_icon": false,
+			"show_explicit_curio_tag_description": false,
+			"random_chance": 0.0,
+			"is_positive": true,
+			"is_disease": false,
+			"classification": "physical",
+			"incompatible_quirks": [
+				"Love_Grade_A", "Love_Grade_C", "Love_Grade_E"
+			],
+			"curio_tag": "",
+			"curio_tag_chance": 0.0,
+			"keep_loot": false,
+			"buffs": [
+				"LT_ACC5",
+				"LT_DEF5",
+				"LT_DMGL8",
+				"LT_DMGH8",
+				"LT_CRIT5",
+				"LT_SPD3",
+				"BLEEDRE_gu",
+				"POISONRE_gu",
+				"STUNRE_gu",
+				"DISEASERE_gu",
+				"MOVERE_gu",
+				"DEBUFFRE_gu",
+				"TRAPRE_gu",
+				"HeartAttackStressHeal_gu",
+				"Love_Grade_N2_T1",
+				"Love_Grade_N2_T2"
+			],
+			"tags": [
+				"cant_lock", "Love_Grade"
+			],
+			"evolution_duration_min": 22,
+			"evolution_duration_max": 30,
+			"evolution_town_progression_duration_change": 0,
+			"evolution_class_id": "Love_Grade_N",
+			"can_modify_in_activity": true,
+			"can_remove_with_camping_skill": false,
+			"can_be_replaced_by_new_quirk": false,
+			"slot_size": 1,
+			"has_fx": false
+		}
+	]
+}

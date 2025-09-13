@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+	<language id="schinese">
+  
+	<entry id="buff_rule_data_tooltip_purge"><![CDATA[{colour_start|healhp}净化{colour_end}]]></entry>
+	<entry id="buff_rule_data_tooltip_deathlock"><![CDATA[{colour_start|guard}僵局{colour_end}]]></entry>
+	<entry id="buff_rule_data_tooltip_excoriate"><![CDATA[{colour_start|debuff}责难{colour_end}]]></entry>
+	<entry id="buff_rule_data_tooltip_plague_strike"><![CDATA[{colour_start|blight}传染祭品{colour_end}]]></entry>
+	<entry id="buff_rule_data_tooltip_abyss_point"><![CDATA[{colour_start|scourge_ultimate}无尽折磨{colour_end}]]></entry>
+	<entry id="buff_rule_data_tooltip_abyss_grip"><![CDATA[{colour_start|scourge_ultimate}深渊浩劫{colour_end}]]></entry>
+	<entry id="buff_rule_data_tooltip_noxious_raze"><![CDATA[{colour_start|blight}毒性破坏{colour_end}]]></entry>
+	  	<entry id="buff_stat_tooltip_disable_combat_skill_attribute_stress"><![CDATA[%+d%% 几率压力技能被禁用]]></entry>
+    <entry id="buff_stat_tooltip_hp_dot_poison_amount_percent"><![CDATA[%+d%% {colour_start|blight}腐蚀{colour_end}伤害]]></entry>
+    <entry id="buff_stat_tooltip_hp_dot_poison_duration_percent"><![CDATA[%+d%% {colour_start|blight}腐蚀{colour_end}持续时间]]></entry>
+	<entry id="str_inventory_title_trinketcc_scary_portrait"><![CDATA[恐怖的画像]]></entry>
+	<entry id="str_inventory_title_trinketcc_fen_vial"><![CDATA[恐惧之瓶]]></entry>
+	<entry id="str_inventory_title_trinketcom_unceasing_thorns"><![CDATA[蔓生臂章]]></entry>
+  <entry id="buff_stat_tooltip_guard_duration_percent"><![CDATA[+%d%% {colour_start|guard}守护{colour_end}持续时间]]></entry>
+  <entry id="buff_stat_tooltip_hp_dot_poison_amount_received_percent"><![CDATA[%+d%% 所受{colour_start|blight}腐蚀{colour_end}伤害]]></entry>
+	<entry id="buff_stat_tooltip_hp_dot_poison_duration_received_percent"><![CDATA[%+d%% 所受{colour_start|blight}腐蚀{colour_end}持续时间]]></entry>	
+  <entry id="effect_tooltip_cure_poison"><![CDATA[治愈{colour_start|blight}腐蚀{colour_end}]]></entry>
+  <entry id="effect_tooltip_cure_disease"><![CDATA[治愈{colour_start|disease}疾病{colour_end}]]></entry>			
+    
+	</language>
+</root>

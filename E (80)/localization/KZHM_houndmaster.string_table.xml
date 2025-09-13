@@ -1,0 +1,155 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<root>
+	<language id="english">
+	
+	<!-- <技能自定义描述>// -->
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_KZCR_SKB_1_1"><![CDATA[DMG mod: 25%%/ 0%%/ -25%% against positions 1/2/3]]></entry>
+
+	</language>
+
+	<language id="schinese">
+	
+	<!-- <模式名自定义描述>// -->
+	
+	<entry id="actor_mode_name_Enidman"><![CDATA[
+	{colour_start|move}伊妮德{colour_end}]]></entry>
+	<entry id="actor_mode_name_Eniddog"><![CDATA[
+	{colour_start|stress}幻影豹{colour_end}]]></entry>
+	<entry id="actor_mode_name_tooltip"><![CDATA[]]></entry>
+	
+	<entry id="str_skill_mode_info_Enidman"><![CDATA[
+	{colour_start|move}<伊妮德>{colour_end}]]></entry>
+	<entry id="str_skill_mode_info_Eniddog"><![CDATA[
+	{colour_start|stress}<幻影豹>{colour_end}]]></entry>
+	<entry id="str_skill_mode_info_tooltip"><![CDATA[]]></entry>
+	
+	<entry id="buff_rule_data_tooltip_Enidman"><![CDATA[
+	{colour_start|move}伊妮德{colour_end}]]></entry>
+	<entry id="buff_rule_data_tooltip_Eniddog"><![CDATA[
+	{colour_start|stress}幻影豹{colour_end}]]></entry>
+	<entry id="buff_rule_data_tooltip_tooltip"><![CDATA[]]></entry>
+	
+	<entry id="buff_stat_tooltip_disable_combat_skill_attribute_daze"><![CDATA[禁用{colour_start|notable}迷乱{colour_end}技能]]></entry>
+    
+	<!-- <技能自定义描述>// -->
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_KZHM_SKA_1_1"><![CDATA[
+	目标: 清除{colour_start|bleed}标记{colour_end}
+	+4伤害 120%%{colour_start|bleed}流血{colour_end}概率 对被{colour_start|bleed}标记{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_KZHM_SKA_1_1_1"><![CDATA[
+	目标: 清除{colour_start|bleed}标记{colour_end}
+	+5伤害 140%%{colour_start|bleed}流血{colour_end}概率 对被{colour_start|bleed}标记{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_KZHM_SKA_1_1_2"><![CDATA[
+	目标: 清除{colour_start|bleed}标记{colour_end}
+	+6伤害 160%%{colour_start|bleed}流血{colour_end}概率 对被{colour_start|bleed}标记{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_KZHM_SKA_1_1_3"><![CDATA[
+	目标: 清除{colour_start|bleed}标记{colour_end}
+	+8伤害 180%%{colour_start|bleed}流血{colour_end}概率 对被{colour_start|bleed}标记{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_KZHM_SKA_1_1_4"><![CDATA[
+	目标: 清除{colour_start|bleed}标记{colour_end}
+	+10伤害 200%%{colour_start|bleed}流血{colour_end}概率 对被{colour_start|bleed}标记{colour_end}]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_KZHM_SKA_1_2"><![CDATA[+100%%{colour_start|bleed}流血{colour_end}效果 对{colour_start|bleed}流血{colour_end}]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_KZHM_SKA_1_3"><![CDATA[
+	{colour_start|buff}增益自身: {colour_end} +20闪避 在{colour_start|guard}守护{colour_end}时]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_KZHM_SKA_1_3_1"><![CDATA[
+	{colour_start|buff}增益自身: {colour_end} +25闪避 在{colour_start|guard}守护{colour_end}时]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_KZHM_SKA_1_3_2"><![CDATA[
+	{colour_start|buff}增益自身: {colour_end} +30闪避 在{colour_start|guard}守护{colour_end}时]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_KZHM_SKA_1_3_3"><![CDATA[
+	{colour_start|buff}增益自身: {colour_end} +35闪避 在{colour_start|guard}守护{colour_end}时]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_KZHM_SKA_1_3_4"><![CDATA[
+	{colour_start|buff}增益自身: {colour_end} +40闪避 在{colour_start|guard}守护{colour_end}时]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_KZHM_SKA_1_4"><![CDATA[
+	{colour_start|notable}结束回合{colour_end}]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_KZHM_SKB_1_1"><![CDATA[{colour_start|bleed}标记{colour_end}目标
+	其他目标: 清除{colour_start|bleed}标记{colour_end}]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_KZHM_SKB_1_2"><![CDATA[{colour_start|debuff}减益目标: {colour_end}
+	-30%%防御 -40%%{colour_start|bleed}流血{colour_end}抗性 (110%%概率)]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_KZHM_SKB_1_2_1"><![CDATA[{colour_start|debuff}减益目标: {colour_end}
+	-35%%防御 -55%%{colour_start|bleed}流血{colour_end}抗性 (120%%概率)]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_KZHM_SKB_1_2_2"><![CDATA[{colour_start|debuff}减益目标: {colour_end}
+	-40%%防御 -70%%{colour_start|bleed}流血{colour_end}抗性 (130%%概率)]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_KZHM_SKB_1_2_3"><![CDATA[{colour_start|debuff}减益目标: {colour_end}
+	-45%%防御 -85%%{colour_start|bleed}流血{colour_end}抗性 (140%%概率)]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_KZHM_SKB_1_2_4"><![CDATA[{colour_start|debuff}减益目标: {colour_end}
+	-50%%防御 -100%%{colour_start|bleed}流血{colour_end}抗性 (150%%概率)]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_KZHM_SKB_1_3"><![CDATA[
+	{colour_start|notable}不结束回合{colour_end}
+	切换为形态: {colour_start|stress}幻影豹{colour_end}]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_KZHM_SKC_1_1"><![CDATA[自身: 
+	{colour_start|healhp}治疗{colour_end}7生命]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_KZHM_SKC_1_1_1"><![CDATA[自身: 
+	{colour_start|healhp}治疗{colour_end}9生命]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_KZHM_SKC_1_1_2"><![CDATA[自身: 
+	{colour_start|healhp}治疗{colour_end}11生命]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_KZHM_SKC_1_1_3"><![CDATA[自身: 
+	{colour_start|healhp}治疗{colour_end}13生命]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_KZHM_SKC_1_1_4"><![CDATA[自身: 
+	{colour_start|healhp}治疗{colour_end}15生命]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_KZHM_SKC_1_2"><![CDATA[清除{colour_start|bleed}流血{colour_end}/ {colour_start|blight}腐蚀{colour_end}/ {colour_start|debuff}减益{colour_end}/ {colour_start|bleed}重创减益{colour_end}]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_KZHM_SKC_1_3"><![CDATA[
+	{colour_start|buff}增益自身: {colour_end}
+	+30%% {colour_start|stress}减压{colour_end}技能效果]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_KZHM_SKC_1_3_1"><![CDATA[
+	{colour_start|buff}增益自身: {colour_end}
+	+35%% {colour_start|stress}减压{colour_end}技能效果]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_KZHM_SKC_1_3_2"><![CDATA[
+	{colour_start|buff}增益自身: {colour_end}
+	+40%% {colour_start|stress}减压{colour_end}技能效果]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_KZHM_SKC_1_3_3"><![CDATA[
+	{colour_start|buff}增益自身: {colour_end}
+	+45%% {colour_start|stress}减压{colour_end}技能效果]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_KZHM_SKC_1_3_4"><![CDATA[
+	{colour_start|buff}增益自身: {colour_end}
+	+50%% {colour_start|stress}减压{colour_end}技能效果]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_KZHM_SKD_1_1"><![CDATA[清除{colour_start|riposte}反击{colour_end}]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_KZHM_SKE_1_1"><![CDATA[清除所有尸骸]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_KZHM_SKE_1_2"><![CDATA[+50%%{colour_start|bleed}流血{colour_end}效果 +50%%{colour_start|bleed}流血{colour_end}持续时间 对被{colour_start|stun}眩晕{colour_end}]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_KZHM_SKE_1_3"><![CDATA[
+	{colour_start|debuff}减益目标: {colour_end}
+	-30%%闪避 -2速度 (110%%概率)]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_KZHM_SKE_1_3_1"><![CDATA[
+	{colour_start|debuff}减益目标: {colour_end}
+	-35%%闪避 -2速度 (120%%概率)]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_KZHM_SKE_1_3_2"><![CDATA[
+	{colour_start|debuff}减益目标: {colour_end}
+	-40%%闪避 -3速度 (130%%概率)]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_KZHM_SKE_1_3_3"><![CDATA[
+	{colour_start|debuff}减益目标: {colour_end}
+	-45%%闪避 -3速度 (140%%概率)]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_KZHM_SKE_1_3_4"><![CDATA[
+	{colour_start|debuff}减益目标: {colour_end}
+	-50%%闪避 -5速度 (150%%概率)]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_KZHM_SKE_1_4"><![CDATA[
+	{colour_start|notable}结束回合{colour_end}
+	切换为形态: {colour_start|move}伊妮德{colour_end}]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_KZHM_SKF_1_1"><![CDATA[所有英雄: 
+	-6{colour_start|stress}压力{colour_end} 清除{colour_start|stun}眩晕{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_KZHM_SKF_1_1_1"><![CDATA[所有英雄: 
+	-8{colour_start|stress}压力{colour_end} 清除{colour_start|stun}眩晕{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_KZHM_SKF_1_1_2"><![CDATA[所有英雄: 
+	-10{colour_start|stress}压力{colour_end} 清除{colour_start|stun}眩晕{colour_end}]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_KZHM_SKG_1_1"><![CDATA[-7{colour_start|stress}压力{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_KZHM_SKG_1_1_1"><![CDATA[-9{colour_start|stress}压力{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_KZHM_SKG_1_1_2"><![CDATA[-11{colour_start|stress}压力{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_KZHM_SKG_1_1_3"><![CDATA[-13{colour_start|stress}压力{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_KZHM_SKG_1_1_4"><![CDATA[-15{colour_start|stress}压力{colour_end}]]></entry>
+	
+	</language>
+</root>	

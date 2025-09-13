@@ -1,0 +1,21 @@
+{
+   "buffs":
+   [
+	  {
+         "id" : "Wusan_xp",
+         "stat_type" : "resolve_xp_bonus_percent",
+         "stat_sub_type" : "",
+         "amount" : -1,
+		 "duration_type" : "quest_end",
+         "duration" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+			}
+      }
+	  
+	]
+}

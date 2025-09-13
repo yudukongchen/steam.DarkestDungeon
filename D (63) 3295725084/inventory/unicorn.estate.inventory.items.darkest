@@ -1,0 +1,4 @@
+inventory_item:	.type "estate"	      .id "Unicorn_Coin"		.base_stack_limit 99	.purchase_gold_value 0	.sell_gold_value 1000 .estate_can_be_provision false
+inventory_item:	.type "estate"	      .id "Unicorn_Gem"			.base_stack_limit 99	.purchase_gold_value 0	.sell_gold_value 4500 .estate_can_be_provision false
+inventory_item:	.type "estate"	      .id "unicorn_Gem_buff_b"			.base_stack_limit 99	.purchase_gold_value 0	.sell_gold_value 0 .sequential_use_effects unicorn_Gem_buff_b_1 unicorn_Gem_buff_b_2 .estate_can_be_provision false
+inventory_item:	.type "supply"		.id "uni_b"					.base_stack_limit 99		.purchase_gold_value 2500			.sell_gold_value 1500 .estate_can_be_provision false

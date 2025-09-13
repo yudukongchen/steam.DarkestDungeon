@@ -1,0 +1,22 @@
+display: .size 1
+enemy_type: .id "cosmic"
+stats: .hp 100 .def 0% .prot 0 .spd 999 .stun_resist 0% .poison_resist 0% .bleed_resist 0% .debuff_resist 0% .move_resist 0%
+
+skill: .id "Nikesi_Mode0_ShoukuSKA" .launch 4321 .target .is_crit_valid false .self_target_valid true .effect "Nikesi carrion_eater_C" "Nikesi carrion_eater_big_C" "Nikesi Mode Starnight"
+skill: .id "Nikesi_Mode0_ShoukuSKB" .launch 4321 .target .is_crit_valid false .self_target_valid true .effect "Nikesi swine_skiver_Cx3" "Nikesi Mode Starnight"
+skill: .id "Nikesi_Mode0_ShoukuSKC" .launch 4321 .target .is_crit_valid false .self_target_valid true .effect "Nikesi maggot_Cx3" "Nikesi Mode Starnight"
+skill: .id "Nikesi_Mode0_ShoukuSKD" .launch 4321 .target .is_crit_valid false .self_target_valid true .effect "Nikesi swine_reaver_C" "Nikesi swine_slasher_C" "Nikesi swine_drummer_C" "Nikesi Mode Starnight"
+skill: .id "Nikesi_Mode0_ShoukuSKE" .launch 4321 .target .is_crit_valid false .self_target_valid true .effect "Nikesi swine_wretch_C" "Nikesi carrion_eater_big_C" "Nikesi Mode Starnight"
+
+death_class: .is_valid_on_bleed_dot false .is_valid_on_blight_dot false .is_valid_on_crit false .can_die_from_damage false
+
+battle_backdrop: .background_name "Night_starfield1" .animation "Nikesi_animation" .isFlat True
+
+tag: .id "boss"
+personality: .prefskill -1
+initiative: .number_of_turns_per_round 1
+monster_brain: .id default_A
+battle_modifier: .accelerate_stall_penalty True .disable_stall_penalty true .can_surprise false .can_be_surprised false .always_surprise False .always_be_surprised False .remove_on_retreat true
+wave_spawning: .prefers_front True
+
+spawn: .effects "Nikesi Descript" "Nikesi SelfProtectDOT 1"

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+  <language id="schinese">
+    <entry id="buff_rule_tooltip_has_item_id_false"><![CDATA[%s, 如果背包没有%s)]]></entry>
+    <entry id="buff_rule_data_tooltip_antivenom"><![CDATA[抗毒血清]]></entry>  
+    <entry id="buff_rule_data_tooltip_torch"><![CDATA[火把]]></entry>
+    <entry id="buff_stat_tooltip_hp_heal_dot_duration_percent"><![CDATA[%+d%% {colour_start|healhp}愈合{colour_end}持续时间]]></entry> 
+    <entry id="buff_stat_tooltip_upgrade_discount_sisters_trespass"><![CDATA[必定暴击 (对{colour_start|mark}标记{colour_end})]]></entry>
+    <entry id="buff_stat_tooltip_upgrade_discount_sisters_bramble"><![CDATA[{colour_start|riposte}反击{colour_end}: 穿甲]]></entry>    
+    <entry id="buff_stat_tooltip_upgrade_discount_crimson_dance_tooltip1"><![CDATA[攻击位置 1+3]]></entry> 
+    <entry id="buff_stat_tooltip_upgrade_discount_crimson_dance_tooltip2"><![CDATA[自身: {colour_start|stress}压力{colour_end} +4]]></entry>   
+    <entry id="buff_stat_tooltip_hp_dot_bleed_duration_percent"><![CDATA[%+d%% {colour_start|bleed}流血{colour_end}持续时间]]></entry>
+    <entry id="buff_stat_tooltip_hp_dot_poison_duration_percent"><![CDATA[%+d%% {colour_start|blight}腐蚀{colour_end}持续时间]]></entry>     
+    <entry id="buff_rule_tooltip_is_guarding"><![CDATA[%s {colour_start|guard}守护{colour_end}时]]></entry>
+    <entry id="skill_performer_hp_max"><![CDATA[当生命值低于 %d%% 时可用]]></entry>
+    <entry id="buff_rule_data_tooltip_seraphtooltip"><![CDATA[{colour_start|mark}标记{colour_end}
+清除目标{colour_start|mark}标记{colour_end}]]></entry>
+    <entry id="buff_rule_data_tooltip_vengeancetooltip"><![CDATA[{colour_start|mark}标记{colour_end} / 清除目标{colour_start|mark}标记{colour_end}]]></entry>
+    <entry id="effect_tooltip_cure_bleed"><![CDATA[治愈{colour_start|bleed}流血{colour_end}]]></entry>
+    <entry id="effect_tooltip_clear_stress_dot"><![CDATA[清除{colour_start|stress}惊恐{colour_end}]]></entry>  
+    <entry id="str_bark_shuffled"><![CDATA[我失去方向感了！]]></entry>
+    <entry id="str_bark_shuffled"><![CDATA[……我站不稳脚！]]></entry>
+    <entry id="str_bark_shuffled"><![CDATA[我……什么……]]></entry>
+    <entry id="str_bark_shuffledot"><![CDATA[保持不了平衡！]]></entry>
+    <entry id="str_bark_shuffledot"><![CDATA[我的脚中了魔咒！]]></entry>
+    <entry id="str_bark_shuffledot"><![CDATA[我的腿不听使唤！]]></entry>
+    <entry id="tray_icon_tooltip_shuffle_dot_format"><![CDATA[扰乱 (%d回合)]]></entry>
+    <entry id="buff_stat_tooltip_hp_dot_bleed_amount_percent"><![CDATA[%+d%% {colour_start|bleed}流血{colour_end}伤害]]></entry>
+ 
+    <entry id="buff_stat_tooltip_upgrade_discount_cannot_be_riposted"><![CDATA[无法{colour_start|riposte}反击{colour_end}]]></entry>   
+    <entry id="buff_rule_tooltip_target_hpbelow"><![CDATA[{?string1}%s 目标生命低于{?percent1} %d%% 时]]></entry>   
+    <entry id="buff_rule_tooltip_actorStatus_false"><![CDATA[%s 对非 %s]]></entry>      
+    <entry id="trinket_attack_skill_additional_effects_hit_miss"><![CDATA[攻击: ]]></entry>
+    <entry id="trinket_attack_skill_additional_effects_hit"><![CDATA[攻击命中: ]]></entry>
+    <entry id="trinket_attack_skill_additional_effects_miss"><![CDATA[攻击未中: ]]></entry>
+    <entry id="trinket_kill_performer_additional_effects"><![CDATA[击杀怪物: ]]></entry> 	
+  </language>
+</root>
+

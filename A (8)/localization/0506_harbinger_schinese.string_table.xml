@@ -1,0 +1,432 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+	<language id="schinese">
+		<entry id="hero_class_name_harbinger"><![CDATA["预兆"]]></entry>
+		<entry id="action_verbose_body_blacksmith_harbinger"><![CDATA[来自北方的霜寒骑士,冬天的化身,他挥舞着他的符文剑,向他的装甲内注入了霜寒能量,"预兆"可以冻结和削弱他的敌人,或将他们破坏.]]></entry>
+
+    <entry id="str_incompatible_party_harbinger_limit"><![CDATA[不，那对别人来说太冷了!]]></entry>
+    <entry id="str_incompatible_party_member_harbinger_limit"><![CDATA[不，那对别人来说太冷了!]]></entry>
+    <entry id="str_incompatible_party_harbinger_religion_1"><![CDATA[荒野猎人似乎害怕霜寒，有趣的是……]]></entry>
+    <entry id="str_incompatible_party_harbinger_religion_2"><![CDATA[让那个邪神离我远点。]]></entry>
+    <entry id="str_incompatible_party_harbinger_religion_3"><![CDATA[我很久没见过愤怒了，让我们保持这种状态吧。]]></entry>
+    <entry id="str_incompatible_party_harbinger_religion_4"><![CDATA[我不会和易受骗的骑士一起旅行。]]></entry>
+    <entry id="str_incompatible_party_member_harbinger_religion_1"><![CDATA[冬天的预兆……别逗我笑。]]></entry>
+    <entry id="str_incompatible_party_member_harbinger_religion_2"><![CDATA[由于某种原因，他不想和我一起旅行。]]></entry>
+    <entry id="str_incompatible_party_member_harbinger_religion_3"><![CDATA[没门!预兆搅乱了我的脾气。]]></entry>
+    <entry id="str_incompatible_party_member_harbinger_religion_4"><![CDATA[我拒绝和这个霜冻出生的人一起旅行!]]></entry>
+	
+		<entry id="action_verbose_body_guild_harbinger"><![CDATA[预兆以他的多才多艺闻名.他可以在三种不同的力量之间交换,这可以强化他,赋予他力量,治愈他,甚至以各种不同的方式削弱他的敌人.]]></entry>
+		<entry id="action_verbose_body_camping_trainer_harbinger"><![CDATA[预兆,北方真正的霜寒骑士,虽然他的性情相当冷淡,但仍然会强化自己的同伴,并且逐渐赋予自己符文之力.]]></entry>
+		<entry id="town_event_title_first_harbinger"><![CDATA[冬天的觉醒]]></entry>
+		<entry id="town_event_description_first_harbinger"><![CDATA[冬天已经来到我们身边,这是为了帮助我们目前急切的需要.]]></entry>
+		<entry id="town_event_title_idle_resolve_level_harbinger"><![CDATA[冬天的上升]]></entry>
+		<entry id="town_event_description_idle_resolve_level_harbinger"><![CDATA[随着风变得更冷,天空变灰,这只能意味着冬天的预兆在小镇之内上升.]]></entry>
+		<entry id="combat_skill_name_harbinger_rime_strike"><![CDATA[霜寒打击]]></entry>
+		<entry id="combat_skill_name_harbinger_glacial_charge"><![CDATA[冰川冲锋]]></entry>
+		<entry id="combat_skill_name_harbinger_grimbane"><![CDATA[灭亡之祸]]></entry>
+		<entry id="combat_skill_name_harbinger_overpower"><![CDATA[制服]]></entry>
+		<entry id="combat_skill_name_harbinger_shatter"><![CDATA[粉碎]]></entry>
+		<entry id="combat_skill_name_harbinger_tempest"><![CDATA[暴风雨]]></entry>
+		<entry id="combat_skill_name_harbinger_mercurial_winter"><![CDATA[霜寒之星]]></entry>
+		<entry id="combat_skill_name_harbinger_move"><![CDATA[移动]]></entry>
+		<entry id="upgrade_tree_name_harbinger.rime_strike"><![CDATA[霜寒打击]]></entry>
+		<entry id="upgrade_tree_name_harbinger.glacial_charge"><![CDATA[冰川冲锋]]></entry>
+		<entry id="upgrade_tree_name_harbinger.grimbane"><![CDATA[灭亡之祸]]></entry>
+		<entry id="upgrade_tree_name_harbinger.overpower"><![CDATA[制服]]></entry>
+		<entry id="upgrade_tree_name_harbinger.shatter"><![CDATA[粉碎]]></entry>
+		<entry id="upgrade_tree_name_harbinger.tempest"><![CDATA[暴风雨]]></entry>
+		<entry id="upgrade_tree_name_harbinger.mercurial_winter"><![CDATA[霜寒之星]]></entry>
+		<entry id="harbinger_weapon_0"><![CDATA[基础的符文剑]]></entry>
+		<entry id="harbinger_weapon_1"><![CDATA[先进的符文剑]]></entry>
+		<entry id="harbinger_weapon_2"><![CDATA[专家级符文剑]]></entry>
+		<entry id="harbinger_weapon_3"><![CDATA[大师级符文剑]]></entry>
+		<entry id="harbinger_weapon_4"><![CDATA["霜之哀伤"]]></entry>
+		<entry id="upgrade_tree_name_harbinger.weapon"><![CDATA[符文剑]]></entry>
+		<entry id="harbinger_armour_0"><![CDATA[基础符文板甲]]></entry>
+		<entry id="harbinger_armour_1"><![CDATA[先进符文板甲]]></entry> 
+		<entry id="harbinger_armour_2"><![CDATA[专家符文板甲]]></entry>
+		<entry id="harbinger_armour_3"><![CDATA[大师符文板甲]]></entry>
+		<entry id="harbinger_armour_4"><![CDATA["霜寒之心"]]></entry>
+		<entry id="upgrade_tree_name_harbinger.armour"><![CDATA[霜冻装甲]]></entry>
+		<entry id="str_quirk_name_harbinger_touch"><![CDATA["预兆"之触]]></entry>
+		<entry id="str_inventory_title_trinketamulet_of_winter"><![CDATA[冬天护身符]]></entry>
+		<entry id="str_inventory_title_trinketcloak_of_disconcertion"><![CDATA[不安斗篷]]></entry>
+		<entry id="str_inventory_title_trinketicy_loop"><![CDATA[冰冷循环之戒]]></entry>
+		<entry id="str_inventory_title_trinketpauldrons_of_doom"><![CDATA[末日的肩膀]]></entry>
+		<entry id="str_inventory_title_trinketruinous_helm"><![CDATA[废墟头盔]]></entry>
+		<entry id="str_inventory_title_trinketvexing_armlet"><![CDATA[烦恼臂章]]></entry>
+		<entry id="str_inventory_set_title_harbinger_trinket_frost_set"><![CDATA[冷冻与生俱来的权利]]></entry>
+		<entry id="str_inventory_set_title_harbinger_trinket_disparity_set"><![CDATA[不祥的遗产]]></entry>
+		<entry id="str_inventory_set_title_harbinger_trinket_decay_set"><![CDATA[被诅咒的血统]]></entry>
+
+						
+			
+			<entry id="harbinger+str_monster_user_selected_targets_kill_pill"><![CDATA[冬天不会让我们失望，给它一个机会吧!]]></entry>
+			
+		<entry id="camping_skill_name_hiemal_ward"><![CDATA[寒冬守护]]></entry>
+		<entry id="camping_skill_name_disparity_rune"><![CDATA[分化符文]]></entry>
+		<entry id="camping_skill_name_decay_rune"><![CDATA[腐化符文]]></entry>
+		<entry id="camping_skill_name_frost_rune"><![CDATA[霜冻符文]]></entry>
+
+		
+		
+    <entry id="harbinger+str_bark_first_aid"><![CDATA[让我来照顾你的痛苦。]]></entry>
+    <entry id="harbinger+str_bark_first_aid"><![CDATA[冰霜会愈合你的伤口。]]></entry>
+    <entry id="harbinger+str_bark_first_aid"><![CDATA[我可以向你保证，这会有帮助!]]></entry>
+
+    <entry id="harbinger+str_bark_encourage"><![CDATA[冬天不会抛弃我们!]]></entry>
+    <entry id="harbinger+str_bark_encourage"><![CDATA[相信我的力量!]]></entry>
+    <entry id="harbinger+str_bark_encourage"><![CDATA[拥抱北方的寒风吧!]]></entry>
+
+    <entry id="harbinger+str_bark_pep_talk"><![CDATA[振作起来，永不投降!]]></entry>
+    <entry id="harbinger+str_bark_pep_talk"><![CDATA[你是带着预兆旅行的，拿出点勇气来吧!]]></entry>
+    <entry id="harbinger+str_bark_pep_talk"><![CDATA[争取我!让我看看你的价值!]]></entry>
+
+    <entry id="harbinger+str_bark_hiemal_ward"><![CDATA[霜冻护甲!]]></entry>
+    <entry id="harbinger+str_bark_hiemal_ward"><![CDATA[寒冰护体!]]></entry>
+    <entry id="harbinger+str_bark_hiemal_ward"><![CDATA[寒霜·守护！]]></entry>
+
+    <entry id="harbinger+str_bark_disparity_rune"><![CDATA[分化符文!]]></entry>
+    <entry id="harbinger+str_bark_disparity_rune"><![CDATA[不同之路!]]></entry>
+    <entry id="harbinger+str_bark_disparity_rune"><![CDATA[分化之礼!]]></entry>
+
+    <entry id="harbinger+str_bark_decay_rune"><![CDATA[让我给你一个教训。]]></entry>
+    <entry id="harbinger+str_bark_decay_rune"><![CDATA[这将提高你的战斗效率。]]></entry>
+    <entry id="harbinger+str_bark_decay_rune"><![CDATA[腐化的礼物!]]></entry>
+
+    <entry id="harbinger+str_bark_frost_rune"><![CDATA[北风·符文！]]></entry>
+    <entry id="harbinger+str_bark_frost_rune"><![CDATA[冬天的道路!]]></entry>
+    <entry id="harbinger+str_bark_frost_rune"><![CDATA[冰霜的礼物!]]></entry>
+
+
+    <entry id="camping_skill_requirement_bleeding"><![CDATA[…]]></entry>
+
+    <entry id="harbinger+str_override_invalid_rejection"><![CDATA[我对这种事不感兴趣!]]></entry>
+    <entry id="harbinger+str_override_invalid_rejection"><![CDATA[这太不像话了!]]></entry>
+    <entry id="harbinger+str_override_invalid_rejection"><![CDATA[我不会把宝贵的时间花在这里。]]></entry>
+
+    <entry id="harbinger+str_critbyhero"><![CDATA[冬天来了!]]></entry>
+    <entry id="harbinger+str_critbyhero"><![CDATA[粉碎!]]></entry>
+    <entry id="harbinger+str_critbyhero"><![CDATA[无尽的冬天!]]></entry>
+    <entry id="harbinger+str_critbyhero"><![CDATA[制服!]]></entry>
+    <entry id="harbinger+str_critbyhero"><![CDATA[弱,而且可悲!]]></entry>
+    <entry id="harbinger+str_critbyhero"><![CDATA[冰流!]]></entry>
+    <entry id="harbinger+str_critbyhero"><![CDATA[寒霜饥渴!]]></entry>
+
+	   
+	  
+    <entry id="harbinger+str_afflicted_fearful"><![CDATA[不，求你了，怎么会这样?]]></entry>
+
+    <entry id="harbinger+str_afflicted_paranoid"><![CDATA[更多的人来了!]]></entry>
+
+    <entry id="harbinger+str_afflicted_masochistic"><![CDATA[最后……一个战斗!]]></entry>
+
+    <entry id="harbinger+str_afflicted_abusive"><![CDATA[停止阻碍!]]></entry>
+
+    <entry id="harbinger+str_afflicted_selfish"><![CDATA[我想我什么事都得自己做!]]></entry>
+
+    <entry id="harbinger+str_afflicted_depressed"><![CDATA[一切都失去了!]]></entry>
+
+    <entry id="harbinger+str_afflicted_irrational"><![CDATA[我要把你们都变成冰块!]]></entry>
+
+    <entry id="harbinger+str_virtued_stalwart"><![CDATA[冰总是保护着我!]]></entry>
+
+    <entry id="harbinger+str_virtued_courageous"><![CDATA[看看冬天的顽强吧!]]></entry>
+
+    <entry id="harbinger+str_virtued_focused"><![CDATA[现在我要把你们全部粉碎!]]></entry>
+
+    <entry id="harbinger+str_virtued_powerful"><![CDATA[是时候告诉你冬天真正的力量了!]]></entry>
+
+    <entry id="harbinger+str_virtued_prosperous"><![CDATA[战斗现在结束了!]]></entry>
+
+    <entry id="harbinger+str_virtued_vigorous"><![CDATA[没有什么能阻止我!]]></entry>
+
+    <entry id="harbinger+str_stress_heal_self_stalwart"><![CDATA[霜寒再生!]]></entry>
+
+    <entry id="harbinger+str_stress_heal_party_courageous"><![CDATA[拥抱冬天!]]></entry>
+    <entry id="harbinger+str_stress_heal_party_courageous"><![CDATA[振兴的冷风!]]></entry>
+    <entry id="harbinger+str_stress_heal_party_courageous"><![CDATA[是时候结束这一切了!]]></entry>
+
+    <entry id="harbinger+str_buff_random_party_member_focused"><![CDATA[霜寒的权力!]]></entry>
+		
+    <entry id="harbinger+str_buff_party_powerful"><![CDATA[拥抱霜寒!]]></entry>
+    <entry id="harbinger+str_buff_party_powerful"><![CDATA[现在你感受到了冬天的拥抱!]]></entry>
+    <entry id="harbinger+str_heal_self_vigorous"><![CDATA[冬天的修补!]]></entry>
+    <entry id="harbinger+str_heal_self_vigorous"><![CDATA[冷冻更新!]]></entry>
+    <entry id="harbinger+str_bark_stress_fearful"><![CDATA[现在发生了什么?]]></entry>
+    <entry id="harbinger+str_bark_stress_fearful"><![CDATA[寒冷应该阻止我的情绪!]]></entry>
+    <entry id="harbinger+str_bark_stress_fearful"><![CDATA[我拒绝做一个懦夫……]]></entry>
+    <entry id="harbinger+str_bark_stress_paranoid"><![CDATA[那是什么?]]></entry>
+    <entry id="harbinger+str_bark_stress_paranoid"><![CDATA[我看到了一些……]]></entry>
+    <entry id="harbinger+str_bark_stress_paranoid"><![CDATA[嘘，你听到了吗?]]></entry>
+    <entry id="harbinger+str_bark_stress_masochistic"><![CDATA[这就是我说的!]]></entry>
+    <entry id="harbinger+str_bark_stress_masochistic"><![CDATA[攻击了!]]></entry>
+    <entry id="harbinger+str_bark_stress_masochistic"><![CDATA[这是它吗?]]></entry>
+    <entry id="harbinger+str_bark_stress_abusive"><![CDATA[如果你不能战斗，你为什么在这里?]]></entry>
+    <entry id="harbinger+str_bark_stress_abusive"><![CDATA[应该找个更好的旅游团……]]></entry>
+    <entry id="harbinger+str_bark_stress_abusive"><![CDATA[这个群体并不理想……]]></entry>
+    <entry id="harbinger+str_bark_stress_selfish"><![CDATA[我想知道如果我不在这里会发生什么。]]></entry>
+    <entry id="harbinger+str_bark_stress_selfish"><![CDATA[冬天将带我走向胜利!]]></entry>
+    <entry id="harbinger+str_bark_stress_selfish"><![CDATA[让我们看看他们能对我做什么。]]></entry>
+    <entry id="harbinger+str_bark_stress_depressed"><![CDATA[这悲伤…这悲伤…]]></entry>
+    <entry id="harbinger+str_bark_stress_depressed"><![CDATA[我不能再坚持下去了……]]></entry>
+    <entry id="harbinger+str_bark_stress_depressed"><![CDATA[我们的生命即将结束……]]></entry>
+    <entry id="harbinger+str_bark_stress_irrational"><![CDATA[冬天将为我们赢得这一切!]]></entry>
+    <entry id="harbinger+str_bark_stress_irrational"><![CDATA[冰霜的力量会消耗你们所有人。]]></entry>
+    <entry id="harbinger+str_bark_stress_irrational"><![CDATA[退后，让我做我的工作。]]></entry>
+    <entry id="harbinger+str_change_pos_back_fearful"><![CDATA[我需要一点时间集中精神。]]></entry>
+    <entry id="harbinger+str_change_pos_back_fearful"><![CDATA[让我退却吧，这种恐惧太强烈了。]]></entry>
+    <entry id="harbinger+str_change_pos_back_fearful"><![CDATA[我需要一些时间，我需要搬家。]]></entry>
+    <entry id="harbinger+str_change_pos_back_paranoid"><![CDATA[我们又来了…]]></entry>
+    <entry id="harbinger+str_change_pos_back_paranoid"><![CDATA[不!你别再打我了!]]></entry>
+    <entry id="harbinger+str_change_pos_back_paranoid"><![CDATA[撤退，他们要攻击我。]]></entry>
+    <entry id="harbinger+str_change_pos_fwd_masochistic"><![CDATA[让我们看看它们的咬合力是否和树皮一样强。]]></entry>
+    <entry id="harbinger+str_change_pos_fwd_masochistic"><![CDATA[冬天需要复仇!]]></entry>
+    <entry id="harbinger+str_change_pos_fwd_masochistic"><![CDATA[这就是我活着的目的。]]></entry>
+    <entry id="harbinger+str_change_pos_fwd_irrational"><![CDATA[是时候继续前进了。]]></entry>
+    <entry id="harbinger+str_change_pos_fwd_irrational"><![CDATA[冬天的饿!]]></entry>
+    <entry id="harbinger+str_change_pos_fwd_irrational"><![CDATA[冬天呼唤你的灵魂!]]></entry>
+    <entry id="harbinger+str_change_pos_back_irrational"><![CDATA[你不是真的需要我，我要搬回来。]]></entry>
+    <entry id="harbinger+str_change_pos_back_irrational"><![CDATA[哦，看，一枚冰冻的硬币!]]></entry>
+    <entry id="harbinger+str_change_pos_back_irrational"><![CDATA[我盘子里有东西。]]></entry>
+    <entry id="harbinger+str_change_pos_fwd_depressed"><![CDATA[我不能再这样了。]]></entry>
+    <entry id="harbinger+str_change_pos_fwd_depressed"><![CDATA[所有这些毫无意义的努力。]]></entry>
+    <entry id="harbinger+str_change_pos_fwd_depressed"><![CDATA[我厌倦了这一切。]]></entry>
+    <entry id="harbinger+str_change_pos_back_depressed"><![CDATA[这个诅咒没有任何意义。]]></entry>
+    <entry id="harbinger+str_change_pos_back_depressed"><![CDATA[你为什么要试?]]></entry>
+    <entry id="harbinger+str_change_pos_back_depressed"><![CDATA[我们必须放手。]]></entry>
+    <entry id="harbinger+str_change_pos_fwd_selfish"><![CDATA[看着我，我会告诉你这是怎么做的。]]></entry>
+    <entry id="harbinger+str_change_pos_fwd_selfish"><![CDATA[胜利在望。]]></entry>
+    <entry id="harbinger+str_change_pos_fwd_selfish"><![CDATA[我拒绝在这里等。]]></entry>
+    <entry id="harbinger+str_change_pos_back_selfish"><![CDATA[我要撤退!]]></entry>
+    <entry id="harbinger+str_change_pos_back_selfish"><![CDATA[我不能坚持我的立场。]]></entry>
+    <entry id="harbinger+str_change_pos_back_selfish"><![CDATA[他们太强大了，我需要后退。]]></entry>
+    <entry id="harbinger+str_ignore_command_fearful"><![CDATA[我不应该在这里。]]></entry>
+    <entry id="harbinger+str_ignore_command_fearful"><![CDATA[我不确定我需要在这里做什么。]]></entry>
+    <entry id="harbinger+str_ignore_command_fearful"><![CDATA[我不知道该怎么办!]]></entry>
+    <entry id="harbinger+str_ignore_command_paranoid"><![CDATA[他们知道那就要来了。]]></entry>
+    <entry id="harbinger+str_ignore_command_paranoid"><![CDATA[我不听你们的!]]></entry>
+    <entry id="harbinger+str_ignore_command_paranoid"><![CDATA[我就呆在这儿!]]></entry>
+    <entry id="harbinger+str_ignore_command_selfish"><![CDATA[这将是一个非常糟糕的举动。]]></entry>
+    <entry id="harbinger+str_ignore_command_selfish"><![CDATA[我拒绝那样做。]]></entry>
+    <entry id="harbinger+str_ignore_command_selfish"><![CDATA[不!]]></entry>
+    <entry id="harbinger+str_ignore_command_depressed"><![CDATA[我为什么要这么做?]]></entry>
+    <entry id="harbinger+str_ignore_command_depressed"><![CDATA[这没什么区别。]]></entry>
+    <entry id="harbinger+str_ignore_command_depressed"><![CDATA[我们必须结束这一切。]]></entry>
+    <entry id="harbinger+str_ignore_command_irrational"><![CDATA[冬天知道最好!]]></entry>
+    <entry id="harbinger+str_ignore_command_irrational"><![CDATA[我是冰霜的意志!]]></entry>
+    <entry id="harbinger+str_ignore_command_irrational"><![CDATA[我是冬天的国王!]]></entry>
+    <entry id="harbinger+str_random_command_paranoid"><![CDATA[这样更有效率!]]></entry>
+    <entry id="harbinger+str_random_command_paranoid"><![CDATA[我知道该怎么做了!]]></entry>
+    <entry id="harbinger+str_random_command_paranoid"><![CDATA[相信我的遗嘱!]]></entry>
+    <entry id="harbinger+str_random_command_masochistic"><![CDATA[一场值得纪念的战斗!]]></entry>
+    <entry id="harbinger+str_random_command_masochistic"><![CDATA[这是一场伟大的战斗!]]></entry>
+    <entry id="harbinger+str_random_command_masochistic"><![CDATA[这应该会让事情变得有趣!]]></entry>
+    <entry id="harbinger+str_random_command_abusive"><![CDATA[没用的!]]></entry>
+    <entry id="harbinger+str_random_command_abusive"><![CDATA[如此脆弱!]]></entry>
+    <entry id="harbinger+str_random_command_abusive"><![CDATA[你太弱了!]]></entry>
+    <entry id="harbinger+str_random_command_selfish"><![CDATA[我知道该做什么了!]]></entry>
+    <entry id="harbinger+str_random_command_selfish"><![CDATA[是时候这么做了。]]></entry>
+    <entry id="harbinger+str_random_command_selfish"><![CDATA[这将是他们的末日。]]></entry>
+    <entry id="harbinger+str_random_command_depressed"><![CDATA[为什么不这样做…]]></entry>
+    <entry id="harbinger+str_random_command_depressed"><![CDATA[我们真傻，竟然来到这个地方……]]></entry>
+    <entry id="harbinger+str_random_command_depressed"><![CDATA[我们的时代已经来临……]]></entry>
+    <entry id="harbinger+str_random_command_irrational"><![CDATA[冬天的祸害……]]></entry>
+    <entry id="harbinger+str_random_command_irrational"><![CDATA[无休止的冬天!]]></entry>
+    <entry id="harbinger+str_random_command_irrational"><![CDATA[冬天指导我!]]></entry>
+    <entry id="harbinger+str_random_command_irrational"><![CDATA[我知道最好的!]]></entry>
+    <entry id="harbinger+str_bark_stress_camp_fearful"><![CDATA[恐惧折磨着我。]]></entry>
+    <entry id="harbinger+str_bark_stress_camp_fearful"><![CDATA[这是难以忍受的!]]></entry>
+    <entry id="harbinger+str_bark_stress_camp_fearful"><![CDATA[我不想死在这里。]]></entry>
+    <entry id="harbinger+str_bark_stress_camp_paranoid"><![CDATA[看看这东西!]]></entry>
+    <entry id="harbinger+str_bark_stress_camp_paranoid"><![CDATA[他们在做什么?]]></entry>
+    <entry id="harbinger+str_bark_stress_camp_paranoid"><![CDATA[我能听到他们在我们附近。]]></entry>
+    <entry id="harbinger+str_bark_stress_camp_paranoid"><![CDATA[我不知道该怎么想了。]]></entry>
+    <entry id="harbinger+str_bark_stress_camp_masochistic"><![CDATA[到目前为止，一切都很有趣!]]></entry>
+    <entry id="harbinger+str_bark_stress_camp_masochistic"><![CDATA[这是愉快的!]]></entry>
+    <entry id="harbinger+str_bark_stress_camp_masochistic"><![CDATA[我喜欢战斗!]]></entry>
+    <entry id="harbinger+str_bark_stress_camp_abusive"><![CDATA[我应该有更好的伙伴去旅行。]]></entry>
+    <entry id="harbinger+str_bark_stress_camp_abusive"><![CDATA[你们都需要大幅度提高。]]></entry>
+    <entry id="harbinger+str_bark_stress_camp_abusive"><![CDATA[你们都太弱了。]]></entry>
+    <entry id="harbinger+str_bark_stress_camp_selfish"><![CDATA[很高兴我能救你。]]></entry>
+    <entry id="harbinger+str_bark_stress_camp_selfish"><![CDATA[你们有我真是太幸运了。]]></entry>
+    <entry id="harbinger+str_bark_stress_camp_selfish"><![CDATA[我不知道没有我你会是什么样子。]]></entry>
+    <entry id="harbinger+str_bark_stress_camp_depressed"><![CDATA[我们需要结束我们的旅程。]]></entry>
+    <entry id="harbinger+str_bark_stress_camp_depressed"><![CDATA[这对我们来说不会有好结果。]]></entry>
+    <entry id="harbinger+str_bark_stress_camp_depressed"><![CDATA[我们得回到小村庄去。]]></entry>
+    <entry id="harbinger+str_bark_stress_camp_irrational"><![CDATA[我需要休息，别烦我!]]></entry>
+    <entry id="harbinger+str_bark_stress_camp_irrational"><![CDATA[我需要冷静一下!]]></entry>
+    <entry id="harbinger+str_bark_stress_camp_irrational"><![CDATA[我是北方生的霜!]]></entry>
+    <entry id="harbinger+str_mark_self_masochistic"><![CDATA[我就在这里，过来!]]></entry>
+    <entry id="harbinger+str_mark_self_masochistic"><![CDATA[你们都该怕我!]]></entry>
+    <entry id="harbinger+str_mark_self_depressed"><![CDATA[为什么继续，我在这里，如果可以结束我!]]></entry>
+    <entry id="harbinger+str_mark_self_depressed"><![CDATA[我在这里，瞄准我!]]></entry>
+    <entry id="harbinger+str_mark_self_irrational"><![CDATA[这将是你的终结!]]></entry>
+    <entry id="harbinger+str_mark_self_irrational"><![CDATA[我是北境之王!]]></entry>
+    <entry id="harbinger+str_attack_friendly_paranoid"><![CDATA[我已经知道会发生什么了。]]></entry>
+    <entry id="harbinger+str_attack_friendly_paranoid"><![CDATA[像预期的那样……]]></entry>
+    <entry id="harbinger+str_attack_friendly_abusive"><![CDATA[你能至少试一试吗?]]></entry>
+    <entry id="harbinger+str_attack_friendly_abusive"><![CDATA[再努力点，你这傲慢的狗。]]></entry>
+    <entry id="harbinger+str_attack_friendly_irrational"><![CDATA[你站在哪一边?]]></entry>
+    <entry id="harbinger+str_attack_friendly_irrational"><![CDATA[我现在很困惑。]]></entry>
+    <entry id="harbinger+str_attack_self_masochistic"><![CDATA[我们不要讨论这个了。]]></entry>
+    <entry id="harbinger+str_attack_self_masochistic"><![CDATA[这是怎么发生的呢?]]></entry>
+    <entry id="harbinger+str_attack_self_depressed"><![CDATA[这种情况必须结束。]]></entry>
+    <entry id="harbinger+str_attack_self_depressed"><![CDATA[你不需要我。]]></entry>
+    <entry id="harbinger+str_attack_self_irrational"><![CDATA[这是很好。]]></entry>
+    <entry id="harbinger+str_attack_self_irrational"><![CDATA[该死，这不是我的计划!]]></entry>
+    <entry id="harbinger+str_block_combat_retreat_paranoid"><![CDATA[我们现在不能走。]]></entry>
+    <entry id="harbinger+str_block_combat_retreat_paranoid"><![CDATA[他们在等我们，我们现在不能走。]]></entry>
+    <entry id="harbinger+str_block_combat_retreat_depressed"><![CDATA[这将是我的终结，我不会离开这个地方。]]></entry>
+    <entry id="harbinger+str_block_combat_retreat_depressed"><![CDATA[我就呆在这儿。]]></entry>
+    <entry id="harbinger+str_block_combat_retreat_masochistic"><![CDATA[这是一场伟大的战斗，你为什么要放弃呢?]]></entry>
+    <entry id="harbinger+str_block_combat_retreat_masochistic"><![CDATA[这就是我想要的，现在你却要我离开?]]></entry>
+    <entry id="harbinger+str_block_combat_retreat_irrational"><![CDATA[我们必须结束这场战斗，我不是懦夫!]]></entry>
+    <entry id="harbinger+str_block_combat_retreat_irrational"><![CDATA[让我们快点把它们做完。]]></entry>
+    <entry id="harbinger+str_comment_self_hit_fearful"><![CDATA[我感到恐惧，我不知道为什么。]]></entry>
+    <entry id="harbinger+str_comment_self_hit_fearful"><![CDATA[这是不可能的……]]></entry>
+    <entry id="harbinger+str_comment_self_hit_paranoid"><![CDATA[他们来找我们了。]]></entry>
+    <entry id="harbinger+str_comment_self_hit_paranoid"><![CDATA[你听到了吗?]]></entry>
+    <entry id="harbinger+str_comment_self_hit_selfish"><![CDATA[这是可预测的。]]></entry>
+    <entry id="harbinger+str_comment_self_hit_selfish"><![CDATA[我并不感到惊讶。]]></entry>
+    <entry id="harbinger+str_comment_self_hit_masochistic"><![CDATA[这是一场伟大的战斗!]]></entry>
+    <entry id="harbinger+str_comment_self_hit_masochistic"><![CDATA[你是一个值得尊敬的对手!]]></entry>
+    <entry id="harbinger+str_comment_self_hit_irrational"><![CDATA[我说什么时候会发生!]]></entry>
+    <entry id="harbinger+str_comment_self_hit_irrational"><![CDATA[这不可能!]]></entry>
+    <entry id="harbinger+str_comment_self_missed_fearful"><![CDATA[这太过分了。]]></entry>
+    <entry id="harbinger+str_comment_self_missed_fearful"><![CDATA[我不是懦夫，为什么会发生在我身上?]]></entry>
+    <entry id="harbinger+str_comment_self_missed_paranoid"><![CDATA[我预见到了。]]></entry>
+    <entry id="harbinger+str_comment_self_missed_paranoid"><![CDATA[你们听到了吗?那一定是你中了圈套。]]></entry>
+    <entry id="harbinger+str_comment_self_missed_masochistic"><![CDATA[那不是聪明。]]></entry>
+    <entry id="harbinger+str_comment_self_missed_masochistic"><![CDATA[再试一次!]]></entry>
+    <entry id="harbinger+str_comment_self_missed_irrational"><![CDATA[今天可能是我最糟糕的一天。]]></entry>
+    <entry id="harbinger+str_comment_self_missed_irrational"><![CDATA[真是糟糕的一天。]]></entry>
+    <entry id="harbinger+str_comment_ally_attack_hit_selfish"><![CDATA[我应该快点的。]]></entry>
+    <entry id="harbinger+str_comment_ally_attack_hit_selfish"><![CDATA[动!]]></entry>
+    <entry id="harbinger+str_comment_ally_attack_hit_abusive"><![CDATA[我一点也不惊讶。]]></entry>
+    <entry id="harbinger+str_comment_ally_attack_hit_abusive"><![CDATA[哦,我的……]]></entry>
+    <entry id="harbinger+str_comment_ally_attack_hit_irrational"><![CDATA[你为什么这么着急?]]></entry>
+    <entry id="harbinger+str_comment_ally_attack_hit_irrational"><![CDATA[你能专心点吗?]]></entry>
+    <entry id="harbinger+str_comment_ally_attack_missed_fearful"><![CDATA[这太悲哀了。]]></entry>
+    <entry id="harbinger+str_comment_ally_attack_missed_fearful"><![CDATA[我总是做最坏的打算。]]></entry>
+    <entry id="harbinger+str_comment_ally_missed_paranoid"><![CDATA[那是什么意思?]]></entry>
+    <entry id="harbinger+str_comment_ally_missed_paranoid"><![CDATA[你在干什么?]]></entry>
+    <entry id="harbinger+str_comment_ally_attack_missed_abusive"><![CDATA[下次再努力吧。]]></entry>
+    <entry id="harbinger+str_comment_ally_attack_missed_abusive"><![CDATA[你能少一点没用吗?]]></entry>
+    <entry id="harbinger+str_comment_ally_attack_missed_selfish"><![CDATA[下次我先下手。]]></entry>
+    <entry id="harbinger+str_comment_ally_attack_missed_selfish"><![CDATA[神奇的!]]></entry>
+    <entry id="harbinger+str_comment_ally_attack_missed_irrational"><![CDATA[冬天的帮助我们。]]></entry>
+    <entry id="harbinger+str_comment_ally_attack_missed_irrational"><![CDATA[拥抱霜的礼物，感谢造物主的爱。]]></entry>
+    <entry id="harbinger+str_comment_ally_hit_fearful"><![CDATA[我们得走了。]]></entry>
+    <entry id="harbinger+str_comment_ally_hit_fearful"><![CDATA[让我们离开这里……]]></entry>
+    <entry id="harbinger+str_comment_ally_hit_paranoid"><![CDATA[这就是他们正在做的。]]></entry>
+    <entry id="harbinger+str_comment_ally_hit_paranoid"><![CDATA[事情就要发生了。]]></entry>
+    <entry id="harbinger+str_comment_ally_hit_masochistic"><![CDATA[是有趣的吗?]]></entry>
+    <entry id="harbinger+str_comment_ally_hit_masochistic"><![CDATA[似乎强劲。]]></entry>
+    <entry id="harbinger+str_comment_ally_hit_abusive"><![CDATA[快让开。]]></entry>
+    <entry id="harbinger+str_comment_ally_hit_abusive"><![CDATA[你需要学习如何躲避。]]></entry>
+    <entry id="harbinger+str_comment_ally_hit_irrational"><![CDATA[是时候杀了他们。]]></entry>
+    <entry id="harbinger+str_comment_ally_hit_irrational"><![CDATA[我的时间到了。]]></entry>
+    <entry id="harbinger+str_comment_ally_missed_fearful"><![CDATA[什么都没有改变。]]></entry>
+    <entry id="harbinger+str_comment_ally_missed_fearful"><![CDATA[我有预感那将会发生。]]></entry>
+    <entry id="harbinger+str_comment_ally_missed_paranoid"><![CDATA[我看到他们来找我们了。]]></entry>
+    <entry id="harbinger+str_comment_ally_missed_paranoid"><![CDATA[可预见的!]]></entry>
+    <entry id="harbinger+str_comment_ally_missed_irrational"><![CDATA[这是令人震惊的。]]></entry>
+    <entry id="harbinger+str_comment_ally_missed_irrational"><![CDATA[我对此不作评论。]]></entry>
+    <entry id="harbinger+str_block_move_fearful"><![CDATA[我们得回去…]]></entry>
+    <entry id="harbinger+str_block_move_fearful"><![CDATA[这是个坏主意。]]></entry>
+    <entry id="harbinger+str_block_move_paranoid"><![CDATA[你看到了吗?]]></entry>
+    <entry id="harbinger+str_block_move_paranoid"><![CDATA[我能听到他们。]]></entry>
+    <entry id="harbinger+str_block_move_masochistic"><![CDATA[来吧，我真想打架。]]></entry>
+    <entry id="harbinger+str_block_move_masochistic"><![CDATA[我希望我们能尽快找到可以对抗的东西。]]></entry>
+    <entry id="harbinger+str_block_move_abusive"><![CDATA[别抱怨了，让我们继续前进。]]></entry>
+    <entry id="harbinger+str_block_move_abusive"><![CDATA[这个地方散发出。]]></entry>
+    <entry id="harbinger+str_block_move_irrational"><![CDATA[肯定有别的办法。]]></entry>
+    <entry id="harbinger+str_block_move_irrational"><![CDATA[集中注意力，保持一致。]]></entry>
+    <entry id="harbinger+str_block_item_paranoid"><![CDATA[不。]]></entry>
+    <entry id="harbinger+str_block_item_paranoid"><![CDATA[我不会那样做的。]]></entry>
+    <entry id="harbinger+str_block_item_masochistic"><![CDATA[我想战斗。]]></entry>
+    <entry id="harbinger+str_block_item_masochistic"><![CDATA[我为什么要用这个?]]></entry>
+    <entry id="harbinger+str_block_item_depressed"><![CDATA[这是毫无意义的…]]></entry>
+    <entry id="harbinger+str_block_item_depressed"><![CDATA[没有理由那样做……]]></entry>
+    <entry id="harbinger+str_block_item_irrational"><![CDATA[我不喜欢那样。]]></entry>
+    <entry id="harbinger+str_block_item_irrational"><![CDATA[我们继续。]]></entry>
+    <entry id="harbinger+str_block_heal_paranoid"><![CDATA[这在即将到来的战斗中帮不了我们。]]></entry>
+    <entry id="harbinger+str_block_heal_paranoid"><![CDATA[我现在很好。]]></entry>
+    <entry id="harbinger+str_block_heal_paranoid"><![CDATA[不了,谢谢。]]></entry>
+    <entry id="harbinger+str_block_heal_masochistic"><![CDATA[不，那不是我的方式。]]></entry>
+    <entry id="harbinger+str_block_heal_masochistic"><![CDATA[我将在需要疗伤的时候疗伤。]]></entry>
+    <entry id="harbinger+str_block_heal_masochistic"><![CDATA[我不想现在就痊愈。]]></entry>
+    <entry id="harbinger+str_block_heal_depressed"><![CDATA[这是毫无意义的。]]></entry>
+    <entry id="harbinger+str_block_heal_depressed"><![CDATA[那不会帮助我们获胜。]]></entry>
+    <entry id="harbinger+str_block_heal_depressed"><![CDATA[让我们走向毁灭吧。]]></entry>
+    <entry id="harbinger+str_block_heal_irrational"><![CDATA[我现在不需要。]]></entry>
+    <entry id="harbinger+str_block_heal_irrational"><![CDATA[不!冬天会帮助我的。]]></entry>
+    <entry id="harbinger+str_block_heal_irrational"><![CDATA[我是冰霜生的，我能治愈自己。]]></entry>
+    <entry id="harbinger+str_block_buff_paranoid"><![CDATA[我现在没事了。]]></entry>
+    <entry id="harbinger+str_block_buff_paranoid"><![CDATA[这是一个可怕的时刻。]]></entry>
+    <entry id="harbinger+str_block_buff_paranoid"><![CDATA[为什么是现在?]]></entry>
+    <entry id="harbinger+str_block_buff_masochist"><![CDATA[我已经是一个主宰了!]]></entry>
+    <entry id="harbinger+str_block_buff_masochist"><![CDATA[我知道什么时候该做什么!]]></entry>
+    <entry id="harbinger+str_block_buff_masochist"><![CDATA[我根本不需要。]]></entry>
+    <entry id="harbinger+str_block_buff_depressed"><![CDATA[那对我们没有帮助。]]></entry>
+    <entry id="harbinger+str_block_buff_depressed"><![CDATA[这不会有什么区别。]]></entry>
+    <entry id="harbinger+str_block_buff_depressed"><![CDATA[让我自己决定吧。]]></entry>
+    <entry id="harbinger+str_block_buff_irrational"><![CDATA[这些可怕的时间。]]></entry>
+    <entry id="harbinger+str_block_buff_irrational"><![CDATA[你不知道什么时候该放弃，对吧?]]></entry>
+    <entry id="harbinger+str_block_buff_irrational"><![CDATA[我知道你是好意，但我现在做不到。]]></entry>
+
+    <entry id="harbinger+str_monster_attack_unholy_smite"><![CDATA[太弱了!]]></entry>
+    <entry id="harbinger+str_monster_attack_unholy_judgement"><![CDATA[我得说我很失望。]]></entry>
+    <entry id="harbinger+str_monster_attack_unholy_curse"><![CDATA[任何人都可以做得更好。]]></entry>
+    <entry id="harbinger+str_bark_hobby"><![CDATA[我想知道……]]></entry>
+    <entry id="harbinger+str_bark_hobby"><![CDATA[有趣的…]]></entry>
+    <entry id="harbinger+str_bark_hobby"><![CDATA[引人注目的……]]></entry>
+    <entry id="harbinger+str_bark_deathsdoor"><![CDATA[总是有预兆的……]]></entry>
+    <entry id="harbinger+str_campingSkillUseBalk_fearful"><![CDATA[我们不应该在这里休息……]]></entry>
+    <entry id="harbinger+str_campingSkillUseBalk_fearful"><![CDATA[这个地方被诅咒了……]]></entry>
+    <entry id="harbinger+str_campingSkillUseBalk_fearful"><![CDATA[我害怕得很累……]]></entry>
+    <entry id="harbinger+str_campingSkillUseBalk_paranoid"><![CDATA[我能感觉到我们附近有什么东西……]]></entry>
+    <entry id="harbinger+str_campingSkillUseBalk_paranoid"><![CDATA[我知道他们在搞什么鬼。]]></entry>
+    <entry id="harbinger+str_campingSkillUseBalk_paranoid"><![CDATA[他们会在我们的睡眠中结束我们。]]></entry>
+    <entry id="harbinger+str_campingSkillUseBalk_masochistic"><![CDATA[我们需要尽快解决问题……]]></entry>
+    <entry id="harbinger+str_campingSkillUseBalk_masochistic"><![CDATA[太无聊了，我们能继续我们的旅程吗?]]></entry>
+    <entry id="harbinger+str_campingSkillUseBalk_masochistic"><![CDATA[我希望我们能尽快战斗。]]></entry>
+    <entry id="harbinger+str_campingSkillUseBalk_abusive"><![CDATA[你们似乎对这一切都很陌生。]]></entry>
+    <entry id="harbinger+str_campingSkillUseBalk_abusive"><![CDATA[你最好的还不够好。]]></entry>
+    <entry id="harbinger+str_campingSkillUseBalk_abusive"><![CDATA[应该找个更好的伙伴。]]></entry>
+    <entry id="harbinger+str_campingSkillUseBalk_selfish"><![CDATA[我希望我能休息一下。]]></entry>
+    <entry id="harbinger+str_campingSkillUseBalk_selfish"><![CDATA[我现在不知疲倦。]]></entry>
+    <entry id="harbinger+str_campingSkillUseBalk_selfish"><![CDATA[给我一点时间恢复体力。]]></entry>
+    <entry id="harbinger+str_campingSkillUseBalk_depressed"><![CDATA[这次旅程将结束我们。]]></entry>
+    <entry id="harbinger+str_campingSkillUseBalk_depressed"><![CDATA[不管怎样，结果都是一样的。]]></entry>
+    <entry id="harbinger+str_campingSkillUseBalk_depressed"><![CDATA[我觉得我们的末日就要到了。]]></entry>
+    <entry id="harbinger+str_campingSkillUseBalk_irrational"><![CDATA[这一切对我来说太难了。]]></entry>
+    <entry id="harbinger+str_campingSkillUseBalk_irrational"><![CDATA[这趟旅程是如此令人困惑。]]></entry>
+    <entry id="harbinger+str_campingSkillUseBalk_irrational"><![CDATA[让我们都睡一会儿吧。]]></entry>
+    <entry id="harbinger+str_campingSkillBenefitBalk_fearful"><![CDATA[这是个坏主意。]]></entry>
+    <entry id="harbinger+str_campingSkillBenefitBalk_fearful"><![CDATA[我莫名其妙地感到又累又害怕。]]></entry>
+    <entry id="harbinger+str_campingSkillBenefitBalk_paranoid"><![CDATA[这是一个非常令人困惑的情况。]]></entry>
+    <entry id="harbinger+str_campingSkillBenefitBalk_paranoid"><![CDATA[我一点也不喜欢这个计划。]]></entry>
+    <entry id="harbinger+str_campingSkillBenefitBalk_masochist"><![CDATA[我们需要打击更多的敌人。]]></entry>
+    <entry id="harbinger+str_campingSkillBenefitBalk_masochist"><![CDATA[当你需要的时候哪里有战斗。]]></entry>
+    <entry id="harbinger+str_campingSkillBenefitBalk_abusive"><![CDATA[你还不够好。]]></entry>
+    <entry id="harbinger+str_campingSkillBenefitBalk_abusive"><![CDATA[你不值得。]]></entry>
+    <entry id="harbinger+str_campingSkillBenefitBalk_selfish"><![CDATA[没必要这么做，不过好吧，我会配合的。]]></entry>
+    <entry id="harbinger+str_campingSkillBenefitBalk_selfish"><![CDATA[让我休息一下。]]></entry>
+    <entry id="harbinger+str_campingSkillBenefitBalk_depressed"><![CDATA[这不会改变什么。]]></entry>
+    <entry id="harbinger+str_campingSkillBenefitBalk_depressed"><![CDATA[我们注定要失败。]]></entry>
+    <entry id="harbinger+str_campingSkillBenefitBalk_irrational"><![CDATA[冬天将带领我们走向胜利。]]></entry>
+    <entry id="harbinger+str_campingSkillBenefitBalk_irrational"><![CDATA[霜冻之路总是有益的。]]></entry>
+    <entry id="harbinger+str_campingMealBalk_paranoid"><![CDATA[我们真的需要现在吃饭吗?]]></entry>
+    <entry id="harbinger+str_campingMealBalk_paranoid"><![CDATA[这个味道不对。]]></entry>
+    <entry id="harbinger+str_campingMealBalk_masochist"><![CDATA[我想战斗，不想吃东西。]]></entry>
+    <entry id="harbinger+str_campingMealBalk_masochist"><![CDATA[这食物真难吃。]]></entry>
+    <entry id="harbinger+str_campingMealBalk_masochist"><![CDATA[这是煮得过久的!]]></entry>
+    <entry id="harbinger+str_campingMealBalk_depressed"><![CDATA[它可以多放一点盐。]]></entry>
+    <entry id="harbinger+str_campingMealBalk_depressed"><![CDATA[我希望我们有一些鸡肉。]]></entry>
+    <entry id="harbinger+str_campingMealBalk_depressed"><![CDATA[我现在就想吃牛排。]]></entry>
+    <entry id="harbinger+str_campingMealBalk_irrational"><![CDATA[我们待会再吃吧。]]></entry>
+    <entry id="harbinger+str_campingMealBalk_irrational"><![CDATA[哇，这太糟糕了。]]></entry>  
+	</language>
+</root>

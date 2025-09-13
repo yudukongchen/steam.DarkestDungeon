@@ -1,0 +1,574 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<root>
+<language id="english">
+
+    <entry id="hero_class_name_Shu"><![CDATA[Shu]]></entry>
+	<!-- <技能自定义描述>// -->
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_ShuDes1"><![CDATA[{colour_start|bleed}备用{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_ShuDes2"><![CDATA[{colour_start|bleed}备用{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_ShuDes3"><![CDATA[{colour_start|bleed}备用{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_ShuDes4"><![CDATA[{colour_start|bleed}备用{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_ShuDes5"><![CDATA[{colour_start|bleed}备用{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_ShuDes6"><![CDATA[{colour_start|bleed}备用{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_ShuDes7"><![CDATA[{colour_start|bleed}备用{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_ShuDes8"><![CDATA[{colour_start|bleed}备用{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_ShuDes9"><![CDATA[{colour_start|bleed}备用{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_ShuDes10"><![CDATA[{colour_start|bleed}备用{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_ShuDes11"><![CDATA[{colour_start|bleed}备用{colour_end}]]></entry>
+	
+	<entry id="buff_stat_tooltip_disable_combat_skill_attribute_daze"><![CDATA[Daze Skill Disabled]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_SK3_Shu1"><![CDATA[{colour_start|buff}Guard Target{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_SK3_Shu2"><![CDATA[Target and Self:
+ {colour_start|healhp}Heal{colour_end} 1pts/rd for 2rds]]></entry>
+ 	<entry id="buff_stat_tooltip_upgrade_discount_SK3_Shu2_1"><![CDATA[Target and Self:
+ {colour_start|healhp}Heal{colour_end} 2pts/rd for 2rds]]></entry>
+ 	<entry id="buff_stat_tooltip_upgrade_discount_SK3_Shu2_2"><![CDATA[Target and Self:
+ {colour_start|healhp}Heal{colour_end} 2pts/rd for 2rds]]></entry>
+ 	<entry id="buff_stat_tooltip_upgrade_discount_SK3_Shu2_3"><![CDATA[Target and Self:
+ {colour_start|healhp}Heal{colour_end} 2pts/rd for 2rds]]></entry>
+ 	<entry id="buff_stat_tooltip_upgrade_discount_SK3_Shu2_4"><![CDATA[Target and Self:
+ {colour_start|healhp}Heal{colour_end} 3pts/rd for 2rds]]></entry>
+
+	<entry id="buff_stat_tooltip_upgrade_discount_SK3_Shu3"><![CDATA[Self:
++12%% PROT]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_SK3_Shu3_1"><![CDATA[Self:
++15%% PROT]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_SK3_Shu3_2"><![CDATA[Self:
++17%% PROT]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_SK3_Shu3_3"><![CDATA[Self:
++19%% PROT]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_SK3_Shu3_4"><![CDATA[Self:
++21%% PROT]]></entry>
+
+	<entry id="buff_stat_tooltip_upgrade_discount_SK4_Shu1"><![CDATA[{colour_start|healhp}Teleport Backward{colour_end}2]]></entry>
+
+	<entry id="buff_stat_tooltip_upgrade_discount_SK5_Shu1"><![CDATA[{colour_start|healhp}Heal{colour_end} 0-3]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_SK5_Shu1_1"><![CDATA[{colour_start|healhp}Heal{colour_end} 1-3]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_SK5_Shu1_2"><![CDATA[{colour_start|healhp}Heal{colour_end} 2-6]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_SK5_Shu1_3"><![CDATA[{colour_start|healhp}Heal{colour_end} 3-7]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_SK5_Shu1_4"><![CDATA[{colour_start|healhp}Heal{colour_end} 4-8]]></entry>
+
+
+	<entry id="buff_stat_tooltip_upgrade_discount_SK6_Shu2"><![CDATA[Only apply to enemies corpses]]></entry>
+
+	<entry id="buff_stat_tooltip_upgrade_discount_SK6_Shu1"><![CDATA[Party: {colour_start|healhp}Heal{colour_end} 4/ Stress -3]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_SK6_Shu1_1"><![CDATA[Party: {colour_start|healhp}Heal{colour_end} 5/ Stress -4]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_SK6_Shu1_2"><![CDATA[Party: {colour_start|healhp}Heal{colour_end} 6/ Stress -5]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_SK6_Shu1_3"><![CDATA[Party: {colour_start|healhp}Heal{colour_end} 7/ Stress -5]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_SK6_Shu1_4"><![CDATA[Party: {colour_start|healhp}Heal{colour_end} 8/ Stress -6]]></entry>
+
+
+
+	<entry id="buff_stat_tooltip_upgrade_discount_SK7_Shu1"><![CDATA[{colour_start|notable}Skill limit per quest: 1{colour_end}
+		Clear Horror/Remove Mortality debuffs]]></entry>
+
+	<entry id="buff_stat_tooltip_upgrade_discount_SK7_Shu2"><![CDATA[{colour_start|healhp}Heal{colour_end} 2pts/rd for 3rds
+	-12%% Stress Received]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_SK7_Shu2_1"><![CDATA[{colour_start|healhp}Heal{colour_end} 2pts/rd for 4rds
+	-14%% Stress Received]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_SK7_Shu2_2"><![CDATA[{colour_start|healhp}Heal{colour_end} 2pts/rd for 5rds
+	-16%% Stress Received]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_SK7_Shu2_3"><![CDATA[{colour_start|healhp}Heal{colour_end} 3pts/rd for 5rds
+	-18%% Stress Received]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_SK7_Shu2_4"><![CDATA[{colour_start|healhp}Heal{colour_end} 4pts/rd for 5rds
+	-20%% Stress Received]]></entry>
+
+	<entry id="buff_stat_tooltip_upgrade_discount_SK7_Shu3"><![CDATA[{colour_start|healhp}The myth maybe fade... but the life will not end{colour_end}]]></entry>
+
+
+	<!-- <扎营技能名>// -->
+	<entry id="camping_skill_name_Shu_1"><![CDATA[EVERGREEN CROPS]]></entry>
+	<entry id="camping_skill_name_Shu_2"><![CDATA[HEAVENLY FOUR SEASONS]]></entry>
+	<entry id="camping_skill_name_Shu_3"><![CDATA[HERALDING SPRING, ALL THINGS GROW]]></entry>
+	<entry id="camping_skill_name_Shu_4"><![CDATA[ABUNDANT GRAINS, A BOUNTIFUL HARVEST]]></entry>
+	
+	<!-- <扎营技能描述>// -->
+	<entry id="camping_skill_effect_loot_ShuCamping_1"><![CDATA[]]></entry>
+	<entry id="camping_skill_effect_loot_ShuCamping_2"><![CDATA[]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_SK8_Shu1"><![CDATA[Produce 4-8 food unit
+Produce 1-2 Shovel]]></entry>
+
+    <!-- <weapons>// -->
+	<entry id="Shu_weapon_0"><![CDATA[]]></entry>
+	<entry id="Shu_weapon_1"><![CDATA[]]></entry>
+	<entry id="Shu_weapon_2"><![CDATA[]]></entry>
+	<entry id="Shu_weapon_3"><![CDATA[]]></entry>
+	<entry id="Shu_weapon_4"><![CDATA[]]></entry>
+	<!-- <armours>// -->
+	<entry id="Shu_armour_0"><![CDATA[]]></entry>
+	<entry id="Shu_armour_1"><![CDATA[]]></entry>
+	<entry id="Shu_armour_2"><![CDATA[]]></entry>
+	<entry id="Shu_armour_3"><![CDATA[]]></entry>
+	<entry id="Shu_armour_4"><![CDATA[]]></entry>
+	
+	<entry id="upgrade_tree_name_Shu.weapon"><![CDATA[Ritual vessel & Taotist master's vessel]]></entry>
+    <entry id="upgrade_tree_name_Shu.armour"><![CDATA[Casual dress of Yan]]></entry>
+
+    <entry id="action_verbose_body_guild_Shu"><![CDATA[The beast has a green body colour with natural greatness of a soul spreads for thousands of miles. She is the sixth son of Sui and carries all things silently. The mountains become wonderful when spring, the fountains surging through the woods. The water is vast and majestic when autumn, flowing downstream without end. When she awake, the buildings are constructed, the farming is industrious and the peace is long lasting all over the country. When she sleep, the disasters, the monsters and the misfortune are everywhere. The good and bad cycle will definitely generates their own result. Her magical power can run through the ancient and modern at all times. However, she still has compassion for luxuriant grass. All things are her compatriots, she treated them without distinction. Therefore, she carries the burden of the Divine Land, observe the celestial phenomena and regulates the farming season. Her body transforms into the four seas. The cycle repeats itself, such persisted for a thousand years. As the seasons change, things and life wither and prosper again and again, only the crops are still green.]]></entry>
+    <entry id="action_verbose_body_blacksmith_Shu"><![CDATA["After thousand years, her posterity has created The Taotist master's vessel. It has six forms and several types varieties, can shares information between different plots and telecontrols the Celestial UAV." The cyanic cubes suspended from Shu's hand again. "Though mine is slightly different，the functions are also similar. Both Taotist master's vessel and this are the power of Qin Tian Si Shi (the observer of celestial phenomena and the regulator of farming season )."]]></entry>
+    <entry id="action_verbose_body_camping_trainer_Shu"><![CDATA[Shu, the sixth son of Sui. The maker of seasons and 24 solar terms... was appeared at Dahuang (a city name) when famine, farming for thousands of years without leaving...]]></entry>
+
+    <!-- <Skills>// -->
+	<entry id="combat_skill_name_Shu_Shu_Skill_1"><![CDATA[Plant into the Soil]]></entry>
+	<entry id="combat_skill_name_Shu_Shu_Skill_2"><![CDATA[Enlightenment Unto Nature]]></entry>
+	<entry id="combat_skill_name_Shu_Shu_Skill_3"><![CDATA[Golden Harvest]]></entry>
+	<entry id="combat_skill_name_Shu_Shu_Skill_4"><![CDATA[Wither and Prosper]]></entry>
+	<entry id="combat_skill_name_Shu_Shu_Skill_5"><![CDATA[Petals fall to the Ground]]></entry>
+	<entry id="combat_skill_name_Shu_Shu_Skill_6"><![CDATA[Transform into Soil]]></entry>
+	<entry id="combat_skill_name_Shu_Shu_Skill_7"><![CDATA[The Spring Returns]]></entry>
+	
+	<entry id="combat_skill_name_Shu_move"><![CDATA[Move]]></entry>
+
+	<!-- <官方原版通用三扎营："鼓舞"、"处理伤口"、"打气谈话">// -->
+    <entry id="Shu+str_bark_encourage"><![CDATA[Fortune and misfortune are two sides of the same coin. What you have sown is not necessarily wicked, so why lose heart?]]></entry>
+    <entry id="Shu+str_bark_encourage"><![CDATA[There is still much of time, you can slowly find the answer.]]></entry>
+    <entry id="Shu+str_bark_encourage"><![CDATA[Born into the world, isn't that the result?]]></entry>
+
+    <entry id="Shu+str_bark_first_aid"><![CDATA[Give me your hand.]]></entry>
+    <entry id="Shu+str_bark_first_aid"><![CDATA[All life requires both sunlight and water to grow, remember drink plenty of water~]]></entry>
+    <entry id="Shu+str_bark_first_aid"><![CDATA[Any more injured?]]></entry>
+
+    <entry id="Shu+str_bark_pep_talk"><![CDATA[A watched pot never boils, you should step by step.]]></entry>
+    <entry id="Shu+str_bark_pep_talk"><![CDATA[Perfection is a tall order, just as our crops may suffer from inclement weather, Catastrophe, and pestilence. You tried your best.]]></entry>
+    <entry id="Shu+str_bark_pep_talk"><![CDATA[How can there be the road to perfection? let nature take its course.]]></entry>
+
+	<!-- <英雄具体专属扎营台词>// -->
+	<!-- <格式：str_bark_接具体扎营ID，注意不需要添加英雄ID前缀>// -->
+     <!--百谷长青：谷雨-->
+    <entry id="str_bark_ainz_world_domination"><![CDATA[Clear skies for Qingming, rain clouds for Guyu.]]></entry>
+    <entry id="str_bark_ainz_world_domination"><![CDATA[Spring breeze, timely rain; now we sow the grain.]]></entry>
+    <entry id="str_bark_ainz_world_domination"><![CDATA[Wither and Prosper, Evergreen Crops.]]></entry>
+     <!--天有四时：四季-->
+    <entry id="str_bark_ainz_aura_of_despair"><![CDATA[In east sun lifts; in west moons fall. Spring cold foretells rain; summer chill, clear skies.]]></entry>
+    <entry id="str_bark_ainz_aura_of_despair"><![CDATA[The cycle continues. When spring comes, there will always be buds sprouting anew.]]></entry>
+     <!--春雷响，万物长：惊蛰-->
+    <entry id="str_bark_ainz_scribe_scrolls"><![CDATA[With the spring thunder, light rain falls and flowers open.]]></entry>
+    <entry id="str_bark_ainz_scribe_scrolls"><![CDATA[Pray for a year of peace and harvest with this jade cong.]]></entry>
+     <!--稻禾厚，顺秋收：秋分-->
+    <entry id="str_bark_ainz_paid_props"><![CDATA[The fertile fields stretch to the horizon, the fragrance of rice spreads from the golden ocean... Day after day, year after year, with constant work, it finally draws near.]]></entry>
+    <entry id="str_bark_ainz_paid_props"><![CDATA[The sunset tinted the seed red at night, the dew dyed secular mind, It took me a thousand years to depict this single millet grain.]]></entry>
+		
+	<!-- <夜袭台词0~3>// -->
+	<!-- <注意！夜袭台词不遵循常规的同条多行写法，而是必须0123逐条>// -->
+    <entry id="Shu+str_night_ambush_bark_0"><![CDATA[Only at this time?]]></entry>
+    <entry id="Shu+str_night_ambush_bark_1"><![CDATA[Who can really predict one's destiny?]]></entry>
+    <entry id="Shu+str_night_ambush_bark_2"><![CDATA[Point your blades at one another, and strife will never end.]]></entry>
+    <entry id="Shu+str_night_ambush_bark_3"><![CDATA[The good and bad cycle will definitely generates their own result.]]></entry>
+
+    <!-- <技能反馈台词：理论上所有怪物技能均可进行反馈，但目前官方仅包含以下部分>// -->
+	<!-- <技能反馈台词：死灵法师：基本技能>// -->
+    <entry id="Shu+str_monster_attack_unholy_smite"><![CDATA[Such a cold and rough hatred.]]></entry>
+    <entry id="Shu+str_monster_attack_unholy_judgement"><![CDATA[These guys are attempting to drag us into the soils!]]></entry>
+    <entry id="Shu+str_monster_attack_unholy_curse"><![CDATA[Just illusions, don't trust your eyes.]]></entry>
+	<!-- <技能反馈台词：塞壬：心控施展、心控返回>// -->
+    <entry id="Shu+str_control_before_turn_siren"><![CDATA[Be careful of attacks from your companion.]]></entry>
+    <entry id="Shu+str_control_return_siren"><![CDATA[I was affected unexpectedly.]]></entry>
+	<!-- <技能反馈台词：溺水船员：勾锚生效中、美德阻挡勾锚>// -->
+	<!-- <注意！任何自定义美德均需要额外添加对应的美德阻挡勾锚台词>// -->
+    <entry id="Shu+str_prisoner_damage_drowned_anchored"><![CDATA[I was trapped... Wait for me.]]></entry>
+    <entry id="Shu+str_prisoner_damage_drowned_anchored"><![CDATA[I need some time to break this anchor, I am counting on you.]]></entry>
+    <entry id="Shu+str_block_effect_SHUBUGB"><![CDATA[Perhaps, I have let you down.]]></entry>
+	<!-- <技能反馈台词：先知：落石预标记>// -->
+    <entry id="Shu+str_monster_attack_prophet_mark"><![CDATA[Rocks drop from the sky? Where?]]></entry>
+    <entry id="Shu+str_monster_attack_prophet_mark"><![CDATA[A magic of predicting cycle?]]></entry>
+    <entry id="Shu+str_monster_attack_prophet_mark"><![CDATA[I am prepare to rescue you already.]]></entry>
+	<!-- <技能反馈台词：大炮：点火成功>// -->
+    <entry id="Shu+str_monster_attack_light_fuse"><![CDATA[The cannon is about to fire! Find covers quickly!]]></entry>
+    <entry id="Shu+str_monster_attack_light_fuse"><![CDATA[I have a bad feeling about this.]]></entry>
+    <entry id="Shu+str_monster_attack_light_fuse"><![CDATA[We can not let the igniter come close to the cannon!]]></entry>
+	<!-- <技能反馈台词：猪王：暴怒预警(攻击威尔伯时)>// -->
+    <entry id="Shu+str_monster_attack_obliterate_enraged"><![CDATA[Why the big one obeys the little? What kind of relationship are they?]]></entry>
+    <entry id="Shu+str_monster_attack_obliterate_enraged"><![CDATA[It seems that the little pig is the truly leader of swines.]]></entry>
+    <entry id="Shu+str_monster_attack_obliterate_enraged"><![CDATA[It seems that the big one is angry when we attack the little?]]></entry>
+	<!-- <技能反馈台词：巫婆：英雄处于锅中>// -->
+    <entry id="Shu+str_prisoner_damage_cauldron_full"><![CDATA[GuruGuru...]]></entry>
+    <entry id="Shu+str_prisoner_damage_cauldron_full"><![CDATA[It's hot!]]></entry>
+    <entry id="Shu+str_prisoner_damage_cauldron_full"><![CDATA[Who can help me to overturn this big pot?]]></entry>
+	<!-- <技能反馈台词：先祖：点名剧情杀>// -->
+    <entry id="Shu+str_monster_user_selected_targets_kill_pill"><![CDATA[I've had this dream long enough, time to wake up.]]></entry>
+
+    <!-- <以下为CC相关技能反馈台词>// -->
+	<!-- <CC猩红诅咒相关台词通常无需特别指定，此处不再赘述，如有需求详见文末CC模板>// -->
+	<!-- <CC技能反馈台词：被乱位(注意区分乱位和拉前/击退)>// -->
+    <entry id="Shu+str_bark_shuffled"><![CDATA[A great power.]]></entry>
+    <entry id="Shu+str_bark_shuffled"><![CDATA[...I cannot stand firm.]]></entry>
+	<!-- <CC技能反馈台词：持续乱位(dot型每回合乱位)>// -->
+    <entry id="Shu+str_bark_shuffledot"><![CDATA[Have I been teleported?]]></entry>
+    <entry id="Shu+str_bark_shuffledot"><![CDATA[Is it similar to my teleportation magic?]]></entry>
+	<!-- <CC技能反馈台词：女伯爵：寄生蛋ActorDot进入第一阶段>// -->
+    <entry id="Shu+egg_increment_bark_1"><![CDATA[What is that? So disgusting.]]></entry>
+    <entry id="Shu+egg_increment_bark_1"><![CDATA[Eee.]]></entry>
+	<!-- <CC技能反馈台词：女伯爵：寄生蛋ActorDot进入第二阶段>// -->
+    <entry id="Shu+egg_increment_bark_2"><![CDATA[These disgusting things are growing bigger.]]></entry>
+    <entry id="Shu+egg_increment_bark_2"><![CDATA[It's about to hatch...]]></entry>
+	<!-- <CC技能反馈台词：女伯爵：寄生蛋ActorDot进入第三阶段>// -->
+    <entry id="Shu+egg_increment_bark_3"><![CDATA[They are stealing my power...]]></entry>
+    <entry id="Shu+egg_increment_bark_3"><![CDATA[These bugs... Maybe I should return to the soils and grow once again.]]></entry>
+	<!-- <CC技能反馈台词：狂信者：英雄位于火刑柱>// -->
+    <entry id="Shu+str_prisoner_damage_pyre_full"><![CDATA[It's hot!]]></entry>
+    <entry id="Shu+str_prisoner_damage_pyre_full"><![CDATA[I cannot break...]]></entry>
+    <entry id="Shu+str_prisoner_damage_pyre_full"><![CDATA[Who can help me?]]></entry>
+	<!-- <CC新增机制台词：监狱进门呼救、监狱营救感谢>// -->
+    <entry id="Shu+str_prisoner_help_me"><![CDATA[Hello, my name is Shu. I don't know why I've arrived here, Where is it?]]></entry>
+    <entry id="Shu+str_prisoner_rescue_thanks"><![CDATA[This is not Terra here? I understand... Now go back to town first.]]></entry>
+
+	<!-- <以下为哈姆雷特小镇台词>// -->
+	<!-- <确认进入酒馆>// -->
+    <entry id="Shu+str_bar_committed"><![CDATA[In every harvest season, people will set aside some rice specifically for Wine-making.]]></entry>
+	<!-- <确认进入赌场>// -->
+    <entry id="Shu+str_gambling_committed"><![CDATA[Are the people here addicted to this game.?]]></entry>
+	<!-- <确认进入妓院>// -->
+    <entry id="Shu+str_brothel_committed"><![CDATA[... You are intentionally angry with me.]]></entry>
+	<!-- <确认进入冥想>// -->
+    <entry id="Shu+str_meditation_committed"><![CDATA[I am no longer the arrogant and lonely beast, but I am not a wandering soul too.]]></entry>
+	<!-- <确认进入祈祷>// -->
+    <entry id="Shu+str_prayer_committed"><![CDATA[The 'Miracle' presented once, people only think about how this 'Miracle' can happen again after that.]]></entry>
+    <entry id="Shu+str_prayer_committed"><![CDATA[When the disaster year has passed, there will always be a bountiful year, people have to bear all of this on their own.]]></entry>
+	<!-- <确认进入鞭挞>// -->
+    <entry id="Shu+str_flagellation_committed"><![CDATA[Destruction and Rebirth...]]></entry>
+	<!-- <确认进入病房(怪癖治疗)>// -->
+    <entry id="Shu+str_treatment_committed"><![CDATA[Sow the wind and reap the whirlwind.]]></entry>
+	<!-- <确认进入病房(疾病治疗)>// -->
+    <entry id="Shu+str_disease_treatment_committed"><![CDATA[Such medicine... Let me do it myself better.]]></entry>
+
+    <!-- <注意！下述城镇活动受限写法并非内定，而是本质为怪癖概念下的原版怪癖对应受限拒绝台词，故自定义活动受限怪癖应具体对应更改条目的怪癖ID部分>// -->
+	<!-- <注意！自定义活动受限怪癖需要通过修改对应城镇建筑代码实现，与所有修改城镇建筑代码的mod冲突，故强烈不建议使用>// -->
+	<!-- <注意！因上述方法强烈不推荐，通常通过info下的活动受限直接编写城镇活动受限，此时无法使用下述具体怪癖城镇活动受限写法，而是直接使用str_override_invalid_rejection的通用拒绝台词>// -->
+	
+	<!-- <alcoholism怪癖：当自身仅能进入酒馆而尝试进入其他活动时>// -->
+    <entry id="Shu+str_alcoholism_gambling_rejection"><![CDATA[I want to drink!]]></entry>
+    <entry id="Shu+str_alcoholism_brothel_rejection"><![CDATA[I want to drink!]]></entry>
+    <entry id="Shu+str_alcoholism_meditation_rejection"><![CDATA[I want to drink!]]></entry>
+    <entry id="Shu+str_alcoholism_prayer_rejection"><![CDATA[I want to drink!]]></entry>
+    <entry id="Shu+str_alcoholism_flagellation_rejection"><![CDATA[I want to drink!]]></entry>
+	<!-- <gambler怪癖：当自身仅能进入赌场而尝试进入其他活动时>// -->
+    <entry id="Shu+str_gambler_bar_rejection"><![CDATA[Leave me alone, I want to make a killing.]]></entry>
+    <entry id="Shu+str_gambler_brothel_rejection"><![CDATA[Leave me alone, I want to make a killing.]]></entry>
+    <entry id="Shu+str_gambler_meditation_rejection"><![CDATA[Leave me alone, I want to make a killing.]]></entry>
+    <entry id="Shu+str_gambler_prayer_rejection"><![CDATA[Leave me alone, I want to make a killing.]]></entry>
+    <entry id="Shu+str_gambler_flagellation_rejection"><![CDATA[Leave me alone, I want to make a killing.]]></entry>
+	<!-- <love_interest怪癖：当自身仅能进入妓院而尝试进入其他活动时>// -->
+    <entry id="Shu+str_love_interest_gambling_rejection"><![CDATA[I want to find little sister from last time.]]></entry>
+    <entry id="Shu+str_love_interest_bar_rejection"><![CDATA[I want to find little sister from last time.]]></entry>
+    <entry id="Shu+str_love_interest_meditation_rejection"><![CDATA[I want to find little sister from last time.]]></entry>
+    <entry id="Shu+str_love_interest_prayer_rejection"><![CDATA[I want to find little sister from last time.]]></entry>
+    <entry id="Shu+str_love_interest_flagellation_rejection"><![CDATA[I want to find little sister from last time.]]></entry>
+	<!-- <enlightened怪癖：当自身仅能进入冥想而尝试进入其他活动时>// -->
+    <entry id="Shu+str_enlightened_bar_rejection"><![CDATA[Leave me alone.]]></entry>
+    <entry id="Shu+str_enlightened_gambling_rejection"><![CDATA[Leave me alone.]]></entry>
+    <entry id="Shu+str_enlightened_brothel_rejection"><![CDATA[Leave me alone.]]></entry>
+    <entry id="Shu+str_enlightened_prayer_rejection"><![CDATA[Leave me alone.]]></entry>
+    <entry id="Shu+str_enlightened_flagellation_rejection"><![CDATA[Leave me alone.]]></entry>
+	<!-- <god_fearing怪癖：当自身仅能进入祈祷而尝试进入其他活动时>// -->
+    <entry id="Shu+str_god_fearing_bar_rejection"><![CDATA[Let me go to the church.]]></entry>
+    <entry id="Shu+str_god_fearing_gambling_rejection"><![CDATA[Let me go to the church.]]></entry>
+    <entry id="Shu+str_god_fearing_brothel_rejection"><![CDATA[Let me go to the church.]]></entry>
+    <entry id="Shu+str_god_fearing_meditation_rejection"><![CDATA[Let me go to the church.]]></entry>
+    <entry id="Shu+str_god_fearing_flagellation_rejection"><![CDATA[Let me go to the church.]]></entry>
+	<!-- <flagellant怪癖：当自身仅能进入鞭挞而尝试进入其他活动时>// -->
+    <entry id="Shu+str_flagellant_gambling_rejection"><![CDATA[I need some pain.]]></entry>
+    <entry id="Shu+str_flagellant_bar_rejection"><![CDATA[I need some pain.]]></entry>
+    <entry id="Shu+str_flagellant_meditation_rejection"><![CDATA[I need some pain.]]></entry>
+    <entry id="Shu+str_flagellant_prayer_rejection"><![CDATA[I need some pain.]]></entry>
+    <entry id="Shu+str_flagellant_brothel_rejection"><![CDATA[I need some pain.]]></entry>
+	
+	<!-- <resolution怪癖：当自身禁止进入酒馆而仍然尝试进入该活动时>// -->
+    <entry id="Shu+str_resolution_bar_rejection"><![CDATA[I never drink.]]></entry>
+    <entry id="Shu+str_resolution_bar_rejection"><![CDATA[I stop drinking already.]]></entry>
+	<!-- <known_cheat怪癖：当自身禁止进入赌场而仍然尝试进入该活动时>// -->
+    <entry id="Shu+str_known_cheat_gambling_rejection"><![CDATA[I am boring, they said I am a cheater.]]></entry>
+    <entry id="Shu+str_known_cheat_gambling_rejection"><![CDATA[It looks like they don't welcome me.]]></entry>
+	<!-- <deviant_tastes怪癖：当自身禁止进入妓院而仍然尝试进入该活动时>// -->
+    <entry id="Shu+str_deviant_tastes_brothel_rejection"><![CDATA[Well, nothing, the boss doesn't let me in.]]></entry>
+    <entry id="Shu+str_deviant_tastes_brothel_rejection"><![CDATA[Just a small misunderstanding.]]></entry>
+	<!-- <unquiet_mind怪癖：当自身禁止进入冥想而仍然尝试进入该活动时>// -->
+    <entry id="Shu+str_unquiet_mind_meditation_rejection"><![CDATA[Wasting my time.]]></entry>
+    <entry id="Shu+str_unquiet_mind_meditation_rejection"><![CDATA[We have more urgent things than idling.]]></entry>
+	<!-- <witness怪癖：当自身禁止进入祈祷而仍然尝试进入该活动时(注意！本条怪癖与下一条同为禁止祈祷，但怪癖及原由完全不同，本条为目击古神)>// -->
+    <entry id="Shu+str_witness_prayer_rejection"><![CDATA['God'? Stay away from them.]]></entry>
+    <entry id="Shu+str_witness_prayer_rejection"><![CDATA[We should avoid coming into contact with these twisted 'gods'.]]></entry>
+	<!-- <faithless怪癖：当自身禁止进入祈祷而仍然尝试进入该活动时(注意！本条怪癖与上一条同为禁止祈祷，但怪癖及原由完全不同，本条为不信神明)>// -->
+    <entry id="Shu+str_faithless_prayer_rejection"><![CDATA[We should not place hope on miracles.]]></entry>
+    <entry id="Shu+str_faithless_prayer_rejection"><![CDATA[Actually there's no heavenly saviour.]]></entry>
+	<!-- <faithless怪癖：当自身禁止进入鞭挞而仍然尝试进入该活动时(注意！本条怪癖与上一条为同一怪癖，但针对的禁止活动不同)>// -->
+    <entry id="Shu+str_faithless_flagellation_rejection"><![CDATA[Praying to blessing in this way, ridiculous.]]></entry>
+    <entry id="Shu+str_faithless_flagellation_rejection"><![CDATA[I am not interested in this self-mutilation ceremony.]]></entry>
+	
+	<!-- <通用活动受限拒绝台词(注意！当info下直接编写活动受限时需使用本条，否则部分受限台词会采用上述怪癖部分，导致文不对题)>// -->
+    <entry id="Shu+str_override_invalid_rejection"><![CDATA[...Is there a place to sell fincatching tools?]]></entry>
+    <entry id="Shu+str_override_invalid_rejection"><![CDATA[You may say I've spent the whole day idling. But you are not me, so how can you tell I've not been swimming freely with the fins in the ever-flowing streams?]]></entry>
+
+	<!-- <下述内容为英雄于城镇界面右侧列表闲置时的弹出式台词>// -->
+	<!-- <城镇闲置台词：自身在酒馆时>// -->
+    <entry id="Shu+str_roster_list_bar_bark"><![CDATA[My eldest sister Ling sleeps her days away clutching a pot of wine.]]></entry>
+    <entry id="Shu+str_roster_list_bar_bark"><![CDATA[Do you have sorghum wine here?]]></entry>
+	<!-- <城镇闲置台词：自身在赌场时>// -->
+    <entry id="Shu+str_roster_list_gambling_bark"><![CDATA[I prefer to go fincatching.]]></entry>
+	<!-- <城镇闲置台词：自身在妓院时>// -->
+    <entry id="Shu+str_roster_list_brothel_bark"><![CDATA[I heard that there is a big fin in the cove, let's go.]]></entry>
+	<!-- <城镇闲置台词：自身在冥想时>// -->
+    <entry id="Shu+str_roster_list_meditation_bark"><![CDATA[Life will meet its end one day, but the heaven and earth are boundless...]]></entry>
+	<!-- <城镇闲置台词：自身在祈祷时>// -->
+    <entry id="Shu+str_roster_list_prayer_bark"><![CDATA[One day, The 'miracle' will become the harmful 'cycle'.]]></entry>
+	<!-- <城镇闲置台词：自身在鞭笞时>// -->
+    <entry id="Shu+str_roster_list_flagellation_bark"><![CDATA[All things are growing with tribulation, but they still lives on.]]></entry>
+	<!-- <城镇闲置台词：自身在病房时(怪癖治疗)>// -->
+    <entry id="Shu+str_roster_list_treatment_bark"><![CDATA[I can dispel this influence myself.]]></entry>
+	<!-- <城镇闲置台词：自身在病房时(疾病治疗)>// -->
+	<entry id="Shu+str_roster_list_disease_treatment_bark"><![CDATA[I can heal myself.]]></entry>
+	<!-- <城镇闲置台词：自身低压力>// -->
+    <entry id="Shu+str_roster_list_low_stress_bark"><![CDATA[I'll take you to Dahuang for their famous opera.]]></entry>
+    <entry id="Shu+str_roster_list_low_stress_bark"><![CDATA['Get on the Jiaozi and get off the noodles', After finishing, it's time to set out.]]></entry>
+	<!-- <城镇闲置台词：自身中压力>// -->
+    <entry id="Shu+str_roster_list_medium_stress_bark"><![CDATA[Things change, all things can only just go naturally.]]></entry>
+	<entry id="Shu+str_roster_list_medium_stress_bark"><![CDATA[You may not reap what you sow.]]></entry>
+    <!-- <城镇闲置台词：自身高压力>// -->
+    <entry id="Shu+str_roster_list_high_stress_bark"><![CDATA[How come so many years have passed and we are still so far away from those noble ambition from the beginning...?]]></entry>
+    <entry id="Shu+str_roster_list_high_stress_bark"><![CDATA[We cannot protect even this land.]]></entry>
+
+	<!-- <城镇闲置台词：自身曾经前往过暗黑地牢区域(自DD本归来，该英雄已目睹真相，且不再计入兵营英雄数量上限)>// -->
+    <entry id="Shu+str_roster_list_darkest_dungeon_survivor_bark"><![CDATA[Twisted power... Excluding me.]]></entry>
+    <entry id="Shu+str_roster_list_darkest_dungeon_survivor_bark"><![CDATA[The creatures on this land may not be the 'people' I am familiar with.]]></entry>
+    <entry id="Shu+str_roster_list_darkest_dungeon_survivor_bark"><![CDATA[The heaven and earth in their eyes were like this.]]></entry>
+
+	<!-- <地图出发界面台词：选定的副本难度与英雄等级差距过大>// -->
+	<entry id="Shu+str_quest_too_hard"><![CDATA[If it really reaches a point where it can't be resolved, let me do it.]]></entry>
+	<entry id="Shu+str_quest_too_easy"><![CDATA[I can assist this time, but I can't do it every time.]]></entry>
+
+    <!-- <兵营满员台词(招募列表台词)>// -->
+	<entry id="Shu+str_stagecoach_roster_full_rejection"><![CDATA[Your barracks are full! Upgrade the Stagecoach or dismiss a hero.]]></entry>
+
+	<!-- <地图出发界面台词：英雄互斥>// -->
+	<!-- <注意！英雄互斥于info下定义，并非只能实现自身互斥，亦可实现已知不同英雄互斥，且可设定多种互斥，下述ainz_limit为互斥ID举例>// -->
+    <entry id="str_incompatible_party_ainz_limit"><![CDATA[]]></entry>
+    <entry id="str_incompatible_party_member_ainz_limit"><![CDATA[]]></entry>
+
+	<!-- <以下为副本台词(探索及战斗)>// -->
+	<!-- <战斗台词：自身暴击>// -->
+    <entry id="Shu+str_critbyhero"><![CDATA[I'll plant you into the soil to grow anew.]]></entry>
+	<entry id="Shu+str_critbyhero"><![CDATA[Sow the mountains when summer leaves a white dew. Seed the plains when equinox paints russet hue.]]></entry>
+	<entry id="Shu+str_critbyhero"><![CDATA[Branch and bone bear weeds; mounds and ruins bloom fields.]]></entry>
+	<entry id="Shu+str_critbyhero"><![CDATA[The water is vast and majestic when autumn, flowing downstream without end.]]></entry>
+	<entry id="Shu+str_critbyhero"><![CDATA[Seeds are now in the field——another season full of hope.]]></entry>
+
+	<!-- <战斗台词：被击退(包括自身和友方造成的击退)>// -->
+    <entry id="Shu+str_combat_knockback"><![CDATA[...]]></entry>
+    <entry id="Shu+str_combat_knockback"><![CDATA[You want me to plant you in the soil too?]]></entry>
+    <entry id="Shu+str_combat_knockback"><![CDATA[...I cannot stand firm.]]></entry>
+	<!-- <探索台词：开始移动>// -->
+    <entry id="Shu+str_bark_startmoving"><![CDATA[What is our purpose?]]></entry>
+    <entry id="Shu+str_bark_startmoving"><![CDATA[Watch out the traps, not to hurt yourself.]]></entry>
+    <entry id="Shu+str_bark_startmoving"><![CDATA[Reap not what's sown by malice.]]></entry>
+	<!-- <探索台词：停止移动>// -->
+    <entry id="Shu+str_bark_stopmoving"><![CDATA[You are tired? Have a rest.]]></entry>
+    <entry id="Shu+str_bark_stopmoving"><![CDATA[Give me your hand. I'll read your palm.]]></entry>
+    <entry id="Shu+str_bark_stopmoving"><![CDATA[Maybe we can camping here?]]></entry>
+	<!-- <探索台词：后退移动>// -->
+    <entry id="Shu+str_bark_backingup"><![CDATA[Ehh...?]]></entry>
+    <entry id="Shu+str_bark_backingup"><![CDATA[Stay alert when retreating.]]></entry>
+    <entry id="Shu+str_bark_backingup"><![CDATA[Why do we have to walk backwards?]]></entry>
+	<!-- <探索台词：触发陷阱>// -->
+    <entry id="Shu+str_comment_trap_triggered"><![CDATA[It's a trap.]]></entry>
+    <entry id="Shu+str_comment_trap_triggered"><![CDATA[A bit careless.]]></entry>
+    <entry id="Shu+str_comment_trap_triggered"><![CDATA[I should take a look at where there is danger.]]></entry>
+	<!-- <探索及战斗台词：自身压力提升>// -->
+    <entry id="Shu+str_bark_increasingstress"><![CDATA[...You want me to plant you in the soil.]]></entry>
+    <entry id="Shu+str_bark_increasingstress"><![CDATA[The power of corrupting spirit...]]></entry>
+    <entry id="Shu+str_bark_increasingstress"><![CDATA[Too noisy，it is shameful.]]></entry>
+    <entry id="Shu+str_bark_increasingstress"><![CDATA[The more stress there is, the heavier the burden becomes.]]></entry>
+    <entry id="Shu+str_bark_increasingstress"><![CDATA[This feeling is really annoying.]]></entry>
+	<!-- <战斗台词：自身承受重伤>// -->
+    <entry id="Shu+str_bark_bigwound"><![CDATA[All things are fickleness，there will always be times like this.]]></entry>
+    <entry id="Shu+str_bark_bigwound"><![CDATA[Can't you farm after getting a injury?]]></entry>
+    <entry id="Shu+str_bark_bigwound"><![CDATA[I am ok.]]></entry>
+	<!-- <战斗台词：友方承受重伤>// -->
+    <entry id="Shu+str_bark_bigwound_ally"><![CDATA[Chin up, I will cure you.]]></entry>
+    <entry id="Shu+str_bark_bigwound_ally"><![CDATA[You will be fine, trust me.]]></entry>
+    <entry id="Shu+str_bark_bigwound_ally"><![CDATA[Protect yourself, I will deal with them.]]></entry>
+	<!-- <战斗台词：自身死门>// -->
+    <entry id="Shu+str_bark_deathsdoor"><![CDATA[It's my cycle...]]></entry>
+    <entry id="Shu+str_bark_deathsdoor"><![CDATA[Our dream of the fragrance of rice spreads from the golden ocean, finally come true?]]></entry>
+    <entry id="Shu+str_bark_deathsdoor"><![CDATA[Life will always come to an end, always.]]></entry>
+	<!-- <战斗台词：自身心衰(注意官方原版是存在单独且非折磨的心衰台词，意味不明)>// -->
+	<entry id="Shu+str_heart_attack"><![CDATA[...I couldn't help much.]]></entry>
+	<entry id="Shu+str_heart_attack"><![CDATA[Live and die, the law of all things...]]></entry>
+    <entry id="Shu+str_heart_attack"><![CDATA[I have already truly lived...]]></entry>
+	<!-- <战斗台词：友方死门>// -->
+    <entry id="Shu+str_bark_deathsdoor_ally"><![CDATA[If you still have anything reluctantly, survive.]]></entry>
+    <entry id="Shu+str_bark_deathsdoor_ally"><![CDATA[Hold on, I am coming.]]></entry>
+    <entry id="Shu+str_bark_deathsdoor_ally"><![CDATA[The healing is ready, you will be fine.]]></entry>
+	<!-- <战斗台词：自身脱离死门>// -->
+    <entry id="Shu+str_bark_deathsdoorsurvive"><![CDATA[Sorry, you have me worried.]]></entry>
+    <entry id="Shu+str_bark_deathsdoorsurvive"><![CDATA[Just like this world, who is at a loss when they think that life will have an end.]]></entry>
+    <entry id="Shu+str_bark_deathsdoorsurvive"><![CDATA[Born into the world, isn't that the result?]]></entry>
+	<!-- <战斗台词：友方脱离死门>// -->
+    <entry id="Shu+str_bark_deathsdoorsurvive_ally"><![CDATA[It will be fine.]]></entry>
+    <entry id="Shu+str_bark_deathsdoorsurvive_ally"><![CDATA[You're ok.]]></entry>
+    <entry id="Shu+str_bark_deathsdoorsurvive_ally"><![CDATA[Life will end, but not today.]]></entry>
+	<!-- <战斗台词：自身腐蚀生效>// -->
+    <entry id="Shu+str_bark_poisondot"><![CDATA[A poisonous attack.]]></entry>
+	<!-- <战斗台词：自身流血生效>// -->
+    <entry id="Shu+str_bark_bleeddot"><![CDATA[Bleed?]]></entry>
+	<!-- <战斗台词：自身愈合生效>// -->
+	<entry id="Shu+str_bark_hp_heal_dot"><![CDATA[The mountains become wonderful when spring, the fountains surging through the woods.]]></entry>
+	<!-- <战斗台词：拖延时间导致增援触发警告>// -->
+    <entry id="Shu+str_combat_wastingtime"><![CDATA[Fortune and misfortune are two sides of the same coin.]]></entry>
+    <entry id="Shu+str_combat_wastingtime"><![CDATA[Hurry up.]]></entry>
+    <entry id="Shu+str_combat_wastingtime"><![CDATA[More enemies are approaching.]]></entry>
+
+	<!-- <亮度降低台词>// -->
+    <entry id="Shu+str_bark_torch_0"><![CDATA[Torch is enough?？]]></entry>
+    <entry id="Shu+str_bark_torch_0"><![CDATA[The fire dispersed the danger, don't let it go out.]]></entry>
+	
+    <entry id="Shu+str_bark_torch_1"><![CDATA[More lights.]]></entry>
+    <entry id="Shu+str_bark_torch_1"><![CDATA[Darkness is boosting the enemies' power.]]></entry>
+	
+    <entry id="Shu+str_bark_torch_2"><![CDATA[The danger hiding in the dark has become even stronger.]]></entry>
+    <entry id="Shu+str_bark_torch_2"><![CDATA[Why don't we pick a sunny time to come?]]></entry>
+	
+    <entry id="Shu+str_bark_torch0"><![CDATA[No torch?]]></entry>
+    <entry id="Shu+str_bark_torch0"><![CDATA[The expectations of walking in the dark is negative.]]></entry>
+
+    <!-- <奇物互动台词>// -->
+	<!-- <奇物互动正面结果>// -->
+    <entry id="Shu+str_bark_curiogood"><![CDATA[I have a good feeling about this.]]></entry>
+    <entry id="Shu+str_bark_curiogood"><![CDATA[Something novel.]]></entry>
+    <entry id="Shu+str_bark_curiogood"><![CDATA[Abundant harvest, good.]]></entry>
+	<!-- <奇物互动负面结果>// -->
+    <entry id="Shu+str_bark_curiobad"><![CDATA[I have a bad feeling about this.]]></entry>
+    <entry id="Shu+str_bark_curiobad"><![CDATA[Maybe it's not a good idea.]]></entry>
+    <entry id="Shu+str_bark_curiobad"><![CDATA[Let me read our palm.]]></entry>
+	<!-- <奇物互动无事发生>// -->
+    <entry id="Shu+str_bark_curiomeh"><![CDATA[Nothing.]]></entry>
+    <entry id="Shu+str_bark_curiomeh"><![CDATA[Nothing strange, let's continue.]]></entry>
+    <entry id="Shu+str_bark_curiomeh"><![CDATA[Just as I thought, Nothing.]]></entry>
+
+    <!-- <以下为扎营台词>// -->
+	<!-- <队伍平均压力糟糕(压力高)>// -->
+    <entry id="Shu+str_bark_stress_partyhigh"><![CDATA[If you feel powerless, retreat now.]]></entry>
+    <entry id="Shu+str_bark_stress_partyhigh"><![CDATA[Life is full of ups and downs.]]></entry>
+	<!-- <队伍平均压力良好(压力低)>// -->
+    <entry id="Shu+str_bark_stress_partylow"><![CDATA[Nothing is impossible.]]></entry>
+    <entry id="Shu+str_bark_stress_partylow"><![CDATA[Stay alert, the hidden malice has not disappeared yet]]></entry>
+	<!-- <队伍平均血量糟糕(血量低)>// -->
+    <entry id="Shu+str_bark_hp_partylow"><![CDATA[Heal yourself well.]]></entry>
+    <entry id="Shu+str_bark_hp_partylow"><![CDATA[Have a rest, fill yourselves, then we can continue.]]></entry>
+	<!-- <队伍平均血量良好(血量高)>// -->
+    <entry id="Shu+str_bark_hp_partyhigh"><![CDATA[Everyone is not bad.]]></entry>
+    <entry id="Shu+str_bark_hp_partyhigh"><![CDATA[I hope everyone makes it home safe.]]></entry>
+
+	<!-- <自身压力糟糕(压力高)>// -->
+    <entry id="Shu+str_bark_stress_selfhigh"><![CDATA[A bit tired...]]></entry>
+    <entry id="Shu+str_bark_stress_selfhigh"><![CDATA[The dream of the fragrance of rice spreads from the golden ocean...]]></entry>
+    <entry id="Shu+str_bark_stress_selfhigh"><![CDATA[Those past... Sacrifice and death will not be in vain.]]></entry>
+	<!-- <自身压力良好(压力低)>// -->
+    <entry id="Shu+str_bark_stress_selflow"><![CDATA[So far so good.]]></entry>
+    <entry id="Shu+str_bark_stress_selflow"><![CDATA[]]></entry>
+	<!-- <自身血量糟糕(血量低)>// -->
+    <entry id="Shu+str_bark_hp_selflow"><![CDATA[I need to recover...]]></entry>
+    <entry id="Shu+str_bark_hp_selflow"><![CDATA[We can stand to the end.]]></entry>
+	<!-- <自身血量良好(血量高)>// -->
+    <entry id="Shu+str_bark_hp_selfhigh"><![CDATA[Man's will, not Heaven, decides.]]></entry>
+    <entry id="Shu+str_bark_hp_selfhigh"><![CDATA[It seems that we are still very strong.]]></entry>
+
+	<!-- <队伍状态糟糕>// -->
+    <entry id="Shu+str_bark_party_poor_condition"><![CDATA[It will be ok, there will always be a way.]]></entry>
+    <entry id="Shu+str_bark_party_poor_condition"><![CDATA[Wise fear the cause, fools fear the effect. If you're not sure, just retreat first.]]></entry>
+    <entry id="Shu+str_bark_party_poor_condition"><![CDATA[Why wait until you confirm with your own eyes to regret it?]]></entry>
+
+	<!-- <队伍状态良好>// -->
+    <entry id="Shu+str_bark_party_great_condition"><![CDATA[Good, keep on.]]></entry>
+    <entry id="Shu+str_bark_party_great_condition"><![CDATA[Well well, everyone is working hard.]]></entry>
+    <entry id="Shu+str_bark_party_great_condition"><![CDATA[A beautiful day, I hope everyone makes it home safe.]]></entry>
+
+	<!-- <营火储备不足>// -->
+    <entry id="Shu+str_bark_firewood_low"><![CDATA[No firewoods? I can make some.]]></entry>
+    <entry id="Shu+str_bark_firewood_low"><![CDATA[No firewoods? Can those chests and cupboards be burned?]]></entry>
+    
+	<!-- <营火储备富余>// -->
+    <entry id="Shu+str_bark_firewood_high"><![CDATA[Warmful.]]></entry>
+    <entry id="Shu+str_bark_firewood_high"><![CDATA[We can bake something.]]></entry>
+    <entry id="Shu+str_bark_firewood_high"><![CDATA[The days of sitting around the campfire...]]></entry>
+	
+	<!-- <食物储备不足>// -->
+    <entry id="Shu+str_bark_provisions_low"><![CDATA[How can we fight when hungry.]]></entry>
+    <entry id="Shu+str_bark_provisions_low"><![CDATA[Unfortunately, no foods here. Let me show you my cooking skills next time.]]></entry>
+    <entry id="Shu+str_bark_provisions_low"><![CDATA[I forgot to bring my snack I made...]]></entry>
+	<!-- <食物储备富余>// -->
+    <entry id="Shu+str_bark_provisions_high"><![CDATA[I wanted to make some coarse cane sugar as filling at first, but suddenly I realized that no one has been eating coarse cane sugar for so many years.]]></entry>
+    <entry id="Shu+str_bark_provisions_high"><![CDATA[I don't know if you like these fruits or not, but I brought a few of each.]]></entry>
+    <entry id="Shu+str_bark_provisions_high"><![CDATA[These are some new varieties we have cultivated, which are sweet and fragrant, much better than the sour fruits we used to eat.]]></entry>
+	
+	<!-- <扎营友谊聊天(扎营收尾时)>// -->
+    <entry id="Shu+str_bark_companionship"><![CDATA[It brings back my memories at Dahuang...]]></entry>
+    <entry id="Shu+str_bark_companionship"><![CDATA[Have you arranged a night watch?]]></entry>
+    <entry id="Shu+str_bark_companionship"><![CDATA[Before set out, we must fill ourselves.]]></entry>
+
+    <!-- <美德折磨相关>// -->
+	<!-- <自定义美德>// -->
+	<entry id="str_virtue_name_SHUBUGB"><![CDATA[Everliving]]></entry>
+	<!-- <进入美德时所说的话>// -->
+	<entry id="str_virtued_SHUBUGB"><![CDATA[A drop of dew can infuse the earth with life that spans countless time.]]></entry>
+	<!-- <回合开始>// -->
+    <entry id="Shu+str_bark_stress_SHUBUGB"><![CDATA[Did you ever see all things are growing with tribulation, but they still lives on?]]></entry>
+	<entry id="Shu+str_bark_stress_SHUBUGB"><![CDATA[I dreamed that rice grows as tall as sorghum, their ears as long as brooms, and grains as big as peanuts.]]></entry>
+	<entry id="Shu+str_bark_stress_SHUBUGB"><![CDATA[If we can't find this kind of crop, we will slowly cultivate it. Ten generations, a hundred generations, until one day——]]></entry>
+    <entry id="Shu+str_bark_stress_SHUBUGB"><![CDATA[All things has their seasons. Humans, animals, mountains, water, and plants...]]></entry>
+    <!-- <行为台词：自身减压>// -->
+	<entry id="Shu+str_stress_heal_self_SHUBUGB"><![CDATA[I promised her. Protect that land and let more people having enough meal.]]></entry>
+    <!-- <行为台词：队伍减压>// -->
+    <entry id="Shu+str_stress_heal_party_SHUBUGB"><![CDATA[All things in this world are lovely, in their current state.]]></entry>
+    <!-- <行为台词：随机友方增益>// -->
+    <entry id="Shu+str_buff_random_party_member_SHUBUGB"><![CDATA[Have a good meal, everybody.]]></entry>
+    <!-- <行为台词：队伍增益>// -->
+    <entry id="Shu+str_buff_party_SHUBUGB"><![CDATA[When I was very young, I experienced the feeling of hunger. Since then, I have made up my mind to prevent people from going hungry anymore.]]></entry>
+	<!-- <行为台词：自身治疗>// -->
+	<entry id="Shu+str_heal_self_SHUBUGB"><![CDATA[*Sow*]]></entry>
+
+	
+
+	<!-- <自定义折磨>// -->
+	<entry id="str_affliction_name_SHUBUGA"><![CDATA[Eroding]]></entry>
+	<!-- <进入折磨时所说的话>// -->
+	<entry id="str_afflicted_SHUBUGA"><![CDATA["lonely, doomy, deadly."]]></entry>
+	<!-- <回合开始>// -->
+	<entry id="Shu+str_bark_stress_SHUBUGA"><![CDATA[Spring planting and autumn harvest, after flourishing, were eventually buried by a heavy snowfall.]]></entry>
+	<entry id="Shu+str_bark_stress_SHUBUGA"><![CDATA[Large areas of harvested rice fell to the ground, leaving only a small piece of land that couldn't even fill half a pocket.]]></entry>
+    <entry id="Shu+str_bark_stress_SHUBUGA"><![CDATA[Sow the seeds, cultivate the seedlings, and wait for the heading to occur. It is unknown when it will be a scourge.]]></entry>
+    <entry id="Shu+str_bark_stress_SHUBUGA"><![CDATA[Everything we did before are come to nothing.]]></entry>
+    <!-- <行为台词：无视命令(跳过回合)>// -->
+    <entry id="Shu+str_ignore_command_SHUBUGA"><![CDATA[...One day I will disappear.]]></entry>
+    <entry id="Shu+str_ignore_command_SHUBUGA"><![CDATA[After she left, no one remembered her except us.]]></entry>
+    <!-- <行为台词：无视命令(随意行动)>// -->
+    <entry id="Shu+str_random_command_SHUBUGA"><![CDATA[Perhaps, I have let you down.]]></entry>
+    <entry id="Shu+str_random_command_SHUBUGA"><![CDATA[In the end, do we still have a chance to sit down and have a good chat.]]></entry>
+    <!-- <行为台词：自身减压>// -->
+	<entry id="Shu+str_stress_heal_self_SHUBUGA"><![CDATA[*Erosion inhibition*]]></entry>
+    <!-- <行为台词：队伍减压>// -->
+    <entry id="Shu+str_stress_heal_party_SHUBUGA"><![CDATA[*Erosion inhibition*]]></entry>
+    <!-- <行为台词：随机友方增益>// -->
+    <entry id="Shu+str_buff_random_party_member_SHUBUGA"><![CDATA[Point your blades at one another, and strife will never end.]]></entry>
+    <!-- <行为台词：队伍增益>// -->
+    <entry id="Shu+str_buff_party_SHUBUGA"><![CDATA[You ultimately couldn't find the seeds, and I couldn't develop crops that could be planted on the soil of the Originiums.]]></entry>
+    <!-- <行为台词：自身治疗>// -->
+    <entry id="Shu+str_heal_self_SHUBUGA"><![CDATA[Hopeless white at the end of the earth.]]></entry>	
+
+    <!-- <营地时的骚话>// -->
+	<entry id="Shu+str_bark_stress_camp_SHUBUGB"><![CDATA[I brought some newly made cookies, let's have some.]]></entry>
+	<entry id="Shu+str_bark_stress_camp_SHUBUGA"><![CDATA[I saw the end...]]></entry>
+	
+	<!-- <休息>// -->
+	<entry id="Shu+str_bark_rest"><![CDATA[Really a bit tired...]]></entry>
+    <entry id="Shu+str_bark_rest"><![CDATA[Go to sleep.]]></entry>
+  
+    <!-- <饰品有关>// -->
+    <entry id="str_inventory_title_trinketShu_er_1"><![CDATA[{colour_start|stun}prayer beads{colour_end}]]></entry>
+	<entry id="str_inventory_title_trinketShu_er_2"><![CDATA[{colour_start|heal}Qinglian{colour_end}]]></entry>
+
+
+</language>
+	
+</root>	

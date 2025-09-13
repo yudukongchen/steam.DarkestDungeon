@@ -1,0 +1,156 @@
+{
+   "loot_tables" :
+   [
+   {
+         "id" : "Suzuran_loot_1",
+         "difficulty" : 0,
+         "dungeon" : "",
+         "entries" :
+         [
+            { "type" : "nothing", "chances" : 1, "data" : { }},
+            { "type" : "item", "chances" : 1, "data" : { "type" : "provision", "id" : "", "amount" : 1 }}
+         ]
+      },
+      {
+         "id" : "Suzuran_loot_trinkets",
+         "difficulty" : 0,
+         "dungeon" : "",
+         "entries" :
+         [
+            { "type" : "nothing", "chances" : 19, "data" : { }},
+            { "type" : "table", "chances" : 1, "data" : { "table" : "Suzuran_trinkets_table" }}
+         ]
+      },
+      {
+         "id" : "Suzuran_trinkets_table",
+         "difficulty" : 0,
+         "dungeon" : "",
+         "entries" :
+         [
+            { "type" : "item", "chances" : 3, "data" : { "type" : "trinket", "id" : "Suzuran_Tr_1", "amount" : 1 }},
+            { "type" : "item", "chances" : 3, "data" : { "type" : "trinket", "id" : "Suzuran_Tr_2", "amount" : 1 }},
+            { "type" : "item", "chances" : 52, "data" : { "type" : "trinket", "id" : "Suzuran_Tr_3", "amount" : 1 }},
+            { "type" : "item", "chances" : 24, "data" : { "type" : "trinket", "id" : "Suzuran_Tr_4", "amount" : 1 }},
+            { "type" : "item", "chances" : 12, "data" : { "type" : "trinket", "id" : "Suzuran_Tr_5", "amount" : 1 }},
+            { "type" : "item", "chances" : 6, "data" : { "type" : "trinket", "id" : "Suzuran_Tr_6", "amount" : 1 }}
+         ]
+      },
+      {
+         "id" : "Suzuran_Trust",
+         "difficulty" : 1,
+         "dungeon" : "",
+         "entries" :
+         [
+            { "type" : "nothing", "chances" : 4, "data" : { }},
+            { "type" : "table", "chances" : 1, "data" : { "table" : "Suzuran_Trust_table" }}
+         ]
+      },
+      {
+         "id" : "Suzuran_Trust",
+         "difficulty" : 3,
+         "dungeon" : "",
+         "entries" :
+         [
+            { "type" : "nothing", "chances" : 2, "data" : { }},
+            { "type" : "table", "chances" : 1, "data" : { "table" : "Suzuran_Trust_table" }}
+         ]
+      },
+      {
+         "id" : "Suzuran_Trust",
+         "difficulty" : 5,
+         "dungeon" : "",
+         "entries" :
+         [
+            { "type" : "nothing", "chances" : 1, "data" : { }},
+            { "type" : "table", "chances" : 1, "data" : { "table" : "Suzuran_Trust_table" }}
+         ]
+      },
+      {
+         "id" : "Suzuran_Trust",
+         "difficulty" : 6,
+         "dungeon" : "",
+         "entries" :
+         [
+            { "type" : "table", "chances" : 1, "data" : { "table" : "Suzuran_Trust_table" }}
+         ]
+      },
+      {
+         "id" : "Suzuran_Trust_table",
+         "difficulty" : 0,
+         "dungeon" : "crypts",
+         "entries" :
+         [
+            { "type" : "nothing", "chances" : 5, "data" : { }},
+            { "type" : "item", "chances" : 1, "data" : { "type" : "estate", "id" : "SZR_magicbone", "amount" : 1 }}
+         ]
+      },
+      {
+         "id" : "Suzuran_Trust_table",
+         "difficulty" : 0,
+         "dungeon" : "warrens",
+         "entries" :
+         [
+            { "type" : "nothing", "chances" : 5, "data" : { }},
+            { "type" : "item", "chances" : 1, "data" : { "type" : "estate", "id" : "SZR_omamori", "amount" : 1 }}
+         ]
+      },
+      {
+         "id" : "Suzuran_Trust_table",
+         "difficulty" : 0,
+         "dungeon" : "weald",
+         "entries" :
+         [
+            { "type" : "nothing", "chances" : 5, "data" : { }},
+            { "type" : "item", "chances" : 1, "data" : { "type" : "estate", "id" : "SZR_sakura", "amount" : 1 }}
+         ]
+      },
+      {
+         "id" : "Suzuran_Trust_table",
+         "difficulty" : 0,
+         "dungeon" : "cove",
+         "entries" :
+         [
+            { "type" : "nothing", "chances" : 5, "data" : { }},
+            { "type" : "item", "chances" : 1, "data" : { "type" : "estate", "id" : "SZR_dryfish", "amount" : 1 }}
+         ]
+      },
+      {
+         "id" : "Suzuran_Trust_table",
+         "difficulty" : 0,
+         "dungeon" : "farm",
+         "entries" :
+         [
+            { "type" : "item", "chances" : 1, "data" : { "type" : "estate", "id" : "SZR_crystal", "amount" : 1 }}
+         ]
+      },
+      {
+         "id" : "Suzuran_Trust_table",
+         "difficulty" : 0,
+         "dungeon" : "courtyard",
+         "entries" :
+         [
+            { "type" : "nothing", "chances" : 5, "data" : { }},
+            { "type" : "item", "chances" : 1, "data" : { "type" : "estate", "id" : "SZR_strawberry", "amount" : 1 }}
+         ]
+      },
+      {
+         "id" : "Suzuran_Trust_table",
+         "difficulty" : 0,
+         "dungeon" : "darkestdungeon",
+         "entries" :
+         [
+            { "type" : "item", "chances" : 1, "data" : { "type" : "estate", "id" : "SZR_magicbone", "amount" : 1 }}
+         ]
+      },
+      {
+         "id" : "Suzuran_Trust_table",
+         "difficulty" : 0,
+         "dungeon" : "town",
+         "entries" :
+         [
+            { "type" : "nothing", "chances" : 5, "data" : { }},
+            { "type" : "item", "chances" : 1, "data" : { "type" : "estate", "id" : "SZR_daifuku", "amount" : 1 }}
+         ]
+      }
+   ]
+}

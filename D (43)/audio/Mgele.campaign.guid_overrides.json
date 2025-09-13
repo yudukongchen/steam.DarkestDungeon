@@ -1,0 +1,33 @@
+{
+    "event_guid_overrides":
+    [
+        {"event_id": "event:/char/ally/ji_er_collect_bounty_geleTA",                           "guid_override":"{5f8c45dc-f534-4984-bf4f-34bf96f5a007}"},
+        {"event_id": "event:/char/ally/ji_er_collect_bounty_miss_geleTA",                      "guid_override":"{4bbcffd2-5cec-43ac-bb86-1800b1a38e6d}"},
+
+        {"event_id": "event:/char/ally/ji_er_come_hither_geleTA",                           "guid_override":"{bb76e7c1-e133-44b1-adda-f541e6b1e2ba}"},
+        {"event_id": "event:/char/ally/ji_er_come_hither_miss_geleTA",                      "guid_override":"{d796665d-474b-4d12-8736-0b7f9a03c912}"},
+
+        {"event_id": "event:/char/ally/ji_er_flashbang_geleTA",                           "guid_override":"{39128905-944d-4f8e-858b-c76345a31780}"},
+        {"event_id": "event:/char/ally/ji_er_flashbang_miss_geleTA",                      "guid_override":"{4bbcffd2-5cec-43ac-bb86-1800b1a38e6d}"},
+
+        {"event_id": "event:/char/ally/ji_er_uppercut_geleTA",                           "guid_override":"{f4343996-1050-48bc-b61b-07f68dbb30f0}"},
+        {"event_id": "event:/char/ally/ji_er_uppercut_miss_geleTA",                      "guid_override":"{f4343996-1050-48bc-b61b-07f68dbb30f0}"},
+
+		{"event_id": "event:/char/ally/ji_er_ji_er_skill_1_geleTB",                           "guid_override":"{9f12bb66-6523-481c-bef2-6690de71f458}"},
+        {"event_id": "event:/char/ally/ji_er_ji_er_skill_1_miss_geleTB",                      "guid_override":"{4bbcffd2-5cec-43ac-bb86-1800b1a38e6d}"},
+  
+		{"event_id": "event:/char/ally/ji_er_ji_er_skill_3_geleTB",                           "guid_override":"{86fe84dc-55da-4f3c-a392-8bb871cc94f6}"},
+        {"event_id": "event:/char/ally/ji_er_ji_er_skill_3_miss_geleTB",                      "guid_override":"{4bbcffd2-5cec-43ac-bb86-1800b1a38e6d}"},
+
+        {"event_id": "event:/char/ally/ji_er_ji_er_skill_2_geleTB",                           "guid_override":"{1165069b-a6ab-4b72-a44d-c8c44d4f1465}"},
+        {"event_id": "event:/char/ally/ji_er_ji_er_skill_2_miss_geleTB",                      "guid_override":"{f5ca7df6-2f5b-4a7d-a8d4-826955573d75}"},
+
+		{"event_id": "event:/char/ally/ji_er_riposte1_geleTA",                  	     "guid_override":"{bb76e7c1-e133-44b1-adda-f541e6b1e2ba}"},
+		{"event_id": "event:/char/ally/ji_er_riposte1_miss_geleTA",                   "guid_override":"{d796665d-474b-4d12-8736-0b7f9a03c912}"},	
+		{"event_id": "event:/char/ally/ji_er_riposte1_geleTB",               		 "guid_override":"{bb76e7c1-e133-44b1-adda-f541e6b1e2ba}"},
+        {"event_id": "event:/char/ally/ji_er_riposte1_miss_geleTB",         		     "guid_override":"{d796665d-474b-4d12-8736-0b7f9a03c912}"},
+		        {"event_id": "event:/camp/skill/ji_er_camp_4",         		     "guid_override":"{83cfdefe-bdf3-4245-b30d-10079cc5811e}"}
+		
+	]
+
+}

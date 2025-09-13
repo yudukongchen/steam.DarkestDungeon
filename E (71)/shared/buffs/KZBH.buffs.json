@@ -1,0 +1,1141 @@
+{
+   "buffs":
+   [
+	  {
+         "id" : "KZBH_DisDaze",
+         "stat_type" : "disable_combat_skill_attribute",
+         "stat_sub_type" : "daze",
+         "amount" : 1,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : true,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "KZBH_DisBleed",
+         "stat_type" : "disable_combat_skill_attribute",
+         "stat_sub_type" : "bleed",
+         "amount" : 1,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : true,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "KZBH_DisMove",
+         "stat_type" : "disable_combat_skill_attribute",
+         "stat_sub_type" : "move",
+         "amount" : 1,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : true,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+			"id": "KZBHDes_1",
+			"stat_type": "upgrade_discount",
+			"stat_sub_type": "KZBHDes1",
+			"amount": 1,
+			"remove_on_battle_complete" : true,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "KZBHDes_2",
+			"stat_type": "upgrade_discount",
+			"stat_sub_type": "KZBHDes2",
+			"amount": 1,
+			"remove_on_battle_complete" : true,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "KZBHDes_3",
+			"stat_type": "upgrade_discount",
+			"stat_sub_type": "KZBHDes3",
+			"amount": 1,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "KZBHDes_4",
+			"stat_type": "upgrade_discount",
+			"stat_sub_type": "KZBHDes4",
+			"amount": 1,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "KZBHDes_5",
+			"stat_type": "upgrade_discount",
+			"stat_sub_type": "KZBHDes5",
+			"amount": 1,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "KZBHDes_6",
+			"stat_type": "upgrade_discount",
+			"stat_sub_type": "KZBHDes6",
+			"amount": 1,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+	  {
+         "id" : "KZBH_OnCritBuffDMGH50",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high", 
+         "amount" : 0.5,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "actorStatus",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "tagged"
+         }
+	  },
+	  {
+         "id" : "KZBH_OnCritBuffDMGL50",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low", 
+         "amount" : 0.5,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "actorStatus",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "tagged"
+         }
+	  },
+	  {
+         "id" : "KZBH_DMGH2First",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "damage_high", 
+         "amount" : 2,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "activated_first",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "KZBH_DMGL2First",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "damage_low", 
+         "amount" : 2,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "activated_first",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "KZBH_DMGH3First",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "damage_high", 
+         "amount" : 3,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "activated_first",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "KZBH_DMGL3First",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "damage_low", 
+         "amount" : 3,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "activated_first",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "KZBH_DMGH5First",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "damage_high", 
+         "amount" : 5,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "activated_first",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "KZBH_DMGL5First",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "damage_low", 
+         "amount" : 5,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "activated_first",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "KZBH_DMGH60VsTag",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high", 
+         "amount" : 0.6,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "actorStatus",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "tagged"
+         }
+	  },
+	  {
+         "id" : "KZBH_DMGL60VsTag",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low", 
+         "amount" : 0.6,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "actorStatus",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "tagged"
+         }
+	  },
+	  {
+         "id" : "KZBH_DMGH70VsTag",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high", 
+         "amount" : 0.7,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "actorStatus",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "tagged"
+         }
+	  },
+	  {
+         "id" : "KZBH_DMGL70VsTag",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low", 
+         "amount" : 0.7,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "actorStatus",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "tagged"
+         }
+	  },
+	  {
+         "id" : "KZBH_DMGH80VsTag",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high", 
+         "amount" : 0.8,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "actorStatus",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "tagged"
+         }
+	  },
+	  {
+         "id" : "KZBH_DMGL80VsTag",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low", 
+         "amount" : 0.8,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "actorStatus",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "tagged"
+         }
+	  },
+	  {
+         "id" : "KZBH_DMGH90VsTag",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high", 
+         "amount" : 0.9,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "actorStatus",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "tagged"
+         }
+	  },
+	  {
+         "id" : "KZBH_DMGL90VsTag",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low", 
+         "amount" : 0.9,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "actorStatus",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "tagged"
+         }
+	  },
+	  {
+         "id" : "KZBH_DMGH100VsTag",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high", 
+         "amount" : 1,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "actorStatus",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "tagged"
+         }
+	  },
+	  {
+         "id" : "KZBH_DMGL100VsTag",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low", 
+         "amount" : 1,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "actorStatus",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "tagged"
+         }
+	  },
+	  {
+         "id" : "KZBH_ACC25VsTag",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "attack_rating", 
+         "amount" : 0.25,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "actorStatus",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "tagged"
+         }
+	  },
+	  {
+         "id" : "KZBH_CRIT25VsTag",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "crit_chance", 
+         "amount" : 0.25,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "actorStatus",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "tagged"
+         }
+	  },
+	  {
+         "id" : "KZBH_ACC620DEAD",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "attack_rating", 
+         "amount" : 6.2,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "skill",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "finish_him"
+         }
+	  },
+	  {
+         "id" : "KZBH_ACC640DEAD",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "attack_rating", 
+         "amount" : 6.4,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "skill",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "finish_him"
+         }
+	  },
+	  {
+         "id" : "KZBH_ACC660DEAD",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "attack_rating", 
+         "amount" : 6.6,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "skill",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "finish_him"
+         }
+	  },
+	  {
+         "id" : "KZBH_ACC680DEAD",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "attack_rating", 
+         "amount" : 6.8,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "skill",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "finish_him"
+         }
+	  },
+	  {
+         "id" : "KZBH_ACC700DEAD",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "attack_rating", 
+         "amount" : 7.0,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "skill",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "finish_him"
+         }
+	  },
+	  {
+         "id" : "KZBH_PROTL40",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "protection_rating", 
+         "amount" : -0.4,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "KZBH_PROTL55",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "protection_rating", 
+         "amount" : -0.55,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "KZBH_PROTL70",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "protection_rating", 
+         "amount" : -0.7,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "KZBH_PROTL85",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "protection_rating", 
+         "amount" : -0.85,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "KZBH_PROTL100",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "protection_rating", 
+         "amount" : -1,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "KZBH_DODGEL40",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "defense_rating", 
+         "amount" : -0.4,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "KZBH_DODGEL55",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "defense_rating", 
+         "amount" : -0.55,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "KZBH_DODGEL70",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "defense_rating", 
+         "amount" : -0.7,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "KZBH_DODGEL85",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "defense_rating", 
+         "amount" : -0.85,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "KZBH_DODGEL100",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "defense_rating", 
+         "amount" : -1,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "KZBH_DODGEL100",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "defense_rating", 
+         "amount" : -1,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "KZBH_Stun500",
+         "stat_type" : "stun_chance",
+         "stat_sub_type" : "", 
+         "amount" : 5,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "KZBH_StunL500",
+         "stat_type" : "stun_chance",
+         "stat_sub_type" : "", 
+         "amount" : -5,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "KZBH_StunL1500VsStun",
+         "stat_type" : "stun_chance",
+         "stat_sub_type" : "", 
+         "amount" : -15,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "actorStatus",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "stunned"
+         }
+	  },
+	  {
+         "id" : "KZBH_DebuffL1000",
+         "stat_type" : "debuff_chance",
+         "stat_sub_type" : "", 
+         "amount" : -10,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "KZBH_Debuff2000OnStun",
+         "stat_type" : "debuff_chance",
+         "stat_sub_type" : "", 
+         "amount" : 20,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "is_actor_status",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "stunned"
+         }
+	  },
+	  {
+         "id" : "KZBH_Stun1000VsStun",
+         "stat_type" : "stun_chance",
+         "stat_sub_type" : "", 
+         "amount" : 10,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "actorStatus",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "stunned"
+         }
+	  },
+	  {
+         "id" : "KZBH_StrongPushVsStun",
+         "stat_type" : "move_chance",
+         "stat_sub_type" : "", 
+         "amount" : 100,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "actorStatus",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "stunned"
+         }
+	  },
+	  {
+         "id" : "KZBH_ACC620VsStun",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "attack_rating", 
+         "amount" : 6.2,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "actorStatus",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "stunned"
+         }
+	  },
+	  {
+         "id" : "KZBH_ACC640VsStun",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "attack_rating", 
+         "amount" : 6.4,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "actorStatus",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "stunned"
+         }
+	  },
+	  {
+         "id" : "KZBH_ACC660VsStun",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "attack_rating", 
+         "amount" : 6.6,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "actorStatus",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "stunned"
+         }
+	  },
+	  {
+         "id" : "KZBH_ACC680VsStun",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "attack_rating", 
+         "amount" : 6.8,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "actorStatus",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "stunned"
+         }
+	  },
+	  {
+         "id" : "KZBH_ACC700VsStun",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "attack_rating", 
+         "amount" : 7.0,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "actorStatus",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "stunned"
+         }
+	  },
+	  {
+         "id" : "KZBH_MoveRecL30",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "move", 
+         "amount" : -0.3,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "KZBH_MoveRecL35",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "move", 
+         "amount" : -0.35,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "KZBH_MoveRecL40",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "move", 
+         "amount" : -0.4,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "KZBH_MoveRecL45",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "move", 
+         "amount" : -0.45,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "KZBH_MoveRecL50",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "move", 
+         "amount" : -0.5,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "KZBH_StunRecL30",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "stun", 
+         "amount" : -0.3,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "KZBH_StunRecL35",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "stun", 
+         "amount" : -0.35,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "KZBH_StunRecL40",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "stun", 
+         "amount" : -0.4,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "KZBH_StunRecL45",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "stun", 
+         "amount" : -0.45,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "KZBH_StunRecL50",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "stun", 
+         "amount" : -0.5,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "KZBH_SPDL6",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "speed_rating", 
+         "amount" : -6,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "KZBH_SPDL7",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "speed_rating", 
+         "amount" : -7,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "KZBH_SPDL8",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "speed_rating", 
+         "amount" : -8,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "KZBH_SPDL9",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "speed_rating", 
+         "amount" : -9,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "KZBH_SPDL10",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "speed_rating", 
+         "amount" : -10,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  }
+   ]
+}

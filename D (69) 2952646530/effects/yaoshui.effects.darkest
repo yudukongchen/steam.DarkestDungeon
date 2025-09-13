@@ -1,0 +1,9 @@
+
+//shui_healstress_ruo
+effect: .name "healstress_shui_ruo" .target "performer" .item 1 .chance 100% .healstress 20
+
+//shui_HpHeal_ruo
+effect: .name "HPheal_shui_ruo" .target "performer" .item 1 .duration 1 .chance 100% .heal_percent 0.2 .dotHpHeal 3 .duration 3 .healstress 3.on_hit true .on_miss false .apply_once true .queue true
+
+//Wusan
+effect: .name "Wusan" .target "performer" .item 1 .chance 100% .buff_ids Wusan_xp .on_hit true .on_miss false .apply_once true .queue true

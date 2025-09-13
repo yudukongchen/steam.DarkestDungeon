@@ -1,0 +1,34 @@
+character_layout:
+    .palette_icon_pos 20 537
+	.base_stats_pos 340 68
+	.resistances_pos 550 -65
+	.combat_skill_grid_pos 550 469.5
+	.hero_pos 148 490
+	.hero_pips_pos 610 400
+	.target_pips_pos 917 400
+	.position_pips_title_pos 595 350
+	.target_pips_title_pos 1065 350
+	.equipment_pos 101 366
+	.previous_hero_pos 962 672
+    .next_hero_pos 1046 672
+	.close_pos 1100 18
+
+character_equipment_layout:
+	.trinkets_offset 295 -50
+
+character_focusgroup_rectangles:
+	.base_stats_pos -50 182
+	.base_stats_size 580 80
+    .base_highlight_pos 1 127
+	.equipment_pos 251 420
+	.equipment_size 244 175
+    .equipment_highlight_pos 302 353
+	.combat_skills_pos 550 470
+	.combat_skills_size 580 100
+    .combat_highlight_pos 552 351
+	.resistances_pos 550 177	
+	.resistances_size 580 90	
+    .resistances_highlight_pos 552 125	
+	.char_edit_pos 780 670
+	.char_edit_size 580 75
+    .char_edit_highlight_pos 20 20

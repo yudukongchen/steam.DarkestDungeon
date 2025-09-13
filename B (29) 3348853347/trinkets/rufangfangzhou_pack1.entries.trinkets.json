@@ -1,0 +1,102 @@
+{
+    "entries":
+    [
+        {
+            "id" : "Konggou",
+            "buffs" : 
+            [
+               "rffz_common_Guaijie_tooltip",
+               "A27B_Konggou_buff_1",
+               "rffz_Konggou_1_tooltip",
+               "rffz_Konggou_2_tooltip",
+               "rffz_Konggou_3_tooltip"
+            ],
+            "hero_class_requirements":
+            [
+            ],
+            "rarity" : "5STAR",
+            "visual_rarity" : "SHYNZ",
+            "price" : 5000,
+            "limit" : 1,
+            "origin_dungeon" : "",
+            "attack_skill_additional_effects":[
+               "A27B_Konggou_att1_1",
+               "A27B_Konggou_att1_2",
+               "A27B_Guaijie_Feature"
+            ]
+         },
+         {
+            "id" : "Fengwan",
+            "buffs" : 
+            [
+               "rffz_Fengwan_1_tooltip",
+               "A27B_Fengwan_buff_1_1",
+               "A27B_Fengwan_buff_1_2",
+               "A27B_Fengwan_buff_1_3",
+               "rffz_Fengwan_2_tooltip"
+            ],
+            "hero_class_requirements":
+            [
+            ],
+           
+            "rarity" : "5STAR",
+            "visual_rarity" : "SHYNZ",
+            "price" : 5000,
+            "limit" : 1,
+            "origin_dungeon" : "",
+            "attack_skill_additional_effects":[
+               "A27B_Fengwan_att1_1",
+               "A27B_Fengwan_att1_2"
+            ]
+         },
+         {
+            "id" : "Tifeng",
+            "buffs" : 
+            [
+               "rffz_Tifeng_1_tooltip",
+               "A27B_Tifeng_buff_1",
+               "A27B_Tifeng_buff_2",
+               "rffz_Tifeng_2_tooltip",
+               "rffz_Tifeng_tooltip"
+            ],
+            "hero_class_requirements":
+            [
+            ],
+            "rarity" : "6STAR",
+            "visual_rarity" : "SHYNZ",
+            "price" : 5000,
+            "limit" : 1,
+            "origin_dungeon" : "",
+            "attack_skill_additional_effects":
+            [
+               "A27B_Tifeng_att1_1",
+               "A27B_Tifeng_att1_2"
+            ]
+         },
+         {
+            "id" : "Chengshan",
+            "buffs" : 
+            [
+               "rffz_Chengshan_1_tooltip",
+               "rffz_Chengshan_2_tooltip",
+               "rffz_Chengshan_3_tooltip",
+               "rffz_Chengshan_tooltip",
+               "A27B_Chengshan_buff_1"
+            ],
+            "hero_class_requirements":
+            [
+            ],
+            "rarity" : "6STAR",
+            "visual_rarity" : "SHYNZ",
+            "price" : 5000,
+            "limit" : 1,
+            "origin_dungeon" : "",
+            "attack_skill_additional_effects":
+            [
+               "A27B_Chengshan_att1",
+               "A27B_Chengshan_att2_1",
+               "A27B_Chengshan_att2_2"
+            ]
+         }
+    ]
+}

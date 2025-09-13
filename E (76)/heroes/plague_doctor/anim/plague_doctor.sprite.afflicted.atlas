@@ -1,0 +1,27 @@
+
+plague_doctor.sprite.afflicted.png
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+afflicted
+  rotate: false
+  xy: 2, 2
+  size: 480, 700
+  orig: 480, 700
+  offset: 0, 0
+  index: -1
+background
+  rotate: false
+  xy: 2, 704
+  size: 1073, 902
+  orig: 1073, 902
+  offset: 0, 0
+  index: -1
+crown
+  rotate: false
+  xy: 1077, 1372
+  size: 295, 234
+  orig: 295, 234
+  offset: 0, 0
+  index: -1

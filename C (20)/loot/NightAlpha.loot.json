@@ -1,0 +1,88 @@
+{
+   "loot_tables" :
+   [
+      {
+         "id" : "AYAYA_ZY1",
+         "difficulty" : 0,
+         "dungeon" : "",
+         "entries" :
+         [
+            { "type" : "trinket", "chances" : 999, "data" : { "rarity" : "AYAYA_TriZY1" }},
+			{ "type" : "nothing", "chances" : 0, "data" : { }}
+         ]
+      },
+	  {
+         "id" : "NightAlpha_ZY1",
+         "difficulty" : 0,
+         "dungeon" : "",
+         "entries" :
+         [
+            { "type" : "trinket", "chances" : 999, "data" : { "rarity" : "NightAlpha_TriZY1" }},
+			{ "type" : "nothing", "chances" : 0, "data" : { }}
+         ]
+      },
+	  {
+         "id" : "NightAlpha_ZY2",
+         "difficulty" : 0,
+         "dungeon" : "",
+         "entries" :
+         [
+            { "type" : "table", "chances" : 10, "data" : { "table" : "C" }},
+			{ "type" : "table", "chances" : 10, "data" : { "table" : "G" }},
+			{ "type" : "table", "chances" : 10, "data" : { "table" : "COM_TREASURE_1" }}
+         ]
+      },
+	  {
+         "id" : "NightAlpha_ZY3",
+         "difficulty" : 0,
+         "dungeon" : "",
+         "entries" :
+         [
+            { "type" : "trinket", "chances" : 10, "data" : { "rarity" : "NightAlpha_TriZY2" }},
+			{ "type" : "trinket", "chances" : 10, "data" : { "rarity" : "NightAlpha_TriZY3" }},
+			{ "type" : "nothing", "chances" : 0, "data" : { }}
+         ]
+      },
+	  {
+         "id" : "NightAlpha_FOOD10",
+         "difficulty" : 0,
+         "dungeon" : "",
+         "entries" :
+         [
+            { "type" : "item", "chances" : 999, "data" : { "type" : "provision", "id" : "", "amount" : 10 }},
+			{ "type" : "nothing", "chances" : 0, "data" : { }}
+         ]
+      },
+	  {
+         "id" : "NightAlpha_NikesiYG",
+         "difficulty" : 0,
+         "dungeon" : "",
+         "entries" :
+         [
+            { "type" : "trinket", "chances" : 10, "data" : { "rarity" : "NightAlpha_StarnightYG" }},
+			{ "type" : "nothing", "chances" : 0, "data" : { }}
+         ]
+      },
+	  {
+         "id" : "NightAlpha_NikesiSY",
+         "difficulty" : 0,
+         "dungeon" : "",
+         "entries" :
+         [
+            { "type" : "trinket", "chances" : 10, "data" : { "rarity" : "NightAlpha_StarnightSY" }},
+			{ "type" : "trinket", "chances" : 1, "data" : { "rarity" : "NightAlpha_TriZY2" }},
+			{ "type" : "nothing", "chances" : 0, "data" : { }}
+         ]
+      },
+	  {
+         "id" : "NightAlpha_NikesiPX",
+         "difficulty" : 0,
+         "dungeon" : "",
+         "entries" :
+         [
+            { "type" : "trinket", "chances" : 10, "data" : { "rarity" : "NightAlpha_StarnightPX" }},
+			{ "type" : "nothing", "chances" : 0, "data" : { }}
+         ]
+      }
+   ]
+}

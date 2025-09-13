@@ -1,0 +1,2639 @@
+{
+    "entries":
+    [
+		{
+            "id": "NikesiKL1",
+            "update_duration_type": "after_turn_friendly",
+            "duration_elements": 
+            [
+                {
+                    "completion_chance": 0.0,
+                    "completion_effects":
+                    [
+
+                    ],
+                    "increment_effects":
+                    [
+                        "Nikesi_KillSelf"
+                    ]
+                },
+				{
+                    "completion_chance": 0.0,
+                    "completion_effects":
+                    [
+
+                    ],
+                    "increment_effects":
+                    [
+                        "Nikesi_KillSelf"
+                    ]
+                },
+				{
+                    "completion_chance": 0.0,
+                    "completion_effects":
+                    [
+
+                    ],
+                    "increment_effects":
+                    [
+                        "Nikesi_KillSelf"
+                    ]
+                },
+				{
+                    "completion_chance": 0.0,
+                    "completion_effects":
+                    [
+
+                    ],
+                    "increment_effects":
+                    [
+                        "Nikesi_KillSelf"
+                    ]
+                },
+                {
+                    "completion_chance": 1.00,
+                    "completion_effects":
+                    [
+                        "Nikesi_KillSelf"
+                    ],
+                    "increment_effects":
+                    []
+                }
+            ]
+        },
+		{
+            "id": "NikesiXK1",
+            "update_duration_type": "after_turn_attack" ,
+            "duration_elements": 
+            [
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Aegis",
+					"Nikesi Actor Selfheal 1"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Aegis",
+					"Nikesi Actor Selfheal 1"
+					]
+                },
+				{
+                    "completion_chance": 1.00,
+                    "completion_effects":
+                    [
+					"Nikesi Actor Aegis",
+					"Nikesi Actor Selfheal 1"
+					],
+                    "increment_effects":
+                    [  
+					
+					]
+                }
+            ]
+        },
+		{
+            "id": "NikesiRS1",
+            "update_duration_type": "after_turn_attack" ,
+            "duration_elements": 
+            [
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor MaxHPL025",
+					"Nikesi Actor 1Turn"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor MaxHPL025",
+					"Nikesi Actor 1Turn 50"
+					]
+                },
+				{
+                    "completion_chance": 1.00,
+                    "completion_effects":
+                    [
+					"Nikesi Actor MaxHPL025",
+					"Nikesi Actor 1Turn 30"
+					],
+                    "increment_effects":
+                    [  
+					
+					]
+                }
+            ]
+        },
+		{
+            "id": "NikesiJG1",
+            "update_duration_type": "after_turn_attack" ,
+            "duration_elements": 
+            [
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Groupheal 1"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Groupheal 1"
+					]
+                },
+				{
+                    "completion_chance": 1.00,
+                    "completion_effects":
+                    [
+					"Nikesi Actor Groupheal 1"
+					],
+                    "increment_effects":
+                    [  
+					
+					]
+                }
+            ]
+        },
+		{
+            "id": "NikesiBY1",
+            "update_duration_type": "after_turn_attack" ,
+            "duration_elements": 
+            [
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 1.00,
+                    "completion_effects":
+                    [
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					],
+                    "increment_effects":
+                    [  
+					
+					]
+                }
+            ]
+        },
+		{
+            "id": "NikesiBY2",
+            "update_duration_type": "after_turn_friendly" ,
+            "duration_elements": 
+            [
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [],
+                    "increment_effects":
+                    [  
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					]
+                },
+				{
+                    "completion_chance": 1.00,
+                    "completion_effects":
+                    [
+					"Nikesi Actor Unstealth",
+					"Nikesi Actor DMG10",
+					"Nikesi Actor MaxHPL20"
+					],
+                    "increment_effects":
+                    [  
+					
+					]
+                }
+            ]
+        }
+    ]
+}

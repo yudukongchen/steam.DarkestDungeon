@@ -1,0 +1,55 @@
+
+deovolente.sprite.attack_starfall.png
+size: 3897,1136
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Body
+  rotate: true
+  xy: 1868, 36
+  size: 1098, 1023
+  orig: 1098, 1023
+  offset: 0, 0
+  index: -1
+ButterFly
+  rotate: true
+  xy: 3744, 919
+  size: 215, 151
+  orig: 215, 151
+  offset: 0, 0
+  index: -1
+Ground
+  rotate: false
+  xy: 2, 34
+  size: 537, 96
+  orig: 537, 96
+  offset: 0, 0
+  index: -1
+LeftArm
+  rotate: false
+  xy: 862, 56
+  size: 391, 74
+  orig: 391, 74
+  offset: 0, 0
+  index: -1
+S
+  rotate: true
+  xy: 2893, 2
+  size: 1132, 849
+  orig: 1132, 849
+  offset: 0, 0
+  index: -1
+track1
+  rotate: false
+  xy: 2, 132
+  size: 1864, 1002
+  orig: 1864, 1002
+  offset: 0, 0
+  index: -1
+track2
+  rotate: false
+  xy: 541, 11
+  size: 319, 119
+  orig: 319, 119
+  offset: 0, 0
+  index: -1

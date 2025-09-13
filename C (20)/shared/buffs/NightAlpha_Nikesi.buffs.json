@@ -1,0 +1,790 @@
+{
+	"buffs": 
+	[
+		{
+         "id" : "Nikesi_DMGRecRanged",
+         "stat_type" : "damage_received_percent",
+         "stat_sub_type" : "", 
+         "amount" : -1,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "rangedonly",
+         "is_false_rule" : true,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Nikesi_ResStunL500",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "stun", 
+         "amount" : -5,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Nikesi_ResMoveL500",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "move", 
+         "amount" : -5,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Nikesi_ResBleedL500",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "bleed", 
+         "amount" : -5,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Nikesi_ResPoisonL500",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "poison", 
+         "amount" : -5,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Nikesi_ResDebuffL500",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "debuff", 
+         "amount" : -5,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 1,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Nikesi_ResStun500Nikesi",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "stun", 
+         "amount" : 5,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "monster_type_count_min",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 1,
+            "string" : "starnight"
+         }
+	  },
+	  {
+         "id" : "Nikesi_ResMove500Nikesi",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "move", 
+         "amount" : 5,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "monster_type_count_min",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 1,
+            "string" : "starnight"
+         }
+	  },
+	  {
+         "id" : "Nikesi_ResBleed500Nikesi",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "bleed", 
+         "amount" : 5,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "monster_type_count_min",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 1,
+            "string" : "starnight"
+         }
+	  },
+	  {
+         "id" : "Nikesi_ResPoison500Nikesi",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "poison", 
+         "amount" : 5,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "monster_type_count_min",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 1,
+            "string" : "starnight"
+         }
+	  },
+	  {
+         "id" : "Nikesi_ResDebuff500Nikesi",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "debuff", 
+         "amount" : 5,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "monster_type_count_min",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 1,
+            "string" : "starnight"
+         }
+	  },
+	  {
+         "id" : "Nikesi_DEF500Nikesi",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "defense_rating", 
+         "amount" : 5,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "monster_type_count_min",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 1,
+            "string" : "starnight"
+         }
+	  },
+	  {
+         "id" : "Nikesi_PROT500Nikesi",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "protection_rating", 
+         "amount" : 5,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "monster_type_count_min",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 1,
+            "string" : "starnight"
+         }
+	  },
+	  {
+         "id" : "Nikesi_PROTL500",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "protection_rating", 
+         "amount" : -5,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Nikesi_DEFL500",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "defense_rating", 
+         "amount" : -5,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Nikesi_DOT10",
+         "stat_type" : "stress_dot",
+         "stat_sub_type" : "",
+		 "has_description" : false,
+         "amount" : 10,
+         "duration" : 1,
+		 "duration_type" : "combat_end",
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid": false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "Nikesi_ResStun500OnGuard",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "stun", 
+         "amount" : 5,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "is_guarded",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Nikesi_ResMove500OnGuard",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "move", 
+         "amount" : 5,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "is_guarded",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Nikesi_ResDebuff500OnGuard",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "debuff", 
+         "amount" : 5,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "is_guarded",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Nikesi_IGNP",
+         "stat_type" : "ignore_protection",
+         "stat_sub_type" : "", 
+         "amount" : 1,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Nikesi_StunChance25",
+         "stat_type" : "stun_chance",
+         "stat_sub_type" : "", 
+         "amount" : 0.25,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Nikesi_MoveChance25",
+         "stat_type" : "move_chance",
+         "stat_sub_type" : "", 
+         "amount" : 0.25,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Nikesi_BleedChance25",
+         "stat_type" : "bleed_chance",
+         "stat_sub_type" : "", 
+         "amount" : 0.25,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Nikesi_PoisonChance25",
+         "stat_type" : "poison_chance",
+         "stat_sub_type" : "", 
+         "amount" : 0.25,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Nikesi_DebuffChance25",
+         "stat_type" : "debuff_chance",
+         "stat_sub_type" : "", 
+         "amount" : 0.25,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Nikesi_BleedAmount25",
+         "stat_type" : "hp_dot_bleed_amount_percent",
+         "stat_sub_type" : "", 
+         "amount" : 0.25,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Nikesi_PoisonAmount25",
+         "stat_type" : "hp_dot_poison_amount_percent",
+         "stat_sub_type" : "", 
+         "amount" : 0.25,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Nikesi_MaxHpL20",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "max_hp", 
+         "amount" : -0.20,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Nikesi_MaxHpL025",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "max_hp", 
+         "amount" : -0.025,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Nikesi_ACC25",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "attack_rating", 
+         "amount" : 0.25,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Nikesi_ACC50",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "attack_rating", 
+         "amount" : 0.50,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Nikesi_NoMeleeH",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high", 
+         "amount" : -999,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "meleeonly",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Nikesi_NoMeleeL",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low", 
+         "amount" : -999,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "meleeonly",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+			"id": "Nikesi_LightDes1",
+			"stat_type": "upgrade_discount",
+			"stat_sub_type": "LightDes1",
+			"amount": 1,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "Nikesi_LightDes2",
+			"stat_type": "upgrade_discount",
+			"stat_sub_type": "LightDes2",
+			"amount": 1,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "Nikesi_LightDes3",
+			"stat_type": "upgrade_discount",
+			"stat_sub_type": "LightDes3",
+			"amount": 1,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "Nikesi_LightDes4",
+			"stat_type": "upgrade_discount",
+			"stat_sub_type": "LightDes4",
+			"amount": 1,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "Nikesi_LightDes5",
+			"stat_type": "upgrade_discount",
+			"stat_sub_type": "LightDes5",
+			"amount": 1,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "Nikesi_LightDes6",
+			"stat_type": "upgrade_discount",
+			"stat_sub_type": "LightDes6",
+			"amount": 1,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "Nikesi_LightDes7",
+			"stat_type": "upgrade_discount",
+			"stat_sub_type": "LightDes7",
+			"amount": 1,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "Nikesi_LightDes8",
+			"stat_type": "upgrade_discount",
+			"stat_sub_type": "LightDes8",
+			"amount": 1,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "Nikesi_LightDes9",
+			"stat_type": "upgrade_discount",
+			"stat_sub_type": "LightDes9",
+			"amount": 1,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "Nikesi_LightDes10",
+			"stat_type": "upgrade_discount",
+			"stat_sub_type": "LightDes10",
+			"amount": 1,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "Nikesi_LightDes11",
+			"stat_type": "upgrade_discount",
+			"stat_sub_type": "LightDes11",
+			"amount": 1,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "Nikesi_LightDes12",
+			"stat_type": "upgrade_discount",
+			"stat_sub_type": "LightDes12",
+			"amount": 1,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "Nikesi_LightDes13",
+			"stat_type": "upgrade_discount",
+			"stat_sub_type": "LightDes13",
+			"amount": 1,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "Nikesi_LightDes14",
+			"stat_type": "upgrade_discount",
+			"stat_sub_type": "LightDes14",
+			"amount": 1,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "Nikesi_LightDes15",
+			"stat_type": "upgrade_discount",
+			"stat_sub_type": "LightDes15",
+			"amount": 1,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "Nikesi_Fantan1",
+			"stat_type": "damage_reflect_percent",
+			"stat_sub_type": "",
+			"amount": 2,
+			"has_description" : false,
+			"remove_if_not_active": false,
+			"is_clear_debuff_valid" : false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "Nikesi_DMGRecL50",
+			"stat_type": "damage_received_percent",
+			"stat_sub_type": "",
+			"amount": -0.5,
+			"has_description" : false,
+			"remove_if_not_active": false,
+			"is_clear_debuff_valid" : false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "Nikesi_SPD999",
+			"stat_type": "combat_stat_add",
+			"stat_sub_type": "speed_rating",
+			"amount": 999,
+			"has_description" : false,
+			"remove_if_not_active": false,
+			"is_clear_debuff_valid" : false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+         "id" : "Nikesi_DisBleed",
+         "stat_type" : "disable_combat_skill_attribute",
+         "stat_sub_type" : "bleed",
+         "amount" : 1,
+		 "has_description" : false,
+		 "is_clear_debuff_valid" : false,
+         "remove_if_not_active" : false,
+		 "remove_on_battle_complete" : true,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  }
+	]
+}

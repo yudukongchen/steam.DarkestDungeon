@@ -1,0 +1,29 @@
+{
+    "event_guid_overrides":
+    [
+	
+        {"event_id": "event:/char/ally/Shu_Shu_Skill_1",                   "guid_override":"{73d65fe5-b295-496f-87a9-b7abfe88ac04}"},
+        {"event_id": "event:/char/ally/Shu_Shu_Skill_1_miss",                   "guid_override":"{3ec7765c-94cf-412a-b2bc-59c224eebdfe}"},
+		{"event_id": "event:/char/ally/Shu_Shu_Skill_2",                   "guid_override":"{dec72a23-b112-4cb0-8823-a7ecb9458f76}"},
+        {"event_id": "event:/char/ally/Shu_Shu_Skill_2_miss",                   "guid_override":"{7135a2ad-905c-4797-8e5c-c606cd889c77}"},
+		{"event_id": "event:/char/ally/Shu_Shu_Skill_3",                   "guid_override":"{450dce0c-c7dd-4a4d-b8d4-08f55f49a0ab}"},
+		{"event_id": "event:/char/ally/Shu_Shu_Skill_3_miss",                   "guid_override":"{c6dbed92-ea35-4cc5-8d23-07d63836f5f6}"},
+		{"event_id": "event:/char/ally/Shu_Shu_Skill_4",                   "guid_override":"{6d5bf1d8-68cf-4046-99f8-09953bda3c35}"},
+		{"event_id": "event:/char/ally/Shu_Shu_Skill_4_miss",                   "guid_override":"{d924d2a6-e836-4967-9131-d8b6a2e7b596}"},
+		{"event_id": "event:/char/ally/Shu_Shu_Skill_5",                   "guid_override":"{29b71e28-d815-412b-92d3-168236bb31eb}"},
+		{"event_id": "event:/char/ally/Shu_Shu_Skill_5_miss",                   "guid_override":"{7fea7174-4c36-4e7a-9d6b-8b0c741f8717}"},
+		{"event_id": "event:/char/ally/Shu_Shu_Skill_6",                   "guid_override":"{2d90298f-d714-45c6-8157-063dcedd1c33}"},
+		{"event_id": "event:/char/ally/Shu_Shu_Skill_6_miss",                   "guid_override":"{caeb2916-b476-4668-ac87-fb435334c3cb}"},
+		{"event_id": "event:/char/ally/Shu_Shu_Skill_7",                   "guid_override":"{5e6623fb-aca8-403f-878e-d3ec341fac95}"},
+		{"event_id": "event:/char/ally/Shu_Shu_Skill_7_miss",                   "guid_override":"{210701ee-7cd9-41ab-8bb7-8d4ec93dc77b}"},
+		
+		{"event_id": "event:/char/ally/Shu_riposte1",	"guid_override":"{d9c91787-8c9f-4679-b616-9f97d2e6d519}"},
+		{"event_id": "event:/char/ally/Shu_riposte1_miss",	"guid_override":"{d9c91787-8c9f-4679-b616-9f97d2e6d519}"},
+
+	    {"event_id": "event:/camp/skill/Shu_1",                   "guid_override":"{6eb5dc35-63cc-41ac-8b26-04e546fb3ace}"},
+		{"event_id": "event:/camp/skill/Shu_2",                   "guid_override":"{d5ae5f04-aecc-4a9d-97d6-cf2ad31093d9}"},
+		{"event_id": "event:/camp/skill/Shu_3",                   "guid_override":"{34b26451-533d-4b02-ac10-1cd535ccc5a4}"},
+		{"event_id": "event:/camp/skill/Shu_4",                   "guid_override":"{a63b78d6-b682-418e-9761-b607a402789e}"}
+		
+    ]
+}

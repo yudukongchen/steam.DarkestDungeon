@@ -1,0 +1,20 @@
+
+crusader.sprite.investigate.png
+size: 1237,1182
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+IF
+  rotate: true
+  xy: 2, 2
+  size: 1178, 1168
+  orig: 1178, 1168
+  offset: 0, 0
+  index: -1
+shadow
+  rotate: true
+  xy: 1172, 826
+  size: 354, 63
+  orig: 354, 63
+  offset: 0, 0
+  index: -1

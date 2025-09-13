@@ -1,0 +1,195 @@
+
+-------------------------------------------------------------------------------
+Parsing project file - E:\a\steam\steamapps\common\DarkestDungeon\mods\111gele\project.xml
+Mod Data Directory = E:/a/steam/steamapps/common/DarkestDungeon/mods/111gele/
+
+-------------------------------------------------------------------------------
+Processing Map Files files...
+
+-------------------------------------------------------------------------------
+Running Localization...
+Parsing localization/ji_er.string_table.xml
+
+Building Languages
+
++++++++++++++++++++++++++++++++++++++++++
+Error english - str_quirk_description_gele_quirk_3
+----------
+Malformed input (%
+Scout chance+15%
+Trap disarm+20%)
+----------
+----------
+Malformed input (%
+Trap disarm+20%)
+----------
+----------
+Extraordinary intelligence, she can perceive more than others.
+Accuracy+5%
+Scout chance+15%
+Trap disarm+20%
+String has input parameters and single '%'. This will crash the game if used in a format string
+----------
+
++++++++++++++++++++++++++++++++++++++++++
+Error schinese - str_quirk_description_gele_quirk_3
+----------
+Malformed input (%
+侦察概率+15%
+解除陷阱概率+20%)
+----------
+----------
+Malformed input (%
+解除陷阱概率+20%)
+----------
+----------
+超凡的智慧，她能洞察更多一般人所无法洞察之事
+基础精准+5%
+侦察概率+15%
+解除陷阱概率+20%
+String has input parameters and single '%'. This will crash the game if used in a format string
+----------
+Exporting .loc2 files
+
+-------------------------------------------------------------------------------
+Searching for preview icon file E:/a/steam/steamapps/common/DarkestDungeon/mods/111gele/preview_icon.png...FOUND!
+<UploadMode> - Set to direct_upload
+
+
+-------------------------------------------------------------------------------
+Modded files...
+
+heroes/ji_er/ji_er_A/anim/ji_er.sprite.afflicted.png
+heroes/ji_er/ji_er_A/anim/ji_er.sprite.atkc.png
+heroes/ji_er/ji_er_A/anim/ji_er.sprite.atkii.png
+heroes/ji_er/ji_er_A/anim/ji_er.sprite.atkw.png
+heroes/ji_er/ji_er_A/anim/ji_er.sprite.attack_axe.png
+heroes/ji_er/ji_er_A/anim/ji_er.sprite.attack_hook.png
+heroes/ji_er/ji_er_A/anim/ji_er.sprite.attack_point.png
+heroes/ji_er/ji_er_A/anim/ji_er.sprite.attack_punch.png
+heroes/ji_er/ji_er_A/anim/ji_er.sprite.attack_throw.png
+heroes/ji_er/ji_er_A/anim/ji_er.sprite.camp.png
+heroes/ji_er/ji_er_A/anim/ji_er.sprite.combat.png
+heroes/ji_er/ji_er_A/anim/ji_er.sprite.defend.png
+heroes/ji_er/ji_er_A/anim/ji_er.sprite.heroic.png
+heroes/ji_er/ji_er_A/anim/ji_er.sprite.idle.png
+heroes/ji_er/ji_er_A/anim/ji_er.sprite.investigate.png
+heroes/ji_er/ji_er_A/anim/ji_er.sprite.tranfx.png
+heroes/ji_er/ji_er_A/anim/ji_er.sprite.walk.png
+heroes/ji_er/ji_er_C/anim/ji_er.sprite.afflicted.png
+heroes/ji_er/ji_er_C/anim/ji_er.sprite.atkc.png
+heroes/ji_er/ji_er_C/anim/ji_er.sprite.atkii.png
+heroes/ji_er/ji_er_C/anim/ji_er.sprite.atkw.png
+heroes/ji_er/ji_er_C/anim/ji_er.sprite.attack_axe.png
+heroes/ji_er/ji_er_C/anim/ji_er.sprite.attack_hook.png
+heroes/ji_er/ji_er_C/anim/ji_er.sprite.attack_point.png
+heroes/ji_er/ji_er_C/anim/ji_er.sprite.attack_punch.png
+heroes/ji_er/ji_er_C/anim/ji_er.sprite.attack_throw.png
+heroes/ji_er/ji_er_C/anim/ji_er.sprite.camp.png
+heroes/ji_er/ji_er_C/anim/ji_er.sprite.combat.png
+heroes/ji_er/ji_er_C/anim/ji_er.sprite.defend.png
+heroes/ji_er/ji_er_C/anim/ji_er.sprite.heroic.png
+heroes/ji_er/ji_er_C/anim/ji_er.sprite.idle.png
+heroes/ji_er/ji_er_C/anim/ji_er.sprite.investigate.png
+heroes/ji_er/ji_er_C/anim/ji_er.sprite.tranfx.png
+heroes/ji_er/ji_er_C/anim/ji_er.sprite.walk.png
+heroes/ji_er/ji_er_D/anim/ji_er.sprite.afflicted.png
+heroes/ji_er/ji_er_D/anim/ji_er.sprite.atkc.png
+heroes/ji_er/ji_er_D/anim/ji_er.sprite.atkii.png
+heroes/ji_er/ji_er_D/anim/ji_er.sprite.atkw.png
+heroes/ji_er/ji_er_D/anim/ji_er.sprite.attack_axe.png
+heroes/ji_er/ji_er_D/anim/ji_er.sprite.attack_hook.png
+heroes/ji_er/ji_er_D/anim/ji_er.sprite.attack_point.png
+heroes/ji_er/ji_er_D/anim/ji_er.sprite.attack_punch.png
+heroes/ji_er/ji_er_D/anim/ji_er.sprite.attack_throw.png
+heroes/ji_er/ji_er_D/anim/ji_er.sprite.camp.png
+heroes/ji_er/ji_er_D/anim/ji_er.sprite.combat.png
+heroes/ji_er/ji_er_D/anim/ji_er.sprite.defend.png
+heroes/ji_er/ji_er_D/anim/ji_er.sprite.heroic.png
+heroes/ji_er/ji_er_D/anim/ji_er.sprite.idle.png
+heroes/ji_er/ji_er_D/anim/ji_er.sprite.investigate.png
+heroes/ji_er/ji_er_D/anim/ji_er.sprite.tranfx.png
+heroes/ji_er/ji_er_D/anim/ji_er.sprite.walk.png
+campaign/town/town_event/town_event.image_First_ji_er.png
+heroes/ji_er/anim/ji_er.sprite.afflicted.atlas
+heroes/ji_er/anim/ji_er.sprite.afflicted.skel
+heroes/ji_er/anim/ji_er.sprite.atkc.atlas
+heroes/ji_er/anim/ji_er.sprite.atkc.skel
+heroes/ji_er/anim/ji_er.sprite.atkii.atlas
+heroes/ji_er/anim/ji_er.sprite.atkii.skel
+heroes/ji_er/anim/ji_er.sprite.atkw.atlas
+heroes/ji_er/anim/ji_er.sprite.atkw.skel
+heroes/ji_er/anim/ji_er.sprite.attack_axe.atlas
+heroes/ji_er/anim/ji_er.sprite.attack_axe.skel
+heroes/ji_er/anim/ji_er.sprite.attack_hook.atlas
+heroes/ji_er/anim/ji_er.sprite.attack_hook.json
+heroes/ji_er/anim/ji_er.sprite.attack_hook.skel
+heroes/ji_er/anim/ji_er.sprite.attack_point.atlas
+heroes/ji_er/anim/ji_er.sprite.attack_point.skel
+heroes/ji_er/anim/ji_er.sprite.attack_punch.atlas
+heroes/ji_er/anim/ji_er.sprite.attack_punch.json
+heroes/ji_er/anim/ji_er.sprite.attack_punch.skel
+heroes/ji_er/anim/ji_er.sprite.attack_throw.atlas
+heroes/ji_er/anim/ji_er.sprite.attack_throw.json
+heroes/ji_er/anim/ji_er.sprite.attack_throw.skel
+heroes/ji_er/anim/ji_er.sprite.camp.atlas
+heroes/ji_er/anim/ji_er.sprite.camp.skel
+heroes/ji_er/anim/ji_er.sprite.combat.atlas
+heroes/ji_er/anim/ji_er.sprite.combat.json
+heroes/ji_er/anim/ji_er.sprite.combat.skel
+heroes/ji_er/anim/ji_er.sprite.defend.atlas
+heroes/ji_er/anim/ji_er.sprite.defend.skel
+heroes/ji_er/anim/ji_er.sprite.heroic.atlas
+heroes/ji_er/anim/ji_er.sprite.heroic.skel
+heroes/ji_er/anim/ji_er.sprite.idle.atlas
+heroes/ji_er/anim/ji_er.sprite.idle.skel
+heroes/ji_er/anim/ji_er.sprite.investigate.atlas
+heroes/ji_er/anim/ji_er.sprite.investigate.skel
+heroes/ji_er/anim/ji_er.sprite.tranfx.atlas
+heroes/ji_er/anim/ji_er.sprite.tranfx.skel
+heroes/ji_er/anim/ji_er.sprite.walk.atlas
+heroes/ji_er/anim/ji_er.sprite.walk.skel
+heroes/ji_er/fx/ji_er.sprite.atkcfx.atlas
+heroes/ji_er/fx/ji_er.sprite.atkcfx.png
+heroes/ji_er/fx/ji_er.sprite.atkcfx.skel
+heroes/ji_er/fx/ji_er.sprite.atkifx.atlas
+heroes/ji_er/fx/ji_er.sprite.atkifx.png
+heroes/ji_er/fx/ji_er.sprite.atkifx.skel
+heroes/ji_er/fx/ji_er.sprite.atkiiifx.atlas
+heroes/ji_er/fx/ji_er.sprite.atkiiifx.png
+heroes/ji_er/fx/ji_er.sprite.atkiiifx.skel
+heroes/ji_er/fx/ji_er.sprite.atkiitfx.atlas
+heroes/ji_er/fx/ji_er.sprite.atkiitfx.png
+heroes/ji_er/fx/ji_er.sprite.atkiitfx.skel
+heroes/ji_er/fx/ji_er.sprite.atkmfx.atlas
+heroes/ji_er/fx/ji_er.sprite.atkmfx.png
+heroes/ji_er/fx/ji_er.sprite.atkmfx.skel
+heroes/ji_er/fx/ji_er.sprite.atkvfx.atlas
+heroes/ji_er/fx/ji_er.sprite.atkvfx.png
+heroes/ji_er/fx/ji_er.sprite.atkvfx.skel
+heroes/ji_er/fx/ji_er.sprite.collect_bounty.atlas
+heroes/ji_er/fx/ji_er.sprite.collect_bounty.png
+heroes/ji_er/fx/ji_er.sprite.collect_bounty.skel
+heroes/ji_er/fx/ji_er.sprite.spawn.atlas
+heroes/ji_er/fx/ji_er.sprite.spawn.png
+heroes/ji_er/fx/ji_er.sprite.spawn.skel
+heroes/ji_er/fx/ji_er.sprite.target_tag.atlas
+heroes/ji_er/fx/ji_er.sprite.target_tag.png
+heroes/ji_er/fx/ji_er.sprite.target_tag.skel
+heroes/ji_er/icons_equip/eqp_armour_0.png
+heroes/ji_er/icons_equip/eqp_armour_1.png
+heroes/ji_er/icons_equip/eqp_armour_2.png
+heroes/ji_er/icons_equip/eqp_armour_3.png
+heroes/ji_er/icons_equip/eqp_armour_4.png
+heroes/ji_er/icons_equip/eqp_weapon_0.png
+heroes/ji_er/icons_equip/eqp_weapon_1.png
+heroes/ji_er/icons_equip/eqp_weapon_2.png
+heroes/ji_er/icons_equip/eqp_weapon_3.png
+heroes/ji_er/icons_equip/eqp_weapon_4.png
+heroes/ji_er/ji_er_A/ji_er_portrait_roster.png
+heroes/ji_er/ji_er_C/ji_er_portrait_roster.png
+heroes/ji_er/ji_er_D/ji_er_portrait_roster.png
+monsters/ji_er_Loot/anim/ji_er_Loot.sprite.combat.atlas
+monsters/ji_er_Loot/anim/ji_er_Loot.sprite.combat.png
+monsters/ji_er_Loot/anim/ji_er_Loot.sprite.combat.skel
+monsters/ji_er_Loot/anim/ji_er_Loot.sprite.defend.atlas

@@ -1,0 +1,103 @@
+//Genral Class
+effect: .name "A27B_Guaijie_Feature" .target "performer" .curio_result_type "negative" .chance 100% .health_damage 1 .on_hit true .on_miss false .apply_once true .queue true .has_description false 
+
+//空构
+effect: .name "A27B_Konggou_att1_1" .target "target" .curio_result_type "negative" .chance 100% .buff_ids A27B_Konggou_att_buff_2 .duration 2 .on_hit true .on_miss false .apply_once true .queue true .has_description false
+effect: .name "A27B_Konggou_att1_2" .target "performer" .curio_result_type "positive" .chance 100% .buff_ids A27B_Konggou_att_buff_1_1 A27B_Konggou_att_buff_1_2 .duration 2 .on_hit true .on_miss false .apply_once true .queue true .has_description false
+
+//风丸
+effect: .name "A27B_Fengwan_att1_1" .target "performer" .curio_result_type "positive" .chance 100% .dotHpHeal 2 .duration 5 .on_hit true .on_miss false .apply_once true .queue true .has_description false
+effect: .name "A27B_Fengwan_att1_2" .target "performer" .curio_result_type "positive" .chance 100% .buff_ids A27B_Fengwan_buff_2_2 .duration 2 .on_hit true .on_miss true .apply_once true .queue true
+
+//提丰
+effect: .name "A27B_Tifeng_att1_1" .target "target" .curio_result_type "negative" .chance 100% .health_damage 10 .on_hit true .on_miss false .apply_once true .queue true .has_description false
+effect: .name "A27B_Tifeng_att1_2" .target "target" .curio_result_type "negative" .chance 250% .stun 1 .on_hit true .on_miss false .apply_once true .queue true .has_description false
+
+//澄闪
+effect: .name "A27B_Chengshan_att1" .target "target" .curio_result_type "positive" .chance 100% .tag 1 .duration 5 .on_hit true .on_miss false .apply_once true .queue true .has_description false
+effect: .name "A27B_Chengshan_att2_1" .target "target" .curio_result_type "negative" .chance 100% .health_damage 5 .on_hit true .on_miss false .apply_once true .queue true .has_description false
+effect: .name "A27B_Chengshan_att2_2" .target "target_group" .curio_result_type "negative" .chance 30% .health_damage 10 .on_hit true .on_miss false .apply_once true .queue true .has_description false
+
+//斥罪
+effect: .name "A27B_Chizui_att1_1" .target "performer" .curio_result_type "positive" .chance 100% .heal_percent 0.20 .on_hit true .on_miss false .apply_once true .queue true .has_description false
+effect: .name "A27B_Chizui_att1_2" .target "performer" .curio_result_type "positive" .chance 100% .buff_ids A27B_Chizui_att_buff_1 .on_hit true .on_miss false .buff_duration_type combat_end .duration 1 .apply_once true .queue true .has_description false
+
+//泥岩
+effect: .name "A27B_Niyan_rip1" .target "performer" .curio_result_type "positive" .chance 100% .heal_percent 0.20 .on_hit true .on_miss true .apply_once true .queue true .has_description false
+effect: .name "A27B_Niyan_rip2" .target "target_group" .curio_result_type "positive" .chance 100% .health_damage 3 .on_hit true .on_miss true .apply_once true .has_description false
+
+//桑葚
+effect: .name "A27B_Sangshen_att1" .target "performer_group" .curio_result_type "positive" .chance 100% .buff_ids A27B_Sangshen_att_buff_1_1 .duration 3 .on_hit true .on_miss true .has_description false
+effect: .name "A27B_Sangshen_att2" .target "performer_group" .curio_result_type "positive" .chance 100% .buff_ids A27B_Sangshen_att_buff_1_2 .duration 3 .on_hit true .on_miss true .has_description false
+effect: .name "A27B_Sangshen_att3" .target "performer_group" .curio_result_type "positive" .chance 100% .buff_ids A27B_Sangshen_att_buff_1_3 .duration 3 .on_hit true .on_miss true .has_description false
+effect: .name "A27B_Sangshen_att4" .target "performer_group" .curio_result_type "positive" .chance 100% .buff_ids A27B_Sangshen_att_buff_1_4 .duration 3 .on_hit true .on_miss true .has_description false
+effect: .name "A27B_Sangshen_att5" .target "performer_group" .curio_result_type "positive" .chance 100% .clear_debuff 1 .on_hit true .on_miss true .apply_once true .queue false .has_description false
+effect: .name "A27B_Sangshen_att6" .target "performer_group" .curio_result_type "positive" .chance 100% .dotHpHeal 2 .duration 2 .on_hit true .on_miss true .apply_once true .queue true .has_description false
+
+//纯烬艾雅法拉
+effect: .name "A27B_CJAiyafala_att1" .target "performer_group" .curio_result_type "positive" .chance 100% .buff_ids A27B_CJAiyafala_att_buff_1_1 .duration 3 .on_hit true .on_miss true .has_description false
+effect: .name "A27B_CJAiyafala_att2" .target "performer_group" .curio_result_type "positive" .chance 100% .buff_ids A27B_CJAiyafala_att_buff_1_2 .duration 3 .on_hit true .on_miss true .has_description false
+effect: .name "A27B_CJAiyafala_att3" .target "performer_group" .curio_result_type "positive" .chance 100% .buff_ids A27B_CJAiyafala_att_buff_1_3 .duration 3 .on_hit true .on_miss true .has_description false
+effect: .name "A27B_CJAiyafala_att4" .target "performer_group" .curio_result_type "positive" .chance 100% .buff_ids A27B_CJAiyafala_att_buff_1_4 .duration 3 .on_hit true .on_miss true .has_description false
+effect: .name "A27B_CJAiyafala_att5" .target "performer_group" .curio_result_type "positive" .chance 100% .healstress 6 .on_hit true .on_miss true .apply_once true .queue true .has_description false
+effect: .name "A27B_CJAiyafala_att6" .target "performer_group" .curio_result_type "positive" .chance 100% .heal 4 .on_hit true .on_miss true .apply_once true .queue true .has_description false
+effect: .name "A27B_CJAiyafala_att7" .target "performer_group" .curio_result_type "positive" .chance 100% .dotHpHeal 2 .duration 1 .on_hit true .on_miss true .apply_once true .queue true .has_description false
+
+//能天使
+effect: .name "A27B_Nengtianshi_att1" .target "performer" .curio_result_type "negative" .chance 90% .buff_ids A27B_Nengtianshi_att_buff_1_1 A27B_Nengtianshi_att_buff_1_2 .duration 3 .on_hit true .on_miss true .apply_once true .queue true .has_description false
+effect: .name "A27B_Nengtianshi_att2" .target "performer" .curio_result_type "positive" .chance 40% .initiative_change 1 .on_hit true .on_miss false .apply_once true .queue false .has_description false
+
+//蓝毒
+effect: .name "A27B_Landu_att1" .target "target" .curio_result_type "negative" .chance 100% .dotPoison 3 .duration 3 .on_hit true .on_miss false .apply_once true .queue true .has_description false
+
+//忍冬
+effect: .name "Rendong_att1" .target "target" .curio_result_type "negative" .chance 115% .stun 1 .on_hit true .on_miss false .apply_once false .queue true .has_description true
+effect: .name "Rendong_att2" .target "target" .curio_result_type "negative" .chance 120% .buff_ids SPDD_100 .duration 3 .on_hit true .on_miss false .apply_once false .queue true
+effect: .name "Rendong_rip1" .target "target" .curio_result_type "negative" .chance 100% .stun 1 .on_hit true .on_miss false .apply_once false .queue true .has_description true
+
+//铃兰
+effect: .name "Linglan_att1" .target "performer_group" .curio_result_type "positive" .chance 100% .clearDotStress 1 .on_hit true .on_miss true .apply_once true .queue false .has_description false
+effect: .name "Linglan_att2" .target "performer_group" .curio_result_type "positive" .chance 100% .dotHpHeal 1 .duration 3 .on_hit true .on_miss true .apply_once true .queue true
+effect: .name "Linglan_att3" .target "target" .curio_result_type "negative" .chance 220% .buff_ids SPDD_5 .duration 2 .on_hit true .on_miss false .apply_once false .queue true
+effect: .name "Linglan_att4" .target "target" .curio_result_type "negative" .chance 220% .buff_ids DMGR_30 .duration 3 .on_hit true .on_miss false .apply_once false .queue true
+
+//夕
+effect: .name "Xi_att1" .target "performer" .curio_result_type "positive" .item 1 .chance 100% .buff_ids "DMGL_001" .buff_source_type "bsrc_item" .apply_once true .on_hit true .on_miss false .quene true
+effect: .name "Xi_att2" .target "performer" .curio_result_type "positive" .item 1 .chance 100% .buff_ids "DMGH_001" .buff_source_type "bsrc_item" .apply_once true .on_hit true .on_miss false .quene true
+effect: .name "Xi_kill_1" .target "performer" .curio_result_type "positive" .item 1 .chance 300% .buff_ids "DMGL_003" .buff_source_type "bsrc_item" .apply_once true .on_hit true .on_miss false .quene true
+effect: .name "Xi_kill_2" .target "performer" .curio_result_type "positive" .item 1 .chance 300% .buff_ids "DMGH_003" .buff_source_type "bsrc_item" .apply_once true .on_hit true .on_miss false .quene true
+
+//黍
+effect: .name "Shu_fri1" .target "target" .curio_result_type "positive" .chance 100% .heal_percent 0.05 .on_hit true .on_miss true .apply_once false .queue true
+effect: .name "Shu_fri2" .target "target" .curio_result_type "positive" .chance 100% .dotHpHeal 5 .duration 1 .on_hit true .on_miss true .apply_once false .queue true
+effect: .name "Shu_fri3" .target "target" .curio_result_type "positive" .chance 300% .buff_ids "DMGA_10" .duration 5 .on_hit true .on_miss false .apply_once false
+effect: .name "Shu_fri4" .target "target_group" .chance 10000% .disease quirks_Xiezhen16 .on_hit true .on_miss false .queue true .has_description false .apply_once true
+
+//歌蕾蒂娅
+effect: .name "Geleidiya_att1" .target "target" .pull 2 .chance 150% .on_hit true .on_miss false .can_apply_on_death true
+effect: .name "Geleidiya_att2" .target "target" .curio_result_type "negative" .chance 100% .health_damage 2 .on_hit true .on_miss false .apply_once false .queue true
+effect: .name "Geleidiya_att3" .target "performer" .chance 10% .disease quirks_Xiezhen18 .on_hit true .on_miss false .queue true .has_description false .apply_once true
+
+//刺玫
+effect: .name "Cimei_att1" .target "performer" .curio_result_type "positive" .chance 100% .heal 3 .on_hit true .on_miss false .apply_once false .queue true
+effect: .name "Cimei_att2" .target "performer_group_other" .curio_result_type "positive" .guard 1 .on_hit true .on_miss true .apply_once true .duration 2 .queue true .has_description false
+effect: .name "Cimei_heal" .target "performer" .chance 75% .heal 3 .on_hit true .on_miss false .apply_once true .has_description false
+
+//莎草
+effect: .name "Suocao_fri1" .target "target" .curio_result_type "positive" .chance 100% .heal 3 .on_hit true .on_miss true .apply_once false .queue true
+effect: .name "Suocao_fri2" .target "target" .curio_result_type "positive" .chance 100% .dotHpHeal 1 .duration 2 .on_hit true .on_miss true .apply_once false .queue true
+effect: .name "Suocao_fri3" .target "target" .curio_result_type "positive" .chance 100% .cure_bleed 1 .on_hit true .on_miss true .apply_once false .queue false .has_description false
+effect: .name "Suocao_fri4" .target "target" .curio_result_type "positive" .chance 100% .cure_poison 1 .on_hit true .on_miss true .apply_once false .queue false .has_description false
+
+//特蕾西娅
+effect: .name "Teleixiya_guard" .target "performer_group_other" .chance 70% .health_damage_blocks 1 .on_hit true .on_miss false .apply_once true .queue true .has_description false
+effect: .name "Teleixiya_heal" .target "performer_group_other" .curio_result_type "positive" .chance 100% .heal_percent 0.05 .on_hit true .on_miss false .apply_once true .queue true .has_description false
+effect: .name "Teleixiya_fri1" .target "target_group" .curio_result_type "positive" .chance 100% .buff_ids DMGL_2 .duration 3 .on_hit true .on_miss true .apply_once true .has_description false
+effect: .name "Teleixiya_fri2" .target "target_group" .curio_result_type "positive" .chance 100% .buff_ids DMGH_2 .duration 3 .on_hit true .on_miss true .apply_once true .has_description false
+effect: .name "Teleixiya_fri3" .target "target" .curio_result_type "positive" .chance 100% .healstress 8 .on_hit true .on_miss true .apply_once false .queue true .has_description false
+
+//罗比菈塔
+effect: .name "Luobilata_fri1" .target "target" .curio_result_type "positive" .chance 100% .buff_ids PRO_20 .duration 4 .on_hit true .on_miss true .apply_once true .has_description false
+effect: .name "Luobilata_fri2" .target "target_group" .chance 20% .health_damage_blocks 1 .on_hit true .on_miss false .apply_once true .queue true .has_description false
+effect: .name "Luobilata_fri3" .target "target" .chance 100% .health_damage_blocks 1 .on_hit true .on_miss false .apply_once true .queue true .has_description false
+effect: .name "Luobilata_fri4" .target "target" .curio_result_type "negative" .chance 100% .stress 3 .on_hit true .on_miss true .apply_once true .queue true

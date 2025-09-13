@@ -1,0 +1,104 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<root>
+	<language id="english">
+	
+	<entry id="str_incompatible_party_bounty_hunter_limit"><![CDATA[禁止使用r公司奇点技术]]></entry>
+	<entry id="str_incompatible_party_member_bounty_hunter_limit"><![CDATA[禁止使用r公司奇点技术]]></entry>
+	
+	</language>
+	
+	<language id="schinese">
+	
+	<entry id="str_incompatible_party_bounty_hunter_limit"><![CDATA[禁止使用r公司奇点技术]]></entry>
+	<entry id="str_incompatible_party_member_bounty_hunter_limit"><![CDATA[禁止使用r公司奇点技术]]></entry>
+	
+	<entry id="str_skill_mode_info_TianM1"><![CDATA[]]></entry>
+	<entry id="str_skill_mode_info_TianM2"><![CDATA[]]></entry>
+	
+	<!-- <Skills>// -->
+	<entry id="combat_skill_name_bounty_hunter_collect_bounty"><![CDATA[飞剑刺杀]]></entry>
+	<entry id="combat_skill_name_bounty_hunter_uppercut"><![CDATA[飞膝踢]]></entry>
+	<entry id="combat_skill_name_bounty_hunter_flashbang"><![CDATA[终末之光]]></entry>
+	<entry id="combat_skill_name_bounty_hunter_finish_him"><![CDATA[生死界限]]></entry>
+	<entry id="combat_skill_name_bounty_hunter_hook_and_slice"><![CDATA[铁蒺藜]]></entry>
+	
+	<entry id="combat_skill_name_bounty_hunter_move"><![CDATA[移动]]></entry>
+	
+	<!-- <SkillsUp>// -->
+    <entry id="upgrade_tree_name_bounty_hunter.collect_bounty"><![CDATA[飞剑刺杀]]></entry>
+    <entry id="upgrade_tree_name_bounty_hunter.uppercut"><![CDATA[飞膝踢]]></entry>
+    <entry id="upgrade_tree_name_bounty_hunter.flashbang"><![CDATA[终末之光]]></entry>
+	<entry id="upgrade_tree_name_bounty_hunter.finish_him"><![CDATA[生死界限]]></entry>
+	<entry id="upgrade_tree_name_bounty_hunter.hook_and_slice"><![CDATA[铁蒺藜]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_KZBHDes1"><![CDATA[{colour_start|notable}生死界限{colour_end}基础精准变为120]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_KZBHDes2"><![CDATA[{colour_start|notable}生死界限{colour_end}基础精准变为140]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_KZBHDes3"><![CDATA[{colour_start|notable}生死界限{colour_end}基础精准变为160]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_KZBHDes4"><![CDATA[{colour_start|notable}生死界限{colour_end}基础精准变为180]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_KZBHDes5"><![CDATA[{colour_start|notable}生死界限{colour_end}基础精准变为200]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_KZBH_SKA_1_1"><![CDATA[命中时: 25%%概率使{colour_start|notable}生死界限{colour_end}基础精准变为120]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_KZBH_SKA_1_1_1"><![CDATA[命中时: 25%%概率使{colour_start|notable}生死界限{colour_end}基础精准变为140]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_KZBH_SKA_1_1_2"><![CDATA[命中时: 25%%概率使{colour_start|notable}生死界限{colour_end}基础精准变为160]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_KZBH_SKA_1_1_3"><![CDATA[命中时: 25%%概率使{colour_start|notable}生死界限{colour_end}基础精准变为180]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_KZBH_SKA_1_1_4"><![CDATA[命中时: 25%%概率使{colour_start|notable}生死界限{colour_end}基础精准变为200]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_KZBH_SKB_1_1"><![CDATA[{colour_start|notable}不结束回合/ CD: 3回合{colour_end}
+	{colour_start|bleed}标记{colour_end}目标]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_KZBH_SKC_1_1"><![CDATA[{colour_start|notable}CD: 1回合{colour_end}
+	与{colour_start|notable}靠近点{colour_end}共用CD]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_KZBH_SKC_1_2"><![CDATA[对{colour_start|stun}眩晕{colour_end}目标额外{colour_start|stun}眩晕{colour_end}1回合 且必定{colour_start|move}击退{colour_end}]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_KZBH_SKD_1_1"><![CDATA[{colour_start|notable}CD: 1回合{colour_end}
+	与{colour_start|notable}飞膝踢{colour_end}共用CD]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_KZBH_SKD_1_2"><![CDATA[对{colour_start|stun}眩晕{colour_end}目标额外{colour_start|stun}眩晕{colour_end}1回合 且必定{colour_start|move}拉前{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_KZBH_SKD_1_3"><![CDATA[{colour_start|Reality}禁锢{colour_end}目标 直到其下次行动]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_KZBH_SKE_1_5"><![CDATA[{colour_start|notable}CD: 3场战斗{colour_end}]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_KZBH_SKE_1_1"><![CDATA[敌方全体: 
+	{colour_start|stealth}显踪{colour_end}/ 承受15伤害/ {colour_start|Cosmos}烧伤: {colour_end}小]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_KZBH_SKE_1_1_1"><![CDATA[敌方全体: 
+	{colour_start|stealth}显踪{colour_end}/ 承受20伤害/ {colour_start|Cosmos}烧伤: {colour_end}小]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_KZBH_SKE_1_1_2"><![CDATA[敌方全体: 
+	{colour_start|stealth}显踪{colour_end}/ 承受25伤害/ {colour_start|Cosmos}烧伤: {colour_end}中]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_KZBH_SKE_1_1_3"><![CDATA[敌方全体: 
+	{colour_start|stealth}显踪{colour_end}/ 承受35伤害/ {colour_start|Cosmos}烧伤: {colour_end}中]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_KZBH_SKE_1_1_4"><![CDATA[敌方全体: 
+	{colour_start|stealth}显踪{colour_end}/ 承受50伤害/ {colour_start|Cosmos}烧伤: {colour_end}大]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_KZBH_SKE_1_2"><![CDATA[{colour_start|stun}眩晕{colour_end} {colour_start|G1}(200%%概率){colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_KZBH_SKE_1_2_1"><![CDATA[{colour_start|stun}眩晕{colour_end} {colour_start|G1}(500%%概率){colour_end}]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_KZBH_SKF_1_1"><![CDATA[目标: 承受15伤害
+	对{colour_start|stun}眩晕{colour_end}目标基础精准变为120]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_KZBH_SKF_1_1_1"><![CDATA[目标: 承受20伤害
+	对{colour_start|stun}眩晕{colour_end}目标基础精准变为140]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_KZBH_SKF_1_1_2"><![CDATA[目标: 承受25伤害
+	对{colour_start|stun}眩晕{colour_end}目标基础精准变为160]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_KZBH_SKF_1_1_3"><![CDATA[目标: 承受35伤害
+	对{colour_start|stun}眩晕{colour_end}目标基础精准变为180]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_KZBH_SKF_1_1_4"><![CDATA[目标: 承受50伤害
+	对{colour_start|stun}眩晕{colour_end}目标基础精准变为200]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_KZBH_SKG_1_1"><![CDATA[目标: 5次攻击内每次攻击时:
+	{colour_start|bleed}流血{colour_end} 1伤害/回合 {colour_start|G1}(3回合){colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_KZBH_SKG_1_1_1"><![CDATA[目标: 5次攻击内每次攻击时:
+	{colour_start|bleed}流血{colour_end} 2伤害/回合 {colour_start|G1}(3回合){colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_KZBH_SKG_1_1_2"><![CDATA[目标: 5次攻击内每次攻击时:
+	{colour_start|bleed}流血{colour_end} 3伤害/回合 {colour_start|G1}(3回合){colour_end}]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_KZBH_SKG_1_2"><![CDATA[承受2点伤害
+	-30%%{colour_start|move}位移{colour_end}抗性 -30%%{colour_start|stun}眩晕{colour_end}抗性 -6速度]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_KZBH_SKG_1_2_1"><![CDATA[承受2点伤害
+	-35%%{colour_start|move}位移{colour_end}抗性 -35%%{colour_start|stun}眩晕{colour_end}抗性 -7速度]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_KZBH_SKG_1_2_2"><![CDATA[承受3点伤害
+	-40%%{colour_start|move}位移{colour_end}抗性 -40%%{colour_start|stun}眩晕{colour_end}抗性 -8速度]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_KZBH_SKG_1_2_3"><![CDATA[承受3点伤害
+	-45%%{colour_start|move}位移{colour_end}抗性 -45%%{colour_start|stun}眩晕{colour_end}抗性 -9速度]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_KZBH_SKG_1_2_4"><![CDATA[承受5点伤害
+	-50%%{colour_start|move}位移{colour_end}抗性 -50%%{colour_start|stun}眩晕{colour_end}抗性 -10速度]]></entry>
+	
+	</language>
+</root>

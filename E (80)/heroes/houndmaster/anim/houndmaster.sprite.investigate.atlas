@@ -1,0 +1,20 @@
+
+houndmaster.sprite.investigate.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Ground
+  rotate: false
+  xy: 2, 2
+  size: 537, 96
+  orig: 537, 96
+  offset: 0, 0
+  index: -1
+houndmaster.sprite.investigate
+  rotate: false
+  xy: 2, 100
+  size: 850, 801
+  orig: 850, 801
+  offset: 0, 0
+  index: -1

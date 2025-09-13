@@ -1,0 +1,167 @@
+{
+   "entries":
+   [
+	  {
+         "id" : "Suzuran_Tr_1",
+         "buffs" : 
+         [
+		 "Suzuran_buff_24",
+		 "Suzuran_buff_25",
+       "SZR_Tri1_HPHEAL_B30",
+       "SZR_Tri1_STRSHEAL_B30",
+		 "Suzuran_TRtips_1",
+       "SZR_Tri1_DMGL_D30",
+       "SZR_Tri1_DMGH_D30",
+		 "Suzuran_TRtips_2"
+         ],
+         "hero_class_requirements":
+         [
+		 "Suzuran"
+		 ],
+		 "set_id" : "Suzuran_set_1",
+         "rarity" : "crimson_court",
+         "shard" : 0,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "friendly_skill_additional_effects":
+         [
+		 "Suzuran_Tr_effect_1"
+         ]
+      },
+	  {
+         "id" : "Suzuran_Tr_2",
+         "buffs" : 
+         [
+		 "Suzuran_buff_24",
+		 "Suzuran_buff_28",
+		 "Suzuran_buff_29",
+		 "Suzuran_TRtips_3",
+       "SZR_Tri2_HPHEAL_D50",
+       "SZR_Tri2_STRSHEAL_D50",
+		 "Suzuran_TRtips_4"
+         ],
+         "hero_class_requirements":
+         [
+		 "Suzuran"
+		 ],
+		 "set_id" : "Suzuran_set_1",
+         "rarity" : "crimson_court",
+         "shard" : 0,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "attack_skill_additional_effects":
+         [
+		 "Suzuran_Tr_effect_2"
+         ]
+      },
+	  {
+         "id" : "Suzuran_Tr_3",
+         "buffs" : 
+         [
+		 "SZR_Tri3_tooltip_ranged",
+		 "SZR_Tri3_SPD_D1",
+		 "Suzuran_TRtips_5"
+         ],
+         "hero_class_requirements":
+         [
+		 "Suzuran"
+		 ],
+         "rarity" : "common",
+         "shard" : 0,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "ranged_attack_skill_additional_effects":
+         [
+       "SZR_Tri3_ranged"
+         ]
+      },
+	  {
+         "id" : "Suzuran_Tr_4",
+         "buffs" : 
+         [
+		   "Suzuran_TRtips_6",
+       "Suzuran_TRtips_6_1",
+       "SZR_Tri4_BFDR_B33",
+       "SZR_Tri4_DMGH_D20",
+       "SZR_Tri4_DMGL_D20",
+		 "Suzuran_TRtips_7",
+       "Suzuran_TRtips_7_1"
+         ],
+         "hero_class_requirements":
+         [
+		 "Suzuran"
+		 ],
+         "rarity" : "uncommon",
+         "shard" : 0,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "friendly_skill_additional_effects":
+         [
+		 "Suzuran_Tr_effect_3",
+		 "Suzuran_Tr_effect_4"
+         ]
+      },
+	  {
+         "id" : "Suzuran_Tr_5",
+         "buffs" : 
+         [
+		   "SZR_Tri5_HPHEAL_B50",
+       "SZR_Tri5_STRSHEAL_B50",
+       "SZR_Tri5_tooltip_healBLD",
+       "SZR_Tri5_tooltip_PSN",
+       "SZR_Tri5_PSNRES_D33",
+       "SZR_Tri5_SPD_D7",
+		   "Suzuran_TRtips_8"
+         ],
+         "hero_class_requirements":
+         [
+		 "Suzuran"
+		 ],
+         "rarity" : "rare",
+         "shard" : 0,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "friendly_skill_additional_effects":
+         [
+       "SZR_Tri5_healBLD"
+         ],
+       "attack_skill_additional_effects":
+         [
+       "SZR_Tri5_PSN"
+         ]
+      },
+     {
+         "id" : "Suzuran_Tr_6",
+         "buffs" : 
+         [
+       "SZR_Tri6_meleeDMGL_B50",
+       "SZR_Tri6_meleeDMGH_B50",
+       "SZR_Tri6_tooltip_1",
+       "SZR_Tri6_Riposte",
+       "SZR_Tri6_Riposte_OnMiss",
+       "SZR_Tri6_Riposte_OnHit",
+       "SZR_Tri6_tooltip_2",
+       "SZR_Tri6_tooltip_3",
+       "SZR_Tri6_tooltip_4",
+       "SZR_Tri6_tooltip_5",
+       "SZR_Tri6_tooltip_6"
+         ],
+         "hero_class_requirements":
+         [
+       "Suzuran"
+       ],
+         "rarity" : "very_rare",
+         "shard" : 0,
+         "limit" : 1,
+         "origin_dungeon" : "",
+       "melee_attack_skill_additional_effects":
+         [
+       "SZR_Tri6_melee"
+         ],
+       "kill_performer_additional_effects":
+         [
+       "Slash_Blade_summon"
+         ]
+      }
+   ]
+}

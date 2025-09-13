@@ -1,0 +1,314 @@
+
+redlotus.sprite.idle.png
+size: 3737,381
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Arm-Left1
+  rotate: true
+  xy: 3048, 2
+  size: 41, 86
+  orig: 41, 86
+  offset: 0, 0
+  index: -1
+Arm-Left2
+  rotate: false
+  xy: 3467, 177
+  size: 55, 133
+  orig: 55, 133
+  offset: 0, 0
+  index: -1
+Arm-Right1
+  rotate: true
+  xy: 3139, 4
+  size: 45, 84
+  orig: 45, 84
+  offset: 0, 0
+  index: -1
+Arm-Right2
+  rotate: true
+  xy: 2676, 95
+  size: 40, 136
+  orig: 40, 136
+  offset: 0, 0
+  index: -1
+Body
+  rotate: false
+  xy: 3139, 152
+  size: 99, 158
+  orig: 99, 158
+  offset: 0, 0
+  index: -1
+Body-Light
+  rotate: true
+  xy: 3139, 51
+  size: 99, 158
+  orig: 99, 158
+  offset: 0, 0
+  index: -1
+Body-Shoulder
+  rotate: true
+  xy: 3661, 19
+  size: 128, 64
+  orig: 128, 64
+  offset: 0, 0
+  index: -1
+Body-Shoulder-Light
+  rotate: false
+  xy: 3301, 12
+  size: 128, 64
+  orig: 128, 64
+  offset: 0, 0
+  index: -1
+Body-Skirt
+  rotate: true
+  xy: 2322, 87
+  size: 292, 175
+  orig: 292, 175
+  offset: 0, 0
+  index: -1
+Body-Skirt-Light
+  rotate: true
+  xy: 2499, 87
+  size: 292, 175
+  orig: 292, 175
+  offset: 0, 0
+  index: -1
+Body-Skirt-Light2
+  rotate: true
+  xy: 1746, 33
+  size: 346, 282
+  orig: 346, 282
+  offset: 0, 0
+  index: -1
+Body-Skirt2
+  rotate: true
+  xy: 1462, 33
+  size: 346, 282
+  orig: 346, 282
+  offset: 0, 0
+  index: -1
+FrontHair-L1
+  rotate: false
+  xy: 3348, 193
+  size: 117, 117
+  orig: 117, 117
+  offset: 0, 0
+  index: -1
+FrontHair-L2
+  rotate: true
+  xy: 3225, 2
+  size: 47, 74
+  orig: 47, 74
+  offset: 0, 0
+  index: -1
+FrontHair-R1
+  rotate: false
+  xy: 3467, 73
+  size: 60, 102
+  orig: 60, 102
+  offset: 0, 0
+  index: -1
+FrontHair-R2
+  rotate: true
+  xy: 3299, 78
+  size: 83, 166
+  orig: 83, 166
+  offset: 0, 0
+  index: -1
+Ground
+  rotate: false
+  xy: 1462, 5
+  size: 144, 26
+  orig: 144, 26
+  offset: 0, 0
+  index: -1
+Head
+  rotate: false
+  xy: 3661, 265
+  size: 74, 114
+  orig: 74, 114
+  offset: 0, 0
+  index: -1
+Head-BackHaiiRight
+  rotate: false
+  xy: 798, 3
+  size: 330, 376
+  orig: 330, 376
+  offset: 0, 0
+  index: -1
+Head-BackHairLeft
+  rotate: false
+  xy: 2676, 137
+  size: 184, 242
+  orig: 184, 242
+  offset: 0, 0
+  index: -1
+Head-BackHairLeft-Light
+  rotate: false
+  xy: 2862, 137
+  size: 184, 242
+  orig: 184, 242
+  offset: 0, 0
+  index: -1
+Head-BackHairRight-Light
+  rotate: false
+  xy: 1130, 3
+  size: 330, 376
+  orig: 330, 376
+  offset: 0, 0
+  index: -1
+Head-EyeBrow
+  rotate: false
+  xy: 1670, 16
+  size: 60, 15
+  orig: 60, 15
+  offset: 0, 0
+  index: -1
+Head-HairBowtie
+  rotate: false
+  xy: 3240, 163
+  size: 106, 147
+  orig: 106, 147
+  offset: 0, 0
+  index: -1
+Head-LeftEyeBall
+  rotate: false
+  xy: 1732, 2
+  size: 36, 14
+  orig: 36, 14
+  offset: 0, 0
+  index: -1
+Head-LeftEyeLish1
+  rotate: false
+  xy: 2, 3
+  size: 16, 6
+  orig: 16, 6
+  offset: 0, 0
+  index: -1
+Head-LeftEyeLish2
+  rotate: false
+  xy: 1670, 6
+  size: 17, 8
+  orig: 17, 8
+  offset: 0, 0
+  index: -1
+Head-LeftEyeWhite
+  rotate: true
+  xy: 1770, 2
+  size: 14, 13
+  orig: 14, 13
+  offset: 0, 0
+  index: -1
+Head-Light
+  rotate: false
+  xy: 3661, 149
+  size: 74, 114
+  orig: 74, 114
+  offset: 0, 0
+  index: -1
+Head-RightEyeBall
+  rotate: false
+  xy: 1732, 18
+  size: 50, 13
+  orig: 50, 13
+  offset: 0, 0
+  index: -1
+Head-RightEyeLish1
+  rotate: false
+  xy: 1608, 9
+  size: 60, 22
+  orig: 60, 22
+  offset: 0, 0
+  index: -1
+Head-RightEyeLish2
+  rotate: true
+  xy: 1844, 11
+  size: 20, 16
+  orig: 20, 16
+  offset: 0, 0
+  index: -1
+Head-RightEyeWhite
+  rotate: false
+  xy: 1785, 15
+  size: 36, 16
+  orig: 36, 16
+  offset: 0, 0
+  index: -1
+Leg-Left
+  rotate: true
+  xy: 2322, 18
+  size: 67, 388
+  orig: 67, 388
+  offset: 0, 0
+  index: -1
+Leg-Left-Light
+  rotate: true
+  xy: 3139, 312
+  size: 67, 388
+  orig: 67, 388
+  offset: 0, 0
+  index: -1
+Leg-LeftWalk
+  rotate: false
+  xy: 3529, 46
+  size: 64, 333
+  orig: 64, 333
+  offset: 0, 0
+  index: -1
+Leg-LeftWalk-Light
+  rotate: false
+  xy: 3595, 46
+  size: 64, 333
+  orig: 64, 333
+  offset: 0, 0
+  index: -1
+Leg-RightStand
+  rotate: true
+  xy: 2712, 4
+  size: 89, 334
+  orig: 89, 334
+  offset: 0, 0
+  index: -1
+Leg-RightStand-Light
+  rotate: false
+  xy: 3048, 45
+  size: 89, 334
+  orig: 89, 334
+  offset: 0, 0
+  index: -1
+Leg-RightWalk
+  rotate: false
+  xy: 2030, 5
+  size: 144, 374
+  orig: 144, 374
+  offset: 0, 0
+  index: -1
+Leg-RightWalk-Light
+  rotate: false
+  xy: 2176, 5
+  size: 144, 374
+  orig: 144, 374
+  offset: 0, 0
+  index: -1
+Neck
+  rotate: true
+  xy: 1823, 3
+  size: 28, 19
+  orig: 28, 19
+  offset: 0, 0
+  index: -1
+Tail
+  rotate: true
+  xy: 2, 11
+  size: 368, 396
+  orig: 368, 396
+  offset: 0, 0
+  index: -1
+Tail-Light
+  rotate: true
+  xy: 400, 11
+  size: 368, 396
+  orig: 368, 396
+  offset: 0, 0
+  index: -1

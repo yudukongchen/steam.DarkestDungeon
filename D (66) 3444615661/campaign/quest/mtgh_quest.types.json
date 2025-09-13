@@ -1,0 +1,39 @@
+{
+  "goals": [
+
+    {
+      "id": "inventory_activate_MingQuan",
+      "type": "activate",
+      "ignore_fog_of_war": false,
+      "show_as_quest": false,
+      "starting_items": [
+        {
+          "type": "quest_item",
+          "id": "holy_water",
+          "amount": 1
+        }
+      ],
+      "data": {
+        "curio_name": "MingQuan",
+        "amount": 1
+      }
+    }
+
+  ],
+  "types": [
+    
+    {
+      "id": "activate",
+      "goal_lists": [
+        {
+          "dungeon": "cove",
+          "goals": [
+            [
+              "MingQuan"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

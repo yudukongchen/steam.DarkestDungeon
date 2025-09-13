@@ -1,0 +1,30 @@
+display: .size 1
+enemy_type: .id "cosmic"
+stats: .hp 100 .def 0% .prot 0 .spd 0 .stun_resist 0% .poison_resist 0% .bleed_resist 0% .debuff_resist 0% .move_resist 0%
+
+skill: .id "Nikesi_Mode1_SKA" .launch 4321 .target @~1234 .is_crit_valid false .self_target_valid true .effect "Nikesi Steal DeathDoor 1" "Nikesi Steal DeathDoor 2" "Nikesi Clear Stun 1" "Nikesi Clear BleedPoison 1" "Nikesi Clear DeBuff 1" "Nikesi GroupBuff 1" "Nikesi XK Actor"
+skill: .id "Nikesi_Mode1_SKA" .launch 4321 .target @~1234 .is_crit_valid false .self_target_valid true .effect "Nikesi Kill Actor"
+
+skill: .id "Nikesi_Mode1_SKB" .type "melee" .atk 1000% .dmg 0 0 .crit 0% .launch 4321 .target ~1234 .is_crit_valid false .ignore_guard true .ignore_stealth true .effect "Nikesi Clear BleedPoison" "Nikesi Clear DeBuff" "Nikesi Hpheal 1"
+skill: .id "Nikesi_Mode1_SKB" .type "melee" .atk 1000% .dmg 0 0 .crit 0% .launch 4321 .target ~1234 .is_crit_valid false .ignore_guard true .ignore_stealth true .effect "Nikesi Stressheal 1" "Nikesi Hpdotheal 1" "Nikesi Dead Trans 1" "Nikesi Kill Other" "Nikesi Retreat"
+
+skill: .id "Nikesi_Mode1_SKC" .launch 1234 .target .is_crit_valid false .self_target_valid true .effect "Nikesi TrueDamage Enemy 1" "Nikesi TrueDamage Enemy 2" "Nikesi TrueDamage Enemy 997" "Nikesi TrueCure 1" "Nikesi TrueCure 2" "Nikesi TrueCure 3" "Nikesi TrueCure 4" .is_knowledgeable False .is_monster_rerank_valid_on_friendly_presentation_end false
+skill: .id "Nikesi_Mode1_SKC" .launch 1234 .target .is_crit_valid false .self_target_valid true .effect "Nikesi TrueCure 4_1" "Nikesi TrueCure 5" "Nikesi TrueCure 6" "Nikesi TrueCure 7" "Nikesi TrueCure 8" "Nikesi TrueCure 8_1" "Nikesi TrueCure 9" .is_knowledgeable False .is_monster_rerank_valid_on_friendly_presentation_end false
+skill: .id "Nikesi_Mode1_SKC" .launch 1234 .target .is_crit_valid false .self_target_valid true .effect "Nikesi TrueCure 10" "Nikesi TrueCure 11" "Nikesi TrueCure 12" "Nikesi TrueCure 12_1" "Nikesi BY Actor" "Nikesi BY Actor2" "Nikesi Dis Bleed" .is_knowledgeable False .is_monster_rerank_valid_on_friendly_presentation_end false
+skill: .id "Nikesi_Mode1_SKC" .launch 1234 .target .is_crit_valid false .self_target_valid true .effect "Nikesi SelfProtectDOT 1" "Nikesi Descript2" "Nikesi Mode A1B1A" .is_knowledgeable False .is_monster_rerank_valid_on_friendly_presentation_end false
+
+death_class: .is_valid_on_bleed_dot false .is_valid_on_blight_dot false .is_valid_on_crit false .can_die_from_damage false
+
+battle_backdrop: .background_name "Night_starfield1" .animation "Nikesi_animation" .isFlat True
+
+skill_reaction: .was_hit_performer_effects "N_SDD1" "N_SDD2"
+skill_reaction: .was_hit_performer_effects "N_CSS" "N_CSD"
+
+
+
+tag: .id "boss"
+personality: .prefskill -1
+initiative: .number_of_turns_per_round 1
+monster_brain: .id Nikesi_Starnight
+battle_modifier: .accelerate_stall_penalty True .disable_stall_penalty true .can_surprise True .can_be_surprised True .always_surprise False .always_be_surprised False
+wave_spawning: .prefers_front True

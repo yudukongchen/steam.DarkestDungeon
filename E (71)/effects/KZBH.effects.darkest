@@ -1,0 +1,345 @@
+//--------------------------------------------------
+
+effect: .name "KZBH Daze CD" .target "performer" .curio_result_type "negative" .chance 0%  .daze 1 .duration 1 .on_hit false .on_miss false .can_apply_on_death true .has_description false
+effect: .name "KZBH Dis Daze" .target "performer" .chance 100% .buff_ids "KZBH_DisDaze" .apply_once true .on_hit true .on_miss true .duration 4 .has_description false 
+
+effect: .name "KZBH Bleed CD" .target "performer" .curio_result_type "negative" .chance 0%  .dotBleed 1 .duration 1 .on_hit false .on_miss false .can_apply_on_death true .has_description false
+effect: .name "KZBH Dis Bleed" .target "performer" .chance 100% .buff_ids "KZBH_DisBleed" .apply_once true .on_hit true .on_miss true .duration 3 .buff_duration_type combat_end .has_description false 
+
+effect: .name "KZBH Move CD" .target "performer" .curio_result_type "negative" .chance 0%  .push 1 .duration 1 .on_hit false .on_miss false .can_apply_on_death true .has_description false
+effect: .name "KZBH Dis Move" .target "performer" .chance 100% .buff_ids "KZBH_DisMove" .apply_once true .on_hit true .on_miss true .duration 2 .has_description false 
+
+effect: .name "KZBH_on_crit_dmgmarked"    .target "performer" .curio_result_type "positive" .chance 100% .buff_source_type bsrc_crit .buff_ids "KZBH_OnCritBuffDMGH50" "KZBH_OnCritBuffDMGL50" .duration 3	.on_hit true .on_miss false .apply_once true
+
+effect: .name "KZBH Mode 1" .target performer .set_mode TianM1 .chance 100% .on_hit true .on_miss true .apply_once true .queue false .has_description false  .crit_doesnt_apply_to_roll true
+effect: .name "KZBH Mode 2" .target performer .set_mode TianM2 .chance 100% .on_hit true .on_miss true .apply_once true .queue false .has_description false  .crit_doesnt_apply_to_roll true
+
+//--------------------------------------------------
+
+effect: .name "KZBH SKABuff 1" .curio_result_type "positive" .target "performer" .chance 100% .buff_ids KZBH_DMGH2First KZBH_DMGL2First KZBH_DMGH60VsTag KZBH_DMGL60VsTag KZBH_ACC25VsTag KZBH_CRIT25VsTag .on_hit true .on_miss false .has_description true .skill_instant true
+effect: .name "KZBH SKABuff 2" .curio_result_type "positive" .target "performer" .chance 100% .buff_ids KZBH_DMGH2First KZBH_DMGL2First KZBH_DMGH70VsTag KZBH_DMGL70VsTag KZBH_ACC25VsTag KZBH_CRIT25VsTag .on_hit true .on_miss false .has_description true .skill_instant true
+effect: .name "KZBH SKABuff 3" .curio_result_type "positive" .target "performer" .chance 100% .buff_ids KZBH_DMGH3First KZBH_DMGL3First KZBH_DMGH80VsTag KZBH_DMGL80VsTag KZBH_ACC25VsTag KZBH_CRIT25VsTag .on_hit true .on_miss false .has_description true .skill_instant true
+effect: .name "KZBH SKABuff 4" .curio_result_type "positive" .target "performer" .chance 100% .buff_ids KZBH_DMGH3First KZBH_DMGL3First KZBH_DMGH90VsTag KZBH_DMGL90VsTag KZBH_ACC25VsTag KZBH_CRIT25VsTag .on_hit true .on_miss false .has_description true .skill_instant true
+effect: .name "KZBH SKABuff 5" .curio_result_type "positive" .target "performer" .chance 100% .buff_ids KZBH_DMGH5First KZBH_DMGL5First KZBH_DMGH100VsTag KZBH_DMGL100VsTag KZBH_ACC25VsTag KZBH_CRIT25VsTag .on_hit true .on_miss false .has_description true .skill_instant true
+
+effect: .name "KZBH SKASelf Buff 1" .curio_result_type "positive" .target "performer" .chance 25% .duration 2 .buff_ids KZBH_ACC620DEAD KZBHDes_1 .on_hit true .on_miss false .has_description false
+effect: .name "KZBH SKASelf Buff 2" .curio_result_type "positive" .target "performer" .chance 25% .duration 2 .buff_ids KZBH_ACC640DEAD KZBHDes_2 .on_hit true .on_miss false .has_description false
+effect: .name "KZBH SKASelf Buff 3" .curio_result_type "positive" .target "performer" .chance 25% .duration 2 .buff_ids KZBH_ACC660DEAD KZBHDes_3 .on_hit true .on_miss false .has_description false
+effect: .name "KZBH SKASelf Buff 4" .curio_result_type "positive" .target "performer" .chance 25% .duration 2 .buff_ids KZBH_ACC680DEAD KZBHDes_4 .on_hit true .on_miss false .has_description false
+effect: .name "KZBH SKASelf Buff 5" .curio_result_type "positive" .target "performer" .chance 25% .duration 2 .buff_ids KZBH_ACC700DEAD KZBHDes_5 .on_hit true .on_miss false .has_description false	
+
+//--------------------------------------------------
+
+effect: .name "KZBH Mark Target"	.target "target" .curio_result_type "positive" .chance 100%	.tag 1  .duration 3	.on_hit true .on_miss false .has_description false
+
+effect: .name "KZBH SKBTarget DeBuff 1" .curio_result_type "positive" .target "target" .chance 110% .duration 3 .buff_ids KZBH_DODGEL40 KZBH_PROTL40 .on_hit true .on_miss false .has_description true
+effect: .name "KZBH SKBTarget DeBuff 2" .curio_result_type "positive" .target "target" .chance 120% .duration 3 .buff_ids KZBH_DODGEL55 KZBH_PROTL55 .on_hit true .on_miss false .has_description true
+effect: .name "KZBH SKBTarget DeBuff 3" .curio_result_type "positive" .target "target" .chance 130% .duration 3 .buff_ids KZBH_DODGEL70 KZBH_PROTL70 .on_hit true .on_miss false .has_description true
+effect: .name "KZBH SKBTarget DeBuff 4" .curio_result_type "positive" .target "target" .chance 140% .duration 3 .buff_ids KZBH_DODGEL85 KZBH_PROTL85 .on_hit true .on_miss false .has_description true
+effect: .name "KZBH SKBTarget DeBuff 5" .curio_result_type "positive" .target "target" .chance 150% .duration 3 .buff_ids KZBH_DODGEL100 KZBH_PROTL100 .on_hit true .on_miss false .has_description true
+
+//--------------------------------------------------
+
+effect: .name "KZBH SKCStun 1" .target "target" .stun 1 .chance 110% .on_hit true .on_miss false .can_apply_on_death true .has_description true
+effect: .name "KZBH SKCStun 2" .target "target" .stun 1 .chance 120% .on_hit true .on_miss false .can_apply_on_death true .has_description true
+effect: .name "KZBH SKCStun 3" .target "target" .stun 1 .chance 130% .on_hit true .on_miss false .can_apply_on_death true .has_description true
+effect: .name "KZBH SKCStun 4" .target "target" .stun 1 .chance 140% .on_hit true .on_miss false .can_apply_on_death true .has_description true
+effect: .name "KZBH SKCStun 5" .target "target" .stun 1 .chance 150% .on_hit true .on_miss false .can_apply_on_death true .has_description true
+
+effect: .name "KZBH SKCPush 1" .target "target" .push 3 .chance 110% .on_hit true .on_miss false .can_apply_on_death true .has_description true
+effect: .name "KZBH SKCPush 2" .target "target" .push 3 .chance 120% .on_hit true .on_miss false .can_apply_on_death true .has_description true
+effect: .name "KZBH SKCPush 3" .target "target" .push 3 .chance 130% .on_hit true .on_miss false .can_apply_on_death true .has_description true
+effect: .name "KZBH SKCPush 4" .target "target" .push 3 .chance 140% .on_hit true .on_miss false .can_apply_on_death true .has_description true
+effect: .name "KZBH SKCPush 5" .target "target" .push 3 .chance 150% .on_hit true .on_miss false .can_apply_on_death true .has_description true
+
+effect: .name "KZBH SKCStrongStun" .target "target" .stun 2 .chance 0% .on_hit true .on_miss false .can_apply_on_death true .has_description false .queue false
+effect: .name "KZBH SKCBuff 1" .curio_result_type "positive" .target "performer" .chance 100% .buff_ids KZBH_StunL500 KZBH_Stun1000VsStun KZBH_StrongPushVsStun .on_hit true .on_miss false .has_description false .queue false .skill_instant true
+
+effect: .name "KZBH SKCSelf Buff 1" .curio_result_type "positive" .target "performer" .chance 100% .duration 1 .buff_ids KZBH_Stun500 .buff_source_type bsrc_flashback_start .on_hit true .on_miss false .has_description false
+effect: .name "KZBH SKCSelf DeBuff 1" .curio_result_type "positive" .target "performer" .chance 100% .duration 1 .buff_ids KZBH_StunL1500VsStun .buff_source_type bsrc_flashback_start .on_hit true .on_miss false .has_description false
+
+effect: .name "KZBH SKC SteelA" .target "performer" .chance 100% .on_hit true .on_miss false .steal_buff_source_type bsrc_flashback_start .queue false .has_description false
+
+
+effect: .name "KZBH SKCTarget DeBuff 1" .curio_result_type "negative" .target "target" .chance 5000% .duration 1 .buff_ids KZBH_DebuffL1000 .buff_szource_type bsrc_flashback_start .on_hit true .on_miss false .has_description true
+effect: .name "KZBH SKCTarget DeBuff 2" .curio_result_type "positive" .target "target" .chance 5000% .duration 1 .buff_ids KZBH_Debuff2000OnStun .buff_source_type bsrc_flashback_start .on_hit true .on_miss false .has_description true
+effect: .name "KZBH SKCTarget DeBuff 3" .curio_result_type "positive" .target "target" .chance 0% .duration 1 .buff_ids KZBH_Stun500 .buff_source_type bsrc_flashback_start .swap_source_and_target true .on_hit true .on_miss false .has_description true
+
+effect: .name "KZBH StrongStunTest 1" .target "target" .stun 1 .chance 10000% .on_hit true .on_miss false .can_apply_on_death true .has_description true
+
+//--------------------------------------------------
+
+effect: .name "KZBH SKDPull 1" .target "target" .pull 3 .chance 110% .on_hit true .on_miss false .can_apply_on_death true
+effect: .name "KZBH SKDPull 2" .target "target" .pull 3 .chance 120% .on_hit true .on_miss false .can_apply_on_death true
+effect: .name "KZBH SKDPull 3" .target "target" .pull 3 .chance 130% .on_hit true .on_miss false .can_apply_on_death true
+effect: .name "KZBH SKDPull 4" .target "target" .pull 3 .chance 140% .on_hit true .on_miss false .can_apply_on_death true
+effect: .name "KZBH SKDPull 5" .target "target" .pull 3 .chance 150% .on_hit true .on_miss false .can_apply_on_death true
+
+effect: .name "KZBH SKDIMM" .target "target" .curio_result_type "negative" .chance 100% .immobilize 1 .on_hit true .on_miss false .queue true .has_description false
+
+effect: .name "KZBH PullAD1" .target "target" .chance 100% .actor_dot "UNIMMA" .on_hit true .on_miss false .queue false .has_description false
+effect: .name "KZBH PullAD2" .target "target" .chance 100% .actor_dot "UNIMMB" .on_hit true .on_miss false .queue false .has_description false
+
+effect: .name "KZBH UNIMM" .target "target" .curio_result_type "negative" .chance 100% .unimmobilize 1 .on_hit true .on_miss true .queue true
+
+//--------------------------------------------------
+
+effect: .name "KZBH SKELight" .target "global" .chance 100% .curio_result_type "positive" .torch_increase 100 .on_hit true .on_miss true .apply_once true .queue true
+effect: .name "KZBH Destealth" .target "target_group" .chance 100% .unstealth 1 .on_hit true .on_miss false .apply_once true .has_description false
+
+effect: .name "KZBH SKEStun 1" .target "target_group" .stun 1 .chance 200% .buff_duration_type after_round  .duration 1 .on_hit true .on_miss false .can_apply_on_death true .apply_once true .has_description false
+effect: .name "KZBH SKEStun 2" .target "target_group" .stun 1 .chance 500% .buff_duration_type after_round  .duration 1 .on_hit true .on_miss false .can_apply_on_death true .apply_once true .has_description false
+
+effect: .name "KZBH SKETrueDamage 1" .target "target_group" .chance 100% .health_damage 15 .on_hit true .on_miss false .apply_once true .has_description false
+effect: .name "KZBH SKETrueDamage 2" .target "target_group" .chance 100% .health_damage 20 .on_hit true .on_miss false .apply_once true .has_description false
+effect: .name "KZBH SKETrueDamage 3" .target "target_group" .chance 100% .health_damage 25 .on_hit true .on_miss false .apply_once true .has_description false
+effect: .name "KZBH SKETrueDamage 4" .target "target_group" .chance 100% .health_damage 35 .on_hit true .on_miss false .apply_once true .has_description false
+effect: .name "KZBH SKETrueDamage 5" .target "target_group" .chance 100% .health_damage 50 .on_hit true .on_miss false .apply_once true .has_description false
+
+effect: .name "KZBH Burn 1" .target "target_group" .chance 100% .actor_dot "BurnSmall" .on_hit true .on_miss false .queue false .apply_once true
+effect: .name "KZBH Burn 2" .target "target_group" .chance 100% .actor_dot "BurnNormal" .on_hit true .on_miss false .queue false .apply_once true
+effect: .name "KZBH Burn 3" .target "target_group" .chance 100% .actor_dot "BurnLarge" .on_hit true .on_miss false .queue false .apply_once true
+
+effect: .name "KZBH ActorDot Fire 2" .chance 100% .target "target" .health_damage 2 .on_hit true .on_miss true .queue true
+effect: .name "KZBH ActorDot Fire 3" .chance 100% .target "target" .health_damage 3 .on_hit true .on_miss true .queue true
+effect: .name "KZBH ActorDot Fire 4" .chance 100% .target "target" .health_damage 4 .on_hit true .on_miss true .queue true
+effect: .name "KZBH ActorDot Fire 5" .chance 100% .target "target" .health_damage 5 .on_hit true .on_miss true .queue true
+effect: .name "KZBH ActorDot Fire 6" .chance 100% .target "target" .health_damage 6 .on_hit true .on_miss true .queue true
+effect: .name "KZBH ActorDot Fire 7" .chance 100% .target "target" .health_damage 7 .on_hit true .on_miss true .queue true
+effect: .name "KZBH ActorDot Fire 8" .chance 100% .target "target" .health_damage 8 .on_hit true .on_miss true .queue true
+effect: .name "KZBH ActorDot Fire 9" .chance 100% .target "target" .health_damage 9 .on_hit true .on_miss true .queue true
+
+//--------------------------------------------------
+
+effect: .name "KZBH SKFTrueDamage 1" .target "target" .chance 100% .health_damage 15 .on_hit true .on_miss false .apply_once true .has_description false
+effect: .name "KZBH SKFTrueDamage 2" .target "target" .chance 100% .health_damage 20 .on_hit true .on_miss false .apply_once true .has_description false
+effect: .name "KZBH SKFTrueDamage 3" .target "target" .chance 100% .health_damage 25 .on_hit true .on_miss false .apply_once true .has_description false
+effect: .name "KZBH SKFTrueDamage 4" .target "target" .chance 100% .health_damage 35 .on_hit true .on_miss false .apply_once true .has_description false
+effect: .name "KZBH SKFTrueDamage 5" .target "target" .chance 100% .health_damage 50 .on_hit true .on_miss false .apply_once true .has_description false
+
+effect: .name "KZBH SKFBuff 1" .curio_result_type "positive" .target "performer" .chance 100% .buff_ids KZBH_ACC620VsStun .on_hit true .on_miss false .has_description false .skill_instant true
+effect: .name "KZBH SKFBuff 2" .curio_result_type "positive" .target "performer" .chance 100% .buff_ids KZBH_ACC640VsStun .on_hit true .on_miss false .has_description false .skill_instant true
+effect: .name "KZBH SKFBuff 3" .curio_result_type "positive" .target "performer" .chance 100% .buff_ids KZBH_ACC660VsStun .on_hit true .on_miss false .has_description false .skill_instant true
+effect: .name "KZBH SKFBuff 4" .curio_result_type "positive" .target "performer" .chance 100% .buff_ids KZBH_ACC680VsStun .on_hit true .on_miss false .has_description false .skill_instant true
+effect: .name "KZBH SKFBuff 5" .curio_result_type "positive" .target "performer" .chance 100% .buff_ids KZBH_ACC700VsStun .on_hit true .on_miss false .has_description false .skill_instant true
+
+//--------------------------------------------------
+
+effect: .name "KZBH Dingzi 1" .target "target" .chance 100% .actor_dot "Dingzi1" .on_hit true .on_miss false .queue false
+effect: .name "KZBH Dingzi 2" .target "target" .chance 100% .actor_dot "Dingzi2" .on_hit true .on_miss false .queue false
+effect: .name "KZBH Dingzi 3" .target "target" .chance 100% .actor_dot "Dingzi3" .on_hit true .on_miss false .queue false
+effect: .name "KZBH Dingzi 4" .target "target" .chance 100% .actor_dot "Dingzi4" .on_hit true .on_miss false .queue false
+effect: .name "KZBH Dingzi 5" .target "target" .chance 100% .actor_dot "Dingzi5" .on_hit true .on_miss false .queue false
+
+effect: .name "KZBH ActorBleed 1" .target "target" .curio_result_type "negative" .chance 500%  .dotBleed 1 .duration 3	.on_hit true .on_miss true .can_apply_on_death true
+effect: .name "KZBH ActorBleed 2" .target "target" .curio_result_type "negative" .chance 500%  .dotBleed 2 .duration 3	.on_hit true .on_miss true .can_apply_on_death true
+effect: .name "KZBH ActorBleed 3" .target "target" .curio_result_type "negative" .chance 500%  .dotBleed 3 .duration 3	.on_hit true .on_miss true .can_apply_on_death true
+
+effect: .name "KZBH ActorDamage 1" .target "target" .chance 100% .health_damage 2 .on_hit true .on_miss true .apply_once true .has_description false
+effect: .name "KZBH ActorDamage 2" .target "target" .chance 100% .health_damage 3 .on_hit true .on_miss true .apply_once true .has_description false
+effect: .name "KZBH ActorDamage 3" .target "target" .chance 100% .health_damage 5 .on_hit true .on_miss true .apply_once true .has_description false
+
+effect: .name "KZBH ActorDeBuffA 1" .curio_result_type "negative" .target "target" .chance 500% .duration 3 .buff_ids KZBH_MoveRecL30 KZBH_StunRecL30 .on_hit true .on_miss true .has_description true
+effect: .name "KZBH ActorDeBuffA 2" .curio_result_type "negative" .target "target" .chance 500% .duration 3 .buff_ids KZBH_MoveRecL35 KZBH_StunRecL35 .on_hit true .on_miss true .has_description true
+effect: .name "KZBH ActorDeBuffA 3" .curio_result_type "negative" .target "target" .chance 500% .duration 3 .buff_ids KZBH_MoveRecL40 KZBH_StunRecL40 .on_hit true .on_miss true .has_description true
+effect: .name "KZBH ActorDeBuffA 4" .curio_result_type "negative" .target "target" .chance 500% .duration 3 .buff_ids KZBH_MoveRecL45 KZBH_StunRecL45 .on_hit true .on_miss true .has_description true
+effect: .name "KZBH ActorDeBuffA 5" .curio_result_type "negative" .target "target" .chance 500% .duration 3 .buff_ids KZBH_MoveRecL50 KZBH_StunRecL50 .on_hit true .on_miss true .has_description true
+
+effect: .name "KZBH ActorDeBuffB 1" .curio_result_type "negative" .target "target" .chance 500% .duration 2 .buff_ids KZBH_SPDL6 .on_hit true .on_miss true .has_description true
+effect: .name "KZBH ActorDeBuffB 2" .curio_result_type "negative" .target "target" .chance 500% .duration 2 .buff_ids KZBH_SPDL7 .on_hit true .on_miss true .has_description true
+effect: .name "KZBH ActorDeBuffB 3" .curio_result_type "negative" .target "target" .chance 500% .duration 2 .buff_ids KZBH_SPDL8 .on_hit true .on_miss true .has_description true
+effect: .name "KZBH ActorDeBuffB 4" .curio_result_type "negative" .target "target" .chance 500% .duration 2 .buff_ids KZBH_SPDL9 .on_hit true .on_miss true .has_description true
+effect: .name "KZBH ActorDeBuffB 5" .curio_result_type "negative" .target "target" .chance 500% .duration 2 .buff_ids KZBH_SPDL10 .on_hit true .on_miss true .has_description true
+
+//Tooltip
+
+effect: .name "KZBH_SKA_tooltip_1_1" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKA_1_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKA_tooltip_1_1_1" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKA_1_1_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKA_tooltip_1_1_2" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKA_1_1_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKA_tooltip_1_1_3" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKA_1_1_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKA_tooltip_1_1_4" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKA_1_1_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKA_tooltip_1_2" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKA_1_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKA_tooltip_1_2_1" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKA_1_2_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKA_tooltip_1_2_2" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKA_1_2_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKA_tooltip_1_2_3" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKA_1_2_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKA_tooltip_1_2_4" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKA_1_2_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKA_tooltip_1_3" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKA_1_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKA_tooltip_1_3_1" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKA_1_3_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKA_tooltip_1_3_2" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKA_1_3_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKA_tooltip_1_3_3" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKA_1_3_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKA_tooltip_1_3_4" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKA_1_3_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKA_tooltip_1_4" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKA_1_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKA_tooltip_1_4_1" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKA_1_4_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKA_tooltip_1_4_2" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKA_1_4_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKA_tooltip_1_4_3" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKA_1_4_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKA_tooltip_1_4_4" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKA_1_4_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKA_tooltip_1_5" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKA_1_5" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKA_tooltip_1_5_1" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKA_1_5_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKA_tooltip_1_5_2" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKA_1_5_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKA_tooltip_1_5_3" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKA_1_5_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKA_tooltip_1_5_4" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKA_1_5_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+
+effect: .name "KZBH_SKB_tooltip_1_1" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKB_1_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKB_tooltip_1_1_1" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKB_1_1_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKB_tooltip_1_1_2" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKB_1_1_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKB_tooltip_1_1_3" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKB_1_1_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKB_tooltip_1_1_4" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKB_1_1_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKB_tooltip_1_2" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKB_1_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKB_tooltip_1_2_1" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKB_1_2_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKB_tooltip_1_2_2" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKB_1_2_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKB_tooltip_1_2_3" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKB_1_2_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKB_tooltip_1_2_4" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKB_1_2_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKB_tooltip_1_3" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKB_1_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKB_tooltip_1_3_1" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKB_1_3_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKB_tooltip_1_3_2" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKB_1_3_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKB_tooltip_1_3_3" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKB_1_3_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKB_tooltip_1_3_4" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKB_1_3_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKB_tooltip_1_4" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKB_1_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKB_tooltip_1_4_1" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKB_1_4_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKB_tooltip_1_4_2" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKB_1_4_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKB_tooltip_1_4_3" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKB_1_4_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKB_tooltip_1_4_4" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKB_1_4_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKB_tooltip_1_5" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKB_1_5" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKB_tooltip_1_5_1" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKB_1_5_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKB_tooltip_1_5_2" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKB_1_5_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKB_tooltip_1_5_3" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKB_1_5_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKB_tooltip_1_5_4" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKB_1_5_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+
+effect: .name "KZBH_SKC_tooltip_1_1" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKC_1_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKC_tooltip_1_1_1" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKC_1_1_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKC_tooltip_1_1_2" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKC_1_1_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKC_tooltip_1_1_3" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKC_1_1_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKC_tooltip_1_1_4" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKC_1_1_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKC_tooltip_1_2" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKC_1_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKC_tooltip_1_2_1" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKC_1_2_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKC_tooltip_1_2_2" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKC_1_2_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKC_tooltip_1_2_3" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKC_1_2_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKC_tooltip_1_2_4" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKC_1_2_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKC_tooltip_1_3" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKC_1_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKC_tooltip_1_3_1" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKC_1_3_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKC_tooltip_1_3_2" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKC_1_3_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKC_tooltip_1_3_3" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKC_1_3_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKC_tooltip_1_3_4" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKC_1_3_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKC_tooltip_1_4" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKC_1_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKC_tooltip_1_4_1" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKC_1_4_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKC_tooltip_1_4_2" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKC_1_4_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKC_tooltip_1_4_3" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKC_1_4_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKC_tooltip_1_4_4" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKC_1_4_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKC_tooltip_1_5" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKC_1_5" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKC_tooltip_1_5_1" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKC_1_5_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKC_tooltip_1_5_2" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKC_1_5_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKC_tooltip_1_5_3" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKC_1_5_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKC_tooltip_1_5_4" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKC_1_5_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+
+effect: .name "KZBH_SKD_tooltip_1_1" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKD_1_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKD_tooltip_1_1_1" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKD_1_1_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKD_tooltip_1_1_2" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKD_1_1_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKD_tooltip_1_1_3" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKD_1_1_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKD_tooltip_1_1_4" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKD_1_1_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKD_tooltip_1_2" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKD_1_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKD_tooltip_1_2_1" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKD_1_2_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKD_tooltip_1_2_2" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKD_1_2_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKD_tooltip_1_2_3" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKD_1_2_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKD_tooltip_1_2_4" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKD_1_2_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKD_tooltip_1_3" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKD_1_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKD_tooltip_1_3_1" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKD_1_3_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKD_tooltip_1_3_2" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKD_1_3_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKD_tooltip_1_3_3" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKD_1_3_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKD_tooltip_1_3_4" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKD_1_3_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKD_tooltip_1_4" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKD_1_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKD_tooltip_1_4_1" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKD_1_4_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKD_tooltip_1_4_2" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKD_1_4_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKD_tooltip_1_4_3" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKD_1_4_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKD_tooltip_1_4_4" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKD_1_4_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKD_tooltip_1_5" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKD_1_5" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKD_tooltip_1_5_1" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKD_1_5_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKD_tooltip_1_5_2" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKD_1_5_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKD_tooltip_1_5_3" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKD_1_5_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKD_tooltip_1_5_4" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKD_1_5_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+
+effect: .name "KZBH_SKE_tooltip_1_1" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKE_1_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKE_tooltip_1_1_1" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKE_1_1_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKE_tooltip_1_1_2" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKE_1_1_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKE_tooltip_1_1_3" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKE_1_1_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKE_tooltip_1_1_4" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKE_1_1_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKE_tooltip_1_2" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKE_1_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKE_tooltip_1_2_1" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKE_1_2_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKE_tooltip_1_2_2" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKE_1_2_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKE_tooltip_1_2_3" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKE_1_2_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKE_tooltip_1_2_4" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKE_1_2_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKE_tooltip_1_3" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKE_1_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKE_tooltip_1_3_1" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKE_1_3_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKE_tooltip_1_3_2" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKE_1_3_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKE_tooltip_1_3_3" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKE_1_3_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKE_tooltip_1_3_4" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKE_1_3_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKE_tooltip_1_4" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKE_1_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKE_tooltip_1_4_1" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKE_1_4_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKE_tooltip_1_4_2" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKE_1_4_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKE_tooltip_1_4_3" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKE_1_4_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKE_tooltip_1_4_4" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKE_1_4_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKE_tooltip_1_5" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKE_1_5" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKE_tooltip_1_5_1" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKE_1_5_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKE_tooltip_1_5_2" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKE_1_5_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKE_tooltip_1_5_3" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKE_1_5_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKE_tooltip_1_5_4" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKE_1_5_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+
+effect: .name "KZBH_SKF_tooltip_1_1" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKF_1_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKF_tooltip_1_1_1" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKF_1_1_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKF_tooltip_1_1_2" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKF_1_1_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKF_tooltip_1_1_3" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKF_1_1_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKF_tooltip_1_1_4" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKF_1_1_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKF_tooltip_1_2" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKF_1_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKF_tooltip_1_2_1" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKF_1_2_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKF_tooltip_1_2_2" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKF_1_2_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKF_tooltip_1_2_3" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKF_1_2_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKF_tooltip_1_2_4" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKF_1_2_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKF_tooltip_1_3" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKF_1_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKF_tooltip_1_3_1" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKF_1_3_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKF_tooltip_1_3_2" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKF_1_3_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKF_tooltip_1_3_3" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKF_1_3_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKF_tooltip_1_3_4" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKF_1_3_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKF_tooltip_1_4" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKF_1_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKF_tooltip_1_4_1" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKF_1_4_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKF_tooltip_1_4_2" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKF_1_4_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKF_tooltip_1_4_3" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKF_1_4_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKF_tooltip_1_4_4" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKF_1_4_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKF_tooltip_1_5" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKF_1_5" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKF_tooltip_1_5_1" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKF_1_5_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKF_tooltip_1_5_2" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKF_1_5_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKF_tooltip_1_5_3" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKF_1_5_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKF_tooltip_1_5_4" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKF_1_5_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+
+effect: .name "KZBH_SKG_tooltip_1_1" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKG_1_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKG_tooltip_1_1_1" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKG_1_1_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKG_tooltip_1_1_2" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKG_1_1_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKG_tooltip_1_1_3" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKG_1_1_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKG_tooltip_1_1_4" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKG_1_1_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKG_tooltip_1_2" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKG_1_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKG_tooltip_1_2_1" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKG_1_2_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKG_tooltip_1_2_2" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKG_1_2_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKG_tooltip_1_2_3" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKG_1_2_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKG_tooltip_1_2_4" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKG_1_2_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKG_tooltip_1_3" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKG_1_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKG_tooltip_1_3_1" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKG_1_3_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKG_tooltip_1_3_2" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKG_1_3_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKG_tooltip_1_3_3" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKG_1_3_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKG_tooltip_1_3_4" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKG_1_3_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKG_tooltip_1_4" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKG_1_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKG_tooltip_1_4_1" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKG_1_4_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKG_tooltip_1_4_2" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKG_1_4_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKG_tooltip_1_4_3" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKG_1_4_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKG_tooltip_1_4_4" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKG_1_4_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKG_tooltip_1_5" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKG_1_5" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKG_tooltip_1_5_1" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKG_1_5_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKG_tooltip_1_5_2" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKG_1_5_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKG_tooltip_1_5_3" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKG_1_5_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "KZBH_SKG_tooltip_1_5_4" .chance 100% .target "performer" .buff_ids "KZBH_tooltip_SKG_1_5_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+
+
+
+
+
+
+
+
+

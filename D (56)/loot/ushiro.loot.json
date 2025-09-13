@@ -1,0 +1,16 @@
+{
+   "loot_tables" :
+   [
+      {
+         "id" : "USHIRO_CAMP",
+         "difficulty" : 0,
+         "dungeon" : "",
+         "entries" :
+         [
+            { "type" : "nothing", "chances" : 4, "data" : { }},
+            { "type" : "item", "chances" : 5, "data" : { "type" : "supply", "id" : "holy_water", "amount" : 1 }},
+            { "type" : "trinket", "chances" : 1, "data" : { "rarity" : "familiar" }}
+         ]
+      }
+	]
+}  

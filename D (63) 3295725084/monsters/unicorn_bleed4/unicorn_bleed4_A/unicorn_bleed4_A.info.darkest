@@ -1,0 +1,11 @@
+display: .size 0
+enemy_type: .id "unicorn_type_bleed"
+stats: .hp 1 .def 0% .prot 0 .spd 0 .stun_resist 200% .poison_resist 200% .bleed_resist 200% .debuff_resist 200% .move_resist 300%
+personality: .prefskill -1
+loot: .code
+
+initiative: .number_of_turns_per_round 0
+
+monster_brain: .id default_A
+battle_modifier: .accelerate_stall_penalty False .disable_stall_penalty True .can_surprise False .can_be_surprised False .always_surprise False .always_be_surprised False .can_be_missed False
+spawn: .effects

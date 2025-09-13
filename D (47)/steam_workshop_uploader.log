@@ -1,0 +1,172 @@
+
+-------------------------------------------------------------------------------
+Parsing project file - E:\Steam\steamapps\common\DarkestDungeon\mods\300 Red Lotus Weaken\project.xml
+Mod Data Directory = E:/Steam/steamapps/common/DarkestDungeon/mods/300 Red Lotus Weaken/
+
+-------------------------------------------------------------------------------
+Processing Map Files files...
+
+-------------------------------------------------------------------------------
+Running Localization...
+Parsing localization/redlotus.string_table.xml
+
+Building Languages
+
++++++++++++++++++++++++++++++++++++++++++
+Error russian - buff_stat_tooltip_upgrade_discount_redlotus_1
+----------
+Error colour_start/colour_end mismatch - too many {colour_start|X} in {colour_start|Reality}Вероятность изменения{color_end} зарядки: 
+
+----------
+
++++++++++++++++++++++++++++++++++++++++++
+Error russian - buff_stat_tooltip_upgrade_discount_redlotus_6
+----------
+Error colour_start/colour_end mismatch - too many {colour_start|X} in {colour_start|notable}Воспламенение{color_end} не пропускает следующий раунд
+
+----------
+
++++++++++++++++++++++++++++++++++++++++++
+Error russian - buff_stat_tooltip_upgrade_discount_redlotus_SKC_1_1
+----------
+Couldn't find colour ответный удар in {colour_start|ответный удар}Ответный удар{colour_end}
+----------
+
++++++++++++++++++++++++++++++++++++++++++
+Error russian - buff_stat_tooltip_upgrade_discount_redlotus_SKD_1_1
+----------
+Error colour_start/colour_end mismatch - too many {colour_start|X} in {colour_start|Cosmos}Прыгайте в воздух, переходите к следующему действию. Готовы к огромному падению{color_end}
+
+----------
+
++++++++++++++++++++++++++++++++++++++++++
+Error russian - buff_stat_tooltip_upgrade_discount_redlotus_SKG_1_3
+----------
+Error colour_start/colour_end mismatch - too many {colour_start|X} in {colour_start|buff}Усилить себя: {colour_end}{colour_start|notable}Реактивный луч{color_end} +30%%DMG
+
+----------
+Exporting .loc2 files
+
+-------------------------------------------------------------------------------
+Searching for preview icon file E:/Steam/steamapps/common/DarkestDungeon/mods/300 Red Lotus Weaken/preview_icon.png...FOUND!
+<UploadMode> - Set to direct_upload
+
+
+-------------------------------------------------------------------------------
+Modded files...
+
+heroes/redlotus/redlotus_A/anim/ad.sprite.redlotus.png
+heroes/redlotus/redlotus_A/anim/redlotus.sprite.afflicted.png
+heroes/redlotus/redlotus_A/anim/redlotus.sprite.attack_fall.png
+heroes/redlotus/redlotus_A/anim/redlotus.sprite.attack_howl.png
+heroes/redlotus/redlotus_A/anim/redlotus.sprite.attack_radiate.png
+heroes/redlotus/redlotus_A/anim/redlotus.sprite.attack_radiate2.png
+heroes/redlotus/redlotus_A/anim/redlotus.sprite.attack_ray.png
+heroes/redlotus/redlotus_A/anim/redlotus.sprite.attack_soar.png
+heroes/redlotus/redlotus_A/anim/redlotus.sprite.attack_strike.png
+heroes/redlotus/redlotus_A/anim/redlotus.sprite.camp.png
+heroes/redlotus/redlotus_A/anim/redlotus.sprite.combat.png
+heroes/redlotus/redlotus_A/anim/redlotus.sprite.defend.png
+heroes/redlotus/redlotus_A/anim/redlotus.sprite.heroic.png
+heroes/redlotus/redlotus_A/anim/redlotus.sprite.idle.png
+heroes/redlotus/redlotus_A/anim/redlotus.sprite.investigate.png
+heroes/redlotus/redlotus_A/anim/redlotus.sprite.walk.png
+campaign/town/town_event/town_event.image_First_redlotus.png
+heroes/redlotus/anim/redlotus.sprite.afflicted.atlas
+heroes/redlotus/anim/redlotus.sprite.afflicted.skel
+heroes/redlotus/anim/redlotus.sprite.attack_fall.atlas
+heroes/redlotus/anim/redlotus.sprite.attack_fall.skel
+heroes/redlotus/anim/redlotus.sprite.attack_howl.atlas
+heroes/redlotus/anim/redlotus.sprite.attack_howl.skel
+heroes/redlotus/anim/redlotus.sprite.attack_radiate.atlas
+heroes/redlotus/anim/redlotus.sprite.attack_radiate.skel
+heroes/redlotus/anim/redlotus.sprite.attack_radiate2.atlas
+heroes/redlotus/anim/redlotus.sprite.attack_radiate2.skel
+heroes/redlotus/anim/redlotus.sprite.attack_ray.atlas
+heroes/redlotus/anim/redlotus.sprite.attack_ray.skel
+heroes/redlotus/anim/redlotus.sprite.attack_soar.atlas
+heroes/redlotus/anim/redlotus.sprite.attack_soar.skel
+heroes/redlotus/anim/redlotus.sprite.attack_strike.atlas
+heroes/redlotus/anim/redlotus.sprite.attack_strike.skel
+heroes/redlotus/anim/redlotus.sprite.camp.atlas
+heroes/redlotus/anim/redlotus.sprite.camp.skel
+heroes/redlotus/anim/redlotus.sprite.combat.atlas
+heroes/redlotus/anim/redlotus.sprite.combat.skel
+heroes/redlotus/anim/redlotus.sprite.defend.atlas
+heroes/redlotus/anim/redlotus.sprite.defend.skel
+heroes/redlotus/anim/redlotus.sprite.heroic.atlas
+heroes/redlotus/anim/redlotus.sprite.heroic.skel
+heroes/redlotus/anim/redlotus.sprite.idle.atlas
+heroes/redlotus/anim/redlotus.sprite.idle.skel
+heroes/redlotus/anim/redlotus.sprite.investigate.atlas
+heroes/redlotus/anim/redlotus.sprite.investigate.skel
+heroes/redlotus/anim/redlotus.sprite.walk.atlas
+heroes/redlotus/anim/redlotus.sprite.walk.skel
+heroes/redlotus/fx/redlotus.sprite.adcombat.atlas
+heroes/redlotus/fx/redlotus.sprite.adcombat.png
+heroes/redlotus/fx/redlotus.sprite.adcombat.skel
+heroes/redlotus/fx/redlotus.sprite.adcombat1.atlas
+heroes/redlotus/fx/redlotus.sprite.adcombat1.png
+heroes/redlotus/fx/redlotus.sprite.adcombat1.skel
+heroes/redlotus/fx/redlotus.sprite.adcombat2.atlas
+heroes/redlotus/fx/redlotus.sprite.adcombat2.png
+heroes/redlotus/fx/redlotus.sprite.adcombat2.skel
+heroes/redlotus/fx/redlotus.sprite.adcombat3.atlas
+heroes/redlotus/fx/redlotus.sprite.adcombat3.png
+heroes/redlotus/fx/redlotus.sprite.adcombat3.skel
+heroes/redlotus/fx/redlotus.sprite.adcombat4.atlas
+heroes/redlotus/fx/redlotus.sprite.adcombat4.png
+heroes/redlotus/fx/redlotus.sprite.adcombat4.skel
+heroes/redlotus/icons_equip/eqp_armour_0.png
+heroes/redlotus/icons_equip/eqp_armour_1.png
+heroes/redlotus/icons_equip/eqp_armour_2.png
+heroes/redlotus/icons_equip/eqp_armour_3.png
+heroes/redlotus/icons_equip/eqp_armour_4.png
+heroes/redlotus/icons_equip/eqp_weapon_0.png
+heroes/redlotus/icons_equip/eqp_weapon_1.png
+heroes/redlotus/icons_equip/eqp_weapon_2.png
+heroes/redlotus/icons_equip/eqp_weapon_3.png
+heroes/redlotus/icons_equip/eqp_weapon_4.png
+heroes/redlotus/redlotus_A/redlotus_portrait_roster.png
+panels/icons_equip/trinket/inv_trinket+redlotus_1.png
+panels/icons_equip/trinket/inv_trinket+redlotus_2.png
+panels/icons_equip/trinket/inv_trinket+redlotus_3.png
+panels/icons_equip/trinket/inv_trinket+redlotus_4.png
+panels/icons_equip/trinket/inv_trinket+redlotus_5.png
+panels/icons_equip/trinket/inv_trinket+redlotus_6.png
+panels/icons_equip/trinket/inv_trinket+redlotus_7.png
+panels/icons_equip/trinket/rarity_comet.png
+panels/icons_equip/trinket/rarity_crimson_court.png
+raid/camping/skill_icons/camp_skill_redlotus_1.png
+raid/camping/skill_icons/camp_skill_redlotus_2.png
+raid/camping/skill_icons/camp_skill_redlotus_3.png
+raid/camping/skill_icons/camp_skill_redlotus_4.png
+audio/secondary_banks/hero_redlotus.bank
+campaign/town_events/redlotus.town_events.json
+heroes/redlotus/redlotus.ability.1.png
+heroes/redlotus/redlotus.ability.2.png
+heroes/redlotus/redlotus.ability.3.png
+heroes/redlotus/redlotus.ability.4.png
+heroes/redlotus/redlotus.ability.5.png
+heroes/redlotus/redlotus.ability.6.png
+heroes/redlotus/redlotus.ability.7.png
+heroes/redlotus/redlotus.art.darkest
+heroes/redlotus/redlotus.info.darkest
+heroes/redlotus/redlotus_guild_header.png
+raid/actor_dot/redlotus.actor_dot.json
+raid/camping/redlotus.camping_skills.json
+shared/buffs/redlotus.buffs.json
+shared/buffs/redlotus1.buffs.zip
+shared/buffs/redlotusTriTooltip.buffs.json
+shared/buffs/redlotus_tooltip.buffs.json
+upgrades/heroes/redlotus.upgrades.json
+audio/redlotus.heroes.guid_overrides.json
+audio/redlotus.heroes.load_order.json
+colours/redlotus.colours.darkest
+effects/redlotus.effects.darkest
+localization/2615347226_english.loc2
+localization/2615347226_french.loc2
+localization/2615347226_koreana.loc2
+localization/2615347226_koreanb.loc2
+localization/2615347226_polish.loc2
+localization/2615347226_russian.loc2

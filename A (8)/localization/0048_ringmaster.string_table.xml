@@ -1,0 +1,647 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+  <language id="schinese">
+
+    <!-- Shared Tooltips -->
+    <entry id="buff_bsrc_companion"><![CDATA[未指明的]]></entry>
+    <entry id="buff_bsrc_notspecified"><![CDATA[未指明的]]></entry>
+    <entry id="buff_stat_tooltip_combat_stat_multiply_crit_chance"><![CDATA[%+d%% 暴击系数]]]></entry>
+    <entry id="buff_stat_tooltip_hp_dot_bleed_amount_percent"><![CDATA[%+d%% {colour_start|bleed}流血{colour_end}伤害]]></entry>
+    <entry id="effect_tooltip_steal_bsrc_companion"><![CDATA[清除 暴击 {colour_start|buff}增益{colour_end}]]></entry>
+    <entry id="str_ui_actor_dot_complete"><![CDATA[]]></entry>
+
+    <!-- Ringmaster Custom Tooltips -->
+    <entry id="buff_stat_tooltip_upgrade_discount_Ringmaster_Bow_Buff_TT_1"><![CDATA[+12%% 伤害 / +6 精准 / +4%% 暴击 (2 场战斗)]]></entry>
+    <entry id="buff_stat_tooltip_upgrade_discount_Ringmaster_Bow_Buff_TT_2"><![CDATA[+14%% 伤害 / +7 精准 / +5%% 暴击 (2 场战斗)]]></entry>
+    <entry id="buff_stat_tooltip_upgrade_discount_Ringmaster_Bow_Buff_TT_3"><![CDATA[+16%% 伤害 / +8 精准 / +6%% 暴击 (2 场战斗)]]></entry>
+    <entry id="buff_stat_tooltip_upgrade_discount_Ringmaster_Bow_Buff_TT_4"><![CDATA[+18%% 伤害 / +9 精准 / +7%% 暴击 (2 场战斗)]]></entry>
+    <entry id="buff_stat_tooltip_upgrade_discount_Ringmaster_Bow_Buff_TT_5"><![CDATA[+20%% 伤害 / +10 精准 / +8%% 暴击 (2 场战斗)]]></entry>
+    <entry id="buff_stat_tooltip_upgrade_discount_Ringmaster_Bow_Debuff_TT_1"><![CDATA[-12%% 伤害 / -6 精准 / -4%% 暴击 (1 场战斗)]]></entry>
+    <entry id="buff_stat_tooltip_upgrade_discount_Ringmaster_Bow_Debuff_TT_2"><![CDATA[-14%% 伤害 / -7 精准 / -5%% 暴击 (1 场战斗)]]></entry>
+    <entry id="buff_stat_tooltip_upgrade_discount_Ringmaster_Bow_Debuff_TT_3"><![CDATA[-16%% 伤害 / -8 精准 / -6%% 暴击 (1 场战斗)]]></entry>
+    <entry id="buff_stat_tooltip_upgrade_discount_Ringmaster_Bow_Debuff_TT_4"><![CDATA[-18%% 伤害 / -9 精准 / -7%% 暴击 (1 场战斗)]]></entry>
+    <entry id="buff_stat_tooltip_upgrade_discount_Ringmaster_Bow_Debuff_TT_5"><![CDATA[-20%% 伤害 / -10 精准 / -8%% 暴击 (1 场战斗)]]></entry>
+    <entry id="buff_stat_tooltip_upgrade_discount_Ringmaster_Fan_Favourite_Stress_Heal_TT_1"><![CDATA[击杀敌人时: 队伍其他: {colour_start|stress}压力{colour_end} -4 (50%% 几率)]]></entry>
+    <entry id="buff_stat_tooltip_upgrade_discount_Ringmaster_Fan_Favourite_Stress_Heal_TT_2"><![CDATA[击杀敌人时: 队伍其他: {colour_start|stress}压力{colour_end} -4 (50%% 几率)]]></entry>
+    <entry id="buff_stat_tooltip_upgrade_discount_Ringmaster_Fan_Favourite_Stress_Heal_TT_3"><![CDATA[击杀敌人时: 队伍其他: {colour_start|stress}压力{colour_end} -5 (50%% 几率)]]></entry>
+    <entry id="buff_stat_tooltip_upgrade_discount_Ringmaster_Fan_Favourite_Stress_Heal_TT_4"><![CDATA[击杀敌人时: 队伍其他: {colour_start|stress}压力{colour_end} -5 (50%% 几率)]]></entry>
+    <entry id="buff_stat_tooltip_upgrade_discount_Ringmaster_Fan_Favourite_Stress_Heal_TT_5"><![CDATA[击杀敌人时: 队伍其他: {colour_start|stress}压力{colour_end} -6 (50%% 几率)]]></entry>
+    <entry id="buff_stat_tooltip_upgrade_discount_Ringmaster_Fan_Favourite_Limit_TT"><![CDATA[{colour_start|notable}队伍人数限制: 1{colour_end}]]></entry>
+    <entry id="buff_stat_tooltip_upgrade_discount_Ringmaster_Flummox_Trinket_TT"><![CDATA[当 {colour_start|notable}困惑吧！{colour_end} 击中时: {colour_start|move}扰乱{colour_end} 单体]]></entry>
+    <entry id="buff_stat_tooltip_upgrade_discount_Ringmaster_Kneel_Trinket_TT_1"><![CDATA[当 {colour_start|notable}给我下跪！{colour_end} 击中时: {colour_start|buff}增益自身:{colour_end}]]></entry>
+    <entry id="buff_stat_tooltip_upgrade_discount_Ringmaster_Kneel_Trinket_TT_2"><![CDATA[(50%% 几率) +20%% 暴击]]></entry>
+    <entry id="buff_stat_tooltip_upgrade_discount_Ringmaster_Kneel_Trinket_TT_3"><![CDATA[(50%% 几率) +70%% {colour_start|stress}压力{colour_end} 治疗技能]]></entry>
+    <entry id="buff_stat_tooltip_upgrade_discount_Ringmaster_Bow_Trinket_TT"><![CDATA[击杀敌人时: 重置 {colour_start|notable}鞠躬致意{colour_end} (每场战斗一次)]]></entry>
+    <entry id="buff_stat_tooltip_upgrade_discount_Ringmaster_Head_Trinket_TT"><![CDATA[击杀敌人时: 有概率获得 {colour_start|notable}穿插节目表演者{colour_end} 特质]]></entry>
+    <entry id="camping_skill_effect_loot_T_RINGMASTER_CAMP"><![CDATA[获得一个 {colour_start|arena_SP_IMP}表演指导者{colour_end} 饰品]]></entry>
+
+    <!-- Quirks -->
+    <entry id="str_quirk_name_ringmaster_fan_favourite_quirk_1"><![CDATA[穿插节目表演者]]></entry>
+    <entry id="str_quirk_description_ringmaster_fan_favourite_quirk_1"><![CDATA[有抱负的表演者！
+小幅增加暴击几率和表现力]]></entry>
+    <entry id="str_quirk_name_ringmaster_fan_favourite_quirk_2"><![CDATA[伴奏曲目表演者]]></entry>
+    <entry id="str_quirk_description_ringmaster_fan_favourite_quirk_2"><![CDATA[一个能干的艺人！
+中幅增加暴击几率和表现力]]></entry>
+    <entry id="str_quirk_name_ringmaster_fan_favourite_quirk_3"><![CDATA[头榜表演者]]></entry>
+    <entry id="str_quirk_description_ringmaster_fan_favourite_quirk_3"><![CDATA[节目的明星！
+大幅增加暴击几率和表现力]]></entry>
+    <entry id="quirk_transition_ringmaster_fan_favourite_quirk_1_to_ringmaster_fan_favourite_quirk_2"><![CDATA[我已经成为一个有能力的艺人了!]]></entry>
+    <entry id="quirk_transition_ringmaster_fan_favourite_quirk_2_to_ringmaster_fan_favourite_quirk_3"><![CDATA[我现在是这个节目的明星了!]]></entry>
+    <entry id="blackguard+quirk_transition_ringmaster_fan_favourite_quirk_1_to_ringmaster_fan_favourite_quirk_2"><![CDATA[]]></entry>
+    <entry id="blackguard+quirk_transition_ringmaster_fan_favourite_quirk_2_to_ringmaster_fan_favourite_quirk_3"><![CDATA[]]></entry>
+
+    <!-- Narration Subtitles -->
+    <entry id="str_vo_town_recruit_ringmaster_0"><![CDATA[表演指导者需要一个挑战者！]]></entry>
+    <entry id="str_vo_town_event_raise_the_stakes_ringmaster_0"><![CDATA[机会总是变化无常的。]]></entry>
+    <entry id="str_vo_town_event_bonus_recruit_ringmaster_0"><![CDATA[杀戮的呼唤]]></entry>
+
+    <!-- Town Events -->
+    <entry id="town_event_title_raise_the_stakes_ringmaster"><![CDATA[提高赌注]]></entry>
+    <entry id="town_event_description_raise_the_stakes_ringmaster"><![CDATA[不满于小镇生活中的“世俗”，这位表演指导者找到了另一种方式来制造混乱。(不管发生什么，他都不会无聊的。)]]></entry>
+    <entry id="town_event_title_bonus_recruit_ringmaster"><![CDATA[让我们开始游戏吧]]></entry>
+    <entry id="town_event_description_bonus_recruit_ringmaster"><![CDATA[看来她对杀戮和破坏的渴望是无法满足的。竞技场回合之间，表演指导者会加入你的队伍。她甚至都没有要求付款……]]></entry>
+
+    <!-- Estate Trainer Descriptions (Guild/Blacksmith/Camping) -->
+    <entry id="action_verbose_body_guild_ringmaster"><![CDATA[她是如此的有魅力、神秘及野蛮。屠夫马戏团的表演指导者带着欢快的笑容和铁拳，她有一套独特的技巧，既能让人高兴，也能让人沮丧。许多人试图篡夺她的地位，但没有人活到后悔的时候。]]></entry>
+    <entry id="action_verbose_body_blacksmith_ringmaster"><![CDATA[
+302/5000
+
+看起来缺乏任何真正的保护，你会认为表演指导者的花哨的服装不适合战斗，这是情有可原的。然而，她开玩笑地绕过了大多数认为自己是对手的人，而其他人则发现了异常的恢复力和残酷的报复。]]></entry>
+    <entry id="action_verbose_body_camping_trainer_ringmaster"><![CDATA[这位可怕的马戏团表演指导者很少在屠夫马戏团以外的公众场合露面，但她却因在营地周围开玩笑和娱乐而名声大噪。她把她支持战斗人员的诀窍带给了她的盟友，他们应该感谢她——现在——在他们的角落里战斗。]]></entry>
+
+    <!-- Blacksmith Equipment -->
+    <entry id="ringmaster_weapon_0"><![CDATA[生锈的棍棒]]></entry>
+    <entry id="ringmaster_weapon_1"><![CDATA[简易的棍棒]]></entry>
+    <entry id="ringmaster_weapon_2"><![CDATA[带刺的棍棒]]></entry>
+    <entry id="ringmaster_weapon_3"><![CDATA[晨星]]></entry>
+    <entry id="ringmaster_weapon_4"><![CDATA["叹为观止"]]></entry>
+    <entry id="upgrade_tree_name_ringmaster.weapon"><![CDATA[晨星]]></entry>
+    <entry id="ringmaster_armour_0"><![CDATA[劣质的王冠]]></entry>
+    <entry id="ringmaster_armour_1"><![CDATA[初级的王冠]]></entry>
+    <entry id="ringmaster_armour_2"><![CDATA[有装饰的王冠]]></entry>
+    <entry id="ringmaster_armour_3"><![CDATA[原始的王冠]]></entry>
+    <entry id="ringmaster_armour_4"><![CDATA["屠夫的王冠"]]></entry>
+    <entry id="upgrade_tree_name_ringmaster.armour"><![CDATA[屠夫的王冠]]></entry>
+
+    <!-- Skills -->
+    <entry id="hero_class_name_ringmaster"><![CDATA[表演指导者]]></entry>
+    <entry id="combat_skill_name_ringmaster_last_laugh"><![CDATA[笑到最后]]></entry>
+    <entry id="combat_skill_name_ringmaster_flummox"><![CDATA[困惑吧！]]></entry>
+    <entry id="combat_skill_name_ringmaster_grand_entrance"><![CDATA[伟大入口]]></entry>
+    <entry id="combat_skill_name_ringmaster_kneel"><![CDATA[给我下跪！]]></entry>
+    <entry id="combat_skill_name_ringmaster_fan_favourite"><![CDATA[粉丝最爱]]></entry>
+    <entry id="combat_skill_name_ringmaster_barry_leon"><![CDATA[巴里和莱昂]]></entry>
+    <entry id="combat_skill_name_ringmaster_take_a_bow"><![CDATA[鞠躬致意]]></entry>
+    <entry id="combat_skill_name_ringmaster_move"><![CDATA[移动]]></entry>
+    <entry id="upgrade_tree_name_ringmaster.last_laugh"><![CDATA[笑到最后]]></entry>
+    <entry id="upgrade_tree_name_ringmaster.flummox"><![CDATA[困惑吧！]]></entry>
+    <entry id="upgrade_tree_name_ringmaster.grand_entrance"><![CDATA[伟大入口]]></entry>
+    <entry id="upgrade_tree_name_ringmaster.kneel"><![CDATA[给我下跪！]]></entry>
+    <entry id="upgrade_tree_name_ringmaster.fan_favourite"><![CDATA[粉丝最爱]]></entry>
+    <entry id="upgrade_tree_name_ringmaster.barry_leon"><![CDATA[巴里和莱昂]]></entry>
+    <entry id="upgrade_tree_name_ringmaster.take_a_bow"><![CDATA[鞠躬致意]]></entry>
+
+    <!-- Camp Skills -->
+    <entry id="camping_skill_name_ringmaster_prize_box"><![CDATA[抽奖盒]]></entry>
+    <entry id="camping_skill_name_ringmaster_coin_flip"><![CDATA[抛硬币]]></entry>
+    <entry id="camping_skill_name_ringmaster_entertain"><![CDATA[娱乐]]></entry>
+    <entry id="camping_skill_name_ringmaster_prestigious_aura"><![CDATA[尊贵光环]]></entry>
+    <entry id="ringmaster+str_bark_encourage"><![CDATA[微笑!立刻!]]></entry>
+    <entry id="ringmaster+str_bark_encourage"><![CDATA[快笑！别等我来逼你笑。]]></entry>
+    <entry id="ringmaster+str_bark_first_aid"><![CDATA[你几乎不出血。]]></entry>
+    <entry id="ringmaster+str_bark_first_aid"><![CDATA[只是皮肉伤而已!]]></entry>
+    <entry id="ringmaster+str_bark_pep_talk"><![CDATA[乌合之众不容忍软弱。]]></entry>
+    <entry id="ringmaster+str_bark_pep_talk"><![CDATA[跟我们的特性很匹配!]]></entry>
+    <entry id="str_bark_ringmaster_prize_box"><![CDATA[我们中有了一个胜利者！]]></entry>
+    <entry id="str_bark_ringmaster_prize_box"><![CDATA[你觉得幸运吗?]]></entry>
+    <entry id="str_bark_ringmaster_prize_box"><![CDATA[前主人不会想念它们的……]]></entry>
+    <entry id="str_bark_ringmaster_coin_flip"><![CDATA[正面还是反面?]]></entry>
+    <entry id="str_bark_ringmaster_coin_flip"><![CDATA[生还是死?]]></entry>
+    <entry id="str_bark_ringmaster_coin_flip"><![CDATA[机会总是变化无常的……]]></entry>
+    <entry id="str_bark_ringmaster_entertain"><![CDATA[他抱怨运气不好，结果我把另一条腿摔断了!]]></entry>
+    <entry id="str_bark_ringmaster_entertain"><![CDATA[…然后他说:“break a leg(断一条腿)不是字面意思!”]]></entry>
+    <entry id="str_bark_ringmaster_entertain"><![CDATA[…结果他还是死了!真倒霉，哈哈哈!]]></entry>
+    <entry id="str_bark_ringmaster_prestigious_aura"><![CDATA[观众要求我们流血，不要让我们流血!]]></entry>
+    <entry id="str_bark_ringmaster_prestigious_aura"><![CDATA[别被它冲昏了头脑。]]></entry>
+    <entry id="str_bark_ringmaster_prestigious_aura"><![CDATA[你配得上这个特征！]]></entry>
+
+    <!-- Trinkets -->
+    <entry id="str_inventory_title_trinketringmaster_common_trinket"><![CDATA[竞技场头盔]]></entry>
+    <entry id="str_inventory_title_trinketringmaster_uncommon_trinket_1"><![CDATA[马戏团商品]]></entry>
+    <entry id="str_inventory_title_trinketringmaster_uncommon_trinket_2"><![CDATA[钉锤]]></entry>
+    <entry id="str_inventory_title_trinketringmaster_rare_trinket"><![CDATA[小丑的愚蠢]]></entry>
+    <entry id="str_inventory_title_trinketringmaster_very_rare_trinket"><![CDATA[再来一次赞扬！]]></entry>
+    <entry id="str_inventory_title_trinketringmaster_cc_trinket_1"><![CDATA[怨恨之手]]></entry>
+    <entry id="str_inventory_title_trinketringmaster_cc_trinket_2"><![CDATA[慈悲之手]]></entry>
+    <entry id="str_inventory_title_trinketringmaster_com_trinket"><![CDATA[无尽戏剧的面具]]></entry>
+    <entry id="str_inventory_title_trinketringmaster_helmet_trinket"><![CDATA[舵手的头盔]]></entry>
+    <entry id="str_inventory_set_title_ringmaster_common_flavour_set"><![CDATA[“充其量是不切实际的”]]></entry>
+    <entry id="str_inventory_set_title_ringmaster_uncommon_flavour_set_1"><![CDATA[“全家都很开心!”]]></entry>
+    <entry id="str_inventory_set_title_ringmaster_uncommon_flavour_set_2"><![CDATA[“她的快乐很快就被那些最强壮的胃分享了。”]]></entry>
+    <entry id="str_inventory_set_title_ringmaster_rare_flavour_set"><![CDATA[“他们不会知道是什么击中了他们!”]]></entry>
+    <entry id="str_inventory_set_title_ringmaster_veryrare_flavour_set"><![CDATA[“我说什么时候结束才算结束!”]]></entry>
+    <entry id="str_inventory_set_title_ringmaster_cc_set"><![CDATA[“我要抹去他们脸上的笑容。”]]></entry>
+    <entry id="str_inventory_set_title_ringmaster_com_flavour_set"><![CDATA[“悲剧一定缺乏幽默感吗?”]]></entry>
+    <entry id="str_inventory_set_title_ringmaster_helmet_flavour_set"><![CDATA[“大屠杀的呼唤!”]]></entry>
+
+    <!-- Party names -->
+    <entry id="party_name_8230"><![CDATA[屠夫的最爱]]></entry>
+    <entry id="party_name_8231"><![CDATA[屠夫的最爱]]></entry>
+
+    <!-- Flummox Bark, said rarely on use of Flummox skill -->
+    <entry id="Ringmaster_Flummox_Bark"><![CDATA[小丑现在很迷惑！！！！]]></entry>
+
+    <!-- Fan Favourite Barks, said by Ringmaster when ability is cast -->
+    <entry id="Fan_Favourite_Bark_On_Apply"><![CDATA[介绍-本剧的明星!]]></entry>
+    <entry id="Fan_Favourite_Bark_On_Apply"><![CDATA[呈现-我们的头榜!]]></entry>
+    <entry id="Fan_Favourite_Bark_On_Apply"><![CDATA[你们期待已久的时刻……!]]></entry>
+    <entry id="Fan_Favourite_Bark_On_Apply"><![CDATA[现在是我们最吸引人的地方!]]></entry>
+
+    <!-- Fan Favourite Barks, said by spectators when the fan favourite kills an enemy -->
+    <entry id="React_To_Kill_By_Fan_Favourite"><![CDATA[(喘息)如此强大!]]></entry>
+    <entry id="React_To_Kill_By_Fan_Favourite"><![CDATA[(喘息)惊人的!]]></entry>
+    <entry id="React_To_Kill_By_Fan_Favourite"><![CDATA[能给我签个名吗?]]></entry>
+    <entry id="React_To_Kill_By_Fan_Favourite"><![CDATA[他们是怎么做到的?]]></entry>
+    <entry id="React_To_Kill_By_Fan_Favourite"><![CDATA[这样的技巧!]]></entry>
+    <entry id="React_To_Kill_By_Fan_Favourite"><![CDATA[这样的技能!]]></entry>
+    <entry id="React_To_Kill_By_Fan_Favourite"><![CDATA[再来一个!再来一个!]]></entry>
+    <entry id="React_To_Kill_By_Fan_Favourite"><![CDATA[惊人的!]]></entry>
+    <entry id="React_To_Kill_By_Fan_Favourite"><![CDATA[难以置信!]]></entry>
+    <entry id="React_To_Kill_By_Fan_Favourite"><![CDATA[我最喜欢的!]]></entry>
+    <entry id="ringmaster+React_To_Kill_By_Fan_Favourite"><![CDATA[是的!另一个杀了另一个!]]></entry>
+    <entry id="ringmaster+React_To_Kill_By_Fan_Favourite"><![CDATA[是的!他下来!]]></entry>
+    <entry id="ringmaster+React_To_Kill_By_Fan_Favourite"><![CDATA[(狂笑)又来了，又来了!]]></entry>
+    <entry id="ringmaster+React_To_Kill_By_Fan_Favourite"><![CDATA[你是一个自然!]]></entry>
+    <entry id="ringmaster+React_To_Kill_By_Fan_Favourite"><![CDATA[你已经是粉丝的最爱了!]]></entry>
+    <entry id="ringmaster+React_To_Kill_By_Fan_Favourite"><![CDATA[他们爱你!]]></entry>
+    <entry id="ringmaster+React_To_Kill_By_Fan_Favourite"><![CDATA[他们崇拜你!]]></entry>
+    <entry id="ringmaster+React_To_Kill_By_Fan_Favourite"><![CDATA[揍他一顿，宝贝!]]></entry>
+    <entry id="ringmaster+React_To_Kill_By_Fan_Favourite"><![CDATA[哈哈哈哈哈,是的!]]></entry>
+
+    <!-- Fan Favourite Barks, said by spectators when the fan favourite kills an enemy (vanilla characters) -->
+    <entry id="abomination+React_To_Kill_By_Fan_Favourite"><![CDATA[残忍的!]]></entry>
+    <entry id="abomination+React_To_Kill_By_Fan_Favourite"><![CDATA[凶猛的!]]></entry>
+    <entry id="abomination+React_To_Kill_By_Fan_Favourite"><![CDATA[野蛮人!]]></entry>
+    <entry id="abomination+React_To_Kill_By_Fan_Favourite"><![CDATA[太恶毒了！ ]]></entry>
+    <entry id="abomination+React_To_Kill_By_Fan_Favourite"><![CDATA[无拘无束的残暴！]]></entry>
+    <entry id="antiquarian+React_To_Kill_By_Fan_Favourite"><![CDATA[荣耀将属于我们!]]></entry>
+    <entry id="antiquarian+React_To_Kill_By_Fan_Favourite"><![CDATA[我们将获得多么丰富的财富啊!]]></entry>
+    <entry id="antiquarian+React_To_Kill_By_Fan_Favourite"><![CDATA[金子会像雨点一样落在你身上!]]></entry>
+    <entry id="antiquarian+React_To_Kill_By_Fan_Favourite"><![CDATA[我们可以从这种技巧中获益!]]></entry>
+    <entry id="antiquarian+React_To_Kill_By_Fan_Favourite"><![CDATA[你的未来是金色的!]]></entry>
+    <entry id="arbalest+React_To_Kill_By_Fan_Favourite"><![CDATA[你一定不会打偏!]]></entry>
+    <entry id="arbalest+React_To_Kill_By_Fan_Favourite"><![CDATA[你会打败他们的!]]></entry>
+    <entry id="arbalest+React_To_Kill_By_Fan_Favourite"><![CDATA[这什么精度!]]></entry>
+    <entry id="arbalest+React_To_Kill_By_Fan_Favourite"><![CDATA[他们总是那么准确!]]></entry>
+    <entry id="arbalest+React_To_Kill_By_Fan_Favourite"><![CDATA[怎么会怎么准!]]></entry>
+    <entry id="bounty_hunter+React_To_Kill_By_Fan_Favourite"><![CDATA[(一次鼓掌)]]></entry>
+    <entry id="bounty_hunter+React_To_Kill_By_Fan_Favourite"><![CDATA[(点头)]]></entry>
+    <entry id="bounty_hunter+React_To_Kill_By_Fan_Favourite"><![CDATA[(哼)]]></entry>
+    <entry id="bounty_hunter+React_To_Kill_By_Fan_Favourite"><![CDATA[嗯。让人印象深刻。]]></entry>
+    <entry id="bounty_hunter+React_To_Kill_By_Fan_Favourite"><![CDATA[还不错。]]></entry>
+    <entry id="crusader+React_To_Kill_By_Fan_Favourite"><![CDATA[死吧,异教徒!]]></entry>
+    <entry id="crusader+React_To_Kill_By_Fan_Favourite"><![CDATA[打那些亵渎神明的人！]]></entry>
+    <entry id="crusader+React_To_Kill_By_Fan_Favourite"><![CDATA[为了光!]]></entry>
+    <entry id="crusader+React_To_Kill_By_Fan_Favourite"><![CDATA[这是正义!]]></entry>
+    <entry id="crusader+React_To_Kill_By_Fan_Favourite"><![CDATA[光明祝福你!]]></entry>
+    <entry id="flagellant+React_To_Kill_By_Fan_Favourite"><![CDATA[净化他们!]]></entry>
+    <entry id="flagellant+React_To_Kill_By_Fan_Favourite"><![CDATA[灯光指引你的手!]]></entry>
+    <entry id="flagellant+React_To_Kill_By_Fan_Favourite"><![CDATA[所有的肉体都必须死亡!]]></entry>
+    <entry id="flagellant+React_To_Kill_By_Fan_Favourite"><![CDATA[让血液流动吧!]]></entry>
+    <entry id="flagellant+React_To_Kill_By_Fan_Favourite"><![CDATA[净化他们的罪!]]></entry>
+    <entry id="grave_robber+React_To_Kill_By_Fan_Favourite"><![CDATA[壮观的！虽然缺乏细节...]]></entry>
+    <entry id="grave_robber+React_To_Kill_By_Fan_Favourite"><![CDATA[下次喝我请客!]]></entry>
+    <entry id="grave_robber+React_To_Kill_By_Fan_Favourite"><![CDATA[不能搞得像意外!]]></entry>
+    <entry id="grave_robber+React_To_Kill_By_Fan_Favourite"><![CDATA[看看你，都是英雄。(眨眼)]]></entry>
+    <entry id="grave_robber+React_To_Kill_By_Fan_Favourite"><![CDATA[一流的!]]></entry>
+    <entry id="hellion+React_To_Kill_By_Fan_Favourite"><![CDATA[先祖对你微笑!]]></entry>
+    <entry id="hellion+React_To_Kill_By_Fan_Favourite"><![CDATA[长老赐予你力量!]]></entry>
+    <entry id="hellion+React_To_Kill_By_Fan_Favourite"><![CDATA[砍伐!]]></entry>
+    <entry id="hellion+React_To_Kill_By_Fan_Favourite"><![CDATA[额.....呀！！！]]></entry>
+    <entry id="hellion+React_To_Kill_By_Fan_Favourite"><![CDATA[战鹰就在你体内!]]></entry>
+    <entry id="highwayman+React_To_Kill_By_Fan_Favourite"><![CDATA[(扬起眉毛)]]></entry>
+    <entry id="highwayman+React_To_Kill_By_Fan_Favourite"><![CDATA[我要为此干杯!]]></entry>
+    <entry id="highwayman+React_To_Kill_By_Fan_Favourite"><![CDATA[好了，别被这事冲昏了头脑。]]></entry>
+    <entry id="highwayman+React_To_Kill_By_Fan_Favourite"><![CDATA[你有一些技巧。]]></entry>
+    <entry id="highwayman+React_To_Kill_By_Fan_Favourite"><![CDATA[就在两眼之间!]]></entry>
+    <entry id="houndmaster+React_To_Kill_By_Fan_Favourite"><![CDATA[法律总是盛行!]]></entry>
+    <entry id="houndmaster+React_To_Kill_By_Fan_Favourite"><![CDATA[犯罪不付钱!]]></entry>
+    <entry id="houndmaster+React_To_Kill_By_Fan_Favourite"><![CDATA[被正义之锤砸死!]]></entry>
+    <entry id="houndmaster+React_To_Kill_By_Fan_Favourite"><![CDATA[罪有应得的惩罚!]]></entry>
+    <entry id="houndmaster+React_To_Kill_By_Fan_Favourite"><![CDATA[她喜欢你!(拍猎犬)]]></entry>
+    <entry id="jester+React_To_Kill_By_Fan_Favourite"><![CDATA[哈哈!]]></entry>
+    <entry id="jester+React_To_Kill_By_Fan_Favourite"><![CDATA[啊啊啊啊-哈哈哈哈哈!]]></entry>
+    <entry id="jester+React_To_Kill_By_Fan_Favourite"><![CDATA[呼!呼! 呼呼! !]]></entry>
+    <entry id="jester+React_To_Kill_By_Fan_Favourite"><![CDATA[什么一个笑话!]]></entry>
+    <entry id="jester+React_To_Kill_By_Fan_Favourite"><![CDATA[砍掉他的头!哈哈哈哈哈!]]></entry>
+    <entry id="leper+React_To_Kill_By_Fan_Favourite"><![CDATA[树叶在暴风雨中。]]></entry>
+    <entry id="leper+React_To_Kill_By_Fan_Favourite"><![CDATA[沙滩逆着潮水。]]></entry>
+    <entry id="leper+React_To_Kill_By_Fan_Favourite"><![CDATA[雨中的蚂蚁。]]></entry>
+    <entry id="leper+React_To_Kill_By_Fan_Favourite"><![CDATA[春天在下雪。]]></entry>
+    <entry id="leper+React_To_Kill_By_Fan_Favourite"><![CDATA[太阳升起。]]></entry>
+    <entry id="man_at_arms+React_To_Kill_By_Fan_Favourite"><![CDATA[完美执行!]]></entry>
+    <entry id="man_at_arms+React_To_Kill_By_Fan_Favourite"><![CDATA[完美的技术!]]></entry>
+    <entry id="man_at_arms+React_To_Kill_By_Fan_Favourite"><![CDATA[他们的防御崩溃了!]]></entry>
+    <entry id="man_at_arms+React_To_Kill_By_Fan_Favourite"><![CDATA[一个真正的专业!]]></entry>
+    <entry id="man_at_arms+React_To_Kill_By_Fan_Favourite"><![CDATA[与我的专业水平相当!]]></entry>
+    <entry id="musketeer+React_To_Kill_By_Fan_Favourite"><![CDATA[卧槽 这射击!]]></entry>
+    <entry id="musketeer+React_To_Kill_By_Fan_Favourite"><![CDATA[命中靶心!]]></entry>
+    <entry id="musketeer+React_To_Kill_By_Fan_Favourite"><![CDATA[这样的精度!]]></entry>
+    <entry id="musketeer+React_To_Kill_By_Fan_Favourite"><![CDATA[卓越性能!]]></entry>
+    <entry id="musketeer+React_To_Kill_By_Fan_Favourite"><![CDATA[值得赞扬!]]></entry>
+    <entry id="occultist+React_To_Kill_By_Fan_Favourite"><![CDATA[遗忘带走了另一个灵魂!]]></entry>
+    <entry id="occultist+React_To_Kill_By_Fan_Favourite"><![CDATA[再来一个深渊!]]></entry>
+    <entry id="occultist+React_To_Kill_By_Fan_Favourite"><![CDATA[令人羡慕的力量!]]></entry>
+    <entry id="occultist+React_To_Kill_By_Fan_Favourite"><![CDATA[那只黑兽会和别人说话吗?]]></entry>
+    <entry id="occultist+React_To_Kill_By_Fan_Favourite"><![CDATA[HG 'ROKAN MANOGASN。]]></entry>
+    <entry id="plague_doctor+React_To_Kill_By_Fan_Favourite"><![CDATA[尸体再多也不嫌多!]]></entry>
+    <entry id="plague_doctor+React_To_Kill_By_Fan_Favourite"><![CDATA[技术值得学习!]]></entry>
+    <entry id="plague_doctor+React_To_Kill_By_Fan_Favourite"><![CDATA[好个怪人!]]></entry>
+    <entry id="plague_doctor+React_To_Kill_By_Fan_Favourite"><![CDATA[这样的活力!]]></entry>
+    <entry id="plague_doctor+React_To_Kill_By_Fan_Favourite"><![CDATA[到终点了!]]></entry>
+    <entry id="shieldbreaker+React_To_Kill_By_Fan_Favourite"><![CDATA[如此优雅，如此致命!]]></entry>
+    <entry id="shieldbreaker+React_To_Kill_By_Fan_Favourite"><![CDATA[灵活的步法!]]></entry>
+    <entry id="shieldbreaker+React_To_Kill_By_Fan_Favourite"><![CDATA[像蛇一样快!]]></entry>
+    <entry id="shieldbreaker+React_To_Kill_By_Fan_Favourite"><![CDATA[死亡之舞!]]></entry>
+    <entry id="shieldbreaker+React_To_Kill_By_Fan_Favourite"><![CDATA[完美的时机!]]></entry>
+    <entry id="vestal+React_To_Kill_By_Fan_Favourite"><![CDATA[能给我签个名吗？……私人的]]></entry>
+    <entry id="vestal+React_To_Kill_By_Fan_Favourite"><![CDATA[以光之名!]]></entry>
+    <entry id="vestal+React_To_Kill_By_Fan_Favourite"><![CDATA[光明照耀着你!]]></entry>
+    <entry id="vestal+React_To_Kill_By_Fan_Favourite"><![CDATA[你一会儿有空吗?]]></entry>
+    <entry id="vestal+React_To_Kill_By_Fan_Favourite"><![CDATA[(脸红)]]></entry>
+    <entry id="vestal+React_To_Kill_By_Fan_Favourite"><![CDATA[(打击)太梦幻了!]]></entry>
+    <entry id="vestal+React_To_Kill_By_Fan_Favourite"><![CDATA[(咬下嘴唇)]]></entry>
+
+    <!-- Fan Favourite Barks, said by OTHERS when the fan favourite kills an enemy (modded characters) -->
+    <entry id="apostate+React_To_Kill_By_Fan_Favourite"><![CDATA[和德洛丽丝一样令人印象深刻!]]></entry>
+    <entry id="apostate+React_To_Kill_By_Fan_Favourite"><![CDATA[它们在黑暗中闪闪发光!]]></entry>
+    <entry id="apostate+React_To_Kill_By_Fan_Favourite"><![CDATA[我能感觉到力量从他们身上散发出来!]]></entry>
+    <entry id="apostate+React_To_Kill_By_Fan_Favourite"><![CDATA[我会鼓励他们取得如此伟大的成就……]]></entry>
+    <entry id="apostate+React_To_Kill_By_Fan_Favourite"><![CDATA[你想等会看我的圣经吗?]]></entry>
+    <entry id="apostate_shroom+React_To_Kill_By_Fan_Favourite"><![CDATA[这之后我们一定要一起试试扳手腕。]]></entry>
+    <entry id="apostate_shroom+React_To_Kill_By_Fan_Favourite"><![CDATA[也许人类比我想象的要强大，哈!]]></entry>
+    <entry id="apostate_shroom+React_To_Kill_By_Fan_Favourite"><![CDATA[天啊，也许你也会为森林而战?]]></entry>
+    <entry id="apostate_shroom+React_To_Kill_By_Fan_Favourite"><![CDATA[(鞠躬表示支持)]]></entry>
+    <entry id="arsonist+React_To_Kill_By_Fan_Favourite"><![CDATA[好吧，冷静点…]]></entry>
+    <entry id="arsonist+React_To_Kill_By_Fan_Favourite"><![CDATA[这有点太多了……]]></entry>
+    <entry id="arsonist+React_To_Kill_By_Fan_Favourite"><![CDATA[公平竞争，我想。]]></entry>
+    <entry id="arsonist+React_To_Kill_By_Fan_Favourite"><![CDATA[少闪人，多打架。]]></entry>
+    <entry id="blackguard+React_To_Kill_By_Fan_Favourite"><![CDATA[(点头表示同意)]]></entry>
+    <entry id="blackguard+React_To_Kill_By_Fan_Favourite"><![CDATA[(举起大拇指)]]></entry>
+    <entry id="blackguard+React_To_Kill_By_Fan_Favourite"><![CDATA[(做了个手势)]]></entry>
+    <entry id="bloat+React_To_Kill_By_Fan_Favourite"><![CDATA[呵呵,真正的幻想!]]></entry>
+    <entry id="bloat+React_To_Kill_By_Fan_Favourite"><![CDATA[适当的幻想!]]></entry>
+    <entry id="bloat+React_To_Kill_By_Fan_Favourite"><![CDATA[像那样揍上帝都可以!]]></entry>
+    <entry id="brigand_cannoneer+React_To_Kill_By_Fan_Favourite"><![CDATA[(咯咯地笑，原地跳)]]></entry>
+    <entry id="brigand_cannoneer+React_To_Kill_By_Fan_Favourite"><![CDATA[哇，我也想这么做!]]></entry>
+    <entry id="brigand_cannoneer+React_To_Kill_By_Fan_Favourite"><![CDATA[你怎么做到的?太酷了!]]></entry>
+    <entry id="brigand_cannoneer+React_To_Kill_By_Fan_Favourite"><![CDATA[哇，你真棒!]]></entry>
+    <entry id="brigand_cannoneer+React_To_Kill_By_Fan_Favourite"><![CDATA[(咯咯地笑)再一次,再一次!]]></entry>
+    <entry id="corsair+React_To_Kill_By_Fan_Favourite"><![CDATA[你应该加入我的队伍。]]></entry>
+    <entry id="corsair+React_To_Kill_By_Fan_Favourite"><![CDATA[非常令人印象深刻。]]></entry>
+    <entry id="corsair+React_To_Kill_By_Fan_Favourite"><![CDATA[之后我们再谈正事吧。]]></entry>
+    <entry id="dild+React_To_Kill_By_Fan_Favourite"><![CDATA[传奇的表演！]]></entry>
+    <entry id="dild+React_To_Kill_By_Fan_Favourite"><![CDATA[那可真把我掏空了!]]></entry>
+    <entry id="dild+React_To_Kill_By_Fan_Favourite"><![CDATA[充满力量和灵巧!]]></entry>
+    <entry id="dild+React_To_Kill_By_Fan_Favourite"><![CDATA[太可笑了！ ]]></entry>
+    <entry id="exorcist+React_To_Kill_By_Fan_Favourite"><![CDATA[阳光为你增光，我的朋友!]]></entry>
+    <entry id="exorcist+React_To_Kill_By_Fan_Favourite"><![CDATA[令人难以置信的壮举!]]></entry>
+    <entry id="exorcist+React_To_Kill_By_Fan_Favourite"><![CDATA[光的意志显现了!]]></entry>
+    <entry id="falconer+React_To_Kill_By_Fan_Favourite"><![CDATA[真正的可怕。我喜欢它。]]></entry>
+    <entry id="falconer+React_To_Kill_By_Fan_Favourite"><![CDATA[你做强盗生意会做得很好的。]]></entry>
+    <entry id="falconer+React_To_Kill_By_Fan_Favourite"><![CDATA[又快又脏，真厉害!]]></entry>
+    <entry id="falconer+React_To_Kill_By_Fan_Favourite"><![CDATA[你在树的顶端，就在你该待的地方!]]></entry>
+    <entry id="grappler+React_To_Kill_By_Fan_Favourite"><![CDATA[迪亚波罗真了不起!]]></entry>
+    <entry id="grappler+React_To_Kill_By_Fan_Favourite"><![CDATA[迪亚波罗将努力超越它!]]></entry>
+    <entry id="grappler+React_To_Kill_By_Fan_Favourite"><![CDATA[我取消我的立场，不跟人合作!]]></entry>
+    <entry id="grappler+React_To_Kill_By_Fan_Favourite"><![CDATA[请在这里和这里签名。]]></entry>
+    <entry id="iron_man+React_To_Kill_By_Fan_Favourite"><![CDATA[所以…复仇者联盟在招募新兵。]]></entry>
+    <entry id="iron_man+React_To_Kill_By_Fan_Favourite"><![CDATA[不错，不错!]]></entry>
+    <entry id="iron_man+React_To_Kill_By_Fan_Favourite"><![CDATA[你又要来一个这样的吗?]]></entry>
+    <entry id="iron_man+React_To_Kill_By_Fan_Favourite"><![CDATA[我注意到了，这一击的技巧与力量！]]></entry>
+    <entry id="keeper+React_To_Kill_By_Fan_Favourite"><![CDATA[这样的……这样的力量……]]></entry>
+    <entry id="keeper+React_To_Kill_By_Fan_Favourite"><![CDATA[这么多的血……大屠杀……]]></entry>
+    <entry id="keeper+React_To_Kill_By_Fan_Favourite"><![CDATA[(软傻笑)]]></entry>
+    <entry id="lamia+React_To_Kill_By_Fan_Favourite"><![CDATA[哦。我一直盯着你呢!]]></entry>
+    <entry id="lamia+React_To_Kill_By_Fan_Favourite"><![CDATA[哦，我爱我自己令人生畏的展示!]]></entry>
+    <entry id="lamia+React_To_Kill_By_Fan_Favourite"><![CDATA[为我们最受欢迎的冠军鼓掌!]]></entry>
+    <entry id="lamia+React_To_Kill_By_Fan_Favourite"><![CDATA[节目结束后我们再谈，好吗?(眨眼)]]></entry>
+    <entry id="mambo+React_To_Kill_By_Fan_Favourite"><![CDATA[好了!]]></entry>
+    <entry id="mambo+React_To_Kill_By_Fan_Favourite"><![CDATA[这是什么巫术吗?!]]></entry>
+    <entry id="mambo+React_To_Kill_By_Fan_Favourite"><![CDATA[哦，你袖子里还有什么?!]]></entry>
+    <entry id="mambo+React_To_Kill_By_Fan_Favourite"><![CDATA[我感觉我正在做一件事!]]></entry>
+    <entry id="oceanborn+React_To_Kill_By_Fan_Favourite"><![CDATA[真是有福的目标！]]></entry>
+    <entry id="oceanborn+React_To_Kill_By_Fan_Favourite"><![CDATA[正义的一击！]]></entry>
+    <entry id="oceanborn+React_To_Kill_By_Fan_Favourite"><![CDATA[圣徒指引着他们!]]></entry>
+    <entry id="prince+React_To_Kill_By_Fan_Favourite"><![CDATA[你有我的听众。]]></entry>
+    <entry id="prince+React_To_Kill_By_Fan_Favourite"><![CDATA[最出色的表演能力……]]></entry>
+    <entry id="prince+React_To_Kill_By_Fan_Favourite"><![CDATA[我没想到会有这么高质量的娱乐!]]></entry>
+    <entry id="prince+React_To_Kill_By_Fan_Favourite"><![CDATA[性能远远超出我的假设!]]></entry>
+    <entry id="prince+React_To_Kill_By_Fan_Favourite"><![CDATA[引人入胜的暴力表演。]]></entry>
+    <entry id="prince+React_To_Kill_By_Fan_Favourite"><![CDATA[真是令人振奋的表演……]]></entry>
+    <entry id="salad+React_To_Kill_By_Fan_Favourite"><![CDATA[如同机器般的精度!]]></entry>
+    <entry id="salad+React_To_Kill_By_Fan_Favourite"><![CDATA[很好的表演，对于肉来说。]]></entry>
+    <entry id="salad+React_To_Kill_By_Fan_Favourite"><![CDATA[嗯。我做得再好不过了。]]></entry>
+    <entry id="scarecrow+React_To_Kill_By_Fan_Favourite"><![CDATA[是的!我可以看你杀鸟好几个小时!]]></entry>
+    <entry id="scarecrow+React_To_Kill_By_Fan_Favourite"><![CDATA[哈哈哈,你是难以置信的!]]></entry>
+    <entry id="scarecrow+React_To_Kill_By_Fan_Favourite"><![CDATA[一个冠军!我想我可以向你学习一两件事…]]></entry>
+    <entry id="scarecrow+React_To_Kill_By_Fan_Favourite"><![CDATA[与彗星同在……我从来没见过这么厉害的!]]></entry>
+    <entry id="seraph+React_To_Kill_By_Fan_Favourite"><![CDATA[打倒异教徒!]]></entry>
+    <entry id="seraph+React_To_Kill_By_Fan_Favourite"><![CDATA[审判是坚决而有目的的!]]></entry>
+    <entry id="seraph+React_To_Kill_By_Fan_Favourite"><![CDATA[没有怜悯，只有复仇!]]></entry>
+    <entry id="seraph+React_To_Kill_By_Fan_Favourite"><![CDATA[光明自豪地照耀在你身上!]]></entry>
+    <entry id="sisters+React_To_Kill_By_Fan_Favourite"><![CDATA[这是一种未完善的技术，但有潜力。]]></entry>
+    <entry id="sisters+React_To_Kill_By_Fan_Favourite"><![CDATA[{colour_start|bleed}哦，我们可以一起演奏甜美的红色音乐。{colour_end}]]></entry>
+    <entry id="sisters+React_To_Kill_By_Fan_Favourite"><![CDATA[- 缺乏细节.
+	- {colour_start|bleed}但却如此令人深刻！{colour_end}]]></entry>
+    <entry id="sisters+React_To_Kill_By_Fan_Favourite"><![CDATA[- 嗯.
+	- {colour_start|bleed}同意.{colour_end}]]></entry>
+    <entry id="stargazer+React_To_Kill_By_Fan_Favourite"><![CDATA[简单的辉煌!]]></entry>
+    <entry id="stargazer+React_To_Kill_By_Fan_Favourite"><![CDATA[非凡的宇宙力量!]]></entry>
+    <entry id="stargazer+React_To_Kill_By_Fan_Favourite"><![CDATA[什么影响!]]></entry>
+    <entry id="stargazer+React_To_Kill_By_Fan_Favourite"><![CDATA[同行评审和认可与赞扬!]]></entry>
+    <entry id="steel_driver+React_To_Kill_By_Fan_Favourite"><![CDATA[这可不是每天都能看到的!]]></entry>
+    <entry id="steel_driver+React_To_Kill_By_Fan_Favourite"><![CDATA[哇!你能再做一次吗?]]></entry>
+    <entry id="steel_driver+React_To_Kill_By_Fan_Favourite"><![CDATA[这是打架还是表演?]]></entry>
+    <entry id="steel_driver+React_To_Kill_By_Fan_Favourite"><![CDATA[你确实给了他们一场表演。]]></entry>
+    <entry id="thrall+React_To_Kill_By_Fan_Favourite"><![CDATA[你是冠军!]]></entry>
+    <entry id="thrall+React_To_Kill_By_Fan_Favourite"><![CDATA[是的!杀!使残废!]]></entry>
+    <entry id="thrall+React_To_Kill_By_Fan_Favourite"><![CDATA[壮丽的表演!]]></entry>
+    <entry id="thrall+React_To_Kill_By_Fan_Favourite"><![CDATA[群众为你欢呼!]]></entry>
+    <entry id="viper+React_To_Kill_By_Fan_Favourite"><![CDATA[这很难做到，但是让我印象深刻。]]></entry>
+    <entry id="viper+React_To_Kill_By_Fan_Favourite"><![CDATA[多么壮观的展览啊。]]></entry>
+    <entry id="viper+React_To_Kill_By_Fan_Favourite"><![CDATA[…差点让我产生了嫉妒。]]></entry>
+    <entry id="vultist+React_To_Kill_By_Fan_Favourite"><![CDATA[你是我们的救星!]]></entry>
+    <entry id="vultist+React_To_Kill_By_Fan_Favourite"><![CDATA[光明祝福你!]]></entry>
+    <entry id="vultist+React_To_Kill_By_Fan_Favourite"><![CDATA[你的技巧堪称典范!]]></entry>
+    <entry id="vultist+React_To_Kill_By_Fan_Favourite"><![CDATA[一个有文化的人!]]></entry>
+    <entry id="wanderer+React_To_Kill_By_Fan_Favourite"><![CDATA[刀法很高明，先生。]]></entry>
+    <entry id="wanderer+React_To_Kill_By_Fan_Favourite"><![CDATA[一击就能杀死…很神奇的。]]></entry>
+    <entry id="wanderer+React_To_Kill_By_Fan_Favourite"><![CDATA[这就是真正的权力吗?]]></entry>
+    <entry id="wanderer+React_To_Kill_By_Fan_Favourite"><![CDATA[这光环…它让我想起了我的主人。]]></entry>
+    <entry id="wanderer+React_To_Kill_By_Fan_Favourite"><![CDATA[我对这种技巧的展示感到谦卑。]]></entry>
+    <entry id="wraith_ms+React_To_Kill_By_Fan_Favourite"><![CDATA[你让我想起了年轻时的自己。熟练的。]]></entry>
+    <entry id="wraith_ms+React_To_Kill_By_Fan_Favourite"><![CDATA[伟大的工作。继续。]]></entry>
+    <entry id="wraith_ms+React_To_Kill_By_Fan_Favourite"><![CDATA[你有杀人的天赋。我可以教你更多。]]></entry>
+    <entry id="wraith_ms+React_To_Kill_By_Fan_Favourite"><![CDATA[学生似乎超越了大师。]]></entry>
+    <entry id="wretch+React_To_Kill_By_Fan_Favourite"><![CDATA[…好吧。]]></entry>
+    <entry id="wretch+React_To_Kill_By_Fan_Favourite"><![CDATA[无论什么。]]></entry>
+    <entry id="wretch+React_To_Kill_By_Fan_Favourite"><![CDATA[嗯...是的,还不错。]]></entry>
+
+    <!-- Fan Favourite Barks, said by the fan favourite when the ability expires -->
+    <entry id="Fan_Favourite_Bark_On_End"><![CDATA[我失去了观众!]]></entry>
+    <entry id="Fan_Favourite_Bark_On_End"><![CDATA[观众是善变的!]]></entry>
+    <entry id="Fan_Favourite_Bark_On_End"><![CDATA[他们不再爱我了!]]></entry>
+    <entry id="Fan_Favourite_Bark_On_End"><![CDATA[等等，我还没说完呢!]]></entry>
+    <entry id="blackguard+Fan_Favourite_Bark_On_End"><![CDATA[…]]></entry>
+
+    <!-- Ringmaster responds to Apostate's Apocryphal Texts -->
+    <entry id="ringmaster+Apo_Apoc_Texts"><![CDATA[我知道这种力量。]]></entry>
+    <entry id="ringmaster+Apo_Apoc_Texts"><![CDATA[哦，现在我喜欢这个了。]]></entry>
+    <entry id="ringmaster+Apo_Apoc_Texts"><![CDATA[战斗时间!]]></entry>
+    <entry id="ringmaster+Apo_Apoc_Texts"><![CDATA[大屠杀的电话!]]></entry>
+    <entry id="ringmaster+Apo_Apoc_Texts"><![CDATA[我准备好了!]]></entry>
+    <entry id="ringmaster+Apo_Apoc_Texts"><![CDATA[力量在我体内涌动!]]></entry>
+    <entry id="ringmaster+Apo_Apoc_Texts"><![CDATA[哈哈，冲我来!]]></entry>
+    <entry id="ringmaster+Apo_Apoc_Texts"><![CDATA[(疯狂的笑容)]]></entry>
+    <entry id="ringmaster+Apo_Apoc_Texts"><![CDATA[(讽刺的笑声)]]></entry>
+    <entry id="ringmaster+Apo_Apoc_Texts"><![CDATA[(疯狂的笑)]]></entry>
+
+    <!-- Town Barks -->
+    <entry id="ringmaster+str_bar_committed"><![CDATA[我要把你们都喝光!]]></entry>
+    <entry id="ringmaster+str_bar_committed"><![CDATA[械斗?多么古怪啊!]]></entry>
+    <entry id="ringmaster+str_gambling_committed"><![CDATA[孩子的游戏-提高赌注的时间!]]></entry>
+    <entry id="ringmaster+str_gambling_committed"><![CDATA[你会后悔揭穿我的谎言的!]]></entry>
+    <entry id="ringmaster+str_brothel_committed"><![CDATA[你有鞭子吗?]]></entry>
+    <entry id="ringmaster+str_brothel_committed"><![CDATA[“安全词”?别浪费我的时间了。]]></entry>
+    <entry id="ringmaster+str_treatment_committed"><![CDATA[快点，不然大家会叫你流血的。]]></entry>
+    <entry id="ringmaster+str_treatment_committed"><![CDATA[不要考验我的耐心，我的耐心已经越来越少了。]]></entry>
+    <entry id="ringmaster+str_disease_treatment_committed"><![CDATA[一个有病的战士根本就不是战斗。帮我除掉这个刺激物。]]></entry>
+    <entry id="ringmaster+str_disease_treatment_committed"><![CDATA[做你必须做的。我希望我能恢复全部体力。]]></entry>
+    <entry id="ringmaster+str_meditation_committed"><![CDATA[所以我就“想象”伤害别人吗?嗯…]]></entry>
+    <entry id="ringmaster+str_meditation_committed"><![CDATA[对于如何最好地放松，我们的意见绝对不同。]]></entry>
+    <entry id="ringmaster+str_prayer_committed"><![CDATA[身体健康……对于*所有人* ?你确定吗?]]></entry>
+    <entry id="ringmaster+str_prayer_committed"><![CDATA[不不，我理解“繁荣”的部分。]]></entry>
+    <entry id="ringmaster+str_flagellation_committed"><![CDATA[我看到了红色-是的!是的!]]></entry>
+    <entry id="ringmaster+str_flagellation_committed"><![CDATA[干坏事吧!]]></entry>
+    <entry id="ringmaster+str_flagellation_committed"><![CDATA[你把这叫做痛苦?]]></entry>
+    <entry id="str_incompatible_party_member_ringmaster_limit"><![CDATA[我不需要什么支持表演!]]></entry>
+    <entry id="ringmaster+str_incompatible_party_member_ringmaster_limit"><![CDATA[离开,然后。我有节目要做。]]></entry>
+    <entry id="ringmaster+str_roster_list_low_stress_bark"><![CDATA[让我们开始表演吧!]]></entry>
+    <entry id="ringmaster+str_roster_list_medium_stress_bark"><![CDATA[这群乌合之众比他们看起来要坚强。]]></entry>
+    <entry id="ringmaster+str_roster_list_high_stress_bark"><![CDATA[我需要休息一下。]]></entry>
+
+    <!-- Crit Barks -->
+    <entry id="ringmaster+str_critbyhero"><![CDATA[哈哈哈!]]></entry>
+    <entry id="ringmaster+str_critbyhero"><![CDATA[哈哈!]]></entry>
+    <entry id="ringmaster+str_critbyhero"><![CDATA[为我流血!]]></entry>
+    <entry id="ringmaster+str_critbyhero"><![CDATA[他们落下了一个纪念品!]]></entry>
+    <entry id="ringmaster+str_critbyhero"><![CDATA[断一条腿吗?为什么不两个!]]></entry>
+    <entry id="ringmaster+str_critbyhero"><![CDATA[(疯狂的笑容)]]></entry>
+    <entry id="ringmaster+str_critbyhero"><![CDATA[(咯咯笑)]]></entry>
+    <entry id="ringmaster+str_critbyhero"><![CDATA[暴民们要鲜血淋漓!]]></entry>
+    <entry id="ringmaster+str_critbyhero"><![CDATA[足够泡在人群里了!]]></entry>
+    <entry id="ringmaster+str_critbyhero"><![CDATA[准备好再来一曲了吗?]]></entry>
+    <entry id="ringmaster+str_critbyhero"><![CDATA[这只是开场!]]></entry>
+    <entry id="ringmaster+str_critbyhero"><![CDATA[你不觉得有趣吗?]]></entry>
+    <entry id="ringmaster+str_critbyhero"><![CDATA[完全没有挑战!]]></entry>
+    <entry id="ringmaster+str_critbyhero"><![CDATA[太容易了!]]></entry>
+    <entry id="ringmaster+str_critbyhero"><![CDATA[小丑!]]></entry>
+    <entry id="ringmaster+str_critbyhero"><![CDATA[下一个是谁? !]]></entry>
+    <entry id="ringmaster+str_critbyhero"><![CDATA[你笑的时候牙齿太多了!]]></entry>
+    <entry id="ringmaster+str_critbyhero"><![CDATA[你现在不笑了吧?]]></entry>
+    <entry id="ringmaster+str_critbyhero"><![CDATA[笑到最后的总是我!]]></entry>
+    <entry id="ringmaster+str_critbyhero"><![CDATA[哈哈哈，我觉得他们需要那个角色!]]></entry>
+
+    <!-- Death's Door Barks -->
+    <entry id="ringmaster+str_bark_deathsdoor"><![CDATA[这是我最后的表演吗?]]></entry>
+    <entry id="ringmaster+str_bark_deathsdoor"><![CDATA[我唱完了我的最后一首吗?]]></entry>
+    <entry id="ringmaster+str_bark_deathsdoor"><![CDATA[我可能还会看到事情的另一面。]]></entry>
+    <entry id="ringmaster+str_bark_deathsdoor"><![CDATA[我要把你跟我一起拖下水!(吐)]]></entry>
+    <entry id="ringmaster+str_bark_deathsdoor"><![CDATA[你敢杀了我吗!]]></entry>
+    <entry id="ringmaster+str_bark_deathsdoor"><![CDATA[啊，你会为此付出代价的!]]></entry>
+    <entry id="ringmaster+str_bark_deathsdoor"><![CDATA[哈哈哈哈哈哈哈哈哈!(脸上涂满了血)]]></entry>
+    <entry id="ringmaster+str_bark_deathsdoorsurvive"><![CDATA[我不会那么轻易就被打倒的!]]></entry>
+    <entry id="ringmaster+str_bark_deathsdoorsurvive"><![CDATA[你得再努力点!]]></entry>
+    <entry id="ringmaster+str_bark_deathsdoorsurvive"><![CDATA[我要笑到最后了!]]></entry>
+    <entry id="ringmaster+str_bark_deathsdoorsurvive"><![CDATA[这个节目还没结束呢!]]></entry>
+    <entry id="ringmaster+str_bark_deathsdoorsurvive"><![CDATA[又到下一轮了。]]></entry>
+    <entry id="ringmaster+str_bark_deathsdoor_ally"><![CDATA[万物都有自己的季节。]]></entry>
+    <entry id="ringmaster+str_bark_deathsdoor_ally"><![CDATA[哈哈,如此令人兴奋!]]></entry>
+    <entry id="ringmaster+str_bark_deathsdoor_ally"><![CDATA[(叹气)我必须找到更多的参赛者吗?]]></entry>
+    <entry id="ringmaster+str_bark_deathsdoor_ally"><![CDATA[如果你“必须”死，至少要让它富有戏剧性。]]></entry>
+    <entry id="ringmaster+str_bark_deathsdoorsurvive_ally"><![CDATA[你否认了乌合之众的游戏!]]></entry>
+    <entry id="ringmaster+str_bark_deathsdoorsurvive_ally"><![CDATA[继续战斗-暴民们都向失败者靠拢!]]></entry>
+    <entry id="ringmaster+str_bark_deathsdoorsurvive_ally"><![CDATA[千钧一发!非常有趣。]]></entry>
+    <entry id="ringmaster+str_bark_deathsdoorsurvive_ally"><![CDATA[激动人心的!我差点就拿到你的东西了。(笑着说)]]></entry>
+
+    <!-- Misc Barks -->
+    <entry id="ringmaster+str_combat_knockback"><![CDATA[一个“正在动”的表现!(傻笑)]]></entry>
+    <entry id="ringmaster+str_combat_knockback"><![CDATA[…我还是能从这里打中你!]]></entry>
+    <entry id="ringmaster+str_combat_knockback"><![CDATA[我感动!但眼泪终究是你的。]]></entry>
+    <entry id="ringmaster+str_combat_knockback"><![CDATA[你可以感动我，但你不能摆脱我。]]></entry>
+    <entry id="ringmaster+str_combat_wastingtime"><![CDATA[我厌倦了这种“战斗”。]]></entry>
+    <entry id="ringmaster+str_combat_wastingtime"><![CDATA[这事没有什么好玩的了。]]></entry>
+    <entry id="ringmaster+str_combat_wastingtime"><![CDATA[别再玩弄这些乌合之众了。]]></entry>
+    <entry id="ringmaster+str_bark_startmoving"><![CDATA[我们去找些新鲜血液吧。]]></entry>
+    <entry id="ringmaster+str_bark_startmoving"><![CDATA[我已经为下一场比赛做好了准备。]]></entry>
+    <entry id="ringmaster+str_bark_startmoving"><![CDATA[是时候上路了。]]></entry>
+    <entry id="ringmaster+str_bark_stopmoving"><![CDATA[该吃点心了吗?]]></entry>
+    <entry id="ringmaster+str_bark_stopmoving"><![CDATA[我们要休息一下吗?]]></entry>
+    <entry id="ringmaster+str_bark_backingup"><![CDATA[如果你再踩我的脚，我就让你走到最后一步。]]></entry>
+    <entry id="ringmaster+str_bark_backingup"><![CDATA[踩上我的鞋，你就会发现我的鞋跟有多高。]]></entry>
+    <entry id="ringmaster+str_bark_poisondot"><![CDATA[我枯萎了，但有人会流血!]]></entry>
+    <entry id="ringmaster+str_bark_poisondot"><![CDATA[毒药?跟我好好打一场!]]></entry>
+    <entry id="ringmaster+str_bark_poisondot"><![CDATA[用毒药杀人是一种懦弱。]]></entry>
+    <entry id="ringmaster+str_bark_poisondot"><![CDATA[缓慢的死亡是没有奇观的。]]></entry>
+    <entry id="ringmaster+str_bark_bleeddot"><![CDATA[血战拳台!]]></entry>
+    <entry id="ringmaster+str_bark_bleeddot"><![CDATA[(吸着自己的血)]]></entry>
+    <entry id="ringmaster+str_bark_bleeddot"><![CDATA[为竞技场献出更多的鲜血!]]></entry>
+    <entry id="ringmaster+str_bark_bleeddot"><![CDATA[这血不会是最后的!]]></entry>
+    <entry id="ringmaster+str_bark_bleeddot"><![CDATA[乌合之众必须得到他们的一份!]]></entry>
+    <entry id="ringmaster+str_bark_bleeddot"><![CDATA[屠夫不怕一点血!]]></entry>
+
+    <!-- Receiving Damage Barks -->
+    <entry id="ringmaster+str_bark_bigwound"><![CDATA[你将遭受十倍的痛苦!]]></entry>
+    <entry id="ringmaster+str_bark_bigwound"><![CDATA[你的无礼会毁了你的!]]></entry>
+    <entry id="ringmaster+str_bark_bigwound"><![CDATA[(咆哮)我要用你来杀一儆百!]]></entry>
+    <entry id="ringmaster+str_bark_bigwound"><![CDATA[我已经变得更糟!]]></entry>
+    <entry id="ringmaster+str_bark_bigwound"><![CDATA[不过是擦伤而已!]]></entry>
+    <entry id="ringmaster+str_bark_bigwound"><![CDATA[只是皮肉伤而已!]]></entry>
+    <entry id="ringmaster+str_bark_bigwound"><![CDATA[以眼还眼!轮到你……]]></entry>
+    <entry id="ringmaster+str_bark_bigwound_ally"><![CDATA[机会总是变化无常的……]]></entry>
+    <entry id="ringmaster+str_bark_bigwound_ally"><![CDATA[把血擦干净，把牙齿收起来。]]></entry>
+    <entry id="ringmaster+str_bark_bigwound_ally"><![CDATA[(咯咯笑)看起来好像受伤了!]]></entry>
+    <entry id="ringmaster+str_bark_bigwound_ally"><![CDATA[什么节目!]]></entry>
+    <entry id="ringmaster+str_bark_bigwound_ally"><![CDATA[(笑)]]></entry>
+    <entry id="ringmaster+str_bark_bigwound_ally"><![CDATA[(咯咯笑)]]></entry>
+
+    <!-- Stress Barks -->
+    <entry id="ringmaster+str_bark_increasingstress"><![CDATA[我们把赌注推得太高了。]]></entry>
+    <entry id="ringmaster+str_bark_increasingstress"><![CDATA[这场战斗毫无竞技性可言。]]></entry>
+    <entry id="ringmaster+str_bark_increasingstress"><![CDATA[(我们胜算不大!)]]></entry>
+    <entry id="ringmaster+str_bark_increasingstress"><![CDATA[不会有人群为我们的结局欢呼。]]></entry>
+    <entry id="ringmaster+str_bark_increasingstress"><![CDATA[无人见证的死亡有什么用?]]></entry>
+    <entry id="ringmaster+str_bark_increasingstress"><![CDATA[屠夫应该在竞技场上倒下，而不是默默无闻。]]></entry>
+    <entry id="ringmaster+str_bark_increasingstress"><![CDATA[这里没有什么荣耀可言。]]></entry>
+
+    <!-- Enemy Attack Barks -->
+    <entry id="ringmaster+str_monster_user_selected_targets_kill_pill"><![CDATA[屠夫永远不会死。我的继任者只会加大赌注。]]></entry>
+    <entry id="ringmaster+str_control_before_turn_siren"><![CDATA[哈哈哈什么乐趣!]]></entry>
+    <entry id="ringmaster+str_control_before_turn_siren"><![CDATA[大屠杀的电话!]]></entry>
+    <entry id="ringmaster+str_control_before_turn_siren"><![CDATA[(咯咯地笑)让我们把事情变得有趣!]]></entry>
+    <entry id="ringmaster+str_control_return_siren"><![CDATA[我很遗憾没有。]]></entry>
+    <entry id="ringmaster+str_control_return_siren"><![CDATA[我愿意再做一次!]]></entry>
+    <entry id="ringmaster+str_monster_attack_unholy_smite"><![CDATA[啊!你怎么敢碰我?!]]></entry>
+    <entry id="ringmaster+str_monster_attack_unholy_judgement"><![CDATA[乌合之众为我的血而欢呼!]]></entry>
+    <entry id="ringmaster+str_monster_attack_unholy_judgement"><![CDATA[群众想把我拖下水!]]></entry>
+    <entry id="ringmaster+str_monster_attack_unholy_curse"><![CDATA[我的马戏团将会毁灭!]]></entry>
+    <entry id="ringmaster+str_monster_attack_unholy_curse"><![CDATA[我会被遗忘!]]></entry>
+    <entry id="ringmaster+str_monster_attack_obliterate_enraged"><![CDATA[你敢再打那头小肥猪一次!(咯咯笑)]]></entry>
+    <entry id="ringmaster+str_monster_attack_obliterate_enraged"><![CDATA[你听到他尖叫了吗?再来一次，哈哈!]]></entry>
+    <entry id="ringmaster+str_monster_attack_light_fuse"><![CDATA[烟花就要开始了!]]></entry>
+    <entry id="ringmaster+str_monster_attack_light_fuse"><![CDATA[烟火吗?多么有趣啊!]]></entry>
+    <entry id="ringmaster+str_monster_attack_prophet_mark"><![CDATA[我不是那种喜欢躲在聚光灯下的人，但是…]]></entry>
+    <entry id="ringmaster+str_monster_attack_prophet_mark"><![CDATA[看来我要成为这场演出的明星了!]]></entry>
+
+
+    <!-- Barbaric Affliction -->
+    <entry id="str_affliction_name_ringmaster_barbaric"><![CDATA[野蛮的]]></entry>
+    <entry id="str_afflicted_ringmaster_barbaric"><![CDATA[让血液流动吧!]]></entry>
+    <entry id="str_afflicted_ringmaster_barbaric"><![CDATA[大屠杀的电话!]]></entry>
+    <entry id="str_afflicted_ringmaster_barbaric"><![CDATA[战斗的时间到了!]]></entry>
+    <entry id="str_roster_list_ringmaster_barbaric_bark"><![CDATA[我会给他们一个难忘的表演。]]></entry>
+    <entry id="str_roster_list_ringmaster_barbaric_bark"><![CDATA[我要把他们撕成碎片。]]></entry>
+    <entry id="str_heart_attack_ringmaster_barbaric"><![CDATA[我会杀了你们所有人，哪怕这是我做的最后一件事……]]></entry>
+
+    <entry id="str_bark_stress_ringmaster_barbaric"><![CDATA[更多的血!他们需要更多的血!]]></entry>
+    <entry id="str_bark_stress_ringmaster_barbaric"><![CDATA[不能剥夺乌合之众的乐趣!]]></entry>
+    <entry id="str_bark_stress_ringmaster_barbaric"><![CDATA[我要加大赌注!一遍又一遍!]]></entry>
+    <entry id="str_bark_stress_ringmaster_barbaric"><![CDATA[最后一幕就要上演了!来了! !]]></entry>
+    <entry id="str_bark_stress_ringmaster_barbaric"><![CDATA[人群变得焦躁不安!]]></entry>
+
+    <entry id="str_random_command_ringmaster_barbaric"><![CDATA[我做我想做的!]]></entry>
+    <entry id="str_random_command_ringmaster_barbaric"><![CDATA[你不能对我指手画脚!]]></entry>
+    <entry id="str_random_command_ringmaster_barbaric"><![CDATA[这一切都是屠夫说了算!]]></entry>
+    <entry id="str_random_command_ringmaster_barbaric"><![CDATA[我是老板!我! !]]></entry>
+    <entry id="str_random_command_ringmaster_barbaric"><![CDATA[是时候自己动手了!]]></entry>
+    <entry id="str_random_command_ringmaster_barbaric"><![CDATA[如果你想把事情做好……]]></entry>
+
+    <entry id="str_attack_friendly_ringmaster_barbaric"><![CDATA[哈哈哈哈哈哈!哈哈!哈哈! ! !]]></entry>
+    <entry id="str_attack_friendly_ringmaster_barbaric"><![CDATA[啊啊啊啊-哈哈哈哈哈哈 !]]></entry>
+    <entry id="str_attack_friendly_ringmaster_barbaric"><![CDATA[乌合之众需要鲜血!]]></entry>
+    <entry id="str_attack_friendly_ringmaster_barbaric"><![CDATA[人不为己!]]></entry>
+    <entry id="str_attack_friendly_ringmaster_barbaric"><![CDATA[只剩最后一个人了!]]></entry>
+    <entry id="str_attack_friendly_ringmaster_barbaric"><![CDATA[屠夫的血!]]></entry>
+
+    <entry id="str_buff_random_party_member_ringmaster_barbaric"><![CDATA[是时候加大赌注了!]]></entry>
+    <entry id="str_buff_random_party_member_ringmaster_barbaric"><![CDATA[断一条腿!]]></entry>
+    <entry id="str_buff_random_party_member_ringmaster_barbaric"><![CDATA[祝你好运——你会需要它的，哈哈!]]></entry>
+    <entry id="str_buff_random_party_member_ringmaster_barbaric"><![CDATA[让我们把事情变得有趣!]]></entry>
+
+    <entry id="str_block_move_ringmaster_barbaric"><![CDATA[如果你再碰我，我就把你的手指拿掉!]]></entry>
+    <entry id="str_block_move_ringmaster_barbaric"><![CDATA[再多出一个脚趾头，我就把整条腿都咬掉!]]></entry>
+    <entry id="str_block_move_ringmaster_barbaric"><![CDATA[重新安排吗?我要重新整理你的脸!]]></entry>
+
+    <entry id="str_block_combat_retreat_ringmaster_barbaric"><![CDATA[胜利或死亡!]]></entry>
+    <entry id="str_block_combat_retreat_ringmaster_barbaric"><![CDATA[屠夫从不退缩!]]></entry>
+    <entry id="str_block_combat_retreat_ringmaster_barbaric"><![CDATA[我不是懦夫!]]></entry>
+
+    <entry id="str_comment_self_hit_ringmaster_barbaric"><![CDATA[以眼还眼，该你了!]]></entry>
+    <entry id="str_comment_self_hit_ringmaster_barbaric"><![CDATA[你敢再打我一次吗!]]></entry>
+    <entry id="str_comment_self_hit_ringmaster_barbaric"><![CDATA[下次努力吧!]]></entry>
+    <entry id="str_comment_self_hit_ringmaster_barbaric"><![CDATA[哈哈哈哈哈哈!哈哈!哈哈! ! !]]></entry>
+    <entry id="str_comment_self_hit_ringmaster_barbaric"><![CDATA[终于有一场真正的战斗了!]]></entry>
+    <entry id="str_comment_self_hit_ringmaster_barbaric"><![CDATA[为竞技场献出更多的鲜血!]]></entry>
+    <entry id="str_comment_self_hit_ringmaster_barbaric"><![CDATA[我要把你撕成碎片!]]></entry>
+    <entry id="str_comment_self_hit_ringmaster_barbaric"><![CDATA[屠夫会打断你的骨头!]]></entry>
+
+    <entry id="str_comment_ally_hit_ringmaster_barbaric"><![CDATA[你要哭了吗?姆哇哈哈哈哈 !]]></entry>
+    <entry id="str_comment_ally_hit_ringmaster_barbaric"><![CDATA[哈哈哈哈！]]></entry>
+    <entry id="str_comment_ally_hit_ringmaster_barbaric"><![CDATA[别抱怨了——还有好多牙齿呢!]]></entry>
+    <entry id="str_comment_ally_hit_ringmaster_barbaric"><![CDATA[你不过是饲料!]]></entry>
+    <entry id="str_comment_ally_hit_ringmaster_barbaric"><![CDATA[那将是一个多么大的伤疤啊!]]></entry>
+    <entry id="str_comment_ally_hit_ringmaster_barbaric"><![CDATA[改进，否则下一击将来自我!]]></entry>
+    <entry id="str_comment_ally_hit_ringmaster_barbaric"><![CDATA[没有勇气，就没有荣耀!]]></entry>
+
+    <entry id="str_comment_ally_attack_hit_ringmaster_barbaric"><![CDATA[你就只能做到这一点吗?]]></entry>
+    <entry id="str_comment_ally_attack_hit_ringmaster_barbaric"><![CDATA[用你的真心话打他们!]]></entry>
+    <entry id="str_comment_ally_attack_hit_ringmaster_barbaric"><![CDATA[他们倒下了——快，踢他们!啊哈哈哈哈! !]]></entry>
+    <entry id="str_comment_ally_attack_hit_ringmaster_barbaric"><![CDATA[挖他们的眼睛！]]></entry>
+    <entry id="str_comment_ally_attack_hit_ringmaster_barbaric"><![CDATA[把他们的牙齿打断!]]></entry>
+    <entry id="str_comment_ally_attack_hit_ringmaster_barbaric"><![CDATA[把舌头扯断!]]></entry>
+    <entry id="str_comment_ally_attack_hit_ringmaster_barbaric"><![CDATA[剥他们肉!]]></entry>
+    <entry id="str_comment_ally_attack_hit_ringmaster_barbaric"><![CDATA[把骨头敲碎!]]></entry>
+    <entry id="str_comment_ally_attack_hit_ringmaster_barbaric"><![CDATA[姆哇哈哈哈哈!好！！! !]]></entry>
+
+
+    <!-- Exultant Virtue -->
+    <entry id="str_virtue_name_ringmaster_exultant"><![CDATA[欢欣鼓舞的]]></entry>
+    <entry id="str_virtued_ringmaster_exultant"><![CDATA[表演时间到了！]]></entry>
+    <entry id="str_virtued_ringmaster_exultant"><![CDATA[让游戏开始吧!]]></entry>
+    <entry id="str_block_effect_ringmaster_exultant"><![CDATA[我不会加入你的行列!]]></entry>
+
+    <entry id="str_stress_heal_party_ringmaster_exultant"><![CDATA[血流成河让乌合之众激动不已!]]></entry>
+    <entry id="str_stress_heal_party_ringmaster_exultant"><![CDATA[优势是我们的!]]></entry>
+    <entry id="str_stress_heal_party_ringmaster_exultant"><![CDATA[胜利就在眼前!]]></entry>
+    <entry id="str_stress_heal_party_ringmaster_exultant"><![CDATA[所有人都会听到我们的胜利!]]></entry>
+    <entry id="str_stress_heal_party_ringmaster_exultant"><![CDATA[你会知道高成就的胜利!]]></entry>
+    <entry id="str_stress_heal_party_ringmaster_exultant"><![CDATA[这场征服将在竞技场重演!]]></entry>
+    <entry id="str_stress_heal_party_ringmaster_exultant"><![CDATA[人群会高呼你们的名字!]]></entry>
+
+    <entry id="str_buff_random_party_member_ringmaster_exultant"><![CDATA[让我看看你能做什么!]]></entry>
+    <entry id="str_buff_random_party_member_ringmaster_exultant"><![CDATA[打动我!]]></entry>
+    <entry id="str_buff_random_party_member_ringmaster_exultant"><![CDATA[是时候!]]></entry>
+    <entry id="str_buff_random_party_member_ringmaster_exultant"><![CDATA[是时候给观众他们想要的东西了!]]></entry>
+    <entry id="str_buff_random_party_member_ringmaster_exultant"><![CDATA[揍他一顿，宝贝!]]></entry>
+    <entry id="str_buff_random_party_member_ringmaster_exultant"><![CDATA[让那些小丑瞧瞧谁才是老大!]]></entry>
+
+    <entry id="str_comment_self_hit_ringmaster_exultant"><![CDATA[哦，你会后悔的……]]></entry>
+    <entry id="str_comment_self_hit_ringmaster_exultant"><![CDATA[我要好好享受这个…]]></entry>
+    <entry id="str_comment_self_hit_ringmaster_exultant"><![CDATA[你只会让我生气!]]></entry>
+    <entry id="str_comment_self_hit_ringmaster_exultant"><![CDATA[我要让你出洋相!]]></entry>
+    <entry id="str_comment_self_hit_ringmaster_exultant"><![CDATA[让我抹去你脸上的笑容…]]></entry>
+    <entry id="str_comment_self_hit_ringmaster_exultant"><![CDATA[笑到最后的总是我……]]></entry>
+
+  </language>
+</root>

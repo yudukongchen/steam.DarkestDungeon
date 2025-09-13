@@ -1,0 +1,601 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<root>
+  <language id="schinese">
+  
+	
+    <entry id="hero_class_name_siexiled"><![CDATA[流放武士]]></entry>
+
+    <entry id="combat_skill_name_siexiled_crit_slash"><![CDATA[割裂]]></entry>
+    <entry id="combat_skill_name_siexiled_sword_beam"><![CDATA[斩断]]></entry>
+    <entry id="combat_skill_name_siexiled_bull_rush"><![CDATA[侧袭]]></entry>
+    <entry id="combat_skill_name_siexiled_challenge"><![CDATA[激怒]]></entry>
+    <entry id="combat_skill_name_siexiled_press_the_attack"><![CDATA[任务：冲锋]]></entry>
+    <entry id="combat_skill_name_siexiled_smoke_veil"><![CDATA[任务：追踪]]></entry>
+    <entry id="combat_skill_name_siexiled_rally"><![CDATA[任务：重振]]></entry>
+    <entry id="combat_skill_name_siexiled_comm_windwalk"><![CDATA[战争之潮 
+	{colour_start|buff}自由行动{colour_end}]]></entry>
+    <entry id="upgrade_tree_name_siexiled.crit_slash"><![CDATA[割裂]]></entry>
+    <entry id="upgrade_tree_name_siexiled.sword_beam"><![CDATA[斩断]]></entry>
+    <entry id="upgrade_tree_name_siexiled.bull_rush"><![CDATA[侧袭]]></entry>
+    <entry id="upgrade_tree_name_siexiled.challenge"><![CDATA[激怒]]></entry>
+    <entry id="upgrade_tree_name_siexiled.press_the_attack"><![CDATA[任务：冲锋]]></entry>
+    <entry id="upgrade_tree_name_siexiled.smoke_veil"><![CDATA[任务：追踪]]></entry>
+    <entry id="upgrade_tree_name_siexiled.rally"><![CDATA[任务：重振]]></entry>
+
+    <entry id="str_inventory_set_title_beastarmor"><![CDATA["一切暴君都必须垮台."]]></entry>
+    <entry id="effect_tooltip_clear_stress_dot"><![CDATA[清除{colour_start|stress}惊恐{colour_end}]]></entry>
+    <entry id="effect_tooltip_clear_debuff"><![CDATA[清除{colour_start|stress}减益{colour_end}]]></entry>
+	<entry id="effect_tooltip_immobilize"><![CDATA[{colour_start|move}固定{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_stress_heal_percent_hero_crit"><![CDATA[%+d%% {colour_start|stress}压力治疗{colour_end} 当暴击时]]></entry>
+
+    <entry id="effect_tooltip_target_enemy_group"><![CDATA[{colour_start|buff}敌方全体: {colour_end}]]></entry>
+    <entry id="buff_stat_tooltip_combat_stat_multiply_defense_rating"><![CDATA[%+d%% 闪避系数]]></entry>
+	<entry id="effect_tooltip_target_enemy_group_debuff"><![CDATA[{colour_start|debuff}减益敌人群体: {colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_exilslash"><![CDATA[必定暴击 对 {colour_start|bleed}标记{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_exilrally"><![CDATA[{colour_start|stun}接下来3个友方技能 对目标:{colour_end}
+	群体治疗 3 {colour_start|stress}压力{colour_end} (%d%%)]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_exilpress"><![CDATA[{colour_start|stun}下次击杀 对目标:{colour_end}
+	{colour_start|buff}增益群体:{colour_end} %+d%% 精准 (3 回合)]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_flat1tooltip"><![CDATA[+1 伤害]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_flat2tooltip"><![CDATA[+2 伤害]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_exilsmoke"><![CDATA[{colour_start|mark}标记{colour_end} {colour_start|blight}腐蚀{colour_end}/{colour_start|bleed}流血{colour_end} 敌人 (3 回合)]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_dfnctooltip"><![CDATA[目标: {colour_start|move}前进{colour_end} 1
+	{colour_start|buff}增益群体:{colour_end} %+d 伤害(1 回合)]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_psvrtooltip"><![CDATA[目标: {colour_start|move}后退{colour_end} 1
+	{colour_start|buff}增益群体:{colour_end} %d%% 受到伤害 (1 回合)]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_guiletooltip"><![CDATA[{colour_start|stun}下次 %d 非致命技能 对目标:{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_exilflat"><![CDATA[%+d 伤害 (1 回合)]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_debufftooltip1"><![CDATA[{colour_start|buff}增益目标:{colour_end} %+d 速度 (2 回合)]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_debufftooltip2"><![CDATA[{colour_start|buff}增益目标:{colour_end} %+d 速度 (3 回合)]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_debufftooltip3"><![CDATA[{colour_start|buff}增益目标:{colour_end} %+d 速度 (4 回合)]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_flanktooltip"><![CDATA[+20%%/+40%% 伤害 对 位置 3/4]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_exiltides"><![CDATA[50%% 对 {colour_start|move}开关位置{colour_end} 与目标
+	{colour_start|move}非固定{colour_end} Party]]></entry>
+	<entry id="effect_refresh_skill_uses"><![CDATA[刷新技能使用状态]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_actordotstack"><![CDATA[{colour_start|bleed}不与自身堆叠{colour_end}]]></entry>
+	
+	
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_exil_provoke_ripodmg"><![CDATA[{colour_start|debuff}反击{colour_end} 伤害: -30%%]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_exilbeam"><![CDATA[{colour_start|move}后退{colour_end} 1]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_exiltrinkroot2"><![CDATA[%+d 最大伤害]]></entry>
+	
+	
+	
+	
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_exiltrinkroot"><![CDATA[在每次行动: {colour_start|buff}增益自身:{colour_end} +2 最大伤害 (效果持续到扎营)
+当暴击时: 移除增益
+{colour_start|mark}取消战争之潮{colour_end}]]></entry>
+	<entry id="str_skill_mode_info_exile_default"><![CDATA[]]></entry>
+	<entry id="str_skill_mode_info_exile_tow"><![CDATA[]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_exiltrinktanto"><![CDATA[+4 最少伤害 对 {colour_start|stealth}潜行{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_exiltrinktanto2"><![CDATA[{colour_start|debuff}反击{colour_end} 无法暴击]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_exiltrinkbeast"><![CDATA[斩断: 禁用自身 {colour_start|move}击退{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_exiltrinkmenpo"><![CDATA[+20%% 最大伤害 当 {colour_start|stealth}潜行{colour_end} 时]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_exiltrinkarm"><![CDATA[当击中时: {colour_start|buff}增益自身:{colour_end} 斩断: +7%% 暴击 (3 回合)]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_exiltrinkbeamdmg"><![CDATA[斩断: %+d 伤害]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_exiltrinkboar"><![CDATA[当击中时: {colour_start|healhp}再生:{colour_end} 1/1]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_exiltrinkflute"><![CDATA[激怒: +8 纯粹伤害]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_exiltrinkflute2"><![CDATA[伤害技能: 对所有 {colour_start|mark}标记{colour_end} 敌人造成 4 纯粹伤害]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_exiltrinkshield"><![CDATA[当 {colour_start|debuff}反击{colour_end} 击中时: 群体: -2 {colour_start|stress}压力{colour_end} (40%% 几率)]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_exil_camp_re"><![CDATA[-50%% {colour_start|stress}压力{colour_end} 与 {colour_start|stress}惊恐{colour_end} 当英雄处理后]]></entry>
+	
+
+	<entry id="siexiled+str_combat_knockback"><![CDATA[]]></entry>
+    <entry id="buff_rule_tooltip_target_is_stealthed"><![CDATA[%s 对 {colour_start|stealth}潜行{colour_end}]]></entry>
+	<entry id="buff_rule_tooltip_is_actor_status_false"><![CDATA[%s 不是%s时]]></entry>
+    <entry id="buff_stat_tooltip_combat_stat_multiply_crit_chance"><![CDATA[%+d%% 暴击系数]]]></entry>
+    <entry id="effect_health_damage_format"><![CDATA[-%d生命]]></entry>
+	<entry id="str_ui_actor_dot_complete"><![CDATA[]]></entry>
+	<entry id="camping_skill_effect_loot_EXIL"><![CDATA[生产2个随机补给]]></entry>
+	<entry id="camping_skill_effect_loot_EXILB"><![CDATA[]]></entry>
+	<entry id="camping_skill_effect_loot_EXIL_TRINK"><![CDATA[]]></entry>
+	<entry id="buff_rule_data_tooltip_sword_beam"><![CDATA[斩断]]></entry>
+	<entry id="buff_rule_data_tooltip_challenge"><![CDATA[激怒]]></entry>
+    <entry id="trinket_rarity_exile"><![CDATA[流放武士 测试]]></entry>
+    
+    
+    <entry id="buff_stat_tooltip_combat_stat_add_damage_low"><![CDATA[%+d 伤害]]></entry>
+    <entry id="buff_stat_tooltip_combat_stat_add_damage_high"><![CDATA[%+d 伤害]]></entry>
+    
+
+    <entry id="camping_skill_name_exil_encourage"><![CDATA[鼓励]]></entry>
+	<entry id="camping_skill_name_exil_first_aid"><![CDATA[伤口护理]]></entry>
+    <entry id="camping_skill_name_battlefield_scav"><![CDATA[清理战场]]></entry>
+    <entry id="camping_skill_name_formation_drill"><![CDATA[巩固队形]]></entry>
+    <entry id="camping_skill_name_sparring_practice"><![CDATA[对战练习]]></entry>
+    <entry id="camping_skill_name_analyze_foes"><![CDATA[知己知彼]]></entry>
+    <entry id="camping_skill_name_exil_reprimand"><![CDATA[谴责]]></entry>
+
+    <entry id="str_inventory_title_trinketexil_lobsterarm"><![CDATA[憎恶]]></entry>
+    <entry id="str_inventory_title_trinketexil_boarskull"><![CDATA[仁慈面具]]></entry>
+	<entry id="str_inventory_title_trinketexil_bonsai"><![CDATA[悲伤哀号]]></entry>
+    <entry id="str_inventory_title_trinketexil_crystalroots"><![CDATA[狂热核心]]></entry>
+    <entry id="str_inventory_title_trinketexil_menpo"><![CDATA[哨兵的徽章]]></entry>
+    <entry id="str_inventory_title_trinketexil_tanto"><![CDATA[耐心之剑]]></entry>
+    <entry id="str_inventory_title_trinketexil_tsuba"><![CDATA[复杂的十字护手]]></entry>
+    <entry id="str_inventory_title_trinketexil_chimes"><![CDATA[骨钟]]></entry>
+    <entry id="str_inventory_title_trinketexil_hand"><![CDATA[恶意奖品]]></entry>
+    <entry id="str_inventory_title_trinketexil_tate"><![CDATA[旗本的骄傲]]></entry>
+
+
+    <entry id="siexiled_weapon_0"><![CDATA[有缺口的剑]]></entry>
+    <entry id="siexiled_weapon_1"><![CDATA[钝剑]]></entry>
+    <entry id="siexiled_weapon_2"><![CDATA[修复好的剑]]></entry>
+    <entry id="siexiled_weapon_3"><![CDATA[锋利的剑]]></entry>
+    <entry id="siexiled_weapon_4"><![CDATA["混蛋"]]></entry>
+    <entry id="upgrade_tree_name_siexiled.weapon"><![CDATA[异国之剑]]></entry>
+
+
+    <entry id="siexiled_armour_0"><![CDATA[遭受重创的板甲]]></entry>
+    <entry id="siexiled_armour_1"><![CDATA[劣质的板甲]]></entry>
+    <entry id="siexiled_armour_2"><![CDATA[简单的板甲]]></entry>
+    <entry id="siexiled_armour_3"><![CDATA[坚固的板甲]]></entry>
+    <entry id="siexiled_armour_4"><![CDATA["最终黎明"]]></entry>
+    <entry id="upgrade_tree_name_siexiled.armour"><![CDATA[异国板甲]]></entry>
+
+    <entry id="action_verbose_body_guild_siexiled"><![CDATA[流放武士是一位经验丰富的战术家，精通定位和战场协调。他的任务提供了无与伦比的移动控制和团队增益，同时他的攻击利用了敌人的弱点和侧面.]]></entry>
+    <entry id="action_verbose_body_blacksmith_siexiled"><![CDATA[“流放武士”装备有分段板甲和长刃单刀，具有强大的破坏力和耐用性，同时还能保持不错的速度.]]></entry>
+    <entry id="action_verbose_body_camping_trainer_siexiled"><![CDATA[流放武士凭借丰富的战场经验，流放者在露营时有好几种方法来帮助他的同伴，无论是物资采集，战斗训练，还是士气支持.]]></entry>
+
+    <entry id="siexiled+str_monster_user_selected_targets_kill_pill"><![CDATA[暴君中的暴君，一切生命的祖先:冬天为你而来.]]></entry>
+	
+
+    <entry id="siexiled+str_critbyhero"><![CDATA[好好看好好学。]]></entry>
+    <entry id="siexiled+str_critbyhero"><![CDATA[以智取胜。]]></entry>
+    <entry id="siexiled+str_critbyhero"><![CDATA[像读一本书一样读你。]]></entry>
+    <entry id="siexiled+str_critbyhero"><![CDATA[你早该料到的。]]></entry>
+    <entry id="siexiled+str_critbyhero"><![CDATA[可预测的。]]></entry>
+    <entry id="siexiled+str_critbyhero"><![CDATA[战胜了。]]></entry>
+    <entry id="siexiled+str_critbyhero"><![CDATA[你永远学不会。]]></entry>
+    <entry id="siexiled+str_critbyhero"><![CDATA[你是敞开的。]]></entry>
+    <entry id="siexiled+str_critbyhero"><![CDATA[走开!]]></entry>
+    <entry id="siexiled+str_critbyhero"><![CDATA[灭亡!]]></entry>
+    <entry id="str_incompatible_party_member_siexiled_limit"><![CDATA[一条双头蛇肯定会把自己撕裂。]]></entry>
+    <entry id="siexiled+str_bark_exil_encourage"><![CDATA[我们保持着良好的步调。我想明天之前要把这事做完。]]></entry>
+    <entry id="siexiled+str_bark_exil_encourage"><![CDATA[来吧，在炉火里晒晒太阳，让你的神经平静下来。]]></entry>
+    <entry id="siexiled+str_bark_exil_encourage"><![CDATA[我这辈子见过太多懦夫和无能的人了。要知道你两者都不是。]]></entry>
+    <entry id="siexiled+str_bark_exil_first_aid"><![CDATA[伤口不是致命的，除非你用这些蠕动把它撕开。]]></entry>
+    <entry id="siexiled+str_bark_exil_first_aid"><![CDATA[省省你的牢骚吧，我们才刚刚开始呢。]]></entry>
+    <entry id="siexiled+str_bark_exil_first_aid"><![CDATA[持有一动不动。我的针线活不如以前了。]]></entry>
+    <entry id="siexiled+str_bark_pep_talk"><![CDATA[如果这堆老骨头还能活下去，那你也能。]]></entry>
+    <entry id="siexiled+str_bark_pep_talk"><![CDATA[最后。我一直非常需要喝酒的同伴。]]></entry>
+    <entry id="siexiled+str_bark_pep_talk"><![CDATA[回来再请我喝一轮。期待它。]]></entry>
+    <entry id="siexiled+str_bark_battlefield_scav"><![CDATA[你知道，我真的应该把这些卖了。]]></entry>
+    <entry id="siexiled+str_bark_battlefield_scav"><![CDATA[这是一天的工作。]]></entry>
+    <entry id="siexiled+str_bark_battlefield_scav"><![CDATA[就像这样。]]></entry>
+    <entry id="siexiled+str_bark_battlefield_scav"><![CDATA[不浪费，不愁缺。]]></entry>
+    <entry id="siexiled+str_bark_battlefield_scav"><![CDATA[只是不要问这些是从哪里来的。]]></entry>
+    <entry id="siexiled+str_bark_battlefield_scav"><![CDATA[看哪!]]></entry>
+    <entry id="siexiled+str_bark_battlefield_scav"><![CDATA[一点点即兴创作就大有裨益了。]]></entry>
+    <entry id="siexiled+str_bark_formation_drill"><![CDATA[重叠你的防御，一致行动。]]></entry>
+    <entry id="siexiled+str_bark_formation_drill"><![CDATA[定位是关键。]]></entry>
+    <entry id="siexiled+str_bark_formation_drill"><![CDATA[关闭行列!]]></entry>
+    <entry id="siexiled+str_bark_sparring_practice"><![CDATA[好了，别做胆小鬼了。]]></entry>
+    <entry id="siexiled+str_bark_sparring_practice"><![CDATA[三胜三负，败者买单。]]></entry>
+    <entry id="siexiled+str_bark_sparring_practice"><![CDATA[对那老头可没那么宽容啊我可以尊重这一点。]]></entry>
+    <entry id="siexiled+str_bark_analyze_foes"><![CDATA[甲壳上总是有一个缺口。]]></entry>
+    <entry id="siexiled+str_bark_analyze_foes"><![CDATA[多么迷人又可怕的怪物啊，但它们肯定也有弱点。]]></entry>
+    <entry id="siexiled+str_bark_analyze_foes"><![CDATA[敏锐的观察力，无与伦比的武器。]]></entry>
+    <entry id="siexiled+str_bark_analyze_foes"><![CDATA[那些恶魔认为他们自己是不受影响的。让我们证明他们是错的。]]></entry>
+    <entry id="siexiled+str_bark_analyze_foes"><![CDATA[有疑问的时候，找眼睛。]]></entry>
+    <entry id="siexiled+str_bark_exil_reprimand"><![CDATA[振作起来，或者独自旅行。你的选择。]]></entry>
+    <entry id="siexiled+str_bark_exil_reprimand"><![CDATA[你真是个令人难以忍受的混蛋，你知道吗?]]></entry>
+    <entry id="siexiled+str_bark_exil_reprimand"><![CDATA[如果我们继续一起工作，你会学到一些体面。]]></entry>
+    <entry id="siexiled+str_bark_exil_reprimand"><![CDATA[振作起来!]]></entry>
+    <entry id="siexiled+str_monster_attack_unholy_smite"><![CDATA[该死的东西，它的触摸腐化灵魂!]]></entry>
+    <entry id="siexiled+str_monster_attack_unholy_judgement"><![CDATA[它把死者束缚在永恒的奴役中。不可原谅的!]]></entry>
+    <entry id="siexiled+str_monster_attack_unholy_curse"><![CDATA[一个年老的流浪汉躺在冰冷的泥地上，这是他最后的故乡。]]></entry>
+
+	
+	
+    <entry id="siexiled+str_afflicted_fearful"><![CDATA[我以为我知道死亡，直到它找到我。爆炸。]]></entry>
+    <entry id="siexiled+str_afflicted_fearful"><![CDATA[勇气将离我而去，我的呼吸也将很快消失。黑河在呼唤。]]></entry>
+    <entry id="siexiled+str_afflicted_fearful"><![CDATA[我看到了所有的流血，但我还是在这里，像个孩子一样颤抖。]]></entry>
+    <entry id="siexiled+str_afflicted_fearful"><![CDATA[我们不能…我们不得……]]></entry>
+    <entry id="siexiled+str_afflicted_fearful"><![CDATA[不,不是现在!这么久没见了!]]></entry>
+    <entry id="siexiled+str_bark_stress_fearful"><![CDATA[一种可恨的幸灾乐祸笼罩着我的命运。]]></entry>
+    <entry id="siexiled+str_bark_stress_fearful"><![CDATA[尚未尚未完成！]]></entry>
+    <entry id="siexiled+str_bark_stress_fearful"><![CDATA[我们不能继续前进!我们的伤口——我们必须撤退!]]></entry>
+    <entry id="siexiled+str_bark_stress_fearful"><![CDATA[难道你不明白这是徒劳的吗?你能闻不到空气中死亡的气息吗?!]]></entry>
+    <entry id="siexiled+str_bark_stress_fearful"><![CDATA[我们正走向毁灭!]]></entry>
+    <entry id="siexiled+str_change_pos_back_fearful"><![CDATA[让开!人人为自己!]]></entry>
+    <entry id="siexiled+str_change_pos_back_fearful"><![CDATA[教义规定，我必须受到保护，以防溃败。]]></entry>
+    <entry id="siexiled+str_change_pos_back_fearful"><![CDATA[让他们忙起来，我还要想出一个办法。]]></entry>
+    <entry id="siexiled+str_change_pos_back_fearful"><![CDATA[在我周围形成防线!]]></entry>
+    <entry id="siexiled+str_change_pos_back_fearful"><![CDATA[没有更多!没有更多!]]></entry>
+    <entry id="siexiled+str_ignore_command_fearful"><![CDATA[我不会放弃我的生命!]]></entry>
+    <entry id="siexiled+str_ignore_command_fearful"><![CDATA[那是自杀!]]></entry>
+    <entry id="siexiled+str_ignore_command_fearful"><![CDATA[我不能遵守。]]></entry>
+    <entry id="siexiled+str_ignore_command_fearful"><![CDATA[安静点!我在画一条逃生路线。]]></entry>
+    <entry id="siexiled+str_bark_stress_camp_fearful"><![CDATA[这篝火就像灯塔一样。你有遗愿吗?]]></entry>
+    <entry id="siexiled+str_bark_stress_camp_fearful"><![CDATA[我们没有时间无聊地嬉戏!]]></entry>
+    <entry id="siexiled+str_bark_stress_camp_fearful"><![CDATA[现在也不是狂欢的时候。他们跟在我们后面!]]></entry>
+    <entry id="siexiled+str_bark_stress_camp_fearful"><![CDATA[把火扑灭，你会通知他们的!]]></entry>
+    <entry id="siexiled+str_comment_self_hit_fearful"><![CDATA[它正对准我的头!做点什么!]]></entry>
+    <entry id="siexiled+str_comment_self_hit_fearful"><![CDATA[嗨!爆炸!]]></entry>
+    <entry id="siexiled+str_comment_self_missed_fearful"><![CDATA[手不停地颤抖。爆炸!]]></entry>
+    <entry id="siexiled+str_comment_self_missed_fearful"><![CDATA[还没有，还没有!]]></entry>
+    <entry id="siexiled+str_comment_ally_attack_missed_fearful"><![CDATA[可恶的速度!]]></entry>
+    <entry id="siexiled+str_comment_ally_attack_missed_fearful"><![CDATA[把它回来了!杀了它!杀了现在!]]></entry>
+    <entry id="siexiled+str_comment_ally_hit_fearful"><![CDATA[拉回来!拉回来!]]></entry>
+    <entry id="siexiled+str_comment_ally_hit_fearful"><![CDATA[我不能失去一切。别再来了，求求你，别再来了……]]></entry>
+    <entry id="siexiled+str_comment_ally_missed_fearful"><![CDATA[不!我不能再失去一个了!我们必须撤退!]]></entry>
+    <entry id="siexiled+str_comment_ally_missed_fearful"><![CDATA[现在还不晚。如果我们现在撤退，我们就能保住性命!]]></entry>
+    <entry id="siexiled+str_block_move_fearful"><![CDATA[维护队伍。不惜一切代价保持队伍!]]></entry>
+    <entry id="siexiled+str_block_move_fearful"><![CDATA[不，不，我不会——我不能!]]></entry>
+    <entry id="siexiled+str_block_camping_skill_performer_fearful"><![CDATA[我不应该。我们在这里太脆弱了。]]></entry>
+    <entry id="siexiled+str_block_camping_skill_performer_fearful"><![CDATA[现在不是时候。我们必须离开这里，尽快!]]></entry>
+    <entry id="siexiled+str_block_camping_skill_performer_fearful"><![CDATA[安静!我们必须隐藏我们的存在。]]></entry>
+    <entry id="siexiled+str_block_camping_skill_performer_fearful"><![CDATA[虫子来了!它是怎么赶上我的?!]]></entry>
+
+    <entry id="siexiled+str_afflicted_paranoid"><![CDATA[阴谋者!杀了!逃兵!你的背信弃义在我面前暴露无遗!]]></entry>
+    <entry id="siexiled+str_afflicted_paranoid"><![CDATA[可恶的可怜虫，我要狠狠地教训你们!]]></entry>
+    <entry id="siexiled+str_afflicted_paranoid"><![CDATA[这个任务是一个陷阱。我们被抛弃了，被扔到了死亡的边缘。]]></entry>
+    <entry id="siexiled+str_afflicted_paranoid"><![CDATA[这不是一个简单的错误。你企图破坏我的作战计划!]]></entry>
+    <entry id="siexiled+str_afflicted_paranoid"><![CDATA[阴影笼罩着地球。我能感觉到他们憎恨的目光。]]></entry>
+    <entry id="siexiled+str_bark_stress_paranoid"><![CDATA[你在傻笑什么?当着我的面说!]]></entry>
+    <entry id="siexiled+str_bark_stress_paranoid"><![CDATA[走吧，像往常一样，在我背后溜达溜达，露出你的尖牙。]]></entry>
+    <entry id="siexiled+str_bark_stress_paranoid"><![CDATA[你听到了吗?门被闩上的声音。我们被困。]]></entry>
+    <entry id="siexiled+str_bark_stress_paranoid"><![CDATA[阴影太不稳定了。太饿了，太清醒了。]]></entry>
+    <entry id="siexiled+str_bark_stress_paranoid"><![CDATA[邪恶潜伏在我身边，比我想象的更近……]]></entry>
+    <entry id="siexiled+str_change_pos_back_paranoid"><![CDATA[然后背对着那东西?绝对不是!]]></entry>
+    <entry id="siexiled+str_change_pos_back_paranoid"><![CDATA[做一只牺牲的羔羊，我明白了。]]></entry>
+    <entry id="siexiled+str_change_pos_back_paranoid"><![CDATA[我不会做叛徒的盾牌。]]></entry>
+    <entry id="siexiled+str_ignore_command_paranoid"><![CDATA[地狱冰冷的余烬，你还想要什么样的疯狂?]]></entry>
+    <entry id="siexiled+str_ignore_command_paranoid"><![CDATA[既然你需要我的帮助，这些琐事都到哪里去了?]]></entry>
+    <entry id="siexiled+str_ignore_command_paranoid"><![CDATA[我将保密。]]></entry>
+    <entry id="siexiled+str_random_command_paranoid"><![CDATA[你想撒谎就撒谎吧。我知道我必须做什么。]]></entry>
+    <entry id="siexiled+str_random_command_paranoid"><![CDATA[你向敌人发出信号，我敢肯定!]]></entry>
+    <entry id="siexiled+str_random_command_paranoid"><![CDATA[这种不计后果的命令。可疑的所以…]]></entry>
+    <entry id="siexiled+str_random_command_paranoid"><![CDATA[每个动作都是假的，每个字都是让人分心的。我不会上当的。]]></entry>
+    <entry id="siexiled+str_bark_stress_camp_paranoid"><![CDATA[别碰我的饭。最后一次警告。]]></entry>
+    <entry id="siexiled+str_bark_stress_camp_paranoid"><![CDATA[我们在这里为敌人点灯是多么方便啊。]]></entry>
+    <entry id="siexiled+str_bark_stress_camp_paranoid"><![CDATA[轮到你的时候，我会给你分发食物。现在回到队伍里去!]]></entry>
+    <entry id="siexiled+str_bark_stress_camp_paranoid"><![CDATA[睡觉有什么好处?不过是给绞刑架上的人蒙上眼罩而已。]]></entry>
+    <entry id="siexiled+str_attack_friendly_paranoid"><![CDATA[秃鹫和叛徒先死!]]></entry>
+    <entry id="siexiled+str_attack_friendly_paranoid"><![CDATA[如果你不听我的警告，就接受我的判断。]]></entry>
+    <entry id="siexiled+str_block_combat_retreat_paranoid"><![CDATA[带领我们从一个埋伏到下一个，你觉得自己聪明吗?]]></entry>
+    <entry id="siexiled+str_block_combat_retreat_paranoid"><![CDATA[我们不是被你引诱下悬崖的旅鼠。]]></entry>
+    <entry id="siexiled+str_comment_self_hit_paranoid"><![CDATA[啊啊啊!他们对我了如指掌!]]></entry>
+    <entry id="siexiled+str_comment_self_hit_paranoid"><![CDATA[卑贱的人，你们密谋背叛我!]]></entry>
+    <entry id="siexiled+str_comment_self_missed_paranoid"><![CDATA[你让它来攻击我!叛徒!]]></entry>
+    <entry id="siexiled+str_comment_self_missed_paranoid"><![CDATA[这不是巧合!他们一直在追捕我!]]></entry>
+    <entry id="siexiled+str_comment_ally_hit_paranoid"><![CDATA[遗憾。看来那些野兽会比我先杀了你。]]></entry>
+    <entry id="siexiled+str_comment_ally_hit_paranoid"><![CDATA[叛徒,出卖。多么令人愉快的。]]></entry>
+    <entry id="siexiled+str_comment_ally_missed_paranoid"><![CDATA[离奇的运气，还是一致的口是心非?]]></entry>
+    <entry id="siexiled+str_comment_ally_missed_paranoid"><![CDATA[把表演。你谁也骗不了。]]></entry>
+    <entry id="siexiled+str_comment_ally_attack_missed_paranoid"><![CDATA[如果你决心参加罢工，你的闹剧几乎是令人信服的。]]></entry>
+    <entry id="siexiled+str_comment_ally_attack_missed_paranoid"><![CDATA[这次假装无能救不了你。]]></entry>
+    <entry id="siexiled+str_block_camping_meal_paranoid"><![CDATA[毒药? !怎么，你连在我背上插一刀的胆量都没有?]]></entry>
+    <entry id="siexiled+str_block_camping_meal_paranoid"><![CDATA[苦杏仁，是吗?]]></entry>
+    <entry id="siexiled+str_block_camping_meal_paranoid"><![CDATA[就连追赶我的人也不敢踏上这片可恶的土地。我们到底在挖掘什么?]]></entry>
+    <entry id="siexiled+str_block_move_paranoid"><![CDATA[这是某种信号，还是你不顾一切想要放弃?]]></entry>
+    <entry id="siexiled+str_block_move_paranoid"><![CDATA[这就好像你知道敌人会袭击什么地方…]]></entry>
+    <entry id="siexiled+str_block_item_paranoid"><![CDATA[不是一个机会。]]></entry>
+    <entry id="siexiled+str_block_item_paranoid"><![CDATA[我怀疑你没洗过。]]></entry>
+    <entry id="siexiled+str_block_heal_paranoid"><![CDATA[你突然开始行医了?]]></entry>
+    <entry id="siexiled+str_block_heal_paranoid"><![CDATA[你演奏得很好，善良的牧羊人;但是，我不会弄错的。]]></entry>
+    <entry id="siexiled+str_block_heal_paranoid"><![CDATA[如此亲切的话语，充满了恶毒。]]></entry>
+    <entry id="siexiled+str_block_buff_paranoid"><![CDATA[不了,谢谢。我不迫切需要邪恶的魔咒。]]></entry>
+    <entry id="siexiled+str_block_buff_paranoid"><![CDATA[保持了!我不喜欢你的眼神。]]></entry>
+    <entry id="siexiled+str_block_buff_paranoid"><![CDATA[腐败的触感，如此有益地提供。]]></entry>
+    <entry id="siexiled+str_block_camping_skill_performer_paranoid"><![CDATA[别再分心了，它们都来了!]]></entry>
+    <entry id="siexiled+str_block_camping_skill_performer_paranoid"><![CDATA[我不会背对毒蛇和秃鹫。]]></entry>
+    <entry id="siexiled+str_block_camping_skill_performer_paranoid"><![CDATA[当然，肯定有不那么明显的背叛途径吧?]]></entry>
+    <entry id="siexiled+str_block_camping_skill_target_paranoid"><![CDATA[不要用你的爪子。]]></entry>
+    <entry id="siexiled+str_block_camping_skill_target_paranoid"><![CDATA[还欠你什么?绝对不是。]]></entry>
+    <entry id="siexiled+str_block_camping_skill_target_paranoid"><![CDATA[我自己能对付，滚开!]]></entry>
+
+	
+	
+    <entry id="siexiled+str_afflicted_masochistic"><![CDATA[痛苦是燃料，我的愤怒是柴堆!]]></entry>
+    <entry id="siexiled+str_afflicted_masochistic"><![CDATA[只有血液才能产生真正的荣耀。]]></entry>
+    <entry id="siexiled+str_afflicted_masochistic"><![CDATA[为之奋斗的生活令人陶醉的痛苦。为了那一刹那，我又年轻了!]]></entry>
+    <entry id="siexiled+str_afflicted_masochistic"><![CDATA[撕皮，撕肉!伤疤不过是勋章!]]></entry>
+    <entry id="siexiled+str_afflicted_masochistic"><![CDATA[债务到期了:用肉体来偿还。]]></entry>
+    <entry id="siexiled+str_bark_stress_masochistic"><![CDATA[痛苦，照亮生命的光辉。]]></entry>
+    <entry id="siexiled+str_bark_stress_masochistic"><![CDATA[让我们在大地上用猩红色来纪念这一殉难壮举!]]></entry>
+    <entry id="siexiled+str_bark_stress_masochistic"><![CDATA[让我们像昔日的勇士一样战斗，融合我们的血液。]]></entry>
+    <entry id="siexiled+str_bark_stress_masochistic"><![CDATA[我将珍惜这段痛苦，并因此变得更加坚强。]]></entry>
+    <entry id="siexiled+str_change_pos_fwd_masochistic"><![CDATA[砍我!刺我!把我对生命的贪婪雕刻出来!]]></entry>
+    <entry id="siexiled+str_change_pos_fwd_masochistic"><![CDATA[投入地狱般的战斗，让我重新感受。]]></entry>
+    <entry id="siexiled+str_change_pos_fwd_masochistic"><![CDATA[飞蛾欲燃!]]></entry>
+    <entry id="siexiled+str_change_pos_fwd_masochistic"><![CDATA[胜利需要牺牲。]]></entry>
+    <entry id="siexiled+str_change_pos_fwd_masochistic"><![CDATA[那震颤又在向我歌唱，一如既往地甜美。]]></entry>
+    <entry id="siexiled+str_random_command_masochistic"><![CDATA[风险本身就是足够的回报。]]></entry>
+    <entry id="siexiled+str_random_command_masochistic"><![CDATA[轻而易举的胜利没有光荣可言。]]></entry>
+    <entry id="siexiled+str_random_command_masochistic"><![CDATA[当一切都混乱不堪时，战略就变得无关紧要了。只有大胆才能使我们度过难关。]]></entry>
+    <entry id="siexiled+str_random_command_masochistic"><![CDATA[被哭泣的伤口所伤，我摆脱了懦弱的天性!]]></entry>
+    <entry id="siexiled+str_random_command_masochistic"><![CDATA[我为自己做出了牺牲。]]></entry>
+    <entry id="siexiled+str_bark_stress_camp_masochistic"><![CDATA[沐浴在红色之中，所有的不确定性都将被冲走……]]></entry>
+    <entry id="siexiled+str_bark_stress_camp_masochistic"><![CDATA[喝够了，痛苦就会变成快乐。]]></entry>
+    <entry id="siexiled+str_bark_stress_camp_masochistic"><![CDATA[没有什么乐趣能比得上在伤口上燃烧的烈酒。]]></entry>
+    <entry id="siexiled+str_attack_self_masochistic"><![CDATA[疼痛使人精神集中。]]></entry>
+    <entry id="siexiled+str_attack_self_masochistic"><![CDATA[我必须自己做所有的事吗?]]></entry>
+    <entry id="siexiled+str_mark_self_masochistic"><![CDATA[愿痛苦淹没我的心，使我忘记他们的眼睛……]]></entry>
+    <entry id="siexiled+str_mark_self_masochistic"><![CDATA[有胆量就打我!]]></entry>
+    <entry id="siexiled+str_mark_self_masochistic"><![CDATA[痛苦也会减弱。又来了，该死的我!]]></entry>
+    <entry id="siexiled+str_block_combat_retreat_masochistic"><![CDATA[我再也不能背信弃义了!]]></entry>
+    <entry id="siexiled+str_block_combat_retreat_masochistic"><![CDATA[这是我无法忍受的，也是我不配得到的。]]></entry>
+    <entry id="siexiled+str_comment_self_hit_masochistic"><![CDATA[我的兄弟姐妹们，在无梦的睡眠中永远痛苦。]]></entry>
+    <entry id="siexiled+str_comment_self_hit_masochistic"><![CDATA[尽管疼痛可能令人陶醉，但它带来的缓解是短暂的。再次! !]]></entry>
+    <entry id="siexiled+str_comment_self_hit_masochistic"><![CDATA[应该瞄准他的头。]]></entry>
+    <entry id="siexiled+str_comment_self_missed_masochistic"><![CDATA[下次一定要好好珍惜!]]></entry>
+    <entry id="siexiled+str_comment_self_missed_masochistic"><![CDATA[无能的蠢货，你错过了一个固定目标!]]></entry>
+    <entry id="siexiled+str_comment_self_missed_masochistic"><![CDATA[悲惨的生活在耻辱的深渊中蹒跚而行。]]></entry>
+    <entry id="siexiled+str_comment_ally_hit_masochistic"><![CDATA[你想让我嫉妒得发疯。]]></entry>
+    <entry id="siexiled+str_comment_ally_hit_masochistic"><![CDATA[痛苦是一位无与伦比的老师，你还有很多东西要学。]]></entry>
+    <entry id="siexiled+str_block_camping_meal_masochistic"><![CDATA[没有必要。禁食能净化血液。]]></entry>
+    <entry id="siexiled+str_block_camping_meal_masochistic"><![CDATA[放纵使心灵迟钝，肉体柔软。]]></entry>
+    <entry id="siexiled+str_block_move_masochistic"><![CDATA[我将站在这里光荣地结束!]]></entry>
+    <entry id="siexiled+str_block_move_masochistic"><![CDATA[这是我最后的阵地。]]></entry>
+    <entry id="siexiled+str_block_item_masochistic"><![CDATA[我不能剥夺我自己的这种乐趣。]]></entry>
+    <entry id="siexiled+str_block_item_masochistic"><![CDATA[没有这么快。让我先尝一尝。]]></entry>
+    <entry id="siexiled+str_block_buff_masochistic"><![CDATA[不。疼痛是知识。]]></entry>
+    <entry id="siexiled+str_block_buff_masochistic"><![CDATA[不要用你的卑鄙手段玷污我的荣耀!]]></entry>
+    <entry id="siexiled+str_block_buff_masochistic"><![CDATA[别白费口舌了。我能更好地对抗劣势。]]></entry>
+    <entry id="siexiled+str_block_heal_masochistic"><![CDATA[的手从我身上拿开。如果我需要帮助，我会开口的。]]></entry>
+    <entry id="siexiled+str_block_heal_masochistic"><![CDATA[不。疼痛是我前进的动力。]]></entry>
+    <entry id="siexiled+str_block_heal_masochistic"><![CDATA[每一个伤口都是一个教训。让我自己去学习吧。]]></entry>
+    <entry id="siexiled+str_block_heal_masochistic"><![CDATA[苦难能凿出人来，苦难能凿出勇士来。]]></entry>
+    <entry id="siexiled+str_block_camping_skill_performer_masochistic"><![CDATA[苦难过后才有解脱。这不是你应得的。]]></entry>
+    <entry id="siexiled+str_block_camping_skill_performer_masochistic"><![CDATA[为了你好，忍耐吧。]]></entry>
+    <entry id="siexiled+str_block_camping_skill_performer_masochistic"><![CDATA[不。灼热的痛苦塑造性格。]]></entry>
+    <entry id="siexiled+str_block_camping_skill_target_masochistic"><![CDATA[这是对意志的考验。我必须独自面对。]]></entry>
+    <entry id="siexiled+str_block_camping_skill_target_masochistic"><![CDATA[没有必要。我很喜欢流血。]]></entry>
+    <entry id="siexiled+str_block_camping_skill_target_masochistic"><![CDATA[痛苦越猛烈，胜利越甜蜜。]]></entry>
+
+	
+    <entry id="siexiled+str_afflicted_abusive"><![CDATA[胆小鬼，胆小鬼，全都是!]]></entry>
+    <entry id="siexiled+str_afflicted_abusive"><![CDATA[我宁愿杀了你也不愿看到你的无能毁了我们!]]></entry>
+    <entry id="siexiled+str_afflicted_abusive"><![CDATA[别搞错了:再跌倒一次，你就会像你的负担一样被丢弃。]]></entry>
+    <entry id="siexiled+str_afflicted_abusive"><![CDATA[我做了什么，怎么会跟这些笨蛋在一起?]]></entry>
+    <entry id="siexiled+str_afflicted_abusive"><![CDATA[像任性的孩子一样，你必须挨打才能学会。]]></entry>
+    <entry id="siexiled+str_bark_stress_abusive"><![CDATA[你要是出格，我就砍了你的头。]]></entry>
+    <entry id="siexiled+str_bark_stress_abusive"><![CDATA[你连做肉食者都不够好。]]></entry>
+    <entry id="siexiled+str_bark_stress_abusive"><![CDATA[知道你的位置，胆小鬼!]]></entry>
+    <entry id="siexiled+str_bark_stress_abusive"><![CDATA[虽然这是不可避免的，但你的死亡是值得赞赏的。]]></entry>
+    <entry id="siexiled+str_bark_stress_abusive"><![CDATA[为更好的人服务而自豪。这是你生命唯一的目的。]]></entry>
+    <entry id="siexiled+str_bark_stress_abusive"><![CDATA[你在技能上的不足，可以用纯粹的固执来弥补。]]></entry>
+    <entry id="siexiled+str_attack_friendly_abusive"><![CDATA[不服从命令!]]></entry>
+    <entry id="siexiled+str_attack_friendly_abusive"><![CDATA[无知的孩子，这是你唯一的学习方法。]]></entry>
+    <entry id="siexiled+str_attack_friendly_abusive"><![CDATA[关注,你鞠躬!焦点!]]></entry>
+    <entry id="siexiled+str_random_command_abusive"><![CDATA[这一切结束后，我将得到我应得的那一磅肉。]]></entry>
+    <entry id="siexiled+str_random_command_abusive"><![CDATA[要知道这是你应得的。这一切。]]></entry>
+    <entry id="siexiled+str_random_command_abusive"><![CDATA[你无权质疑我的方法。]]></entry>
+    <entry id="siexiled+str_random_command_abusive"><![CDATA[我不必向那些笨蛋解释。]]></entry>
+    <entry id="siexiled+str_random_command_abusive"><![CDATA[向更好的人学习。]]></entry>
+    <entry id="siexiled+str_bark_stress_camp_abusive"><![CDATA[小心你的舌头，傻瓜，否则我就把你从它那儿解救出来。]]></entry>
+    <entry id="siexiled+str_bark_stress_camp_abusive"><![CDATA[我该拿这些笨手笨脚的白痴怎么办?]]></entry>
+    <entry id="siexiled+str_bark_stress_camp_abusive"><![CDATA[闭嘴，你们这些该死的呼吸者!]]></entry>
+    <entry id="siexiled+str_comment_ally_attack_hit_abusive"><![CDATA[该是你撞东西的时候了。]]></entry>
+    <entry id="siexiled+str_comment_ally_attack_hit_abusive"><![CDATA[新手的好运气。]]></entry>
+    <entry id="siexiled+str_comment_ally_attack_missed_abusive"><![CDATA[你是否盲目地在梦境中跌跌撞撞，就像你在清醒的世界中那样?]]></entry>
+    <entry id="siexiled+str_comment_ally_attack_missed_abusive"><![CDATA[我对你也没有期望。]]></entry>
+    <entry id="siexiled+str_comment_ally_hit_abusive"><![CDATA[他们认识到最薄弱的环节。]]></entry>
+    <entry id="siexiled+str_comment_ally_hit_abusive"><![CDATA[这是你应得的。]]></entry>
+    <entry id="siexiled+str_block_move_abusive"><![CDATA[不要打乱队形，你们这些小丑!]]></entry>
+    <entry id="siexiled+str_block_move_abusive"><![CDATA[我拒绝。]]></entry>
+    <entry id="siexiled+str_block_camping_skill_performer_abusive"><![CDATA[求你了，小虫。]]></entry>
+    <entry id="siexiled+str_block_camping_skill_performer_abusive"><![CDATA[我不会为你这样的人弄脏我的手。]]></entry>
+    <entry id="siexiled+str_block_camping_skill_performer_abusive"><![CDATA[但我更喜欢看你扭动身体。]]></entry>
+    <entry id="siexiled+str_block_camping_skill_target_abusive"><![CDATA[这些没用的笨蛋，离我远点!]]></entry>
+    <entry id="siexiled+str_block_camping_skill_target_abusive"><![CDATA[把你的破烂戏剧搬到别处去吧。]]></entry>
+    <entry id="siexiled+str_block_camping_skill_target_abusive"><![CDATA[蠢人的善意，比任何刀锋都要致命。]]></entry>
+
+	
+    <entry id="siexiled+str_afflicted_selfish"><![CDATA[我的荣耀!]]></entry>
+    <entry id="siexiled+str_afflicted_selfish"><![CDATA[把金子给我，我要再数一遍。]]></entry>
+    <entry id="siexiled+str_afflicted_selfish"><![CDATA[我有杰出的领导才能，理应得到双倍工资!]]></entry>
+    <entry id="siexiled+str_afflicted_selfish"><![CDATA[我得到的报酬是我的专业知识，而不是我的忠诚。]]></entry>
+    <entry id="siexiled+str_bark_stress_selfish"><![CDATA[并不是为了拯救生命你们自己解决吧。]]></entry>
+    <entry id="siexiled+str_bark_stress_selfish"><![CDATA[看了这么多保姆，我还赚了一笔奖金呢。]]></entry>
+    <entry id="siexiled+str_bark_stress_selfish"><![CDATA[作为这次行动的头脑，我已经做得够多了。]]></entry>
+    <entry id="siexiled+str_bark_stress_selfish"><![CDATA[把它们磨破，我要来个致命一击!]]></entry>
+    <entry id="siexiled+str_bark_stress_selfish"><![CDATA[我刚才替你受了伤。那要额外收费。]]></entry>
+    <entry id="siexiled+str_change_pos_fwd_selfish"><![CDATA[这次杀戮是我的!]]></entry>
+    <entry id="siexiled+str_change_pos_fwd_selfish"><![CDATA[滚回去，你挡住我的挥杆了!]]></entry>
+    <entry id="siexiled+str_change_pos_fwd_selfish"><![CDATA[是时候赢得奖金了!]]></entry>
+    <entry id="siexiled+str_change_pos_fwd_selfish"><![CDATA[把领导留给你的领导。]]></entry>
+    <entry id="siexiled+str_change_pos_back_selfish"><![CDATA[我已经挣了很多钱。]]></entry>
+    <entry id="siexiled+str_change_pos_back_selfish"><![CDATA[我要把精力留给更重要的任务。]]></entry>
+    <entry id="siexiled+str_change_pos_back_selfish"><![CDATA[如果你还有荣誉，那就努力工作来回报我的支持。]]></entry>
+    <entry id="siexiled+str_change_pos_back_selfish"><![CDATA[从这里有更好的有利位置。]]></entry>
+    <entry id="siexiled+str_change_pos_back_selfish"><![CDATA[一个战术撤退!]]></entry>
+    <entry id="siexiled+str_ignore_command_selfish"><![CDATA[不在合同里。]]></entry>
+    <entry id="siexiled+str_ignore_command_selfish"><![CDATA[多环芳烃!我的工作不是领导自杀指控。]]></entry>
+    <entry id="siexiled+str_ignore_command_selfish"><![CDATA[我有我自己的方法…]]></entry>
+    <entry id="siexiled+str_ignore_command_selfish"><![CDATA[也许给我一点补偿，我会重新考虑的。]]></entry>
+    <entry id="siexiled+str_random_command_selfish"><![CDATA[我知道我现在该做什么了。]]></entry>
+    <entry id="siexiled+str_random_command_selfish"><![CDATA[我不是你的跑腿的，蚂蟥!]]></entry>
+    <entry id="siexiled+str_random_command_selfish"><![CDATA[我非常相信自己的判断，但它恰好与你的判断相矛盾。]]></entry>
+    <entry id="siexiled+str_random_command_selfish"><![CDATA[我不会参与这个愚蠢的作战计划!]]></entry>
+    <entry id="siexiled+str_random_command_selfish"><![CDATA[你没有权利质疑我!]]></entry>
+    <entry id="siexiled+str_bark_stress_camp_selfish"><![CDATA[你们当中有些人盯着我的金子看，难道我没注意到吗?]]></entry>
+    <entry id="siexiled+str_bark_stress_camp_selfish"><![CDATA[手了。我不会拿我的生命去冒险。]]></entry>
+    <entry id="siexiled+str_bark_stress_camp_selfish"><![CDATA[主要工作很难。我想，这让我有资格再吃一碗炖肉。]]></entry>
+    <entry id="siexiled+str_comment_self_hit_selfish"><![CDATA[无能的傻瓜，保护你们的指挥官!]]></entry>
+    <entry id="siexiled+str_comment_self_hit_selfish"><![CDATA[弱一点的战士会死的。]]></entry>
+    <entry id="siexiled+str_comment_ally_attack_hit_selfish"><![CDATA[我就知道，你是想骗取我的荣誉!]]></entry>
+    <entry id="siexiled+str_comment_ally_attack_hit_selfish"><![CDATA[别再偷我的东西了!]]></entry>
+    <entry id="siexiled+str_comment_ally_attack_missed_selfish"><![CDATA[就是这样。你的工资将被扣去，理由是你完全不称职!]]></entry>
+    <entry id="siexiled+str_comment_ally_attack_missed_selfish"><![CDATA[请站到一旁看专业人员工作。]]></entry>
+    <entry id="siexiled+str_block_camping_skill_performer_selfish"><![CDATA[不，我只在情况需要的时候才用。]]></entry>
+    <entry id="siexiled+str_block_camping_skill_performer_selfish"><![CDATA[也许在我小睡之后，如果你善意地问的话。]]></entry>
+    <entry id="siexiled+str_block_camping_skill_performer_selfish"><![CDATA[我没有心情浪费。]]></entry>
+
+	
+	
+    <entry id="siexiled+str_afflicted_depressed"><![CDATA[我听到了他们的哀号，我感到了他们的紧握。“不会太久了”，他们低声说。不会太久。]]></entry>
+    <entry id="siexiled+str_afflicted_depressed"><![CDATA[把我的骨灰撒在东风上，让我可以再回到家。]]></entry>
+    <entry id="siexiled+str_afflicted_depressed"><![CDATA[我承受不了。比我应得的要少。]]></entry>
+    <entry id="siexiled+str_afflicted_depressed"><![CDATA[注定要斗争。注定的下降。]]></entry>
+    <entry id="siexiled+str_afflicted_depressed"><![CDATA[他们恳求的眼神，烧穿我破烂的灵魂……]]></entry>
+    <entry id="siexiled+str_bark_stress_depressed"><![CDATA[我们低着头，艰难地行进在我们的终点站。]]></entry>
+    <entry id="siexiled+str_bark_stress_depressed"><![CDATA[火焰跳跃着，咆哮着，淹没了她的哭声……]]></entry>
+    <entry id="siexiled+str_bark_stress_depressed"><![CDATA[杂种狗不知道自己为什么会嚎叫。]]></entry>
+    <entry id="siexiled+str_bark_stress_depressed"><![CDATA[原谅我，原谅我，因为到最后我什么也没有改变……]]></entry>
+    <entry id="siexiled+str_bark_stress_depressed"><![CDATA[对生活的执著欲望。看看它给我带来了什么……]]></entry>
+    <entry id="siexiled+str_change_pos_fwd_depressed"><![CDATA[我死在哪里并不重要，不是吗?]]></entry>
+    <entry id="siexiled+str_change_pos_fwd_depressed"><![CDATA[我最后的勇气。求你了，别把这个也从我这里拿走。]]></entry>
+    <entry id="siexiled+str_change_pos_fwd_depressed"><![CDATA[我受够了伤害。]]></entry>
+    <entry id="siexiled+str_change_pos_fwd_depressed"><![CDATA[说英雄话已经太晚了，但我想不会再有下一次了。]]></entry>
+    <entry id="siexiled+str_change_pos_back_depressed"><![CDATA[这有什么意义呢。]]></entry>
+    <entry id="siexiled+str_change_pos_back_depressed"><![CDATA[我最好把战斗留给真正的士兵。]]></entry>
+    <entry id="siexiled+str_change_pos_back_depressed"><![CDATA[神,我很抱歉。我不适合领导……]]></entry>
+    <entry id="siexiled+str_change_pos_back_depressed"><![CDATA[我的位置选错了。]]></entry>
+    <entry id="siexiled+str_change_pos_back_depressed"><![CDATA[我的软弱使我们的努力蒙羞。]]></entry>
+    <entry id="siexiled+str_ignore_command_depressed"><![CDATA[我们没有准备好。但是我们怎么可能。]]></entry>
+    <entry id="siexiled+str_ignore_command_depressed"><![CDATA[我只是一个男人……没有更多。]]></entry>
+    <entry id="siexiled+str_ignore_command_depressed"><![CDATA[无用是这个世界的法则。]]></entry>
+    <entry id="siexiled+str_ignore_command_depressed"><![CDATA[都为零。你会看到。都为零…]]></entry>
+    <entry id="siexiled+str_ignore_command_depressed"><![CDATA[旅鼠考虑跳跃…]]></entry>
+    <entry id="siexiled+str_ignore_command_depressed"><![CDATA[我不会再让命运摆布了。]]></entry>
+    <entry id="siexiled+str_random_command_depressed"><![CDATA[剩下的只有污秽和痛苦。]]></entry>
+    <entry id="siexiled+str_random_command_depressed"><![CDATA[我应该在还有绳子的时候跳下去…]]></entry>
+    <entry id="siexiled+str_random_command_depressed"><![CDATA[在我的心中，埋葬着所有希望的万人坑。]]></entry>
+    <entry id="siexiled+str_random_command_depressed"><![CDATA[求求你，让我光荣地死去吧。]]></entry>
+    <entry id="siexiled+str_random_command_depressed"><![CDATA[是的，但我们应该一直在一起吗?]]></entry>
+    <entry id="siexiled+str_bark_stress_camp_depressed"><![CDATA[绝望从意识的基石中渗出，膨胀，直到包含了头脑。]]></entry>
+    <entry id="siexiled+str_bark_stress_camp_depressed"><![CDATA[凡能救赎我的，就没有了。没有，除了我自己。]]></entry>
+    <entry id="siexiled+str_bark_stress_camp_depressed"><![CDATA[人生的每一章，被定义，被缩短，希望变成失败，每一章，甚至最后一章……]]></entry>
+    <entry id="siexiled+str_attack_self_depressed"><![CDATA[苦难中没有高尚。让它结束。]]></entry>
+    <entry id="siexiled+str_attack_self_depressed"><![CDATA[我对自己的出生没有发言权，但至少我可以选择怎样出去。]]></entry>
+    <entry id="siexiled+str_mark_self_depressed"><![CDATA[来吧，黑暗的生灵!我要把你们都带下去!]]></entry>
+    <entry id="siexiled+str_mark_self_depressed"><![CDATA[让我们希望死亡确实能结束思想。]]></entry>
+    <entry id="siexiled+str_block_combat_retreat_depressed"><![CDATA[现在逃，以后死，这有什么关系…]]></entry>
+    <entry id="siexiled+str_block_combat_retreat_depressed"><![CDATA[我真他妈的跑累了。没有更多!]]></entry>
+    <entry id="siexiled+str_block_camping_skill_target_depressed"><![CDATA[我没有欲望。我厌倦了疲倦。我祈求诸神丢弃我的灵魂。]]></entry>
+    <entry id="siexiled+str_block_camping_skill_target_depressed"><![CDATA[在河泥中度过的一生，如果一圈之后就结束了，也不算太坏。]]></entry>
+    <entry id="siexiled+str_block_camping_skill_target_depressed"><![CDATA[如果你还有好心肠，就让我走吧。我有债要还。]]></entry>
+    <entry id="siexiled+str_block_camping_meal_depressed"><![CDATA[沉到最黑暗的睡眠，并希望淹死。]]></entry>
+    <entry id="siexiled+str_block_camping_meal_depressed"><![CDATA[我想一个人呆着。请。]]></entry>
+    <entry id="siexiled+str_block_item_depressed"><![CDATA[保存它。我的命运已经注定。]]></entry>
+    <entry id="siexiled+str_block_item_depressed"><![CDATA[我不能接受我活不了还的债。]]></entry>
+    <entry id="siexiled+str_block_heal_depressed"><![CDATA[死总比成为负担强……]]></entry>
+    <entry id="siexiled+str_block_heal_depressed"><![CDATA[肯定还有比我更有价值的人，帮助他们吧。]]></entry>
+    <entry id="siexiled+str_block_heal_depressed"><![CDATA[切断腐烂的四肢，这样尸体才能存活。]]></entry>
+    <entry id="siexiled+str_block_buff_depressed"><![CDATA[人类心胸狭窄，心胸空洞，证明自己不值得智慧。]]></entry>
+    <entry id="siexiled+str_block_buff_depressed"><![CDATA[谢谢你的好意，尽管是徒劳。]]></entry>
+    <entry id="siexiled+str_block_buff_depressed"><![CDATA[不要用像我这样的人来累自己。]]></entry>
+    <entry id="siexiled+str_block_camping_skill_performer_depressed"><![CDATA[要满足于死亡，也要满足于失望，因为痛苦是人生的黄金法则。]]></entry>
+    <entry id="siexiled+str_block_camping_skill_performer_depressed"><![CDATA[我还能听到他们痛苦的哀号，看到他们乞求的眼神……]]></entry>
+    <entry id="siexiled+str_block_camping_skill_performer_depressed"><![CDATA[没有治愈的方法。意志消沉，肉体消瘦。]]></entry>
+
+	
+	
+    <entry id="siexiled+str_afflicted_irrational"><![CDATA[火葬之神，被烧焦的，征服一切的太阳之王!我无视你!]]></entry>
+    <entry id="siexiled+str_afflicted_irrational"><![CDATA[HAHAHAHAHA !它来了，它来了!]]></entry>
+    <entry id="siexiled+str_afflicted_irrational"><![CDATA[没有神统治这个世界。只有魔鬼。]]></entry>
+    <entry id="siexiled+str_afflicted_irrational"><![CDATA[我的脸就是面具，面具就是我的脸!]]></entry>
+    <entry id="siexiled+str_afflicted_irrational"><![CDATA[我的盔甲里有个死人!出去，出去，找到你自己的棺材!]]></entry>
+    <entry id="siexiled+str_bark_stress_irrational"><![CDATA[哦! ?这个身体只是一个幻影，谁能伤害一个思想!?Hahahahahaha !]]></entry>
+    <entry id="siexiled+str_bark_stress_irrational"><![CDATA[铁睡在阳光下。灰色的。救赎。]]></entry>
+    <entry id="siexiled+str_bark_stress_irrational"><![CDATA[朋友，你最近好吗?我还在地狱里!我羡慕你…]]></entry>
+    <entry id="siexiled+str_bark_stress_irrational"><![CDATA[被诅咒的是光明，教堂和他们共同保护的猪!烧了它，烧了它!]]></entry>
+    <entry id="siexiled+str_bark_stress_irrational"><![CDATA[你在说什么?我的朋友就在这里。]]></entry>
+    <entry id="siexiled+str_change_pos_fwd_irrational"><![CDATA[撤退，不冲锋!嘻嘻……]]></entry>
+    <entry id="siexiled+str_change_pos_fwd_irrational"><![CDATA[恩好!我想念你，船长!]]></entry>
+    <entry id="siexiled+str_change_pos_fwd_irrational"><![CDATA[闪开，我发现有个兔子洞!]]></entry>
+    <entry id="siexiled+str_change_pos_fwd_irrational"><![CDATA[这一回你别想从我这儿得到一顿饭!]]></entry>
+    <entry id="siexiled+str_change_pos_back_irrational"><![CDATA[船长，你什么时候下的命令?]]></entry>
+    <entry id="siexiled+str_change_pos_back_irrational"><![CDATA[这里埋藏着无数的财富!]]></entry>
+    <entry id="siexiled+str_change_pos_back_irrational"><![CDATA[卷轴是一座监狱。听，听，院子里的鸟儿都飞走了!]]></entry>
+    <entry id="siexiled+str_change_pos_back_irrational"><![CDATA[我要回家了!我妈妈在等着呢!]]></entry>
+    <entry id="siexiled+str_ignore_command_irrational"><![CDATA[哦，神圣的暴君，你的毁灭带来了崇高的欢乐!]]></entry>
+    <entry id="siexiled+str_ignore_command_irrational"><![CDATA[在太阳对面的反棋盘上，坐着你更好的自己，拿着一把空枪。]]></entry>
+    <entry id="siexiled+str_ignore_command_irrational"><![CDATA[现在朝土壤或天空工作或爬行。你得找一个，你注定要去尝试。]]></entry>
+    <entry id="siexiled+str_ignore_command_irrational"><![CDATA[所有的眼睛都为那不义之财而垂涎。那个罪犯一直在讲坛上!]]></entry>
+    <entry id="siexiled+str_random_command_irrational"><![CDATA[山鸟在空寂中鸣叫，蝗虫在哽咽，说不会太久了。]]></entry>
+    <entry id="siexiled+str_random_command_irrational"><![CDATA[蛆虫唱着我的名字，大地抓住我的每一步脚步。时间到了吗?]]></entry>
+    <entry id="siexiled+str_random_command_irrational"><![CDATA[我的马!我那该死的骏马呢!?]]></entry>
+    <entry id="siexiled+str_random_command_irrational"><![CDATA[拿着我的啤酒，看这个!]]></entry>
+    <entry id="siexiled+str_bark_stress_camp_irrational"><![CDATA[当我们想要的只是无梦的昏睡时，我们生来就凝视夜空。]]></entry>
+    <entry id="siexiled+str_bark_stress_camp_irrational"><![CDATA[自从我们最后一次见到太阳以来，王国崛起，又化为尘土。在这些无光的领域里，时间恶意地伸展和繁殖。]]></entry>
+    <entry id="siexiled+str_bark_stress_camp_irrational"><![CDATA[我小的时候，妈妈总是给我编辫子。就像这样，她给我编辫子。我也许长大了，但请封住你的舌头，不要把我从这记忆中抹去。]]></entry>
+    <entry id="siexiled+str_mark_self_irrational"><![CDATA[这个用鲜血绘成的纹章，将使它的携带者不受伤害!]]></entry>
+    <entry id="siexiled+str_mark_self_irrational"><![CDATA[在梦中，我学会了徒手抓剑。来，让我展示给你看。]]></entry>
+    <entry id="siexiled+str_attack_self_irrational"><![CDATA[我也许是混血，但不再是你的了!]]></entry>
+    <entry id="siexiled+str_attack_self_irrational"><![CDATA[我不能过河，血太多了。]]></entry>
+    <entry id="siexiled+str_block_combat_retreat_irrational"><![CDATA[被鲜血淹没，被仇恨束缚!]]></entry>
+    <entry id="siexiled+str_block_combat_retreat_irrational"><![CDATA[“直到痛苦的尽头”，你发誓。我要你坚持这一点。]]></entry>
+    <entry id="siexiled+str_attack_friendly_irrational"><![CDATA[臭猪猡，你最后一次侮辱了我的君主!]]></entry>
+    <entry id="siexiled+str_attack_friendly_irrational"><![CDATA[你跟我说了什么?]]></entry>
+    <entry id="siexiled+str_comment_self_missed_irrational"><![CDATA[对不起，我的眼睛满是蛆虫。]]></entry>
+    <entry id="siexiled+str_comment_self_missed_irrational"><![CDATA[你看到了吗?我的剑直接穿过了他们!]]></entry>
+    <entry id="siexiled+str_comment_ally_attack_hit_irrational"><![CDATA[不!你应该假装的!]]></entry>
+    <entry id="siexiled+str_comment_ally_attack_hit_irrational"><![CDATA[你对那个可怜的家伙做了什么?!]]></entry>
+    <entry id="siexiled+str_comment_ally_attack_missed_irrational"><![CDATA[难怪，你的肩膀被剥了皮。]]></entry>
+    <entry id="siexiled+str_comment_ally_attack_missed_irrational"><![CDATA[你的武器是喜怒无常的，这是真的。]]></entry>
+    <entry id="siexiled+str_comment_ally_hit_irrational"><![CDATA[天哪，我判你永生!]]></entry>
+    <entry id="siexiled+str_comment_ally_hit_irrational"><![CDATA[流血、枯萎、腐烂，所有肉体的命运…]]></entry>
+    <entry id="siexiled+str_comment_ally_missed_irrational"><![CDATA[是的,是的!跟着音乐走!]]></entry>
+    <entry id="siexiled+str_comment_ally_missed_irrational"><![CDATA[我一直都知道飞行对你来说很自然。]]></entry>
+    <entry id="siexiled+str_comment_self_hit_irrational"><![CDATA[是上天注定的。现在我明白了。]]></entry>
+    <entry id="siexiled+str_comment_self_hit_irrational"><![CDATA[我要求重赛!]]></entry>
+    <entry id="siexiled+str_block_move_irrational"><![CDATA[也许它们会通过运动跟踪我们?最好屏住呼吸。]]></entry>
+    <entry id="siexiled+str_block_move_irrational"><![CDATA[我的靴子提醒我不要这样做。]]></entry>
+    <entry id="siexiled+str_block_item_irrational"><![CDATA[谢谢你，酒吧老板，但我的酒壶已经满了。]]></entry>
+    <entry id="siexiled+str_block_item_irrational"><![CDATA[好的，我就在上面擦点土。]]></entry>
+    <entry id="siexiled+str_block_heal_irrational"><![CDATA[我的灵魂正在腐烂，我被它的气味呛住了。]]></entry>
+    <entry id="siexiled+str_block_heal_irrational"><![CDATA[嘘……我的伤口都能听到。]]></entry>
+    <entry id="siexiled+str_block_heal_irrational"><![CDATA[请先给我的马治病。没有她我什么都不是。]]></entry>
+    <entry id="siexiled+str_block_buff_irrational"><![CDATA[你的手指一直都有蹼吗?]]></entry>
+    <entry id="siexiled+str_block_buff_irrational"><![CDATA[陷阱对狐狸说……]]></entry>
+    <entry id="siexiled+str_block_buff_irrational"><![CDATA[退后，退后，不然我就用血打死你!]]></entry>
+    <entry id="siexiled+str_block_camping_skill_performer_irrational"><![CDATA[收割的月亮沐浴在红色之中，从山谷的口里，没有声音。]]></entry>
+    <entry id="siexiled+str_block_camping_skill_performer_irrational"><![CDATA[在我的床边，幽灵像秃鹫一样蠕动。]]></entry>
+    <entry id="siexiled+str_block_camping_skill_performer_irrational"><![CDATA[学会自力更生。]]></entry>
+    <entry id="siexiled+str_block_camping_skill_target_irrational"><![CDATA[黑色的太阳吞没了地平线，梦想者激动不已。]]></entry>
+    <entry id="siexiled+str_block_camping_skill_target_irrational"><![CDATA[是时候给马送帐篷了。]]></entry>
+    <entry id="siexiled+str_block_camping_skill_target_irrational"><![CDATA[观察!我的心现在沉入深海王国!]]></entry>
+    <entry id="siexiled+str_block_camping_meal_irrational"><![CDATA[还没有。我喜欢干炖菜。]]></entry>
+    <entry id="siexiled+str_block_camping_meal_irrational"><![CDATA[只有战斗才能支撑我!]]></entry>
+
+
+	
+	
+
+    <entry id="siexiled+str_virtued_stalwart"><![CDATA[没有命运，只有我们自己创造!没有未来，只有我们自己创造!]]></entry>
+    <entry id="siexiled+str_virtued_stalwart"><![CDATA[这个地狱没有力量!我不能掉在这里!]]></entry>
+    <entry id="siexiled+str_virtued_stalwart"><![CDATA[我！是！重生者！]]></entry>
+    <entry id="siexiled+str_virtued_stalwart"><![CDATA[我们在一起是牢不可破的!]]></entry>
+    <entry id="siexiled+str_virtued_stalwart"><![CDATA[黑暗的恐怖会粉碎我们的决心!]]></entry>
+    <entry id="siexiled+str_virtued_courageous"><![CDATA[恶魔将学会畏惧我们的脚步!]]></entry>
+    <entry id="siexiled+str_virtued_courageous"><![CDATA[如果命运注定要诅咒我们，那就让我们去闯地狱之门吧!]]></entry>
+    <entry id="siexiled+str_virtued_courageous"><![CDATA[听我的口令，我们就能制服他们!]]></entry>
+    <entry id="siexiled+str_virtued_courageous"><![CDATA[坚守阵地，我们会迎头赶上的!]]></entry>
+    <entry id="siexiled+str_virtued_courageous"><![CDATA[冲锋锋锋锋锋锋锋锋!!!!!!!!!!!!]]></entry>
+    <entry id="siexiled+str_virtued_focused"><![CDATA[用清醒的头脑和坚定的双手，我们抓住了胜利!]]></entry>
+    <entry id="siexiled+str_virtued_focused"><![CDATA[蛇盘绕起来，准备接受致命的打击。]]></entry>
+    <entry id="siexiled+str_virtued_focused"><![CDATA[收起你的愤怒，把它磨成针尖!]]></entry>
+    <entry id="siexiled+str_virtued_focused"><![CDATA[请等我的信号，我们一决胜负就击溃他们!]]></entry>
+    <entry id="siexiled+str_virtued_focused"><![CDATA[净化你心中的疑惑，犹豫的时候已经过去了!]]></entry>
+    <entry id="siexiled+str_virtued_powerful"><![CDATA[我将向任何东西屈服!]]></entry>
+    <entry id="siexiled+str_virtued_powerful"><![CDATA[行动一致，打击一致!我们要把他们全部粉碎!]]></entry>
+    <entry id="siexiled+str_virtued_powerful"><![CDATA[战争是勇士的熔炉，而我就是它的火焰!]]></entry>
+    <entry id="siexiled+str_virtued_powerful"><![CDATA[没有人能对抗我们的联合力量!]]></entry>
+    <entry id="siexiled+str_virtued_powerful"><![CDATA[我们的意志:不屈不挠!我们的可能:不可逾越的!我们的胜利:不可避免的!]]></entry>
+    <entry id="siexiled+str_virtued_vigorous"><![CDATA[战争也许会把我们夺去，但今天我们是战争的主人!]]></entry>
+    <entry id="siexiled+str_virtued_vigorous"><![CDATA[哈。感觉自己一天都没有变老。]]></entry>
+    <entry id="siexiled+str_virtued_vigorous"><![CDATA[战斗的活力节奏!]]></entry>
+    <entry id="siexiled+str_virtued_vigorous"><![CDATA[我又能感觉到那激动，在我的心中膨胀，在我的血管里奔流!]]></entry>
+    <entry id="siexiled+str_virtued_vigorous"><![CDATA[我不会停止，直到运动结束!]]></entry>
+    <entry id="siexiled+str_stress_heal_self_stalwart"><![CDATA[我的灵魂下地狱!]]></entry>
+    <entry id="siexiled+str_stress_heal_self_stalwart"><![CDATA[战斗是光荣的。,在胜利!]]></entry>
+    <entry id="siexiled+str_stress_heal_party_courageous"><![CDATA[我不知道原因，但似乎上帝保佑了我们。]]></entry>
+    <entry id="siexiled+str_stress_heal_party_courageous"><![CDATA[不要犹豫，我永远在你身边。]]></entry>
+    <entry id="siexiled+str_buff_random_party_member_focused"><![CDATA[现在轮到你。让它受伤。]]></entry>
+    <entry id="siexiled+str_buff_random_party_member_focused"><![CDATA[照我说的去做，一小时之内我们就可以离开这里。]]></entry>
+    <entry id="siexiled+str_buff_party_powerful"><![CDATA[唯一的出路是通过，所以开始摇摆!]]></entry>
+    <entry id="siexiled+str_buff_party_powerful"><![CDATA[让这种兴奋抓住你，让你知道力量的真正意义!]]></entry>
+    <entry id="siexiled+str_heal_self_vigorous"><![CDATA[我经历过更糟糕的!]]></entry>
+    <entry id="siexiled+str_heal_self_vigorous"><![CDATA[业务信道。我必须承认，这有点刺痛。]]></entry>
+
+	
+  </language>
+ 
+  </root>
+

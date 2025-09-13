@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<project>
+	<PreviewIconFile>preview_icon.png</PreviewIconFile>
+	<ItemDescriptionShort/>
+	<ModDataPath>D:/Desktop/More Available Quests/</ModDataPath>
+	<Title>More Available Quests</Title>
+	<Language>english</Language>
+	<UpdateDetails/>
+	<Visibility>public</Visibility>
+	<UploadMode>direct_upload</UploadMode>
+	<VersionMajor>1</VersionMajor>
+	<VersionMinor>0</VersionMinor>
+	<TargetBuild>0</TargetBuild>
+	<Tags>
+		<Tags>Gameplay Tweaks</Tags>
+	</Tags>
+	<ItemDescription>
+	This mod does, that you will generate the maximum amount of quests in every region. If you have no modded regions in your game (for example Sunward Isles) this is probably no issue for you.
+	However, if you are like me and like to have a lot of them, then you might sometimes end up with 1 or maybe even 0 quests in some regions and that is quite annoying. On default it will 
+	generate 4, if you want more, you have to open the file called &quot;quest.generation.json&quot; and change the &quot;generated_quests_max_threshold&quot; from 4 to any number you want. Be careful though, 
+	since a too high number might overload the quest screen and make it look ugly.
+	</ItemDescription>
+	<PublishedFileId>2809414348</PublishedFileId>
+</project>
+

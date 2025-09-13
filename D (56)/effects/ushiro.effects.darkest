@@ -1,0 +1,137 @@
+
+effect: .name "ushiro_transform_buff_1" .chance 100% .target "performer" .buff_ids "ushiro_transform_dmgl_1" "ushiro_transform_dmgh_1" .on_hit true .on_miss true 
+effect: .name "ushiro_transform_buff_2" .chance 100% .target "performer" .buff_ids "ushiro_transform_dmgl_2" "ushiro_transform_dmgh_2" .on_hit true .on_miss true 
+effect: .name "ushiro_transform_buff_3" .chance 100% .target "performer" .buff_ids "ushiro_transform_dmgl_3" "ushiro_transform_dmgh_3" .on_hit true .on_miss true 
+effect: .name "ushiro_transform_buff_4" .chance 100% .target "performer" .buff_ids "ushiro_transform_dmgl_4" "ushiro_transform_dmgh_4" .on_hit true .on_miss true 
+effect: .name "ushiro_transform_buff_5" .chance 100% .target "performer" .buff_ids "ushiro_transform_dmgl_5" "ushiro_transform_dmgh_5" .on_hit true .on_miss true 
+
+effect: .name "ushiro_transform_sheal_1" .chance 100% .target "performer" .buff_ids "ushiro_transform_sheal_1" "ushiro_transform_sheal_1_kill" "ushiro_transform_sheal_1_crit" .on_hit true .on_miss true .has_description false .buff_source_type bsrc_notspecified .duration 2
+effect: .name "ushiro_transform_sheal_2" .chance 100% .target "performer" .buff_ids "ushiro_transform_sheal_2" "ushiro_transform_sheal_2_kill" "ushiro_transform_sheal_2_crit" .on_hit true .on_miss true .has_description false .buff_source_type bsrc_notspecified .duration 2
+effect: .name "ushiro_transform_sheal_3" .chance 100% .target "performer" .buff_ids "ushiro_transform_sheal_3" "ushiro_transform_sheal_3_kill" "ushiro_transform_sheal_3_crit" .on_hit true .on_miss true .has_description false .buff_source_type bsrc_notspecified .duration 2
+effect: .name "ushiro_transform_sheal_4" .chance 100% .target "performer" .buff_ids "ushiro_transform_sheal_4" "ushiro_transform_sheal_4_kill" "ushiro_transform_sheal_4_crit" .on_hit true .on_miss true .has_description false .buff_source_type bsrc_notspecified .duration 2
+effect: .name "ushiro_transform_sheal_5" .chance 100% .target "performer" .buff_ids "ushiro_transform_sheal_5" "ushiro_transform_sheal_5_kill" "ushiro_transform_sheal_5_crit" .on_hit true .on_miss true .has_description false .buff_source_type bsrc_notspecified .duration 2
+
+effect: .name "ushiro_transform_tooltip_1" .chance 100% .target "performer" .buff_ids "ushiro_tooltip_sheal_1" .on_hit true .on_miss false .duration 2
+effect: .name "ushiro_transform_tooltip_2" .chance 100% .target "performer" .buff_ids "ushiro_tooltip_sheal_2" .on_hit true .on_miss false .duration 2
+effect: .name "ushiro_transform_tooltip_3" .chance 100% .target "performer" .buff_ids "ushiro_tooltip_sheal_3" .on_hit true .on_miss false .duration 2
+effect: .name "ushiro_transform_tooltip_4" .chance 100% .target "performer" .buff_ids "ushiro_tooltip_sheal_4" .on_hit true .on_miss false .duration 2
+effect: .name "ushiro_transform_tooltip_5" .chance 100% .target "performer" .buff_ids "ushiro_tooltip_sheal_5" .on_hit true .on_miss false .duration 2
+
+effect: .name "ushiro_slash_sheal" .chance 100% .target "performer" .healstress 5 .on_hit true .on_miss false .queue true .has_description false
+effect: .name "ushiro_slash_instant" .chance 100% .target "performer" .skill_instant true .buff_ids "ushiro_slash_debuff" "ushiro_slash_debuff_crit" "ushiro_slash_debuff_kill" .on_hit true .on_miss false .has_description false
+
+effect: .name "ushiro_slash_buffs_1" .chance 100% .target "performer" .skill_instant true .buff_ids "ushiro_slash_size_dmgl_1" "ushiro_slash_size_dmgh_1" "ushiro_slash_hp_dmgl_1" "ushiro_slash_hp_dmgh_1".on_hit true .on_miss false 
+effect: .name "ushiro_slash_buffs_2" .chance 100% .target "performer" .skill_instant true .buff_ids "ushiro_slash_size_dmgl_2" "ushiro_slash_size_dmgh_2" "ushiro_slash_hp_dmgl_2" "ushiro_slash_hp_dmgh_2".on_hit true .on_miss false 
+effect: .name "ushiro_slash_buffs_3" .chance 100% .target "performer" .skill_instant true .buff_ids "ushiro_slash_size_dmgl_3" "ushiro_slash_size_dmgh_3" "ushiro_slash_hp_dmgl_3" "ushiro_slash_hp_dmgh_3".on_hit true .on_miss false 
+effect: .name "ushiro_slash_buffs_4" .chance 100% .target "performer" .skill_instant true .buff_ids "ushiro_slash_size_dmgl_4" "ushiro_slash_size_dmgh_4" "ushiro_slash_hp_dmgl_4" "ushiro_slash_hp_dmgh_4".on_hit true .on_miss false 
+effect: .name "ushiro_slash_buffs_5" .chance 100% .target "performer" .skill_instant true .buff_ids "ushiro_slash_size_dmgl_5" "ushiro_slash_size_dmgh_5" "ushiro_slash_hp_dmgl_5" "ushiro_slash_hp_dmgh_5".on_hit true .on_miss false 
+
+effect: .name "ushiro_kick_stun_1" .chance 100% .target "target" .stun 1 .on_hit true .on_miss false .queue true 
+effect: .name "ushiro_kick_stun_2" .chance 110% .target "target" .stun 1 .on_hit true .on_miss false .queue true
+effect: .name "ushiro_kick_stun_3" .chance 120% .target "target" .stun 1 .on_hit true .on_miss false .queue true
+effect: .name "ushiro_kick_stun_4" .chance 130% .target "target" .stun 1 .on_hit true .on_miss false .queue true
+effect: .name "ushiro_kick_stun_5" .chance 140% .target "target" .stun 1 .on_hit true .on_miss false .queue true
+
+effect: .name "ushiro_kick_buff_1" .chance 100% .target "performer" .buff_ids "ushiro_kick_def_1" "ushiro_kick_spd_1" .on_hit true .on_miss true
+effect: .name "ushiro_kick_buff_2" .chance 100% .target "performer" .buff_ids "ushiro_kick_def_2" "ushiro_kick_spd_2" .on_hit true .on_miss true
+effect: .name "ushiro_kick_buff_3" .chance 100% .target "performer" .buff_ids "ushiro_kick_def_3" "ushiro_kick_spd_3" .on_hit true .on_miss true
+effect: .name "ushiro_kick_buff_4" .chance 100% .target "performer" .buff_ids "ushiro_kick_def_4" "ushiro_kick_spd_4" .on_hit true .on_miss true
+effect: .name "ushiro_kick_buff_5" .chance 100% .target "performer" .buff_ids "ushiro_kick_def_5" "ushiro_kick_spd_5" .on_hit true .on_miss true
+
+effect: .name "ushiro_foxfire_debuff_1" .chance 100% .target "target" .buff_ids "ushiro_foxfire_spd_1" .on_hit true .on_miss false
+effect: .name "ushiro_foxfire_debuff_2" .chance 110% .target "target" .buff_ids "ushiro_foxfire_spd_2" .on_hit true .on_miss false
+effect: .name "ushiro_foxfire_debuff_3" .chance 120% .target "target" .buff_ids "ushiro_foxfire_spd_3" .on_hit true .on_miss false
+effect: .name "ushiro_foxfire_debuff_4" .chance 130% .target "target" .buff_ids "ushiro_foxfire_spd_4" .on_hit true .on_miss false
+effect: .name "ushiro_foxfire_debuff_5" .chance 140% .target "target" .buff_ids "ushiro_foxfire_spd_5" .on_hit true .on_miss false
+
+effect: .name "ushiro_foxfire_tag" .chance 500% .target "target" .buff_ids "ushiro_foxfire_tag" .duration 3 .on_hit true .on_miss false
+
+effect: .name "ushiro_foxfire_tooltip" .chance 100% .target "performer" .buff_ids "ushiro_tooltip_foxfire" .on_hit true .on_miss true .skill_instant true  .apply_once true
+
+effect: .name "ushiro_drain_buff" .chance 100% .target "performer" .buff_ids "ushiro_drain_dmgl" "ushiro_drain_dmgh" "ushiro_drain_crit" .duration 1 .duration_type quest_end .on_hit true .on_miss false .buff_source_type bsrc_item
+
+effect: .name "ushiro_drain_heal_1" .chance 100% .target "performer" .heal 3 .on_hit true .on_miss false 
+effect: .name "ushiro_drain_heal_2" .chance 100% .target "performer" .heal 3 .on_hit true .on_miss false 
+effect: .name "ushiro_drain_heal_3" .chance 100% .target "performer" .heal 4 .on_hit true .on_miss false 
+effect: .name "ushiro_drain_heal_4" .chance 100% .target "performer" .heal 4 .on_hit true .on_miss false 
+effect: .name "ushiro_drain_heal_5" .chance 100% .target "performer" .heal 5 .on_hit true .on_miss false
+
+effect: .name "ushiro_drain_instants" .chance 100% .target "performer" .skill_instant true .buff_ids "ushiro_drain_instant_dmgl" "ushiro_drain_instant_dmgh" .on_hit true .on_miss false 
+
+effect: .name "ushiro_drain_crit" .chance 100% .target "performer" .skill_instant true .buff_ids "ushiro_drain_instant" .on_miss true .on_miss true
+
+effect: .name "ushiro_fury_critrec_1" .chance 100% .target "target" .buff_ids "ushiro_fury_critrec_1" .on_hit true .on_miss false
+effect: .name "ushiro_fury_critrec_2" .chance 110% .target "target" .buff_ids "ushiro_fury_critrec_2" .on_hit true .on_miss false
+effect: .name "ushiro_fury_critrec_3" .chance 120% .target "target" .buff_ids "ushiro_fury_critrec_3" .on_hit true .on_miss false
+effect: .name "ushiro_fury_critrec_4" .chance 130% .target "target" .buff_ids "ushiro_fury_critrec_4" .on_hit true .on_miss false
+effect: .name "ushiro_fury_critrec_5" .chance 140% .target "target" .buff_ids "ushiro_fury_critrec_5" .on_hit true .on_miss false
+
+effect: .name "ushiro_fury_damages_1" .chance 100% .target "performer" .skill_instant true .buff_ids "ushiro_fury_blight_dmgl_1" "ushiro_fury_blight_dmgh_1"  "ushiro_fury_bleed_dmgl_1" "ushiro_fury_bleed_dmgh_1"  "ushiro_fury_stun_dmgl_1" "ushiro_fury_stun_dmgh_1"  .on_miss true .on_miss true .has_description false .apply_once true
+effect: .name "ushiro_fury_damages_2" .chance 100% .target "performer" .skill_instant true .buff_ids "ushiro_fury_blight_dmgl_2" "ushiro_fury_blight_dmgh_2"  "ushiro_fury_bleed_dmgl_2" "ushiro_fury_bleed_dmgh_2"  "ushiro_fury_stun_dmgl_2" "ushiro_fury_stun_dmgh_2"  .on_miss true .on_miss true .has_description false .apply_once true
+effect: .name "ushiro_fury_damages_3" .chance 100% .target "performer" .skill_instant true .buff_ids "ushiro_fury_blight_dmgl_3" "ushiro_fury_blight_dmgh_3"  "ushiro_fury_bleed_dmgl_3" "ushiro_fury_bleed_dmgh_3"  "ushiro_fury_stun_dmgl_3" "ushiro_fury_stun_dmgh_3"  .on_miss true .on_miss true .has_description false .apply_once true
+effect: .name "ushiro_fury_damages_4" .chance 100% .target "performer" .skill_instant true .buff_ids "ushiro_fury_blight_dmgl_4" "ushiro_fury_blight_dmgh_4"  "ushiro_fury_bleed_dmgl_4" "ushiro_fury_bleed_dmgh_4"  "ushiro_fury_stun_dmgl_4" "ushiro_fury_stun_dmgh_4"  .on_miss true .on_miss true .has_description false .apply_once true
+effect: .name "ushiro_fury_damages_5" .chance 100% .target "performer" .skill_instant true .buff_ids "ushiro_fury_blight_dmgl_5" "ushiro_fury_blight_dmgh_5"  "ushiro_fury_bleed_dmgl_5" "ushiro_fury_bleed_dmgh_5"  "ushiro_fury_stun_dmgl_5" "ushiro_fury_stun_dmgh_5"  .on_miss true .on_miss true .has_description false .apply_once true
+
+effect: .name "ushiro_fury_tag_1" .chance 100% .target "performer" .skill_instant true .buff_ids "ushiro_fury_tag_dmgl_1" "ushiro_fury_tag_dmgh_1" .on_miss true .on_hit false .apply_once true
+effect: .name "ushiro_fury_tag_2" .chance 100% .target "performer" .skill_instant true .buff_ids "ushiro_fury_tag_dmgl_2" "ushiro_fury_tag_dmgh_2" .on_miss true .on_hit false .apply_once true
+effect: .name "ushiro_fury_tag_3" .chance 100% .target "performer" .skill_instant true .buff_ids "ushiro_fury_tag_dmgl_3" "ushiro_fury_tag_dmgh_3" .on_miss true .on_hit false .apply_once true
+effect: .name "ushiro_fury_tag_4" .chance 100% .target "performer" .skill_instant true .buff_ids "ushiro_fury_tag_dmgl_4" "ushiro_fury_tag_dmgh_4" .on_miss true .on_hit false .apply_once true
+effect: .name "ushiro_fury_tag_5" .chance 100% .target "performer" .skill_instant true .buff_ids "ushiro_fury_tag_dmgl_5" "ushiro_fury_tag_dmgh_5" .on_miss true .on_hit false .apply_once true
+
+effect: .name "ushiro_decimate_tooltip_1" .chance 100% .target "performer" .buff_ids "ushiro_tooltip_decimate_1" .on_hit true .on_miss true .skill_instant true  .apply_once true
+effect: .name "ushiro_decimate_tooltip_2" .chance 100% .target "performer" .buff_ids "ushiro_tooltip_decimate_2" .on_hit true .on_miss true .skill_instant true  .apply_once true
+effect: .name "ushiro_decimate_tooltip_3" .chance 100% .target "performer" .buff_ids "ushiro_tooltip_decimate_3" .on_hit true .on_miss true .skill_instant true  .apply_once true
+effect: .name "ushiro_decimate_tooltip_4" .chance 100% .target "performer" .buff_ids "ushiro_tooltip_decimate_4" .on_hit true .on_miss true .skill_instant true  .apply_once true
+effect: .name "ushiro_decimate_tooltip_5" .chance 100% .target "performer" .buff_ids "ushiro_tooltip_decimate_5" .on_hit true .on_miss true .skill_instant true  .apply_once true
+
+effect: .name "ushiro_decimate_execute_1" .chance 100% .target "performer" .buff_ids "ushiro_decimate_execute_1" .on_hit true .on_miss true .skill_instant true .has_description false  .apply_once true
+effect: .name "ushiro_decimate_execute_2" .chance 100% .target "performer" .buff_ids "ushiro_decimate_execute_2" .on_hit true .on_miss true .skill_instant true .has_description false  .apply_once true
+effect: .name "ushiro_decimate_execute_3" .chance 100% .target "performer" .buff_ids "ushiro_decimate_execute_3" .on_hit true .on_miss true .skill_instant true .has_description false  .apply_once true
+effect: .name "ushiro_decimate_execute_4" .chance 100% .target "performer" .buff_ids "ushiro_decimate_execute_4" .on_hit true .on_miss true .skill_instant true .has_description false  .apply_once true
+effect: .name "ushiro_decimate_execute_5" .chance 100% .target "performer" .buff_ids "ushiro_decimate_execute_5" .on_hit true .on_miss true .skill_instant true .has_description false  .apply_once true
+
+effect: .name "ushiro_decimate_corpses" .target "target" .chance 100% .kill_enemy_types corpse .on_hit true .on_miss false .queue false .can_apply_on_death true
+
+effect: .name "ushiro_fury_tooltip_1" .chance 100% .target "performer" .buff_ids "ushiro_tooltip_fury_1" .on_hit true .on_miss true .skill_instant true .apply_once true
+effect: .name "ushiro_fury_tooltip_2" .chance 100% .target "performer" .buff_ids "ushiro_tooltip_fury_2" .on_hit true .on_miss true .skill_instant true .apply_once true
+effect: .name "ushiro_fury_tooltip_3" .chance 100% .target "performer" .buff_ids "ushiro_tooltip_fury_3" .on_hit true .on_miss true .skill_instant true .apply_once true
+effect: .name "ushiro_fury_tooltip_4" .chance 100% .target "performer" .buff_ids "ushiro_tooltip_fury_4" .on_hit true .on_miss true .skill_instant true .apply_once true
+effect: .name "ushiro_fury_tooltip_5" .chance 100% .target "performer" .buff_ids "ushiro_tooltip_fury_5" .on_hit true .on_miss true .skill_instant true .apply_once true
+
+
+effect: .name "ushiro_transform_bark_human" .chance 33% .target "performer" .bark "ushiro_bark_transform_human" .on_hit true .on_miss false
+effect: .name "ushiro_transform_bark_beast" .chance 33% .target "performer" .bark "ushiro_bark_transform_beast" .on_hit true .on_miss false
+effect: .name "ushiro_drain_bark" .chance 100% .target "performer" .bark "ushiro_bark_drain" .on_hit true .on_miss false
+effect: .name "ushiro_decimate_bark" .chance 100% .target "performer" .bark "ushiro_bark_decimate" .on_hit true .on_miss false
+
+effect: .name "ushiro_trinket_dmg" .chance 50% .target "performer" .health_damage 3 .on_hit true .on_miss false
+
+effect: .name "ushiro_transform_dummy_bleed" .chance 100% .target "performer" .dotBleed 1 .on_miss true .on_hit false .has_description false
+
+effect: .name "ushiro_transform_dummy_poison" .chance 100% .target "performer" .dotPoison 1 .on_miss true .on_hit false .has_description false
+
+effect: .name "Ushiro Orb Buff" .chance 100% .target "target" .buff_ids "ushiro_orb_dmgl" "ushiro_orb_dmgh" .duration 1 .duration_type quest_end .on_miss false .on_hit true .has_description false .buff_source_type bsrc_item
+
+effect: .name "Ushiro Sword Bleed" .chance 120% .target "target" .dotBleed 1 .duration 3 .on_hit true .on_miss false .has_description false
+
+effect: .name "Ushiro Sword Blight" .chance 120% .target "target" .dotPoison 1 .duration 3 .on_miss false .on_hit true .has_description false
+
+effect: .name "Ushiro Sword Tooltip" .chance 100% .target "performer" .buff_ids "ushiro_tooltip_sword" .on_miss false .on_hit true
+
+effect: .name "ushiro_riposte_bleed" .chance 130% .target "target" .dotBleed 2 .duration 3 .on_miss true .on_hit false .has_description false
+
+effect: .name "ushiro_riposte_dmg" .chance 130% .target "performer" .skill_instant true .buff_ids "ushiro_riposte_dmgl" "ushiro_riposte_dmgh" .on_miss true .on_hit false .has_description false
+
+effect: .name "ushiro_riposte_tooltip" .target "performer" .buff_ids "ushiro_riposte_tooltip" "ushiro_riposte_human" "ushiro_riposte_beast" .buff_source_type bsrc_riposte .on_hit true .on_miss false .apply_once true .has_description false
+
+effect: .name "Ushiro Trinket Riposte" .target "performer" .chance 100% .riposte 1 .riposte_on_hit_chance_add 100% .riposte_on_miss_chance_add 100% .on_hit true .on_miss true .duration 3
+
+effect: .name "Ushiro Hat Crit Buff" .target "performer" .buff_ids "ushiro_hat_crit_buff" .on_hit true .on_miss false .duration 1
+
+effect: .name "Ushiro Hat Crit Debuff" .target "performer" .buff_ids "ushiro_hat_crit_debuff" "ushiro_hat_crit_tooltip" .on_hit true .on_miss false
+
+effect: .name "Ushiro Trinket Light Up" .target "global" .torch_increase 5	.on_hit true .on_miss false .apply_once true .queue true
+
+effect: .name "Ushiro Trinket Light Down" .target "global" .torch_decrease 10	.on_hit true .on_miss false .apply_once true .queue true
+
+effect: .name "Ushiro Trinket Stress" .target "performer" .stress 3	.on_hit false .on_miss true .apply_once true .queue true 

@@ -1,0 +1,42 @@
+{	
+   "loot_tables" :
+   [
+      {
+         "id" : "loot_shiping2",
+         "difficulty" : 0,
+         "dungeon" : "",
+         "entries" :
+         [
+			{ "type" : "nothing", "chances" : 0.45, "data" : {  }},
+			{ "type" : "trinket", "chances" : 0.3, "data" : { "rarity" : "5STAR" }},
+			{ "type" : "trinket", "chances" : 0.25, "data" : { "rarity" : "6STAR" }},
+			{ "type" : "trinket", "chances" : 0, "data" : { "rarity" : "SHYNZ" }}
+         ]
+      },
+	  {
+         "id" : "loot_xiezhenji",
+         "difficulty" : 0,
+         "dungeon" : "",
+         "entries" :
+         [
+			{ "type" : "nothing", "chances" : 0.08, "data" : {  }},
+			{ "type" : "item", "chances" : 0.04, "data" : { "type" : "estate", "id" : "xiezhenji", "amount" : 1 }},
+			{ "type" : "item", "chances" : 0.10, "data" : { "type" : "estate", "id" : "xiezhenji1", "amount" : 1 }},
+			{ "type" : "item", "chances" : 0.06, "data" : { "type" : "estate", "id" : "xiezhenji2", "amount" : 1 }},
+			{ "type" : "item", "chances" : 0.04, "data" : { "type" : "estate", "id" : "xiezhenji3", "amount" : 1 }},
+			{ "type" : "item", "chances" : 0.04, "data" : { "type" : "estate", "id" : "xiezhenji4", "amount" : 1 }},
+			{ "type" : "item", "chances" : 0.04, "data" : { "type" : "estate", "id" : "xiezhenji5", "amount" : 1 }},
+			{ "type" : "item", "chances" : 0.06, "data" : { "type" : "estate", "id" : "xiezhenji6", "amount" : 1 }},
+			{ "type" : "item", "chances" : 0.10, "data" : { "type" : "estate", "id" : "xiezhenji7", "amount" : 1 }},
+			{ "type" : "item", "chances" : 0.06, "data" : { "type" : "estate", "id" : "xiezhenji8", "amount" : 1 }},
+			{ "type" : "item", "chances" : 0.06, "data" : { "type" : "estate", "id" : "xiezhenji9", "amount" : 1 }},
+			{ "type" : "item", "chances" : 0.06, "data" : { "type" : "estate", "id" : "xiezhenji10", "amount" : 1 }},
+			{ "type" : "item", "chances" : 0.06, "data" : { "type" : "estate", "id" : "xiezhenji11", "amount" : 1 }},
+			{ "type" : "item", "chances" : 0.04, "data" : { "type" : "estate", "id" : "xiezhenji12", "amount" : 1 }},
+			{ "type" : "item", "chances" : 0.06, "data" : { "type" : "estate", "id" : "xiezhenji13", "amount" : 1 }},
+			{ "type" : "item", "chances" : 0.06, "data" : { "type" : "estate", "id" : "xiezhenji14", "amount" : 1 }},
+			{ "type" : "item", "chances" : 0.04, "data" : { "type" : "estate", "id" : "xiezhenji15", "amount" : 1 }}
+         ]
+      }
+   ]
+}

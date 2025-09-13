@@ -1,0 +1,195 @@
+
+-------------------------------------------------------------------------------
+Parsing project file - E:\KF\NEW_Character\D (26)\project.xml
+Mod Data Directory = E:/KF/NEW_Character/D (26)/
+
+-------------------------------------------------------------------------------
+Processing Map Files files...
+
+-------------------------------------------------------------------------------
+Running Localization...
+Parsing localization/deovolente.string_table.xml
+
+Building Languages
+Exporting .loc2 files
+
+-------------------------------------------------------------------------------
+Searching for preview icon file E:/KF/NEW_Character/D (26)/preview_icon.png...FOUND!
+<UploadMode> - Set to direct_upload
+
+
+-------------------------------------------------------------------------------
+Detected 3 unchanged files
+The following files are unchanged and will be uploaded...
+E:/KF/NEW_Character/D (26)/overlays/poptext_hp_heal_dot.png
+E:/KF/NEW_Character/D (26)/overlays/tray_dot_hp_heal.png
+
+-------------------------------------------------------------------------------
+Modded files...
+
+dlc/580100_crimson_court/features/crimson_court/campaign/town/provision/crimson_court.provision.layout.darkest
+heroes/deovolente/deovolente_A/anim/!!deovolente.sprite.attack_starfall.png
+heroes/deovolente/deovolente_A/anim/deovolente.sprite.afflicted.png
+heroes/deovolente/deovolente_A/anim/deovolente.sprite.attack_dawn.png
+heroes/deovolente/deovolente_A/anim/deovolente.sprite.attack_dusk.png
+heroes/deovolente/deovolente_A/anim/deovolente.sprite.attack_night_fall.png
+heroes/deovolente/deovolente_A/anim/deovolente.sprite.attack_starfall.png
+heroes/deovolente/deovolente_A/anim/deovolente.sprite.attack_wine_of_arrogance.png
+heroes/deovolente/deovolente_A/anim/deovolente.sprite.camp.png
+heroes/deovolente/deovolente_A/anim/deovolente.sprite.combat.png
+heroes/deovolente/deovolente_A/anim/deovolente.sprite.defend.png
+heroes/deovolente/deovolente_A/anim/deovolente.sprite.guardian_fiend.png
+heroes/deovolente/deovolente_A/anim/deovolente.sprite.heroic.png
+heroes/deovolente/deovolente_A/anim/deovolente.sprite.idle.png
+heroes/deovolente/deovolente_A/anim/deovolente.sprite.investigate.png
+heroes/deovolente/deovolente_A/anim/deovolente.sprite.transform_atob.png
+heroes/deovolente/deovolente_A/anim/deovolente.sprite.transform_btoa.png
+heroes/deovolente/deovolente_A/anim/deovolente.sprite.walk.png
+campaign/town/town_event/town_event.image_first_deovolente.png
+heroes/deovolente/anim/deovolente.sprite.afflicted.atlas
+heroes/deovolente/anim/deovolente.sprite.afflicted.skel
+heroes/deovolente/anim/deovolente.sprite.attack_dawn.atlas
+heroes/deovolente/anim/deovolente.sprite.attack_dawn.skel
+heroes/deovolente/anim/deovolente.sprite.attack_dusk.atlas
+heroes/deovolente/anim/deovolente.sprite.attack_dusk.skel
+heroes/deovolente/anim/deovolente.sprite.attack_night_fall.atlas
+heroes/deovolente/anim/deovolente.sprite.attack_night_fall.skel
+heroes/deovolente/anim/deovolente.sprite.attack_starfall-backup.atlas
+heroes/deovolente/anim/deovolente.sprite.attack_starfall-backup.skel
+heroes/deovolente/anim/deovolente.sprite.attack_starfall.atlas
+heroes/deovolente/anim/deovolente.sprite.attack_starfall.skel
+heroes/deovolente/anim/deovolente.sprite.attack_wine_of_arrogance.atlas
+heroes/deovolente/anim/deovolente.sprite.attack_wine_of_arrogance.skel
+heroes/deovolente/anim/deovolente.sprite.camp.atlas
+heroes/deovolente/anim/deovolente.sprite.camp.skel
+heroes/deovolente/anim/deovolente.sprite.combat.atlas
+heroes/deovolente/anim/deovolente.sprite.combat.skel
+heroes/deovolente/anim/deovolente.sprite.defend.atlas
+heroes/deovolente/anim/deovolente.sprite.defend.skel
+heroes/deovolente/anim/deovolente.sprite.guardian_fiend.atlas
+heroes/deovolente/anim/deovolente.sprite.guardian_fiend.skel
+heroes/deovolente/anim/deovolente.sprite.heroic.atlas
+heroes/deovolente/anim/deovolente.sprite.heroic.skel
+heroes/deovolente/anim/deovolente.sprite.idle.atlas
+heroes/deovolente/anim/deovolente.sprite.idle.skel
+heroes/deovolente/anim/deovolente.sprite.investigate.atlas
+heroes/deovolente/anim/deovolente.sprite.investigate.skel
+heroes/deovolente/anim/deovolente.sprite.transform_atob.atlas
+heroes/deovolente/anim/deovolente.sprite.transform_atob.skel
+heroes/deovolente/anim/deovolente.sprite.transform_btoa.atlas
+heroes/deovolente/anim/deovolente.sprite.transform_btoa.skel
+heroes/deovolente/anim/deovolente.sprite.walk.atlas
+heroes/deovolente/anim/deovolente.sprite.walk.skel
+heroes/deovolente/deovolente_A/deovolente_portrait_roster.png
+heroes/deovolente/fx/deovolente.sprite.dawn_fx.atlas
+heroes/deovolente/fx/deovolente.sprite.dawn_fx.png
+heroes/deovolente/fx/deovolente.sprite.dawn_fx.skel
+heroes/deovolente/fx/deovolente.sprite.dusk_fx.atlas
+heroes/deovolente/fx/deovolente.sprite.dusk_fx.png
+heroes/deovolente/fx/deovolente.sprite.dusk_fx.skel
+heroes/deovolente/fx/deovolente.sprite.guardian_fiend_target.atlas
+heroes/deovolente/fx/deovolente.sprite.guardian_fiend_target.png
+heroes/deovolente/fx/deovolente.sprite.guardian_fiend_target.skel
+heroes/deovolente/fx/deovolente.sprite.mark_target.atlas
+heroes/deovolente/fx/deovolente.sprite.mark_target.png
+heroes/deovolente/fx/deovolente.sprite.mark_target.skel
+heroes/deovolente/fx/deovolente.sprite.nightfall_fx.atlas
+heroes/deovolente/fx/deovolente.sprite.nightfall_fx.png
+heroes/deovolente/fx/deovolente.sprite.nightfall_fx.skel
+heroes/deovolente/fx/deovolente.sprite.wine_of_arrogance_fx.atlas
+heroes/deovolente/fx/deovolente.sprite.wine_of_arrogance_fx.png
+heroes/deovolente/fx/deovolente.sprite.wine_of_arrogance_fx.skel
+heroes/deovolente/icons_equip/eqp_armour_0.png
+heroes/deovolente/icons_equip/eqp_armour_1.png
+heroes/deovolente/icons_equip/eqp_armour_2.png
+heroes/deovolente/icons_equip/eqp_armour_3.png
+heroes/deovolente/icons_equip/eqp_armour_4.png
+heroes/deovolente/icons_equip/eqp_weapon_0.png
+heroes/deovolente/icons_equip/eqp_weapon_1.png
+heroes/deovolente/icons_equip/eqp_weapon_2.png
+heroes/deovolente/icons_equip/eqp_weapon_3.png
+heroes/deovolente/icons_equip/eqp_weapon_4.png
+panels/icons_equip/trinket/inv_trinket+Deo_hourglass_of_lifespark.png
+panels/icons_equip/trinket/inv_trinket+Deo_ioun_stone_leadership.png
+panels/icons_equip/trinket/inv_trinket+Deo_ioun_stone_protection.png
+panels/icons_equip/trinket/inv_trinket+Deo_letter_with_fingerprints.png
+panels/icons_equip/trinket/inv_trinket+Deo_ring_of_mind_shielding.png
+panels/icons_equip/trinket/inv_trinket+Deo_saint_Markovias_thighbone.png
+panels/icons_equip/trinket/inv_trinket+Deo_test_tube_with_madness.png
+panels/icons_equip/trinket/inv_trinket+Deo_tome_of_strahd.png
+panels/icons_equip/trinket/inv_trinket+com_Deo_tube_with_madness.png
+raid/camping/skill_icons/camp_skill_chloes_gift.png
+raid/camping/skill_icons/camp_skill_draining_kiss.png
+raid/camping/skill_icons/camp_skill_eldritch_sight.png
+raid/camping/skill_icons/camp_skill_pact_of_the_blade.png
+audio/secondary_banks/hero_deovolente.bank
+campaign/town_events/deovolente.town_events.events.json
+heroes/deovolente/deovolente.ability.eight.png
+heroes/deovolente/deovolente.ability.five.png
+heroes/deovolente/deovolente.ability.four.png
+heroes/deovolente/deovolente.ability.nine.png
+heroes/deovolente/deovolente.ability.one.png
+heroes/deovolente/deovolente.ability.seven.png
+heroes/deovolente/deovolente.ability.six.png
+heroes/deovolente/deovolente.ability.three.png
+heroes/deovolente/deovolente.ability.two.png
+heroes/deovolente/deovolente.art.darkest
+heroes/deovolente/deovolente.info.darkest
+heroes/deovolente/deovolente_guild_header.png
+raid/actor_dot/marksman.actor_dot.json
+raid/camping/deovolente.camping_skills.json
+raid/camping/skill_icons.zip
+scripts/layout/marksman.popup_text.layout.darkest
+shared/buffs/deovolente.buffs.json
+shared/buffs/deovolente.quirks.buffs.json
+shared/buffs/deovolente.trait.buffs.json
+shared/buffs/deovolente_trinkets.buffs.json
+shared/quirk/deovolente.quirk_act_outs.json
+shared/quirk/deovolente.quirk_library.json
+shared/trait/deovolente.trait_library.json
+upgrades/heroes/deovolente.upgrades.json
+audio/deovolente.campaign.guid_overrides.json
+audio/deovolente.campaign.load_order.json
+effects/deovolente.effects.darkest
+effects/trinkets_deovolente.effects.darkest
+localization/2200558948_english.loc2
+localization/2200558948_french.loc2
+localization/2200558948_koreana.loc2
+localization/2200558948_russian.loc2
+localization/2200558948_schinese.loc2
+localization/2200558948_spanish.loc2
+localization/2200558948_tchinese.loc2
+localization/deovolente.string_table.xml
+localization/missing_files.txt
+loot/marksman_overrides.loot.json
+overlays/poptext_damage_reflect.png
+overlays/poptext_health_damage_block.png
+overlays/poptext_health_damage_block_onset.png
+overlays/poptext_shuffle_dot.png
+overlays/poptext_shuffle_dot_resist.png
+overlays/poptext_vampire_resist.png
+overlays/tray_dot_shuffle.png
+overlays/tray_health_damage_block.png
+overlays/tray_quirk.disease_vampire_blood_lust.png
+overlays/tray_quirk.disease_vampire_crave.png
+overlays/tray_quirk.disease_vampire_passive.png
+overlays/tray_quirk.disease_vampire_wasting.png
+trinkets/com.rarities.trinkets.json
+trinkets/crimson_court.rarities.trinkets.json
+trinkets/deovolente.entries.trinkets.json
+trinkets/deovolente.sets.trinkets.json
+upgrades/deovolente.upgrades.json
+Test upload New.lnk
+modfiles.txt
+preview_icon.png
+project.xml
+
+Submitting....Saving project file E:\KF\NEW_Character\D (26)\project.xml
+
+
+-------------------------------------------------------------------------------
+Please visit
+http://steamcommunity.com/sharedfiles/workshoplegalagreement
+and hit accept before attempting to upload.
+
+

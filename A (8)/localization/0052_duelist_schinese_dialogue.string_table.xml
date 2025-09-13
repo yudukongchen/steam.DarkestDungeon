@@ -1,0 +1,419 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+  <language id="schinese">
+ 
+	<!--name and flavor texts-->
+	
+	<entry id="hero_class_name_duelist"><![CDATA[决斗者]]></entry>
+	<entry id="action_verbose_body_guild_duelist"><![CDATA[她已经磨练了自己的技能，使自己变得像刀尖般锋利，并渴望变得更强大。]]></entry>
+    <entry id="action_verbose_body_blacksmith_duelist"><![CDATA[许多英雄更关注他们的武器，而不是他们的盔甲。她是一个例外。她不让我碰她的头盔，宁愿自己维护。她的护甲提供很少的保护，但比长袍更好，比重甲更灵活。]]></entry>
+    <entry id="action_verbose_body_camping_trainer_duelist"><![CDATA[对复仇的强烈渴望使她的头脑变得锋利如剑，她仍然记得如何从练习中脱颖而出。]]></entry>	
+
+	<!--combat and camping skills-->
+	
+	<entry id="combat_skill_name_duelist_move"><![CDATA[移动]]></entry>
+    <entry id="combat_skill_name_duelist_lunge"><![CDATA[猛刺]]></entry>
+	<entry id="combat_skill_name_duelist_feint"><![CDATA[佯攻]]></entry>
+    <entry id="combat_skill_name_duelist_disarm"><![CDATA[缴械]]></entry>
+    <entry id="combat_skill_name_duelist_slice"><![CDATA[切削]]></entry>
+    <entry id="combat_skill_name_duelist_backpedal_blow"><![CDATA[后撤]]></entry>
+    <entry id="combat_skill_name_duelist_on_guard"><![CDATA[警惕]]></entry>
+    <entry id="combat_skill_name_duelist_come_at_me"><![CDATA[挑衅]]></entry>
+	
+    <entry id="upgrade_tree_name_duelist.lunge"><![CDATA[猛刺]]></entry>
+    <entry id="upgrade_tree_name_duelist.feint"><![CDATA[佯攻]]></entry>
+    <entry id="upgrade_tree_name_duelist.disarm"><![CDATA[缴械]]></entry>    
+    <entry id="upgrade_tree_name_duelist.slice"><![CDATA[切削]]></entry>
+    <entry id="upgrade_tree_name_duelist.backpedal_blow"><![CDATA[后撤]]></entry>
+    <entry id="upgrade_tree_name_duelist.on_guard"><![CDATA[警惕]]></entry>
+    <entry id="upgrade_tree_name_duelist.come_at_me"><![CDATA[挑衅]]></entry>
+
+    <entry id="camping_skill_name_duelistcamp1"><![CDATA[铭记亡者]]></entry>
+    <entry id="camping_skill_name_duelistcamp2"><![CDATA[决斗练习]]></entry>
+    <entry id="camping_skill_name_duelistcamp3"><![CDATA[野心勃勃]]></entry>
+    <entry id="camping_skill_name_duelistcamp4"><![CDATA[死亡之舞]]></entry>
+	
+	<!--equipments-->
+	
+	<entry id="duelist_weapon_0"><![CDATA[劣质刺剑]]></entry>
+    <entry id="duelist_weapon_1"><![CDATA[合适刺剑]]></entry>
+    <entry id="duelist_weapon_2"><![CDATA[平衡刺剑]]></entry>
+    <entry id="duelist_weapon_3"><![CDATA[凶狠刺剑]]></entry>
+    <entry id="duelist_weapon_4"><![CDATA[“复仇者”]]></entry>
+    <entry id="upgrade_tree_name_duelist.weapon"><![CDATA[刺剑]]></entry>
+
+    <entry id="duelist_armour_0"><![CDATA[改款长袍]]></entry>
+    <entry id="duelist_armour_1"><![CDATA[礼仪轻甲]]></entry>
+    <entry id="duelist_armour_2"><![CDATA[钎焊火盆]]></entry>
+    <entry id="duelist_armour_3"><![CDATA[舞动礼服]]></entry>
+    <entry id="duelist_armour_4"><![CDATA[“线框”]]></entry>
+    <entry id="upgrade_tree_name_duelist.armour"><![CDATA[布制护甲]]></entry>
+
+	<!--trinkets-->
+	
+	<entry id="str_inventory_title_trinketduelist_sheath"><![CDATA[崇高之鞘]]></entry>
+	<entry id="str_inventory_title_trinketduelist_light_guard"><![CDATA[轻型护手]]></entry>
+	<entry id="str_inventory_title_trinketduelist_boots"><![CDATA[伏击靴]]></entry>
+	<entry id="str_inventory_title_trinketduelist_polish"><![CDATA[装甲抛光剂]]></entry>
+	<entry id="str_inventory_title_trinketduelist_heavy_guard"><![CDATA[重型护手]]></entry>
+	<entry id="str_inventory_set_title_cc_duelist"><![CDATA["我配不上它"]]></entry>
+	<entry id="str_inventory_title_trinketduelist_ribbon2"><![CDATA[“第二名”的丝带]]></entry>
+	<entry id="str_inventory_title_trinketduelist_ribbon1"><![CDATA[“第一名”的丝带]]></entry>
+	<entry id="str_inventory_title_trinketduelist_reflective_guard"><![CDATA[反光护手]]></entry>
+	<entry id="str_inventory_title_trinketduelist_ninja"><![CDATA[忍者指令]]></entry>
+	
+	<!--tooltips-->
+	
+	<entry id="buff_rule_data_tooltip_stealth"><![CDATA[当敌人{colour_start|stealth}潜行{colour_end}时]]></entry>
+	<entry id="buff_rule_data_tooltip_come_at_me"><![CDATA[挑衅]]></entry>
+	<entry id="trinket_was_hit_additional_effects"><![CDATA[被命中: ]]></entry>
+	
+	<!--miscellaneous barks-->
+	
+  <entry id="duelist+str_bark_encourage"><![CDATA[我们的祖先会感到骄傲。]]></entry>
+  <entry id="duelist+str_bark_encourage"><![CDATA[你会让他们失望吗?]]></entry>
+  <entry id="duelist+str_bark_encourage"><![CDATA[如果我们停在这里，那些倒下的人会说什么?]]></entry>
+  <entry id="duelist+str_bark_first_aid"><![CDATA[我见过更糟的是……我给你包扎一下。]]></entry>
+  <entry id="duelist+str_bark_first_aid"><![CDATA[来，我来帮你包扎一下。]]></entry>
+  <entry id="duelist+str_bark_pep_talk"><![CDATA[团结起来，我们会更加强大。]]></entry>
+  <entry id="duelist+str_bark_pep_talk"><![CDATA[我们需要继续前进。]]></entry>
+  <entry id="duelist+str_bark_pep_talk"><![CDATA[我们将势不可挡。]]></entry>
+
+  <entry id="duelist+str_bark_duelistcamp1"><![CDATA[…如果他处在我的位置，他会怎么做?]]></entry>
+  <entry id="duelist+str_bark_duelistcamp1"><![CDATA[我不能让他们失望。]]></entry>
+  <entry id="duelist+str_bark_duelistcamp2"><![CDATA[我们来打一拳，看看能不能让血液流动起来。]]></entry>
+  <entry id="duelist+str_bark_duelistcamp2"><![CDATA[好吧，我不会打你的，但是试着阻止你。]]></entry>
+  <entry id="duelist+str_bark_duelistcamp3"><![CDATA[我可以做得更好。]]></entry>
+  <entry id="duelist+str_bark_duelistcamp3"><![CDATA[我可以做得更好。]]></entry>
+  <entry id="duelist+str_bark_duelistcamp4"><![CDATA[荣耀或死亡。]]></entry>
+  <entry id="duelist+str_bark_duelistcamp4"><![CDATA[我要报仇雪恨，不然就死定了。]]></entry>
+
+  <entry id="duelist+str_critbyhero"><![CDATA[完美执行!]]></entry>
+  <entry id="duelist+str_critbyhero"><![CDATA[另一个优秀的打击!]]></entry>
+  <entry id="duelist+str_critbyhero"><![CDATA[这是给你的!]]></entry>
+  <entry id="duelist+str_combat_wastingtime"><![CDATA[我们正在失去阵地!结束这快!]]></entry>
+  <entry id="duelist+str_combat_knockback"><![CDATA[有时候，你必须做出一点让步。]]></entry>
+  <entry id="duelist+str_combat_knockback"><![CDATA[太多的力量!]]></entry>
+  <entry id="duelist+str_bark_bigwound"><![CDATA[这支舞还没结束呢!]]></entry>
+  <entry id="duelist+str_bark_bigwound_ally"><![CDATA[稳定!]]></entry>
+  <entry id="duelist+str_bark_deathsdoor"><![CDATA[我在悬崖边上!]]></entry>
+  <entry id="duelist+str_bark_deathsdoor"><![CDATA[时间。出现。跳舞。]]></entry>
+  <entry id="duelist+str_bark_deathsdoor"><![CDATA[治愈我!]]></entry>
+  <entry id="duelist+str_heart_attack"><![CDATA[我不能……他可以,]]></entry>
+
+  <entry id="duelist+str_monster_user_selected_targets_kill_pill"><![CDATA[复仇是我的!]]></entry>
+  <entry id="duelist+str_monster_attack_unholy_curse"><![CDATA[不!我必须为他们报仇!我必须!]]></entry>
+	
+	<!--virtue barks-->
+	
+  <entry id="duelist+str_virtued_stalwart"><![CDATA[你所有的打击都是无力的。可悲。]]></entry>
+  <entry id="duelist+str_virtued_stalwart"><![CDATA[如果你打不到我，你要怎么杀我?]]></entry>
+  <entry id="duelist+str_virtued_courageous"><![CDATA[我们必须获胜!带上我!]]></entry>
+  <entry id="duelist+str_virtued_courageous"><![CDATA[我们不能让他们活下去!投入战斗!]]></entry>
+  <entry id="duelist+str_virtued_courageous"><![CDATA[荣耀或死亡!]]></entry>
+  <entry id="duelist+str_virtued_focused"><![CDATA[不。不。我不想让他失望。]]></entry>
+  <entry id="duelist+str_virtued_focused"><![CDATA[嗯。看来你有点兴奋啊。嗯,所以。做的。我。]]></entry>
+  <entry id="duelist+str_virtued_focused"><![CDATA[我明白了。]]></entry>
+  <entry id="duelist+str_virtued_powerful"><![CDATA[是时候反击了。你听到了吗?]]></entry>
+  <entry id="duelist+str_virtued_powerful"><![CDATA[释放你内心的力量!]]></entry>
+  <entry id="duelist+str_virtued_vigorous"><![CDATA[*吸气* 是时候跳舞了.]]></entry>
+
+  <entry id="duelist+str_stress_heal_self_stalwart"><![CDATA[这是给你的。]]></entry>
+  <entry id="duelist+str_stress_heal_self_stalwart"><![CDATA[我不求荣耀，只求复仇。]]></entry>
+  <entry id="duelist+str_stress_heal_self_stalwart"><![CDATA[嗯。]]></entry>
+  <entry id="duelist+str_stress_heal_party_courageous"><![CDATA[冲锋！]]></entry>
+  <entry id="duelist+str_stress_heal_party_courageous"><![CDATA[向胜利前进!]]></entry>
+  <entry id="duelist+str_stress_heal_party_courageous"><![CDATA[现在在一起!]]></entry>
+  <entry id="duelist+str_buff_random_party_member_focused"><![CDATA[在那里!一个缺口!干掉它!]]></entry>
+  <entry id="duelist+str_buff_random_party_member_focused"><![CDATA[看!你看到了吗?]]></entry>
+  <entry id="duelist+str_buff_random_party_member_focused"><![CDATA[快!打那!]]></entry>
+  <entry id="duelist+str_buff_party_powerful"><![CDATA[在这里集会!我吧!]]></entry>
+  <entry id="duelist+str_buff_party_powerful"><![CDATA[快点!现在动手!]]></entry>
+  <entry id="duelist+str_buff_party_powerful"><![CDATA[压倒他们，我们就赢了!]]></entry>
+  <entry id="duelist+str_heal_self_vigorous"><![CDATA[我能感觉到我的血液在沸腾!]]></entry>
+  <entry id="duelist+str_heal_self_vigorous"><![CDATA[是时候行动起来了!]]></entry>
+  <entry id="duelist+str_heal_self_vigorous"><![CDATA[你能感觉到节奏吗?战鼓在行进中。]]></entry>
+
+	<!--affliction barks-->
+
+  <entry id="duelist+str_heart_attack_fearful"><![CDATA[不,不是我]]></entry>
+  <entry id="duelist+str_heart_attack_paranoid"><![CDATA[你们都想要-]]></entry>
+  <entry id="duelist+str_heart_attack_masochistic"><![CDATA[杀了我-]]></entry>
+  <entry id="duelist+str_heart_attack_abusive"><![CDATA[你们所有人都辜负了他，我会]]></entry>
+  <entry id="duelist+str_heart_attack_selfish"><![CDATA[是我的荣耀!]]></entry>
+  <entry id="duelist+str_heart_attack_depressed"><![CDATA[如果我不能为他报仇，就没有必要再继续下去了。]]></entry>
+  <entry id="duelist+str_heart_attack_irrational"><![CDATA[你明白我的意思!]]></entry>
+
+  <entry id="duelist+str_afflicted_fearful"><![CDATA[我不够好!选别人!]]></entry>
+  <entry id="duelist+str_afflicted_fearful"><![CDATA[我再也受不了了!为什么非得是我!]]></entry>
+  <entry id="duelist+str_afflicted_fearful"><![CDATA[另一个!带走我的舵!]]></entry>
+  <entry id="duelist+str_afflicted_paranoid"><![CDATA[你们都是凶手的同伙!]]></entry>
+  <entry id="duelist+str_afflicted_paranoid"><![CDATA[你是个怪物!]]></entry>
+  <entry id="duelist+str_afflicted_masochistic"><![CDATA[死亡……我渴望你!]]></entry>
+  <entry id="duelist+str_afflicted_masochistic"><![CDATA[这将是我最后一场比赛!我发誓!]]></entry>
+  <entry id="duelist+str_afflicted_masochistic"><![CDATA[跳舞或死亡!是时候!]]></entry>
+  <entry id="duelist+str_afflicted_abusive"><![CDATA[你!你们所有的人!开始努力吧!]]></entry>
+  <entry id="duelist+str_afflicted_abusive"><![CDATA[尽你的本分，不然我就把你踢出去。]]></entry>
+  <entry id="duelist+str_afflicted_selfish"><![CDATA[所有的荣耀都将属于我!别挡我的道]]></entry>
+  <entry id="duelist+str_afflicted_selfish"><![CDATA[给我的荣耀!我想有些金子也不错。]]></entry>
+  <entry id="duelist+str_afflicted_depressed"><![CDATA[它可以…我赢不了?]]></entry>
+  <entry id="duelist+str_afflicted_depressed"><![CDATA[不。。。复仇？？]]></entry>
+  <entry id="duelist+str_afflicted_irrational"><![CDATA[好吧。我集中。我要赢了。第一名和我的一样好!]]></entry>
+
+  <entry id="duelist+str_bark_stress_fearful"><![CDATA[无能!失败，我们中的大多数!]]></entry>
+  <entry id="duelist+str_bark_stress_fearful"><![CDATA[哦,胜利!要是……]]></entry>
+  <entry id="duelist+str_bark_stress_paranoid"><![CDATA[你!你做到了，是不是!?]]></entry>
+  <entry id="duelist+str_bark_stress_paranoid"><![CDATA[你才是有罪的一方!]]></entry>
+  <entry id="duelist+str_bark_stress_masochistic"><![CDATA[我该死。带我!]]></entry>
+  <entry id="duelist+str_bark_stress_abusive"><![CDATA[你!你没有尽你的本分!]]></entry>
+  <entry id="duelist+str_bark_stress_abusive"><![CDATA[快上车，不然我就宰了你!]]></entry>
+  <entry id="duelist+str_bark_stress_selfish"><![CDATA[别挡我的路。]]></entry>
+  <entry id="duelist+str_bark_stress_selfish"><![CDATA[让我跟你直说一件事——他们是我来杀的。]]></entry>
+  <entry id="duelist+str_bark_stress_selfish"><![CDATA[迷路。我不需要你。]]></entry>
+  <entry id="duelist+str_bark_stress_depressed"><![CDATA[这是我们应得的命运。]]></entry>
+  <entry id="duelist+str_bark_stress_depressed"><![CDATA[我们都被诅咒了!]]></entry>
+  <entry id="duelist+str_bark_stress_irrational"><![CDATA[什么?在哪里?什么! ?]]></entry>
+  <entry id="duelist+str_bark_stress_irrational"><![CDATA[我能赢!等等，我在哪儿?!]]></entry>
+  <entry id="duelist+str_bark_stress_irrational"><![CDATA[第一名和我的一样好!]]></entry>
+
+  <entry id="duelist+str_change_pos_back_fearful"><![CDATA[不!拿另一个去!]]></entry>
+  <entry id="duelist+str_change_pos_back_fearful"><![CDATA[我不…我不能!]]></entry>
+  <entry id="duelist+str_change_pos_back_paranoid"><![CDATA[只是…让我喘口气……]]></entry>
+  <entry id="duelist+str_change_pos_back_paranoid"><![CDATA[看!在那里!]]></entry>
+  <entry id="duelist+str_change_pos_fwd_masochistic"><![CDATA[带上我!]]></entry>
+  <entry id="duelist+str_change_pos_fwd_masochistic"><![CDATA[你的剑在召唤我，我必须带着它!]]></entry>
+  <entry id="duelist+str_change_pos_fwd_irrational"><![CDATA[哈!第一名是我的!]]></entry>
+  <entry id="duelist+str_change_pos_fwd_irrational"><![CDATA[没想到你会输这么多!]]></entry>
+  <entry id="duelist+str_change_pos_fwd_irrational"><![CDATA[作为一个所谓的决斗者，你在这里已经让步很多了!]]></entry>
+  <entry id="duelist+str_change_pos_back_irrational"><![CDATA[哈!轻松地躲过了!]]></entry>
+  <entry id="duelist+str_change_pos_back_irrational"><![CDATA[我承认，这是一个很好的打击!]]></entry>
+  <entry id="duelist+str_change_pos_fwd_depressed"><![CDATA[我们不可能胜利了，结束吧。]]></entry>
+  <entry id="duelist+str_change_pos_fwd_depressed"><![CDATA[拜托了，结束吧。]]></entry>
+  <entry id="duelist+str_change_pos_fwd_depressed"><![CDATA[快点！让我们灭亡！]]></entry>
+  <entry id="duelist+str_change_pos_back_depressed"><![CDATA[我不。这一点用都没有。我必须走了。]]></entry>
+  <entry id="duelist+str_change_pos_back_depressed"><![CDATA[我们得走了。这没有任何作用]]></entry>
+  <entry id="duelist+str_change_pos_fwd_selfish"><![CDATA[为我带来荣耀!]]></entry>
+  <entry id="duelist+str_change_pos_fwd_selfish"><![CDATA[让大家知道，我才是真正的胜利者。]]></entry>
+  <entry id="duelist+str_change_pos_back_selfish"><![CDATA[去死吧，这样我才能拿走你的东西!]]></entry>
+
+  <entry id="duelist+str_ignore_command_fearful"><![CDATA[我不值得!]]></entry>
+  <entry id="duelist+str_ignore_command_fearful"><![CDATA[选择一个人更好!]]></entry>
+  <entry id="duelist+str_ignore_command_paranoid"><![CDATA[不!你做到了!]]></entry>
+  <entry id="duelist+str_ignore_command_paranoid"><![CDATA[我不会帮助这些叛徒!]]></entry>
+  <entry id="duelist+str_ignore_command_paranoid"><![CDATA[我不会让一个叛徒来告诉我该怎么做!]]></entry>
+  <entry id="duelist+str_ignore_command_selfish"><![CDATA[不!你只想要我的荣耀!]]></entry>
+  <entry id="duelist+str_ignore_command_selfish"><![CDATA[我不会把我的剑给这些软弱的人!]]></entry>
+  <entry id="duelist+str_ignore_command_depressed"><![CDATA[何苦呢?]]></entry>
+  <entry id="duelist+str_ignore_command_depressed"><![CDATA[啊。]]></entry>
+  <entry id="duelist+str_ignore_command_irrational"><![CDATA[第一名是我的!]]></entry>
+  <entry id="duelist+str_ignore_command_irrational"><![CDATA[第二名就是最大的输家！]]></entry>
+
+  <entry id="duelist+str_random_command_paranoid"><![CDATA[不!我一个人比较好!]]></entry>
+  <entry id="duelist+str_random_command_paranoid"><![CDATA[我不会让一个叛徒来告诉我该怎么做!]]></entry>
+  <entry id="duelist+str_random_command_masochistic"><![CDATA[血!血!]]></entry>
+  <entry id="duelist+str_random_command_masochistic"><![CDATA[荣耀和死亡!]]></entry>
+  <entry id="duelist+str_random_command_abusive"><![CDATA[全力以赴!]]></entry>
+  <entry id="duelist+str_random_command_abusive"><![CDATA[努力工作!]]></entry>
+  <entry id="duelist+str_random_command_selfish"><![CDATA[荣耀!死亡!荣誉!]]></entry>
+  <entry id="duelist+str_random_command_selfish"><![CDATA[血!以我的名义洒出去!]]></entry>
+  <entry id="duelist+str_random_command_depressed"><![CDATA[哼。]]></entry>
+  <entry id="duelist+str_random_command_irrational"><![CDATA[第一名是我的!]]></entry>
+  <entry id="duelist+str_random_command_irrational"><![CDATA[第二名就是最大的输家！]]></entry>
+
+  <entry id="duelist+str_bark_stress_camp_fearful"><![CDATA[我们已经输了，怎么能赢呢?]]></entry>
+  <entry id="duelist+str_bark_stress_camp_fearful"><![CDATA[你应该找个比我更好的盟友。]]></entry>
+  <entry id="duelist+str_bark_stress_camp_fearful"><![CDATA[我很抱歉。我不够好。]]></entry>
+  <entry id="duelist+str_bark_stress_camp_paranoid"><![CDATA[你们都是叛徒。]]></entry>
+  <entry id="duelist+str_bark_stress_camp_masochistic"><![CDATA[我寻求死亡。带我去，我就饶你一命。]]></entry>
+  <entry id="duelist+str_bark_stress_camp_masochistic"><![CDATA[起,荣耀。更重要的是死亡]]></entry>
+  <entry id="duelist+str_bark_stress_camp_abusive"><![CDATA[我跟你直说了吧。再努力点，不然我杀了你。]]></entry>
+  <entry id="duelist+str_bark_stress_camp_abusive"><![CDATA[如果你不好好表现，我就杀了你。]]></entry>
+  <entry id="duelist+str_bark_stress_camp_selfish"><![CDATA[离我远点，不然就跟大家一起死。]]></entry>
+  <entry id="duelist+str_bark_stress_camp_selfish"><![CDATA[所有的荣耀都属于我。如果你知道什么对你有好处，就离我远点。]]></entry>
+  <entry id="duelist+str_bark_stress_camp_depressed"><![CDATA[我们没有希望了。没有胜利的机会。]]></entry>
+  <entry id="duelist+str_bark_stress_camp_depressed"><![CDATA[等待我们的只有死亡。]]></entry>
+  <entry id="duelist+str_bark_stress_camp_irrational"><![CDATA[我的奖品呢?有人答应给我奖品!]]></entry>
+  <entry id="duelist+str_bark_stress_camp_irrational"><![CDATA[我是决斗冠军。想挑战我吗?]]></entry>
+
+  <entry id="duelist+str_mark_self_masochistic"><![CDATA[带我!]]></entry>
+  <entry id="duelist+str_mark_self_masochistic"><![CDATA[在这里,我将帮助!]]></entry>
+  <entry id="duelist+str_mark_self_depressed"><![CDATA[在这里。]]></entry>
+  <entry id="duelist+str_mark_self_depressed"><![CDATA[我在这里!]]></entry>
+  <entry id="duelist+str_mark_self_irrational"><![CDATA[傻瓜!]]></entry>
+  <entry id="duelist+str_mark_self_irrational"><![CDATA[让我们看看你能不能反击!]]></entry>
+  <entry id="duelist+str_mark_self_irrational"><![CDATA[不给观众们表演一下我是赢不了的!]]></entry>
+
+  <entry id="duelist+str_attack_friendly_paranoid"><![CDATA[你做到了!]]></entry>
+  <entry id="duelist+str_attack_friendly_paranoid"><![CDATA[这是你!]]></entry>
+  <entry id="duelist+str_attack_friendly_abusive"><![CDATA[尊重逝者!]]></entry>
+  <entry id="duelist+str_attack_friendly_abusive"><![CDATA[表现出一些尊重!]]></entry>
+  <entry id="duelist+str_attack_friendly_abusive"><![CDATA[努力工作!]]></entry>
+  <entry id="duelist+str_attack_friendly_irrational"><![CDATA[轻松的一击!第一名是我的!]]></entry>
+  <entry id="duelist+str_attack_friendly_irrational"><![CDATA[你输了!]]></entry>
+  <entry id="duelist+str_attack_friendly_irrational"><![CDATA[头!这意味着我赢了，对吧?]]></entry>
+
+  <entry id="duelist+str_attack_self_masochistic"><![CDATA[如果你不杀了我，那我来!]]></entry>
+  <entry id="duelist+str_attack_self_depressed"><![CDATA[我们不能指望为他报仇。何苦呢?]]></entry>
+  <entry id="duelist+str_attack_self_depressed"><![CDATA[为什么我们要坚持下去?战争已经输了。]]></entry>
+  <entry id="duelist+str_attack_self_irrational"><![CDATA[干得好!漂亮的一击!]]></entry>
+  <entry id="duelist+str_attack_self_irrational"><![CDATA[我不会让那一击拖住我的!第一名是我的!]]></entry>
+
+  <entry id="duelist+str_block_combat_retreat_paranoid"><![CDATA[不!如果你都不帮我，我为什么要帮你!?]]></entry>
+  <entry id="duelist+str_block_combat_retreat_depressed"><![CDATA[我们必须继续战斗。荣耀或死亡。]]></entry>
+  <entry id="duelist+str_block_combat_retreat_masochistic"><![CDATA[我不会让你夺走我的救赎!]]></entry>
+  <entry id="duelist+str_block_combat_retreat_irrational"><![CDATA[我为什么要放弃?我就要赢了!]]></entry>
+  <entry id="duelist+str_block_combat_retreat_irrational"><![CDATA[不，我一定要赢!]]></entry>
+  <entry id="duelist+str_block_combat_retreat_irrational"><![CDATA[什么?投降?在决斗中? !]]></entry>
+
+  <entry id="duelist+str_comment_self_hit_fearful"><![CDATA[离远点!]]></entry>
+  <entry id="duelist+str_comment_self_hit_fearful"><![CDATA[回来！你!]]></entry>
+  <entry id="duelist+str_comment_self_hit_paranoid"><![CDATA[回来！你!]]></entry>
+  <entry id="duelist+str_comment_self_hit_paranoid"><![CDATA[离远点!]]></entry>
+  <entry id="duelist+str_comment_self_hit_selfish"><![CDATA[哈!所有的荣耀都是我的!]]></entry>
+  <entry id="duelist+str_comment_self_hit_selfish"><![CDATA[更多的血吗?更多的荣耀!]]></entry>
+  <entry id="duelist+str_comment_self_hit_masochistic"><![CDATA[更多。更多!]]></entry>
+  <entry id="duelist+str_comment_self_hit_masochistic"><![CDATA[再给我点痛苦!]]></entry>
+  <entry id="duelist+str_comment_self_hit_masochistic"><![CDATA[结束我!]]></entry>
+  <entry id="duelist+str_comment_self_hit_irrational"><![CDATA[不!我不能再丢多少分了……]]></entry>
+
+  <entry id="duelist+str_comment_self_missed_fearful"><![CDATA[至少我做到了…]]></entry>
+  <entry id="duelist+str_comment_self_missed_fearful"><![CDATA[我无法避免更多的打击!]]></entry>
+  <entry id="duelist+str_comment_self_missed_paranoid"><![CDATA[是你让他们这么做的!]]></entry>
+  <entry id="duelist+str_comment_self_missed_masochistic"><![CDATA[可悲。再试一次!]]></entry>
+  <entry id="duelist+str_comment_self_missed_masochistic"><![CDATA[请再试一次!]]></entry>
+  <entry id="duelist+str_comment_self_missed_irrational"><![CDATA[哈!你凭这样拙劣的罢工怎么能指望赢?]]></entry>
+  <entry id="duelist+str_comment_self_missed_irrational"><![CDATA[第一名就要归我了!]]></entry>
+
+  <entry id="duelist+str_comment_ally_attack_hit_selfish"><![CDATA[不!那是我的一击!]]></entry>
+  <entry id="duelist+str_comment_ally_attack_hit_selfish"><![CDATA[我——我们——活该!]]></entry>
+  <entry id="duelist+str_comment_ally_attack_hit_selfish"><![CDATA[不!小偷!]]></entry>
+  <entry id="duelist+str_comment_ally_attack_hit_abusive"><![CDATA[终于有人做了点贡献了!]]></entry>
+  <entry id="duelist+str_comment_ally_attack_hit_abusive"><![CDATA[也许终于有人能尽自己的一份力了!]]></entry>
+  <entry id="duelist+str_comment_ally_attack_hit_irrational"><![CDATA[什么? !不,那是作弊!]]></entry>
+  <entry id="duelist+str_comment_ally_attack_hit_irrational"><![CDATA[停止欺骗!我凭自己的能力就能赢!]]></entry>
+  <entry id="duelist+str_comment_ally_attack_missed_fearful"><![CDATA[我一文不值，周围都是些无能的人!]]></entry>
+  <entry id="duelist+str_comment_ally_attack_missed_fearful"><![CDATA[我是个失败者，周围全是蠢货!]]></entry>
+  <entry id="duelist+str_comment_ally_attack_missed_paranoid"><![CDATA[你是故意的!]]></entry>
+  <entry id="duelist+str_comment_ally_attack_missed_paranoid"><![CDATA[你在和他们一起工作!]]></entry>
+  <entry id="duelist+str_comment_ally_attack_missed_abusive"><![CDATA[(叹气)在我不得不杀了你之前，请开始尽你的本分吧。]]></entry>
+  <entry id="duelist+str_comment_ally_attack_missed_abusive"><![CDATA[拉紧你的重量，不然我就拧断你的头!]]></entry>
+  <entry id="duelist+str_comment_ally_attack_missed_selfish"><![CDATA[好!荣耀归我!]]></entry>
+  <entry id="duelist+str_comment_ally_attack_missed_selfish"><![CDATA[给我更多!]]></entry>
+
+  <entry id="duelist+str_comment_ally_hit_fearful"><![CDATA[好!让他们回来了!离我远点!]]></entry>
+  <entry id="duelist+str_comment_ally_hit_fearful"><![CDATA[分散他们的注意力，我去求救!]]></entry>
+  <entry id="duelist+str_comment_ally_hit_masochistic"><![CDATA[不!打我!]]></entry>
+  <entry id="duelist+str_comment_ally_hit_masochistic"><![CDATA[不!你错过了我!]]></entry>
+  <entry id="duelist+str_comment_ally_hit_abusive"><![CDATA[也许终于有人能尽自己的一份力了!]]></entry>
+  <entry id="duelist+str_comment_ally_hit_abusive"><![CDATA[至少你是肉盾…]]></entry>
+  <entry id="duelist+str_comment_ally_hit_irrational"><![CDATA[你为什么要攻击人群!]]></entry>
+  <entry id="duelist+str_comment_ally_hit_irrational"><![CDATA[这意味着我赢了，对吧?]]></entry>
+  <entry id="duelist+str_comment_ally_missed_fearful"><![CDATA[太好了，连敌人都不如我们!]]></entry>
+  <entry id="duelist+str_comment_ally_missed_paranoid"><![CDATA[他们是故意的!]]></entry>
+  <entry id="duelist+str_comment_ally_missed_paranoid"><![CDATA[你在和他们一起工作!]]></entry>
+  <entry id="duelist+str_comment_ally_missed_paranoid"><![CDATA[看!叛徒!]]></entry>
+  <entry id="duelist+str_comment_ally_missed_irrational"><![CDATA[你为什么要攻击人群!]]></entry>
+  <entry id="duelist+str_comment_ally_missed_irrational"><![CDATA[这是一个遥远的错误…?]]></entry>
+
+  <entry id="duelist+str_block_move_fearful"><![CDATA[不!我们不能这样赢!]]></entry>
+  <entry id="duelist+str_block_move_paranoid"><![CDATA[不!我不会背弃你的!]]></entry>
+  <entry id="duelist+str_block_move_paranoid"><![CDATA[退后!了你!]]></entry>
+  <entry id="duelist+str_block_move_masochistic"><![CDATA[不，我喜欢这里。]]></entry>
+  <entry id="duelist+str_block_move_masochistic"><![CDATA[今天。]]></entry>
+  <entry id="duelist+str_block_move_abusive"><![CDATA[我不会让你跑掉的!]]></entry>
+  <entry id="duelist+str_block_move_abusive"><![CDATA[留下来战斗!]]></entry>
+
+  <entry id="duelist+str_block_item_paranoid"><![CDATA[不!这是一个陷阱!]]></entry>
+  <entry id="duelist+str_block_item_paranoid"><![CDATA[退后!了你!]]></entry>
+  <entry id="duelist+str_block_item_masochistic"><![CDATA[不。我不会让这种事发生的。]]></entry>
+  <entry id="duelist+str_block_item_depressed"><![CDATA[何苦呢?]]></entry>
+  <entry id="duelist+str_block_item_irrational"><![CDATA[不!那是作弊!]]></entry>
+  <entry id="duelist+str_block_item_irrational"><![CDATA[我要赢，不是输!]]></entry>
+
+  <entry id="duelist+str_comment_move_fearful"><![CDATA[阴影……也许是那个怪物?哦，我们已经死了!]]></entry>
+  <entry id="duelist+str_comment_move_paranoid"><![CDATA[别看我!]]></entry>
+  <entry id="duelist+str_comment_move_paranoid"><![CDATA[别那样看着我!]]></entry>
+  <entry id="duelist+str_comment_move_selfish"><![CDATA[记住——荣耀属于我。]]></entry>
+  <entry id="duelist+str_comment_move_selfish"><![CDATA[如果我拿不到我的那份，我就剁了你的手指。]]></entry>
+  <entry id="duelist+str_comment_move_masochistic"><![CDATA[转发!到死!]]></entry>
+  <entry id="duelist+str_comment_move_masochistic"><![CDATA[死亡正在等着我们!]]></entry>
+  <entry id="duelist+str_comment_move_abusive"><![CDATA[快走，别让我踩到你!]]></entry>
+  <entry id="duelist+str_comment_move_abusive"><![CDATA[快点走，不然我就给你个搬家的理由!]]></entry>
+  <entry id="duelist+str_comment_move_abusive"><![CDATA[在我离开你之前快点。]]></entry>
+  <entry id="duelist+str_comment_move_depressed"><![CDATA[死亡正在等着我们。我们应该回去。]]></entry>
+  <entry id="duelist+str_comment_move_depressed"><![CDATA[我们在这里找不到胜利。]]></entry>
+  <entry id="duelist+str_comment_move_irrational"><![CDATA[哦，那边是什么?]]></entry>
+  <entry id="duelist+str_comment_move_irrational"><![CDATA[别挡我的路，奖赏在等着我!]]></entry>
+
+  <entry id="duelist+str_comment_curio_interaction_fearful"><![CDATA[也许这能扭转局面?]]></entry>
+  <entry id="duelist+str_comment_curio_interaction_selfish"><![CDATA[这看起来是个不错的奖品。]]></entry>
+  <entry id="duelist+str_comment_curio_interaction_selfish"><![CDATA[这是给荣誉得主的好奖品!]]></entry>
+  <entry id="duelist+str_comment_curio_interaction_masochistic"><![CDATA[快乐的匕首!]]></entry>
+  <entry id="duelist+str_comment_curio_interaction_masochistic"><![CDATA[最后……]]></entry>
+  <entry id="duelist+str_comment_curio_interaction_masochistic"><![CDATA[也许这能帮上忙?]]></entry>
+  <entry id="duelist+str_comment_curio_interaction_irrational"><![CDATA[谢谢你！]]></entry>
+  <entry id="duelist+str_comment_curio_interaction_irrational"><![CDATA[第一名，还有大奖!]]></entry>
+
+  <entry id="duelist+str_comment_trap_triggered_masochistic"><![CDATA[他们不够努力。来，让我来帮他们。]]></entry>
+  <entry id="duelist+str_comment_trap_triggered_masochistic"><![CDATA[也许这能帮上忙?]]></entry>
+  <entry id="duelist+str_comment_trap_triggered_depressed"><![CDATA[嗯.]]></entry>
+  <entry id="duelist+str_comment_trap_triggered_depressed"><![CDATA[为什么要逃避?]]></entry>
+  <entry id="duelist+str_comment_trap_triggered_irrational"><![CDATA[哦,站在那里吗?好吧!]]></entry>
+  <entry id="duelist+str_comment_trap_triggered_irrational"><![CDATA[哦，我的奖品在那边?]]></entry>
+  <entry id="duelist+str_comment_trap_triggered_irrational"><![CDATA[哦,这是什么?]]></entry>
+
+  <entry id="duelist+str_block_heal_paranoid"><![CDATA[我不跟叛徒合作。]]></entry>
+  <entry id="duelist+str_block_heal_paranoid"><![CDATA[不，你会把我也杀了的!]]></entry>
+  <entry id="duelist+str_block_heal_masochistic"><![CDATA[不。我今天就要死了。]]></entry>
+  <entry id="duelist+str_block_heal_masochistic"><![CDATA[我不需要你的帮助!]]></entry>
+  <entry id="duelist+str_block_heal_depressed"><![CDATA[何苦呢?]]></entry>
+  <entry id="duelist+str_block_heal_depressed"><![CDATA[哼。]]></entry>
+  <entry id="duelist+str_block_heal_irrational"><![CDATA[你在干什么?这是一场比赛!那是作弊!]]></entry>
+  <entry id="duelist+str_block_heal_irrational"><![CDATA[我不需要疗伤，我需要赢!]]></entry>
+  <entry id="duelist+str_block_buff_paranoid"><![CDATA[我不跟叛徒合作。]]></entry>
+  <entry id="duelist+str_block_buff_paranoid"><![CDATA[退后!]]></entry>
+  <entry id="duelist+str_block_buff_masochistic"><![CDATA[我不需要你的帮助!]]></entry>
+  <entry id="duelist+str_block_buff_masochistic"><![CDATA[我要碰碰运气!]]></entry>
+  <entry id="duelist+str_block_buff_depressed"><![CDATA[毫无意义的。]]></entry>
+  <entry id="duelist+str_block_buff_depressed"><![CDATA[这是毫无意义的。]]></entry>
+  <entry id="duelist+str_block_buff_irrational"><![CDATA[你在干什么?这是一场比赛!那是作弊!]]></entry>
+  <entry id="duelist+str_block_buff_irrational"><![CDATA[我不需要别人的帮助就能赢!]]></entry>
+
+  <entry id="duelist+str_block_camping_skill_performer_fearful"><![CDATA[肯定不是我吗?选择别人来做这个任务。]]></entry>
+  <entry id="duelist+str_block_camping_skill_performer_fearful"><![CDATA[我无法完成这项任务。]]></entry>
+  <entry id="duelist+str_block_camping_skill_performer_paranoid"><![CDATA[我不会帮助这些叛徒。]]></entry>
+  <entry id="duelist+str_block_camping_skill_performer_paranoid"><![CDATA[不。这些怪物将不得不自己保护自己。]]></entry>
+  <entry id="duelist+str_block_camping_skill_performer_masochistic"><![CDATA[我宁愿死。]]></entry>
+  <entry id="duelist+str_block_camping_skill_performer_masochistic"><![CDATA[等待死亡。我们要拖延谁?]]></entry>
+  <entry id="duelist+str_block_camping_skill_performer_abusive"><![CDATA[这些肿块需要自己理顺。]]></entry>
+  <entry id="duelist+str_block_camping_skill_performer_abusive"><![CDATA[如果我那么做了，我就得杀了他们。]]></entry>
+  <entry id="duelist+str_block_camping_skill_performer_selfish"><![CDATA[不,不,不。那不是通往胜利的道路。]]></entry>
+  <entry id="duelist+str_block_camping_skill_performer_selfish"><![CDATA[荣耀的等待。但不是那样的。]]></entry>
+  <entry id="duelist+str_block_camping_skill_performer_depressed"><![CDATA[何苦呢?]]></entry>
+  <entry id="duelist+str_block_camping_skill_performer_depressed"><![CDATA[嗯。我宁愿不。]]></entry>
+  <entry id="duelist+str_block_camping_skill_performer_irrational"><![CDATA[那是作弊!]]></entry>
+  <entry id="duelist+str_block_camping_skill_performer_irrational"><![CDATA[停，我快赢了!]]></entry>
+  <entry id="duelist+str_block_camping_skill_performer_irrational"><![CDATA[除非我拿到我的奖品!]]></entry>
+  <entry id="duelist+str_block_camping_skill_target_paranoid"><![CDATA[不。退后!]]></entry>
+  <entry id="duelist+str_block_camping_skill_target_paranoid"><![CDATA[我不会接受叛徒的帮助!]]></entry>
+  <entry id="duelist+str_block_camping_skill_target_masochistic"><![CDATA[我宁愿死。把它留给另一个吧。]]></entry>
+  <entry id="duelist+str_block_camping_skill_target_masochistic"><![CDATA[不。那不适合我。]]></entry>
+  <entry id="duelist+str_block_camping_skill_target_abusive"><![CDATA[把注意力集中在比赛上。这不是好的。]]></entry>
+  <entry id="duelist+str_block_camping_skill_target_depressed"><![CDATA[留给有未来的人吧。]]></entry>
+  <entry id="duelist+str_block_camping_skill_target_depressed"><![CDATA[我们不能这样赢。让我自己去死吧。]]></entry>
+  <entry id="duelist+str_block_camping_skill_target_irrational"><![CDATA[啊哈!闪开了!]]></entry>
+  <entry id="duelist+str_block_camping_skill_target_irrational"><![CDATA[第二个地方吗?几乎没有!]]></entry>
+  <entry id="duelist+str_block_camping_skill_target_irrational"><![CDATA[奖品在哪里?]]></entry>
+
+  <entry id="duelist+str_block_camping_meal_paranoid"><![CDATA[你给它下了毒，是吗?]]></entry>
+  <entry id="duelist+str_block_camping_meal_paranoid"><![CDATA[吃食物吗?你的食物吗?]]></entry>
+  <entry id="duelist+str_block_camping_meal_masochistic"><![CDATA[我一看到胜利就吃。]]></entry>
+  <entry id="duelist+str_block_camping_meal_depressed"><![CDATA[没用的,我不饿。]]></entry>
+  <entry id="duelist+str_block_camping_meal_depressed"><![CDATA[我们已经输了还怎么吃饭?]]></entry>
+  <entry id="duelist+str_block_camping_meal_depressed"><![CDATA[盛宴是为了胜利。]]></entry>
+  <entry id="duelist+str_block_camping_meal_irrational"><![CDATA[那只会让我慢下来!]]></entry>
+  <entry id="duelist+str_block_camping_meal_irrational"><![CDATA[不能吃，得赢以后!]]></entry>
+
+
+  </language>
+</root>

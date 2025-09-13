@@ -1,0 +1,24 @@
+{
+    "entries":
+    [
+				{
+            "id": "marksman_burn_1",
+            "update_duration_type": "after_turn_attack",
+            "duration_elements": 
+            [
+                {
+                    "completion_chance": 0.0,
+                    "completion_effects":
+                    [
+
+                    ],
+                    "increment_effects":
+                    [
+                        "marksman DoT Damage 5"
+                    ]
+                }
+            ]
+        }
+		
+    ]
+}

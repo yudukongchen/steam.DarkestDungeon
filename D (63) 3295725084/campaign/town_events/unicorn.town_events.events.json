@@ -1,0 +1,212 @@
+{
+    "events": [
+        {
+            "id": "first_unicorn",
+            "base_chance": 2000.0,
+            "per_not_rolled_additional_chance": 20.0,
+            "cooldown": 0,
+            "is_unique" : true,
+            "priority":"higher",            
+            "requirements": {
+                "minimum_week": 5,
+                "dead_heroes": 0,
+                "hero_level_counts": [ ],
+                "upgrades_purchased": [ ],
+                "trinket_storage_count": 0
+            },
+            "town_ambience_paramater_ids": [ ],
+            "tone": "neutral",
+            "sprite": "",
+            "sprite_attachment": "",
+            "data": [
+                {
+                    "type": "bonus_recruit",
+                    "string_data": "unicorn",
+                    "number_data": 1.0
+                }
+            ]
+        },
+		{
+            "id": "unicorn_level_up",
+            "base_chance": 2000.0,
+            "per_not_rolled_additional_chance": 1.5,
+            "cooldown": 20,
+            "is_unique": false,
+            "requirements": {
+                "minimum_week": 25,
+                "dead_heroes": 0,
+                "hero_level_counts": [],
+                "upgrades_purchased": [],
+                "trinket_storage_count": 0
+            },
+            "town_ambience_paramater_ids": [],
+            "tone": "good",
+            "data": [
+				{
+                    "type": "idle_resolve_level",
+                    "string_data": "unicorn",
+                    "number_data": 1.0
+                }
+            ]
+        },
+		{
+            "id": "unicorn_Resuscitation",
+            "base_chance": 100.0,
+            "per_not_rolled_additional_chance": 100.0,
+            "cooldown": 5,
+            "is_unique": false,
+            "requirements": {
+                "minimum_week": 15,
+                "dead_heroes": 1,
+                "hero_level_counts": [],
+                "upgrades_purchased": [],
+                "trinket_storage_count": 0
+            },
+            "town_ambience_paramater_ids": [],
+            "tone": "good",
+            "sprite": "town_event_day_of_the_dead",
+            "sprite_attachment": "graveyard",
+            "data": [
+                {
+                    "type": "dead_recruit",
+                    "string_data": "",
+                    "number_data": 3.0
+                }
+            ]
+        },
+		{
+            "id": "unicorn_Dream1",
+            "base_chance": 2000.0,
+            "per_not_rolled_additional_chance": 20.0,
+            "cooldown": 0,
+            "is_unique": true,
+            "priority":"highest",  
+            "requirements": {
+                "minimum_week": 24,
+                "dead_heroes": 0,
+                "hero_level_counts": [],
+                "upgrades_purchased": [],
+                "trinket_storage_count": 0
+            },
+            "town_ambience_paramater_ids": [],
+            "tone": "good",
+            "sprite": "town_event_labour_force",
+            "sprite_attachment": "statue",
+            "data": [
+                {
+                    "type": "upgrade_tag_free",
+                    "string_data": "building",
+                    "number_data": 1
+                }
+            ]
+        },
+		{
+            "id": "unicorn_Dream2",
+            "base_chance": 2000.0,
+            "per_not_rolled_additional_chance": 20.0,
+            "cooldown": 0,
+            "is_unique": true,
+            "priority":"highest",  
+            "requirements": {
+                "minimum_week": 27,
+                "dead_heroes": 0,
+                "hero_level_counts": [],
+                "upgrades_purchased": [],
+                "trinket_storage_count": 0
+            },
+            "town_ambience_paramater_ids": [],
+            "tone": "good",
+            "sprite": "",
+            "sprite_attachment": "",
+            "data": [
+				{
+                    "type": "idle_resolve_level",
+                    "string_data": "unicorn",
+                    "number_data": 1.0
+                }
+            ]
+        },
+		{
+            "id": "unicorn_Dream3",
+            "base_chance": 2000.0,
+            "per_not_rolled_additional_chance": 20.0,
+            "cooldown": 0,
+            "is_unique": true,
+            "priority":"highest",  
+            "requirements": {
+                "minimum_week": 30,
+                "dead_heroes": 0,
+                "hero_level_counts": [],
+                "upgrades_purchased": [],
+                "trinket_storage_count": 0
+            },
+            "town_ambience_paramater_ids": [],
+            "tone": "good",
+            "sprite": "",
+            "sprite_attachment": "",
+            "data": [
+				{
+                    "type": "idle_resolve_level",
+                    "string_data": "unicorn",
+                    "number_data": 1.0
+                },
+                {
+                    "type": "embark_party_buff",
+                    "string_data": "unicorn_town_event_xp",
+                    "number_data": 0.0
+                }
+            ]
+        },
+		{
+            "id": "unicorn_Dream4",
+            "base_chance": 2000.0,
+            "per_not_rolled_additional_chance": 20.0,
+            "cooldown": 0,
+            "is_unique": true,
+            "priority":"highest",  
+            "requirements": {
+                "minimum_week": 33,
+                "dead_heroes": 0,
+                "hero_level_counts": [],
+                "upgrades_purchased": [],
+                "trinket_storage_count": 0
+            },
+            "town_ambience_paramater_ids": [],
+            "tone": "good",
+            "sprite": "",
+            "sprite_attachment": "",
+            "data": [
+                {
+                    "type": "plot_quest",
+                    "string_data": "plot_crow_trinket",
+                    "number_data": 1.0
+                }
+            ]
+        },
+		{
+            "id": "unicorn_Dream5",
+            "base_chance": 2000.0,
+            "per_not_rolled_additional_chance": 20.0,
+            "cooldown": 35,
+            "is_unique": false,
+            "requirements": {
+                "minimum_week": 36,
+                "dead_heroes": 0,
+                "hero_level_counts": [],
+                "upgrades_purchased": [],
+                "trinket_storage_count": 0
+            },
+            "town_ambience_paramater_ids": [],
+            "tone": "good",
+            "sprite": "",
+            "sprite_attachment": "",
+            "data": [
+                {
+                    "type": "plot_quest",
+                    "string_data": "plot_crow_trinket",
+                    "number_data": 1.0
+                }
+            ]
+        }
+    ]
+}

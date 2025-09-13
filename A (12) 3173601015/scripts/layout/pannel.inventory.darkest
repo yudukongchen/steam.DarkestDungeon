@@ -1,0 +1,6 @@
+raid_inventory_panel_background:		.imagePath "panels/panel_inventory.png"	.pos 0 0
+wave_inventory_panel_background:		.imagePath "panels/panel_inventory.png" .pos 0 0
+raid_inventory_panel_grid_layout:		.number_of_columns 9
+										.start_pos 8 16
+										.offset 73 115
+										.is_centred 0

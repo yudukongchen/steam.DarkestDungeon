@@ -1,0 +1,20 @@
+{
+   "loot_tables" :
+   [
+       {
+         "id" : "xcdy_TRINKET",
+         "difficulty" : 0,
+         "dungeon" : "",
+         "entries" :
+         [
+            { "type" : "nothing", "chances" : 0, "data" : { }},
+            { "type" : "item", "chances" : 10, "data" : { "type" : "gold", "id" : "", "amount" : 500 }},
+            { "type" : "item", "chances" : 8, "data" : { "type" : "gold", "id" : "", "amount" : 1000 }},
+            { "type" : "item", "chances" : 6, "data" : { "type" : "gold", "id" : "", "amount" : 1500 }},
+            { "type" : "item", "chances" : 4, "data" : { "type" : "gold", "id" : "", "amount" : 2000 }},
+            { "type" : "item", "chances" : 2, "data" : { "type" : "gold", "id" : "", "amount" : 2500 }},
+            { "type" : "item", "chances" : 1, "data" : { "type" : "gold", "id" : "", "amount" : 3000 }}
+         ]
+      }
+   ]
+}

@@ -1,0 +1,1629 @@
+{
+	"buffs": 
+	[
+		{
+			"id": "unicorn_Trinket_life5",
+			"stat_type": "combat_stat_add",
+			"stat_sub_type": "max_hp",
+			"amount": 5,
+			"has_description" : false,
+			"remove_if_not_active": false,
+			"is_clear_debuff_valid" : false,
+			"remove_on_battle_complete" : false,
+			"rule_type": "has_quirk",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": "unicorn_guardian_angel"
+			}
+		},
+		{
+			"id": "unicorn_Trinket_def5",
+			"stat_type": "combat_stat_add",
+			"stat_sub_type": "defense_rating",
+			"amount": 0.05,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "unicorn_Trinket_scou35",
+			"stat_type": "scouting_chance",
+			"stat_sub_type": "",
+			"amount": 0.35,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "unicorn_Trinket_party35n",
+			"stat_type": "party_surprise_chance",
+			"stat_sub_type": "",
+			"amount": -0.35,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "unicorn_Trinket_size1_att15",
+			"stat_type": "combat_stat_add",
+			"stat_sub_type": "attack_rating",
+			"amount": 0.15,
+			"has_description" : false,
+			"remove_if_not_active": false,
+			"rule_type": "monsterSize",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 1,
+				"string": ""
+			}
+		},
+		{
+			"id": "unicorn_Trinket_size1_dam20_h",
+			"stat_type": "combat_stat_multiply",
+			"stat_sub_type": "damage_high",
+			"amount": 0.2,
+			"has_description" : false,
+			"remove_if_not_active": false,
+			"rule_type": "monsterSize",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 1,
+				"string": ""
+			}
+		},
+		{
+			"id": "unicorn_Trinket_size1_dam20_l",
+			"stat_type": "combat_stat_multiply",
+			"stat_sub_type": "damage_low",
+			"amount": 0.2,
+			"has_description" : false,
+			"remove_if_not_active": false,
+			"rule_type": "monsterSize",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 1,
+				"string": ""
+			}
+		},
+		{
+			"id": "unicorn_Trinket_stun50",
+			"stat_type": "stun_chance",
+			"stat_sub_type": "",
+			"amount": 0.5,
+			"has_description" : false,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "unicorn_Trinket_debuff50",
+			"stat_type": "debuff_chance",
+			"stat_sub_type": "",
+			"amount": 0.5,
+			"has_description" : false,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_Tri_stun20n",
+			"stat_type": "resistance",
+			"stat_sub_type": "stun",
+			"amount": -0.2,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "unicorn_Tri_hp100_dmg180_l",
+			"stat_type": "combat_stat_multiply",
+			"stat_sub_type": "damage_low",
+			"amount": 1.8,
+			"has_description" : false,
+			"remove_if_not_active": false,
+			"rule_type": "target_hpabove",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0.99,
+				"string": ""
+			}
+		},
+		{
+			"id": "unicorn_Tri_hp100_dmg180_h",
+			"stat_type": "combat_stat_multiply",
+			"stat_sub_type": "damage_high",
+			"amount": 1.8,
+			"has_description" : false,
+			"remove_if_not_active": false,
+			"rule_type": "target_hpabove",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0.99,
+				"string": ""
+			}
+		},
+		{
+			"id": "unicorn_Tri_resHeal35n",
+			"stat_type": "hp_heal_received_percent",
+			"stat_sub_type": "",
+			"amount": -0.35,
+			"has_description" : false,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "unicorn_Trinket_spd3",
+			"stat_type": "combat_stat_add",
+			"stat_sub_type": "speed_rating",
+			"amount": 3,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "unicorn_Trinket_dmg20_h",
+			"stat_type": "combat_stat_multiply",
+			"stat_sub_type": "damage_high",
+			"amount": 0.2,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "unicorn_Trinket_dmg20_l",
+			"stat_type": "combat_stat_multiply",
+			"stat_sub_type": "damage_low",
+			"amount": 0.2,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "unicorn_Trinket_size1_ign50",
+			"stat_type": "ignore_protection",
+			"stat_sub_type": "",
+			"amount": 0.5,
+			"remove_if_not_active": false,
+			"rule_type": "monsterSize",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 1,
+				"string": ""
+			}
+		},
+		{
+			"id": "unicorn_Trinket_str_heal30n",
+			"stat_type": "stress_heal_percent",
+			"stat_sub_type": "",
+			"amount": -0.5,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "unicorn_Trinket_dotheal30n",
+			"stat_type": "hp_heal_dot_amount_percent",
+			"stat_sub_type": "",
+			"amount": -0.5,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "unicorn_Trinket_att15",
+			"stat_type": "combat_stat_add",
+			"stat_sub_type": "attack_rating",
+			"amount": 0.15,
+			"has_description" : false,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "unicorn_Trinket_dam25_h",
+			"stat_type": "combat_stat_multiply",
+			"stat_sub_type": "damage_high",
+			"amount": 0.25,
+			"has_description" : false,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "unicorn_Trinket_dam25_l",
+			"stat_type": "combat_stat_multiply",
+			"stat_sub_type": "damage_low",
+			"amount": 0.25,
+			"has_description" : false,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "unicorn_Trinket_crit5",
+			"stat_type": "combat_stat_add",
+			"stat_sub_type": "crit_chance",
+			"amount": 0.05,
+			"has_description" : false,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "unicorn_Trinket_size1_crit20",
+			"stat_type": "combat_stat_add",
+			"stat_sub_type": "crit_chance",
+			"amount": 0.2,
+			"remove_if_not_active": false,
+			"rule_type": "monsterSize",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 1,
+				"string": ""
+			}
+		},
+		{
+			"id": "unicorn_Trinket_heal30n",
+			"stat_type": "hp_heal_percent",
+			"stat_sub_type": "",
+			"amount": -0.5,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "unicorn_Tri_dotheal_time50n",
+			"stat_type": "hp_heal_dot_duration_percent",
+			"stat_sub_type": "",
+			"amount": -0.5,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_Tri_heal15",
+			"stat_type": "hp_heal_received_percent",
+			"stat_sub_type": "",
+			"amount": 0.15,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "unicorn_Trinket_debuff500",
+			"stat_type": "resistance",
+			"stat_sub_type": "debuff",
+			"amount": 9,
+			"has_description" : false,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "unicorn_Trinket_resHeal25",
+			"stat_type": "hp_heal_received_percent",
+			"stat_sub_type": "",
+			"amount": 0.25,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "unicorn_Trinket_def10",
+			"stat_type": "combat_stat_add",
+			"stat_sub_type": "defense_rating",
+			"amount": 0.1,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "unicorn_Trinket_tag_blocked",
+			"stat_type": "tag_blocked",
+			"stat_sub_type": "",
+			"amount": 1,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "unicorn_Trinket_rank4_spd100",
+			"stat_type": "combat_stat_multiply",
+			"stat_sub_type": "speed_rating",
+			"amount": 1,
+			"remove_if_not_active": false,
+			"rule_type": "in_rank",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 3,
+				"string": ""
+			}
+		},
+		{
+			"id": "unicorn_Trinket_str_dmg30n",
+			"stat_type": "stress_dmg_received_percent",
+			"stat_sub_type": "",
+			"amount": -0.3,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "unicorn_Trinket_str_heal60",
+			"stat_type": "stress_heal_percent",
+			"stat_sub_type": "",
+			"amount": 0.6,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_Tri_pro10",
+			"stat_type": "combat_stat_add",
+			"stat_sub_type": "protection_rating",
+			"amount": 0.1,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_Tri_dmg1_combat1_h",
+			"stat_type": "combat_stat_multiply",
+			"stat_sub_type": "damage_high",
+			"amount": 0.03,
+			"duration_type" : "quest_end",
+			"duration" : 1,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_Tri_dmg1_combat1_l",
+			"stat_type": "combat_stat_multiply",
+			"stat_sub_type": "damage_low",
+			"amount": 0.03,
+			"duration_type" : "quest_end",
+			"duration" : 1,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "unicorn_Trinket_shard100",
+			"stat_type": "shard_reward_percent",
+			"stat_sub_type": "",
+			"amount": 1,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "unicorn_Trinket_dmg30_h",
+			"stat_type": "combat_stat_multiply",
+			"stat_sub_type": "damage_high",
+			"amount": 0.3,
+			"has_description" : false,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "unicorn_Trinket_dmg30_l",
+			"stat_type": "combat_stat_multiply",
+			"stat_sub_type": "damage_low",
+			"amount": 0.3,
+			"has_description" : false,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "unicorn_Trinket_ign100",
+			"stat_type": "ignore_protection",
+			"stat_sub_type": "",
+			"amount": 1,
+			"has_description" : false,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_Tri_dmg15_h",
+			"stat_type": "combat_stat_multiply",
+			"stat_sub_type": "damage_high",
+			"amount": 0.15,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_Tri_dmg15_l",
+			"stat_type": "combat_stat_multiply",
+			"stat_sub_type": "damage_low",
+			"amount": 0.15,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_Tri_crit1_combat1",
+			"stat_type": "combat_stat_add",
+			"stat_sub_type": "crit_chance",
+			"amount": 0.01,
+			"duration_type" : "quest_end",
+			"duration" : 1,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "unicorn_Trinket_dmg2_h",
+			"stat_type": "combat_stat_add",
+			"stat_sub_type": "damage_high",
+			"amount": 2,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "unicorn_Trinket_dmg2_l",
+			"stat_type": "combat_stat_add",
+			"stat_sub_type": "damage_low",
+			"amount": 2,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "unicorn_Trinket_rip",
+			"stat_type": "riposte",
+			"stat_sub_type": "unicorn_Tri_rip_dmg50n",
+			"amount": 1,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "unicorn_Trinket_rip1",
+			"stat_type": "combat_stat_add",
+			"stat_sub_type": "riposte_on_hit_chance",
+			"amount": 1,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "unicorn_Trinket_rip2",
+			"stat_type": "combat_stat_add",
+			"stat_sub_type": "riposte_on_miss_chance",
+			"amount": 1,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "unicorn_Tri_rip_dmg50n_h",
+			"stat_type": "combat_stat_multiply",
+			"stat_sub_type": "damage_high",
+			"amount": -0.5,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "unicorn_Tri_rip_dmg50n_l",
+			"stat_type": "combat_stat_multiply",
+			"stat_sub_type": "damage_low",
+			"amount": -0.5,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_Tri_bleed10000",
+			"stat_type": "bleed_chance",
+			"stat_sub_type": "",
+			"amount": 100,
+			"remove_if_not_active": false,
+			"rule_type": "monster_type_count_min",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 1,
+				"string": "unicorn_type_bleed"
+			}
+		},
+		{
+			"id": "uni_Tri_bleed10000n",
+			"stat_type": "bleed_chance",
+			"stat_sub_type": "",
+			"amount": -100,
+			"remove_if_not_active": false,
+			"rule_type": "monster_type_count_min",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 1,
+				"string": "unicorn_type_bleed"
+			}
+		},
+		{
+			"id": "uni_Tri_debuff10000",
+			"stat_type": "debuff_chance",
+			"stat_sub_type": "",
+			"amount": 100,
+			"remove_if_not_active": false,
+			"rule_type": "monster_type_count_min",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 1,
+				"string": "unicorn_type_bleed"
+			}
+		},
+		{
+			"id": "uni_Tri_debuff10000n",
+			"stat_type": "debuff_chance",
+			"stat_sub_type": "",
+			"amount": -100,
+			"remove_if_not_active": false,
+			"rule_type": "monster_type_count_min",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 1,
+				"string": "unicorn_type_bleed"
+			}
+		},
+		{
+			"id": "uni_Tri_bleed500n",
+			"stat_type": "resistance",
+			"stat_sub_type": "bleed",
+			"amount": -5,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "uni_Tri_debuff10000B1",
+			"stat_type": "debuff_chance",
+			"stat_sub_type": "",
+			"amount": 100,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "unicorn_Trinket_debuff10000_B1",
+			"stat_type": "debuff_chance",
+			"stat_sub_type": "",
+			"amount": 100,
+			"has_description" : false,
+			"remove_if_not_active": false,
+			"rule_type": "actor_base_class",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": "unicorn_healB1"
+			}
+		},
+		{
+			"id": "unicorn_Tri_crit100_1t",
+			"stat_type": "combat_stat_add",
+			"stat_sub_type": "crit_chance",
+			"amount": 1,
+			"has_description" : false,
+			"remove_if_not_active": false,
+			"rule_type": "firstroundonly",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "unicorn_Trinket_dmg3_h",
+			"stat_type": "combat_stat_add",
+			"stat_sub_type": "damage_high",
+			"amount": 3,
+			"has_description" : false,
+			"remove_if_not_active": false,
+			"rule_type": "rangedonly",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "unicorn_Trinket_dmg3_l",
+			"stat_type": "combat_stat_add",
+			"stat_sub_type": "damage_low",
+			"amount": 3,
+			"has_description" : false,
+			"remove_if_not_active": false,
+			"rule_type": "rangedonly",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "unicorn_Trinket_att10",
+			"stat_type": "combat_stat_add",
+			"stat_sub_type": "attack_rating",
+			"amount": 0.1,
+			"has_description" : false,
+			"remove_if_not_active": false,
+			"rule_type": "rangedonly",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "unicorn_Trinket_debuff50_first",
+			"stat_type": "debuff_chance",
+			"stat_sub_type": "",
+			"amount": 0.5,
+			"remove_if_not_active": false,
+			"rule_type": "activated_first",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "unicorn_Tri_dmg10_r_h",
+			"stat_type": "combat_stat_multiply",
+			"stat_sub_type": "damage_high",
+			"amount": 0.1,
+			"remove_if_not_active": false,
+			"rule_type": "rangedonly",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "unicorn_Tri_dmg10_r_l",
+			"stat_type": "combat_stat_multiply",
+			"stat_sub_type": "damage_low",
+			"amount": 0.1,
+			"remove_if_not_active": false,
+			"rule_type": "rangedonly",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "unicorn_Tri_dmg10n_c_h",
+			"stat_type": "combat_stat_multiply",
+			"stat_sub_type": "damage_high",
+			"amount": -0.1,
+			"remove_if_not_active": false,
+			"rule_type": "meleeonly",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "unicorn_Tri_dmg10n_c_l",
+			"stat_type": "combat_stat_multiply",
+			"stat_sub_type": "damage_low",
+			"amount": -0.1,
+			"remove_if_not_active": false,
+			"rule_type": "meleeonly",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "unicorn_Trinket_att25",
+			"stat_type": "combat_stat_add",
+			"stat_sub_type": "attack_rating",
+			"amount": 0.25,
+			"has_description" : false,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "unicorn_Trinket_dmg25n_h",
+			"stat_type": "combat_stat_multiply",
+			"stat_sub_type": "damage_high",
+			"amount": -0.25,
+			"has_description" : false,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "unicorn_Trinket_dmg25n_l",
+			"stat_type": "combat_stat_multiply",
+			"stat_sub_type": "damage_low",
+			"amount": -0.25,
+			"has_description" : false,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "unicorn_Trinket_dotheal50",
+			"stat_type": "hp_heal_dot_amount_percent",
+			"stat_sub_type": "",
+			"amount": 0.5,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "unicorn_Trinket_dotheal50_time",
+			"stat_type": "hp_heal_dot_duration_percent",
+			"stat_sub_type": "",
+			"amount": 0.5,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "unicorn_Tri_dmg1_2_h",
+			"stat_type": "combat_stat_add",
+			"stat_sub_type": "damage_high",
+			"amount": 1,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "unicorn_Tri_dmg1_2_l",
+			"stat_type": "combat_stat_add",
+			"stat_sub_type": "damage_low",
+			"amount": 1,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "unicorn_Tri_spd5_3",
+			"stat_type": "combat_stat_add",
+			"stat_sub_type": "speed_rating",
+			"amount": 5,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "unicorn_Tri_resCrit500n",
+			"stat_type": "crit_received_chance",
+			"stat_sub_type": "",
+			"amount": -5,
+			"has_description" : false,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "unicorn_Trinket_hp30",
+			"stat_type": "combat_stat_multiply",
+			"stat_sub_type": "max_hp",
+			"amount": 0.3,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "unicorn_Trinket_heal4",
+			"stat_type": "hp_dot_heal",
+			"stat_sub_type": "",
+			"amount": 4,
+			"has_description" : false,
+			"remove_if_not_active": true,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "unicorn_Trinket_recBleed50n",
+			"stat_type": "hp_dot_bleed_amount_received_percent",
+			"stat_sub_type": "",
+			"amount": -0.5,
+			"has_description" : false,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "unicorn_Trinket_recPoison50n",
+			"stat_type": "hp_dot_poison_amount_received_percent",
+			"stat_sub_type": "",
+			"amount": -0.5,
+			"has_description" : false,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "unicorn_Trinket_pro20",
+			"stat_type": "combat_stat_add",
+			"stat_sub_type": "protection_rating",
+			"amount": 0.2,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "unicorn_Trinket_death50",
+			"stat_type": "resistance",
+			"stat_sub_type": "death_blow",
+			"amount": 0.5,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "unicorn_Trinket_recDmg10n",
+			"stat_type": "damage_received_percent",
+			"stat_sub_type": "",
+			"amount": -0.1,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "unicorn_Trinket_def10_nh",
+			"stat_type": "combat_stat_add",
+			"stat_sub_type": "defense_rating",
+			"amount": 0.1,
+			"has_description" : false,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "unicorn_Trinket_resStun50",
+			"stat_type": "resistance",
+			"stat_sub_type": "stun",
+			"amount": 0.5,
+			"has_description" : false,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "unicorn_Trinket_def50b",
+			"stat_type": "combat_stat_multiply",
+			"stat_sub_type": "defense_rating",
+			"amount": 0.5,
+			"has_description" : false,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "unicorn_Tri_def5",
+			"stat_type": "combat_stat_add",
+			"stat_sub_type": "defense_rating",
+			"amount": 0.05,
+         	"duration_type" : "after_round",
+         	"duration" : 2,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "unicorn_Tri_def15",
+			"stat_type": "combat_stat_add",
+			"stat_sub_type": "defense_rating",
+			"amount": 0.15,
+         	"duration_type" : "after_round",
+         	"duration" : 2,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "unicorn_Trinket_spd6",
+			"stat_type": "combat_stat_add",
+			"stat_sub_type": "speed_rating",
+			"amount": 6,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "unicorn_Trinket_life10",
+			"stat_type": "combat_stat_multiply",
+			"stat_sub_type": "max_hp",
+			"amount": 0.1,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "unicorn_Tri_spd2",
+			"stat_type": "combat_stat_add",
+			"stat_sub_type": "speed_rating",
+			"amount": 2,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "unicorn_Trinket_sc15",
+			"stat_type": "scouting_chance",
+			"stat_sub_type": "",
+			"amount": 0.15,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "unicorn_Trinket_spd2_ft",
+			"stat_type": "combat_stat_add",
+			"stat_sub_type": "speed_rating",
+			"amount": 2,
+			"remove_if_not_active": false,
+			"rule_type": "firstroundonly",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "unicorn_Trinket_dmg15_ft_l",
+			"stat_type": "combat_stat_multiply",
+			"stat_sub_type": "damage_low",
+			"amount": 0.15,
+			"remove_if_not_active": false,
+			"rule_type": "firstroundonly",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "unicorn_Trinket_dmg15_ft_h",
+			"stat_type": "combat_stat_multiply",
+			"stat_sub_type": "damage_high",
+			"amount": 0.15,
+			"remove_if_not_active": false,
+			"rule_type": "firstroundonly",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "unicorn_Trinket_life10n",
+			"stat_type": "combat_stat_multiply",
+			"stat_sub_type": "max_hp",
+			"amount": -0.1,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "unicorn_Trinket_resbleed30",
+			"stat_type": "resistance",
+			"stat_sub_type": "bleed",
+			"amount": 0.3,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "unicorn_Trinket_respro30",
+			"stat_type": "resistance",
+			"stat_sub_type": "poison",
+			"amount": 0.3,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "unicorn_Trinket_def7",
+			"stat_type": "combat_stat_add",
+			"stat_sub_type": "defense_rating",
+			"amount": 0.07,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "unicorn_Trinket_spd2",
+			"stat_type": "combat_stat_add",
+			"stat_sub_type": "speed_rating",
+			"amount": 2,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "unicorn_Trinket_dmg4_pw_l",
+			"stat_type": "combat_stat_add",
+			"stat_sub_type": "damage_low",
+			"amount": 4,
+			"has_description" : false,
+			"remove_if_not_active": false,
+			"rule_type": "in_mode",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": "unicornD0"
+			}
+		},
+		{
+			"id": "unicorn_Trinket_dmg4_pw_h",
+			"stat_type": "combat_stat_add",
+			"stat_sub_type": "damage_high",
+			"amount": 4,
+			"has_description" : false,
+			"remove_if_not_active": false,
+			"rule_type": "in_mode",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": "unicornD0"
+			}
+		},
+		{
+			"id": "unicorn_Trinket_crit50_pw",
+			"stat_type": "combat_stat_add",
+			"stat_sub_type": "crit_chance",
+			"amount": 0.5,
+			"has_description" : false,
+			"remove_if_not_active": false,
+			"rule_type": "in_mode",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": "unicornD0"
+			}
+		},
+		{
+			"id": "unicorn_Trinket_heal500n_pw",
+			"stat_type": "hp_heal_percent",
+			"stat_sub_type": "",
+			"amount": -5,
+			"has_description" : false,
+			"remove_if_not_active": false,
+			"rule_type": "in_mode",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": "unicornD0"
+			}
+		},
+		{
+			"id": "unicorn_Trinket_dmg4_pw_l_2",
+			"stat_type": "combat_stat_add",
+			"stat_sub_type": "damage_low",
+			"amount": 4,
+			"has_description" : false,
+			"remove_if_not_active": false,
+			"rule_type": "in_mode",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": "unicornD1"
+			}
+		},
+		{
+			"id": "unicorn_Trinket_dmg4_pw_h_2",
+			"stat_type": "combat_stat_add",
+			"stat_sub_type": "damage_high",
+			"amount": 4,
+			"has_description" : false,
+			"remove_if_not_active": false,
+			"rule_type": "in_mode",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": "unicornD1"
+			}
+		},
+		{
+			"id": "unicorn_Trinket_crit50_pw_2",
+			"stat_type": "combat_stat_add",
+			"stat_sub_type": "crit_chance",
+			"amount": 0.5,
+			"has_description" : false,
+			"remove_if_not_active": false,
+			"rule_type": "in_mode",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": "unicornD1"
+			}
+		},
+		{
+			"id": "unicorn_Trinket_heal500n_pw_2",
+			"stat_type": "hp_heal_percent",
+			"stat_sub_type": "",
+			"amount": -5,
+			"has_description" : false,
+			"remove_if_not_active": false,
+			"rule_type": "in_mode",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": "unicornD1"
+			}
+		},
+		{
+			"id": "unicorn_Trinket_dmg4_pw_l_3",
+			"stat_type": "combat_stat_add",
+			"stat_sub_type": "damage_low",
+			"amount": 4,
+			"has_description" : false,
+			"remove_if_not_active": false,
+			"rule_type": "in_mode",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": "unicornD2"
+			}
+		},
+		{
+			"id": "unicorn_Trinket_dmg4_pw_h_3",
+			"stat_type": "combat_stat_add",
+			"stat_sub_type": "damage_high",
+			"amount": 4,
+			"has_description" : false,
+			"remove_if_not_active": false,
+			"rule_type": "in_mode",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": "unicornD2"
+			}
+		},
+		{
+			"id": "unicorn_Trinket_crit50_pw_3",
+			"stat_type": "combat_stat_add",
+			"stat_sub_type": "crit_chance",
+			"amount": 0.5,
+			"has_description" : false,
+			"remove_if_not_active": false,
+			"rule_type": "in_mode",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": "unicornD2"
+			}
+		},
+		{
+			"id": "unicorn_Trinket_heal500n_pw_3",
+			"stat_type": "hp_heal_percent",
+			"stat_sub_type": "",
+			"amount": -5,
+			"has_description" : false,
+			"remove_if_not_active": false,
+			"rule_type": "in_mode",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": "unicornD2"
+			}
+		},
+		{
+			"id": "unicorn_Trinket_dmg4_pw_l_4",
+			"stat_type": "combat_stat_add",
+			"stat_sub_type": "damage_low",
+			"amount": 4,
+			"has_description" : false,
+			"remove_if_not_active": false,
+			"rule_type": "in_mode",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": "unicornD3"
+			}
+		},
+		{
+			"id": "unicorn_Trinket_dmg4_pw_h_4",
+			"stat_type": "combat_stat_add",
+			"stat_sub_type": "damage_high",
+			"amount": 4,
+			"has_description" : false,
+			"remove_if_not_active": false,
+			"rule_type": "in_mode",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": "unicornD3"
+			}
+		},
+		{
+			"id": "unicorn_Trinket_crit50_pw_4",
+			"stat_type": "combat_stat_add",
+			"stat_sub_type": "crit_chance",
+			"amount": 0.5,
+			"has_description" : false,
+			"remove_if_not_active": false,
+			"rule_type": "in_mode",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": "unicornD3"
+			}
+		},
+		{
+			"id": "unicorn_Trinket_heal500n_pw_4",
+			"stat_type": "hp_heal_percent",
+			"stat_sub_type": "",
+			"amount": -5,
+			"has_description" : false,
+			"remove_if_not_active": false,
+			"rule_type": "in_mode",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": "unicornD3"
+			}
+		},
+		{
+			"id": "unicorn_Trinket_dmg4_pw_l_5",
+			"stat_type": "combat_stat_add",
+			"stat_sub_type": "damage_low",
+			"amount": 4,
+			"has_description" : false,
+			"remove_if_not_active": false,
+			"rule_type": "in_mode",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": "unicornD4"
+			}
+		},
+		{
+			"id": "unicorn_Trinket_dmg4_pw_h_5",
+			"stat_type": "combat_stat_add",
+			"stat_sub_type": "damage_high",
+			"amount": 4,
+			"has_description" : false,
+			"remove_if_not_active": false,
+			"rule_type": "in_mode",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": "unicornD4"
+			}
+		},
+		{
+			"id": "unicorn_Trinket_crit50_pw_5",
+			"stat_type": "combat_stat_add",
+			"stat_sub_type": "crit_chance",
+			"amount": 0.5,
+			"has_description" : false,
+			"remove_if_not_active": false,
+			"rule_type": "in_mode",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": "unicornD4"
+			}
+		},
+		{
+			"id": "unicorn_Trinket_heal500n_pw_5",
+			"stat_type": "hp_heal_percent",
+			"stat_sub_type": "",
+			"amount": -5,
+			"has_description" : false,
+			"remove_if_not_active": false,
+			"rule_type": "in_mode",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": "unicornD4"
+			}
+		}
+	]
+}

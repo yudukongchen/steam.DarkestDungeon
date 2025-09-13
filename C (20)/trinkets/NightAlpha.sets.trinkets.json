@@ -1,0 +1,419 @@
+{
+   "sets":
+   [
+	        {
+         "id" : "NightAlpha_Set_0",
+         "buffs" : 
+         [
+         ]
+      },
+			{
+         "id" : "NightAlpha_Set_1",
+         "buffs" : 
+         [
+		 "NightAlpha_SPD8",
+		 "NightAlpha_PROT20A"
+         ]
+      },
+	  {
+         "id" : "NightAlpha_Set_2",
+         "buffs" : 
+         [
+		 "NightAlpha_PROT40OnTarget1"
+         ]
+      },
+	  {
+         "id" : "NightAlpha_Set_3",
+         "buffs" : 
+         [
+		 "NightAlpha_Vit35",
+		 "NightAlpha_Reduce_Ambush",
+		 "NightAlpha_StressDot_TurnD",
+		 "NightAlpha_tooltip_12"
+         ]
+      },
+	  {
+         "id" : "NightAlpha_Set_4",
+         "buffs" : 
+         [
+		 "NightAlpha_Heal3",
+		 "NightAlpha_Disable_heal"
+         ]
+      },
+	  {
+         "id" : "NightAlpha_Set_5",
+         "buffs" : 
+         [
+		 "NightAlpha_IGNP_55",
+		 "NightAlpha_Vit_75",
+		 "NightAlpha_Crit_15",
+		 "NightAlpha_DMGH_15",
+		 "NightAlpha_DMGL_15",
+		 "NightAlpha_ACC_15",
+		 "NightAlpha_tooltip_14"
+         ]
+      },
+	  {
+         "id" : "NightAlpha_Set_6",
+         "buffs" : 
+         [
+            "NightAlphaA_defup7",
+            "NightAlphaA_crtup7",
+            "SS_immcrit",
+            "NightAlphaA_crtqxup100",
+            "NightAlphaA_dmgdownlow50",
+            "NightAlphaA_dmgdownhigh50",
+            "NightAlphaA_atrup100",
+            "NightAlpha_tooltip_moon_3_1"
+         ]
+      },
+	        {
+         "id" : "NightAlpha_Set_7",
+         "buffs" : 
+         [
+            "NightAlphaA_stunup40",
+			"NightAlphaA_bleedup40",
+			"NightAlpha_tooltip_sword_3_1"
+         ]
+      },
+	  {
+         "id" : "NightAlpha_Set_8",
+         "buffs" : 
+         [
+            "DMGH20",
+			"DMGL20",
+			"NightAlpha_IGNP_30"
+         ]
+      },
+	  {
+         "id" : "NightAlpha_Set_9",
+         "buffs" : 
+         [
+			"NightAlpha_ImmuneBleedTime_NoDes",
+			"NightAlpha_ImmuneBleedAmount_NoDes",
+			"NightAlpha_ImmunePoisonTime_NoDes",
+			"NightAlpha_ImmunePoisonAmount_NoDes",
+			"NightAlpha_HealRec100_NoDes",
+			"NightAlpha_ImmuneDisease_NoDes",
+			"NightAlpha_MaxHp25_NoDes",
+			"NightAlpha_tooltip_32",
+			"NightAlpha_tooltip_33",
+			"NightAlpha_tooltip_34",
+			"NightAlpha_tooltip_35"
+         ]
+      },
+	  {
+         "id" : "NightAlpha_Set_10",
+         "buffs" : 
+         [
+         ]
+      },
+	  {
+         "id" : "NightAlpha_Set_11",
+         "buffs" : 
+         [
+		 "NightAlpha_StressHeal200",
+		 "NightAlpha_Disable_Stressheal"
+         ]
+      },
+	  {
+         "id" : "NightAlpha_Set_12",
+         "buffs" : 
+         [
+			"NightAlpha_tooltip_48",
+			"NightAlpha_TenCrit",
+			"NightAlpha_TenDodge",
+			"NightAlpha_TenProt",
+			"NightAlpha_TenResiStun",
+			"NightAlpha_TenResiMove",
+			"NightAlpha_TenResiPoison",
+			"NightAlpha_TenResiBleed",
+			"NightAlpha_TenResiDisease",
+			"NightAlpha_TenResiDebuff",
+			"NightAlpha_TenResiDeathBlow",
+			"NightAlpha_TenResiTrap"
+         ]
+      },
+	  {
+         "id" : "NightAlpha_Set_13",
+         "buffs" : 
+         [
+		 "NightAlpha_SanshiResiStun",
+		 "NightAlpha_SanshiResiMove",
+		 "NightAlpha_SanshiResiPoison",
+		 "NightAlpha_SanshiResiBleed",
+		 "NightAlpha_SanshiResiDisease",
+		 "NightAlpha_SanshiResiDebuff",
+		 "NightAlpha_SanshiResiDeathBlow",
+		 "NightAlpha_SanshiResiTrap",
+		 "NightAlpha_PROT30_NoDes",
+		 "NightAlpha_tooltip_57"
+         ]
+      },
+	  {
+         "id" : "NightAlpha_Set_14",
+         "buffs" : 
+         [
+		 "SPD3",
+		 "DMGH20",
+		 "DMGL20",
+		 "NightAlpha_PROTL20"
+         ]
+      },
+	  {
+         "id" : "NightAlpha_Set_15",
+         "buffs" : 
+         [
+		 "NightAlpha_tooltip_69",
+		 "NightAlpha_tooltip_70",
+		 "NightAlpha_IGNP",
+		 "NightAlpha_IGGD",
+		 "NightAlpha_IGST",
+		 "DMGH25",
+		 "DMGL25"
+         ]
+      },
+	  {
+         "id" : "NightAlpha_Set_16",
+         "buffs" : 
+         [
+		 "NightAlpha_Crit_10",
+		 "NightAlpha_IGNP_20"
+         ]
+      },
+	  {
+         "id" : "NightAlpha_Set_17",
+         "buffs" : 
+         [
+		 "NightAlpha_DebuffChance50",
+		 "NightAlpha_HealDotAmount50",
+		 "NightAlpha_HealDotTimeL50"
+         ]
+      },
+	  {
+         "id" : "NightAlpha_Set_18",
+         "buffs" : 
+         [
+		 "NightAlpha_tooltip_81",
+		 "NightAlpha_tooltip_82"
+         ]
+      },
+	  {
+         "id" : "NightAlpha_Set_19",
+         "buffs" :
+         [
+         ]
+      },
+	  {
+         "id" : "NightAlpha_Set_20",
+         "buffs" :
+         [
+         ]
+      },
+	  {
+         "id" : "NightAlpha_Set_21",
+         "buffs" :
+         [
+		 "NightAlpha_HealRec100"
+         ]
+      },
+	  {
+         "id" : "NightAlpha_Set_22",
+         "buffs" :
+         [
+		 "NightAlpha_Vit100",
+		 "NightAlpha_TenResiStun",
+		 "NightAlpha_TenResiPoison",
+		 "NightAlphaB_tooltip_9"
+         ]
+      },
+	  {
+         "id" : "NightAlpha_Set_23",
+         "buffs" :
+         [
+         ]
+      },
+	  {
+         "id" : "NightAlpha_Set_24",
+         "buffs" :
+         [
+		 "NightAlpha_TenResiStun",
+		 "NightAlpha_ImmuneBleedTime_NoDes",
+		 "NightAlpha_ImmuneBleedAmount_NoDes",
+		 "NightAlpha_ImmunePoisonTime_NoDes",
+	   	 "NightAlpha_ImmunePoisonAmount_NoDes",
+		 "NightAlphaB_tooltip_17"
+         ]
+      },
+	  {
+         "id" : "NightAlpha_Set_25",
+         "buffs" :
+         [
+         ]
+      },
+	  {
+         "id" : "NightAlpha_Set_26",
+         "buffs" :
+         [
+         ]
+      },
+	  {
+         "id" : "NightAlpha_Set_27",
+         "buffs" :
+         [
+         ]
+      },
+	  {
+         "id" : "NightAlpha_Set_28",
+         "buffs" :
+         [
+         ]
+      },
+	  {
+         "id" : "NightAlpha_Set_29",
+         "buffs" :
+         [
+		 "NightAlpha_CRIT100First",
+		 "NightAlphaB_tooltip_36"
+         ]
+      },
+	  {
+         "id" : "NightAlpha_Set_30",
+         "buffs" :
+         [
+		 "NightAlpha_SPD7First"
+         ]
+      },
+	  {
+         "id" : "NightAlpha_Set_31",
+         "buffs" :
+         [
+         ]
+      },
+	  {
+         "id" : "NightAlpha_Set_32",
+         "buffs" :
+         [
+         ]
+      },
+	  {
+         "id" : "NightAlpha_Set_33",
+         "buffs" :
+         [
+		 "NightAlpha_XP50",
+		 "NightAlpha_MaxHp20"
+         ]
+      },
+	  {
+         "id" : "NightAlpha_Set_34",
+         "buffs" :
+         [
+         ]
+      },
+	  {
+         "id" : "NightAlpha_Set_35",
+         "buffs" :
+         [
+         ]
+      },
+	  {
+         "id" : "NightAlpha_Set_36",
+         "buffs" :
+         [
+         ]
+      },
+	  {
+         "id" : "NightAlpha_Set_37",
+         "buffs" :
+         [
+		 "NightAlphaB_tooltip_93",
+		 "NightAlphaB_tooltip_94"
+         ]
+      },
+	  {
+         "id" : "NightAlpha_Set_38",
+         "buffs" :
+         [
+		 "NightAlpha_ACC40On1",
+		 "NightAlpha_CRIT40On1",
+		 "NightAlpha_CRITL30On3",
+		 "NightAlpha_CRITL30On4",
+		 "NightAlpha_ACCL30On3",
+		 "NightAlpha_ACCL30On4",
+		 "NightAlphaB_tooltip_99"
+         ]
+      },
+	  {
+         "id" : "NightAlpha_Set_39",
+         "buffs" :
+         [
+         ]
+      },
+	  {
+         "id" : "NightAlpha_Set_40",
+         "buffs" :
+         [
+         ]
+      },
+	  {
+         "id" : "NightAlpha_Set_41",
+         "buffs" :
+         [
+         ]
+      },
+	  {
+         "id" : "NightAlpha_Set_42",
+         "buffs" :
+         [
+         ]
+      },
+	  {
+         "id" : "NightAlpha_Set_43",
+         "buffs" :
+         [
+         ]
+      },
+	  {
+         "id" : "NightAlpha_Set_44",
+         "buffs" :
+         [
+         ]
+      },
+	  {
+         "id" : "NightAlpha_Set_45",
+         "buffs" :
+         [
+         ]
+      },
+	  {
+         "id" : "NightAlpha_Set_46",
+         "buffs" :
+         [
+         ]
+      },
+	  {
+         "id" : "NightAlpha_Set_47",
+         "buffs" :
+         [
+         ]
+      },
+	  {
+         "id" : "NightAlpha_Set_48",
+         "buffs" :
+         [
+         ]
+      },
+	  {
+         "id" : "NightAlpha_Set_49",
+         "buffs" :
+         [
+         ]
+      },
+	  {
+         "id" : "NightAlpha_Set_50",
+         "buffs" :
+         [
+         ]
+      }
+   ]
+}

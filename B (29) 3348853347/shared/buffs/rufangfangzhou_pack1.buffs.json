@@ -1,0 +1,157 @@
+{
+    "buffs":
+    [
+        {
+            "id" : "A27B_Konggou_buff_1",
+            "stat_type" : "combat_stat_add",
+            "stat_sub_type" : "speed_rating",
+            "amount" : 66,
+            "remove_if_not_active" : false,
+            "rule_type" : "firstroundonly",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+            }
+        },
+        {
+            "id" : "A27B_Konggou_att_buff_1_1",
+            "stat_type" : "combat_stat_multiply",
+            "stat_sub_type" : "damage_low",
+            "amount" : 0.25,
+            "remove_if_not_active" : false,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+            }
+        },
+        {
+            "id" : "A27B_Konggou_att_buff_1_2",
+            "stat_type" : "combat_stat_multiply",
+            "stat_sub_type" : "damage_high",
+            "amount" : 0.25,
+            "remove_if_not_active" : false,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+            }
+        },
+        {
+            "id" : "A27B_Konggou_att_buff_2",
+            "stat_type" : "combat_stat_add",
+            "stat_sub_type" : "protection_rating",
+            "amount" : -1,
+            "remove_if_not_active" : false,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+            }
+        },
+        {
+           "id" : "A27B_Fengwan_buff_1_1",
+           "stat_type" : "combat_stat_multiply",
+           "stat_sub_type" : "damage_low",
+           "amount" : 0.35,
+           "remove_if_not_active" : false,
+           "has_description": false,
+           "rule_type" : "always",
+           "is_false_rule" : false,
+           "rule_data" : {
+              "float" : 0,
+              "string" : ""
+              }
+        },
+        {
+           "id" : "A27B_Fengwan_buff_1_2",
+           "stat_type" : "combat_stat_multiply",
+           "stat_sub_type" : "damage_high",
+           "amount" : 0.35,
+           "remove_if_not_active" : false,
+           "has_description": false,
+           "rule_type" : "always",
+           "is_false_rule" : false,
+           "rule_data" : {
+              "float" : 0,
+              "string" : ""
+              }
+        },
+        {
+            "id" : "A27B_Fengwan_buff_1_3",
+            "stat_type" : "combat_stat_multiply",
+            "stat_sub_type" : "max_hp",
+            "amount" : -0.15,
+            "remove_if_not_active" : false,
+            "has_description": false,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+            }
+        },
+        {
+            "id" : "A27B_Fengwan_buff_2_2",
+            "stat_type" : "combat_stat_add",
+            "stat_sub_type" : "protection_rating",
+            "amount" : 0.2,
+            "remove_if_not_active" : false,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+            }
+        },
+        {
+         "id" : "A27B_Tifeng_buff_1",
+         "stat_type" : "ignore_protection",
+         "stat_sub_type" : "", 
+         "amount" : 0.7,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	 },
+	{
+         "id" : "A27B_Tifeng_buff_2",
+         "stat_type" : "ignore_guard",
+         "stat_sub_type" : "", 
+         "amount" : 1,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	 },
+        {
+            "id" : "A27B_Chengshan_buff_1",
+            "stat_type" : "combat_stat_add",
+            "stat_sub_type" : "attack_rating",
+            "amount" : 0.25,
+            "remove_if_not_active" : true,
+            "has_description": false,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+            }
+        }
+        
+    ]
+}

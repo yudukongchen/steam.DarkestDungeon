@@ -1,0 +1,631 @@
+	
+effect: .name "Shu DeathHeal" .target "performer" .curio_result_type "positive" .chance 100% .heal_percent 1	.on_hit true .on_miss true .queue false .has_description false .can_crit_heal false .apply_once true
+effect: .name "Shu DeathSteal" .target "performer" .curio_result_type "positive" .chance 100% .steal_buff_source_type bsrc_deathsdoor_recovery 1	.on_hit true .on_miss true .queue true .has_description false .can_crit_heal false .apply_once true
+effect: .name "Shu DeathStealth" .target "performer" .chance 10000% .stealth 1 .duration 2 .on_hit true .on_miss true 
+
+//--------------------------------------------------充能
+
+
+//--------------------------------------------------暴击
+
+effect: .name "Shu On Crit" .target "performer" .chance 100% .buff_ids  "Shu_Crit_Bf1" .on_hit true .on_miss false .apply_once true
+
+//--------------------------------------------------物品
+
+effect: .name "Shu_Stw" .target "performer" .item 1 .chance 100% .set_mode Shu_B .heal_percent 0.1 .on_hit true .on_miss true .queue true
+
+//--------------------------------------------------CD
+
+
+//怪癖
+effect: .name "Shu_HasQuirk1" .target "performer" .curio_result_type "positive" .chance 10000% .on_hit true .on_miss true .disease Shu_Quirk1 .apply_once true .has_description false
+
+//.individual_target_actor_rolls true .crit_doesnt_apply_to_roll true
+
+//--------------------------------------------------解魅惑
+
+effect: .name "Shu Uncontrol" .target "performer" .chance 10000% .uncontrol 1 .on_hit true .on_miss true .queue false .has_description false .apply_once true
+
+//--------------------------------------------------美德折磨
+
+effect: .name "Shu Trait HealStress" .target "performer" .curio_result_type "positive" .chance 100% .healstress 5	.on_hit true .on_miss false	.queue true .apply_once true .has_description false
+effect: .name "Shu BarkStress" .target "performer_group" .curio_result_type "negative" .chance 100% .stress 6	.on_hit true .on_miss false	.queue true .apply_once true
+
+//--------------------------------------------------SK1
+
+effect: .name "Shu SK1 deBuff 1" .target "target" .chance 100% .combat_stat_buff 1 .defense_rating_add -0.15 .duration 3 .on_hit true .on_miss false .has_description true .apply_once true
+effect: .name "Shu SK1 deBuff 2" .target "target" .chance 110% .combat_stat_buff 1 .defense_rating_add -0.16 .duration 3 .on_hit true .on_miss false .has_description true .apply_once true
+effect: .name "Shu SK1 deBuff 3" .target "target" .chance 120% .combat_stat_buff 1 .defense_rating_add -0.17 .duration 3 .on_hit true .on_miss false .has_description true .apply_once true
+effect: .name "Shu SK1 deBuff 4" .target "target" .chance 130% .combat_stat_buff 1 .defense_rating_add -0.18 .duration 3 .on_hit true .on_miss false .has_description true .apply_once true
+effect: .name "Shu SK1 deBuff 5" .target "target" .chance 140% .combat_stat_buff 1 .defense_rating_add -0.20 .duration 3 .on_hit true .on_miss false .has_description true .apply_once true
+
+
+//--------------------------------------------------SK2
+effect: .name "Shu SK2 heals 1" .target "target" .chance 100% .heal 3 .on_hit true .on_miss false .has_description true .apply_once true
+effect: .name "Shu SK2 heals 11" .target "target" .chance 100% .dotHpHeal 1 .duration 2 .on_hit true .on_miss false .has_description false .apply_once true
+
+effect: .name "Shu SK2 heals 2" .target "target" .chance 100% .heal 4 .on_hit true .on_miss false .has_description true .apply_once true
+effect: .name "Shu SK2 heals 21" .target "target" .chance 100% .dotHpHeal 1 .duration 2 .on_hit true .on_miss false .has_description false .apply_once true
+
+effect: .name "Shu SK2 heals 3" .target "target" .chance 100% .heal 5 .on_hit true .on_miss false .has_description true .apply_once true
+effect: .name "Shu SK2 heals 31" .target "target" .chance 100% .dotHpHeal 2 .duration 2 .on_hit true .on_miss false .has_description false .apply_once true
+
+effect: .name "Shu SK2 heals 4" .target "target" .chance 100% .heal 6 .on_hit true .on_miss false .has_description true .apply_once true
+effect: .name "Shu SK2 heals 41" .target "target" .chance 100% .dotHpHeal 2 .duration 2 .on_hit true .on_miss false .has_description false .apply_once true
+
+effect: .name "Shu SK2 heals 5" .target "target" .chance 100% .heal 6 .on_hit true .on_miss false .has_description true .apply_once true
+effect: .name "Shu SK2 heals 51" .target "target" .chance 100% .dotHpHeal 3 .duration 2 .on_hit true .on_miss false .has_description false .apply_once true
+
+effect: .name "Shu SK2 Buff 1" .target "target" .chance 100% .combat_stat_buff 1 .protection_rating_add 0.1 .duration 2 .on_hit true .on_miss true .has_description true .apply_once true
+
+effect: .name "Shu SK2 BFs 1" .target "performer" .chance 100% .buff_ids CluesXC_QuirkSk2_1 .on_hit true .on_miss false .has_description true .skill_instant true
+
+
+//--------------------------------------------------SK3
+//动画用bUFF 23skill ShuaHYdot1
+effect: .name "Shu SK3 SKAD" .target "target" .chance 10000% .actor_dot "ShuaHYdot1" .on_hit true .on_miss false .queue false
+
+effect: .name "Shu SK3 healA 1" .target "target" .chance 100% .dotHpHeal 1 .duration 2 .on_hit true .on_miss false .has_description false .apply_once true
+effect: .name "Shu SK3 healA 2" .target "target" .chance 100% .dotHpHeal 1 .duration 2 .on_hit true .on_miss false .has_description false .apply_once true
+effect: .name "Shu SK3 healA 3" .target "target" .chance 100% .dotHpHeal 2 .duration 2 .on_hit true .on_miss false .has_description false .apply_once true
+effect: .name "Shu SK3 healA 4" .target "target" .chance 100% .dotHpHeal 2 .duration 2 .on_hit true .on_miss false .has_description false .apply_once true
+effect: .name "Shu SK3 healA 5" .target "target" .chance 100% .dotHpHeal 3 .duration 2 .on_hit true .on_miss false .has_description false .apply_once true
+
+effect: .name "Shu SK3 healB 1" .target "performer" .chance 100% .dotHpHeal 1 .duration 2 .on_hit true .on_miss false .has_description false .apply_once true
+effect: .name "Shu SK3 healB 2" .target "performer" .chance 100% .dotHpHeal 1 .duration 2 .on_hit true .on_miss false .has_description false .apply_once true
+effect: .name "Shu SK3 healB 3" .target "performer" .chance 100% .dotHpHeal 2 .duration 2 .on_hit true .on_miss false .has_description false .apply_once true
+effect: .name "Shu SK3 healB 4" .target "performer" .chance 100% .dotHpHeal 2 .duration 2 .on_hit true .on_miss false .has_description false .apply_once true
+effect: .name "Shu SK3 healB 5" .target "performer" .chance 100% .dotHpHeal 3 .duration 2 .on_hit true .on_miss false .has_description false .apply_once true
+
+//effect: .name "Clear Guard Target" .target "target" .chance 100% .clearguarding 1 .clearguarded 1 .on_hit true .on_miss true .has_description false .queue true
+//effect: .name "Clear Guard Performer" .target "performer" .chance 100% .clearguarding 1 .clearguarded 1 .on_hit true .on_miss true .has_description false
+
+effect: .name "Shu Guard 1"  .target "target" .curio_result_type "positive" .guard 1 .on_hit true .on_miss true .duration 4 .has_description false
+
+effect: .name "Shu SK3 Buff 1" .target "performer" .chance 100% .combat_stat_buff 1 .protection_rating_add 0.12 .duration 4 .on_hit true .on_miss true .has_description false .apply_once true
+effect: .name "Shu SK3 Buff 2" .target "performer" .chance 100% .combat_stat_buff 1 .protection_rating_add 0.15 .duration 4 .on_hit true .on_miss true .has_description false .apply_once true
+effect: .name "Shu SK3 Buff 3" .target "performer" .chance 100% .combat_stat_buff 1 .protection_rating_add 0.17 .duration 4 .on_hit true .on_miss true .has_description false .apply_once true
+effect: .name "Shu SK3 Buff 4" .target "performer" .chance 100% .combat_stat_buff 1 .protection_rating_add 0.19 .duration 4 .on_hit true .on_miss true .has_description false .apply_once true
+effect: .name "Shu SK3 Buff 5" .target "performer" .chance 100% .combat_stat_buff 1 .protection_rating_add 0.21 .duration 4 .on_hit true .on_miss true .has_description false .apply_once true
+
+//--------------------------------------------------SK4
+effect: .name "Shu SK4 push A" .target "target" .chance 50000% .push 2 .on_hit true .on_miss true .has_description false .apply_once true
+
+effect: .name "Shu SK4 DBF 1" .target "target" .chance 100% .buff_ids  "Shu_SK4_DBfa_1" "Shu_SK4_DBfb_1" "Shu_SK4_DBfc_1" .on_hit true .on_miss true .has_description true .apply_once true
+effect: .name "Shu SK4 DBF 2" .target "target" .chance 110% .buff_ids  "Shu_SK4_DBfa_2" "Shu_SK4_DBfb_2" "Shu_SK4_DBfc_2" .on_hit true .on_miss true .has_description true .apply_once true
+effect: .name "Shu SK4 DBF 3" .target "target" .chance 120% .buff_ids  "Shu_SK4_DBfa_3" "Shu_SK4_DBfb_3" "Shu_SK4_DBfc_3" .on_hit true .on_miss true .has_description true .apply_once true
+effect: .name "Shu SK4 DBF 4" .target "target" .chance 130% .buff_ids  "Shu_SK4_DBfa_4" "Shu_SK4_DBfb_4" "Shu_SK4_DBfc_4" .on_hit true .on_miss true .has_description true .apply_once true
+effect: .name "Shu SK4 DBF 5" .target "target" .chance 140% .buff_ids  "Shu_SK4_DBfa_5" "Shu_SK4_DBfb_5" "Shu_SK4_DBfc_5" .on_hit true .on_miss true .has_description true .apply_once true
+
+//--------------------------------------------------SK5
+effect: .name "Shu SK5 healA 11" .target "performer".chance 80% .heal 1 .on_hit true .on_miss false .has_description false .apply_once true
+effect: .name "Shu SK5 healA 12" .target "performer".chance 50% .heal 1 .on_hit true .on_miss false .has_description false .apply_once true
+effect: .name "Shu SK5 healA 13" .target "performer".chance 30% .heal 1 .on_hit true .on_miss false .has_description false .apply_once true
+
+effect: .name "Shu SK5 healA 20" .target "performer".chance 100% .heal 1 .on_hit true .on_miss false .has_description false .apply_once true
+effect: .name "Shu SK5 healA 21" .target "performer".chance 50% .heal 1 .on_hit true .on_miss false .has_description false .apply_once true
+effect: .name "Shu SK5 healA 22" .target "performer".chance 50% .heal 1 .on_hit true .on_miss false .has_description false .apply_once true
+effect: .name "Shu SK5 healA 23" .target "performer".chance 30% .heal 1 .on_hit true .on_miss false .has_description false .apply_once true
+
+effect: .name "Shu SK5 healA 30" .target "performer".chance 100% .heal 2 .on_hit true .on_miss false .has_description false .apply_once true
+effect: .name "Shu SK5 healA 31" .target "performer".chance 50% .heal 1 .on_hit true .on_miss false .has_description false .apply_once true
+effect: .name "Shu SK5 healA 32" .target "performer".chance 50% .heal 1 .on_hit true .on_miss false .has_description false .apply_once true
+effect: .name "Shu SK5 healA 33" .target "performer".chance 30% .heal 1 .on_hit true .on_miss false .has_description false .apply_once true
+effect: .name "Shu SK5 healA 34" .target "performer".chance 30% .heal 1 .on_hit true .on_miss false .has_description false .apply_once true
+
+effect: .name "Shu SK5 healA 40" .target "performer".chance 100% .heal 3 .on_hit true .on_miss false .has_description false .apply_once true
+effect: .name "Shu SK5 healA 41" .target "performer".chance 50% .heal 1 .on_hit true .on_miss false .has_description false .apply_once true
+effect: .name "Shu SK5 healA 42" .target "performer".chance 50% .heal 1 .on_hit true .on_miss false .has_description false .apply_once true
+effect: .name "Shu SK5 healA 43" .target "performer".chance 30% .heal 1 .on_hit true .on_miss false .has_description false .apply_once true
+effect: .name "Shu SK5 healA 44" .target "performer".chance 30% .heal 1 .on_hit true .on_miss false .has_description false .apply_once true
+
+effect: .name "Shu SK5 healA 50" .target "performer".chance 100% .heal 4 .on_hit true .on_miss false .has_description false .apply_once true
+effect: .name "Shu SK5 healA 51" .target "performer".chance 50% .heal 1 .on_hit true .on_miss false .has_description false .apply_once true
+effect: .name "Shu SK5 healA 52" .target "performer".chance 50% .heal 1 .on_hit true .on_miss false .has_description false .apply_once true
+effect: .name "Shu SK5 healA 53" .target "performer".chance 30% .heal 1 .on_hit true .on_miss false .has_description false .apply_once true
+effect: .name "Shu SK5 healA 54" .target "performer".chance 30% .heal 1 .on_hit true .on_miss false .has_description false .apply_once true
+
+//--------------------------------------------------SK6
+effect: .name "Shu Sk6 atkbf 1" .curio_result_type "positive" .target "performer" .chance 100% .buff_ids RShu_Sk6_atk .on_hit true .on_miss false .has_description false .skill_instant true 
+effect: .name "Shu Sk6 killcorpse" .target "target" .chance 100% .kill_enemy_types corpse .on_hit true .on_miss false .has_description false .apply_once true
+
+effect: .name "Shu SK6 healA 1" .target "performer_group" .chance 100% .healstress 3 .on_hit true .on_miss false .has_description false .apply_once false
+effect: .name "Shu SK6 healA 2" .target "performer_group" .chance 100% .healstress 4 .on_hit true .on_miss false .has_description false .apply_once false
+effect: .name "Shu SK6 healA 3" .target "performer_group" .chance 100% .healstress 5 .on_hit true .on_miss false .has_description false .apply_once false
+effect: .name "Shu SK6 healA 4" .target "performer_group" .chance 100% .healstress 5 .on_hit true .on_miss false .has_description false .apply_once false
+effect: .name "Shu SK6 healA 5" .target "performer_group" .chance 100% .healstress 6 .on_hit true .on_miss false .has_description false .apply_once false
+
+effect: .name "Shu SK6 healB 1" .target "performer_group" .chance 100% .heal 4 .on_hit true .on_miss false .has_description false .apply_once false
+effect: .name "Shu SK6 healB 2" .target "performer_group" .chance 100% .heal 5 .on_hit true .on_miss false .has_description false .apply_once false
+effect: .name "Shu SK6 healB 3" .target "performer_group" .chance 100% .heal 6 .on_hit true .on_miss false .has_description false .apply_once false
+effect: .name "Shu SK6 healB 4" .target "performer_group" .chance 100% .heal 7 .on_hit true .on_miss false .has_description false .apply_once false
+effect: .name "Shu SK6 healB 5" .target "performer_group" .chance 100% .heal 8 .on_hit true .on_miss false .has_description false .apply_once false
+
+//--------------------------------------------------SK7
+//动画用bUFF
+effect: .name "Shu SK7 SKAD" .target "target" .chance 10000% .actor_dot "ShuaHYdot1" .on_hit true .on_miss false .queue false
+
+effect: .name "Shu SK7 Buff 1" .target "performer_group" .chance 100% .buff_ids "Shu_SK7_bf1" .on_hit true .on_miss true .has_description false .apply_once true
+effect: .name "Shu SK7 Buff 2" .target "performer_group" .chance 100% .buff_ids "Shu_SK7_bf2" .on_hit true .on_miss true .has_description false .apply_once true
+effect: .name "Shu SK7 Buff 3" .target "performer_group" .chance 100% .buff_ids "Shu_SK7_bf3" .on_hit true .on_miss true .has_description false .apply_once true
+effect: .name "Shu SK7 Buff 4" .target "performer_group" .chance 100% .buff_ids "Shu_SK7_bf4" .on_hit true .on_miss true .has_description false .apply_once true
+effect: .name "Shu SK7 Buff 5" .target "performer_group" .chance 100% .buff_ids "Shu_SK7_bf5" .on_hit true .on_miss true .has_description false .apply_once true
+
+effect: .name "Shu SK7 ClearHeal" .target "performer_group" .chance 100% .clearDotStress 1 .on_hit true .on_miss false .has_description false .apply_once true
+
+effect: .name "Shu SK7 Heal 1" .target "performer_group" .chance 100% .dotHpHeal 2 .duration 3 .on_hit true .on_miss false .has_description false .apply_once true
+effect: .name "Shu SK7 Heal 2" .target "performer_group" .chance 100% .dotHpHeal 2 .duration 4 .on_hit true .on_miss false .has_description false .apply_once true
+effect: .name "Shu SK7 Heal 3" .target "performer_group" .chance 100% .dotHpHeal 2 .duration 5 .on_hit true .on_miss false .has_description false .apply_once true
+effect: .name "Shu SK7 Heal 4" .target "performer_group" .chance 100% .dotHpHeal 3 .duration 5 .on_hit true .on_miss false .has_description false .apply_once true
+effect: .name "Shu SK7 Heal 5" .target "performer_group" .chance 100% .dotHpHeal 4 .duration 5 .on_hit true .on_miss false .has_description false .apply_once true
+
+//SK7重创bsrc_deathsdoor_recovery_heart_attack  bsrc_deathsdoor_recovery
+
+effect: .name "Shu ClearPTA" .target "performer_group_other" .chance 100% .steal_buff_source_type bsrc_deathsdoor_recovery .on_hit true .on_miss true .has_description false .apply_once true
+effect: .name "Shu ClearPPA" .target "performer" .chance 100% .steal_buff_source_type bsrc_deathsdoor_recovery .on_hit true .on_miss true .has_description false .apply_once true
+
+effect: .name "Shu ClearPTB" .target "performer_group_other" .chance 100% .steal_buff_source_type bsrc_deathsdoor_recovery_heart_attack .on_hit true .on_miss true .has_description false .apply_once true
+effect: .name "Shu ClearPPB" .target "performer" .chance 100% .steal_buff_source_type bsrc_deathsdoor_recovery_heart_attack .on_hit true .on_miss true .has_description false .apply_once true
+
+//SK7CD
+effect: .name "Shu Daze CD" .target "performer" .curio_result_type "negative" .chance 0%  .daze 1 .duration 1 .on_hit false .on_miss false .can_apply_on_death true .has_description false
+effect: .name "Shu Dis Daze" .target "performer" .chance 100% .buff_ids "Shu_DisDaze" .apply_once true .on_hit true .on_miss true .duration 1 .buff_duration_type quest_end .has_description false 
+
+//美德与折磨
+effect: .name "SHUBUGB_healeffect1" .target "target" .chance 100% .heal_percent 0.1 .on_hit true .on_miss true .has_description false .apply_once true
+effect: .name "SHUBUGB_healeffect2" .target "target" .chance 100% .heal_percent 0.25 .on_hit true .on_miss true .has_description false .apply_once true
+
+effect: .name "SHUBUGAeffect1" .target "performer" .chance 100% .dotPoison 1 .duration 3 .on_hit true .on_miss true .has_description false .apply_once true
+
+
+//--------------------------------------------------饰品
+
+effect: .name "Shu_er1_effect_1" .target "target" .chance 100% .cure_bleed 1 .on_hit true .on_miss true .has_description true .apply_once false
+effect: .name "Shu_er1_effect_2" .target "target" .chance 100% .cure_poison 1 .on_hit true .on_miss true .has_description true .apply_once false
+
+effect: .name "Shu_er2_effect_1" .target "target" .chance 100% .dotHpHeal 1 .duration 1 .on_hit true .on_miss true .has_description true .apply_once false
+
+
+//Tooltip
+
+effect: .name "SK1_Shu_tooltip1" .chance 100% .target "performer" .buff_ids "SK1_Shu_BFTT1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK1_Shu_tooltip1_1" .chance 100% .target "performer" .buff_ids "SK1_Shu_BFTT1_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK1_Shu_tooltip1_2" .chance 100% .target "performer" .buff_ids "SK1_Shu_BFTT1_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK1_Shu_tooltip1_3" .chance 100% .target "performer" .buff_ids "SK1_Shu_BFTT1_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK1_Shu_tooltip1_4" .chance 100% .target "performer" .buff_ids "SK1_Shu_BFTT1_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK1_Shu_tooltip2" .chance 100% .target "performer" .buff_ids "SK1_Shu_BFTT2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK1_Shu_tooltip2_1" .chance 100% .target "performer" .buff_ids "SK1_Shu_BFTT2_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK1_Shu_tooltip2_2" .chance 100% .target "performer" .buff_ids "SK1_Shu_BFTT2_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK1_Shu_tooltip2_3" .chance 100% .target "performer" .buff_ids "SK1_Shu_BFTT2_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK1_Shu_tooltip2_4" .chance 100% .target "performer" .buff_ids "SK1_Shu_BFTT2_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK1_Shu_tooltip3" .chance 100% .target "performer" .buff_ids "SK1_Shu_BFTT3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK1_Shu_tooltip3_1" .chance 100% .target "performer" .buff_ids "SK1_Shu_BFTT3_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK1_Shu_tooltip3_2" .chance 100% .target "performer" .buff_ids "SK1_Shu_BFTT3_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK1_Shu_tooltip3_3" .chance 100% .target "performer" .buff_ids "SK1_Shu_BFTT3_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK1_Shu_tooltip3_4" .chance 100% .target "performer" .buff_ids "SK1_Shu_BFTT3_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK1_Shu_tooltip4" .chance 100% .target "performer" .buff_ids "SK1_Shu_BFTT4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK1_Shu_tooltip4_1" .chance 100% .target "performer" .buff_ids "SK1_Shu_BFTT4_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK1_Shu_tooltip4_2" .chance 100% .target "performer" .buff_ids "SK1_Shu_BFTT4_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK1_Shu_tooltip4_3" .chance 100% .target "performer" .buff_ids "SK1_Shu_BFTT4_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK1_Shu_tooltip4_4" .chance 100% .target "performer" .buff_ids "SK1_Shu_BFTT4_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK1_Shu_tooltip5" .chance 100% .target "performer" .buff_ids "SK1_Shu_BFTT5" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK1_Shu_tooltip5_1" .chance 100% .target "performer" .buff_ids "SK1_Shu_BFTT5_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK1_Shu_tooltip5_2" .chance 100% .target "performer" .buff_ids "SK1_Shu_BFTT5_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK1_Shu_tooltip5_3" .chance 100% .target "performer" .buff_ids "SK1_Shu_BFTT5_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK1_Shu_tooltip5_4" .chance 100% .target "performer" .buff_ids "SK1_Shu_BFTT5_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+
+effect: .name "SK2_Shu_tooltip1" .chance 100% .target "performer" .buff_ids "SK2_Shu_BFTT1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK2_Shu_tooltip1_1" .chance 100% .target "performer" .buff_ids "SK2_Shu_BFTT1_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK2_Shu_tooltip1_2" .chance 100% .target "performer" .buff_ids "SK2_Shu_BFTT1_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK2_Shu_tooltip1_3" .chance 100% .target "performer" .buff_ids "SK2_Shu_BFTT1_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK2_Shu_tooltip1_4" .chance 100% .target "performer" .buff_ids "SK2_Shu_BFTT1_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK2_Shu_tooltip2" .chance 100% .target "performer" .buff_ids "SK2_Shu_BFTT2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK2_Shu_tooltip2_1" .chance 100% .target "performer" .buff_ids "SK2_Shu_BFTT2_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK2_Shu_tooltip2_2" .chance 100% .target "performer" .buff_ids "SK2_Shu_BFTT2_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK2_Shu_tooltip2_3" .chance 100% .target "performer" .buff_ids "SK2_Shu_BFTT2_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK2_Shu_tooltip2_4" .chance 100% .target "performer" .buff_ids "SK2_Shu_BFTT2_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK2_Shu_tooltip3" .chance 100% .target "performer" .buff_ids "SK2_Shu_BFTT3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK2_Shu_tooltip3_1" .chance 100% .target "performer" .buff_ids "SK2_Shu_BFTT3_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK2_Shu_tooltip3_2" .chance 100% .target "performer" .buff_ids "SK2_Shu_BFTT3_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK2_Shu_tooltip3_3" .chance 100% .target "performer" .buff_ids "SK2_Shu_BFTT3_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK2_Shu_tooltip3_4" .chance 100% .target "performer" .buff_ids "SK2_Shu_BFTT3_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK2_Shu_tooltip4" .chance 100% .target "performer" .buff_ids "SK2_Shu_BFTT4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK2_Shu_tooltip4_1" .chance 100% .target "performer" .buff_ids "SK2_Shu_BFTT4_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK2_Shu_tooltip4_2" .chance 100% .target "performer" .buff_ids "SK2_Shu_BFTT4_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK2_Shu_tooltip4_3" .chance 100% .target "performer" .buff_ids "SK2_Shu_BFTT4_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK2_Shu_tooltip4_4" .chance 100% .target "performer" .buff_ids "SK2_Shu_BFTT4_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK2_Shu_tooltip5" .chance 100% .target "performer" .buff_ids "SK2_Shu_BFTT5" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK2_Shu_tooltip5_1" .chance 100% .target "performer" .buff_ids "SK2_Shu_BFTT5_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK2_Shu_tooltip5_2" .chance 100% .target "performer" .buff_ids "SK2_Shu_BFTT5_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK2_Shu_tooltip5_3" .chance 100% .target "performer" .buff_ids "SK2_Shu_BFTT5_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK2_Shu_tooltip5_4" .chance 100% .target "performer" .buff_ids "SK2_Shu_BFTT5_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+
+effect: .name "SK3_Shu_tooltip1" .chance 100% .target "performer" .buff_ids "SK3_Shu_BFTT1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK3_Shu_tooltip1_1" .chance 100% .target "performer" .buff_ids "SK3_Shu_BFTT1_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK3_Shu_tooltip1_2" .chance 100% .target "performer" .buff_ids "SK3_Shu_BFTT1_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK3_Shu_tooltip1_3" .chance 100% .target "performer" .buff_ids "SK3_Shu_BFTT1_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK3_Shu_tooltip1_4" .chance 100% .target "performer" .buff_ids "SK3_Shu_BFTT1_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK3_Shu_tooltip2" .chance 100% .target "performer" .buff_ids "SK3_Shu_BFTT2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK3_Shu_tooltip2_1" .chance 100% .target "performer" .buff_ids "SK3_Shu_BFTT2_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK3_Shu_tooltip2_2" .chance 100% .target "performer" .buff_ids "SK3_Shu_BFTT2_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK3_Shu_tooltip2_3" .chance 100% .target "performer" .buff_ids "SK3_Shu_BFTT2_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK3_Shu_tooltip2_4" .chance 100% .target "performer" .buff_ids "SK3_Shu_BFTT2_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK3_Shu_tooltip3" .chance 100% .target "performer" .buff_ids "SK3_Shu_BFTT3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK3_Shu_tooltip3_1" .chance 100% .target "performer" .buff_ids "SK3_Shu_BFTT3_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK3_Shu_tooltip3_2" .chance 100% .target "performer" .buff_ids "SK3_Shu_BFTT3_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK3_Shu_tooltip3_3" .chance 100% .target "performer" .buff_ids "SK3_Shu_BFTT3_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK3_Shu_tooltip3_4" .chance 100% .target "performer" .buff_ids "SK3_Shu_BFTT3_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK3_Shu_tooltip4" .chance 100% .target "performer" .buff_ids "SK3_Shu_BFTT4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK3_Shu_tooltip4_1" .chance 100% .target "performer" .buff_ids "SK3_Shu_BFTT4_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK3_Shu_tooltip4_2" .chance 100% .target "performer" .buff_ids "SK3_Shu_BFTT4_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK3_Shu_tooltip4_3" .chance 100% .target "performer" .buff_ids "SK3_Shu_BFTT4_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK3_Shu_tooltip4_4" .chance 100% .target "performer" .buff_ids "SK3_Shu_BFTT4_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK3_Shu_tooltip5" .chance 100% .target "performer" .buff_ids "SK3_Shu_BFTT5" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK3_Shu_tooltip5_1" .chance 100% .target "performer" .buff_ids "SK3_Shu_BFTT5_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK3_Shu_tooltip5_2" .chance 100% .target "performer" .buff_ids "SK3_Shu_BFTT5_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK3_Shu_tooltip5_3" .chance 100% .target "performer" .buff_ids "SK3_Shu_BFTT5_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK3_Shu_tooltip5_4" .chance 100% .target "performer" .buff_ids "SK3_Shu_BFTT5_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+
+effect: .name "SK4_Shu_tooltip1" .chance 100% .target "performer" .buff_ids "SK4_Shu_BFTT1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK4_Shu_tooltip1_1" .chance 100% .target "performer" .buff_ids "SK4_Shu_BFTT1_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK4_Shu_tooltip1_2" .chance 100% .target "performer" .buff_ids "SK4_Shu_BFTT1_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK4_Shu_tooltip1_3" .chance 100% .target "performer" .buff_ids "SK4_Shu_BFTT1_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK4_Shu_tooltip1_4" .chance 100% .target "performer" .buff_ids "SK4_Shu_BFTT1_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK4_Shu_tooltip2" .chance 100% .target "performer" .buff_ids "SK4_Shu_BFTT2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK4_Shu_tooltip2_1" .chance 100% .target "performer" .buff_ids "SK4_Shu_BFTT2_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK4_Shu_tooltip2_2" .chance 100% .target "performer" .buff_ids "SK4_Shu_BFTT2_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK4_Shu_tooltip2_3" .chance 100% .target "performer" .buff_ids "SK4_Shu_BFTT2_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK4_Shu_tooltip2_4" .chance 100% .target "performer" .buff_ids "SK4_Shu_BFTT2_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK4_Shu_tooltip3" .chance 100% .target "performer" .buff_ids "SK4_Shu_BFTT3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK4_Shu_tooltip3_1" .chance 100% .target "performer" .buff_ids "SK4_Shu_BFTT3_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK4_Shu_tooltip3_2" .chance 100% .target "performer" .buff_ids "SK4_Shu_BFTT3_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK4_Shu_tooltip3_3" .chance 100% .target "performer" .buff_ids "SK4_Shu_BFTT3_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK4_Shu_tooltip3_4" .chance 100% .target "performer" .buff_ids "SK4_Shu_BFTT3_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK4_Shu_tooltip4" .chance 100% .target "performer" .buff_ids "SK4_Shu_BFTT4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK4_Shu_tooltip4_1" .chance 100% .target "performer" .buff_ids "SK4_Shu_BFTT4_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK4_Shu_tooltip4_2" .chance 100% .target "performer" .buff_ids "SK4_Shu_BFTT4_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK4_Shu_tooltip4_3" .chance 100% .target "performer" .buff_ids "SK4_Shu_BFTT4_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK4_Shu_tooltip4_4" .chance 100% .target "performer" .buff_ids "SK4_Shu_BFTT4_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK4_Shu_tooltip5" .chance 100% .target "performer" .buff_ids "SK4_Shu_BFTT5" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK4_Shu_tooltip5_1" .chance 100% .target "performer" .buff_ids "SK4_Shu_BFTT5_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK4_Shu_tooltip5_2" .chance 100% .target "performer" .buff_ids "SK4_Shu_BFTT5_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK4_Shu_tooltip5_3" .chance 100% .target "performer" .buff_ids "SK4_Shu_BFTT5_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK4_Shu_tooltip5_4" .chance 100% .target "performer" .buff_ids "SK4_Shu_BFTT5_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+
+effect: .name "SK5_Shu_tooltip1" .chance 100% .target "performer" .buff_ids "SK5_Shu_BFTT1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK5_Shu_tooltip1_1" .chance 100% .target "performer" .buff_ids "SK5_Shu_BFTT1_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK5_Shu_tooltip1_2" .chance 100% .target "performer" .buff_ids "SK5_Shu_BFTT1_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK5_Shu_tooltip1_3" .chance 100% .target "performer" .buff_ids "SK5_Shu_BFTT1_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK5_Shu_tooltip1_4" .chance 100% .target "performer" .buff_ids "SK5_Shu_BFTT1_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK5_Shu_tooltip2" .chance 100% .target "performer" .buff_ids "SK5_Shu_BFTT2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK5_Shu_tooltip2_1" .chance 100% .target "performer" .buff_ids "SK5_Shu_BFTT2_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK5_Shu_tooltip2_2" .chance 100% .target "performer" .buff_ids "SK5_Shu_BFTT2_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK5_Shu_tooltip2_3" .chance 100% .target "performer" .buff_ids "SK5_Shu_BFTT2_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK5_Shu_tooltip2_4" .chance 100% .target "performer" .buff_ids "SK5_Shu_BFTT2_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK5_Shu_tooltip3" .chance 100% .target "performer" .buff_ids "SK5_Shu_BFTT3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK5_Shu_tooltip3_1" .chance 100% .target "performer" .buff_ids "SK5_Shu_BFTT3_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK5_Shu_tooltip3_2" .chance 100% .target "performer" .buff_ids "SK5_Shu_BFTT3_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK5_Shu_tooltip3_3" .chance 100% .target "performer" .buff_ids "SK5_Shu_BFTT3_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK5_Shu_tooltip3_4" .chance 100% .target "performer" .buff_ids "SK5_Shu_BFTT3_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK5_Shu_tooltip4" .chance 100% .target "performer" .buff_ids "SK5_Shu_BFTT4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK5_Shu_tooltip4_1" .chance 100% .target "performer" .buff_ids "SK5_Shu_BFTT4_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK5_Shu_tooltip4_2" .chance 100% .target "performer" .buff_ids "SK5_Shu_BFTT4_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK5_Shu_tooltip4_3" .chance 100% .target "performer" .buff_ids "SK5_Shu_BFTT4_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK5_Shu_tooltip4_4" .chance 100% .target "performer" .buff_ids "SK5_Shu_BFTT4_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK5_Shu_tooltip5" .chance 100% .target "performer" .buff_ids "SK5_Shu_BFTT5" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK5_Shu_tooltip5_1" .chance 100% .target "performer" .buff_ids "SK5_Shu_BFTT5_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK5_Shu_tooltip5_2" .chance 100% .target "performer" .buff_ids "SK5_Shu_BFTT5_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK5_Shu_tooltip5_3" .chance 100% .target "performer" .buff_ids "SK5_Shu_BFTT5_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK5_Shu_tooltip5_4" .chance 100% .target "performer" .buff_ids "SK5_Shu_BFTT5_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+
+effect: .name "SK6_Shu_tooltip1" .chance 100% .target "performer" .buff_ids "SK6_Shu_BFTT1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK6_Shu_tooltip1_1" .chance 100% .target "performer" .buff_ids "SK6_Shu_BFTT1_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK6_Shu_tooltip1_2" .chance 100% .target "performer" .buff_ids "SK6_Shu_BFTT1_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK6_Shu_tooltip1_3" .chance 100% .target "performer" .buff_ids "SK6_Shu_BFTT1_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK6_Shu_tooltip1_4" .chance 100% .target "performer" .buff_ids "SK6_Shu_BFTT1_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK6_Shu_tooltip2" .chance 100% .target "performer" .buff_ids "SK6_Shu_BFTT2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK6_Shu_tooltip2_1" .chance 100% .target "performer" .buff_ids "SK6_Shu_BFTT2_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK6_Shu_tooltip2_2" .chance 100% .target "performer" .buff_ids "SK6_Shu_BFTT2_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK6_Shu_tooltip2_3" .chance 100% .target "performer" .buff_ids "SK6_Shu_BFTT2_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK6_Shu_tooltip2_4" .chance 100% .target "performer" .buff_ids "SK6_Shu_BFTT2_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK6_Shu_tooltip3" .chance 100% .target "performer" .buff_ids "SK6_Shu_BFTT3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK6_Shu_tooltip3_1" .chance 100% .target "performer" .buff_ids "SK6_Shu_BFTT3_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK6_Shu_tooltip3_2" .chance 100% .target "performer" .buff_ids "SK6_Shu_BFTT3_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK6_Shu_tooltip3_3" .chance 100% .target "performer" .buff_ids "SK6_Shu_BFTT3_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK6_Shu_tooltip3_4" .chance 100% .target "performer" .buff_ids "SK6_Shu_BFTT3_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK6_Shu_tooltip4" .chance 100% .target "performer" .buff_ids "SK6_Shu_BFTT4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK6_Shu_tooltip4_1" .chance 100% .target "performer" .buff_ids "SK6_Shu_BFTT4_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK6_Shu_tooltip4_2" .chance 100% .target "performer" .buff_ids "SK6_Shu_BFTT4_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK6_Shu_tooltip4_3" .chance 100% .target "performer" .buff_ids "SK6_Shu_BFTT4_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK6_Shu_tooltip4_4" .chance 100% .target "performer" .buff_ids "SK6_Shu_BFTT4_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK6_Shu_tooltip5" .chance 100% .target "performer" .buff_ids "SK6_Shu_BFTT5" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK6_Shu_tooltip5_1" .chance 100% .target "performer" .buff_ids "SK6_Shu_BFTT5_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK6_Shu_tooltip5_2" .chance 100% .target "performer" .buff_ids "SK6_Shu_BFTT5_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK6_Shu_tooltip5_3" .chance 100% .target "performer" .buff_ids "SK6_Shu_BFTT5_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK6_Shu_tooltip5_4" .chance 100% .target "performer" .buff_ids "SK6_Shu_BFTT5_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+
+effect: .name "SK7_Shu_tooltip1" .chance 100% .target "performer" .buff_ids "SK7_Shu_BFTT1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK7_Shu_tooltip1_1" .chance 100% .target "performer" .buff_ids "SK7_Shu_BFTT1_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK7_Shu_tooltip1_2" .chance 100% .target "performer" .buff_ids "SK7_Shu_BFTT1_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK7_Shu_tooltip1_3" .chance 100% .target "performer" .buff_ids "SK7_Shu_BFTT1_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK7_Shu_tooltip1_4" .chance 100% .target "performer" .buff_ids "SK7_Shu_BFTT1_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK7_Shu_tooltip2" .chance 100% .target "performer" .buff_ids "SK7_Shu_BFTT2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK7_Shu_tooltip2_1" .chance 100% .target "performer" .buff_ids "SK7_Shu_BFTT2_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK7_Shu_tooltip2_2" .chance 100% .target "performer" .buff_ids "SK7_Shu_BFTT2_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK7_Shu_tooltip2_3" .chance 100% .target "performer" .buff_ids "SK7_Shu_BFTT2_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK7_Shu_tooltip2_4" .chance 100% .target "performer" .buff_ids "SK7_Shu_BFTT2_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK7_Shu_tooltip3" .chance 100% .target "performer" .buff_ids "SK7_Shu_BFTT3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK7_Shu_tooltip3_1" .chance 100% .target "performer" .buff_ids "SK7_Shu_BFTT3_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK7_Shu_tooltip3_2" .chance 100% .target "performer" .buff_ids "SK7_Shu_BFTT3_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK7_Shu_tooltip3_3" .chance 100% .target "performer" .buff_ids "SK7_Shu_BFTT3_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK7_Shu_tooltip3_4" .chance 100% .target "performer" .buff_ids "SK7_Shu_BFTT3_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK7_Shu_tooltip4" .chance 100% .target "performer" .buff_ids "SK7_Shu_BFTT4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK7_Shu_tooltip4_1" .chance 100% .target "performer" .buff_ids "SK7_Shu_BFTT4_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK7_Shu_tooltip4_2" .chance 100% .target "performer" .buff_ids "SK7_Shu_BFTT4_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK7_Shu_tooltip4_3" .chance 100% .target "performer" .buff_ids "SK7_Shu_BFTT4_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK7_Shu_tooltip4_4" .chance 100% .target "performer" .buff_ids "SK7_Shu_BFTT4_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK7_Shu_tooltip5" .chance 100% .target "performer" .buff_ids "SK7_Shu_BFTT5" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK7_Shu_tooltip5_1" .chance 100% .target "performer" .buff_ids "SK7_Shu_BFTT5_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK7_Shu_tooltip5_2" .chance 100% .target "performer" .buff_ids "SK7_Shu_BFTT5_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK7_Shu_tooltip5_3" .chance 100% .target "performer" .buff_ids "SK7_Shu_BFTT5_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK7_Shu_tooltip5_4" .chance 100% .target "performer" .buff_ids "SK7_Shu_BFTT5_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+
+effect: .name "SK8_Shu_tooltip1" .chance 100% .target "performer" .buff_ids "SK8_Shu_BFTT1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK8_Shu_tooltip1_1" .chance 100% .target "performer" .buff_ids "SK8_Shu_BFTT1_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK8_Shu_tooltip1_2" .chance 100% .target "performer" .buff_ids "SK8_Shu_BFTT1_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK8_Shu_tooltip1_3" .chance 100% .target "performer" .buff_ids "SK8_Shu_BFTT1_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK8_Shu_tooltip1_4" .chance 100% .target "performer" .buff_ids "SK8_Shu_BFTT1_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK8_Shu_tooltip2" .chance 100% .target "performer" .buff_ids "SK8_Shu_BFTT2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK8_Shu_tooltip2_1" .chance 100% .target "performer" .buff_ids "SK8_Shu_BFTT2_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK8_Shu_tooltip2_2" .chance 100% .target "performer" .buff_ids "SK8_Shu_BFTT2_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK8_Shu_tooltip2_3" .chance 100% .target "performer" .buff_ids "SK8_Shu_BFTT2_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK8_Shu_tooltip2_4" .chance 100% .target "performer" .buff_ids "SK8_Shu_BFTT2_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK8_Shu_tooltip3" .chance 100% .target "performer" .buff_ids "SK8_Shu_BFTT3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK8_Shu_tooltip3_1" .chance 100% .target "performer" .buff_ids "SK8_Shu_BFTT3_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK8_Shu_tooltip3_2" .chance 100% .target "performer" .buff_ids "SK8_Shu_BFTT3_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK8_Shu_tooltip3_3" .chance 100% .target "performer" .buff_ids "SK8_Shu_BFTT3_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK8_Shu_tooltip3_4" .chance 100% .target "performer" .buff_ids "SK8_Shu_BFTT3_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK8_Shu_tooltip4" .chance 100% .target "performer" .buff_ids "SK8_Shu_BFTT4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK8_Shu_tooltip4_1" .chance 100% .target "performer" .buff_ids "SK8_Shu_BFTT4_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK8_Shu_tooltip4_2" .chance 100% .target "performer" .buff_ids "SK8_Shu_BFTT4_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK8_Shu_tooltip4_3" .chance 100% .target "performer" .buff_ids "SK8_Shu_BFTT4_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK8_Shu_tooltip4_4" .chance 100% .target "performer" .buff_ids "SK8_Shu_BFTT4_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK8_Shu_tooltip5" .chance 100% .target "performer" .buff_ids "SK8_Shu_BFTT5" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK8_Shu_tooltip5_1" .chance 100% .target "performer" .buff_ids "SK8_Shu_BFTT5_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK8_Shu_tooltip5_2" .chance 100% .target "performer" .buff_ids "SK8_Shu_BFTT5_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK8_Shu_tooltip5_3" .chance 100% .target "performer" .buff_ids "SK8_Shu_BFTT5_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK8_Shu_tooltip5_4" .chance 100% .target "performer" .buff_ids "SK8_Shu_BFTT5_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+
+effect: .name "SK9_Shu_tooltip1" .chance 100% .target "performer" .buff_ids "SK9_Shu_BFTT1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK9_Shu_tooltip1_1" .chance 100% .target "performer" .buff_ids "SK9_Shu_BFTT1_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK9_Shu_tooltip1_2" .chance 100% .target "performer" .buff_ids "SK9_Shu_BFTT1_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK9_Shu_tooltip1_3" .chance 100% .target "performer" .buff_ids "SK9_Shu_BFTT1_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK9_Shu_tooltip1_4" .chance 100% .target "performer" .buff_ids "SK9_Shu_BFTT1_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK9_Shu_tooltip2" .chance 100% .target "performer" .buff_ids "SK9_Shu_BFTT2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK9_Shu_tooltip2_1" .chance 100% .target "performer" .buff_ids "SK9_Shu_BFTT2_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK9_Shu_tooltip2_2" .chance 100% .target "performer" .buff_ids "SK9_Shu_BFTT2_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK9_Shu_tooltip2_3" .chance 100% .target "performer" .buff_ids "SK9_Shu_BFTT2_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK9_Shu_tooltip2_4" .chance 100% .target "performer" .buff_ids "SK9_Shu_BFTT2_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK9_Shu_tooltip3" .chance 100% .target "performer" .buff_ids "SK9_Shu_BFTT3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK9_Shu_tooltip3_1" .chance 100% .target "performer" .buff_ids "SK9_Shu_BFTT3_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK9_Shu_tooltip3_2" .chance 100% .target "performer" .buff_ids "SK9_Shu_BFTT3_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK9_Shu_tooltip3_3" .chance 100% .target "performer" .buff_ids "SK9_Shu_BFTT3_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK9_Shu_tooltip3_4" .chance 100% .target "performer" .buff_ids "SK9_Shu_BFTT3_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK9_Shu_tooltip4" .chance 100% .target "performer" .buff_ids "SK9_Shu_BFTT4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK9_Shu_tooltip4_1" .chance 100% .target "performer" .buff_ids "SK9_Shu_BFTT4_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK9_Shu_tooltip4_2" .chance 100% .target "performer" .buff_ids "SK9_Shu_BFTT4_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK9_Shu_tooltip4_3" .chance 100% .target "performer" .buff_ids "SK9_Shu_BFTT4_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK9_Shu_tooltip4_4" .chance 100% .target "performer" .buff_ids "SK9_Shu_BFTT4_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK9_Shu_tooltip5" .chance 100% .target "performer" .buff_ids "SK9_Shu_BFTT5" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK9_Shu_tooltip5_1" .chance 100% .target "performer" .buff_ids "SK9_Shu_BFTT5_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK9_Shu_tooltip5_2" .chance 100% .target "performer" .buff_ids "SK9_Shu_BFTT5_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK9_Shu_tooltip5_3" .chance 100% .target "performer" .buff_ids "SK9_Shu_BFTT5_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK9_Shu_tooltip5_4" .chance 100% .target "performer" .buff_ids "SK9_Shu_BFTT5_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+
+effect: .name "SK10_Shu_tooltip1" .chance 100% .target "performer" .buff_ids "SK10_Shu_BFTT1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK10_Shu_tooltip1_1" .chance 100% .target "performer" .buff_ids "SK10_Shu_BFTT1_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK10_Shu_tooltip1_2" .chance 100% .target "performer" .buff_ids "SK10_Shu_BFTT1_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK10_Shu_tooltip1_3" .chance 100% .target "performer" .buff_ids "SK10_Shu_BFTT1_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK10_Shu_tooltip1_4" .chance 100% .target "performer" .buff_ids "SK10_Shu_BFTT1_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK10_Shu_tooltip2" .chance 100% .target "performer" .buff_ids "SK10_Shu_BFTT2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK10_Shu_tooltip2_1" .chance 100% .target "performer" .buff_ids "SK10_Shu_BFTT2_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK10_Shu_tooltip2_2" .chance 100% .target "performer" .buff_ids "SK10_Shu_BFTT2_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK10_Shu_tooltip2_3" .chance 100% .target "performer" .buff_ids "SK10_Shu_BFTT2_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK10_Shu_tooltip2_4" .chance 100% .target "performer" .buff_ids "SK10_Shu_BFTT2_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK10_Shu_tooltip3" .chance 100% .target "performer" .buff_ids "SK10_Shu_BFTT3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK10_Shu_tooltip3_1" .chance 100% .target "performer" .buff_ids "SK10_Shu_BFTT3_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK10_Shu_tooltip3_2" .chance 100% .target "performer" .buff_ids "SK10_Shu_BFTT3_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK10_Shu_tooltip3_3" .chance 100% .target "performer" .buff_ids "SK10_Shu_BFTT3_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK10_Shu_tooltip3_4" .chance 100% .target "performer" .buff_ids "SK10_Shu_BFTT3_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK10_Shu_tooltip4" .chance 100% .target "performer" .buff_ids "SK10_Shu_BFTT4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK10_Shu_tooltip4_1" .chance 100% .target "performer" .buff_ids "SK10_Shu_BFTT4_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK10_Shu_tooltip4_2" .chance 100% .target "performer" .buff_ids "SK10_Shu_BFTT4_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK10_Shu_tooltip4_3" .chance 100% .target "performer" .buff_ids "SK10_Shu_BFTT4_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK10_Shu_tooltip4_4" .chance 100% .target "performer" .buff_ids "SK10_Shu_BFTT4_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK10_Shu_tooltip5" .chance 100% .target "performer" .buff_ids "SK10_Shu_BFTT5" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK10_Shu_tooltip5_1" .chance 100% .target "performer" .buff_ids "SK10_Shu_BFTT5_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK10_Shu_tooltip5_2" .chance 100% .target "performer" .buff_ids "SK10_Shu_BFTT5_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK10_Shu_tooltip5_3" .chance 100% .target "performer" .buff_ids "SK10_Shu_BFTT5_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK10_Shu_tooltip5_4" .chance 100% .target "performer" .buff_ids "SK10_Shu_BFTT5_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+
+effect: .name "SK11_Shu_tooltip1" .chance 100% .target "performer" .buff_ids "SK11_Shu_BFTT1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK11_Shu_tooltip1_1" .chance 100% .target "performer" .buff_ids "SK11_Shu_BFTT1_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK11_Shu_tooltip1_2" .chance 100% .target "performer" .buff_ids "SK11_Shu_BFTT1_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK11_Shu_tooltip1_3" .chance 100% .target "performer" .buff_ids "SK11_Shu_BFTT1_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK11_Shu_tooltip1_4" .chance 100% .target "performer" .buff_ids "SK11_Shu_BFTT1_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK11_Shu_tooltip2" .chance 100% .target "performer" .buff_ids "SK11_Shu_BFTT2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK11_Shu_tooltip2_1" .chance 100% .target "performer" .buff_ids "SK11_Shu_BFTT2_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK11_Shu_tooltip2_2" .chance 100% .target "performer" .buff_ids "SK11_Shu_BFTT2_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK11_Shu_tooltip2_3" .chance 100% .target "performer" .buff_ids "SK11_Shu_BFTT2_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK11_Shu_tooltip2_4" .chance 100% .target "performer" .buff_ids "SK11_Shu_BFTT2_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK11_Shu_tooltip3" .chance 100% .target "performer" .buff_ids "SK11_Shu_BFTT3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK11_Shu_tooltip3_1" .chance 100% .target "performer" .buff_ids "SK11_Shu_BFTT3_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK11_Shu_tooltip3_2" .chance 100% .target "performer" .buff_ids "SK11_Shu_BFTT3_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK11_Shu_tooltip3_3" .chance 100% .target "performer" .buff_ids "SK11_Shu_BFTT3_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK11_Shu_tooltip3_4" .chance 100% .target "performer" .buff_ids "SK11_Shu_BFTT3_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK11_Shu_tooltip4" .chance 100% .target "performer" .buff_ids "SK11_Shu_BFTT4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK11_Shu_tooltip4_1" .chance 100% .target "performer" .buff_ids "SK11_Shu_BFTT4_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK11_Shu_tooltip4_2" .chance 100% .target "performer" .buff_ids "SK11_Shu_BFTT4_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK11_Shu_tooltip4_3" .chance 100% .target "performer" .buff_ids "SK11_Shu_BFTT4_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK11_Shu_tooltip4_4" .chance 100% .target "performer" .buff_ids "SK11_Shu_BFTT4_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK11_Shu_tooltip5" .chance 100% .target "performer" .buff_ids "SK11_Shu_BFTT5" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK11_Shu_tooltip5_1" .chance 100% .target "performer" .buff_ids "SK11_Shu_BFTT5_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK11_Shu_tooltip5_2" .chance 100% .target "performer" .buff_ids "SK11_Shu_BFTT5_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK11_Shu_tooltip5_3" .chance 100% .target "performer" .buff_ids "SK11_Shu_BFTT5_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK11_Shu_tooltip5_4" .chance 100% .target "performer" .buff_ids "SK11_Shu_BFTT5_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+
+effect: .name "SK12_Shu_tooltip1" .chance 100% .target "performer" .buff_ids "SK12_Shu_BFTT1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK12_Shu_tooltip1_1" .chance 100% .target "performer" .buff_ids "SK12_Shu_BFTT1_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK12_Shu_tooltip1_2" .chance 100% .target "performer" .buff_ids "SK12_Shu_BFTT1_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK12_Shu_tooltip1_3" .chance 100% .target "performer" .buff_ids "SK12_Shu_BFTT1_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK12_Shu_tooltip1_4" .chance 100% .target "performer" .buff_ids "SK12_Shu_BFTT1_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK12_Shu_tooltip2" .chance 100% .target "performer" .buff_ids "SK12_Shu_BFTT2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK12_Shu_tooltip2_1" .chance 100% .target "performer" .buff_ids "SK12_Shu_BFTT2_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK12_Shu_tooltip2_2" .chance 100% .target "performer" .buff_ids "SK12_Shu_BFTT2_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK12_Shu_tooltip2_3" .chance 100% .target "performer" .buff_ids "SK12_Shu_BFTT2_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK12_Shu_tooltip2_4" .chance 100% .target "performer" .buff_ids "SK12_Shu_BFTT2_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK12_Shu_tooltip3" .chance 100% .target "performer" .buff_ids "SK12_Shu_BFTT3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK12_Shu_tooltip3_1" .chance 100% .target "performer" .buff_ids "SK12_Shu_BFTT3_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK12_Shu_tooltip3_2" .chance 100% .target "performer" .buff_ids "SK12_Shu_BFTT3_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK12_Shu_tooltip3_3" .chance 100% .target "performer" .buff_ids "SK12_Shu_BFTT3_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK12_Shu_tooltip3_4" .chance 100% .target "performer" .buff_ids "SK12_Shu_BFTT3_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK12_Shu_tooltip4" .chance 100% .target "performer" .buff_ids "SK12_Shu_BFTT4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK12_Shu_tooltip4_1" .chance 100% .target "performer" .buff_ids "SK12_Shu_BFTT4_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK12_Shu_tooltip4_2" .chance 100% .target "performer" .buff_ids "SK12_Shu_BFTT4_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK12_Shu_tooltip4_3" .chance 100% .target "performer" .buff_ids "SK12_Shu_BFTT4_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK12_Shu_tooltip4_4" .chance 100% .target "performer" .buff_ids "SK12_Shu_BFTT4_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK12_Shu_tooltip5" .chance 100% .target "performer" .buff_ids "SK12_Shu_BFTT5" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK12_Shu_tooltip5_1" .chance 100% .target "performer" .buff_ids "SK12_Shu_BFTT5_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK12_Shu_tooltip5_2" .chance 100% .target "performer" .buff_ids "SK12_Shu_BFTT5_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK12_Shu_tooltip5_3" .chance 100% .target "performer" .buff_ids "SK12_Shu_BFTT5_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK12_Shu_tooltip5_4" .chance 100% .target "performer" .buff_ids "SK12_Shu_BFTT5_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+
+effect: .name "SK13_Shu_tooltip1" .chance 100% .target "performer" .buff_ids "SK13_Shu_BFTT1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK13_Shu_tooltip1_1" .chance 100% .target "performer" .buff_ids "SK13_Shu_BFTT1_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK13_Shu_tooltip1_2" .chance 100% .target "performer" .buff_ids "SK13_Shu_BFTT1_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK13_Shu_tooltip1_3" .chance 100% .target "performer" .buff_ids "SK13_Shu_BFTT1_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK13_Shu_tooltip1_4" .chance 100% .target "performer" .buff_ids "SK13_Shu_BFTT1_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK13_Shu_tooltip2" .chance 100% .target "performer" .buff_ids "SK13_Shu_BFTT2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK13_Shu_tooltip2_1" .chance 100% .target "performer" .buff_ids "SK13_Shu_BFTT2_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK13_Shu_tooltip2_2" .chance 100% .target "performer" .buff_ids "SK13_Shu_BFTT2_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK13_Shu_tooltip2_3" .chance 100% .target "performer" .buff_ids "SK13_Shu_BFTT2_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK13_Shu_tooltip2_4" .chance 100% .target "performer" .buff_ids "SK13_Shu_BFTT2_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK13_Shu_tooltip3" .chance 100% .target "performer" .buff_ids "SK13_Shu_BFTT3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK13_Shu_tooltip3_1" .chance 100% .target "performer" .buff_ids "SK13_Shu_BFTT3_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK13_Shu_tooltip3_2" .chance 100% .target "performer" .buff_ids "SK13_Shu_BFTT3_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK13_Shu_tooltip3_3" .chance 100% .target "performer" .buff_ids "SK13_Shu_BFTT3_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK13_Shu_tooltip3_4" .chance 100% .target "performer" .buff_ids "SK13_Shu_BFTT3_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK13_Shu_tooltip4" .chance 100% .target "performer" .buff_ids "SK13_Shu_BFTT4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK13_Shu_tooltip4_1" .chance 100% .target "performer" .buff_ids "SK13_Shu_BFTT4_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK13_Shu_tooltip4_2" .chance 100% .target "performer" .buff_ids "SK13_Shu_BFTT4_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK13_Shu_tooltip4_3" .chance 100% .target "performer" .buff_ids "SK13_Shu_BFTT4_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK13_Shu_tooltip4_4" .chance 100% .target "performer" .buff_ids "SK13_Shu_BFTT4_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK13_Shu_tooltip5" .chance 100% .target "performer" .buff_ids "SK13_Shu_BFTT5" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK13_Shu_tooltip5_1" .chance 100% .target "performer" .buff_ids "SK13_Shu_BFTT5_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK13_Shu_tooltip5_2" .chance 100% .target "performer" .buff_ids "SK13_Shu_BFTT5_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK13_Shu_tooltip5_3" .chance 100% .target "performer" .buff_ids "SK13_Shu_BFTT5_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK13_Shu_tooltip5_4" .chance 100% .target "performer" .buff_ids "SK13_Shu_BFTT5_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+
+effect: .name "SK14_Shu_tooltip1" .chance 100% .target "performer" .buff_ids "SK14_Shu_BFTT1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK14_Shu_tooltip1_1" .chance 100% .target "performer" .buff_ids "SK14_Shu_BFTT1_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK14_Shu_tooltip1_2" .chance 100% .target "performer" .buff_ids "SK14_Shu_BFTT1_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK14_Shu_tooltip1_3" .chance 100% .target "performer" .buff_ids "SK14_Shu_BFTT1_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK14_Shu_tooltip1_4" .chance 100% .target "performer" .buff_ids "SK14_Shu_BFTT1_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK14_Shu_tooltip2" .chance 100% .target "performer" .buff_ids "SK14_Shu_BFTT2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK14_Shu_tooltip2_1" .chance 100% .target "performer" .buff_ids "SK14_Shu_BFTT2_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK14_Shu_tooltip2_2" .chance 100% .target "performer" .buff_ids "SK14_Shu_BFTT2_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK14_Shu_tooltip2_3" .chance 100% .target "performer" .buff_ids "SK14_Shu_BFTT2_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK14_Shu_tooltip2_4" .chance 100% .target "performer" .buff_ids "SK14_Shu_BFTT2_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK14_Shu_tooltip3" .chance 100% .target "performer" .buff_ids "SK14_Shu_BFTT3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK14_Shu_tooltip3_1" .chance 100% .target "performer" .buff_ids "SK14_Shu_BFTT3_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK14_Shu_tooltip3_2" .chance 100% .target "performer" .buff_ids "SK14_Shu_BFTT3_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK14_Shu_tooltip3_3" .chance 100% .target "performer" .buff_ids "SK14_Shu_BFTT3_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK14_Shu_tooltip3_4" .chance 100% .target "performer" .buff_ids "SK14_Shu_BFTT3_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK14_Shu_tooltip4" .chance 100% .target "performer" .buff_ids "SK14_Shu_BFTT4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK14_Shu_tooltip4_1" .chance 100% .target "performer" .buff_ids "SK14_Shu_BFTT4_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK14_Shu_tooltip4_2" .chance 100% .target "performer" .buff_ids "SK14_Shu_BFTT4_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK14_Shu_tooltip4_3" .chance 100% .target "performer" .buff_ids "SK14_Shu_BFTT4_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK14_Shu_tooltip4_4" .chance 100% .target "performer" .buff_ids "SK14_Shu_BFTT4_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK14_Shu_tooltip5" .chance 100% .target "performer" .buff_ids "SK14_Shu_BFTT5" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK14_Shu_tooltip5_1" .chance 100% .target "performer" .buff_ids "SK14_Shu_BFTT5_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK14_Shu_tooltip5_2" .chance 100% .target "performer" .buff_ids "SK14_Shu_BFTT5_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK14_Shu_tooltip5_3" .chance 100% .target "performer" .buff_ids "SK14_Shu_BFTT5_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK14_Shu_tooltip5_4" .chance 100% .target "performer" .buff_ids "SK14_Shu_BFTT5_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+
+effect: .name "SK15_Shu_tooltip1" .chance 100% .target "performer" .buff_ids "SK15_Shu_BFTT1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK15_Shu_tooltip1_1" .chance 100% .target "performer" .buff_ids "SK15_Shu_BFTT1_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK15_Shu_tooltip1_2" .chance 100% .target "performer" .buff_ids "SK15_Shu_BFTT1_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK15_Shu_tooltip1_3" .chance 100% .target "performer" .buff_ids "SK15_Shu_BFTT1_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK15_Shu_tooltip1_4" .chance 100% .target "performer" .buff_ids "SK15_Shu_BFTT1_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK15_Shu_tooltip2" .chance 100% .target "performer" .buff_ids "SK15_Shu_BFTT2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK15_Shu_tooltip2_1" .chance 100% .target "performer" .buff_ids "SK15_Shu_BFTT2_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK15_Shu_tooltip2_2" .chance 100% .target "performer" .buff_ids "SK15_Shu_BFTT2_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK15_Shu_tooltip2_3" .chance 100% .target "performer" .buff_ids "SK15_Shu_BFTT2_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK15_Shu_tooltip2_4" .chance 100% .target "performer" .buff_ids "SK15_Shu_BFTT2_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK15_Shu_tooltip3" .chance 100% .target "performer" .buff_ids "SK15_Shu_BFTT3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK15_Shu_tooltip3_1" .chance 100% .target "performer" .buff_ids "SK15_Shu_BFTT3_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK15_Shu_tooltip3_2" .chance 100% .target "performer" .buff_ids "SK15_Shu_BFTT3_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK15_Shu_tooltip3_3" .chance 100% .target "performer" .buff_ids "SK15_Shu_BFTT3_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK15_Shu_tooltip3_4" .chance 100% .target "performer" .buff_ids "SK15_Shu_BFTT3_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK15_Shu_tooltip4" .chance 100% .target "performer" .buff_ids "SK15_Shu_BFTT4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK15_Shu_tooltip4_1" .chance 100% .target "performer" .buff_ids "SK15_Shu_BFTT4_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK15_Shu_tooltip4_2" .chance 100% .target "performer" .buff_ids "SK15_Shu_BFTT4_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK15_Shu_tooltip4_3" .chance 100% .target "performer" .buff_ids "SK15_Shu_BFTT4_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK15_Shu_tooltip4_4" .chance 100% .target "performer" .buff_ids "SK15_Shu_BFTT4_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK15_Shu_tooltip5" .chance 100% .target "performer" .buff_ids "SK15_Shu_BFTT5" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK15_Shu_tooltip5_1" .chance 100% .target "performer" .buff_ids "SK15_Shu_BFTT5_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK15_Shu_tooltip5_2" .chance 100% .target "performer" .buff_ids "SK15_Shu_BFTT5_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK15_Shu_tooltip5_3" .chance 100% .target "performer" .buff_ids "SK15_Shu_BFTT5_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK15_Shu_tooltip5_4" .chance 100% .target "performer" .buff_ids "SK15_Shu_BFTT5_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+
+effect: .name "SK16_Shu_tooltip1" .chance 100% .target "performer" .buff_ids "SK16_Shu_BFTT1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK16_Shu_tooltip1_1" .chance 100% .target "performer" .buff_ids "SK16_Shu_BFTT1_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK16_Shu_tooltip1_2" .chance 100% .target "performer" .buff_ids "SK16_Shu_BFTT1_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK16_Shu_tooltip1_3" .chance 100% .target "performer" .buff_ids "SK16_Shu_BFTT1_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK16_Shu_tooltip1_4" .chance 100% .target "performer" .buff_ids "SK16_Shu_BFTT1_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK16_Shu_tooltip2" .chance 100% .target "performer" .buff_ids "SK16_Shu_BFTT2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK16_Shu_tooltip2_1" .chance 100% .target "performer" .buff_ids "SK16_Shu_BFTT2_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK16_Shu_tooltip2_2" .chance 100% .target "performer" .buff_ids "SK16_Shu_BFTT2_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK16_Shu_tooltip2_3" .chance 100% .target "performer" .buff_ids "SK16_Shu_BFTT2_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK16_Shu_tooltip2_4" .chance 100% .target "performer" .buff_ids "SK16_Shu_BFTT2_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK16_Shu_tooltip3" .chance 100% .target "performer" .buff_ids "SK16_Shu_BFTT3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK16_Shu_tooltip3_1" .chance 100% .target "performer" .buff_ids "SK16_Shu_BFTT3_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK16_Shu_tooltip3_2" .chance 100% .target "performer" .buff_ids "SK16_Shu_BFTT3_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK16_Shu_tooltip3_3" .chance 100% .target "performer" .buff_ids "SK16_Shu_BFTT3_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK16_Shu_tooltip3_4" .chance 100% .target "performer" .buff_ids "SK16_Shu_BFTT3_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK16_Shu_tooltip4" .chance 100% .target "performer" .buff_ids "SK16_Shu_BFTT4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK16_Shu_tooltip4_1" .chance 100% .target "performer" .buff_ids "SK16_Shu_BFTT4_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK16_Shu_tooltip4_2" .chance 100% .target "performer" .buff_ids "SK16_Shu_BFTT4_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK16_Shu_tooltip4_3" .chance 100% .target "performer" .buff_ids "SK16_Shu_BFTT4_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK16_Shu_tooltip4_4" .chance 100% .target "performer" .buff_ids "SK16_Shu_BFTT4_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK16_Shu_tooltip5" .chance 100% .target "performer" .buff_ids "SK16_Shu_BFTT5" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK16_Shu_tooltip5_1" .chance 100% .target "performer" .buff_ids "SK16_Shu_BFTT5_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK16_Shu_tooltip5_2" .chance 100% .target "performer" .buff_ids "SK16_Shu_BFTT5_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK16_Shu_tooltip5_3" .chance 100% .target "performer" .buff_ids "SK16_Shu_BFTT5_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK16_Shu_tooltip5_4" .chance 100% .target "performer" .buff_ids "SK16_Shu_BFTT5_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+
+effect: .name "SK17_Shu_tooltip1" .chance 100% .target "performer" .buff_ids "SK17_Shu_BFTT1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK17_Shu_tooltip1_1" .chance 100% .target "performer" .buff_ids "SK17_Shu_BFTT1_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK17_Shu_tooltip1_2" .chance 100% .target "performer" .buff_ids "SK17_Shu_BFTT1_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK17_Shu_tooltip1_3" .chance 100% .target "performer" .buff_ids "SK17_Shu_BFTT1_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK17_Shu_tooltip1_4" .chance 100% .target "performer" .buff_ids "SK17_Shu_BFTT1_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK17_Shu_tooltip2" .chance 100% .target "performer" .buff_ids "SK17_Shu_BFTT2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK17_Shu_tooltip2_1" .chance 100% .target "performer" .buff_ids "SK17_Shu_BFTT2_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK17_Shu_tooltip2_2" .chance 100% .target "performer" .buff_ids "SK17_Shu_BFTT2_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK17_Shu_tooltip2_3" .chance 100% .target "performer" .buff_ids "SK17_Shu_BFTT2_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK17_Shu_tooltip2_4" .chance 100% .target "performer" .buff_ids "SK17_Shu_BFTT2_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK17_Shu_tooltip3" .chance 100% .target "performer" .buff_ids "SK17_Shu_BFTT3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK17_Shu_tooltip3_1" .chance 100% .target "performer" .buff_ids "SK17_Shu_BFTT3_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK17_Shu_tooltip3_2" .chance 100% .target "performer" .buff_ids "SK17_Shu_BFTT3_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK17_Shu_tooltip3_3" .chance 100% .target "performer" .buff_ids "SK17_Shu_BFTT3_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK17_Shu_tooltip3_4" .chance 100% .target "performer" .buff_ids "SK17_Shu_BFTT3_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK17_Shu_tooltip4" .chance 100% .target "performer" .buff_ids "SK17_Shu_BFTT4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK17_Shu_tooltip4_1" .chance 100% .target "performer" .buff_ids "SK17_Shu_BFTT4_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK17_Shu_tooltip4_2" .chance 100% .target "performer" .buff_ids "SK17_Shu_BFTT4_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK17_Shu_tooltip4_3" .chance 100% .target "performer" .buff_ids "SK17_Shu_BFTT4_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK17_Shu_tooltip4_4" .chance 100% .target "performer" .buff_ids "SK17_Shu_BFTT4_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK17_Shu_tooltip5" .chance 100% .target "performer" .buff_ids "SK17_Shu_BFTT5" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK17_Shu_tooltip5_1" .chance 100% .target "performer" .buff_ids "SK17_Shu_BFTT5_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK17_Shu_tooltip5_2" .chance 100% .target "performer" .buff_ids "SK17_Shu_BFTT5_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK17_Shu_tooltip5_3" .chance 100% .target "performer" .buff_ids "SK17_Shu_BFTT5_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK17_Shu_tooltip5_4" .chance 100% .target "performer" .buff_ids "SK17_Shu_BFTT5_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true

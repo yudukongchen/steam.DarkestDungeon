@@ -1,0 +1,27 @@
+
+jester.sprite.heroic.png
+size: 1929,1929
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+background
+  rotate: false
+  xy: 2, 800
+  size: 1341, 1127
+  orig: 1341, 1127
+  offset: 0, 0
+  index: -1
+halo
+  rotate: false
+  xy: 1345, 1629
+  size: 309, 298
+  orig: 309, 298
+  offset: 0, 0
+  index: -1
+heroic_human
+  rotate: true
+  xy: 2, 2
+  size: 796, 997
+  orig: 796, 997
+  offset: 0, 0
+  index: -1

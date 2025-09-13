@@ -1,0 +1,135 @@
+resistances: .stun 35% .poison 45% .bleed 30% .disease 50% .move 35% .debuff 45% .death_blow 67% .trap 15%
+
+crit: .effects "Shu On Crit" 
+
+weapon: .name "Shu_weapon_0" .atk 0% .dmg 4 7 .crit 1% .spd 4
+weapon: .name "Shu_weapon_1" .atk 0% .dmg 5 9 .crit 2% .spd 4 .upgradeRequirementCode 0
+weapon: .name "Shu_weapon_2" .atk 0% .dmg 6 10 .crit 3% .spd 5 .upgradeRequirementCode 1
+weapon: .name "Shu_weapon_3" .atk 0% .dmg 6 12 .crit 4% .spd 5 .upgradeRequirementCode 2
+weapon: .name "Shu_weapon_4" .atk 0% .dmg 7 13 .crit 5% .spd 6 .upgradeRequirementCode 3
+armour: .name "Shu_armour_0" .def 5% .prot 0 .hp 25  .spd 0
+armour: .name "Shu_armour_1" .def 10% .prot 0 .hp 30.spd 0 .upgradeRequirementCode 0
+armour: .name "Shu_armour_2" .def 15% .prot 0 .hp 35 .spd 0 .upgradeRequirementCode 1
+armour: .name "Shu_armour_3" .def 20% .prot 0 .hp 40 .spd 0 .upgradeRequirementCode 2
+armour: .name "Shu_armour_4" .def 25% .prot 0 .hp 45 .spd 0 .upgradeRequirementCode 3
+
+//SK1 SK1_Shu_tooltip1
+combat_skill: .id "Shu_Skill_1" .level 0 .type "melee" .atk 90% .dmg 0% .crit 4% .launch 12 .target 123 .is_crit_valid True .can_be_riposted true .effect "Shu SK1 deBuff 1" .generation_guaranteed true
+combat_skill: .id "Shu_Skill_1" .level 0 .effect 
+
+combat_skill: .id "Shu_Skill_1" .level 1 .type "melee" .atk 95% .dmg 0% .crit 5% .launch 12 .target 123 .is_crit_valid True .can_be_riposted true .effect "Shu SK1 deBuff 2"
+combat_skill: .id "Shu_Skill_1" .level 1 .effect 
+
+combat_skill: .id "Shu_Skill_1" .level 2 .type "melee" .atk 100% .dmg 0% .crit 6% .launch 12 .target 123 .is_crit_valid True .can_be_riposted true .effect "Shu SK1 deBuff 3"
+combat_skill: .id "Shu_Skill_1" .level 2 .effect 
+
+combat_skill: .id "Shu_Skill_1" .level 3.type "melee" .atk 105% .dmg 0% .crit 7% .launch 12 .target 123 .is_crit_valid True .can_be_riposted true .effect "Shu SK1 deBuff 4" 
+combat_skill: .id "Shu_Skill_1" .level 3 .effect 
+
+combat_skill: .id "Shu_Skill_1" .level 4 .type "melee" .atk 110% .dmg 0% .crit 8% .launch 12 .target 123 .is_crit_valid True .can_be_riposted true .effect "Shu SK1 deBuff 5" 
+combat_skill: .id "Shu_Skill_1" .level 4 .effect 
+
+//SK2
+combat_skill: .id "Shu_Skill_2" .level 0 .launch 12 .target @1234 .is_crit_valid True .effect "Shu SK2 heals 1" "Shu SK2 heals 11" "Shu SK2 Buff 1" "SK2_Shu_tooltip1" "Shu SK3 SKAD"
+combat_skill: .id "Shu_Skill_2" .level 1 .launch 12 .target @1234 .is_crit_valid True .effect "Shu SK2 heals 2" "Shu SK2 heals 21" "Shu SK2 Buff 1" "SK2_Shu_tooltip1_1" "Shu SK3 SKAD"
+combat_skill: .id "Shu_Skill_2" .level 2 .launch 12 .target @1234 .is_crit_valid True .effect "Shu SK2 heals 3" "Shu SK2 heals 31" "Shu SK2 Buff 1" "SK2_Shu_tooltip1_2" "Shu SK3 SKAD"
+combat_skill: .id "Shu_Skill_2" .level 3 .launch 12 .target @1234 .is_crit_valid True .effect "Shu SK2 heals 4" "Shu SK2 heals 41" "Shu SK2 Buff 1" "SK2_Shu_tooltip1_3" "Shu SK3 SKAD"
+combat_skill: .id "Shu_Skill_2" .level 4 .launch 12 .target @1234 .is_crit_valid True .effect "Shu SK2 heals 5" "Shu SK2 heals 51" "Shu SK2 Buff 1" "SK2_Shu_tooltip1_4" "Shu SK3 SKAD"
+
+//SK3
+combat_skill: .id "Shu_Skill_3" .level 0 .launch 123 .target @1234 .is_crit_valid True .effect "Shu SK3 healA 1" "Shu SK3 healB 1" "Clear Guard Performer" "Clear Guard Target" "Shu Guard 1" "Shu SK3 Buff 1" .generation_guaranteed true
+combat_skill: .id "Shu_Skill_3" .level 0 .effect "Shu SK3 SKAD" "SK3_Shu_tooltip1" "SK3_Shu_tooltip2" "SK3_Shu_tooltip3"
+
+combat_skill: .id "Shu_Skill_3" .level 1 .launch 123 .target @1234 .is_crit_valid True .effect "Shu SK3 healA 2" "Shu SK3 healB 2" "Clear Guard Performer" "Clear Guard Target" "Shu Guard 1" "Shu SK3 Buff 2"
+combat_skill: .id "Shu_Skill_3" .level 1 .effect "Shu SK3 SKAD" "SK3_Shu_tooltip1" "SK3_Shu_tooltip2_1" "SK3_Shu_tooltip3_1"
+
+combat_skill: .id "Shu_Skill_3" .level 2 .launch 123 .target @1234 .is_crit_valid True .effect "Shu SK3 healA 3" "Shu SK3 healB 3" "Clear Guard Performer" "Clear Guard Target" "Shu Guard 1" "Shu SK3 Buff 3"
+combat_skill: .id "Shu_Skill_3" .level 2 .effect "Shu SK3 SKAD" "SK3_Shu_tooltip1" "SK3_Shu_tooltip2_2" "SK3_Shu_tooltip3_2"
+
+combat_skill: .id "Shu_Skill_3" .level 3 .launch 123 .target @1234 .is_crit_valid True .effect "Shu SK3 healA 4" "Shu SK3 healB 4" "Clear Guard Performer" "Clear Guard Target" "Shu Guard 1" "Shu SK3 Buff 4"
+combat_skill: .id "Shu_Skill_3" .level 3 .effect "Shu SK3 SKAD" "SK3_Shu_tooltip1" "SK3_Shu_tooltip2_3" "SK3_Shu_tooltip3_3"
+
+combat_skill: .id "Shu_Skill_3" .level 4 .launch 123 .target @1234 .is_crit_valid True .effect "Shu SK3 healA 5" "Shu SK3 healB 5" "Clear Guard Performer" "Clear Guard Target" "Shu Guard 1" "Shu SK3 Buff 5"
+combat_skill: .id "Shu_Skill_3" .level 4 .effect "Shu SK3 SKAD" "SK3_Shu_tooltip1" "SK3_Shu_tooltip2_4" "SK3_Shu_tooltip3_4"
+
+//SK4
+combat_skill: .id "Shu_Skill_4" .level 0 .type "ranged" .atk 500% .dmg -100% .crit 0% .launch 12 .target 12 .is_crit_valid false .effect "Shu SK4 push A" "Shu SK4 DBF 1" "SK4_Shu_tooltip1" .nil true .can_miss false
+combat_skill: .id "Shu_Skill_4" .level 1 .type "ranged" .atk 500% .dmg -100% .crit 0% .launch 12 .target 12 .is_crit_valid false .effect "Shu SK4 push A" "Shu SK4 DBF 2" "SK4_Shu_tooltip1" .nil true .can_miss false
+combat_skill: .id "Shu_Skill_4" .level 2 .type "ranged" .atk 500% .dmg -100% .crit 0% .launch 12 .target 12 .is_crit_valid false .effect "Shu SK4 push A" "Shu SK4 DBF 3" "SK4_Shu_tooltip1" .nil true .can_miss false
+combat_skill: .id "Shu_Skill_4" .level 3 .type "ranged" .atk 500% .dmg -100% .crit 0% .launch 12 .target 12 .is_crit_valid false .effect "Shu SK4 push A" "Shu SK4 DBF 4" "SK4_Shu_tooltip1" .nil true .can_miss false
+combat_skill: .id "Shu_Skill_4" .level 4 .type "ranged" .atk 500% .dmg -100% .crit 0% .launch 12 .target 12 .is_crit_valid false .effect "Shu SK4 push A" "Shu SK4 DBF 5" "SK4_Shu_tooltip1" .nil true .can_miss false
+
+//SK5
+combat_skill: .id "Shu_Skill_5" .level 0 .type "melee" .atk 90% .dmg 0% .crit 4% .launch 12 .target 12 .is_crit_valid True .effect "Shu SK5 healA 11" "Shu SK5 healA 12" "Shu SK5 healA 13" "SK5_Shu_tooltip1"
+
+combat_skill: .id "Shu_Skill_5" .level 1 .type "melee" .atk 95% .dmg 0% .crit 5% .launch 12 .target 12 .is_crit_valid True .effect "Shu SK5 healA 20" "Shu SK5 healA 21" "Shu SK5 healA 22" "Shu SK5 healA 23" "SK5_Shu_tooltip1_1"
+
+combat_skill: .id "Shu_Skill_5" .level 2 .type "melee" .atk 100% .dmg 0% .crit 6% .launch 12 .target 12 .is_crit_valid True.effect "Shu SK5 healA 30" "Shu SK5 healA 31" "Shu SK5 healA 32" "Shu SK5 healA 33" "Shu SK5 healA 34" "SK5_Shu_tooltip1_2"
+
+combat_skill: .id "Shu_Skill_5" .level 3 .type "melee" .atk 105% .dmg 0% .crit 7% .launch 12 .target 12 .is_crit_valid True .effect "Shu SK5 healA 40" "Shu SK5 healA 41" "Shu SK5 healA 42" "Shu SK5 healA 43" "Shu SK5 healA 44" "SK5_Shu_tooltip1_3"
+
+combat_skill: .id "Shu_Skill_5" .level 4 .type "melee" .atk 110% .dmg 0% .crit 8% .launch 12 .target 12 .is_crit_valid True .effect "Shu SK5 healA 50" "Shu SK5 healA 51" "Shu SK5 healA 52" "Shu SK5 healA 53" "Shu SK5 healA 54" "SK5_Shu_tooltip1_4"
+
+//SK6
+combat_skill: .id "Shu_Skill_6" .level 0 .type "melee" .atk -50% .dmg 0% .crit 0% .launch 12 .target 1234 .is_crit_valid false .per_battle_limit 2 .effect "Shu Sk6 atkbf 1" "Shu Sk6 killcorpse" "Shu SK6 healA 1" "Shu SK6 healB 1" .nil true
+combat_skill: .id "Shu_Skill_6" .level 0 .effect "SK6_Shu_tooltip1" "SK6_Shu_tooltip2" .nil true
+
+combat_skill: .id "Shu_Skill_6" .level 1 .type "melee" .atk -50% .dmg 0% .crit 0% .launch 12 .target 1234 .is_crit_valid false .per_battle_limit 2 .effect "Shu Sk6 atkbf 1" "Shu Sk6 killcorpse" "Shu SK6 healA 2" "Shu SK6 healB 2" .nil true
+combat_skill: .id "Shu_Skill_6" .level 1 .effect "SK6_Shu_tooltip1_1" "SK6_Shu_tooltip2" .nil true
+
+combat_skill: .id "Shu_Skill_6" .level 2 .type "melee" .atk -50% .dmg 0% .crit 0% .launch 12 .target 1234 .is_crit_valid false .per_battle_limit 2 .effect "Shu Sk6 atkbf 1" "Shu Sk6 killcorpse" "Shu SK6 healA 3" "Shu SK6 healB 3" .nil true
+combat_skill: .id "Shu_Skill_6" .level 2 .effect "SK6_Shu_tooltip1_2" "SK6_Shu_tooltip2" .nil true
+
+combat_skill: .id "Shu_Skill_6" .level 3 .type "melee" .atk -50% .dmg 0% .crit 0% .launch 12 .target 1234 .is_crit_valid false .per_battle_limit 2 .effect "Shu Sk6 atkbf 1" "Shu Sk6 killcorpse" "Shu SK6 healA 4" "Shu SK6 healB 4" .nil true
+combat_skill: .id "Shu_Skill_6" .level 3 .effect "SK6_Shu_tooltip1_3" "SK6_Shu_tooltip2" .nil true
+
+combat_skill: .id "Shu_Skill_6" .level 4 .type "melee" .atk -50% .dmg 0% .crit 0% .launch 12 .target 1234 .is_crit_valid false .per_battle_limit 2 .effect "Shu Sk6 atkbf 1" "Shu Sk6 killcorpse" "Shu SK6 healA 5" "Shu SK6 healB 5" .nil true
+combat_skill: .id "Shu_Skill_6" .level 4 .effect "SK6_Shu_tooltip1_4" "SK6_Shu_tooltip2" .nil true
+
+//SK7真驱散
+combat_skill: .id "Shu_Skill_7" .level 0 .launch 123 .target @~1234 .is_crit_valid True .effect "Shu ClearPTA" "Shu ClearPTB" "Shu SK7 ClearHeal" "Shu SK7 Buff 1" "Shu SK7 Heal 1" "Shu SK7 SKAD"
+combat_skill: .id "Shu_Skill_7" .level 0 .effect "Shu ClearPPB" "Shu ClearPPA" "Shu Dis Daze" "Shu Daze CD" "SK7_Shu_tooltip1" "SK7_Shu_tooltip2" "SK7_Shu_tooltip3"
+
+combat_skill: .id "Shu_Skill_7" .level 1 .launch 123 .target @~1234 .is_crit_valid True .effect "Shu ClearPTA" "Shu ClearPTB" "Shu SK7 ClearHeal" "Shu SK7 Buff 2" "Shu SK7 Heal 2" "Shu SK7 SKAD"
+combat_skill: .id "Shu_Skill_7" .level 1 .effect "Shu ClearPPB" "Shu ClearPPA" "Shu Dis Daze" "Shu Daze CD" "SK7_Shu_tooltip1" "SK7_Shu_tooltip2_1" "SK7_Shu_tooltip3"
+
+combat_skill: .id "Shu_Skill_7" .level 2 .launch 123 .target @~1234 .is_crit_valid True .effect "Shu ClearPTA" "Shu ClearPTB" "Shu SK7 ClearHeal" "Shu SK7 Buff 3" "Shu SK7 Heal 3" "Shu SK7 SKAD"
+combat_skill: .id "Shu_Skill_7" .level 2 .effect "Shu ClearPPB" "Shu ClearPPA" "Shu Dis Daze" "Shu Daze CD" "SK7_Shu_tooltip1" "SK7_Shu_tooltip2_2" "SK7_Shu_tooltip3"
+
+combat_skill: .id "Shu_Skill_7" .level 3 .launch 123 .target @~1234 .is_crit_valid True .effect "Shu ClearPTA" "Shu ClearPTB" "Shu SK7 ClearHeal" "Shu SK7 Buff 4" "Shu SK7 Heal 4" "Shu SK7 SKAD"
+combat_skill: .id "Shu_Skill_7" .level 3 .effect "Shu ClearPPB" "Shu ClearPPA" "Shu Dis Daze" "Shu Daze CD" "SK7_Shu_tooltip1" "SK7_Shu_tooltip2_3" "SK7_Shu_tooltip3"
+
+combat_skill: .id "Shu_Skill_7" .level 4 .launch 123 .target @~1234 .is_crit_valid True .effect "Shu ClearPTA" "Shu ClearPTB" "Shu SK7 ClearHeal" "Shu SK7 Buff 5" "Shu SK7 Heal 5" "Shu SK7 SKAD"
+combat_skill: .id "Shu_Skill_7" .level 4 .effect "Shu ClearPPB" "Shu ClearPPA" "Shu Dis Daze" "Shu Daze CD" "SK7_Shu_tooltip1" "SK7_Shu_tooltip2_4" "SK7_Shu_tooltip3"
+
+
+//Rip
+//riposte_skill: .id "riposte1" .level 0 .type "melee" .atk 90% .dmg 0% .crit 0% .launch 1234 .target 1234 .is_crit_valid True .effect
+
+combat_move_skill: .id "move" .level 0 .type "move" .move 1 1 .launch 4321 .effect 
+
+//activity_modifier: .override_valid_activity_ids gambling treatment disease_treatment meditation prayer brothel flagellation
+
+tag: .id "heavy"
+tag: .id "non-religious"
+tag: .id "outsiders_bonfire"
+
+//extra_battle_loot: .code "Shu_Bing" .count 1
+
+//免疫疾病
+//quirk_modifier: .incompatible_class_ids bad_humours creeping_cough hemophilia the_runs wasting_sickness tetanus rabies syphilis stomach_cramp bulimic lethargy spotted_fever vertigo vampiric_spirits ennui the_ague hysterical_blindness scurvy the_worries the_fits tapeworm the_red_plague the_black_plague sky_taint grey_rot
+
+//overstressed_modifier: .override_trait_type_ids Shu_Affliction .override_trait_type_chances 1
+incompatible_party_member: .id Shu_limit .hero_tag Shu
+
+deaths_door: .buffs deathsdoorACCDebuff deathsdoorDMGLowDebuff deathsdoorDMGHighDebuff deathsdoorSPDDebuff deathsdoorSRDebuff .recovery_buffs mortalityACCDebuff mortalityDMGLowDebuff mortalityDMGHighDebuff mortalitySPDDebuff mortalitySRDebuff .recovery_heart_attack_buffs heartattackACCDebuff heartattackDMGLowDebuff heartattackDMGHighDebuff heartattackSPDDebuff heartattackSRDebuff 
+//死门触发
+//.enter_effects "Shu DeathStealth" "Shu DeathSteal" .enter_effect_round_cooldown 9999
+
+overstressed_modifier: .override_trait_type_ids SHUBUGB .override_trait_type_chances 0.3
+overstressed_modifier: .override_trait_type_ids SHUBUGA .override_trait_type_chances 0.7
+
+controlled: .target_rank 12
+id_index: .index 10
+skill_selection: .can_select_combat_skills true .number_of_selected_combat_skills_max 4
+generation: .is_generation_enabled true .number_of_positive_quirks_min 1 .number_of_positive_quirks_max 2 .number_of_negative_quirks_min 1 .number_of_negative_quirks_max 3 .number_of_class_specific_camping_skills 2 .number_of_random_combat_skills 7 .number_of_cards_in_deck 6 .card_chance 1.0

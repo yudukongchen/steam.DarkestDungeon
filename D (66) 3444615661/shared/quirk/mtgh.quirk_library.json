@@ -1,0 +1,195 @@
+{
+  "quirks": [
+    {
+      "id": "MingHanNingXin",
+      "show_explicit_buff_description": true,
+      "show_flavor_description": true,
+      "show_explicit_curio_tag_description": false,
+      "random_chance": 0,
+      "is_positive": false,
+      "is_disease": true,
+      "classification": "mental",
+      "incompatible_quirks": [
+        ""
+      ],
+      "curio_tag": "",
+      "curio_tag_chance": 0.0,
+      "keep_loot": false,
+      "buffs": [
+        "mtgh_quirk_MingHanNingXin_1",
+        "mtgh_quirk_MingHanNingXin_2"
+      ],
+      "can_modify_in_activity": true,
+      "can_remove_with_camping_skill": false,
+      "can_be_replaced_by_new_quirk": false
+    },
+    {
+      "id": "YinDuShi",
+      "show_explicit_buff_description": true,
+      "show_flavor_description": true,
+      "show_explicit_curio_tag_description": false,
+      "random_chance": 0,
+      "is_positive": true,
+      "is_disease": false,
+      "classification": "mental",
+      "incompatible_quirks": [
+        ""
+      ],
+      "buffs": [
+        "mtgh_quirk_YinDuShi_1",
+        "mtgh_quirk_YinDuShi_2"
+      ],
+      "can_modify_in_activity": true,
+      "can_remove_with_camping_skill": false,
+      "can_be_replaced_by_new_quirk": false
+    },
+
+    {
+      "id": "MingTanGuHun",
+      "show_explicit_buff_description": true,
+      "show_flavor_description": true,
+      "show_explicit_curio_tag_description": false,
+      "random_chance": 0,
+      "is_positive": true,
+      "is_disease": false,
+      "classification": "physical",
+      "incompatible_quirks": [
+        ""
+      ],
+      "curio_tag": "",
+      "curio_tag_chance": 0.0,
+      "keep_loot": false,
+      "buffs": [
+        "mtgh_quirk_MingTanGuHun_1",
+        "mtgh_quirk_MingTanGuHun_2",
+        "mtgh_quirk_MingTanGuHun_3"
+      ],
+      "can_modify_in_activity": false,
+      "can_remove_with_camping_skill": false,
+      "can_be_replaced_by_new_quirk": false
+    },
+
+    {
+      "id": "ShengPaiYi",
+      "show_explicit_buff_description": true,
+      "show_flavor_description": true,
+      "show_explicit_curio_tag_description": false,
+      "random_chance": 0,
+      "is_positive": true,
+      "is_disease": false,
+      "classification": "mental",
+      "incompatible_quirks": [
+        ""
+      ],
+      "curio_tag": "",
+      "curio_tag_chance": 0.0,
+      "keep_loot": false,
+      "buffs": [
+        "mtgh_quirk_ShengPaiYi_1_L",
+        "mtgh_quirk_ShengPaiYi_1_H",
+        "mtgh_quirk_ShengPaiYi_2_L",
+        "mtgh_quirk_ShengPaiYi_2_H",
+        "mtgh_quirk_ShengPaiYi_3_L",
+        "mtgh_quirk_ShengPaiYi_3_H",
+        "mtgh_quirk_ShengPaiYi_4_L",
+        "mtgh_quirk_ShengPaiYi_4_H"
+      ],
+      "can_modify_in_activity": true,
+      "can_remove_with_camping_skill": false,
+      "can_be_replaced_by_new_quirk": false
+    },
+
+    {
+      "id": "SiQuTong",
+      "show_explicit_buff_description": true,
+      "show_flavor_description": true,
+      "show_explicit_curio_tag_description": false,
+      "random_chance": 0,
+      "is_positive": false,
+      "is_disease": false,
+      "classification": "mental",
+      "incompatible_quirks": [
+        ""
+      ],
+      "curio_tag": "",
+      "curio_tag_chance": 0.0,
+      "keep_loot": false,
+      "buffs": [
+        "mtgh_quirk_SiQuTong_1",
+        "mtgh_quirk_SiQuTong_tooltip",
+        "mtgh_quirk_SiQuTong_3"
+      ],
+      "can_modify_in_activity": true,
+      "can_remove_with_camping_skill": false,
+      "can_be_replaced_by_new_quirk": false
+    },
+    {
+      "id": "MingHaiJinRan",
+      "show_explicit_buff_description": true,
+      "show_flavor_description": true,
+      "show_explicit_curio_tag_description": false,
+      "random_chance": 0,
+      "is_positive": false,
+      "is_disease": true,
+      "classification": "mental",
+      "incompatible_quirks": [
+        ""
+      ],
+      "curio_tag": "",
+      "curio_tag_chance": 0.0,
+      "keep_loot": false,
+      "buffs": [
+        "mtgh_quirk_MingHaiJinRan_1",
+        "mtgh_quirk_MingHaiJinRan_2"
+
+      ],
+      "can_modify_in_activity": true,
+      "can_remove_with_camping_skill": false,
+      "can_be_replaced_by_new_quirk": false
+    },
+    {
+      "id": "QuWuCunJing",
+      "show_explicit_buff_description": true,
+      "show_flavor_description": true,
+      "show_explicit_curio_tag_description": false,
+      "random_chance": 0,
+      "is_positive": true,
+      "is_disease": false,
+      "classification": "mental",
+      "incompatible_quirks": [
+        ""
+      ],
+      "curio_tag": "",
+      "curio_tag_chance": 0.0,
+      "keep_loot": false,
+      "buffs": [
+        "mtgh_quirk_QuWuCunJing_1"
+      ],
+      "can_modify_in_activity": true,
+      "can_remove_with_camping_skill": false,
+      "can_be_replaced_by_new_quirk": false
+    },
+    {
+      "id": "XieYingShiCui",
+      "show_explicit_buff_description": true,
+      "show_flavor_description": true,
+      "show_explicit_curio_tag_description": false,
+      "random_chance": 0,
+      "is_positive": true,
+      "is_disease": false,
+      "classification": "mental",
+      "incompatible_quirks": [
+        ""
+      ],
+      "curio_tag": "",
+      "curio_tag_chance": 0.0,
+      "keep_loot": false,
+      "buffs": [
+        "mtgh_quirk_XieYingShiCui_1"
+      ],
+      "can_modify_in_activity": true,
+      "can_remove_with_camping_skill": false,
+      "can_be_replaced_by_new_quirk": false
+    }
+  ]
+}

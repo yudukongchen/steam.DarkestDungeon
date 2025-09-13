@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+	<language id="schinese">
+  
+	<entry id="buff_rule_data_tooltip_restrained_kick"><![CDATA[{colour_start|healhp}野性冲动{colour_end}]]></entry>
+	<entry id="buff_rule_data_tooltip_poised_cleave"><![CDATA[{colour_start|buff}镇定猛击{colour_end}]]></entry>
+	<entry id="buff_rule_data_tooltip_ferocious_laceration"><![CDATA[{colour_start|bleed}残忍割裂{colour_end}]]></entry>	
+	<entry id="buff_rule_data_tooltip_chaos"><![CDATA[{colour_start|bleed}混沌{colour_end}]]></entry>
+	<entry id="buff_rule_data_tooltip_order"><![CDATA[{colour_start|buff}秩序{colour_end}]]></entry>
+	<entry id="str_skill_mode_info_chaos"><![CDATA[能够使用在{colour_start|bleed}混沌{colour_end}]]></entry>
+	<entry id="str_skill_mode_info_order"><![CDATA[能够使用在{colour_start|buff}秩序{colour_end}]]></entry>
+  <entry id="skill_performer_hp_max"><![CDATA[当生命值低于 %d%% 时可用]]></entry>
+	<entry id="str_inventory_title_trinketcc_gem_of_abundance"><![CDATA[充盈宝石]]></entry>
+	<entry id="str_inventory_title_trinketcc_crown_of_delirium"><![CDATA[狂热冠冕]]></entry>
+	<entry id="str_inventory_title_trinketcom_imbued_blade"><![CDATA[渗透之剑]]></entry>
+	<entry id="str_inventory_set_title_fury_trinket_crimson_set"><![CDATA[狂怒之王]]></entry>
+    <entry id="effect_health_damage_format"><![CDATA[-%d生命]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_initativetooltip"><![CDATA[+1 {colour_start|specificclass}主动权{colour_end} 每次攻击]]></entry>
+	<entry id="str_incompatible_party_fury_religion_1"><![CDATA[我不会与十字军同流合污!]]></entry>
+	<entry id="str_incompatible_party_member_fury_religion_1"><![CDATA[我在他的圈子里不受欢迎.]]></entry>	
+	</language>
+
+</root>

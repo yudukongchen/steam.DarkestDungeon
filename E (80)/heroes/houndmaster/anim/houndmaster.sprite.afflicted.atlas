@@ -1,0 +1,27 @@
+
+houndmaster.sprite.afflicted.png
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+BackGround
+  rotate: false
+  xy: 2, 2
+  size: 666, 565
+  orig: 666, 565
+  offset: 0, 0
+  index: -1
+Crown
+  rotate: false
+  xy: 1304, 1528
+  size: 186, 150
+  orig: 186, 150
+  offset: 0, 0
+  index: -1
+afflicted
+  rotate: false
+  xy: 2, 569
+  size: 1300, 1109
+  orig: 1300, 1109
+  offset: 0, 0
+  index: -1

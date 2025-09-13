@@ -1,0 +1,27 @@
+
+houndmaster.sprite.heroic.png
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+background
+  rotate: true
+  xy: 2, 2
+  size: 847, 924
+  orig: 847, 924
+  offset: 0, 0
+  index: -1
+crown
+  rotate: false
+  xy: 1404, 1786
+  size: 233, 225
+  orig: 233, 225
+  offset: 0, 0
+  index: -1
+houndmaster.sprite.heroic
+  rotate: false
+  xy: 2, 851
+  size: 1400, 1160
+  orig: 1400, 1160
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,25 @@
+commonfx: .deathfx death_medium
+
+weapon: .name "arbalest_weapon_0" .icon "eqp_weapon_0.png"
+weapon: .name "arbalest_weapon_1" .icon "eqp_weapon_1.png"
+weapon: .name "arbalest_weapon_2" .icon "eqp_weapon_2.png"
+weapon: .name "arbalest_weapon_3" .icon "eqp_weapon_3.png"
+weapon: .name "arbalest_weapon_4" .icon "eqp_weapon_4.png"
+
+armour: .name "arbalest_armour_0" .icon "eqp_armour_0.png"
+armour: .name "arbalest_armour_1" .icon "eqp_armour_1.png"
+armour: .name "arbalest_armour_2" .icon "eqp_armour_2.png"
+armour: .name "arbalest_armour_3" .icon "eqp_armour_3.png"
+armour: .name "arbalest_armour_4" .icon "eqp_armour_4.png"
+
+combat_skill: .id "sniper_shot" .icon "one" .anim "attackSKA" .area_pos_offset 100 0
+combat_skill: .id "suppressing_fire" .icon "two" .anim "attackSKB" .targchestfx "LRFXSKA" .area_pos_offset 100 0
+combat_skill: .id "sniper_mark" .icon "three" .anim "attackSKC" .condensed_tooltip_effects true
+combat_skill: .id "bola" .icon "four" .anim "attackSKD" .targfx "hands_from_abyss_target"
+combat_skill: .id "blindfire" .icon "five" .anim "attackSKB" .targchestfx "LRFXSKA" .area_pos_offset 100 0
+combat_skill: .id "battlefield_bandage" .icon "six" .anim "attackSKC" .targfx "battlefield_bandage_target" .can_display_performer_selection_after_turn false
+combat_skill: .id "flare" .icon "seven" .anim "attackSKF" .targchestfx "LRFXSKC" .area_pos_offset 100 0
+
+combat_move_skill: .id "move" .icon "generic_move" .anim "idle"
+
+act_out_display: .attack_friendly_anim "attackSKB"

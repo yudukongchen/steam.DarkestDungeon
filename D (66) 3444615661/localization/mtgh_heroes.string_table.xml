@@ -1,0 +1,881 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+  <language id="english">
+  </language>
+	
+  <language id="schinese">
+	  
+    <entry id="hero_class_name_mtgh"><![CDATA[冥滩孤魂]]></entry>
+
+    <entry id="combat_skill_name_mtgh_mtgh_cjdc"><![CDATA[淬精夺翠]]></entry>
+    <entry id="combat_skill_name_mtgh_mtgh_cjdc_jcfy"><![CDATA[精翠赋予]]></entry>
+    <entry id="combat_skill_name_mtgh_mtgh_cjdc_jcjf"><![CDATA[精翠激发]]></entry>
+	<entry id="combat_skill_name_mtgh_mtgh_xhqp"><![CDATA[吸魂取魄]]></entry>
+	<entry id="combat_skill_name_mtgh_mtgh_xhqp_yhbp"><![CDATA[盈魂补魄]]></entry>
+    <entry id="combat_skill_name_mtgh_mtgh_xhqp_hjpd"><![CDATA[魂击魄荡]]></entry>
+	<entry id="combat_skill_name_mtgh_mtgh_mlmx"><![CDATA[冥流漫悬]]></entry>
+	<entry id="combat_skill_name_mtgh_mtgh_jmgy"><![CDATA[静默高吟]]></entry>
+	<entry id="combat_skill_name_mtgh_mtgh_mysl"><![CDATA[冥源射流]]></entry>
+	<entry id="combat_skill_name_mtgh_mtgh_wuywgy"><![CDATA[万物于我皈依]]></entry>
+	<entry id="combat_skill_name_mtgh_mtgh_wuywzm"><![CDATA[万物与我终冥]]></entry>
+	<entry id="combat_skill_name_mtgh_move"><![CDATA[移动]]></entry>
+
+
+    <entry id="upgrade_tree_name_mtgh.mtgh_cjdc"><![CDATA[淬精夺翠]]></entry>
+    <entry id="upgrade_tree_name_mtgh.mtgh_cjdc_jcfy"><![CDATA[精翠赋予]]></entry>
+    <entry id="upgrade_tree_name_mtgh.mtgh_cjdc_jcjf"><![CDATA[精翠激发]]></entry>
+    <entry id="upgrade_tree_name_mtgh.mtgh_xhqp"><![CDATA[吸魂取魄]]></entry>
+    <entry id="upgrade_tree_name_mtgh.mtgh_xhqp_yhbp"><![CDATA[盈魂补魄]]></entry>
+    <entry id="upgrade_tree_name_mtgh.mtgh_xhqp_hjpd"><![CDATA[魂击魄荡]]></entry>
+    <entry id="upgrade_tree_name_mtgh.mtgh_mlmx"><![CDATA[冥流漫悬]]></entry>
+    <entry id="upgrade_tree_name_mtgh.mtgh_jmgy"><![CDATA[静默高吟]]></entry>
+    <entry id="upgrade_tree_name_mtgh.mtgh_mysl"><![CDATA[冥源射流]]></entry>
+    <entry id="upgrade_tree_name_mtgh.mtgh_wuywgy"><![CDATA[万物于我皈依]]></entry>
+    <entry id="upgrade_tree_name_mtgh.mtgh_wuywzm"><![CDATA[万物与我终冥]]></entry>
+
+<!-- <技能自定义描述>// -->
+
+	  <entry id="buff_rule_data_tooltip_mtgh_cjdc_jcfy"><![CDATA[{colour_start|mtgh_lv} 强化精翠赋予{colour_end}]]></entry>
+	  
+	  <entry id="buff_stat_tooltip_upgrade_discount_skill_cjdc_paisheng_tooltip_1"><![CDATA[{colour_start|mtgh_lan3} 由 1技能 派生{colour_end}]]></entry>
+	  <entry id="buff_stat_tooltip_upgrade_discount_skill_xhqp_paisheng_tooltip_1"><![CDATA[{colour_start|mtgh_lan3} 由 4技能 派生{colour_end}]]></entry>
+	  
+	  <entry id="buff_stat_tooltip_upgrade_discount_skill_jcjf_ef_xingdong_tooltip"><![CDATA[获得一次行动]]></entry>
+	  <entry id="buff_rule_data_tooltip_mtgh_xhqp_hjpd"><![CDATA[{colour_start|mtgh_lan4}强化魂击魄荡{colour_end}]]></entry>
+	  <entry id="buff_rule_data_tooltip_mtgh_xhqp_yhbp"><![CDATA[{colour_start|mtgh_lan4}强化盈魂补魄{colour_end}]]></entry>
+	  <entry id="buff_stat_tooltip_stress_heal_percent_debuff"><![CDATA[减压量+40%%]]></entry>
+
+
+	  <entry id="buff_stat_tooltip_upgrade_discount_skill_jmgy_ef_tooltip"><![CDATA[清除场上的{colour_start|mtgh_feng}魅惑{colour_end}]]></entry>
+	  
+	  <entry id="buff_stat_tooltip_upgrade_discount_skill_wuywgy_tooltip_0">
+		  <![CDATA[{colour_start|mtgh_feng}每清除1具尸体
+	  全队；-8%%受到压力伤害{colour_end}]]></entry>
+	  <entry id="buff_stat_tooltip_upgrade_discount_skill_wuywgy_tooltip_1">
+		  <![CDATA[{colour_start|mtgh_feng}每清除1具尸体
+	  全队；愈合2|1
+	  全队；-10%%受到压力伤害{colour_end}]]></entry>
+	  <entry id="buff_stat_tooltip_upgrade_discount_skill_wuywgy_tooltip_2">
+		  <![CDATA[{colour_start|mtgh_feng}每清除1具尸体
+	  全队；愈合2|2
+	  全队；-13%%受到压力伤害{colour_end}]]></entry>
+	  <entry id="buff_stat_tooltip_upgrade_discount_skill_wuywgy_tooltip_3">
+		  <![CDATA[{colour_start|mtgh_feng}每清除1具尸体
+	  全队；愈合2|3
+	  全队；-16%%受到压力伤害{colour_end}]]></entry>
+	  <entry id="buff_stat_tooltip_upgrade_discount_skill_wuywgy_tooltip_4">
+		  <![CDATA[{colour_start|mtgh_feng}每清除1具尸体
+	  全队；愈合2|4
+	  全队；-20%%受到压力伤害{colour_end}]]></entry>
+
+	  <entry id="skill_performer_hp_min"><![CDATA[生命值高于10%%时可使用]]></entry>
+	  <entry id="skill_performer_hp_max"><![CDATA[生命值低于一半时可使用]]></entry>
+
+	  <entry id="buff_stat_tooltip_upgrade_discount_skill_tooltip_ef_cd_4"><![CDATA[冷却；3回合]]></entry>
+	  <entry id="buff_stat_tooltip_upgrade_discount_skill_tooltip_ef_cd_3"><![CDATA[冷却；2回合]]></entry>
+	  <entry id="buff_stat_tooltip_upgrade_discount_skill_tooltip_ef_cd_2"><![CDATA[冷却；1回合]]></entry>
+
+     
+
+
+<!-- <buff自定义描述>// -->
+      <entry id="buff_stat_tooltip_upgrade_discount_beidong_tooltip_sx_3"><![CDATA[{colour_start|mtgh_anhong}消耗3生命{colour_end}]]></entry>
+	  <entry id="buff_stat_tooltip_upgrade_discount_beidong_tooltip_sx_4"><![CDATA[{colour_start|mtgh_anhong}消耗4生命{colour_end}]]></entry>
+	  <entry id="buff_stat_tooltip_upgrade_discount_beidong_tooltip_sx_5"><![CDATA[{colour_start|mtgh_anhong}消耗5生命{colour_end}]]></entry>
+	  <entry id="buff_stat_tooltip_upgrade_discount_beidong_tooltip_sx_6"><![CDATA[{colour_start|mtgh_anhong}消耗6生命{colour_end}]]></entry>
+	  <entry id="buff_stat_tooltip_upgrade_discount_beidong_tooltip_sx_7"><![CDATA[{colour_start|mtgh_anhong}消耗7生命{colour_end}]]></entry>
+	  
+	  <entry id="buff_stat_tooltip_upgrade_discount_beidong_mh_tooltip"><![CDATA[施加{colour_start|mtgh_lan3}冥寒{colour_end}]]></entry>
+
+	  <entry id="effect_tooltip_steal_combat_end"><![CDATA[{colour_start|mtgh_feng}9点归冥解锁
+	  消耗所有归冥|清除所有终冥强化{colour_end}]]></entry>
+	  <entry id="effect_tooltip_steal_bsrc_crit">
+		  <![CDATA[{colour_start|mtgh_feng}9点归冥解锁
+	  消耗所有归冥|清除所有终冥强化{colour_end}]]>
+	  </entry>
+	  <entry id="buff_rule_data_tooltip_mtgh_wuyw_zm"><![CDATA[{colour_start|mtgh_lanzi}终冥强化{colour_end}]]></entry>
+	  <entry id="buff_rule_data_tooltip_mtgh_wuywzm"><![CDATA[{colour_start|mtgh_lanzi}终冥强化{colour_end}]]></entry>
+	  <entry id="buff_stat_tooltip_quirk_tag_evolution_duration_beidong_gm_tooltip"><![CDATA[每清除1具尸体获得1点{colour_start|mtgh_lan}归冥{colour_end}]]></entry>
+	  <entry id="buff_stat_tooltip_quirk_tag_evolution_duration_beidong_gm_qcst_tooltip"><![CDATA[清除目标尸体]]></entry>
+	  <entry id="buff_stat_tooltip_quirk_tag_evolution_duration_gm_size0_zx_1_tooltip"><![CDATA[--{colour_start|mtgh_lan}归冥: %d{colour_end}--]]></entry>
+	  <entry id="buff_stat_tooltip_disable_combat_skill_attribute_move"><![CDATA[{colour_start|mtgh_lan}归冥: %d{colour_end}]]></entry>
+	  <entry id="buff_stat_tooltip_upgrade_discount_YongHenYueXian_BUFF_7_tooltip"><![CDATA[{colour_start|mtgh_lanzi}禁用；万物与我终冥{colour_end}]]></entry>
+
+
+
+	  <!-- <扎营技能>// -->
+    <entry id="camping_skill_name_mtgh_campingskill_jjkj"><![CDATA[寂静窥见]]></entry>
+	<entry id="str_bark_mtgh_campingskill_jjkj"><![CDATA[*朦胧中抬眼，知晓死亡而无味*]]></entry>
+	<entry id="str_bark_mtgh_campingskill_jjkj"><![CDATA[*窥见寂静，窥见命定之死*]]></entry>
+	<entry id="str_bark_mtgh_campingskill_jjkj"><![CDATA[“…寂静包围，形神空冥…”]]></entry>
+	  
+	<entry id="camping_skill_name_mtgh_campingskill_zsyl"><![CDATA[注视夜兰]]></entry>
+	<entry id="str_bark_mtgh_campingskill_zsyl"><![CDATA[*链接生死隔断*]]></entry>
+	<entry id="str_bark_mtgh_campingskill_zsyl"><![CDATA[*琉璃光华，璀璨迷人*]]></entry>
+	  
+	<entry id="camping_skill_name_mtgh_campingskill_ymrm"><![CDATA[幽冥入梦]]></entry>
+	<entry id="str_bark_mtgh_campingskill_ymrm"><![CDATA[“…海浪声浸没…”]]></entry>
+	<entry id="str_bark_mtgh_campingskill_ymrm"><![CDATA[*沉入无边孤寂，昨日如梦*]]></entry>
+	<entry id="str_bark_mtgh_campingskill_ymrm"><![CDATA[*贴近孤独者无声哭泣*]]></entry>
+	  
+	<entry id="camping_skill_name_mtgh_campingskill_jmly"><![CDATA[浸没疗愈]]></entry>
+	<entry id="str_bark_mtgh_campingskill_jmly"><![CDATA[*泉水漫过身体*]]></entry>
+	<entry id="str_bark_mtgh_campingskill_jmly"><![CDATA[“…冷却生命的沸腾，抚平伤痛的皱褶…”]]></entry>
+	  
+	<entry id="camping_skill_name_mtgh_campingskill_sqzy"><![CDATA[死气转移]]></entry>
+	<entry id="str_bark_mtgh_campingskill_sqzy"><![CDATA[*死亡的阴影暂且运去*]]></entry>
+	<entry id="str_bark_mtgh_campingskill_sqzy"><![CDATA[*倾听死亡淡去的叩门声*]]></entry>
+	<entry id="str_bark_mtgh_campingskill_sqzy"><![CDATA[“…此刻并非命定之死…”]]></entry>
+	  
+	<entry id="camping_skill_name_mtgh_campingskill_yytd"><![CDATA[幽荧提灯]]></entry>
+	<entry id="str_bark_mtgh_campingskill_yytd"><![CDATA[*黑暗中，提灯淡淡的荧光*]]></entry>
+	<entry id="str_bark_mtgh_campingskill_yytd"><![CDATA[*静谧包裹此地*]]></entry>
+	<entry id="str_bark_mtgh_campingskill_yytd"><![CDATA[“…我们与夜同眠…”]]></entry>
+	  
+	<entry id="camping_skill_name_mtgh_campingskill_cxyl"><![CDATA[采撷夜兰]]></entry>
+	<entry id="str_bark_mtgh_campingskill_cxyl"><![CDATA[“…来自冥海的花朵…”]]></entry>
+	<entry id="str_bark_mtgh_campingskill_cxyl"><![CDATA[“…多少心绪的消亡才得以凝练…”]]></entry>
+	<entry id="str_bark_mtgh_campingskill_cxyl"><![CDATA[“…死亡来临时，怀抱什么情绪开门…”]]></entry>
+	<entry id="camping_skill_effect_loot_mtgh_campingskill_WuPing"><![CDATA[随机获得一朵夜兰花。]]></entry>
+
+    <!-- <装备>// -->
+    <entry id="mtgh_weapon_0"><![CDATA[黯淡夜兰灯]]></entry>
+	<entry id="mtgh_weapon_1"><![CDATA[明亮夜兰灯]]></entry>
+	<entry id="mtgh_weapon_2"><![CDATA[幽黯夜巡灯]]></entry>
+	<entry id="mtgh_weapon_3"><![CDATA[{colour_start|mtgh_lan4}<归冥夜>提灯{colour_end}]]></entry>
+	<entry id="mtgh_weapon_4"><![CDATA[{colour_start|mtgh_lan4}<皈依>冥灯鬼夜兰{colour_end}]]></entry>
+	<entry id="upgrade_tree_name_mtgh.weapon"><![CDATA[提灯]]></entry>
+	<entry id="mtgh_armour_0"><![CDATA[破旧礼裙]]></entry>
+	<entry id="mtgh_armour_1"><![CDATA[新制礼裙]]></entry>
+	<entry id="mtgh_armour_2"><![CDATA[冥纱礼服]]></entry>
+	<entry id="mtgh_armour_3"><![CDATA[{colour_start|mtgh_lan4}<归冥夜>礼装{colour_end}]]></entry>
+	<entry id="mtgh_armour_4"><![CDATA[{colour_start|mtgh_lan4}<终冥>黑天鹅{colour_end}]]></entry>
+	<entry id="upgrade_tree_name_mtgh.armour"><![CDATA[礼裙]]></entry>
+
+      <!-- <饰品>// -->
+	  <entry id="str_inventory_title_trinketMingYuanHuiZi"><![CDATA[冥渊烣渍]]></entry>
+	  <entry id="str_inventory_title_trinketMingQuanCuiDi"><![CDATA[冥泉翠滴]]></entry>
+	  <entry id="str_inventory_title_trinketMingHaiShenYing"><![CDATA[冥海蜃影]]></entry>
+	  <entry id="str_inventory_title_trinketMingTanLuoKe"><![CDATA[冥滩螺壳]]></entry>
+	  <entry id="str_inventory_title_trinketMingSha"><![CDATA[冥沙]]></entry>
+	  <entry id="str_inventory_title_trinketMingLiuHuFu"><![CDATA[冥流护符]]></entry>
+	  <entry id="str_inventory_title_trinketMingLian"><![CDATA[冥鲢]]></entry>
+	  <entry id="str_inventory_title_trinketShanYaoLingHun"><![CDATA[琉璃闪耀灵魂]]></entry>
+	  <entry id="str_inventory_title_trinketShanYaoYeLan"><![CDATA[闪耀夜兰冥花]]></entry>
+
+      <entry id="str_inventory_set_title_YongHenYueXian"><![CDATA[{colour_start|mtgh_yonghen2}永痕越限{colour_end}]]></entry>
+	  <entry id="trinket_rarity_YongHen"><![CDATA[{colour_start|mtgh_yonghen}永痕{colour_end}]]></entry>
+	  <entry id="trinket_rarity_MingJieYiZhen"><![CDATA[{colour_start|mtgh_lan}冥界遗珍{colour_end}]]></entry>
+
+	  <!-- <饰品自定义描述>// -->
+	  
+      <entry id="trinket_was_hit_all_heroes_additional_effects"><![CDATA[受到攻击时]]></entry>
+	  <entry id="buff_stat_tooltip_upgrade_discount_mtgh_MingLian_tooltip">
+		  <![CDATA[目标流血时；施加{colour_start|mtgh_red}流血{colour_end} 1|4 {colour_start|mtgh_hui}(120%%概率){colour_end}]]></entry>
+	  <entry id="trinket_attack_skill_additional_effects_hit"><![CDATA[攻击命中；]]></entry>
+	 
+	  <!-- <物品>// -->	  
+	  <entry id="str_inventory_title_supplyaiyi"><![CDATA[夜兰冥花：爱意]]></entry>
+	  <entry id="str_inventory_title_supplybugan"><![CDATA[夜兰冥花：不甘]]></entry>
+	  <entry id="str_inventory_title_supplychouhen"><![CDATA[夜兰冥花：仇恨]]></entry>
+	  <entry id="str_inventory_title_supplychousi"><![CDATA[夜兰冥花：愁思]]></entry>
+	  <entry id="str_inventory_title_supplyliulian"><![CDATA[夜兰冥花：留恋]]></entry>
+	  
+	  <entry id="str_inventory_description_supplyaiyi"><![CDATA[这朵夜兰富含爱意，使用它给予你{colour_start|mtgh_yonghen}一次保护{colour_end}，这是冥界珍贵的情绪。]]></entry>
+	  <entry id="str_inventory_description_supplybugan"><![CDATA[这朵夜兰充满不甘，使用它给予你{colour_start|mtgh_yonghen}一次治疗{colour_end}，这是冥界罕见的情绪。]]></entry>
+	  <entry id="str_inventory_description_supplychouhen"><![CDATA[这朵夜兰饱含仇恨，使用它{colour_start|mtgh_yonghen}强化你的伤害{colour_end}，这是冥界稀有的情绪。]]></entry>
+	  <entry id="str_inventory_description_supplychousi"><![CDATA[这朵夜兰蕴含愁思，使用它{colour_start|mtgh_yonghen}强化你的速度{colour_end}，这是冥界罕见的情绪。]]></entry>
+	  <entry id="str_inventory_description_supplyliulian"><![CDATA[这朵夜兰浸满留恋，使用它{colour_start|mtgh_yonghen}缓解你的绝望{colour_end}，这是冥界少见的情绪。]]></entry>
+	  
+	  <!-- <事件-任务-学习升级商店文本>// -->
+	  <entry id="town_event_title_mtgh_YingDao"><![CDATA[万物终结之地的气息]]></entry>
+
+	  <entry id="town_event_description_mtgh_YingDao"><![CDATA[有人在海湾发现未见过的异样，迷蒙的蓝色雾气笼罩了一片地区，活物都不愿意靠近，牧师说那里被万物终结之地的气息笼罩，必然有不该存世的冥界异物。]]></entry>
+
+	  <entry id="town_event_title_mtgh_YingXiongDengChang"><![CDATA[冥泉泉眼的异样]]></entry>
+	  
+	  <entry id="town_event_description_mtgh_YingXiongDengChang"><![CDATA[你将带回的夜兰与冥泉之水放在墓地中心，夜兰的根部漫出冥流，形成泉眼，很快填满低处，明明并不深的地方，此刻一片幽幽，已是深潭。冥潭翻涌渐起波纹，泛起的涟漪中，一抹幽幽的蓝色摇曳。]]></entry>
+	  
+	  <entry id="action_verbose_body_guild_mtgh"><![CDATA[万物皈依，路途漫漫，唯一的终点始终不变，低头屏息，死亡的阴影渐近。一支幽荧的夜兰悬在灯中，她摇曳从迷雾中走来，为你带来死亡的讯息。一次奇迹链接起生与死的隔断，另一个奇迹让该死的皈依，冥土的投影已经到来，不该现世的灵魂终将归去。]]></entry>
+	  
+	  <entry id="action_verbose_body_blacksmith_mtgh"><![CDATA[万物终冥，命定的死亡始终悬于生命的头顶，侧耳倾听，死亡的扣门声渐起。摇曳的礼裙掀起潮水，她幽幽从波纹中浮现，让你窥见永恒的寂静。冥滩上徘徊的灵魂，她无法死去，死亡中诞生的黑天鹅，寂静里孕育的鱼。“嘿，你为何出现？”给另一个奇迹以慰籍。]]></entry>
+	  
+	  <entry id="action_verbose_body_camping_trainer_mtgh"><![CDATA[在现世的感受让她感受到欣喜，冥海中游离的记忆终归不是亲身经历。每一秒的风景，每一次呼吸，生命的珍贵没面对过死亡的人难以估计。她感谢那位眼中倒映着太阳的少女，同时为她的逝去痛心，冥流寒冷的彻骨，而太阳的温暖沁人心脾。前路漫漫，穿透界限的链接，愿为永恒的灵魂以慰藉]]></entry>
+
+	  <entry id="town_quest_name_TanXunMingHaiZhiQuan"><![CDATA[探寻冥海之泉]]></entry>
+	  <entry id="town_quest_name_inventory_activate+2+cove+inventory_activate_MingQuan"><![CDATA[探寻冥海之泉]]></entry>
+	  <entry id="town_quest_description_inventory_activate+2+cove+inventory_activate_MingQuan"><![CDATA[前往海湾被迷雾遮罩的地方探寻冥海之泉的踪迹。
+	  使用神圣精华可以短暂中和冥泉的腐蚀，也许拿到不该存世的冥界异物可以为这个悲惨的世界带来不一样的光彩和希望。]]></entry>
+	  <entry id="town_quest_description_TanXunMingHaiZhiQuan"><![CDATA[前往海湾被迷雾遮罩的地方探寻冥海之泉的踪迹。
+	  使用神圣精华可以短暂中和冥泉的腐蚀，也许拿到不该存世的冥界异物可以为这个悲惨的世界带来不一样的光彩和希望。]]></entry>
+
+
+	  <entry id="str_returned_from_TanXunMingHaiZhiQuan_failure"><![CDATA[{?hero_names}%s无功而返。队伍在迷雾中迷失方向，到处乱串的怪物是巨大的阻碍。({?difficulty}%s {?length}%s)]]></entry>
+	  <entry id="str_returned_from_TanXunMingHaiZhiQuan_success"><![CDATA[{?hero_names}%s穿越重重迷雾，你们带回了一朵神异的夜兰，还有一瓶潭水，这是全新的开始。]]></entry>
+	  <entry id="str_embarked_on_TanXunMingHaiZhiQuan"><![CDATA[{?hero_names}%s大家神色凝重的踏入迷雾，未知的恐惧与其相伴的希望让你们义无反顾。]]></entry>
+
+	  <entry id="str_TanXunMingHaiZhiQuan_tip"><![CDATA[这里被迷雾笼罩，没人能展开侦察，小心乱串的怪物，做好最坏的准备。]]></entry>
+	  
+	  <entry id="str_curio_title_MingQuan"><![CDATA[冥海之泉]]></entry>
+	  <entry id="str_curio_content_MingQuan"><![CDATA[寒潭中长着一朵闪耀色彩的兰花，映在水面化为一抹汪汪的光华，幽蓝的水将不深的小潭衬成深渊]]></entry>
+	  <entry id="str_curio_tooltip_investigate_MingQuan_with_quest_item"><![CDATA[不做防护伸手捞取]]></entry>
+	  <!-- <专属怪癖>// -->
+	  <entry id="str_quirk_name_MingHanNingXin"><![CDATA[冥寒凝心]]></entry>
+	  
+      <entry id="str_quirk_name_YinDuShi"><![CDATA[引渡使]]></entry>
+      <entry id="str_quirk_name_MingTanGuHun"><![CDATA[冥滩孤魂]]></entry>
+	  
+      <entry id="str_quirk_name_ShengPaiYi"><![CDATA[生排异]]></entry>
+      <entry id="str_quirk_name_SiQuTong"><![CDATA[死趋同]]></entry>
+	  <entry id="buff_stat_tooltip_upgrade_discount_mtgh_quirk_SiQuTong_tooltip"><![CDATA[使用终冥需要的{colour_start|mtgh_lan}归冥{colour_end}点数-3]]></entry>
+	  
+	  <entry id="str_quirk_name_MingHaiJinRan"><![CDATA[冥海侵染]]></entry>
+	  <entry id="str_quirk_name_QuWuCunJing"><![CDATA[去芜存菁]]></entry>
+	  <entry id="str_quirk_name_XieYingShiCui"><![CDATA[撷英拾萃]]></entry>
+
+	  <entry id="str_quirk_description_MingHanNingXin"><![CDATA[{colour_start|mtgh_lanzi}无尽的孤独,已经习惯....{colour_end}]]></entry>
+	  <entry id="str_quirk_description_YinDuShi"><![CDATA[{colour_start|mtgh_lanzi}该归去的灵魂，我为你引路....{colour_end}]]></entry>
+	  <entry id="str_quirk_description_MingTanGuHun"><![CDATA[{colour_start|mtgh_lanzi}冥滩上徘徊，冥海中浸没...{colour_end}
+	  {colour_start|mtgh_lan}该怪癖锁定{colour_end}]]></entry>
+	  <entry id="str_quirk_description_ShengPaiYi"><![CDATA[{colour_start|mtgh_lanzi}冥府的气息在蔓延...{colour_end}]]></entry>
+	  <entry id="str_quirk_description_SiQuTong"><![CDATA[{colour_start|mtgh_lanzi}在万物终点处等待.....{colour_end}]]></entry>
+	  <entry id="str_quirk_description_MingHaiJinRan"><![CDATA[{colour_start|mtgh_lanzi}冥海中漂流，不知岁月...{colour_end}]]></entry>
+	  <entry id="str_quirk_description_QuWuCunJing"><![CDATA[{colour_start|mtgh_lanzi}逐渐善于操弄未散的灵魂{colour_end}]]></entry>
+	  <entry id="str_quirk_description_XieYingShiCui"><![CDATA[{colour_start|mtgh_lanzi}逐渐通晓生命气息的根源{colour_end}]]></entry>
+
+	  
+	  
+	  <!-- <夜袭台词0~3>// -->
+	  <!-- <注意！夜袭台词不遵循常规的同条多行写法，而是必须0123逐条>// -->
+	  <entry id="mtgh+str_night_ambush_bark_0"><![CDATA[它们来了。]]></entry>
+	  <entry id="mtgh+str_night_ambush_bark_1"><![CDATA[腐朽灵魂的臭味。]]></entry>
+	  <entry id="mtgh+str_night_ambush_bark_2"><![CDATA[呵呵~恭喜赶上了去往冥海的末班车。]]></entry>
+	  <entry id="mtgh+str_night_ambush_bark_3"><![CDATA[无趣。]]></entry>
+
+	  <!-- <技能反馈台词：理论上所有怪物技能均可进行反馈，但目前官方仅包含以下部分>// -->
+	  <!-- <技能反馈台词：死灵法师：基本技能>// -->
+	  <entry id="mtgh+str_monster_attack_unholy_smite"><![CDATA[徒有其表的把戏。]]></entry>
+	  <entry id="mtgh+str_monster_attack_unholy_judgement"><![CDATA[上路吧。。]]></entry>
+	  <entry id="mtgh+str_monster_attack_unholy_curse"><![CDATA[你该去已死者的世界。]]></entry>
+	  <!-- <技能反馈台词：塞壬：心控施展、心控返回>// -->
+	  <entry id="mtgh+str_control_before_turn_siren"><![CDATA[这是？！]]></entry>
+	  <entry id="mtgh+str_control_return_siren"><![CDATA[有趣的体验……]]></entry>
+	  <!-- <技能反馈台词：溺水船员：勾锚生效中、美德阻挡勾锚>// -->
+	  <!-- <注意！任何自定义美德均需要额外添加对应的美德阻挡勾锚台词>// -->
+	  <entry id="mtgh+str_prisoner_damage_drowned_anchored"><![CDATA[该死的，这上面有多少冤魂。]]></entry>
+	  <entry id="mtgh+str_prisoner_damage_drowned_anchored"><![CDATA[灵魂的沉重。]]></entry>
+	  <entry id="mtgh+str_block_effect_vigorous"><![CDATA[镜中捞月罢了。]]></entry>
+	  <entry id="mtgh+str_block_effect_focused"><![CDATA[冤魂们将被解脱。]]></entry>
+	  <!-- <技能反馈台词：先知：落石预标记>// -->
+	  <entry id="mtgh+str_monster_attack_prophet_mark"><![CDATA[呵呵，这里吗?]]></entry>
+	  <entry id="mtgh+str_monster_attack_prophet_mark"><![CDATA[先知只是这样？]]></entry>
+	  <!-- <技能反馈台词：大炮：点火成功>// -->
+	  <entry id="mtgh+str_monster_attack_light_fuse"><![CDATA[哇哦？]]></entry>
+	  <entry id="mtgh+str_monster_attack_light_fuse"><![CDATA[书上说这东西很危险。]]></entry>
+	  <entry id="mtgh+str_monster_attack_light_fuse"><![CDATA[小心。]]></entry>
+	  <!-- <技能反馈台词：猪王：暴怒预警(攻击威尔伯时)>// -->
+	  <entry id="mtgh+str_monster_attack_obliterate_enraged"><![CDATA[何必愤怒，都将前往终途。]]></entry>
+	  <entry id="mtgh+str_monster_attack_obliterate_enraged"><![CDATA[它的灵魂已经逐渐抽离。]]></entry>
+	  <entry id="mtgh+str_monster_attack_obliterate_enraged"><![CDATA[强大的力量！]]></entry>
+	  <!-- <技能反馈台词：巫婆：英雄处于锅中>// -->
+	  <entry id="mtgh+str_prisoner_damage_cauldron_full"><![CDATA[像跌进冥海深处！]]></entry>
+	  <entry id="mtgh+str_prisoner_damage_cauldron_full"><![CDATA[这是冷？这是热？]]></entry>
+	  <entry id="mtgh+str_prisoner_damage_cauldron_full"><![CDATA[讨厌的感觉！]]></entry>
+	  <!-- <技能反馈台词：先祖：点名剧情杀>// -->
+	  <entry id="mtgh+str_monster_user_selected_targets_kill_pill"><![CDATA[*低声轻唱*啊啊~夜兰花啊~带我们回家~]]></entry>
+	  <entry id="mtgh+str_monster_user_selected_targets_kill_pill"><![CDATA[与我终冥吧..]]></entry>
+
+	  <!-- <以下为CC相关技能反馈台词>// -->
+	  <!-- <CC猩红诅咒相关台词通常无需特别指定，此处不再赘述，如有需求详见文末CC模板>// -->
+	  <!-- <CC技能反馈台词：被乱位(注意区分乱位和拉前/击退)>// -->
+	  <entry id="mtgh+str_bark_shuffled"><![CDATA[糟糕！]]></entry>
+	  <entry id="mtgh+str_bark_shuffled"><![CDATA[大意了!]]></entry>
+	  <!-- <CC技能反馈台词：持续乱位(dot型每回合乱位)>// -->
+	  <entry id="mtgh+str_bark_shuffledot"><![CDATA[啧。]]></entry>
+	  <entry id="mtgh+str_bark_shuffledot"><![CDATA[该死的把戏。]]></entry>
+	  <!-- <CC技能反馈台词：女伯爵：寄生蛋ActorDot进入第一阶段>// -->
+	  <entry id="mtgh+egg_increment_bark_1"><![CDATA[这是什么？真恶心！]]></entry>
+	  <entry id="mtgh+egg_increment_bark_1"><![CDATA[给我拿开它！]]></entry>
+	  <!-- <CC技能反馈台词：女伯爵：寄生蛋ActorDot进入第二阶段>// -->
+	  <entry id="mtgh+egg_increment_bark_2"><![CDATA[这东西不一般。]]></entry>
+	  <entry id="mtgh+egg_increment_bark_2"><![CDATA[怎样才能拿掉这些蛋？]]></entry>
+	  <!-- <CC技能反馈台词：女伯爵：寄生蛋ActorDot进入第三阶段>// -->
+	  <entry id="mtgh+egg_increment_bark_3"><![CDATA[蛋破掉了，真恶心！]]></entry>
+	  <entry id="mtgh+egg_increment_bark_3"><![CDATA[该死的虫子。]]></entry>
+	  <!-- <CC技能反馈台词：狂信者：英雄位于火刑柱>// -->
+	  <entry id="mtgh+str_prisoner_damage_pyre_full"><![CDATA[哇哦！]]></entry>
+	  <entry id="mtgh+str_prisoner_damage_pyre_full"><![CDATA[我一定得在这吗！]]></entry>
+	  <!-- <CC新增机制台词：监狱进门呼救、监狱营救感谢>// -->
+	  <entry id="mtgh+str_prisoner_help_me"><![CDATA[你们好，看的到我吗？]]></entry>
+	  <entry id="mtgh+str_prisoner_rescue_thanks"><![CDATA[你们的城镇？好像很有意思。]]></entry>
+
+	  <!-- <以下为哈姆雷特小镇台词（非必要）>// -->
+	  <!-- <确认进入酒馆>// -->
+	  <entry id="mtgh+str_bar_committed"><![CDATA[这是什么酒？]]></entry>
+	  <entry id="mtgh+str_bar_committed"><![CDATA[有趣的体验！]]></entry>
+	  <!-- <确认进入赌场>// -->
+	  <entry id="mtgh+str_gambling_committed"><![CDATA[赌博？书上赌博的人可没好下场，但是我还能怎么死？]]></entry>
+	  <entry id="mtgh+str_gambling_committed"><![CDATA[emmmm。魔术的手法真的有用吗？]]></entry>
+	  <!-- <确认进入妓院>// -->
+	  <entry id="mtgh+str_brothel_committed"><![CDATA[我只贪求永远的怀抱。]]></entry>
+	  <entry id="mtgh+str_brothel_committed"><![CDATA[相拥而眠，孤独都被缓解.]]></entry>
+	  <entry id="mtgh+str_brothel_committed"><![CDATA[盼望永远依偎在温暖的怀抱中。]]></entry>
+	  
+	  <!-- <确认进入冥想>// -->
+	  <entry id="mtgh+str_meditation_committed"><![CDATA[熟悉的独处。]]></entry>
+	  <entry id="mtgh+str_meditation_committed"><![CDATA[安静的仿佛回到独自漂流的海面。]]></entry>
+	  <!-- <确认进入祈祷>// -->
+	  <entry id="mtgh+str_prayer_committed"><![CDATA[我该向谁祷告？]]></entry>
+	  <entry id="mtgh+str_prayer_committed"><![CDATA[我向闪耀的夜兰冥花低语，愿为永恒的灵魂以慰藉]]></entry>
+	  <!-- <确认进入鞭挞>// -->
+	  <entry id="mtgh+str_flagellation_committed"><![CDATA[躯体的消散会让我更加贴近冥滩。]]></entry>
+	  <entry id="mtgh+str_flagellation_committed"><![CDATA[这样有助我贴近静谧]]></entry>
+	  <!-- <确认进入病房(怪癖治疗)>// -->
+	  <entry id="mtgh+str_treatment_committed"><![CDATA[心理医生？]]></entry>
+	  <entry id="mtgh+str_treatment_committed"><![CDATA[居然能洗去我灵魂中他人的残渣。]]></entry>
+	  <entry id="mtgh+str_treatment_committed"><![CDATA[古怪的医疗方式...]]></entry>
+	  <!-- <确认进入病房(疾病治疗)>// -->
+	  <entry id="mtgh+str_disease_treatment_committed"><![CDATA[这里的医疗环境，你认真的？]]></entry>
+	  <entry id="mtgh+str_disease_treatment_committed"><![CDATA[你确定这是治疗？！]]></entry>
+	  <entry id="mtgh+str_disease_treatment_committed"><![CDATA[拜托下次让我自己来。]]></entry>
+
+	  <!-- <注意！下述城镇活动受限写法并非内定，而是本质为怪癖概念下的原版怪癖对应受限拒绝台词，故自定义活动受限怪癖应具体对应更改条目的怪癖ID部分>// -->
+	  <!-- <注意！自定义活动受限怪癖需要通过修改对应城镇建筑代码实现，与所有修改城镇建筑代码的mod冲突，故强烈不建议使用>// -->
+	  <!-- <注意！因上述方法强烈不推荐，通常通过info下的活动受限直接编写城镇活动受限，此时无法使用下述具体怪癖城镇活动受限写法，而是直接使用str_override_invalid_rejection的通用拒绝台词>// -->
+	  <!-- <（非必要）>// -->
+	  <!-- <alcoholism怪癖：当自身仅能进入酒馆而尝试进入其他活动时>// -->
+	  <entry id="mtgh+str_alcoholism_gambling_rejection"><![CDATA[我更想喝酒。。。]]></entry>
+	  <entry id="mtgh+str_alcoholism_brothel_rejection"><![CDATA[为什么不让我去酒馆？]]></entry>
+	  <entry id="mtgh+str_alcoholism_meditation_rejection"><![CDATA[喂！让我喝酒，我不会发酒疯的。]]></entry>
+	  <entry id="mtgh+str_alcoholism_prayer_rejection"><![CDATA[让我喝酒吧，我喜欢那种晕乎乎的感觉~]]></entry>
+	  <entry id="mtgh+str_alcoholism_flagellation_rejection"><![CDATA[就算酒是毒药，我也愿意。]]></entry>
+	  <!-- <gambler怪癖：当自身仅能进入赌场而尝试进入其他活动时>// -->
+	  <entry id="mtgh+str_gambler_bar_rejection"><![CDATA[去赌场吧！放心，我不会输的。]]></entry>
+	  <entry id="mtgh+str_gambler_brothel_rejection"><![CDATA[我最近在书上学了新的手法，不如去赌场？]]></entry>
+	  <entry id="mtgh+str_gambler_meditation_rejection"><![CDATA[再让我去玩一把，好吗？]]></entry>
+	  <entry id="mtgh+str_gambler_prayer_rejection"><![CDATA[我最近对赌骰子很有心得。]]></entry>
+	  <entry id="mtgh+str_gambler_flagellation_rejection"><![CDATA[你应该相信我的技术，我也不是第一次去。]]></entry>
+	  <!-- <love_interest怪癖：当自身仅能进入妓院而尝试进入其他活动时>// -->
+	  <entry id="mtgh+str_love_interest_bar_rejection"><![CDATA[与人相拥，才能驱散孤独。]]></entry>
+	  <entry id="mtgh+str_love_fearing_gambling_rejection"><![CDATA[还有必互相依偎更温暖人心的吗？]]></entry>
+	  <entry id="mtgh+str_love_interest_meditation_rejection"><![CDATA[这里只会让我更糟糕。]]></entry>
+	  <entry id="mtgh+str_love_interest_prayer_rejection"><![CDATA[那种燥动感，更让我感觉活着。]]></entry>
+	  <entry id="mtgh+str_love_interest_flagellation_rejection"><![CDATA[我只贪求永远的怀抱。]]></entry>
+	  <!-- <enlightened怪癖：当自身仅能进入冥想而尝试进入其他活动时>// -->
+	  <entry id="mtgh+str_enlightened_bar_rejection"><![CDATA[哎.....太过吵闹。]]></entry>
+	  <entry id="mtgh+str_enlightened_gambling_rejection"><![CDATA[我现在需要一个人待会。]]></entry>
+	  <entry id="mtgh+str_enlightened_brothel_rejection"><![CDATA[拜托了，让我一个人安静一下。]]></entry>
+	  <entry id="mtgh+str_enlightened_prayer_rejection"><![CDATA[我必须在一个安静的地方整理思绪。]]></entry>
+	  <entry id="mtgh+str_enlightened_flagellation_rejection"><![CDATA[我想静静。]]></entry>
+	  <!-- <god_fearing怪癖：当自身仅能进入祈祷而尝试进入其他活动时>// -->
+	  <entry id="mtgh+str_god_fearing_bar_rejection"><![CDATA[愿为永恒的灵魂以慰藉。]]></entry>
+	  <entry id="mtgh+str_god_fearing_gambling_rejection"><![CDATA[愿为永恒的灵魂以慰藉。]]></entry>
+	  <entry id="mtgh+str_god_fearing_brothel_rejection"><![CDATA[愿为永恒的灵魂以慰藉。]]></entry>
+	  <entry id="mtgh+str_god_fearing_meditation_rejection"><![CDATA[愿为永恒的灵魂以慰藉。]]></entry>
+	  <entry id="mtgh+str_god_fearing_flagellation_rejection"><![CDATA[愿为永恒的灵魂以慰藉。]]></entry>
+	  <!-- <flagellant怪癖：当自身仅能进入鞭挞而尝试进入其他活动时>// -->
+	  <entry id="mtgh+str_flagellant_gambling_rejection"><![CDATA[我需要从现世抽离一会。]]></entry>
+	  <entry id="mtgh+str_flagellant_bar_rejection"><![CDATA[我需要躯体离散一些，以贴近冥滩。]]></entry>
+	  <entry id="mtgh+str_flagellant_meditation_rejection"><![CDATA[我需要一些冥滩的气息来保持冷静。]]></entry>
+	  <entry id="mtgh+str_flagellant_prayer_rejection"><![CDATA[我需要一些负面刺激来保持思考.]]></entry>
+	  <entry id="mtgh+str_flagellant_brothel_rejection"><![CDATA[我需要从现世抽离一会。]]></entry>
+
+	  <!-- <resolution怪癖：当自身禁止进入酒馆而仍然尝试进入该活动时>// -->
+	  <entry id="mtgh+str_resolution_bar_rejection"><![CDATA[我已发誓不碰那毒药了。]]></entry>
+	  <entry id="mtgh+str_resolution_bar_rejection"><![CDATA[喝酒是不好的，晕乎乎的很不舒服。]]></entry>
+	  <!-- <known_cheat怪癖：当自身禁止进入赌场而仍然尝试进入该活动时>// -->
+	  <entry id="mtgh+str_known_cheat_gambling_rejection"><![CDATA[我学的手法完全没用，没意思。]]></entry>
+	  <entry id="mtgh+str_known_cheat_gambling_rejection"><![CDATA[那都是赌棍，我没看到公平。]]></entry>
+	  <!-- <deviant_tastes怪癖：当自身禁止进入妓院而仍然尝试进入该活动时>// -->
+	  <entry id="mtgh+str_deviant_tastes_brothel_rejection"><![CDATA[他们再也不允许我进去了，自从那次…。]]></entry>
+	  <entry id="mtgh+str_deviant_tastes_brothel_rejection"><![CDATA[我被禁止进去。这只是场误会，我向你保证。]]></entry>
+	  <!-- <unquiet_mind怪癖：当自身禁止进入冥想而仍然尝试进入该活动时>// -->
+	  <entry id="mtgh+str_unquiet_mind_meditation_rejection"><![CDATA[在这呆着和在冥滩何异！？]]></entry>
+	  <entry id="mtgh+str_unquiet_mind_meditation_rejection"><![CDATA[我来现世难道只为了一个人呆着？]]></entry>
+	  <!-- <witness怪癖：当自身禁止进入祈祷而仍然尝试进入该活动时(注意！本条怪癖与下一条同为禁止祈祷，但怪癖及原由完全不同，本条为目击古神)>// -->
+	  <entry id="mtgh+str_witness_prayer_rejection"><![CDATA[我该向谁祷告？]]></entry>
+	  <entry id="mtgh+str_witness_prayer_rejection"><![CDATA[祷告要是有用，镇外就不会一片狼藉。]]></entry>
+	  <!-- <faithless怪癖：当自身禁止进入祈祷而仍然尝试进入该活动时(注意！本条怪癖与上一条同为禁止祈祷，但怪癖及原由完全不同，本条为不信神明)>// -->
+	  <entry id="mtgh+str_faithless_prayer_rejection"><![CDATA[因为神不存在，所以我不会去那浪费时间。]]></entry>
+	  <entry id="mtgh+str_faithless_prayer_rejection"><![CDATA[神明？可笑的谎言，孱弱的寄托，现世孽鬼横行，只有善人苦渡。]]></entry>
+	  <entry id="mtgh+str_faithless_prayer_rejection"><![CDATA[我该向谁祷告？]]></entry>
+	  <!-- <faithless怪癖：当自身禁止进入鞭挞而仍然尝试进入该活动时(注意！本条怪癖与上一条为同一怪癖，但针对的禁止活动不同)>// -->
+	  <entry id="mtgh+str_faithless_flagellation_rejection"><![CDATA[没有东西值得我伤害自己去讨好。]]></entry>
+	  <entry id="mtgh+str_faithless_flagellation_rejection"><![CDATA[我不会做这种愚蠢的事！]]></entry>
+
+	  <!-- <通用活动受限拒绝台词(注意！当info下直接编写活动受限时需使用本条，否则部分受限台词会采用上述怪癖部分，导致文不对题)>// -->
+	  <entry id="mtgh+str_override_invalid_rejection"><![CDATA[无趣。]]></entry>
+	  <entry id="mtgh+str_override_invalid_rejection"><![CDATA[这里没有图书馆吗？]]></entry>
+
+	  <!-- <下述内容为英雄于城镇界面右侧列表闲置时的弹出式台词>// -->
+	  <!-- <城镇闲置台词：自身在酒馆时>// -->
+	  <entry id="mtgh+str_roster_list_bar_bark"><![CDATA[接着上酒. 我还不想停下。]]></entry>
+	  <!-- <城镇闲置台词：自身在赌场时>// -->
+	  <entry id="mtgh+str_roster_list_gambling_bark"><![CDATA[呵呵，试试我新学的手法...]]></entry>
+	  <entry id="mtgh+str_roster_list_gambling_bark"><![CDATA[哈哈，让我偷偷看一眼...]]></entry>
+	  <!-- <城镇闲置台词：自身在妓院时>// -->
+	  <entry id="mtgh+str_roster_list_brothel_bark"><![CDATA[这种燥动感让我感觉活着.]]></entry>
+	  <entry id="mtgh+str_roster_list_brothel_bark"><![CDATA[你们没点新花样吗？我快看腻了。]]></entry>
+	  <!-- <城镇闲置台词：自身在冥想时>// -->
+	  <entry id="mtgh+str_roster_list_meditation_bark"><![CDATA[{colour_start|mtgh_lan3}*低声吟唱* 一切不再迷茫，一切终将归向。{colour_end}]]></entry>
+	  <entry id="mtgh+str_roster_list_meditation_bark"><![CDATA[{colour_start|mtgh_lan3}*低声吟唱* 我们在这里相会，我们在这里归一。{colour_end}]]></entry>
+	  <entry id="mtgh+str_roster_list_meditation_bark"><![CDATA[{colour_start|mtgh_lan3}*低声吟唱* 忧愁与思念不再，痛苦同挣扎掩藏。{colour_end}]]></entry>
+	  <entry id="mtgh+str_roster_list_meditation_bark"><![CDATA[{colour_start|mtgh_lan3}*低声吟唱* 我在海滩寻找，依然留恋的妄想。{colour_end}]]></entry>
+	  <entry id="mtgh+str_roster_list_meditation_bark"><![CDATA[{colour_start|mtgh_lan3}*低声吟唱* 愿为迷失的魂灵，指引冥土方向。{colour_end}]]></entry>
+	  <entry id="mtgh+str_roster_list_meditation_bark"><![CDATA[{colour_start|mtgh_lan3}*低声吟唱* 生命如河流穿越一切，归于冥海漫漫，静默消亡。{colour_end}]]></entry>
+	  <entry id="mtgh+str_roster_list_meditation_bark"><![CDATA[{colour_start|mtgh_lan3}*低声吟唱* 这里是万物的终点，能放下一切向往。{colour_end}]]></entry>
+	  <entry id="mtgh+str_roster_list_meditation_bark"><![CDATA[{colour_start|mtgh_lan3}*低声吟唱* 思绪浮于海面，本真慢慢沉放。{colour_end}]]></entry>
+	  <!-- <城镇闲置台词：自身在祈祷时>// -->
+	  <entry id="mtgh+str_roster_list_prayer_bark"><![CDATA[{colour_start|mtgh_lan3}*低声吟唱* 不必害怕死去，不必忧虑遗忘。{colour_end}]]></entry>
+	  <entry id="mtgh+str_roster_list_prayer_bark"><![CDATA[{colour_start|mtgh_lan3}*低声吟唱* 生命的无限璀璨，生命之中才绽放。{colour_end}]]></entry>
+	  <entry id="mtgh+str_roster_list_prayer_bark"><![CDATA[{colour_start|mtgh_lan3}*低声吟唱* 爱意与留恋隔断，不甘同仇恨消亡。{colour_end}]]></entry>
+	  <entry id="mtgh+str_roster_list_prayer_bark"><![CDATA[{colour_start|mtgh_lan3}*低声吟唱* 我在现世寻找，闪耀明光的遗殇。{colour_end}]]></entry>
+	  <entry id="mtgh+str_roster_list_prayer_bark"><![CDATA[{colour_start|mtgh_lan3}*低声吟唱* 带着璀璨的夜兰，朝见越限滥觞。{colour_end}]]></entry>
+	  <entry id="mtgh+str_roster_list_prayer_bark"><![CDATA[{colour_start|mtgh_lan3}*低声吟唱* 死亡本深潭无痕沉静，立于万物终焉，泛起波涛？！{colour_end}]]></entry>
+	  <entry id="mtgh+str_roster_list_prayer_bark"><![CDATA[{colour_start|mtgh_lan3}*低声吟唱* 这里是黯淡的迷雾，容不下永恒所向。]]></entry>
+	  <entry id="mtgh+str_roster_list_prayer_bark"><![CDATA[{colour_start|mtgh_lan3}*低声吟唱* 肉体归于冥滩，意志缓缓流淌。{colour_end}]]></entry>
+	  <!-- <城镇闲置台词：自身在酒馆时>// -->
+	  <entry id="mtgh+str_roster_list_flagellation_bark"><![CDATA[这东西是怎么做的？能加点冥泉试试吗？]]></entry>
+	  <entry id="mtgh+str_roster_list_flagellation_bark"><![CDATA[相信我，加点冥泉一定有不同的风味]]></entry>
+	  <entry id="mtgh+str_roster_list_flagellation_bark"><![CDATA[用冥泉酿酿试试，应该喝不死人。]]></entry>
+	  <!-- <城镇闲置台词：自身在病房时(怪癖治疗)>// -->
+	  <entry id="mtgh+str_roster_list_treatment_bark"><![CDATA[你确定你能够胜任一名医生？]]></entry>
+	  <entry id="mtgh+str_roster_list_treatment_bark"><![CDATA[喂！你这治疗方式，认真的？。]]></entry>
+	  <entry id="mtgh+str_roster_list_treatment_bark"><![CDATA[教教我吧，也许以后我可以自己来。]]></entry>
+	  <entry id="mtgh+str_roster_list_treatment_bark"><![CDATA[这些东西居然能有效？不可思议。]]></entry>
+	  <!-- <城镇闲置台词：自身在病房时(疾病治疗)>// -->
+	  <entry id="mtgh+str_roster_list_disease_treatment_bark"><![CDATA[为什么来这，用冥流一泡不就好了。。]]></entry>
+	  <entry id="mtgh+str_roster_list_disease_treatment_bark"><![CDATA[也许这是新的课题，关于我居然会生病。。]]></entry>
+	  <!-- <城镇闲置台词：自身低压力>// -->
+	  <entry id="mtgh+str_roster_list_low_stress_bark"><![CDATA[冥界永恒静谧，现世纷乱纷杂....]]></entry>
+	  <entry id="mtgh+str_roster_list_low_stress_bark"><![CDATA[孽鬼们流连现世,我也没什么不同.....]]></entry>
+	  <!-- <城镇闲置台词：自身中压力>// -->
+	  <entry id="mtgh+str_roster_list_medium_stress_bark"><![CDATA[我可能需要休息一下了。]]></entry>
+	  <entry id="mtgh+str_roster_list_medium_stress_bark"><![CDATA[我听过太多人的心声，悲伤与欢乐，最后都是一撇浮沫]]></entry>
+	  <entry id="mtgh+str_roster_list_medium_stress_bark"><![CDATA[在冥海漂浮，会有太多的记忆漫进我的脑海，所以我总是习惯忘记]]></entry>
+	  <entry id="mtgh+str_roster_list_medium_stress_bark"><![CDATA[*低声吟唱* 爱意与留恋隔断，不甘同仇恨消亡。]]></entry>
+	  <entry id="mtgh+str_roster_list_medium_stress_bark"><![CDATA[*低声吟唱* 忧愁与思念不再，痛苦同挣扎掩藏。]]></entry>
+	  <!-- <城镇闲置台词：自身高压力>// -->
+	  <entry id="mtgh+str_roster_list_high_stress_bark"><![CDATA[死亡的引力强过一切，冥海中浮沉是命定的最终]]></entry>
+	  <entry id="mtgh+str_roster_list_high_stress_bark"><![CDATA[冥海深处的水太寒，能泯灭一切]]></entry>
+	  <entry id="mtgh+str_roster_list_high_stress_bark"><![CDATA[死亡是归宿,活着才是旅途...]]></entry>
+	  <!-- <城镇闲置台词：自身曾经前往过暗黑地牢区域(自DD本归来，该英雄已目睹真相，且不再计入兵营英雄数量上限)>// -->
+	  <entry id="mtgh+str_roster_list_darkest_dungeon_survivor_bark"><![CDATA[这里的事情已经办完了，或许该离开了]]></entry>
+	  <entry id="mtgh+str_roster_list_darkest_dungeon_survivor_bark"><![CDATA[这个世界，还真是糟糕。]]></entry>
+	  <entry id="mtgh+str_roster_list_darkest_dungeon_survivor_bark"><![CDATA[有趣的旅程，不虚此行....]]></entry>
+	  <entry id="mtgh+str_roster_list_darkest_dungeon_survivor_bark"><![CDATA[这样一来，你可感到一点慰藉？]]></entry>
+	  <entry id="mtgh+str_roster_list_darkest_dungeon_survivor_bark"><![CDATA[该开始下一段旅程了吗。]]></entry>
+	  <entry id="mtgh+str_roster_list_darkest_dungeon_survivor_bark"><![CDATA[这所谓的真相，真是可悲。]]></entry>
+
+	  <!-- <马车闲置台词(招募列表台词)（非必要）>// -->
+	  <entry id="mtgh+str_stagecoach_idle"><![CDATA[第102次...]]></entry>
+	  <entry id="mtgh+str_stagecoach_idle"><![CDATA[第85次回来.。]]></entry>
+	  <entry id="mtgh+str_stagecoach_idle"><![CDATA[第13&￥次。]]></entry>
+	  <entry id="mtgh+str_stagecoach_idle"><![CDATA[第1#4@次。]]></entry>
+	  <entry id="mtgh+str_stagecoach_idle"><![CDATA[再一次。]]></entry>
+	  <entry id="mtgh+str_stagecoach_idle"><![CDATA[不管多少次，这里总是有趣。]]></entry>
+	  <entry id="mtgh+str_stagecoach_idle"><![CDATA[呵呵~又一次。]]></entry>
+	  <entry id="mtgh+str_stagecoach_idle"><![CDATA[第18次回来。]]></entry>
+
+	  <!-- <兵营满员台词(招募列表台词)（非必要）>// -->
+	  <entry id="mtgh+str_stagecoach_roster_full_rejection"><![CDATA[你这里似乎已经没有我的容身之所了。]]></entry>
+	  <entry id="mtgh+str_stagecoach_roster_full_rejection"><![CDATA[不记得我了吗？]]></entry>
+	  <entry id="mtgh+str_stagecoach_roster_full_rejection"><![CDATA[拜托，难道不能加一个房间吗？]]></entry>
+
+	  <!-- <地图出发界面台词：选定的副本难度与英雄等级差距过大>// -->
+	  <entry id="mtgh+str_quest_too_hard"><![CDATA[你在开玩笑吧。]]></entry>
+	  <entry id="mtgh+str_quest_too_hard"><![CDATA[我们不该白费力气。]]></entry>
+	  <entry id="mtgh+str_quest_too_hard"><![CDATA[你确定吗，我们不一定每次都幸运。]]></entry>
+	  <entry id="mtgh+str_quest_too_easy"><![CDATA[。。。你这样只是浪费时间。]]></entry>
+	  <entry id="mtgh+str_quest_too_easy"><![CDATA[我不能接受原地踏步。]]></entry>
+
+	  <!-- <地图出发界面台词：英雄互斥>// -->
+	  <!-- <注意！英雄互斥于info下定义，并非只能实现自身互斥，亦可实现已知不同英雄互斥，且可设定多种互斥，下述ainz_limit为互斥ID举例>// -->
+	  <entry id="str_incompatible_party_lonely-soul_limit"><![CDATA[现世的蜃影不可同存。]]></entry>
+	  <entry id="str_incompatible_party_lonely-soul_limit"><![CDATA[冥土的投影无法照面。]]></entry>
+	  <entry id="str_incompatible_party_lonely-soul_limit"><![CDATA[你是第几次的我？]]></entry>
+	  <entry id="str_incompatible_party_lonely-soul_limit"><![CDATA[这份乐趣不可同享。]]></entry>
+	  <entry id="str_incompatible_party_member_lonely-soul_limit"><![CDATA[现世的蜃影不可同存。]]></entry>
+	  <entry id="str_incompatible_party_member_lonely-soul_limit"><![CDATA[冥土的投影无法照面。]]></entry>
+	  <entry id="str_incompatible_party_member_lonely-soul_limit"><![CDATA[你是第几次的我？]]></entry>
+	  <entry id="str_incompatible_party_member_lonely-soul_limit"><![CDATA[这份乐趣不可同享。]]></entry>
+
+	  <!-- <以下为副本台词(探索及战斗)>// -->
+	  <!-- <战斗台词：自身暴击>// -->
+	  <entry id="mtgh+str_critbyhero"><![CDATA[上路吧~~]]></entry>
+	  <entry id="mtgh+str_critbyhero"><![CDATA[孽鬼会痛吗？]]></entry>
+	  <entry id="mtgh+str_critbyhero"><![CDATA[{colour_start|mtgh_lan}感受冥流彻骨的寒！{colour_end}]]></entry>
+	  <entry id="mtgh+str_critbyhero"><![CDATA[死亡临近！]]></entry>
+	  <entry id="mtgh+str_critbyhero"><![CDATA[退散！]]></entry>
+	  <!-- <战斗台词：被击退(包括自身和友方造成的击退)>// -->
+	  <entry id="mtgh+str_combat_knockback"><![CDATA[啧……]]></entry>
+	  <entry id="mtgh+str_combat_knockback"><![CDATA[*哼*]]></entry>
+	  <entry id="mtgh+str_combat_knockback"><![CDATA[*意外的抬眼*]]></entry>
+	  <entry id="mtgh+str_combat_knockback"><![CDATA[可恶。]]></entry>
+	  <!-- <探索台词：开始移动>// -->
+	  <entry id="mtgh+str_bark_startmoving"><![CDATA[该出发了。]]></entry>
+	  <entry id="mtgh+str_bark_startmoving"><![CDATA[希望这次能找到好东西。]]></entry>
+	  <entry id="mtgh+str_bark_startmoving"><![CDATA[该走了,同样的风景不能一直看。]]></entry>
+	  <entry id="mtgh+str_bark_startmoving"><![CDATA[这里奇怪的东西还真多。]]></entry>
+	  <entry id="mtgh+str_bark_startmoving"><![CDATA[*拿起提灯*]]></entry>
+	  <entry id="mtgh+str_bark_startmoving"><![CDATA[动身吧。]]></entry>
+	  <!-- <探索台词：停止移动>// -->
+	  <entry id="mtgh+str_bark_stopmoving"><![CDATA[需要休息一下吗？]]></entry>
+	  <entry id="mtgh+str_bark_stopmoving"><![CDATA[稍作修整吧。]]></entry>
+	  <entry id="mtgh+str_bark_stopmoving"><![CDATA[*悠长地呼吸*]]></entry>
+	  <!-- <探索台词：后退移动>// -->
+	  <entry id="mtgh+str_bark_backingup"><![CDATA[我们在撤退？]]></entry>
+	  <entry id="mtgh+str_bark_backingup"><![CDATA[……]]></entry>
+	  <entry id="mtgh+str_bark_backingup"><![CDATA[有什么东西还没准备好么?]]></entry>
+	  <entry id="mtgh+str_bark_backingup"><![CDATA[我们要去哪？]]></entry>
+	  <!-- <探索台词：触发陷阱>// -->
+	  <entry id="mtgh+str_comment_trap_triggered"><![CDATA[啧……]]></entry>
+	  <entry id="mtgh+str_comment_trap_triggered"><![CDATA[大意了。]]></entry>
+	  <!-- <探索及战斗台词：自身压力提升>// -->
+	  <entry id="mtgh+str_bark_increasingstress"><![CDATA[*喘气*]]></entry>
+	  <entry id="mtgh+str_bark_increasingstress"><![CDATA[*凝重*]]></entry>
+	  <entry id="mtgh+str_bark_increasingstress"><![CDATA[我在渐渐抽离。]]></entry>
+	  <entry id="mtgh+str_bark_increasingstress"><![CDATA[*哼*]]></entry>
+	  <entry id="mtgh+str_bark_increasingstress"><![CDATA[链接出现波动了。]]></entry>
+	  <entry id="mtgh+str_bark_increasingstress"><![CDATA[不，我还不想回去。]]></entry>
+	  <entry id="mtgh+str_bark_increasingstress"><![CDATA[我有一种不好的预感。]]></entry>
+	  <entry id="mtgh+str_bark_increasingstress"><![CDATA[该死....]]></entry>
+	  <!-- <战斗台词：自身承受重伤>// -->
+	  <entry id="mtgh+str_bark_bigwound"><![CDATA[躯体要离散了，不妙啊。]]></entry>
+	  <entry id="mtgh+str_bark_bigwound"><![CDATA[*沉重喘息*]]></entry>
+	  <entry id="mtgh+str_bark_bigwound"><![CDATA[呵呵呵呵~]]></entry>
+	  <entry id="mtgh+str_bark_bigwound"><![CDATA[{colour_start|mtgh_lan}冥海的寒蔓延过来了。{colour_end}]]></entry>
+	  <entry id="mtgh+str_bark_bigwound"><![CDATA[我需要稳定我的躯体。]]></entry>
+	  <!-- <战斗台词：友方承受重伤>// -->
+	  <entry id="mtgh+str_bark_bigwound_ally"><![CDATA[稳住！]]></entry>
+	  <entry id="mtgh+str_bark_bigwound_ally"><![CDATA[坚持住。我会帮你治疗。]]></entry>
+	  <entry id="mtgh+str_bark_bigwound_ally"><![CDATA[不要倒下！冥土并不有趣。]]></entry>
+	  <entry id="mtgh+str_bark_bigwound_ally"><![CDATA[振作点。]]></entry>
+	  <entry id="mtgh+str_bark_bigwound_ally"><![CDATA[你的灵魂飘摇。]]></entry>
+	  <!-- <战斗台词：自身死门>// -->
+	  <entry id="mtgh+str_bark_deathsdoor"><![CDATA[熟悉的感觉。]]></entry>
+	  <entry id="mtgh+str_bark_deathsdoor"><![CDATA[躯体消散要了。]]></entry>
+	  <entry id="mtgh+str_bark_deathsdoor"><![CDATA[我还不能...回去..]]></entry>
+	  <entry id="mtgh+str_bark_deathsdoor"><![CDATA[*止不住的打冷颤*]]></entry>
+	  <entry id="mtgh+str_bark_deathsdoor"><![CDATA[没什么好怕的,死亡于我而言只是醒来。]]></entry>
+	  <!-- <战斗台词：自身心衰(注意官方原版是存在单独且非折磨的心衰台词，意味不明)>// -->
+	  <entry id="mtgh+str_heart_attack"><![CDATA[{colour_start|mtgh_lan}我只能感受到冥流的寒，再无其它。。{colour_end}]]></entry>
+	  <entry id="mtgh+str_heart_attack"><![CDATA[通往冥海的列车出发了...]]></entry>
+	  <!-- <战斗台词：友方死门>// -->
+	  <entry id="mtgh+str_bark_deathsdoor_ally"><![CDATA[你还不该去冥土。]]></entry>
+	  <entry id="mtgh+str_bark_deathsdoor_ally"><![CDATA[不要放弃！]]></entry>
+	  <entry id="mtgh+str_bark_deathsdoor_ally"><![CDATA[生命的归途是穿越一切，到达彼岸的荒芜与盛大。]]></entry>
+	  <entry id="mtgh+str_bark_deathsdoor_ally"><![CDATA[死亡是归宿,活着才是旅途...]]></entry>
+	  <!-- <战斗台词：自身脱离死门>// -->
+	  <entry id="mtgh+str_bark_deathsdoorsurvive"><![CDATA[看来我还能继续下去。]]></entry>
+	  <entry id="mtgh+str_bark_deathsdoorsurvive"><![CDATA[本是孤魂怎么再死？]]></entry>
+	  <entry id="mtgh+str_bark_deathsdoorsurvive"><![CDATA[嗯~很好。]]></entry>
+	  <!-- <战斗台词：友方脱离死门>// -->
+	  <entry id="mtgh+str_bark_deathsdoorsurvive_ally"><![CDATA[不要轻易倒下。]]></entry>
+	  <entry id="mtgh+str_bark_deathsdoorsurvive_ally"><![CDATA[坚持住，我们还能继续。]]></entry>
+	  <entry id="mtgh+str_bark_deathsdoorsurvive_ally"><![CDATA[放轻松，死亡的叩门声渐远了。]]></entry>
+	  <entry id="mtgh+str_bark_deathsdoorsurvive_ally"><![CDATA[……(松了一口气)……]]></entry>
+	  <!-- <战斗台词：自身腐蚀生效>// -->
+	  <entry id="mtgh+str_bark_poisondot"><![CDATA[讨厌的感觉。]]></entry>
+	  <entry id="mtgh+str_bark_poisondot"><![CDATA[灵魂都被蚀伤？]]></entry>
+	  <!-- <战斗台词：自身流血生效>// -->
+	  <entry id="mtgh+str_bark_bleeddot"><![CDATA[虚弱，消散....]]></entry>
+	  <entry id="mtgh+str_bark_bleeddot"><![CDATA[躯体逐渐透明....]]></entry>
+	  <!-- <战斗台词：自身愈合生效>// -->
+	  <entry id="mtgh+str_bark_hp_heal_dot"><![CDATA[躯体逐渐凝实....]]></entry>
+	  <entry id="mtgh+str_bark_hp_heal_dot"><![CDATA[这感觉挺不错。]]></entry>
+	  <!-- <战斗台词：拖延时间导致增援触发警告>// -->
+	  <entry id="mtgh+str_combat_wastingtime"><![CDATA[围点打援？不错的主意。]]></entry>
+	  <entry id="mtgh+str_combat_wastingtime"><![CDATA[我们可以有更高效的做法。]]></entry>
+	  <entry id="mtgh+str_combat_wastingtime"><![CDATA[停在这里可不是我们的目的。]]></entry>
+	  <entry id="mtgh+str_combat_wastingtime"><![CDATA[还有更重要的事要做。]]></entry>
+
+	  <!-- <亮度降低台词>// -->
+	  <entry id="mtgh+str_bark_torch_0"><![CDATA[{colour_start|mtgh_lan}仿佛沉入冥海深处。{colour_end}]]></entry>
+	  <entry id="mtgh+str_bark_torch_0"><![CDATA[这不是好主意，该避免无意义的风险。]]></entry>
+	  <entry id="mtgh+str_bark_torch_0"><![CDATA[主场到了。]]></entry>
+	  <entry id="mtgh+str_bark_torch_0"><![CDATA[潜入黑暗。]]></entry>
+	  <entry id="mtgh+str_bark_torch_0"><![CDATA[继续下潜。]]></entry>
+
+	  <entry id="mtgh+str_bark_torch_1"><![CDATA[虽然我习惯黑暗，但我更享受光明。]]></entry>
+	  <entry id="mtgh+str_bark_torch_1"><![CDATA[仿佛在冥滩漫步。]]></entry>
+
+	  <entry id="mtgh+str_bark_torch_2"><![CDATA[这点黑暗可以承受。]]></entry>
+	  <entry id="mtgh+str_bark_torch_2"><![CDATA[没事，我还有提灯。]]></entry>
+
+	  <!-- <奇物互动台词>// -->
+	  <!-- <奇物互动正面结果>// -->
+	  <entry id="mtgh+str_bark_curiogood"><![CDATA[等等，这里面会有什么。]]></entry>
+	  <entry id="mtgh+str_bark_curiogood"><![CDATA[东西不错嘛。]]></entry>
+	  <entry id="mtgh+str_bark_curiogood"><![CDATA[或许今天是我们的幸运日。 ]]></entry>
+	  <entry id="mtgh+str_bark_curiogood"><![CDATA[哦？意外收获。]]></entry>
+	  <entry id="mtgh+str_bark_curiogood"><![CDATA[运气不错。]]></entry>
+	  <!-- <奇物互动负面结果>// -->
+	  <entry id="mtgh+str_bark_curiobad"><![CDATA[这是什么恶趣味么？]]></entry>
+	  <entry id="mtgh+str_bark_curiobad"><![CDATA[该死，真不走运。]]></entry>
+	  <entry id="mtgh+str_bark_curiobad"><![CDATA[或许下次我该让别人干这事。]]></entry>
+	  <entry id="mtgh+str_bark_curiobad"><![CDATA[啧.....]]></entry>
+	  <entry id="mtgh+str_bark_curiobad"><![CDATA[讨厌的感觉.....]]></entry>
+	  <!-- <奇物互动无事发生>// -->
+	  <entry id="mtgh+str_bark_curiomeh"><![CDATA[好吧……什么也没有。]]></entry>
+	  <entry id="mtgh+str_bark_curiomeh"><![CDATA[嗯...白费期待。]]></entry>
+	  <entry id="mtgh+str_bark_curiomeh"><![CDATA[*释然的叹气*]]></entry>
+	  <entry id="mtgh+str_bark_curiomeh"><![CDATA[毫无意义。]]></entry>
+	  <entry id="mtgh+str_bark_curiomeh"><![CDATA[嗯……空无一物。]]></entry>
+
+	  <!-- <以下为扎营台词>// -->
+	  <!-- <队伍平均压力糟糕(压力高)>// -->
+	  <entry id="mtgh+str_bark_stress_partyhigh"><![CDATA[也许让你们看看冥滩的空冥会让你们冷静些……]]></entry>
+	  <entry id="mtgh+str_bark_stress_partyhigh"><![CDATA[大家的灵魂不安定。]]></entry>
+	  <!-- <队伍平均压力良好(压力低)>// -->
+	  <entry id="mtgh+str_bark_stress_partylow"><![CDATA[今晚有鬼故事环节吗。]]></entry>
+	  <entry id="mtgh+str_bark_stress_partylow"><![CDATA[轻轻松松。]]></entry>
+	  <!-- <队伍平均血量糟糕(血量低)>// -->
+	  <entry id="mtgh+str_bark_hp_partylow"><![CDATA[或许我们该准备一撤退了……]]></entry>
+	  <entry id="mtgh+str_bark_hp_partylow"><![CDATA[不妙啊。]]></entry>
+	  <!-- <队伍平均血量良好(血量高)>// -->
+	  <entry id="mtgh+str_bark_hp_partyhigh"><![CDATA[前路漫漫，不能大意。]]></entry>
+	  <entry id="mtgh+str_bark_hp_partyhigh"><![CDATA[也许可以再激进些。]]></entry>
+
+	  <!-- <自身压力糟糕(压力高)>// -->
+	  <entry id="mtgh+str_bark_stress_selfhigh"><![CDATA[我开始分不清自己在哪了。]]></entry>
+	  <entry id="mtgh+str_bark_stress_selfhigh"><![CDATA[真是令人烦躁！]]></entry>
+	  <entry id="mtgh+str_bark_stress_selfhigh"><![CDATA[冥海的波涛声在脑海中翻涌。]]></entry>
+	  <!-- <自身压力良好(压力低)>// -->
+	  <entry id="mtgh+str_bark_stress_selflow"><![CDATA[状态不错。]]></entry>
+	  <entry id="mtgh+str_bark_stress_selflow"><![CDATA[这次挺顺利的。]]></entry>
+	  <entry id="mtgh+str_bark_stress_selflow"><![CDATA[真轻松呢，是我估高估他们了么？]]></entry>
+	  <!-- <自身血量糟糕(血量低)>// -->
+	  <entry id="mtgh+str_bark_hp_selflow"><![CDATA[不妙啊。……]]></entry>
+	  <entry id="mtgh+str_bark_hp_selflow"><![CDATA[希望我能撑到结束。]]></entry>
+	  <!-- <自身血量良好(血量高)>// -->
+	  <entry id="mtgh+str_bark_hp_selfhigh"><![CDATA[躯体凝练，状态良好。]]></entry>
+	  <entry id="mtgh+str_bark_hp_selfhigh"><![CDATA[呼~~*悠长的出气*]]></entry>
+
+	  <!-- <队伍状态糟糕>// -->
+	  <entry id="mtgh+str_bark_party_poor_condition"><![CDATA[还真是凄惨呢。]]></entry>
+	  <entry id="mtgh+str_bark_party_poor_condition"><![CDATA[看来差距很大……]]></entry>
+	  <!-- <队伍状态良好>// -->
+	  <entry id="mtgh+str_bark_party_great_condition"><![CDATA[呼~~*悠长的出气*]]></entry>
+	  <entry id="mtgh+str_bark_party_great_condition"><![CDATA[篝火边围坐，感觉真像冒险小说。]]></entry>
+	  <entry id="mtgh+str_bark_party_great_condition"><![CDATA[也许可以再激进些。]]></entry>
+
+	  <!-- <营火储备不足>// -->
+	  <entry id="mtgh+str_bark_firewood_low"><![CDATA[没有柴火了？]]></entry>
+	  <!-- <营火储备富余>// -->
+	  <entry id="mtgh+str_bark_firewood_high"><![CDATA[就好好休息吧。]]></entry>
+	  <entry id="mtgh+str_bark_firewood_high"><![CDATA[准备的挺充分嘛。]]></entry>
+
+	  <!-- <食物储备不足>// -->
+	  <entry id="mtgh+str_bark_provisions_low"><![CDATA[你们是不是，吃太多了。]]></entry>
+	  <entry id="mtgh+str_bark_provisions_low"><![CDATA[还好我可以不吃饭。]]></entry>
+	  <!-- <食物储备富余>// -->
+	  <entry id="mtgh+str_bark_provisions_high"><![CDATA[就安安心心的吃顿饱饭吧~]]></entry>
+	  <entry id="mtgh+str_bark_provisions_high"><![CDATA[有的吃我也乐于享受一下~~]]></entry>
+
+	  <!-- <扎营友谊聊天(扎营收尾时)>// -->
+	  <entry id="mtgh+str_bark_companionship"><![CDATA[休息好了就该出发了。]]></entry>
+	  <entry id="mtgh+str_bark_companionship"><![CDATA[感觉不赖，继续保持吧。]]></entry>
+	  <entry id="mtgh+str_bark_companionship"><![CDATA[出发出发~]]></entry>
+
+	  <!-- <以下为COM相关机制新增台词>// -->
+	  <!-- <无尽本：刷新波次>// -->
+	  <entry id="mtgh+str_wave_spawn_mash"><![CDATA[这是幻觉么…]]></entry>
+	  <entry id="mtgh+str_wave_spawn_mash"><![CDATA[空间转移？还是……]]></entry>
+	  <entry id="mtgh+str_wave_spawn_mash"><![CDATA[源源不断……]]></entry>
+	  <!-- <无尽本：抵达房间>// -->
+	  <entry id="mtgh+str_wave_curio_room"><![CDATA[这是哪儿？]]></entry>
+	  <entry id="mtgh+str_wave_curio_room"><![CDATA[这安全吗？]]></entry>
+	  <!-- <无尽本：时空转移：荒野>// -->
+	  <entry id="mtgh+str_wave_dungeon_weald"><![CDATA[这和刚才是一个地方？]]></entry>
+	  <!-- <无尽本：时空转移：兽窟>// -->
+	  <entry id="mtgh+str_wave_dungeon_warrens"><![CDATA[似曾相识的地方。]]></entry>
+	  <!-- <无尽本：时空转移：遗迹>// -->
+	  <entry id="mtgh+str_wave_dungeon_crypts"><![CDATA[遗迹？]]></entry>
+	  <!-- <无尽本：时空转移：海湾>// -->
+	  <entry id="mtgh+str_wave_dungeon_cove"><![CDATA[我听到了海浪声？]]></entry>
+	  <entry id="mtgh+str_wave_dungeon_cove"><![CDATA[海浪声我太熟悉了。]]></entry>
+	  <!-- <无尽本：时空转移：极暗地牢>// -->
+	  <entry id="mtgh+str_wave_dungeon_darkestdungeon"><![CDATA[这地方不对劲。]]></entry>
+	  <entry id="mtgh+str_wave_dungeon_darkestdungeon"><![CDATA[危险的气息弥漫。]]></entry>
+	  <!-- <无尽本：时空转移：小镇>// -->
+	  <entry id="mtgh+str_wave_dungeon_town"><![CDATA[这是？]]></entry>
+	  <!-- <无尽本：副本开始>// -->
+	  <entry id="mtgh+str_wave_dungeon_farm"><![CDATA[这地方，很古怪。]]></entry>
+	  <entry id="mtgh+str_wave_dungeon_farm"><![CDATA[是幻觉么，还是……]]></entry>
+
+	  <!-- <无尽本：农场主收割：英雄已装备米尔德里德的坠饰>// -->
+	  <entry id="mtgh+str_boss_miller_sadness"><![CDATA[随我归去吧。]]></entry>
+	  <entry id="mtgh+str_boss_miller_sadness"><![CDATA[为你指引最终的道路。]]></entry>
+	  <entry id="mtgh+str_boss_miller_sadness"><![CDATA[你的剧目结束了。]]></entry>
+
+
+
+	  <!-- <以下为美德/折磨的"行为"台词，不按美德/折磨进行分类排列，而是按行为本身进行分类排列，具体填写时注意明确对应何种美德/折磨>// -->
+	  <!-- <注意！通过对美德/折磨行为的迂回，能够实现与行为的设计本意完全不同的需求，此时台词另行考虑，此迂回通常用于自定义美德/折磨而非原版>// -->
+	  <!-- <注意！下文不包括COM新增折磨"折射"，通常无需特别修改，如若需要则使用文末的"折射"模板进行归纳>// -->
+
+	  <!-- <combat_start_turn_act_outs 以下美德/折磨行为触发于自身回合开始>// -->
+
+	  
+	  <!-- <美德名字>// -->
+	  <entry id="str_virtue_name_mtgh_xxxxxxx"><![CDATA[     ]]></entry>
+	  
+	  <!-- <进入美德时说的话>// -->
+	  <entry id="mtgh+str_virtued_mtgh_focused"><![CDATA[{colour_start|mtgh_yonghen}心绪清明！{colour_end}]]></entry>
+	  <entry id="mtgh+str_virtued_mtgh_vigorous"><![CDATA[{colour_start|mtgh_yonghen2}我以超脱！{colour_end}]]></entry>
+	  
+	  
+	  <!-- <折磨美德名字>// -->
+	  <entry id="str_virtue_name_MingHaiHuHuan"><![CDATA[{colour_start|mtgh_lan3}冥海呼唤{colour_end}]]></entry>
+	  <entry id="str_virtue_name_YongHenGguDu"><![CDATA[{colour_start|mtgh_lan3}永恒孤独{colour_end}]]></entry>
+	  <entry id="str_affliction_name_MingHaiHuHuan"><![CDATA[{colour_start|mtgh_lan3}冥海呼唤{colour_end}]]></entry>
+	  <entry id="str_affliction_name_YongHenGguDu"><![CDATA[{colour_start|mtgh_lan3}永恒孤独{colour_end}]]></entry>
+
+	  <!-- <进入折磨美德时说的话>// -->
+	  <entry id="str_afflicted_MingHaiHuHuan"><![CDATA[{colour_start|mtgh_lan3}波涛声渐起!!!.....{colour_end}]]></entry>
+	  <entry id="str_afflicted_MingHaiHuHuan"><![CDATA[{colour_start|mtgh_lan3}冥海在呼唤!!!......{colour_end}]]></entry>
+	  <entry id="str_afflicted_MingHaiHuHuan"><![CDATA[{colour_start|mtgh_lan3}它想把我拉回去！！{colour_end}]]></entry>
+	  <entry id="str_afflicted_MingHaiHuHuan"><![CDATA[{colour_start|mtgh_lan3}命运的诅咒，永伴我身.......{colour_end}]]></entry>
+	  <entry id="str_afflicted_MingHaiHuHuan"><![CDATA[{colour_start|mtgh_lan3}挣扎，寂静，牢笼，哭诉.......{colour_end}]]></entry>
+	  <entry id="str_afflicted_MingHaiHuHuan"><![CDATA[{colour_start|mtgh_lan3}沉入冥海深渊，何以拯救.......{colour_end}]]></entry>
+	  <entry id="str_afflicted_MingHaiHuHuan"><![CDATA[{colour_start|mtgh_lan3}声嘶力竭，苦求挣脱.......{colour_end}]]></entry>
+	  <entry id="str_virtued_YongHenGguDu"><![CDATA[{colour_start|mtgh_lan3}孤独蔓延，彻骨销神.......{colour_end}]]></entry>
+	  <entry id="str_virtued_YongHenGguDu"><![CDATA[{colour_start|mtgh_lan3}抬起灯笼，依旧孤独.......{colour_end}]]></entry>
+	  <entry id="str_virtued_YongHenGguDu"><![CDATA[{colour_start|mtgh_lan3}永恒的孤独，无法逃脱的牢笼.......{colour_end}]]></entry>
+	  <entry id="str_virtued_YongHenGguDu"><![CDATA[{colour_start|mtgh_lan3}何以照亮前路.......{colour_end}]]></entry>
+	  
+	  <!-- <“冥海呼唤”折磨行为台词：前进1>// -->
+	  <entry id="mtgh+str_change_pos_fwd_MingHaiHuHuan"><![CDATA[*眼中空洞*]]></entry>
+	  <entry id="mtgh+str_change_pos_fwd_MingHaiHuHuan"><![CDATA[到达彼岸......]]></entry>
+	  <entry id="mtgh+str_change_pos_fwd_MingHaiHuHuan"><![CDATA[海浪中有惑人的光亮....]]></entry>
+	  <!-- <“冥海呼唤”折磨行为台词：随机命令>// -->
+	  <entry id="mtgh+str_random_command_MingHaiHuHuan"><![CDATA[*呢喃* 这才是正确的路....]]></entry>
+	  <entry id="mtgh+str_random_command_MingHaiHuHuan"><![CDATA[*陷入幻觉*]]></entry>
+
+	  <!-- <“冥海呼唤”折磨行为台词：自身自残、加压>// -->
+	  <entry id="mtgh+str_attack_self_MingHaiHuHuan"><![CDATA[冥海在呼唤我......]]></entry>
+	  <entry id="mtgh+str_attack_self_MingHaiHuHuan"><![CDATA[*划破自己的皮肤*]]></entry>
+	  <!-- <“冥海呼唤”折磨行为台词：获得怪癖“冥海浸染”>// -->
+	  <entry id="mtgh+str_mark_self_MingHaiHuHuan"><![CDATA[海浪漫过我的脚腕...]]></entry>
+	  <entry id="mtgh+str_mark_self_MingHaiHuHuan"><![CDATA[冥海蚀透了我的灵魂....]]></entry>
+	  <entry id="mtgh+str_mark_self_MingHaiHuHuan"><![CDATA[冷...好冷....]]></entry>
+	  <entry id="mtgh+str_mark_self_MingHaiHuHuan"><![CDATA[我永远也无法挣脱....]]></entry>
+	  <!-- <“冥海呼唤”折磨行为台词：自身潜行>// -->
+	  <entry id="mtgh+str_stress_heal_self_MingHaiHuHuan"><![CDATA[缝隙间漫步.....]]></entry>
+	  <entry id="mtgh+str_stress_heal_self_MingHaiHuHuan"><![CDATA[跌入虚实的间隙.....]]></entry>
+	  <entry id="mtgh+str_stress_heal_self_MingHaiHuHuan"><![CDATA[静谧围绕.....]]></entry>
+      <!-- <“冥海呼唤”折磨行为台词：队友减压>// -->
+	  <entry id="mtgh+str_stress_heal_party_MingHaiHuHuan"><![CDATA[听，是孤独的海浪声....]]></entry>
+	  <entry id="mtgh+str_stress_heal_party_MingHaiHuHuan"><![CDATA[你已经提前窥探了终途，就没什么好怕的....]]></entry>
+	
+	  <!-- <“冥海呼唤”折磨行为台词：拒绝换位>// -->  
+	  <entry id="mtgh+str_stress_heal_self_MingHaiHuHuan"><![CDATA[绕过缝隙...]]></entry>
+	  <entry id="mtgh+str_stress_heal_self_MingHaiHuHuan"><![CDATA[*眼中空洞*]]></entry>
+	
+	  <!-- <“冥海呼唤”折磨行为台词：被攻击友方群体冥寒>// -->
+	  <entry id="mtgh+str_comment_self_hit_MingHaiHuHuan"><![CDATA[*伤口中弥漫出寒气*]]></entry>
+	  <entry id="mtgh+str_comment_self_hit_MingHaiHuHuan"><![CDATA[啧....]]></entry>
+	
+	  <!-- <“冥海呼唤”折磨行为台词：友方命中减压>// -->
+	  <entry id="mtgh+str_comment_ally_attack_hit_MingHaiHuHuan"><![CDATA[干的不错。]]></entry>
+	  <entry id="mtgh+str_comment_ally_attack_hit_MingHaiHuHuan"><![CDATA[它的灵魂该分你一份]]></entry>
+	  <entry id="mtgh+str_comment_ally_attack_hit_MingHaiHuHuan"><![CDATA[干得好！拉他下水！]]></entry>
+	
+	  <!-- <“冥海呼唤”折磨行为台词：友方未命中增压>// -->
+	  <entry id="mtgh+str_comment_ally_attack_missed_MingHaiHuHuan"><![CDATA[无用。]]></entry>
+	  <entry id="mtgh+str_comment_ally_attack_missed_MingHaiHuHuan"><![CDATA[你想提前溶于冥海？]]></entry>
+	  <entry id="mtgh+str_comment_ally_attack_missed_MingHaiHuHuan"><![CDATA[哼，提前给你一张车票好了。]]></entry>
+	  <entry id="mtgh+str_comment_ally_attack_missed_MingHaiHuHuan"><![CDATA[啧....]]></entry>
+	
+	  <!-- <“冥海呼唤”折磨行为台词：友方摸奇物加压>// -->
+	  <entry id="mtgh+str_comment_curio_interaction_MingHaiHuHuan"><![CDATA[有什么意义呢，为终将失去之物费心。]]></entry>
+	  <entry id="mtgh+str_comment_curio_interaction_MingHaiHuHuan"><![CDATA[毫无意义。]]></entry>
+	  <entry id="mtgh+str_comment_curio_interaction_MingHaiHuHuan"><![CDATA[庸俗的灵魂，开不出夜兰。]]></entry>
+	  <entry id="mtgh+str_comment_curio_interaction_MingHaiHuHuan"><![CDATA[啧....]]></entry>
+	
+	  <!-- <“冥海呼唤”折磨行为台词：友方解陷阱失败加压>// -->
+	  <entry id="mtgh+str_comment_trap_triggered_MingHaiHuHuan"><![CDATA[啧....]]></entry>
+	  <entry id="mtgh+str_comment_trap_triggered_MingHaiHuHuan"><![CDATA[我看你双目失明....]]></entry>
+	
+	  <!-- <“冥海呼唤”折磨行为台词：做为友军扎营技能的目标，群体-20压>// -->
+      <entry id="mtgh+str_block_camping_skill_target_MingHaiHuHuan"><![CDATA[海浪声伴我入眠。]]></entry>
+      <entry id="mtgh+str_block_camping_skill_target_MingHaiHuHuan"><![CDATA[静谧与空冥加身。]]></entry>
+	
+	  
+	
+	  <!-- <“永恒孤独”美德行为台词：后退1>// -->
+	  <entry id="mtgh+str_change_pos_back_YongHenGguDu"><![CDATA[*避开人群*]]></entry>
+	  <entry id="mtgh+str_change_pos_back_YongHenGguDu"><![CDATA[*踱步*]]></entry>
+	
+	  <!-- <“永恒孤独”美德行为台词：获得怪癖“引渡使”>// -->
+	  <entry id="mtgh+str_attack_self_YongHenGguDu"><![CDATA[一份兼职。]]></entry>
+	  <entry id="mtgh+str_attack_self_YongHenGguDu"><![CDATA[唉......]]></entry>
+	  <entry id="mtgh+str_attack_self_YongHenGguDu"><![CDATA[孤独行走......]]></entry>
+	
+	  <!-- <“永恒孤独”美德行为台词：自身减压-10>// -->
+	  <entry id="mtgh+str_stress_heal_self_YongHenGguDu"><![CDATA[*低声轻唱* 啊啊~夜兰花啊~带我们回家~]]></entry>
+	  <entry id="mtgh+str_stress_heal_self_YongHenGguDu"><![CDATA[*低声轻唱* 漫步在冥滩~行人匆匆~奔赴冥海~]]></entry>
+	  <entry id="mtgh+str_stress_heal_self_YongHenGguDu"><![CDATA[*低声轻唱* 光脚追逐海浪~孤独伴我眠~]]></entry>
+	  <entry id="mtgh+str_stress_heal_self_YongHenGguDu"><![CDATA[*低声轻唱* 海风掀起我的头发~海浪抹平我的足迹~]]></entry>
+	
+	  <!-- <“永恒孤独”美德行为台词：拒绝换位>// -->
+	  <entry id="mtgh+str_block_move_YongHenGguDu"><![CDATA[别管我。]]></entry>
+	  <entry id="mtgh+str_block_move_YongHenGguDu"><![CDATA[我习惯一个人。]]></entry>
+	  <entry id="mtgh+str_block_move_YongHenGguDu"><![CDATA[请让我自己呆着。]]></entry>
+	
+	  <!-- <“永恒孤独”美德行为台词：拒绝治疗>// -->
+	  <entry id="mtgh+str_block_heal_YongHenGguDu"><![CDATA[我不需要，我很好。]]></entry>
+	  <entry id="mtgh+str_block_heal_YongHenGguDu"><![CDATA[我自己可以。]]></entry>
+	  <entry id="mtgh+str_block_heal_YongHenGguDu"><![CDATA[*沉默退避*]]></entry>
+	
+	  <!-- <“永恒孤独”美德行为台词：拒绝buff>// -->
+	  <entry id="mtgh+str_block_buff_YongHenGguDu"><![CDATA[我不需要。]]></entry>
+	  <entry id="mtgh+str_block_buff_YongHenGguDu"><![CDATA[我不用，谢谢。]]></entry>
+	  <entry id="mtgh+str_block_buff_YongHenGguDu"><![CDATA[*沉默退避*]]></entry>
+	
+	  <!-- <“永恒孤独”美德行为台词：拒绝道具>// -->
+	  <entry id="mtgh+str_block_item_YongHenGguDu"><![CDATA[我不需要。]]></entry>
+	  <entry id="mtgh+str_block_item_YongHenGguDu"><![CDATA[*沉默退避*]]></entry>
+	  <entry id="mtgh+str_block_item_YongHenGguDu"><![CDATA[*沉默摇头*]]></entry>
+	
+	  <!-- <“永恒孤独”美德行为台词：扎营拒绝进食>// -->
+	  <entry id="mtgh+str_block_camping_meal_YongHenGguDu"><![CDATA[我不需要吃东西。]]></entry>
+	  <entry id="mtgh+str_block_camping_meal_YongHenGguDu"><![CDATA[我不饿。]]></entry>
+	
+	  <!-- <“永恒孤独”美德行为台词：拒绝友军扎营技能>// -->
+	  <entry id="mtgh+str_block_camping_skill_target_YongHenGguDu"><![CDATA[我不需要。]]></entry>
+	  <entry id="mtgh+str_block_camping_skill_target_YongHenGguDu"><![CDATA[别管我....]]></entry>
+	
+	  
+	  
+	  <!-- <折磨美德因心衰死亡>// -->
+	  <entry id="mtgh+str_heart_attack_MingHaiHuHuan"><![CDATA[不必悲伤，我从未离去。]]></entry>
+	  <entry id="mtgh+str_heart_attack_YongHenGguDu"><![CDATA[暂且离场吧.......。]]></entry>
+	  <entry id="mtgh+str_heart_attack_MingHaiHuHuan"><![CDATA[*颤抖呢喃* 啊啊~夜兰花啊~带我回家。]]></entry>
+	  <entry id="mtgh+str_heart_attack_YongHenGguDu"><![CDATA[*颤抖呢喃* 啊啊~夜兰花啊~带我回家。]]></entry>
+
+	  <!-- <折磨美德时营地的骚话>// -->
+	  <entry id="mtgh+str_bark_stress_camp_MingHaiHuHuan"><![CDATA[*抱着提灯发呆*]]></entry>
+	  <entry id="mtgh+str_bark_stress_camp_MingHaiHuHuan"><![CDATA[*盯着篝火发呆*]]></entry>
+	  
+	  <entry id="mtgh+str_bark_stress_camp_YongHenGguDu"><![CDATA[*抱着提灯发呆*]]></entry>
+	  <entry id="mtgh+str_bark_stress_camp_YongHenGguDu"><![CDATA[*盯着篝火发呆*]]></entry>
+
+	  <!-- <折磨美德时城镇马车中对话>// -->
+	  <entry id="str_roster_list_MingHaiHuHuan_bark"><![CDATA[*双眼无神*]]></entry>
+	  <entry id="str_roster_list_MingHaiHuHuan_bark"><![CDATA[这是哪？我怎么在这？]]></entry>
+	  <entry id="str_roster_list_MingHaiHuHuan_bark"><![CDATA[*呓语*]]></entry>
+	  <entry id="str_roster_list_MingHaiHuHuan_bark"><![CDATA[*抱着提灯在墓地发呆*]]></entry>
+	  <entry id="str_roster_list_MingHaiHuHuan_bark"><![CDATA[*在教堂坐了一天*]]></entry>
+	  <entry id="str_roster_list_MingHaiHuHuan_bark"><![CDATA[*在冥泉边睡觉*]]></entry>
+	  <entry id="str_roster_list_YongHenGguDu_bark"><![CDATA[*抱着提灯在墓地发呆*]]></entry>
+	  <entry id="str_roster_list_YongHenGguDu_bark"><![CDATA[*在教堂坐了一天*]]></entry>
+	  <entry id="str_roster_list_YongHenGguDu_bark"><![CDATA[*在冥泉边睡觉*]]></entry>
+	  <entry id="str_roster_list_YongHenGguDu_bark"><![CDATA[*双眼无神*]]></entry>
+	  <entry id="str_roster_list_YongHenGguDu_bark"><![CDATA[*呓语*]]></entry>
+
+  </language>
+  
+</root>
+

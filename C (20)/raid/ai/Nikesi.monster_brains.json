@@ -1,0 +1,264 @@
+{
+    "monster_brains": [
+         {
+            "id": "Nikesi_Starnight",
+            "skill_cooldowns": [],
+            "skill_selection_desires": 
+			[
+				{
+                    "type": "specific_skill",
+                    "data": {
+                        "base_chance": 10000.0,
+                        "monsters_size_min": 0,
+                        "monsters_size_max": 3,
+						"combat_skill_id": "Nikesi_Mode1_SKB"
+                    }
+                },
+				{
+                    "type": "specific_skill",
+                    "data": {
+                        "base_chance": 10.0,
+						"combat_skill_id": "Nikesi_Mode1_SKA"
+                    }
+                }
+            ],
+			"target_selection_desires": [
+                {
+                    "type": "random_target",
+                    "data": {
+                        "base_chance": 1.0,
+                        "specific_combat_skill_id": "Nikesi_Mode1_SKA",
+                        "is_exclusive_desire": false,
+                        "is_enemy_target_desire": true,
+                        "is_friendly_target_desire": true
+                    }
+                },
+				{
+                    "type": "random_target",
+                    "data": {
+                        "base_chance": 1.0,
+                        "specific_combat_skill_id": "Nikesi_Mode1_SKB",
+                        "is_exclusive_desire": false,
+                        "is_enemy_target_desire": true,
+                        "is_friendly_target_desire": true
+                    }
+                },
+				{
+                    "type": "random_target",
+                    "data": {
+                        "base_chance": 1.0,
+                        "specific_combat_skill_id": "Nikesi_Mode1_SKC",
+                        "is_exclusive_desire": false,
+                        "is_enemy_target_desire": true,
+                        "is_friendly_target_desire": true
+                    }
+                }
+            ],
+            "bonus_initiative_desires": [
+				{
+                    "type": "death",
+                    "data": {
+                        "is_round_start": false,
+                        "is_round_in_progress": true,
+                        "is_round_finish": true,
+                        "is_pre_turn": false,
+                        "is_post_turn": true,
+						"ignore_if_stun": false,
+                        "combat_skill_id_override": "Nikesi_Mode1_SKC"
+                    }
+                }
+			]
+        },
+		{
+            "id": "Nikesi_Light",
+            "skill_cooldowns": [
+				{
+                    "combat_skill_id": "Nikesi_Mode2_SKC",
+                    "amount": 5
+                }
+				],
+            "skill_selection_desires": 
+			[
+                {
+                    "type": "specific_skill",
+                    "data": {
+                        "base_chance": 1.0,
+                        "combat_skill_id": "Nikesi_Mode2_SKA"
+                    }
+                },
+				{
+                    "type": "specific_skill",
+                    "data": {
+                        "base_chance": 1.0,
+                        "combat_skill_id": "Nikesi_Mode2_SKC"
+                    }
+                },
+				{
+                    "type": "specific_skill",
+                    "data": {
+                        "base_chance": 10000.0,
+                        "monsters_size_min": 0,
+                        "monsters_size_max": 3,
+						"combat_skill_id": "Nikesi_Mode2_SKB"
+                    }
+                }
+            ],
+			"target_selection_desires": [
+                {
+                    "type": "random_target",
+                    "data": {
+                        "base_chance": 1.0,
+                        "specific_combat_skill_id": "Nikesi_Mode2_SKA",
+                        "is_exclusive_desire": false,
+                        "is_enemy_target_desire": true,
+                        "is_friendly_target_desire": true
+                    }
+                },
+				{
+                    "type": "random_target",
+                    "data": {
+                        "base_chance": 1.0,
+                        "specific_combat_skill_id": "Nikesi_Mode2_SKB",
+                        "is_exclusive_desire": false,
+                        "is_enemy_target_desire": true,
+                        "is_friendly_target_desire": true
+                    }
+                },
+				{
+                    "type": "random_target",
+                    "data": {
+                        "base_chance": 1.0,
+                        "specific_combat_skill_id": "Nikesi_Mode2_SKC",
+                        "is_exclusive_desire": false,
+                        "is_enemy_target_desire": true,
+                        "is_friendly_target_desire": true
+                    }
+                },
+				{
+                    "type": "random_target",
+                    "data": {
+                        "base_chance": 1.0,
+                        "specific_combat_skill_id": "Nikesi_Mode2_SKD",
+                        "is_exclusive_desire": false,
+                        "is_enemy_target_desire": true,
+                        "is_friendly_target_desire": true
+                    }
+                }
+            ],
+            "bonus_initiative_desires": [
+			{
+                    "type": "hp_ratio_threshold",
+                    "data": 
+                    {
+                        "is_round_start": true,
+                        "is_round_in_progress": true,
+                        "is_round_finish": true,
+                        "is_pre_turn": true,
+                        "is_post_turn": true,
+                        "combat_skill_id_override": "Nikesi_Mode2_SKD",
+                        "health_ratio_threshold": 0.5,
+                        "is_under_threshold": true,
+                        "heroes_min": 1,
+                        "heroes_max": 4,
+                        "is_cooldown_enabled": true
+                    }
+                }
+			]
+        },
+		{
+            "id": "Nikesi_Aurora",
+            "skill_cooldowns": [],
+            "skill_selection_desires": 
+			[
+			{
+                    "type": "specific_skill",
+                    "data": {
+                        "base_chance": 1.0,
+                        "combat_skill_id": "Nikesi_Mode3_SKA"
+                    }
+                },
+                {
+                    "type": "ally_hp_ratio_skill",
+                    "data": {
+                        "base_chance": 1000.0,
+                        "combat_skill_id": "Nikesi_Mode3_SKB",
+						"ally_base_class_id": "Nikesi_Aurora",
+						"hp_ratio_min": 0.80,
+                        "hp_ratio_max": 1.00
+                    }
+                },
+				{
+                    "type": "specific_skill",
+                    "data": {
+                        "base_chance": 10000.0,
+                        "monsters_size_min": 0,
+                        "monsters_size_max": 3,
+						"combat_skill_id": "Nikesi_Mode3_SKC"
+                    }
+                }
+            ],
+			"target_selection_desires": [
+                {
+                    "type": "random_target",
+                    "data": {
+                        "base_chance": 1.0,
+                        "specific_combat_skill_id": "Nikesi_Mode3_SKA",
+                        "is_exclusive_desire": false,
+                        "is_enemy_target_desire": true,
+                        "is_friendly_target_desire": true
+                    }
+                },
+				{
+                    "type": "random_target",
+                    "data": {
+                        "base_chance": 1.0,
+                        "specific_combat_skill_id": "Nikesi_Mode3_SKB",
+                        "is_exclusive_desire": false,
+                        "is_enemy_target_desire": true,
+                        "is_friendly_target_desire": true
+                    }
+                },
+				{
+                    "type": "random_target",
+                    "data": {
+                        "base_chance": 1.0,
+                        "specific_combat_skill_id": "Nikesi_Mode3_SKC",
+                        "is_exclusive_desire": false,
+                        "is_enemy_target_desire": true,
+                        "is_friendly_target_desire": true
+                    }
+                }
+            ],
+            "bonus_initiative_desires": [
+			]
+        },
+		{
+            "id": "Gaojianguo",
+            "skill_cooldowns": [
+			],
+            "skill_selection_desires": [
+				{
+                    "type": "specific_skill",
+                    "data": {
+                        "base_chance": 10.0,
+                        "combat_skill_id": "Gaojianguo_Guard"
+                    }
+                }
+            ],
+            "target_selection_desires": [
+                {
+                    "type": "random_target",
+                    "data": {
+                        "base_chance": 1.0,
+                        "specific_combat_skill_id": "",
+                        "is_exclusive_desire": false,
+                        "is_enemy_target_desire": true,
+                        "is_friendly_target_desire": true
+                    }
+                }
+            ],
+            "bonus_initiative_desires": [		
+			]
+        }
+	]
+}

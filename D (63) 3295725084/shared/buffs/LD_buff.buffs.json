@@ -1,0 +1,114 @@
+{
+   "buffs":
+   [
+      {
+         "id" : "SBK_Unicorn_set_DMGL_B20",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low",
+         "amount" : 0.20,
+         "remove_if_not_active" : false,
+         "rule_type" : "actorStatus",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "tagged"
+         }
+      },
+      {
+         "id" : "SBK_Unicorn_set_DMGH_B20",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high",
+         "amount" : 0.20,
+         "remove_if_not_active" : false,
+         "rule_type" : "actorStatus",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "tagged"
+         }
+      },
+      {
+         "id": "unicorn_Trinket_crit50_pw",
+         "stat_type": "combat_stat_add",
+         "stat_sub_type": "crit_chance",
+         "amount": 0.5,
+         "has_description" : false,
+         "remove_if_not_active": false,
+         "rule_type": "in_mode",
+         "is_false_rule": false,
+         "rule_data": {
+            "float": 0,
+            "string": "unicornD0"
+         }
+      },
+      {
+         "id": "unicorn_Trinket_crit50_pw_2",
+         "stat_type": "combat_stat_add",
+         "stat_sub_type": "crit_chance",
+         "amount": 0.5,
+         "has_description" : false,
+         "remove_if_not_active": false,
+         "rule_type": "in_mode",
+         "is_false_rule": false,
+         "rule_data": {
+            "float": 0,
+            "string": "unicornD1"
+         }
+      },
+      {
+         "id": "unicorn_Trinket_crit50_pw_3",
+         "stat_type": "combat_stat_add",
+         "stat_sub_type": "crit_chance",
+         "amount": 0.5,
+         "has_description" : false,
+         "remove_if_not_active": false,
+         "rule_type": "in_mode",
+         "is_false_rule": false,
+         "rule_data": {
+            "float": 0,
+            "string": "unicornD2"
+         }
+      },
+      {
+         "id": "unicorn_Trinket_crit50_pw_4",
+         "stat_type": "combat_stat_add",
+         "stat_sub_type": "crit_chance",
+         "amount": 0.5,
+         "has_description" : false,
+         "remove_if_not_active": false,
+         "rule_type": "in_mode",
+         "is_false_rule": false,
+         "rule_data": {
+            "float": 0,
+            "string": "unicornD3"
+         }
+      },
+      {
+         "id": "unicorn_Trinket_crit50_pw_5",
+         "stat_type": "combat_stat_add",
+         "stat_sub_type": "crit_chance",
+         "amount": 0.5,
+         "has_description" : false,
+         "remove_if_not_active": false,
+         "rule_type": "in_mode",
+         "is_false_rule": false,
+         "rule_data": {
+            "float": 0,
+            "string": "unicornD4"
+         }
+      },
+      {
+         "id" : "SBK_Unicorn_tooltip_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SBK_Unicorn_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      }
+   ]
+}

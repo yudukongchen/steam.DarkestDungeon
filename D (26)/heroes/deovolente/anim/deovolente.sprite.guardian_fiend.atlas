@@ -1,0 +1,34 @@
+
+deovolente.sprite.guardian_fiend.png
+size: 1543,1252
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Body
+  rotate: false
+  xy: 2, 2
+  size: 1240, 1248
+  orig: 1240, 1248
+  offset: 0, 0
+  index: -1
+ButterFly
+  rotate: true
+  xy: 1342, 609
+  size: 215, 151
+  orig: 215, 151
+  offset: 0, 0
+  index: -1
+Clothes
+  rotate: false
+  xy: 1244, 826
+  size: 297, 424
+  orig: 297, 424
+  offset: 0, 0
+  index: -1
+Ground
+  rotate: true
+  xy: 1244, 287
+  size: 537, 96
+  orig: 537, 96
+  offset: 0, 0
+  index: -1

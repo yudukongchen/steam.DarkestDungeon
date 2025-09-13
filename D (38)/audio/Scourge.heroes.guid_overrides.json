@@ -1,0 +1,65 @@
+{
+    "event_guid_overrides":
+    [
+	
+        {"event_id": "event:/char/ally/Scourge_Scourge_Skill_1_Scourge_A1",                   "guid_override":"{da53a5d6-693e-4fa8-83f0-ca60f7b6d3fc}"},
+        {"event_id": "event:/char/ally/Scourge_Scourge_Skill_1_miss_Scourge_A1",                   "guid_override":"{da53a5d6-693e-4fa8-83f0-ca60f7b6d3fc}"},
+		{"event_id": "event:/char/ally/Scourge_Scourge_Skill_1_Scourge_A2",                   "guid_override":"{ab496102-2d0b-4a0d-abae-18315f14a803}"},
+        {"event_id": "event:/char/ally/Scourge_Scourge_Skill_1_miss_Scourge_A2",                   "guid_override":"{ab496102-2d0b-4a0d-abae-18315f14a803}"},
+		
+		{"event_id": "event:/char/ally/Scourge_Scourge_Skill_2_Scourge_A1",                   "guid_override":"{8dc160ca-27d2-4c59-bc20-25d449b8b2f2}"},
+        {"event_id": "event:/char/ally/Scourge_Scourge_Skill_2_miss_Scourge_A1",                   "guid_override":"{8dc160ca-27d2-4c59-bc20-25d449b8b2f2}"},
+		
+		{"event_id": "event:/char/ally/Scourge_Scourge_Skill_3_Scourge_A1",                   "guid_override":"{d37870a9-08ad-4d03-b2c6-43b7bd353a84}"},
+        {"event_id": "event:/char/ally/Scourge_Scourge_Skill_3_miss_Scourge_A1",                   "guid_override":"{d37870a9-08ad-4d03-b2c6-43b7bd353a84}"},
+		
+		{"event_id": "event:/char/ally/Scourge_Scourge_Skill_4_Scourge_B1",                   "guid_override":"{f50b72fc-c80a-4d45-9835-d05116902e9c}"},
+        {"event_id": "event:/char/ally/Scourge_Scourge_Skill_4_miss_Scourge_B1",                   "guid_override":"{f50b72fc-c80a-4d45-9835-d05116902e9c}"},
+		{"event_id": "event:/char/ally/Scourge_Scourge_Skill_4_Scourge_B2",                   "guid_override":"{72849e57-d94c-4623-bf78-dfe397b857d0}"},
+        {"event_id": "event:/char/ally/Scourge_Scourge_Skill_4_miss_Scourge_B2",                   "guid_override":"{72849e57-d94c-4623-bf78-dfe397b857d0}"},
+		
+		{"event_id": "event:/char/ally/Scourge_Scourge_Skill_5_Scourge_B1",                   "guid_override":"{1b0908c6-2594-4370-905a-4235f5c97d47}"},
+        {"event_id": "event:/char/ally/Scourge_Scourge_Skill_5_miss_Scourge_B1",                   "guid_override":"{1b0908c6-2594-4370-905a-4235f5c97d47}"},
+		
+		{"event_id": "event:/char/ally/Scourge_Scourge_Skill_6_Scourge_B2",                   "guid_override":"{039b88b8-cced-485a-8936-ee54579dd433}"},
+        {"event_id": "event:/char/ally/Scourge_Scourge_Skill_6_miss_Scourge_B2",                   "guid_override":"{039b88b8-cced-485a-8936-ee54579dd433}"},
+		
+		{"event_id": "event:/char/ally/Scourge_Scourge_Skill_7_Scourge_A1",                   "guid_override":"{696c4dfc-fc56-4e7e-a220-ae93f400de95}"},
+        {"event_id": "event:/char/ally/Scourge_Scourge_Skill_7_miss_Scourge_A1",                   "guid_override":"{696c4dfc-fc56-4e7e-a220-ae93f400de95}"},
+		{"event_id": "event:/char/ally/Scourge_Scourge_Skill_7_Scourge_A2",                   "guid_override":"{696c4dfc-fc56-4e7e-a220-ae93f400de95}"},
+        {"event_id": "event:/char/ally/Scourge_Scourge_Skill_7_miss_Scourge_A2",                   "guid_override":"{696c4dfc-fc56-4e7e-a220-ae93f400de95}"},
+		{"event_id": "event:/char/ally/Scourge_Scourge_Skill_7_Scourge_B1",                   "guid_override":"{696c4dfc-fc56-4e7e-a220-ae93f400de95}"},
+        {"event_id": "event:/char/ally/Scourge_Scourge_Skill_7_miss_Scourge_B1",                   "guid_override":"{696c4dfc-fc56-4e7e-a220-ae93f400de95}"},
+		{"event_id": "event:/char/ally/Scourge_Scourge_Skill_7_Scourge_B2",                   "guid_override":"{696c4dfc-fc56-4e7e-a220-ae93f400de95}"},
+        {"event_id": "event:/char/ally/Scourge_Scourge_Skill_7_miss_Scourge_B2",                   "guid_override":"{696c4dfc-fc56-4e7e-a220-ae93f400de95}"},
+		
+		{"event_id": "event:/char/ally/Scourge_Scourge_Skill_9_Scourge_A1",                   "guid_override":"{a55d0348-4d01-4b77-880e-ff8b890c03e3}"},
+        {"event_id": "event:/char/ally/Scourge_Scourge_Skill_9_miss_Scourge_A1",                   "guid_override":"{a55d0348-4d01-4b77-880e-ff8b890c03e3}"},
+		{"event_id": "event:/char/ally/Scourge_Scourge_Skill_9_Scourge_A2",                   "guid_override":"{a55d0348-4d01-4b77-880e-ff8b890c03e3}"},
+        {"event_id": "event:/char/ally/Scourge_Scourge_Skill_9_miss_Scourge_A2",                   "guid_override":"{a55d0348-4d01-4b77-880e-ff8b890c03e3}"},
+		{"event_id": "event:/char/ally/Scourge_Scourge_Skill_9_Scourge_B1",                   "guid_override":"{a55d0348-4d01-4b77-880e-ff8b890c03e3}"},
+        {"event_id": "event:/char/ally/Scourge_Scourge_Skill_9_miss_Scourge_B1",                   "guid_override":"{a55d0348-4d01-4b77-880e-ff8b890c03e3}"},
+		{"event_id": "event:/char/ally/Scourge_Scourge_Skill_9_Scourge_B2",                   "guid_override":"{a55d0348-4d01-4b77-880e-ff8b890c03e3}"},
+        {"event_id": "event:/char/ally/Scourge_Scourge_Skill_9_miss_Scourge_B2",                   "guid_override":"{a55d0348-4d01-4b77-880e-ff8b890c03e3}"},
+		
+		{"event_id": "event:/char/ally/Scourge_Scourge_Skill_10_Scourge_C",                   "guid_override":"{dbf5c69e-24ea-4cdd-afec-7cadb92e36ed}"},
+        {"event_id": "event:/char/ally/Scourge_Scourge_Skill_10_miss_Scourge_C",                   "guid_override":"{dbf5c69e-24ea-4cdd-afec-7cadb92e36ed}"},
+		
+		{"event_id": "event:/char/ally/Scourge_Scourge_Skill_11_Scourge_C",                   "guid_override":"{4b5e6c7a-e084-4953-a6b7-82f2221b8aeb}"},
+        {"event_id": "event:/char/ally/Scourge_Scourge_Skill_11_miss_Scourge_C",                   "guid_override":"{4b5e6c7a-e084-4953-a6b7-82f2221b8aeb}"},
+		
+		{"event_id": "event:/char/ally/Scourge_Scourge_Skill_12_Scourge_C",                   "guid_override":"{a7e16487-1d89-4f3e-9dc1-daa8180e09ae}"},
+        {"event_id": "event:/char/ally/Scourge_Scourge_Skill_12_miss_Scourge_C",                   "guid_override":"{a7e16487-1d89-4f3e-9dc1-daa8180e09ae}"},
+		
+		{"event_id": "event:/char/ally/Scourge_Scourge_Skill_13_Scourge_C",                   "guid_override":"{d7f3d6ad-675d-409e-a88f-7c54e9516af5}"},
+        {"event_id": "event:/char/ally/Scourge_Scourge_Skill_13_miss_Scourge_C",                   "guid_override":"{d7f3d6ad-675d-409e-a88f-7c54e9516af5}"},
+		
+		{"event_id": "event:/char/ally/Scourge_riposte1",	"guid_override":"{da53a5d6-693e-4fa8-83f0-ca60f7b6d3fc}"},
+		{"event_id": "event:/char/ally/Scourge_riposte1_Scourge_A1",	"guid_override":"{da53a5d6-693e-4fa8-83f0-ca60f7b6d3fc}"},
+		{"event_id": "event:/char/ally/Scourge_riposte1_Scourge_A2",	"guid_override":"{ab496102-2d0b-4a0d-abae-18315f14a803}"},
+		{"event_id": "event:/char/ally/Scourge_riposte1_Scourge_B1",	"guid_override":"{f50b72fc-c80a-4d45-9835-d05116902e9c}"},
+		{"event_id": "event:/char/ally/Scourge_riposte1_Scourge_B2",	"guid_override":"{72849e57-d94c-4623-bf78-dfe397b857d0}"},
+		{"event_id": "event:/char/ally/Scourge_riposte1_Scourge_C",	"guid_override":"{4b5e6c7a-e084-4953-a6b7-82f2221b8aeb}"}
+		
+    ]
+}

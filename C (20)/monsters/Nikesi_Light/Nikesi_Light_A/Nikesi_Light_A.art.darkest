@@ -1,0 +1,12 @@
+commonfx: .deathfx death_medium
+
+skill: .id "Nikesi_Mode2_SKA" .anim "attackSKA" .area_pos_offset 0 -200
+skill: .id "Nikesi_Mode2_SKB" .anim "attackSKA" .area_pos_offset 0 -200
+skill: .id "Nikesi_Mode2_SKC" .anim "attackSKB" .area_pos_offset 0 -100
+skill: .id "Nikesi_Mode2_SKD" .anim "attackSKC" .area_pos_offset 0 -200
+
+riposte_skill: .id "riposte1" .anim "attackRIP"  .targchestfx "blood_splatter" .area_pos_offset 0 -200
+
+defending_area_pos_offset: .offset 0 -200
+battle_stage: .id heart_of_the_world
+display_modifier: .use_centre_skill_announcement true .show_spawn_fx false

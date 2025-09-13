@@ -1,0 +1,89 @@
+resistances: .stun 20% .poison 40% .bleed 20% .disease 20% .move 30% .debuff 20% .death_blow 67% .trap 30%
+crit: .effects "on_crit_dmg"
+weapon: .name "ushiro_weapon_0" .atk 0% .dmg 5 10 .crit 2% .spd 6
+weapon: .name "ushiro_weapon_1" .atk 0% .dmg 6 11 .crit 3% .spd 6 .upgradeRequirementCode 0
+weapon: .name "ushiro_weapon_2" .atk 0% .dmg 7 13 .crit 4% .spd 7 .upgradeRequirementCode 1
+weapon: .name "ushiro_weapon_3" .atk 0% .dmg 8 14 .crit 5% .spd 7 .upgradeRequirementCode 2
+weapon: .name "ushiro_weapon_4" .atk 0% .dmg 9 16 .crit 6% .spd 8 .upgradeRequirementCode 3
+armour: .name "ushiro_armour_0" .def 10% .prot 0 .hp 20 .spd 0
+armour: .name "ushiro_armour_1" .def 15% .prot 0 .hp 24 .spd 0 .upgradeRequirementCode 0
+armour: .name "ushiro_armour_2" .def 20% .prot 0 .hp 28 .spd 0 .upgradeRequirementCode 1
+armour: .name "ushiro_armour_3" .def 25% .prot 0 .hp 32 .spd 0 .upgradeRequirementCode 2
+armour: .name "ushiro_armour_4" .def 30% .prot 0 .hp 36 .spd 0 .upgradeRequirementCode 3
+
+//变身
+combat_skill: .id "ushiro_transform" .level 0 .type "ranged" .atk 0% .dmg 0% .crit 0% .launch 21 .target  .is_crit_valid false .valid_modes human beast .human_effects "switch_mode_beast_self" "ushiro_transform_buff_1" "ushiro_transform_bark_human" "ushiro_transform_dummy_poison" .is_continue_turn true .per_turn_limit 1 .is_stall_invalidating false .refresh_after_each_wave true
+combat_skill: .id "ushiro_transform" .level 1 .type "ranged" .atk 0% .dmg 0% .crit 0% .launch 21 .target  .is_crit_valid false .valid_modes human beast .human_effects "switch_mode_beast_self" "ushiro_transform_buff_2" "ushiro_transform_bark_human" "ushiro_transform_dummy_poison" .is_continue_turn true .per_turn_limit 1 .is_stall_invalidating false .refresh_after_each_wave true
+combat_skill: .id "ushiro_transform" .level 2 .type "ranged" .atk 0% .dmg 0% .crit 0% .launch 21 .target  .is_crit_valid false .valid_modes human beast .human_effects "switch_mode_beast_self" "ushiro_transform_buff_3" "ushiro_transform_bark_human" "ushiro_transform_dummy_poison" .is_continue_turn true .per_turn_limit 1 .is_stall_invalidating false .refresh_after_each_wave true
+combat_skill: .id "ushiro_transform" .level 3 .type "ranged" .atk 0% .dmg 0% .crit 0% .launch 21 .target  .is_crit_valid false .valid_modes human beast .human_effects "switch_mode_beast_self" "ushiro_transform_buff_4" "ushiro_transform_bark_human" "ushiro_transform_dummy_poison" .is_continue_turn true .per_turn_limit 1 .is_stall_invalidating false .refresh_after_each_wave true
+combat_skill: .id "ushiro_transform" .level 4 .type "ranged" .atk 0% .dmg 0% .crit 0% .launch 21 .target  .is_crit_valid false .valid_modes human beast .human_effects "switch_mode_beast_self" "ushiro_transform_buff_5" "ushiro_transform_bark_human" "ushiro_transform_dummy_poison" .is_continue_turn true .per_turn_limit 1 .is_stall_invalidating false .refresh_after_each_wave true
+
+combat_skill: .id "ushiro_transform" .level 0 .type "ranged" .atk 0% .dmg 0% .crit 0% .launch 21 .target  .is_crit_valid false .valid_modes human beast .beast_effects "switch_mode_human_self" "ushiro_transform_sheal_1" "ushiro_transform_tooltip_1" "ushiro_transform_bark_beast" "ushiro_transform_dummy_bleed" .is_continue_turn true .per_turn_limit 1 .is_stall_invalidating false .refresh_after_each_wave true
+combat_skill: .id "ushiro_transform" .level 1 .type "ranged" .atk 0% .dmg 0% .crit 0% .launch 21 .target  .is_crit_valid false .valid_modes human beast .beast_effects "switch_mode_human_self" "ushiro_transform_sheal_2" "ushiro_transform_tooltip_2" "ushiro_transform_bark_beast" "ushiro_transform_dummy_bleed" .is_continue_turn true .per_turn_limit 1 .is_stall_invalidating false .refresh_after_each_wave true
+combat_skill: .id "ushiro_transform" .level 2 .type "ranged" .atk 0% .dmg 0% .crit 0% .launch 21 .target  .is_crit_valid false .valid_modes human beast .beast_effects "switch_mode_human_self" "ushiro_transform_sheal_3" "ushiro_transform_tooltip_3" "ushiro_transform_bark_beast" "ushiro_transform_dummy_bleed" .is_continue_turn true .per_turn_limit 1 .is_stall_invalidating false .refresh_after_each_wave true
+combat_skill: .id "ushiro_transform" .level 3 .type "ranged" .atk 0% .dmg 0% .crit 0% .launch 21 .target  .is_crit_valid false .valid_modes human beast .beast_effects "switch_mode_human_self" "ushiro_transform_sheal_4" "ushiro_transform_tooltip_4" "ushiro_transform_bark_beast" "ushiro_transform_dummy_bleed" .is_continue_turn true .per_turn_limit 1 .is_stall_invalidating false .refresh_after_each_wave true
+combat_skill: .id "ushiro_transform" .level 4 .type "ranged" .atk 0% .dmg 0% .crit 0% .launch 21 .target  .is_crit_valid false .valid_modes human beast .beast_effects "switch_mode_human_self" "ushiro_transform_sheal_5" "ushiro_transform_tooltip_5" "ushiro_transform_bark_beast" "ushiro_transform_dummy_bleed" .is_continue_turn true .per_turn_limit 1 .is_stall_invalidating false .refresh_after_each_wave true
+
+//斩人刀
+combat_skill: .id "ushiro_slash" .level 0 .type "melee" .atk  90%   .crit 3%  .launch 12 .target 12 .is_crit_valid True .effect "ushiro_slash_sheal" "ushiro_slash_instant" "ushiro_slash_buffs_1" .valid_modes human
+combat_skill: .id "ushiro_slash" .level 1 .type "melee" .atk  95%   .crit 4%  .launch 12 .target 12 .is_crit_valid True .effect "ushiro_slash_sheal" "ushiro_slash_instant" "ushiro_slash_buffs_2" .valid_modes human
+combat_skill: .id "ushiro_slash" .level 2 .type "melee" .atk 100%   .crit 5%  .launch 12 .target 12 .is_crit_valid True .effect "ushiro_slash_sheal" "ushiro_slash_instant" "ushiro_slash_buffs_3" .valid_modes human
+combat_skill: .id "ushiro_slash" .level 3 .type "melee" .atk 105%   .crit 6%  .launch 12 .target 12 .is_crit_valid True .effect "ushiro_slash_sheal" "ushiro_slash_instant" "ushiro_slash_buffs_4" .valid_modes human
+combat_skill: .id "ushiro_slash" .level 4 .type "melee" .atk 110%   .crit 7%  .launch 12 .target 12 .is_crit_valid True .effect "ushiro_slash_sheal" "ushiro_slash_instant" "ushiro_slash_buffs_5" .valid_modes human
+
+//踢
+combat_skill: .id "ushiro_kick" .level 0 .type "melee" .atk   85% .dmg -30% .crit 1% .launch 43 .target 123 .move 0 3 .is_crit_valid True  .effect "ushiro_kick_stun_1" "ushiro_kick_buff_1" .valid_modes human
+combat_skill: .id "ushiro_kick" .level 1 .type "melee" .atk   90% .dmg -30% .crit 2% .launch 43 .target 123 .move 0 3 .is_crit_valid True  .effect "ushiro_kick_stun_2" "ushiro_kick_buff_2" .valid_modes human
+combat_skill: .id "ushiro_kick" .level 2 .type "melee" .atk   95% .dmg -30% .crit 3% .launch 43 .target 123 .move 0 3 .is_crit_valid True  .effect "ushiro_kick_stun_3" "ushiro_kick_buff_3" .valid_modes human
+combat_skill: .id "ushiro_kick" .level 3 .type "melee" .atk  105% .dmg -30% .crit 4% .launch 43 .target 123 .move 0 3 .is_crit_valid True  .effect "ushiro_kick_stun_4" "ushiro_kick_buff_4" .valid_modes human
+combat_skill: .id "ushiro_kick" .level 4 .type "melee" .atk  110% .dmg -30% .crit 5% .launch 43 .target 123 .move 0 3 .is_crit_valid True  .effect "ushiro_kick_stun_5" "ushiro_kick_buff_5" .valid_modes human
+
+//炎咒 
+combat_skill: .id "ushiro_foxfire" .level 0 .type "ranged" .atk  95%  .dmg -70% .crit 5% .launch 4321 .target 234 .is_crit_valid True  .effect "ushiro_foxfire_tag" "ushiro_foxfire_debuff_1" "ushiro_foxfire_tooltip" .valid_modes human .is_stall_invalidating false
+combat_skill: .id "ushiro_foxfire" .level 1 .type "ranged" .atk 100%  .dmg -70% .crit 6% .launch 4321 .target 234 .is_crit_valid True  .effect "ushiro_foxfire_tag" "ushiro_foxfire_debuff_2" "ushiro_foxfire_tooltip" .valid_modes human .is_stall_invalidating false
+combat_skill: .id "ushiro_foxfire" .level 2 .type "ranged" .atk 105%  .dmg -70% .crit 7% .launch 4321 .target 234 .is_crit_valid True  .effect "ushiro_foxfire_tag" "ushiro_foxfire_debuff_3" "ushiro_foxfire_tooltip" .valid_modes human .is_stall_invalidating false
+combat_skill: .id "ushiro_foxfire" .level 3 .type "ranged" .atk 110%  .dmg -70% .crit 8% .launch 4321 .target 234 .is_crit_valid True  .effect "ushiro_foxfire_tag" "ushiro_foxfire_debuff_4" "ushiro_foxfire_tooltip" .valid_modes human .is_stall_invalidating false
+combat_skill: .id "ushiro_foxfire" .level 4 .type "ranged" .atk 115%  .dmg -70% .crit 9% .launch 4321 .target 234 .is_crit_valid True  .effect "ushiro_foxfire_tag" "ushiro_foxfire_debuff_5" "ushiro_foxfire_tooltip" .valid_modes human .is_stall_invalidating false
+
+combat_move_skill: .id "move" .level 0 .type "move" .move 2 2 .launch 4321
+
+//活人剑
+combat_skill: .id "ushiro_drain" .level 0 .type "melee" .atk 100%  .dmg 0% .crit 5% .launch 12 .target 12 .is_crit_valid True  .effect "ushiro_drain_heal_1" "ushiro_drain_instants" .valid_modes beast
+combat_skill: .id "ushiro_drain" .level 1 .type "melee" .atk 105%  .dmg 0% .crit 6% .launch 12 .target 12 .is_crit_valid True  .effect "ushiro_drain_heal_2" "ushiro_drain_instants" .valid_modes beast
+combat_skill: .id "ushiro_drain" .level 2 .type "melee" .atk 110%  .dmg 0% .crit 7% .launch 12 .target 12 .is_crit_valid True  .effect "ushiro_drain_heal_3" "ushiro_drain_instants" .valid_modes beast
+combat_skill: .id "ushiro_drain" .level 3 .type "melee" .atk 115%  .dmg 0% .crit 8% .launch 12 .target 12 .is_crit_valid True  .effect "ushiro_drain_heal_4" "ushiro_drain_instants" .valid_modes beast
+combat_skill: .id "ushiro_drain" .level 4 .type "melee" .atk 120%  .dmg 0% .crit 9% .launch 12 .target 12 .is_crit_valid True  .effect "ushiro_drain_heal_5" "ushiro_drain_instants" .valid_modes beast
+
+//灵爪
+combat_skill: .id "ushiro_fury" .level 0 .type "melee" .atk  95%  .dmg -60% .crit 4% .launch 4321 .target ~123 .move 0 1 .effect "ushiro_fury_tooltip_1" "ushiro_fury_damages_1" "ushiro_fury_tag_1" .is_crit_valid True .valid_modes beast
+combat_skill: .id "ushiro_fury" .level 1 .type "melee" .atk 100%  .dmg -60% .crit 5% .launch 4321 .target ~123 .move 0 1 .effect "ushiro_fury_tooltip_2" "ushiro_fury_damages_2" "ushiro_fury_tag_2" .is_crit_valid True .valid_modes beast
+combat_skill: .id "ushiro_fury" .level 2 .type "melee" .atk 105%  .dmg -60% .crit 6% .launch 4321 .target ~123 .move 0 1 .effect "ushiro_fury_tooltip_3" "ushiro_fury_damages_3" "ushiro_fury_tag_3" .is_crit_valid True .valid_modes beast
+combat_skill: .id "ushiro_fury" .level 3 .type "melee" .atk 110%  .dmg -60% .crit 7% .launch 4321 .target ~123 .move 0 1 .effect "ushiro_fury_tooltip_4" "ushiro_fury_damages_4" "ushiro_fury_tag_4" .is_crit_valid True .valid_modes beast
+combat_skill: .id "ushiro_fury" .level 4 .type "melee" .atk 115%  .dmg -60% .crit 8% .launch 4321 .target ~123 .move 0 1 .effect "ushiro_fury_tooltip_5" "ushiro_fury_damages_5" "ushiro_fury_tag_5" .is_crit_valid True .valid_modes beast
+
+//永恒火
+combat_skill: .id "ushiro_decimate" .level 0 .type "melee" .atk  90%  .dmg -70% .crit -5% .launch 12 .target ~1234 .is_crit_valid True  .effect "ushiro_decimate_execute_1" "ushiro_decimate_tooltip_1" "ushiro_decimate_corpses" .valid_modes beast
+combat_skill: .id "ushiro_decimate" .level 1 .type "melee" .atk  95%  .dmg -70% .crit -4% .launch 12 .target ~1234 .is_crit_valid True  .effect "ushiro_decimate_execute_2" "ushiro_decimate_tooltip_2" "ushiro_decimate_corpses" .valid_modes beast
+combat_skill: .id "ushiro_decimate" .level 2 .type "melee" .atk 100%  .dmg -70% .crit -3% .launch 12 .target ~1234 .is_crit_valid True  .effect "ushiro_decimate_execute_3" "ushiro_decimate_tooltip_3" "ushiro_decimate_corpses" .valid_modes beast
+combat_skill: .id "ushiro_decimate" .level 3 .type "melee" .atk 105%  .dmg -70% .crit -2% .launch 12 .target ~1234 .is_crit_valid True  .effect "ushiro_decimate_execute_4" "ushiro_decimate_tooltip_4" "ushiro_decimate_corpses" .valid_modes beast
+combat_skill: .id "ushiro_decimate" .level 4 .type "melee" .atk 110%  .dmg -70% .crit -1% .launch 12 .target ~1234 .is_crit_valid True  .effect "ushiro_decimate_execute_5" "ushiro_decimate_tooltip_5" "ushiro_decimate_corpses" .valid_modes beast
+
+riposte_skill: .id "ushiro_riposte" .level 0 .type "melee" .atk 100% .dmg 0% .crit 5% .launch 1234 .target 1234 .is_crit_valid True .human_effects "ushiro_riposte_bleed" .beast_effects "ushiro_riposte_dmg"  .valid_modes human beast
+
+
+
+tag: .id "light"
+tag: .id "non-religious"
+tag: .id "outsiders_bonfire"
+
+deaths_door: .buffs deathsdoorACCDebuff deathsdoorDMGLowDebuff deathsdoorDMGHighDebuff deathsdoorSPDDebuff deathsdoorSRDebuff .recovery_buffs mortalityACCDebuff mortalityDMGLowDebuff mortalityDMGHighDebuff mortalitySPDDebuff mortalitySRDebuff .recovery_heart_attack_buffs heartattackACCDebuff heartattackDMGLowDebuff heartattackDMGHighDebuff heartattackSPDDebuff heartattackSRDebuff
+controlled: .target_rank 2
+
+id_index: .index 13124314
+skill_selection: .can_select_combat_skills false .number_of_selected_combat_skills_max 7
+overstressed_modifier: .override_trait_type_ids ushiro_balance ushiro_rage .override_trait_type_chances 1 3
+
+mode: .id human .is_raid_default true
+mode: .id beast .battle_complete_combat_skill_id ushiro_transform .stress_damage_per_turn 9
+
+generation: .is_generation_enabled true .number_of_positive_quirks_min 1 .number_of_positive_quirks_max 2 .number_of_negative_quirks_min 1 .number_of_negative_quirks_max 2 .number_of_class_specific_camping_skills 2 .number_of_shared_camping_skills 1 .number_of_random_combat_skills 7 .number_of_cards_in_deck 6 .card_chance 1.0

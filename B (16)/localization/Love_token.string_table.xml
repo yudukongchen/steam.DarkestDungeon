@@ -1,0 +1,376 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+  <language id="english">
+  </language>
+  <language id="schinese">
+    <entry id="str_inventory_title_estateLove_Token_A"><![CDATA[稀有信物—小花]]></entry>
+ 	<entry id="str_inventory_description_estateLove_Token_A"><![CDATA[有谁能拒绝一朵金灿灿的小花呢？
+	（赠予英雄提升10%好感度！）]]></entry>
+	<entry id="str_inventory_title_estateLove_Token_B"><![CDATA[史诗信物—残念单剑]]></entry>
+ 	<entry id="str_inventory_description_estateLove_Token_B"><![CDATA[一剑一念，一念一人！
+	（赠予英雄提升30%好感度或特化满好感度英雄）
+	{colour_start|G1}推荐赠予输出型英雄{colour_end}]]></entry>
+	<entry id="str_inventory_title_estateLove_Token_C"><![CDATA[史诗信物—不朽重盾]]></entry>
+ 	<entry id="str_inventory_description_estateLove_Token_C"><![CDATA[因为太怕痛，就全点了防御力~
+	（赠予英雄提升30%好感度或特化满好感度英雄）
+	{colour_start|G1}推荐赠予防御型英雄{colour_end}]]></entry>
+	<entry id="str_inventory_title_estateLove_Token_D"><![CDATA[史诗信物—魔力法杖]]></entry>
+ 	<entry id="str_inventory_description_estateLove_Token_D"><![CDATA[只有魔法天赋极强的英雄才能使用它。
+	（赠予英雄提升30%好感度或特化满好感度英雄）
+	{colour_start|G1}推荐赠予控制及dot伤害型英雄{colour_end}]]></entry>
+	<entry id="str_inventory_title_estateLove_Token_E"><![CDATA[史诗信物—知识之书]]></entry>
+ 	<entry id="str_inventory_description_estateLove_Token_E"><![CDATA[不会真的有人喜欢读书吧？
+	（赠予英雄提升30%好感度或特化满好感度英雄）
+	{colour_start|G1}推荐赠予治疗减压型英雄{colour_end}]]></entry>
+	<entry id="str_inventory_title_estateLove_Token_G"><![CDATA[史诗信物—神明羽翼]]></entry>
+ 	<entry id="str_inventory_description_estateLove_Token_G"><![CDATA[据传说，它能召唤强大而严肃的神明！
+	（赠予英雄提升30%好感度或特化满好感度英雄）
+	{colour_start|G1}推荐赠予增益/减益辅助型英雄{colour_end}]]></entry>
+	<entry id="str_inventory_title_estateLove_Token_F"><![CDATA[传说信物——恶魔头骨]]></entry>
+ 	<entry id="str_inventory_description_estateLove_Token_F"><![CDATA[为什么它的掉率那么低？？？
+	（赠予英雄提升100%好感度或特化满好感度英雄）
+	{colour_start|G1}推荐赠予强力输出型英雄{colour_end}]]></entry>
+
+	<entry id="str_quirk_name_Love_Grade_A"><![CDATA[{colour_start|white}好感度10% {colour_end}]]></entry>
+	<entry id="str_quirk_name_Love_Grade_B"><![CDATA[{colour_start|white}好感度20% {colour_end}]]></entry>
+	<entry id="str_quirk_name_Love_Grade_C"><![CDATA[{colour_start|white}好感度30% {colour_end}]]></entry>
+	<entry id="str_quirk_name_Love_Grade_D"><![CDATA[{colour_start|green}好感度40% {colour_end}]]></entry>
+	<entry id="str_quirk_name_Love_Grade_E"><![CDATA[{colour_start|green}好感度50% {colour_end}]]></entry>
+	<entry id="str_quirk_name_Love_Grade_F"><![CDATA[{colour_start|green}好感度60% {colour_end}]]></entry>
+	<entry id="str_quirk_name_Love_Grade_G"><![CDATA[{colour_start|yellow}好感度70% {colour_end}]]></entry>
+	<entry id="str_quirk_name_Love_Grade_H"><![CDATA[{colour_start|yellow}好感度80% {colour_end}]]></entry>
+	<entry id="str_quirk_name_Love_Grade_I"><![CDATA[{colour_start|yellow}好感度90% {colour_end}]]></entry>
+	<entry id="str_quirk_name_Love_Grade_J"><![CDATA[{colour_start|yellow}好感度100% {colour_end}]]></entry>
+	<entry id="str_quirk_name_Love_Grade_X"><![CDATA[{colour_start|bleed}誓约：残念！{colour_end}]]></entry>
+	<entry id="str_quirk_name_Love_Grade_Y"><![CDATA[{colour_start|healhp}誓约：不朽！{colour_end}]]></entry>
+	<entry id="str_quirk_name_Love_Grade_Z"><![CDATA[{colour_start|stun}誓约：魔法！{colour_end}]]></entry>
+	<entry id="str_quirk_name_Love_Grade_M"><![CDATA[{colour_start|stress}誓约：知识！{colour_end}]]></entry>
+	<entry id="str_quirk_name_Love_Grade_O"><![CDATA[{colour_start|buff}誓约：神明！{colour_end}]]></entry>
+	<entry id="str_quirk_name_Love_Grade_N"><![CDATA[{colour_start|bleed}誓约：恶魔！{colour_end}]]></entry>
+	<entry id="str_quirk_name_Love_Grade_X2"><![CDATA[{colour_start|bleed}誓约：残念！TW{colour_end}]]></entry>
+	<entry id="str_quirk_name_Love_Grade_Y2"><![CDATA[{colour_start|healhp}誓约：不朽！TW{colour_end}]]></entry>
+	<entry id="str_quirk_name_Love_Grade_Z2"><![CDATA[{colour_start|stun}誓约：魔法！TW{colour_end}]]></entry>
+	<entry id="str_quirk_name_Love_Grade_M2"><![CDATA[{colour_start|stress}誓约：知识！TW{colour_end}]]></entry>
+	<entry id="str_quirk_name_Love_Grade_O2"><![CDATA[{colour_start|buff}誓约：神明！TW{colour_end}]]></entry>
+	<entry id="str_quirk_name_Love_Grade_N2"><![CDATA[{colour_start|bleed}誓约：恶魔！TW{colour_end}]]></entry>
+
+	<entry id="str_quirk_description_Love_Grade_A"><![CDATA[+1精准 +1闪避]]></entry>
+	<entry id="str_quirk_description_Love_Grade_B"><![CDATA[+1精准 +1闪避
+	+3%伤害 +1%暴击]]></entry>
+	<entry id="str_quirk_description_Love_Grade_C"><![CDATA[+2精准 +2闪避
+	+3%伤害 +1%暴击]]></entry>
+	<entry id="str_quirk_description_Love_Grade_D"><![CDATA[+2精准 +2闪避
+	+4%伤害 +1%暴击]]></entry>
+	<entry id="str_quirk_description_Love_Grade_E"><![CDATA[+2精准 +2闪避
+	+4%伤害 +2%暴击]]></entry>
+	<entry id="str_quirk_description_Love_Grade_F"><![CDATA[+2精准 +2闪避
+	+4%伤害 +2%暴击 +1速度]]></entry>
+	<entry id="str_quirk_description_Love_Grade_G"><![CDATA[+3精准 +3闪避
+	+4%伤害 +2%暴击 +1速度]]></entry>
+	<entry id="str_quirk_description_Love_Grade_H"><![CDATA[+3精准 +3闪避
+	+5%伤害 +2%暴击 +1速度]]></entry>
+	<entry id="str_quirk_description_Love_Grade_I"><![CDATA[+3精准 +3闪避
+	+5%伤害 +3%暴击 +1速度]]></entry>
+	<entry id="str_quirk_description_Love_Grade_J"><![CDATA[+3精准 +3闪避
+	+5%伤害 +3%暴击 +2速度]]></entry>
+	<entry id="str_quirk_description_Love_Grade_X"><![CDATA[+3精准 +3闪避
+	+8%伤害 +5%暴击 +2速度
+	{colour_start|notable}羁绊物品{colour_end}：圣水]]></entry>
+	<entry id="str_quirk_description_Love_Grade_Y"><![CDATA[+3精准 +5闪避 +5%伤害
+	+3%暴击 +2速度 +10%防御
+	{colour_start|notable}羁绊物品{colour_end}：绷带]]></entry>
+	<entry id="str_quirk_description_Love_Grade_Z"><![CDATA[+3精准 +3闪避 +5%伤害
+	+3%暴击 +3速度 +10%眩晕/ 流血/ 腐蚀概率
+	{colour_start|notable}羁绊物品{colour_end}：解毒剂]]></entry>
+	<entry id="str_quirk_description_Love_Grade_M"><![CDATA[+3精准 +5闪避 +5%伤害
+	+3%暴击 +2速度 +10%生命/ 压力治疗 +20%愈合效果
+	{colour_start|notable}羁绊物品{colour_end}：食物]]></entry>
+	<entry id="str_quirk_description_Love_Grade_O"><![CDATA[+5精准 +3闪避 +5%伤害
+	+3%暴击 +2速度 +10%减益/ 位移概率
+	{colour_start|notable}羁绊物品{colour_end}：药草]]></entry>
+	<entry id="str_quirk_description_Love_Grade_N"><![CDATA[+5精准 +5闪避
+	+8%伤害 +5%暴击 +3速度
+	{colour_start|notable}羁绊物品{colour_end}：鸦片酊]]></entry>
+	<entry id="str_quirk_description_Love_Grade_X2"><![CDATA[+3精准 +3闪避
+	+8%伤害 +5%暴击 +2速度
+	{colour_start|notable}羁绊物品{colour_end}：圣水]]></entry>
+	<entry id="str_quirk_description_Love_Grade_Y2"><![CDATA[+3精准 +5闪避 +5%伤害
+	+3%暴击 +2速度 +10%防御
+	{colour_start|notable}羁绊物品{colour_end}：绷带]]></entry>
+	<entry id="str_quirk_description_Love_Grade_Z2"><![CDATA[+3精准 +3闪避 +5%伤害
+	+3%暴击 +3速度 +10%眩晕/ 流血/ 腐蚀概率
+	{colour_start|notable}羁绊物品{colour_end}：解毒剂]]></entry>
+	<entry id="str_quirk_description_Love_Grade_M2"><![CDATA[+3精准 +5闪避 +5%伤害
+	+3%暴击 +2速度 +10%生命/ 压力治疗 +20%愈合效果
+	{colour_start|notable}羁绊物品{colour_end}：食物]]></entry>
+	<entry id="str_quirk_description_Love_Grade_O2"><![CDATA[+5精准 +3闪避 +5%伤害
+	+3%暴击 +2速度 +10%减益/ 位移概率
+	{colour_start|notable}羁绊物品{colour_end}：药草]]></entry>
+	<entry id="str_quirk_description_Love_Grade_N2"><![CDATA[+5精准 +5闪避
+	+8%伤害 +5%暴击 +3速度
+	{colour_start|notable}羁绊物品{colour_end}：鸦片酊]]></entry>
+
+	<entry id="buff_stat_tooltip_upgrade_discount_Love_Grade_X2_T1"><![CDATA[+20%%{colour_start|notable}破甲{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Love_Grade_X2_T2"><![CDATA[对血量低于8%%的敌人造成{colour_start|bleed}处决{colour_end}伤害]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_Love_Grade_Y2_T1"><![CDATA[-10%%受到的伤害]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Love_Grade_Y2_T2"><![CDATA[永续{colour_start|healhp}愈合{colour_end}1生命值]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_Love_Grade_Z2_T1"><![CDATA[+2速度]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Love_Grade_Z2_T2"><![CDATA[首先行动时+10%%{colour_start|stun}眩晕{colour_end}/ {colour_start|bleed}流血{colour_end}/ {colour_start|blight}腐蚀{colour_end}概率]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_Love_Grade_M2_T2"><![CDATA[+33%%生命/ {colour_start|stress}压力{colour_end}{colour_start|healhp}治疗{colour_end}对血量低于5%%的英雄]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Love_Grade_M2_T1"><![CDATA[-20%%受到的{colour_start|stress}压力{colour_end}伤害]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_Love_Grade_O2_T1"><![CDATA[+10%%{colour_start|virtue}美德{colour_end}概率]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Love_Grade_O2_T2"><![CDATA[提高{colour_start|stun}赐福{colour_end}概率]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_LT_JINZHITOOLTIP_SHU"><![CDATA[禁用{colour_start|stress}压力{colour_end}技能]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_Love_Grade_N2_T1"><![CDATA[不再{colour_start|bleed}自残{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Love_Grade_N2_T2"><![CDATA[{colour_start|stress}心力衰竭{colour_end}时清空压力]]></entry>
+
+	<entry id="quirk_transition_Love_Grade_A_to_Love_Grade_B"><![CDATA[好感度已提升10%！当前好感度：20%]]></entry>
+	<entry id="quirk_transition_Love_Grade_B_to_Love_Grade_C"><![CDATA[好感度已提升10%！当前好感度：30%]]></entry>
+	<entry id="quirk_transition_Love_Grade_C_to_Love_Grade_D"><![CDATA[好感度已提升10%！当前好感度：40%]]></entry>
+	<entry id="quirk_transition_Love_Grade_D_to_Love_Grade_E"><![CDATA[好感度已提升10%！当前好感度：50%]]></entry>
+	<entry id="quirk_transition_Love_Grade_E_to_Love_Grade_F"><![CDATA[好感度已提升10%！当前好感度：60%]]></entry>
+	<entry id="quirk_transition_Love_Grade_F_to_Love_Grade_G"><![CDATA[好感度已提升10%！当前好感度：70%]]></entry>
+	<entry id="quirk_transition_Love_Grade_G_to_Love_Grade_H"><![CDATA[好感度已提升10%！当前好感度：80%]]></entry>
+	<entry id="quirk_transition_Love_Grade_H_to_Love_Grade_I"><![CDATA[好感度已提升10%！当前好感度：90%]]></entry>
+	<entry id="quirk_transition_Love_Grade_I_to_Love_Grade_J"><![CDATA[好感度已提升满！当前好感度：100%]]></entry>
+	<entry id="quirk_transition_Love_Grade_A_to_Love_Grade_D"><![CDATA[好感度已提升30%！当前好感度：40%]]></entry>
+	<entry id="quirk_transition_Love_Grade_B_to_Love_Grade_E"><![CDATA[好感度已提升30%！当前好感度：50%]]></entry>
+	<entry id="quirk_transition_Love_Grade_C_to_Love_Grade_F"><![CDATA[好感度已提升30%！当前好感度：60%]]></entry>
+	<entry id="quirk_transition_Love_Grade_D_to_Love_Grade_G"><![CDATA[好感度已提升30%！当前好感度：70%]]></entry>
+	<entry id="quirk_transition_Love_Grade_E_to_Love_Grade_H"><![CDATA[好感度已提升30%！当前好感度：80%]]></entry>
+	<entry id="quirk_transition_Love_Grade_F_to_Love_Grade_I"><![CDATA[好感度已提升30%！当前好感度：90%]]></entry>
+	<entry id="quirk_transition_Love_Grade_G_to_Love_Grade_J"><![CDATA[好感度已提升满！当前好感度：100%]]></entry>
+	<entry id="quirk_transition_Love_Grade_H_to_Love_Grade_J"><![CDATA[好感度已提升满！当前好感度：100%]]></entry>
+	<entry id="quirk_transition_Love_Grade_A_to_Love_Grade_J"><![CDATA[好感度已提升满！当前好感度：100%]]></entry>
+	<entry id="quirk_transition_Love_Grade_B_to_Love_Grade_J"><![CDATA[好感度已提升满！当前好感度：100%]]></entry>
+	<entry id="quirk_transition_Love_Grade_C_to_Love_Grade_J"><![CDATA[好感度已提升满！当前好感度：100%]]></entry>
+	<entry id="quirk_transition_Love_Grade_D_to_Love_Grade_J"><![CDATA[好感度已提升满！当前好感度：100%]]></entry>
+	<entry id="quirk_transition_Love_Grade_E_to_Love_Grade_J"><![CDATA[好感度已提升满！当前好感度：100%]]></entry>
+	<entry id="quirk_transition_Love_Grade_F_to_Love_Grade_J"><![CDATA[好感度已提升满！当前好感度：100%]]></entry>
+
+	<entry id="quirk_transition_Love_Grade_J_to_Love_Grade_X"><![CDATA[此身，此剑，皆由您来掌控，因为您是我的爱，我的王...我唯一的光。]]></entry>
+	<entry id="quirk_transition_Love_Grade_J_to_Love_Grade_X"><![CDATA[当我沿着泥泞的道路来到这里，我本以为满是黑暗，但在您身上我看到了光明...请使用我吧，从今往后，我便是您的利刃。]]></entry>
+	
+	<entry id="quirk_transition_Love_Grade_J_to_Love_Grade_Y"><![CDATA[什，什么嘛...唉？这个是送我的吗？]]></entry>
+	<entry id="quirk_transition_Love_Grade_J_to_Love_Grade_Y"><![CDATA[盾？习惯了就不重哟，毕竟…人家的力量还是很强的！]]></entry>
+	
+	<entry id="quirk_transition_Love_Grade_J_to_Love_Grade_Z"><![CDATA[啊...我们的关系变化真是魔法级别的...简直比魔法还像魔法，要知道我从未像如此，对一个人目不转睛。]]></entry>
+	<entry id="quirk_transition_Love_Grade_J_to_Love_Grade_Z"><![CDATA[我的身体好像发生了某种进化，而触发反应的催化剂...是你的手吗？]]></entry>
+	
+	<entry id="quirk_transition_Love_Grade_J_to_Love_Grade_M"><![CDATA[呼呼，要不要一起来读几首情诗呢，领主？]]></entry>
+	<entry id="quirk_transition_Love_Grade_J_to_Love_Grade_M"><![CDATA[领、领主...这种展开是不是该换个地方...啊啊我究竟在说什么！]]></entry>
+	
+	<entry id="quirk_transition_Love_Grade_J_to_Love_Grade_N"><![CDATA[这身体的灼热、内心的鼓动……终于等到您了，领主]]></entry>
+	<entry id="quirk_transition_Love_Grade_J_to_Love_Grade_N"><![CDATA[要是对其他女孩子做这种事，就要给您一点惩罚了哦。]]></entry>
+	
+	<entry id="quirk_transition_Love_Grade_J_to_Love_Grade_O"><![CDATA[虽然是汝召唤了吾，但还请不要摸吾的翅膀~（撇嘴~）]]></entry>
+	<entry id="quirk_transition_Love_Grade_J_to_Love_Grade_O"><![CDATA[吾可以实现汝的愿望，唉？乱碰可不行...]]></entry>
+
+	<entry id="quirk_transition_Love_Grade_X_to_Love_Grade_X2"><![CDATA[为吾主献出心脏！]]></entry>
+	
+	<entry id="quirk_transition_Love_Grade_Y_to_Love_Grade_Y2"><![CDATA[虽然不想承认...但还是忍不住想守护你！]]></entry>
+	
+	<entry id="quirk_transition_Love_Grade_Z_to_Love_Grade_Z2"><![CDATA[我的魔法终于成功了！]]></entry>
+	
+	<entry id="quirk_transition_Love_Grade_M_to_Love_Grade_M2"><![CDATA[不要小看读书人！（摘下眼镜）]]></entry>
+	
+	<entry id="quirk_transition_Love_Grade_N_to_Love_Grade_N2"><![CDATA[我的眼里只有领主呢！]]></entry>
+	
+	<entry id="quirk_transition_Love_Grade_O_to_Love_Grade_O2"><![CDATA[让汝们见识下神明真正的实力！]]></entry>
+
+	<entry id="quirk_transition_Love_Grade_X2_to_Love_Grade_X"><![CDATA[我的表现还不错吧~（脸红低头）]]></entry>
+	
+	<entry id="quirk_transition_Love_Grade_Y2_to_Love_Grade_Y"><![CDATA[别太得寸进尺了！（嘟嘴）]]></entry>
+	
+	<entry id="quirk_transition_Love_Grade_Z2_to_Love_Grade_Z"><![CDATA[看来还是要再完善完善...]]></entry>
+	
+	<entry id="quirk_transition_Love_Grade_M2_to_Love_Grade_M"><![CDATA[呜？被看到不淑女的样子了~（戴上眼镜）]]></entry>
+	
+	<entry id="quirk_transition_Love_Grade_N2_to_Love_Grade_N"><![CDATA[领主，今天怎么回来晚了？]]></entry>
+	
+	<entry id="quirk_transition_Love_Grade_O2_to_Love_Grade_O"><![CDATA[呼呼，饿，想吃小鱼干~]]></entry>
+
+	<entry id="str_attack_friendly_Love_Grade_X"><![CDATA[任何人都不许后退！]]></entry>
+	<entry id="str_attack_friendly_Love_Grade_X"><![CDATA[即使是鲜血淋漓，也誓死捍卫吾主！]]></entry>
+	<entry id="str_attack_friendly_Love_Grade_X2"><![CDATA[任何人都不许后退！]]></entry>
+	<entry id="str_attack_friendly_Love_Grade_X2"><![CDATA[即使是鲜血淋漓，也誓死捍卫吾主！]]></entry>
+
+	<entry id="str_stress_heal_self_Love_Grade_X"><![CDATA[无上吾主！万王之王！伟大旨意！启明恒星！]]></entry>
+	<entry id="str_stress_heal_self_Love_Grade_X"><![CDATA[挡在吾主路前的，即使是神明我也杀给你看。]]></entry>
+	<entry id="str_stress_heal_self_Love_Grade_X"><![CDATA[为了吾主！]]></entry>
+	<entry id="str_stress_heal_self_Love_Grade_X"><![CDATA[吾主即是我存在的意义。]]></entry>
+	<entry id="str_stress_heal_self_Love_Grade_X"><![CDATA[如果是没有吾主的世界，那就消失吧！]]></entry>
+	<entry id="str_stress_heal_self_Love_Grade_X2"><![CDATA[无上吾主！万王之王！伟大旨意！启明恒星！]]></entry>
+	<entry id="str_stress_heal_self_Love_Grade_X2"><![CDATA[挡在吾主路前的，即使是神明我也杀给你看。]]></entry>
+	<entry id="str_stress_heal_self_Love_Grade_X2"><![CDATA[为了吾主！]]></entry>
+	<entry id="str_stress_heal_self_Love_Grade_X2"><![CDATA[吾主即是我存在的意义。]]></entry>
+	<entry id="str_stress_heal_self_Love_Grade_X2"><![CDATA[如果是没有吾主的世界，那就消失吧！]]></entry>
+	<entry id="str_buff_random_party_member_Love_Grade_X2"><![CDATA[为了吾主！]]></entry>
+	<entry id="str_buff_random_party_member_Love_Grade_X2"><![CDATA[无上吾主！万王之王！伟大旨意！启明恒星！]]></entry>
+
+	<entry id="str_buff_random_party_member_Love_Grade_X"><![CDATA[领主？还需要我吗？]]></entry>
+	<entry id="str_buff_random_party_member_Love_Grade_X"><![CDATA[领主！我没有背叛您！]]></entry>
+
+	<entry id="str_comment_self_hit_Love_Grade_X"><![CDATA[您只管前进，我会为您承担一切痛楚，请不要停下脚步。]]></entry>
+	<entry id="str_comment_self_hit_Love_Grade_X"><![CDATA[就算此身腐朽，此剑断裂，我也不会停止对吾主之敌的征讨！]]></entry>
+	<entry id="str_comment_self_hit_Love_Grade_X"><![CDATA[我的光芒从未熄灭，吾主就在我的身边照耀！]]></entry>
+	<entry id="str_comment_self_hit_Love_Grade_X2"><![CDATA[您只管前进，我会为您承担一切痛楚，请不要停下脚步。]]></entry>
+	<entry id="str_comment_self_hit_Love_Grade_X2"><![CDATA[就算此身腐朽，此剑断裂，我也不会停止对吾主之敌的征讨！]]></entry>
+	<entry id="str_comment_self_hit_Love_Grade_X2"><![CDATA[我的光芒从未熄灭，吾主就在我的身边照耀！]]></entry>
+
+	<entry id="str_comment_ally_attack_missed_Love_Grade_X"><![CDATA[别松懈！吾主还在看着！]]></entry>
+	<entry id="str_comment_ally_attack_missed_Love_Grade_X"><![CDATA[打起精神！你让我在吾主面前蒙羞！]]></entry>
+	<entry id="str_comment_ally_attack_missed_Love_Grade_X2"><![CDATA[别松懈！吾主还在看着！]]></entry>
+	<entry id="str_comment_ally_attack_missed_Love_Grade_X2"><![CDATA[打起精神！你让我在吾主面前蒙羞！]]></entry>
+
+	<entry id="str_stress_heal_self_Love_Grade_Y"><![CDATA[不许离开我！]]></entry>
+	<entry id="str_stress_heal_self_Love_Grade_Y"><![CDATA[最讨厌你了！]]></entry>
+
+	<entry id="str_buff_random_party_member_Love_Grade_Y"><![CDATA[这样就能提起精神，果然是些无可救药的家伙。]]></entry>
+	<entry id="str_buff_random_party_member_Love_Grade_Y"><![CDATA[才不是特意想帮你们的！]]></entry>
+	<entry id="str_buff_random_party_member_Love_Grade_Y2"><![CDATA[这样就能提起精神，果然是些无可救药的家伙。]]></entry>
+	<entry id="str_buff_random_party_member_Love_Grade_Y2"><![CDATA[才不是特意想帮你们的！]]></entry>
+
+	<entry id="str_comment_self_hit_Love_Grade_Y"><![CDATA[没有...我才没有受伤...]]></entry>
+	<entry id="str_comment_self_hit_Love_Grade_Y"><![CDATA[呜~领主，大笨蛋！！]]></entry>
+	<entry id="str_comment_self_hit_Love_Grade_Y"><![CDATA[怪物什么的...最讨厌了！]]></entry>
+	<entry id="str_comment_self_hit_Love_Grade_Y2"><![CDATA[没有...我才没有受伤...]]></entry>
+	<entry id="str_comment_self_hit_Love_Grade_Y2"><![CDATA[呜~领主，大笨蛋！！]]></entry>
+	<entry id="str_comment_self_hit_Love_Grade_Y2"><![CDATA[怪物什么的...最讨厌了！]]></entry>
+
+	<entry id="str_comment_ally_hit_Love_Grade_Y"><![CDATA[不要得意忘形了笨蛋！]]></entry>
+	<entry id="str_comment_ally_hit_Love_Grade_Y"><![CDATA[只是偶然想帮你的啦！]]></entry>
+	<entry id="str_comment_ally_hit_Love_Grade_Y"><![CDATA[别搞错了...才没有什么别的意思...]]></entry>
+	<entry id="str_comment_ally_hit_Love_Grade_Y2"><![CDATA[不要得意忘形了笨蛋！]]></entry>
+	<entry id="str_comment_ally_hit_Love_Grade_Y2"><![CDATA[只是偶然想帮你的啦！]]></entry>
+	<entry id="str_comment_ally_hit_Love_Grade_Y2"><![CDATA[别搞错了...才没有什么别的意思...]]></entry>
+
+	<entry id="str_attack_friendly_Love_Grade_Z"><![CDATA[啊...糟了，读错咒文了...]]></entry>
+	<entry id="str_attack_friendly_Love_Grade_Z"><![CDATA[啊，眼花了...]]></entry>
+	
+	<entry id="str_stress_heal_self_Love_Grade_Z"><![CDATA[加一点毒蘑菇，再来一个旧鞋跟。]]></entry>
+	<entry id="str_stress_heal_self_Love_Grade_Z"><![CDATA[来吧，它会让你很兴奋的！]]></entry>
+	<entry id="str_stress_heal_self_Love_Grade_Z"><![CDATA[我的魔法会把你撕碎！]]></entry>
+	<entry id="str_stress_heal_self_Love_Grade_Z"><![CDATA[这次使用什么魔法好呢？]]></entry>
+	<entry id="str_stress_heal_self_Love_Grade_Z2"><![CDATA[加一点毒蘑菇，再来一个旧鞋跟。]]></entry>
+	<entry id="str_stress_heal_self_Love_Grade_Z2"><![CDATA[来吧，它会让你很兴奋的！]]></entry>
+	<entry id="str_stress_heal_self_Love_Grade_Z2"><![CDATA[我的魔法会把你撕碎！]]></entry>
+	<entry id="str_stress_heal_self_Love_Grade_Z2"><![CDATA[这次使用什么魔法好呢？]]></entry>
+	
+	<entry id="str_comment_self_hit_Love_Grade_Z"><![CDATA[烦人...]]></entry>
+	<entry id="str_comment_self_hit_Love_Grade_Z"><![CDATA[催眠术！]]></entry>
+	<entry id="str_comment_self_hit_Love_Grade_Z"><![CDATA[我对傻子的尸体不感兴趣。]]></entry>
+	<entry id="str_comment_self_hit_Love_Grade_Z"><![CDATA[再闹腾下去，我就要用魔法强迫你听话了...]]></entry>
+	<entry id="str_comment_self_hit_Love_Grade_Z2"><![CDATA[烦人...]]></entry>
+	<entry id="str_comment_self_hit_Love_Grade_Z2"><![CDATA[催眠术！]]></entry>
+	<entry id="str_comment_self_hit_Love_Grade_Z2"><![CDATA[我对傻子的尸体不感兴趣。]]></entry>
+	<entry id="str_comment_self_hit_Love_Grade_Z2"><![CDATA[再闹腾下去，我就要用魔法强迫你听话了...]]></entry>
+	
+	<entry id="str_comment_ally_hit_Love_Grade_Z"><![CDATA[你的魔法无效！]]></entry>
+	<entry id="str_comment_ally_hit_Love_Grade_Z"><![CDATA[低级的魔法而已。]]></entry>
+	<entry id="str_comment_ally_hit_Love_Grade_Z2"><![CDATA[你的魔法无效！]]></entry>
+	<entry id="str_comment_ally_hit_Love_Grade_Z2"><![CDATA[低级的魔法而已。]]></entry>
+	
+	<entry id="str_change_pos_back_Love_Grade_M"><![CDATA[马失前蹄...了呢。]]></entry>
+	<entry id="str_change_pos_back_Love_Grade_M"><![CDATA[呼呼，我似乎有点醉了~]]></entry>
+	
+	<entry id="str_stress_heal_self_Love_Grade_M"><![CDATA[微风拂过海面，蝉鸣漾入云间。]]></entry>
+	<entry id="str_stress_heal_self_Love_Grade_M"><![CDATA[我总在这里，与你共赏一轮明月。]]></entry>
+	<entry id="str_stress_heal_self_Love_Grade_M"><![CDATA[醉翁之意不在酒，在乎你我之间。]]></entry>
+	<entry id="str_stress_heal_self_Love_Grade_M2"><![CDATA[微风拂过海面，蝉鸣漾入云间。]]></entry>
+	<entry id="str_stress_heal_self_Love_Grade_M2"><![CDATA[我总在这里，与你共赏一轮明月。]]></entry>
+	<entry id="str_stress_heal_self_Love_Grade_M2"><![CDATA[醉翁之意不在酒，在乎你我之间。]]></entry>
+	
+	<entry id="str_buff_random_party_member_Love_Grade_M"><![CDATA[桃之夭夭，灼灼其华。]]></entry>
+	<entry id="str_buff_random_party_member_Love_Grade_M"><![CDATA[腐草为萤，耀采于月。]]></entry>
+	<entry id="str_buff_random_party_member_Love_Grade_M"><![CDATA[林中落雨，秋前盛夏。]]></entry>
+	<entry id="str_buff_random_party_member_Love_Grade_M2"><![CDATA[桃之夭夭，灼灼其华。]]></entry>
+	<entry id="str_buff_random_party_member_Love_Grade_M2"><![CDATA[腐草为萤，耀采于月。]]></entry>
+	<entry id="str_buff_random_party_member_Love_Grade_M2"><![CDATA[林中落雨，秋前盛夏。]]></entry>
+	
+	<entry id="str_buff_party_Love_Grade_M"><![CDATA[你已被我看破！]]></entry>
+	<entry id="str_buff_party_Love_Grade_M"><![CDATA[攻城为下，攻心为上。]]></entry>
+	<entry id="str_buff_party_Love_Grade_M2"><![CDATA[你已被我看破！]]></entry>
+	<entry id="str_buff_party_Love_Grade_M2"><![CDATA[攻城为下，攻心为上。]]></entry>
+	
+	<entry id="str_comment_self_hit_Love_Grade_M"><![CDATA[你还挺擅长趁虚而入...]]></entry>
+	<entry id="str_comment_self_hit_Love_Grade_M"><![CDATA[谈笑有鸿儒，往来无白丁。]]></entry>
+	<entry id="str_comment_self_hit_Love_Grade_M"><![CDATA[相鼠有皮，汝而无仪。]]></entry>
+	<entry id="str_comment_self_hit_Love_Grade_M2"><![CDATA[你还挺擅长趁虚而入...]]></entry>
+	<entry id="str_comment_self_hit_Love_Grade_M2"><![CDATA[谈笑有鸿儒，往来无白丁。]]></entry>
+	<entry id="str_comment_self_hit_Love_Grade_M2"><![CDATA[相鼠有皮，汝而无仪。]]></entry>
+	
+	<entry id="str_comment_ally_hit_Love_Grade_M2"><![CDATA[但凡不能杀死你的，最终都会使你变强。]]></entry>
+	<entry id="str_comment_ally_hit_Love_Grade_M2"><![CDATA[能被触碰到是确实存在的证明。]]></entry>
+	
+	<entry id="str_mark_self_Love_Grade_O"><![CDATA[再摸、再摸吾就生气了！]]></entry>
+	<entry id="str_mark_self_Love_Grade_O"><![CDATA[神明不需要信徒，而是信徒需要神明。]]></entry>
+	
+	<entry id="str_buff_random_party_member_Love_Grade_O"><![CDATA[心之所愿，定能如愿！]]></entry>
+	<entry id="str_buff_random_party_member_Love_Grade_O"><![CDATA[神明之力，福荫人间！]]></entry>
+	<entry id="str_buff_random_party_member_Love_Grade_O2"><![CDATA[心之所愿，定能如愿！]]></entry>
+	<entry id="str_buff_random_party_member_Love_Grade_O2"><![CDATA[神明之力，福荫人间！]]></entry>
+	
+	<entry id="str_buff_party_Love_Grade_O"><![CDATA[汝被强化了，快上~]]></entry>
+	<entry id="str_buff_party_Love_Grade_O"><![CDATA[快显灵...不要给吾丢脸...（默默嘀咕着）]]></entry>
+	<entry id="str_buff_party_Love_Grade_O"><![CDATA[汝笑什么？这可是神明的恩赐！]]></entry>
+	<entry id="str_buff_party_Love_Grade_O"><![CDATA[嘲笑神明可是没有好鱼干吃的！（撇嘴~）]]></entry>
+	<entry id="str_buff_party_Love_Grade_O"><![CDATA[快吃吧，这可是神明的鱼干。]]></entry>
+	<entry id="str_buff_party_Love_Grade_O2"><![CDATA[汝被强化了，快上~]]></entry>
+	<entry id="str_buff_party_Love_Grade_O2"><![CDATA[快显灵...不要给吾丢脸...（默默嘀咕着）]]></entry>
+	<entry id="str_buff_party_Love_Grade_O2"><![CDATA[汝笑什么？这可是神明的恩赐！]]></entry>
+	<entry id="str_buff_party_Love_Grade_O2"><![CDATA[嘲笑神明可是没有好鱼干吃的！（撇嘴~）]]></entry>
+	<entry id="str_buff_party_Love_Grade_O2"><![CDATA[快吃吧，这可是神明的鱼干。]]></entry>
+	
+	<entry id="str_comment_ally_hit_Love_Grade_O"><![CDATA[虽然吾不像其他神明一样强大，但仍能治愈这些低级咒术。]]></entry>
+	<entry id="str_comment_ally_hit_Love_Grade_O"><![CDATA[吾可是神明，治愈这些低级咒术只是举手之劳。]]></entry>
+	<entry id="str_comment_ally_hit_Love_Grade_O"><![CDATA[吾可是神明，不要小看我！]]></entry>
+	<entry id="str_comment_ally_hit_Love_Grade_O2"><![CDATA[虽然吾不像其他神明一样强大，但仍能治愈这些低级咒术。]]></entry>
+	<entry id="str_comment_ally_hit_Love_Grade_O2"><![CDATA[吾可是神明，治愈这些低级咒术只是举手之劳。]]></entry>
+	<entry id="str_comment_ally_hit_Love_Grade_O2"><![CDATA[吾可是神明，不要小看我！]]></entry>
+	
+	<entry id="str_comment_ally_missed_Love_Grade_O"><![CDATA[心之所愿，定能如愿！]]></entry>
+	<entry id="str_comment_ally_missed_Love_Grade_O"><![CDATA[神明之力，福荫人间！]]></entry>
+	<entry id="str_comment_ally_missed_Love_Grade_O2"><![CDATA[心之所愿，定能如愿！]]></entry>
+	<entry id="str_comment_ally_missed_Love_Grade_O2"><![CDATA[神明之力，福荫人间！]]></entry>
+	
+	<entry id="str_comment_ally_attack_hit_Love_Grade_O"><![CDATA[心之所愿，定能如愿！]]></entry>
+	<entry id="str_comment_ally_attack_hit_Love_Grade_O"><![CDATA[神明之力，福荫人间！]]></entry>
+	<entry id="str_comment_ally_attack_hit_Love_Grade_O2"><![CDATA[心之所愿，定能如愿！]]></entry>
+	<entry id="str_comment_ally_attack_hit_Love_Grade_O2"><![CDATA[神明之力，福荫人间！]]></entry>
+
+	<entry id="str_random_command_Love_Grade_N"><![CDATA[这是为了让领主爱我所必须做的呢~]]></entry>
+	<entry id="str_random_command_Love_Grade_N"><![CDATA[不要阻止我将她们抹杀！]]></entry>
+	<entry id="str_random_command_Love_Grade_N"><![CDATA[杀了你，领主就会只看我一个人了]]></entry>
+
+	<entry id="str_attack_self_Love_Grade_N"><![CDATA[不可以逃走哦~领主]]></entry>
+	<entry id="str_attack_self_Love_Grade_N"><![CDATA[爱在染满鲜血的时候才是最美丽的呀！]]></entry>
+	<entry id="str_attack_self_Love_Grade_N"><![CDATA[我会杀掉除领主外的所有人...]]></entry>
+	<entry id="str_attack_self_Love_Grade_N"><![CDATA[哈~哈~哈（嘴角出血地笑着）]]></entry>
+	<entry id="str_attack_self_Love_Grade_N"><![CDATA[千万千万不要背叛哟~]]></entry>
+	<entry id="str_attack_self_Love_Grade_N"><![CDATA[你所喜欢的我都会抹杀，那样你就只能爱我了]]></entry>
+
+	<entry id="str_comment_self_hit_Love_Grade_N"><![CDATA[像你这么恶心的怪物，怎么有资格站在领主的旁边]]></entry>
+	<entry id="str_comment_self_hit_Love_Grade_N"><![CDATA[你们也想要接近领主吗？！——呵呵呵]]></entry>
+	<entry id="str_comment_self_hit_Love_Grade_N"><![CDATA[太碍事了……不可原谅!]]></entry>
+	<entry id="str_comment_self_hit_Love_Grade_N2"><![CDATA[像你这么恶心的怪物，怎么有资格站在领主的旁边]]></entry>
+	<entry id="str_comment_self_hit_Love_Grade_N2"><![CDATA[你们也想要接近领主吗？！——呵呵呵]]></entry>
+	<entry id="str_comment_self_hit_Love_Grade_N2"><![CDATA[太碍事了……不可原谅!]]></entry>
+
+	<entry id="str_stress_heal_self_Love_Grade_N2"><![CDATA[不可以逃走哦~领主]]></entry>
+	<entry id="str_stress_heal_self_Love_Grade_N2"><![CDATA[爱在染满鲜血的时候才是最美丽的呀！]]></entry>
+	<entry id="str_stress_heal_self_Love_Grade_N2"><![CDATA[我会杀掉除领主外的所有人...]]></entry>
+	<entry id="str_stress_heal_self_Love_Grade_N2"><![CDATA[哈~哈~哈（表情冰冷地笑着）]]></entry>
+	<entry id="str_stress_heal_self_Love_Grade_N2"><![CDATA[千万千万不要背叛哟~]]></entry>
+	<entry id="str_stress_heal_self_Love_Grade_N2"><![CDATA[你所讨厌的我都会抹杀，那样你就会爱我了]]></entry>
+
+	<entry id="str_buff_party_Love_Grade_N2"><![CDATA[你是无法反抗命运的...咦嘻嘻]]></entry>
+	<entry id="str_buff_party_Love_Grade_N2"><![CDATA[看过领主的女人都会被我杀死哦~]]></entry>
+  </language>
+</root>
+

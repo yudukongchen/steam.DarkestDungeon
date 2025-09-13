@@ -1,0 +1,70 @@
+{
+   "traits":
+   [
+      {
+         "id" : "wrath_aff",
+         "is_generated": false,
+         "overstress_type": "affliction",
+         "curio_tag" : "none",
+         "curio_tag_chance" : 0.5,
+         "keep_loot" : false,
+         "buff_ids" : 
+         [
+            "Deo_aff_debuff",
+			"Deo_aff_bleed",
+			"Deo_aff_blight",
+			"Deo_aff_trap"
+         ],
+         "combat_start_turn_act_outs":
+         [
+            { "id": "nothing", "data": { "number_value": 0.0, "string_value": "" }, "chance": 6},
+		    { "id": "bark_stress", "data": { "effect": "BarkStress" }, "chance": 3},
+            { "id": "change_pos", "data": { "effect": "" }, "chance": 1},
+			{ "id": "mark_self", "data": { "number_value": 0.0, "string_value": "Deo_mark_self" }, "chance": 1}
+         ],
+         "reaction_act_outs":
+         [
+            { "id": "block_move", "data":{ "effect": "" }, "chance": 0.33},
+            { "id": "block_heal", "data":{ "effect": "" }, "chance": 0.33},
+            { "id": "block_buff", "data":{ "effect": "" }, "chance": 0},
+            { "id": "block_item", "data":{ "effect": "" }, "chance": 0.33},
+            { "id": "comment_self_hit", "data":{ "effect": "BarkStress" }, "chance": 0.5},
+            { "id": "comment_ally_attack_hit", "data":{ "effect": "BarkStress" }, "chance": 0.5},
+            { "id": "comment_ally_attack_missed", "data":{ "effect": "BarkStress" }, "chance": 0.5},
+            { "id": "comment_move", "data":{ "effect": "BarkStress" }, "chance": 1}
+         ]
+      },
+         {
+         "id" : "deo_response",
+         "is_generated": false,
+         "overstress_type": "virtue",
+         "curio_tag" : "none",
+         "curio_tag_chance" : 0.5,
+         "keep_loot" : false,
+         "generate_chance_modifier" : 0.0,
+         "buff_ids" : 
+         [
+            "res_blight",
+            "res_death",
+            "res_move",
+            "res_bleed",
+			"res_dogge",
+			"res_dmg_h",
+			"res_dmg_l",
+            "res_debuff"
+         ],
+         "combat_start_turn_act_outs":
+         [
+		    { "id": "nothing", "data": { "number_value": 0.0, "string_value": "" }, "chance": 0},
+            { "id": "bark_stress", "data": { "number_value": 0.0, "string_value": "Deo_action" }, "chance": 1},
+			{ "id": "bark_stress", "data": { "number_value": 0.0, "string_value": "Deo_trait_dmg" }, "chance": 2},
+			{ "id": "bark_stress", "data": { "number_value": 0.0, "string_value": "Deo_trait_heal" }, "chance": 7},
+            { "id": "consume_item", "data": { "number_value": 0.0, "string_value": "" }, "chance": 0}
+         ],
+         "reaction_act_outs":
+         [
+            { "id": "block_camping_skill_target", "data":{ "effect": "BarkStress" }, "chance": 0}
+         ]
+      }
+	  ]
+}

@@ -1,0 +1,165 @@
+{
+   "entries":
+   [
+      {
+         "id" : "ji_er_1",
+         "buffs" : 
+         [
+            "ji_er_tooltip_1",
+            "ji_er_trinket_1_1",
+            "ji_er_trinket_1_2",
+            "ji_er_trinket_1_3",
+            "ji_er_trinket_1_4",
+            "ji_er_trinket_1_5",
+            "ji_er_trinket_1_9",
+            "ji_er_trinket_1_10"				
+         ],
+         "attack_skill_additional_effects":
+         [
+			"ji_er_heal1"
+         ],
+         "hero_class_requirements":
+         ["ji_er"
+         ],
+		 "set_id" : "cc_ji",
+         "rarity" : "crimson_court",
+         "price" : 100000,
+         "limit" : 1,
+         "origin_dungeon" : "courtyard"
+      },
+      {
+         "id" : "ji_er_2",
+         "buffs" : 
+         [	 
+            "ji_er_tooltip_2",	 
+            "ji_er_trinket_1_6",
+            "ji_er_trinket_1_7",
+            "ji_er_trinket_1_8"			
+         ],
+         "attack_skill_additional_effects":
+         [
+			"ji_er_trinket_2_add"
+         ],		 
+         "hero_class_requirements":
+         ["ji_er"
+         ],
+		 "set_id" : "cc_ji",
+         "rarity" : "crimson_court",
+         "price" : 100000,
+         "limit" : 1,
+         "origin_dungeon" : "courtyard"
+      },
+      {
+         "id" : "ji_er_3",
+         "buffs" : 
+         [
+            "ji_er_2_1",		 
+            "ji_er_2_2",
+            "ji_er_2_3",
+            "ji_er_tooltip_3"			
+         ],
+         "attack_skill_additional_effects":
+         [
+			"ji_er_damage"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+         "rarity" : "very_rare",
+         "price" : 25000,
+         "limit" : 1,
+         "origin_dungeon" : ""
+      },
+      {
+         "id" : "ji_er_5",
+         "buffs" : 
+         [
+            "ji_er_tooltip_5",
+            "ji_er_5_1",		 
+            "ji_er_5_2"			
+         ],
+         "hero_class_requirements":
+         [
+         ],
+         "rarity" : "rare",
+         "price" : 10000,
+         "limit" : 1,
+         "origin_dungeon" : ""
+      },
+      {
+         "id" : "ji_er_6",
+         "buffs" : 
+         [
+            "ji_er_tooltip_6",			 
+            "ji_er_6_1"					
+         ],
+          "melee_attack_skill_additional_effects":
+         [
+			"ji_er_6_3_1",		 
+			"ji_er_6_3_2"
+         ],
+          "ranged_attack_skill_additional_effects":
+         [
+			"ji_er_6_3_3",
+			"ji_er_6_3_4"
+         ],	
+         "attack_skill_additional_effects":
+         [
+			"ji_er_damage2"
+         ],
+        "kill_performer_additional_effects":
+         [		
+			"ji_er_trinket_6_add"		
+         ],		 
+         "hero_class_requirements":
+         ["ji_er"
+         ],
+         "rarity" : "ancestral",
+         "price" : 35000,
+         "limit" : 1,
+         "origin_dungeon" : ""
+      },
+	  {
+         "id" : "ji_er_7",
+         "buffs" : 
+         [
+            "ji_er_tooltip_7",			
+            "ji_er_7_3",
+            "ji_er_7_4",
+            "ji_er_7_6",
+            "ji_er_7_7",			
+            "ji_er_7_8",
+            "ji_er_tooltip_103",
+            "ji_er_tooltip_104",	
+            "ji_er_tooltip_100",	
+            "ji_er_tooltip_101",	
+            "ji_er_tooltip_102"			
+         ],
+         "attack_skill_additional_effects":
+         [
+			"ji_er_7_1_3",
+			"ji_er_7_1_4",				
+			"ji_er_7_1_1",
+			"ji_er_7_1_2",
+			"ji_er_7_1_7",
+			"ji_er_7_1_10"
+
+         ],
+        "kill_performer_additional_effects":
+         [		
+			"ji_er_7_1_5",
+			"ji_er_7_1_6",
+			"ji_er_trinket_7_add",
+            "ji_er_7_1_12"			
+         ],
+         "hero_class_requirements":
+         [
+            "ji_er"
+         ],
+         "rarity" : "comet",
+         "shard" : 300,
+         "limit" : 1,
+         "origin_dungeon" : ""
+      }
+   ]
+}

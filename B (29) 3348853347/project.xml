@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<project>
+	<PreviewIconFile>preview_icon.png</PreviewIconFile>
+	<ItemDescriptionShort/>
+	<ModDataPath>E:/DDmod/2-17.2mrfz/</ModDataPath>
+	<Title>抽卡版明日方舟正常饰品与怪癖(NSFW)</Title>
+	<Language>english</Language>
+	<UpdateDetails/>
+	<Visibility>public</Visibility>
+	<UploadMode>direct_upload</UploadMode>
+	<VersionMajor>0</VersionMajor>
+	<VersionMinor>0</VersionMinor>
+	<TargetBuild>0</TargetBuild>
+	<Tags>
+		<Tags>Trinkets</Tags>
+		<Tags>Quicks</Tags>
+	</Tags>
+	<ItemDescription>
+	[h1]不那么超模版明日方舟饰品与怪癖抽卡(NSFW)[/h1]
+	[h1]Arknight Trinkets NSFW Version[/h1]
+
+	食用方式：在生存大师处解锁相对应的扎营技能（原版环境为解锁第一个boss死灵法师的中本后解锁生存大师），然后就可以在扎营的时候进行抽卡了
+
+        [h1]关于原MOD[/h1]
+	在&quot;随手做的R18明日方舟饰品&quot;与&quot;随手改的12+明日方舟饰品&quot;基础上修改的，根据HeartAsDora大佬的12+立绘整合了34个明日方舟干员饰品
+
+	原作者大佬们的工坊链接
+	创意工坊-随手做的R18明日方舟饰品: https://steamcommunity.com/sharedfiles/filedetails/?id=2825752133
+	创意工坊-随手改的12+明日方舟饰品: https://steamcommunity.com/sharedfiles/filedetails/?id=3019487844
+	
+	关于MOD顺序，可以和原MOD一起使用，原MOD排在此MOD上面可以保留其图，不过饰品数值也会变回原mod数值版本。
+	换言之，此MOD与原MOD是上覆盖下的关系，如果想在保留本MOD数值的前提下使用原图版本，请务必订阅原mod，您可以选择将其\panels\icons_equip\trinket文件夹中的饰品图替换到本MOD相同文件夹内
+	与此MOD另外两个数值的版本的关系同理
+	如果希望更换数值版本,可以直接取消勾选此MOD,换成除原版外的任意版本，饰品会保留,只有数值会变化。
+	超模版链接https://steamcommunity.com/sharedfiles/filedetails/?id=3348853805
+	平衡版链接https://steamcommunity.com/sharedfiles/filedetails/?id=3348851456
+
+	[h1]具体改动[/h1]
+	在原MOD的基础上整合了目前的明日方舟饰品，现在有34个不同的明日方舟干员可以支援领主您的作战了！
+	修改了涩涩台词，修改了摸到的道具为SFW版本（图片来源于日本画师ながユー所绘制的小狐狸）
+	摸到的道具数量增加为16个，现在它们会带来不同的明日方舟怪癖了！6星黄票与5星紫票会给您带来正面怪癖，3星绿票则会给您带来有各种作用（或许在特定环境强力）的负面怪癖
+	增加了绝大多数的MOD人物的适配，包括但不限于几乎所有美少女二次元角色（包括工坊和N网以及许多爱发电未发布角色），义警，仲裁者，不朽者，守护者，寒霜守卫等老角色
+	学徒本的小阿姨有概率掉落其中的五星饰品
+	修复了可能存在的各类bug以及两个原版MOD共同启用时的部分不兼容问题
+	*此版本目前不适配英文
+
+	10.16更新：新增 瑕光，缄默德克萨斯，拉普兰德，伊内丝，焰影苇草,现在抽到的怪癖可以带回城镇了
+	11.11更新：更改为NSFW版，全涩图，\panels\icons_equip\trinket中有原图像和NSFW大图
+			   修改了部分出率以及抽取的干员不重复获得
+			    现在下中本及以上会提供一个可以扎营的花束，方便抽卡
+	4.27更新：为饰品和怪癖添加颜色
+	5.9更新：添加新饰品歌蕾蒂娅，修改幽灵鲨效果，添加黍（天有四时），夕，铃兰，忍冬，刺玫，莎草等7个饰品，现在可以			抽到34个明日方舟干员了。同时微调扎营技能和出率，适配更多人物
+	5.10更新：没忍住，把小特和罗比菈塔做了
+	5.14更新：数值修正，文本描述修正
+
+	[h1]版本解释[/h1]
+	此版本为不那么超模版，可以在原版少女地牢到四强化区间内使用，如果直接使用在原版环境数值可能会略超模，可以换成此MOD的平衡版
+	五星数值对标原版少女地牢数值，六星对标多强化环境
+	（莫斯提马依然存在隐藏效果，攻击后10%概率给予友方一回合）
+	一次扎营可以进行一次抽卡，抽取的干员不重复获得，抽完之后就只会出怪癖
+
+	[h1]抽卡概率[/h1]
+	饰品：什么都没抽到20%
+		  五星干员50%（9位）
+		  六星干员30%（11位）
+	怪癖：什么都没抽到6%
+		  超大杯怪癖32%（7种）
+		  大杯怪癖20%（2种）
+		  中杯怪癖42%（7种）
+	怪癖包含无视守护，无视潜行等机制类怪癖，具体效果就请各位在游戏里抽卡探索吧，如果是老舟舟人应该一看就明白（www）
+
+	[h1]已获得授权[/h1]
+
+	</ItemDescription>
+	<PublishedFileId>3348853347</PublishedFileId>
+</project>
+

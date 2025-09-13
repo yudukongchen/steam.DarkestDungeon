@@ -1,0 +1,40 @@
+{
+    "event_guid_overrides":
+    [
+		{"event_id": "event:/char/ally/ushiro_ushiro_transform_human",                    	"guid_override":"{98925d5d-85aa-4d37-8707-4ff1056f1ca4}"},
+		{"event_id": "event:/char/ally/ushiro_ushiro_transform_miss_human",                   "guid_override":"{98925d5d-85aa-4d37-8707-4ff1056f1ca4}"},
+		{"event_id": "event:/char/ally/ushiro_ushiro_transform_beast",                  	    "guid_override":"{98925d5d-85aa-4d37-8707-4ff1056f1ca4}"},
+		{"event_id": "event:/char/ally/ushiro_ushiro_transform_miss_beast",                   "guid_override":"{98925d5d-85aa-4d37-8707-4ff1056f1ca4}"},
+
+        {"event_id": "event:/char/ally/ushiro_ushiro_slash_human",                         "guid_override":"{4db31fa5-c968-40a4-9c00-2d3a61da9285}"},
+        {"event_id": "event:/char/ally/ushiro_ushiro_slash_miss_human",                    "guid_override":"{9fcbf3e1-d29c-425c-a5fb-7ff15a7fd09c}"},
+
+        {"event_id": "event:/char/ally/ushiro_ushiro_kick_human",                            "guid_override":"{4db31fa5-c968-40a4-9c00-2d3a61da9285}"},
+        {"event_id": "event:/char/ally/ushiro_ushiro_kick_miss_human",                       "guid_override":"{9fcbf3e1-d29c-425c-a5fb-7ff15a7fd09c}"},
+		
+        {"event_id": "event:/char/ally/ushiro_ushiro_foxfire_human",                       "guid_override":"{576b4fd9-77d0-4d3f-a8bd-73bef7b80515}"},
+        {"event_id": "event:/char/ally/ushiro_ushiro_foxfire_miss_human",                  "guid_override":"{5cf6e64f-ce2a-484f-b983-5468ce990f37}"},
+	        
+		{"event_id": "event:/char/ally/ushiro_ushiro_drain_beast",                             "guid_override":"{4db31fa5-c968-40a4-9c00-2d3a61da9285}"},
+        {"event_id": "event:/char/ally/ushiro_ushiro_drain_miss_beast",                        "guid_override":"{9fcbf3e1-d29c-425c-a5fb-7ff15a7fd09c}"},
+   
+        {"event_id": "event:/char/ally/ushiro_ushiro_fury_beast",                             "guid_override":"{4db31fa5-c968-40a4-9c00-2d3a61da9285}"},
+        {"event_id": "event:/char/ally/ushiro_ushiro_fury_miss_beast",                        "guid_override":"{9fcbf3e1-d29c-425c-a5fb-7ff15a7fd09c}"},
+
+        {"event_id": "event:/char/ally/ushiro_ushiro_decimate_beast",             	   		    "guid_override":"{576b4fd9-77d0-4d3f-a8bd-73bef7b80515}"},
+        {"event_id": "event:/char/ally/ushiro_ushiro_decimate_miss_beast",            		    "guid_override":"{5cf6e64f-ce2a-484f-b983-5468ce990f37}"},
+
+        {"event_id": "event:/char/ally/ushiro_ushiro_riposte_human",                         "guid_override":"{4db31fa5-c968-40a4-9c00-2d3a61da9285}"},
+        {"event_id": "event:/char/ally/ushiro_ushiro_riposte_miss_human",                    "guid_override":"{9fcbf3e1-d29c-425c-a5fb-7ff15a7fd09c}"},
+        {"event_id": "event:/char/ally/ushiro_ushiro_riposte_beast",                         "guid_override":"{4db31fa5-c968-40a4-9c00-2d3a61da9285}"},
+        {"event_id": "event:/char/ally/ushiro_ushiro_riposte_miss_beast",                    "guid_override":"{9fcbf3e1-d29c-425c-a5fb-7ff15a7fd09c}"},
+        
+        {"event_id": "event:/camp/skill/ushiro_onigiri",                   "guid_override":"{3640282b-e361-4fcc-9b08-4e895c9807aa}"},
+        {"event_id": "event:/camp/skill/ushiro_bless",                   "guid_override":"{3e523e93-e211-4538-aa9f-bcfa89f01047}"},
+        {"event_id": "event:/camp/skill/ushiro_dance",                   "guid_override":"{a2983900-1e2c-41cf-ad2d-5e63688be352}"},
+        {"event_id": "event:/camp/skill/ushiro_cheer",                   "guid_override":"{d1983b2f-8db4-4923-b66d-674473295822}"},
+        {"event_id": "event:/camp/skill/ushiro_sake",                   "guid_override":"{40c082af-8799-4867-9ffe-82463ba8576c}"}
+		
+	]
+
+}

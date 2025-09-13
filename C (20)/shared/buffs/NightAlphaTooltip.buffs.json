@@ -1,0 +1,1526 @@
+{
+	"buffs": 
+	[
+		      {
+         "id" : "NightAlpha_tooltip_moon_1_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_moon_1_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+      {
+         "id" : "NightAlpha_tooltip_moon_1_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_moon_1_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+      {
+         "id" : "NightAlpha_tooltip_moon_1_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_moon_1_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+      {
+         "id" : "NightAlpha_tooltip_moon_2_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_moon_2_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+      {
+         "id" : "NightAlpha_tooltip_moon_2_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_moon_2_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+      {
+         "id" : "NightAlpha_tooltip_moon_2_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_moon_2_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+      {
+         "id" : "NightAlpha_tooltip_moon_3_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_moon_3_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+      {
+         "id" : "NightAlpha_tooltip_moon_3_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_moon_3_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+      {
+         "id" : "NightAlpha_tooltip_moon_3_4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_moon_3_4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	        {
+         "id" : "NightAlpha_tooltip_sword_1_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_sword_1_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+      {
+         "id" : "NightAlpha_tooltip_sword_1_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_sword_1_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_sword_1_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_sword_1_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+      {
+         "id" : "NightAlpha_tooltip_sword_2_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_sword_2_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+      {
+         "id" : "NightAlpha_tooltip_sword_2_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_sword_2_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_sword_2_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_sword_2_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+      {
+         "id" : "NightAlpha_tooltip_sword_3_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_sword_3_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+			  {
+         "id" : "NightAlpha_tooltip_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_5",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_5",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_6",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_6",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_7",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_7",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_8",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_8",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_9",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_9",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_10",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_10",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_11",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_11",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_12",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_12",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_13",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_13",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_14",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_14",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_15",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_15",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_16",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_16",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_17",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_17",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_18",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_18",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_19",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_19",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_20",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_20",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_21",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_21",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_22",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_22",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_23",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_23",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_24",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_24",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_25",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_25",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_26",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_26",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_27",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_27",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_28",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_28",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_29",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_29",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_30",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_30",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_31",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_31",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_32",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_32",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_33",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_33",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_34",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_34",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_35",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_35",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_36",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_36",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_37",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_37",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_38",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_38",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_38",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_38",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_39",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_39",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_40",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_40",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_41",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_41",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_42",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_42",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_43",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_43",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_44",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_44",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_45",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_45",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_46",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_46",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_47",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_47",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_48",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_48",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_49",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_49",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_50",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_50",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_51",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_51",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_52",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_52",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_53",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_53",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_54",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_54",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_55",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_55",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_56",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_56",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_57",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_57",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_58",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_58",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_59",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_59",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_60",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_60",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_61",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_61",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_62",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_62",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_63",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_63",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_64",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_64",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_65",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_65",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_66",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_66",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_67",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_67",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_68",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_68",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_69",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_69",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_70",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_70",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_71",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_71",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_72",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_72",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_73",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_73",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_74",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_74",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_75",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_75",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_76",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_76",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_77",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_77",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_78",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_78",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_79",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_79",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_80",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_80",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_81",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_81",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_82",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_82",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_83",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_83",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_84",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_84",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_85",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_85",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_86",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_86",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_87",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_87",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_88",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_88",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_89",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_89",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_90",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_90",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_91",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_91",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_92",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_92",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_93",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_93",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_94",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_94",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_95",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_95",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_96",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_96",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_97",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_97",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_98",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_98",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_99",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_99",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "NightAlpha_tooltip_100",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_100",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      }
+	]
+}

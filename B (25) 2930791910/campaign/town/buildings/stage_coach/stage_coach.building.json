@@ -1,0 +1,58 @@
+{
+    "on_start_town_visit_priority" :  0,
+
+    "requirements":
+    {
+        "number_of_quests_finished": 0,
+        "highest_dungeon_level": 0
+    },
+
+	"data" :
+	{ 
+		"stores" :
+		[
+            {
+                "id" : "hero_recruit",
+                "data":
+                {
+                    "first_hero_classes" : 
+                    [
+                        "houndmaster",
+                        "occultist"
+                    ],            
+                    "number_of_recruits_upgrades":
+                    [
+                        { "amount": 4 },
+                        { "amount": 6, "upgrade_tree_id": "stage_coach.numrecruits", "upgrade_requirement_code": "a" },
+                        { "amount": 8, "upgrade_tree_id": "stage_coach.numrecruits", "upgrade_requirement_code": "b" },
+                        { "amount": 10, "upgrade_tree_id": "stage_coach.numrecruits", "upgrade_requirement_code": "c" },
+                        { "amount": 12, "upgrade_tree_id": "stage_coach.numrecruits", "upgrade_requirement_code": "d" },
+                        { "amount": 14, "upgrade_tree_id": "stage_coach.numrecruits", "upgrade_requirement_code": "e" }
+                    ],
+                    "roster_size_upgrades" : 
+                    [
+                        { "amount" : 35 },
+                        { "amount" : 55,     "upgrade_tree_id" :  "stage_coach.rostersize", "upgrade_requirement_code" : "a"  },
+                        { "amount" : 80,     "upgrade_tree_id" :  "stage_coach.rostersize", "upgrade_requirement_code" : "b"  },
+                        { "amount" : 110,     "upgrade_tree_id" :  "stage_coach.rostersize", "upgrade_requirement_code" : "c"  },
+                        { "amount" : 145,     "upgrade_tree_id" :  "stage_coach.rostersize", "upgrade_requirement_code" : "d"  },
+                        { "amount" : 200,     "upgrade_tree_id" :  "stage_coach.rostersize", "upgrade_requirement_code" : "e"  }
+                    ],
+                    "upgraded_recruits_upgrades" :
+                    [
+                        { "level" : 1, "chance" : 0.2,   "number_of_extra_positive_quirks" : 0, "number_of_extra_negative_quirks" : 0, "number_of_extra_combat_skills" : 0, "number_of_extra_camping_skills": 1, "guaranteed_previous_raid_dead_hero_levels" : [2],
+						"upgrade_tree_id" :  "stage_coach.upgraded_recruits", "upgrade_requirement_code" : "a"  },
+                        { "level" : 2, "chance" : 0.1,   "number_of_extra_positive_quirks" : 1, "number_of_extra_negative_quirks" : 1, "number_of_extra_combat_skills" : 2, "number_of_extra_camping_skills": 1, "guaranteed_previous_raid_dead_hero_levels" : [3],
+						"upgrade_tree_id" :  "stage_coach.upgraded_recruits", "upgrade_requirement_code" : "b"  },
+                        { "level" : 3, "chance" : 0.0667,   "number_of_extra_positive_quirks" : 2, "number_of_extra_negative_quirks" : 2, "number_of_extra_combat_skills" : 3, "number_of_extra_camping_skills": 2, "guaranteed_previous_raid_dead_hero_levels" : [4],
+						"upgrade_tree_id" :  "stage_coach.upgraded_recruits", "upgrade_requirement_code" : "b"  },
+						{ "level" : 4, "chance" : 0.05,   "number_of_extra_positive_quirks" : 3, "number_of_extra_negative_quirks" : 2, "number_of_extra_combat_skills" : 4, "number_of_extra_camping_skills": 3, "guaranteed_previous_raid_dead_hero_levels" : [5],
+						"upgrade_tree_id" :  "stage_coach.upgraded_recruits", "upgrade_requirement_code" : "c"  },
+						{ "level" : 5, "chance" : 0.04,   "number_of_extra_positive_quirks" : 4, "number_of_extra_negative_quirks" : 2, "number_of_extra_combat_skills" : 4, "number_of_extra_camping_skills": 4, "guaranteed_previous_raid_dead_hero_levels" : [6],
+						"upgrade_tree_id" :  "stage_coach.upgraded_recruits", "upgrade_requirement_code" : "c"  }
+                    ]				
+                }
+            }
+        ]
+	}
+}

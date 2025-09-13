@@ -1,0 +1,57 @@
+{
+   "buffs":
+   [
+      {
+         "id" : "NightAlpha_tooltip_enterbuff_1_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_enterbuff_1_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+      {
+         "id" : "NightAlpha_tooltip_enterbuff_1_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_enterbuff_1_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+      {
+         "id" : "NightAlpha_tooltip_entereffect_1_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_entereffect_1_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+      {
+         "id" : "NightAlpha_tooltip_entereffect_1_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "NightAlpha_entereffect_1_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      }
+   ]
+}

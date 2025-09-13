@@ -1,0 +1,114 @@
+{
+   "quirks":
+   [
+      {
+         "id" : "gele_uncontrol",
+		 "show_explicit_buff_description" : false,
+		 "show_flavor_description" : true,
+		 "show_explicit_curio_tag_description" : false,
+		 "random_chance" : 0,
+         "is_positive" : true,
+         "is_disease" : false,
+         "classification" : "physical",
+         "incompatible_quirks" : 
+         [
+		 "disease_vampire_passive", "disease_vampire_crave", "disease_vampire_wasting", "disease_vampire_blood_lust"
+         ],
+         "curio_tag" : "",
+         "curio_tag_chance" : 0.0,
+         "keep_loot" : false,
+         "buffs" : 
+         [
+		    "Man_QUIRK_DODGE_SIREN"
+         ],
+         "tags":
+         [
+            
+         ],
+         "can_modify_in_activity" : false,
+         "can_be_replaced_by_new_quirk" : false
+      },
+      {
+         "id" : "gele_quirk_3",
+		 "show_explicit_buff_description" : false,
+		 "show_flavor_description" : true,
+		 "show_explicit_curio_tag_description" : false,
+		 "random_chance" : 0,
+         "is_positive" : true,
+         "is_disease" : false,
+         "classification" : "physical",
+         "incompatible_quirks" : 
+         [
+         ],
+         "curio_tag" : "",
+         "curio_tag_chance" : 0.0,
+         "keep_loot" : false,
+         "buffs" : 
+         [
+		    "gele_quirk_3_1","gele_quirk_3_2","gele_quirk_3_3"
+         ],
+         "tags":
+         [
+            
+         ],
+         "can_modify_in_activity" : false,
+         "can_be_replaced_by_new_quirk" : false,
+		 "slot_size" : 2
+      },
+      {
+         "id" : "gele_quirk_4",
+		 "show_explicit_buff_description" : false,
+		 "show_flavor_description" : true,
+		 "show_explicit_curio_tag_description" : false,
+		 "random_chance" : 0,
+         "is_positive" : false,
+         "is_disease" : false,
+         "classification" : "physical",
+         "incompatible_quirks" : 
+         [
+         ],
+         "curio_tag" : "",
+         "curio_tag_chance" : 0.0,
+         "keep_loot" : false,
+         "buffs" : 
+         [
+		    "gele_quirk_4_1"
+         ],
+         "tags":
+         [
+            
+         ],
+         "can_modify_in_activity" : false,
+         "can_be_replaced_by_new_quirk" : false,
+		 "slot_size" : 3
+      },	  
+	  {
+         "id" : "gele_mad",
+		 "show_explicit_buff_description" : false,
+		 "show_flavor_description" : true,
+		 "show_explicit_curio_tag_description" : false,
+		 "random_chance" : 0,
+         "is_positive" : false,
+         "is_disease" : false,
+         "classification" : "physical",
+         "incompatible_quirks" : 
+         [
+
+         ],
+         "curio_tag" : "",
+         "curio_tag_chance" : 0.0,
+         "keep_loot" : false,
+         "buffs" : 
+         [
+		     "gele_mad_2","gele_mad_1","gele_mad_3"
+         ],
+         "tags":
+         [
+            
+         ],
+         "can_modify_in_activity" : false,
+         "can_be_replaced_by_new_quirk" : false,
+		 "slot_size" : 2
+      }
+   ]
+}

@@ -1,0 +1,22 @@
+display: .size 1
+enemy_type: .id "cosmic"
+stats: .hp 100 .def 0% .prot 0 .spd 999 .stun_resist 0% .poison_resist 0% .bleed_resist 0% .debuff_resist 0% .move_resist 0%
+
+skill: .id "Nikesi_Mode0_HuangyeSKA" .launch 4321 .target .is_crit_valid false .self_target_valid true .effect "Nikesi unclean_giant_C" "Nikesi virago_hateful_C" "Nikesi Mode Starnight"
+skill: .id "Nikesi_Mode0_HuangyeSKB" .launch 4321 .target .is_crit_valid false .self_target_valid true .effect "Nikesi rabid_dog_Cx3" "Nikesi Mode Starnight"
+skill: .id "Nikesi_Mode0_HuangyeSKC" .launch 4321 .target .is_crit_valid false .self_target_valid true .effect "Nikesi fungal_bloat_Cx2" "Nikesi fungal_artillery_C" "Nikesi Mode Starnight"
+skill: .id "Nikesi_Mode0_HuangyeSKD" .launch 4321 .target .is_crit_valid false .self_target_valid true .effect "Nikesi spider_webber_Cx2" "Nikesi spider_spitter_C" "Nikesi Mode Starnight"
+skill: .id "Nikesi_Mode0_HuangyeSKE" .launch 4321 .target .is_crit_valid false .self_target_valid true .effect "Nikesi brigand_raider_Dx2" "Nikesi brigand_hunter_D" "Nikesi Mode Starnight"
+
+death_class: .is_valid_on_bleed_dot false .is_valid_on_blight_dot false .is_valid_on_crit false .can_die_from_damage false
+
+battle_backdrop: .background_name "Night_starfield1" .animation "Nikesi_animation" .isFlat True
+
+tag: .id "boss"
+personality: .prefskill -1
+initiative: .number_of_turns_per_round 1
+monster_brain: .id default_A
+battle_modifier: .accelerate_stall_penalty True .disable_stall_penalty true .can_surprise false .can_be_surprised false .always_surprise False .always_be_surprised False .remove_on_retreat true
+wave_spawning: .prefers_front True
+
+spawn: .effects "Nikesi Descript" "Nikesi SelfProtectDOT 1"

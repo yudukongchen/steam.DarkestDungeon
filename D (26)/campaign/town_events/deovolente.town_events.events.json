@@ -1,0 +1,29 @@
+{
+    "events": [
+        {
+            "id": "first_deovolente",
+            "base_chance": 200.0,
+            "per_not_rolled_additional_chance": 20.0,
+            "cooldown": 30,
+            "priority":"higher",            
+            "requirements": {
+                "minimum_week": 3,
+                "dead_heroes": 0,
+                "hero_level_counts": [ ],
+                "upgrades_purchased": [ ],
+                "trinket_storage_count": 0
+            },
+            "town__pambiencearamater_ids": [ ],
+            "tone": "neutral",
+            "sprite": "",
+            "sprite_attachment": "",
+            "data": [
+                {
+                    "type": "bonus_recruit",
+                    "string_data": "deovolente",
+                    "number_data": 1.0
+                }
+            ]
+        }
+    ]
+}

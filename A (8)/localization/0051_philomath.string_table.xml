@@ -1,0 +1,636 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+  <language id="schinese">
+
+
+<entry id="hero_class_name_philomath"><![CDATA[禁忌学者]]></entry>
+
+
+<entry id="str_affliction_name_consumed"><![CDATA[着迷]]></entry>
+
+<entry id="philomath+str_afflicted_consumed"><![CDATA[放轻松……放轻松……]]></entry>
+<entry id="philomath+str_afflicted_consumed"><![CDATA[我的思想互相关联着!]]></entry>
+<entry id="philomath+str_afflicted_consumed"><![CDATA[它扭曲了我的意志……消化我 !]]></entry>
+<entry id="philomath+str_afflicted_consumed"><![CDATA[我坚持不住了。]]></entry>
+
+<entry id="philomath+str_buff_party_consumed"><![CDATA[无言的必须说出来!]]></entry>
+<entry id="philomath+str_buff_party_consumed"><![CDATA[恐惧涌上心头。]]></entry>
+<entry id="philomath+str_buff_party_consumed"><![CDATA[你的思想不是你自己的。]]></entry>
+<entry id="philomath+str_buff_party_consumed"><![CDATA[这些幻想最终结出了果实。]]></entry>
+
+<entry id="philomath+str_change_pos_forward_consumed"><![CDATA[我必须亲自去看看。]]></entry>
+<entry id="philomath+str_change_pos_forward_consumed"><![CDATA[把你自己!]]></entry>
+
+<entry id="philomath+str_random_command_consumed"><![CDATA[我全心投入!]]></entry>
+<entry id="philomath+str_random_command_consumed"><![CDATA[它吞噬了我的大脑!]]></entry>
+<entry id="philomath+str_random_command_consumed"><![CDATA[我同意这些想法。]]></entry>
+
+<entry id="philomath+str_attack_friendly_consumed"><![CDATA[你必须看到真相。]]></entry>
+<entry id="philomath+str_attack_friendly_consumed"><![CDATA[我告诉你。]]></entry>
+
+<entry id="philomath+str_mark_self_consumed"><![CDATA[通过这个，我找到了力量。]]></entry>
+<entry id="philomath+str_mark_self_consumed"><![CDATA[克服了身体。]]></entry>
+
+
+<entry id="philomath+str_comment_trap_triggered_consumed"><![CDATA[这再明显不过了!]]></entry>
+<entry id="philomath+str_comment_trap_triggered_consumed"><![CDATA[笨手笨脚的老顽固!]]></entry>
+<entry id="philomath+str_comment_trap_triggered_consumed"><![CDATA[笨拙的畸形儿。]]></entry>
+
+<entry id="philomath+str_comment_curio_interaction_consumed"><![CDATA[你拿着它干什么!]]></entry>
+<entry id="philomath+str_comment_curio_interaction_consumed"><![CDATA[离那远点，你个白痴平民!]]></entry>
+<entry id="philomath+str_comment_curio_interaction_consumed"><![CDATA[无能的!退后，别毁了它!]]></entry>
+
+<entry id="philomath+str_comment_self_hit_consumed"><![CDATA[这种毫无价值的形式依然存在。]]></entry>
+<entry id="philomath+str_comment_self_hit_consumed"><![CDATA[这虚弱的身体……它必须有更多!]]></entry>
+
+<entry id="philomath+str_comment_block_buff_consumed"><![CDATA[不要用你的肉身玷污我。]]></entry>
+<entry id="philomath+str_comment_block_buff_consumed"><![CDATA[它的力量是足够的。]]></entry>
+
+<entry id="philomath+str_comment_block_combat_retreat_consumed"><![CDATA[不,不!我一定要见证它!]]></entry>
+
+<entry id="philomath+str_block_heal_consumed"><![CDATA[修理我。苦难把我引向真理。]]></entry>
+
+<entry id="philomath+str_keep_loot_string"><![CDATA[我把这个留着进一步研究。]]></entry>
+<entry id="philomath+str_keep_loot_string"><![CDATA[这些必须进一步分析。]]></entry>
+
+<entry id="trigger_curio_affliction_consumed"><![CDATA[它的秘密是我的，只有我一个人知道!]]></entry>
+<entry id="trigger_curio_affliction_consumed"><![CDATA[退后一步，它的知识只会迷惑你。]]></entry>
+<entry id="trigger_curio_affliction_consumed"><![CDATA[我必须知道……我必须。]]></entry>
+<entry id="trigger_curio_affliction_consumed"><![CDATA[离我远点，我还有功课要做。]]></entry>
+
+<entry id="philomath+trigger_curio_quirk_egomania"><![CDATA[那美丽的倒影……是我?]]></entry>
+<entry id="philomath+trigger_curio_quirk_plutomania"><![CDATA[这事结束后，我需要一种方式来支付我的学费。]]></entry>
+<entry id="philomath+trigger_curio_quirk_hylomania"><![CDATA[像这样的珍宝必须编入目录。]]></entry>
+<entry id="philomath+trigger_curio_quirk_paranormania"><![CDATA[我不想——但它迫使我……]]></entry>
+<entry id="philomath+trigger_curio_quirk_demonomania"><![CDATA[它吞噬了我的思想和意志……]]></entry>
+<entry id="philomath+trigger_curio_quirk_tapeworm"><![CDATA[我感觉晕……好饿……]]></entry>
+
+<entry id="philomath+str_heart_attack_consumed"><![CDATA[这表格不稳定，帮帮我!]]></entry>
+<entry id="philomath+str_heart_attack_consumed"><![CDATA[我感觉不到我的身体…]]></entry>
+<entry id="philomath+str_heart_attack_consumed"><![CDATA[它……需要我!]]></entry>
+
+
+<entry id="philomath+str_critbyhero"><![CDATA[我…这样做吗?]]></entry>
+<entry id="philomath+str_critbyhero"><![CDATA[这卷…!]]></entry>
+<entry id="philomath+str_critbyhero"><![CDATA[我——我现在明白了!]]></entry>
+<entry id="philomath+str_critbyhero"><![CDATA[它的弱点显而易见!]]></entry>
+<entry id="philomath+str_critbyhero"><![CDATA[被一个高人一等的头脑压垮。]]></entry>
+<entry id="philomath+str_critbyhero"><![CDATA[我明白了…]]></entry>
+<entry id="philomath+str_critbyhero"><![CDATA[我感觉到它在我体内的力量……]]></entry>
+<entry id="philomath+str_critbyhero"><![CDATA[它赋予我……但..为什么?]]></entry>
+<entry id="philomath+str_critbyhero"><![CDATA[有……这些窃窃私语中的力量?]]></entry>
+<entry id="philomath+str_critbyhero"><![CDATA[这些令人作呕的想法…加强我吗?]]></entry>
+
+<entry id="philomath+str_combat_knockback"><![CDATA[我不能忍受那样的打击!]]></entry>
+<entry id="philomath+str_combat_knockback"><![CDATA[腿很弱……]]></entry>
+<entry id="philomath+str_combat_knockback"><![CDATA[不能保持稳定的姿势……]]></entry>
+
+<entry id="philomath+str_bark_stress_partyhigh"><![CDATA[你有没有感觉到它悄悄进入了你的思想?]]></entry>
+<entry id="philomath+str_bark_stress_partyhigh"><![CDATA[我感觉到它就在我们中间……]]></entry>
+<entry id="philomath+str_bark_stress_partyhigh"><![CDATA[…保持安静。现在就安静点。]]></entry>
+
+<entry id="philomath+str_bark_stress_partylow"><![CDATA[你们看起来都很专注。好。]]></entry>
+<entry id="philomath+str_bark_stress_partylow"><![CDATA[看来我的思想很坚定。]]></entry>
+<entry id="philomath+str_bark_stress_partylow"><![CDATA[你们是公认的优质公司。]]></entry>
+
+<entry id="philomath+str_bark_hp_partylow"><![CDATA[我的药都治不好这烂摊子。]]></entry>
+<entry id="philomath+str_bark_hp_partylow"><![CDATA[很遗憾，我不是外科医生。]]></entry>
+<entry id="philomath+str_bark_hp_partylow"><![CDATA[诚然，我对如何对待别人知之甚少。]]></entry>
+
+<entry id="philomath+str_bark_hp_partyhigh"><![CDATA[我们所有的血液都在我们的身体里，所以这是值得感谢的。]]></entry>
+<entry id="philomath+str_bark_hp_partyhigh"><![CDATA[准备好继续了吗?]]></entry>
+<entry id="philomath+str_bark_hp_partyhigh"><![CDATA[我不认为自己今天会倒下。]]></entry>
+
+<entry id="philomath+str_bark_hp_selflow"><![CDATA[我不舒服，我身上的任何东西都不能消除这种痛苦。]]></entry>
+<entry id="philomath+str_bark_hp_selflow"><![CDATA[我已经走了这么远……如此努力地向前推进…]]></entry>
+<entry id="philomath+str_bark_hp_selflow"><![CDATA[在死亡后……我还会做梦吗?]]></entry>
+
+<entry id="philomath+str_bark_hp_selfhigh"><![CDATA[没什么好怕的，是吧?]]></entry>
+<entry id="philomath+str_bark_hp_selfhigh"><![CDATA[没有盔甲链，我做得很好。]]></entry>
+<entry id="philomath+str_bark_hp_selfhigh"><![CDATA[他们还说我穿得太随便。]]></entry>
+
+<entry id="philomath+str_bark_stress_selflow"><![CDATA[不是希望太大，但事情进展得很顺利。]]></entry>
+<entry id="philomath+str_bark_stress_selflow"><![CDATA[我想情况可能会更糟。]]></entry>
+<entry id="philomath+str_bark_stress_selflow"><![CDATA[现在头脑很清醒。我感觉很好。]]></entry>
+
+<entry id="philomath+str_bark_stress_selfhigh"><![CDATA[我感觉它在对我说话……]]></entry>
+<entry id="philomath+str_bark_stress_selfhigh"><![CDATA[我的心……就像发痒一样…]]></entry>
+<entry id="philomath+str_bark_stress_selfhigh"><![CDATA[它想追上我……]]></entry>
+
+<entry id="philomath+str_bark_party_great_condition"><![CDATA[对我们来说，情况肯定会更糟。]]></entry>
+<entry id="philomath+str_bark_party_great_condition"><![CDATA[这并不是我们所处的糟糕状态。]]></entry>
+<entry id="philomath+str_bark_party_great_condition"><![CDATA[也许我甚至会保持清醒。]]></entry>
+
+<entry id="philomath+str_bark_party_poor_condition"><![CDATA[这些表单…失败了。]]></entry>
+<entry id="philomath+str_bark_party_poor_condition"><![CDATA[这张表格压不下去。]]></entry>
+<entry id="philomath+str_bark_party_poor_condition"><![CDATA[是我们做过头了吗?]]></entry>
+
+<entry id="philomath+str_bark_firewood_low"><![CDATA[既不是火种也不是木材……]]></entry>
+<entry id="philomath+str_bark_firewood_low"><![CDATA[没有更多的火……应该多穿点的。]]></entry>
+<entry id="philomath+str_bark_firewood_low"><![CDATA[我们最好尽快在这里完成交易。]]></entry>
+
+<entry id="philomath+str_bark_provisions_low"><![CDATA[没剩多少食物了……你为什么不多带点?]]></entry>
+<entry id="philomath+str_bark_provisions_low"><![CDATA[这... 我…我饿了。]]></entry>
+<entry id="philomath+str_bark_provisions_low"><![CDATA[肚子这么空，我怎么能保持清醒呢?]]></entry>
+
+<entry id="philomath+str_bark_provisions_high"><![CDATA[你给我们备足了货。我感激你。]]></entry>
+<entry id="philomath+str_bark_provisions_high"><![CDATA[如果我们经常这样吃，我的衣服就穿不下了。]]></entry>
+<entry id="philomath+str_bark_provisions_high"><![CDATA[饱餐一顿，精神集中。]]></entry>
+
+<entry id="philomath+str_bark_firewood_high"><![CDATA[我不知道我们中间还有个伐木工。]]></entry>
+<entry id="philomath+str_bark_firewood_high"><![CDATA[火焰不缺燃料。]]></entry>
+
+<entry id="philomath+str_bark_companionship"><![CDATA[你不是我真正想要的团队…但我很感激。]]></entry>
+<entry id="philomath+str_bark_companionship"><![CDATA[我很怀疑，但你们都足够了。]]></entry>
+
+<entry id="philomath+str_stagecoach_idle"><![CDATA[这是它…在那个该死的预感里。]]></entry>
+<entry id="philomath+str_stagecoach_idle"><![CDATA[所以那个幻想是真的……]]></entry>
+<entry id="philomath+str_stagecoach_idle"><![CDATA[于是我故意走进它的胃里。]]></entry>
+
+<entry id="philomath+str_stagecoach_roster_full_rejection"><![CDATA[在那些房子里有点挤…]]></entry>
+
+<entry id="philomath+str_quest_too_hard"><![CDATA[我知道自己的极限。请不要逼我!]]></entry>
+<entry id="philomath+str_quest_too_hard"><![CDATA[我是个能干的女人，但还没那么能干!]]></entry>
+<entry id="philomath+str_quest_too_hard"><![CDATA[肯定会有其他人更有资格?]]></entry>
+<entry id="philomath+str_quest_too_hard"><![CDATA[我带着生存的希望来到这里!]]></entry>
+
+<entry id="philomath+str_quest_too_easy"><![CDATA[这么低级的任务，我没有什么可学的。]]></entry>
+<entry id="philomath+str_quest_too_easy"><![CDATA[你把我看得太低了。]]></entry>
+<entry id="philomath+str_quest_too_easy"><![CDATA[那里没有什么可以让我学习的了。]]></entry>
+<entry id="philomath+str_quest_too_easy"><![CDATA[我不会从这个微不足道的任务中得到任何东西。]]></entry>
+
+<entry id="philomath+str_bark_curiobad"><![CDATA[我怎么能这么容易上当呢?]]></entry>
+<entry id="philomath+str_bark_curiobad"><![CDATA[我什么时候这么容易上当了?]]></entry>
+<entry id="philomath+str_bark_curiobad"><![CDATA[我怎么能这么容易上当呢?]]></entry>
+<entry id="philomath+str_bark_curiogood"><![CDATA[多么有趣的。]]></entry>
+<entry id="philomath+str_bark_curiogood"><![CDATA[绝对值得调查。]]></entry>
+<entry id="philomath+str_bark_curiogood"><![CDATA[只是太棒了!]]></entry>
+<entry id="philomath+str_bark_curiomeh"><![CDATA[真是浪费我的时间……]]></entry>
+<entry id="philomath+str_bark_curiomeh"><![CDATA[多么乏味。]]></entry>
+<entry id="philomath+str_bark_curiomeh"><![CDATA[没有一点知识可以寻找。]]></entry>
+
+
+<entry id="philomath+str_bark_cerebral_numbing"><![CDATA[你看起来紧张。我会软化你的思想。]]></entry>
+<entry id="philomath+str_bark_cerebral_numbing"><![CDATA[放松点——没关系，我来帮你做。]]></entry>
+
+<entry id="philomath+str_bark_eldritch_restoration"><![CDATA[停止你的哭哭啼啼。这会让你恢复健康的。]]></entry>
+<entry id="philomath+str_bark_eldritch_restoration"><![CDATA[不知疲倦的研究教会了我这个技巧。]]></entry>
+
+<entry id="philomath+str_bark_criticism"><![CDATA[你还有提高的空间。但我相信你会的。]]></entry>
+<entry id="philomath+str_bark_criticism"><![CDATA[你可以做得更好。你有这个能力。]]></entry>
+
+
+<entry id="philomath+str_bark_increasingstress"><![CDATA[失去焦点……]]></entry>
+<entry id="philomath+str_bark_increasingstress"><![CDATA[它是说话。]]></entry>
+<entry id="philomath+str_bark_increasingstress"><![CDATA[头好痛……]]></entry>
+<entry id="philomath+str_bark_increasingstress"><![CDATA[我必须肩负起这个重担……]]></entry>
+<entry id="philomath+str_bark_increasingstress"><![CDATA[*紧张的呼吸*]]></entry>
+<entry id="philomath+str_bark_increasingstress"><![CDATA[…我听到它……]]></entry>
+<entry id="philomath+str_bark_increasingstress"><![CDATA[我是——这样的，它——我……]]></entry>
+<entry id="philomath+str_bark_increasingstress"><![CDATA[得控制一下…]]></entry>
+<entry id="philomath+str_bark_increasingstress"><![CDATA[*发抖*]]></entry>
+<entry id="philomath+str_bark_increasingstress"><![CDATA[不能……呼吸……]]></entry>
+<entry id="philomath+str_bark_increasingstress"><![CDATA[需要……把它在一起…]]></entry>
+
+<entry id="philomath+str_bark_deathsdoor"><![CDATA[我看到了门槛…]]></entry>
+<entry id="philomath+str_bark_deathsdoor"><![CDATA[我看到了门槛…]]></entry>
+<entry id="philomath+str_bark_deathsdoor"><![CDATA[深渊向我敞开…]]></entry>
+<entry id="philomath+str_bark_deathsdoor"><![CDATA[深渊向我敞开…]]></entry>
+<entry id="philomath+str_bark_deathsdoor"><![CDATA[一切都变黑了……]]></entry>
+<entry id="philomath+str_bark_deathsdoor"><![CDATA[一切都变黑了……]]></entry>
+<entry id="philomath+str_bark_deathsdoor"><![CDATA[我听到它在说话……帮帮我!]]></entry>
+<entry id="philomath+str_bark_deathsdoor"><![CDATA[我听到它在说话……帮帮我!]]></entry>
+<entry id="philomath+str_bark_deathsdoor"><![CDATA[不，求你了，我必须再见到她!]]></entry>
+
+<entry id="philomath+str_bark_deathsdoor_ally"><![CDATA[别离开我，我在利用你!]]></entry>
+<entry id="philomath+str_bark_deathsdoor_ally"><![CDATA[别让它把你带走!]]></entry>
+<entry id="philomath+str_bark_deathsdoor_ally"><![CDATA[今天不要摆脱你的尘世烦恼。]]></entry>
+
+<entry id="philomath+str_bark_deathsdoorsurvive_ally"><![CDATA[站起来!你还是有用的。]]></entry>
+<entry id="philomath+str_bark_deathsdoorsurvive_ally"><![CDATA[继续工作。你仍然有目标。]]></entry>
+<entry id="philomath+str_bark_deathsdoorsurvive_ally"><![CDATA[你已经好了。]]></entry>
+
+<entry id="philomath+str_bark_deathsdoorsurvive"><![CDATA[它不需要我。我拒绝!]]></entry>
+<entry id="philomath+str_bark_deathsdoorsurvive"><![CDATA[我会活下去，让我的心灵得到修复。]]></entry>
+<entry id="philomath+str_bark_deathsdoorsurvive"><![CDATA[除非诅咒被打破!]]></entry>
+
+<entry id="philomathstr_bark_increasingstress"><![CDATA[这些邪恶的想法正在增加……]]></entry>
+<entry id="philomathstr_bark_increasingstress"><![CDATA[我心里紧张……]]></entry>
+<entry id="philomathstr_bark_increasingstress"><![CDATA[我的头……使它停止!]]></entry>
+<entry id="philomathstr_bark_increasingstress"><![CDATA[啊啊!这种头痛…!]]></entry>
+
+<entry id="philomath+str_bark_startmoving"><![CDATA[继续工作。诅咒不会自动解除。]]></entry>
+<entry id="philomath+str_bark_startmoving"><![CDATA[我有一颗拯救的心。一个人前进吧。]]></entry>
+<entry id="philomath+str_bark_startmoving"><![CDATA[如果我们不前进，这一天就太长了。]]></entry>
+
+
+<entry id="philomath+str_bark_stress_camp_consumed"><![CDATA[你们这些忘恩负义的人根本不懂睡觉意味着什么。]]></entry>
+<entry id="philomath+str_bark_stress_camp_consumed"><![CDATA[继续,休息。这是你的奢侈。]]></entry>
+<entry id="philomath+str_bark_stress_camp_consumed"><![CDATA[这种形式可能不会停止。]]></entry>
+
+<entry id="philomath+str_block_camping_skill_target_consumed"><![CDATA[它不能被篡改。]]></entry>
+
+<entry id="philomath+str_block_camping_meal_consumed"><![CDATA[这种形式不需要营养。]]></entry>
+
+<entry id="philomath+str_change_pos_fwd_consumed"><![CDATA[不要再妨碍这个形体了!]]></entry>
+
+
+<entry id="philomath+str_monster_user_selected_targets_kill_pill"><![CDATA[我的幻想…实现了……]]></entry>
+<entry id="philomath+str_monster_user_selected_targets_kill_pill"><![CDATA[我的幻想…实现了……]]></entry>
+<entry id="philomath+str_monster_user_selected_targets_kill_pill"><![CDATA[我的幻想…实现了……]]></entry>
+<entry id="philomath+str_monster_user_selected_targets_kill_pill"><![CDATA[我的幻想…实现了……]]></entry>
+<entry id="philomath+str_monster_user_selected_targets_kill_pill"><![CDATA[如果我能见她最后一面…]]></entry>
+
+
+<entry id="philomath+str_monster_attack_yurei_free"><![CDATA[我是否应该如此幸运地遇到同样的命运……]]></entry>
+<entry id="philomath+str_monster_attack_yurei_free"><![CDATA[我羡慕她的宁静……]]></entry>
+
+<entry id="philomath+damsel_death"><![CDATA[不，我睡着了吗?!这不可能，这不可能是真的!]]></entry>
+
+<entry id="philomath+React_To_Kill_By_Fan_Favourite"><![CDATA[现在*你*值得进一步学习!]]></entry>
+<entry id="philomath+React_To_Kill_By_Fan_Favourite"><![CDATA[我可以整晚看这个!]]></entry>
+
+<entry id="philomath+str_control_before_turn_siren"><![CDATA[珍 …珍妮特?]]></entry>
+<entry id="philomath+str_control_before_turn_siren"><![CDATA[如此美丽……]]></entry>
+<entry id="philomath+str_control_before_turn_siren"><![CDATA[如此美丽……]]></entry>
+<entry id="philomath+str_control_before_turn_siren"><![CDATA[如此美丽……]]></entry>
+<entry id="philomath+str_control_before_turn_siren"><![CDATA[如此美丽……]]></entry>
+<entry id="philomath+str_control_before_turn_siren"><![CDATA[你……爱我吗?]]></entry>
+<entry id="philomath+str_control_before_turn_siren"><![CDATA[你……爱我吗?]]></entry>
+<entry id="philomath+str_control_before_turn_siren"><![CDATA[你……爱我吗?]]></entry>
+<entry id="philomath+str_control_before_turn_siren"><![CDATA[你……爱我吗?]]></entry>
+<entry id="philomath+str_control_return_siren"><![CDATA[它是……一场梦吗?]]></entry>
+<entry id="philomath+str_control_return_siren"><![CDATA[我不明白我是怎么了!]]></entry>
+
+<entry id="philomath+str_prisoner_damage_drowned_anchored"><![CDATA[它在带走我，它在带走我!]]></entry>
+<entry id="philomath+str_prisoner_damage_drowned_anchored"><![CDATA[帮我解开这些锁链!]]></entry>
+<entry id="philomath+str_prisoner_damage_drowned_anchored"><![CDATA[它想带走我，救命!]]></entry>
+<entry id="philomath+str_prisoner_damage_drowned_anchored"><![CDATA[锁链要把我压死了!]]></entry>
+
+<entry id="philomath+str_monster_attack_unholy_smite"><![CDATA[为什么我能听到它的声音?]]></entry>
+<entry id="philomath+str_monster_attack_unholy_smite"><![CDATA[我是如此堕落!]]></entry>
+
+<entry id="philomath+str_prisoner_damage_pyre_full"><![CDATA[我宁愿被带走也不愿在这里被烧死!]]></entry>
+<entry id="philomath+str_prisoner_damage_pyre_full"><![CDATA[*绝望的哀嚎*]]></entry>
+<entry id="philomath+str_prisoner_damage_pyre_full"><![CDATA[消化我,生物!把我弄出去!]]></entry>
+<entry id="philomath+str_prisoner_damage_pyre_full"><![CDATA[*被烟呛到*]]></entry>
+
+<entry id="philomath+str_quirk_description_disease_vampire_blood_lust"><![CDATA[血的声音更响亮!]]></entry>
+<entry id="philomath+str_quirk_description_disease_vampire_crave"><![CDATA[所以渴…]]></entry>
+<entry id="philomath+str_quirk_description_disease_vampire_passive"><![CDATA[这饥饿…这种力量……]]></entry>
+<entry id="philomath+str_quirk_description_disease_vampire_wasting"><![CDATA[我感觉晕……需要血液。宝血……]]></entry>
+
+<entry id="philomath+str_random_command_disease_vampire_blood_lust"><![CDATA[血说话了!]]></entry>
+<entry id="philomath+str_random_command_disease_vampire_blood_lust"><![CDATA[我血管里的力量!]]></entry>
+<entry id="philomath+str_random_command_disease_vampire_blood_lust"><![CDATA[所以快乐!需要控制!]]></entry>
+
+<entry id="philomath+str_attack_self_disease_vampire_wasting"><![CDATA[这被药物污染的血液足够了!]]></entry>
+<entry id="philomath+str_attack_self_disease_vampire_wasting"><![CDATA[它阻止不了我!我必须喝!]]></entry>
+<entry id="philomath+str_attack_self_disease_vampire_wasting"><![CDATA[我需要它…最甜蜜的药…]]></entry>
+
+<entry id="philomath+str_block_move_disease_vampire_crave"><![CDATA[除非我的需求得到满足!]]></entry>
+<entry id="philomath+str_block_move_disease_vampire_crave"><![CDATA[我的身体必须感受血液的快乐!]]></entry>
+<entry id="philomath+str_block_move_disease_vampire_crave"><![CDATA[你却不给我那珍贵的红色甘露!]]></entry>
+
+<entry id="philomath+trigger_curio_quirk_disease_vampire_passive"><![CDATA[在这儿，一定在这儿!]]></entry>
+<entry id="philomath+trigger_curio_quirk_disease_vampire_crave"><![CDATA[更多…更多…]]></entry>
+<entry id="philomath+trigger_curio_quirk_disease_vampire_wasting"><![CDATA[这里肯定藏着血酿，拜托!]]></entry>
+
+<entry id="philomath+str_stress_heal_self_disease_vampire_blood_lust"><![CDATA[如此的不安宁!如此可怕!]]></entry>
+<entry id="philomath+str_stress_heal_self_disease_vampire_blood_lust"><![CDATA[如此的不安宁!如此可怕!]]></entry>
+<entry id="philomath+str_stress_heal_self_disease_vampire_blood_lust"><![CDATA[如此的不安宁!如此可怕!]]></entry>
+<entry id="philomath+str_stress_heal_self_disease_vampire_blood_lust"><![CDATA[我可以永远保持清醒!]]></entry>
+<entry id="philomath+str_stress_heal_self_disease_vampire_blood_lust"><![CDATA[我可以永远保持清醒!]]></entry>
+<entry id="philomath+str_stress_heal_self_disease_vampire_blood_lust"><![CDATA[我可以永远保持清醒!]]></entry>
+<entry id="philomath+str_stress_heal_self_disease_vampire_blood_lust"><![CDATA[我的身体感觉好棒!]]></entry>
+<entry id="philomath+str_stress_heal_self_disease_vampire_blood_lust"><![CDATA[我的身体感觉好棒!]]></entry>
+<entry id="philomath+str_stress_heal_self_disease_vampire_blood_lust"><![CDATA[我的身体感觉好棒!]]></entry>
+<entry id="philomath+str_stress_heal_self_disease_vampire_blood_lust"><![CDATA[要是她能和我一起感受就好了!]]></entry>
+
+
+<entry id="philomath+str_wave_spawn_mash"><![CDATA[我睡着了吗?这是怎么回事?!]]></entry>
+<entry id="philomath+str_wave_spawn_mash"><![CDATA[难道没有尽头吗?]]></entry>
+<entry id="philomath+str_wave_curio_room"><![CDATA[我需要喘口气……]]></entry>
+<entry id="philomath+str_wave_curio_room"><![CDATA[这里看起来很平静……最后。]]></entry>
+<entry id="philomath+str_wave_dungeon_weald"><![CDATA[一片森林?我们是如何…?]]></entry>
+<entry id="philomath+str_wave_dungeon_weald"><![CDATA[等等，我们怎么从农场过来的?]]></entry>
+<entry id="philomath+str_wave_dungeon_warrens"><![CDATA[这气味…我宁愿回到腐烂的庄稼里!]]></entry>
+<entry id="philomath+str_wave_dungeon_warrens"><![CDATA[怎么在这鬼地方航行?!]]></entry>
+<entry id="philomath+str_wave_dungeon_crypts"><![CDATA[这废墟…我以前踩过吗?]]></entry>
+<entry id="philomath+str_wave_dungeon_crypts"><![CDATA[无尽墓穴中无尽的石棺……]]></entry>
+<entry id="philomath+str_wave_dungeon_cove"><![CDATA[这些潮起潮落是同时发生的……]]></entry>
+<entry id="philomath+str_wave_dungeon_cove"><![CDATA[这些洞穴……是不可能的!]]></entry>
+<entry id="philomath+str_wave_dungeon_farm"><![CDATA[这片土地。。。熟悉，却又陌生。 ]]></entry>
+<entry id="philomath+str_wave_dungeon_farm"><![CDATA[离现实很近，却又那么遥远……]]></entry>
+<entry id="philomath+str_boss_miller_sadness"><![CDATA[他的悲伤…他真的记得吗?]]></entry>
+<entry id="philomath+str_boss_miller_sadness"><![CDATA[这个人还没有完全消失吗?]]></entry>
+<entry id="philomath+str_wave_dungeon_darkestdungeon"><![CDATA[我是……首页]]></entry>
+<entry id="philomath+str_wave_dungeon_town"><![CDATA[这些街道…他们不是…]]></entry>
+<entry id="philomath+str_wave_dungeon_town"><![CDATA[我们什么时候回来的?我们吗?]]></entry>
+
+
+<entry id="str_inventory_title_trinketsentry_serum"><![CDATA[免疫血清]]></entry>
+<entry id="str_inventory_title_trinketnerve_tamer"><![CDATA[“7号”神经药物]]></entry>
+<entry id="str_inventory_title_trinketforesight_tonic"><![CDATA[远见补剂]]></entry>
+<entry id="str_inventory_title_trinketmood_lozenge"><![CDATA[情绪含片]]></entry>
+<entry id="str_inventory_title_trinketthrilling_tablets"><![CDATA[惊险药片]]></entry>
+
+<entry id="str_inventory_title_trinketbook_of_no_language"><![CDATA[无言之书]]></entry>
+<entry id="str_inventory_title_trinketdrugged_transfusion"><![CDATA[麻醉药]]></entry>
+
+<entry id="str_inventory_title_trinketmoras_head"><![CDATA[莫拉的头]]></entry>
+
+<entry id="str_inventory_title_trinketcosmic_additive"><![CDATA[宇宙添加剂]]></entry>
+
+<entry id="str_inventory_title_trinketgakujutsu_tanto"><![CDATA[东洋短刀]]></entry>
+
+<entry id="buff_stat_tooltip_upgrade_discount_heartattack_heal_tooltip"><![CDATA[+100%% 心力衰竭 {colour_start|stress}压力{colour_end} 治疗]]></entry>
+
+
+<entry id="buff_stat_tooltip_upgrade_discount_sentry_serum_tooltip"><![CDATA["可能会出现手部颤抖和眼睛疲劳"]]></entry>
+
+<entry id="buff_stat_tooltip_upgrade_discount_nerve_tamer_tooltip"><![CDATA["可能导致麻木和身体潮热"]]></entry>
+
+<entry id="buff_stat_tooltip_upgrade_discount_foresight_tonic_tooltip"><![CDATA["视力的准确性不能保证"]]></entry>
+
+<entry id="buff_stat_tooltip_upgrade_discount_mood_tooltip_horror"><![CDATA[-20%% {colour_start|stress}惊恐{colour_end} 伤害]]></entry>
+<entry id="buff_stat_tooltip_upgrade_discount_mood_tooltip_1"><![CDATA["改善人际关系的行为."]]></entry>
+<entry id="buff_stat_tooltip_upgrade_discount_mood_tooltip_2"><![CDATA[(行为变化可能会有所不同.)]]></entry>
+
+<entry id="buff_stat_tooltip_upgrade_discount_thrilling_tablets_tooltip_1"><![CDATA["一片就通宵"]]></entry>
+<entry id="buff_stat_tooltip_upgrade_discount_thrilling_tablets_tooltip_2"><![CDATA["最大限度地提高耐力和性欲"]]></entry>
+
+<entry id="buff_stat_tooltip_upgrade_discount_cosmic_additive_tooltip"><![CDATA["轻微的幻觉是完全正常的"]]></entry>
+<entry id="buff_stat_tooltip_upgrade_discount_tanto_tooltip"><![CDATA[裁纸刀：+100%%穿甲 无视守护]]></entry>
+
+<entry id="buff_rule_data_tooltip_page_cutter"><![CDATA[裁纸刀]]></entry>
+<entry id="buff_rule_data_tooltip_spectral"><![CDATA[妖怪]]></entry>
+
+
+
+<entry id="str_inventory_set_title_cc_philomath"><![CDATA["让我的心再次平静下来…"]]></entry>
+
+<entry id="buff_rule_data_tooltip_somnium"><![CDATA[梦]]></entry>
+<entry id="buff_stat_tooltip_upgrade_discount_philo_camping_tooltip"><![CDATA[{colour_start|mark}技能将在恶梦升级后可用。{colour_end}]]></entry>
+
+
+<entry id="combat_skill_name_philomath_head_trauma"><![CDATA[重创头部]]></entry>
+<entry id="combat_skill_name_philomath_page_cutter"><![CDATA[裁纸刀]]></entry>
+<entry id="combat_skill_name_philomath_sunder"><![CDATA[分离肉体]]></entry>
+<entry id="combat_skill_name_philomath_breakdown"><![CDATA[解体打击]]></entry>
+<entry id="combat_skill_name_philomath_eldritch_safeguard"><![CDATA[可畏防护]]></entry>
+<entry id="combat_skill_name_philomath_absorbent_mind"><![CDATA[吸收心智]]></entry>
+<entry id="combat_skill_name_philomath_malevolent_pact"><![CDATA[恶意契约]]></entry>
+
+<entry id="upgrade_tree_name_philomath.head_trauma"><![CDATA[重创头部]]></entry>
+<entry id="upgrade_tree_name_philomath.page_cutter"><![CDATA[裁纸刀]]></entry>
+<entry id="upgrade_tree_name_philomath.sunder"><![CDATA[分离肉体]]></entry>
+<entry id="upgrade_tree_name_philomath.breakdown"><![CDATA[解体打击]]></entry>
+<entry id="upgrade_tree_name_philomath.eldritch_safeguard"><![CDATA[可畏防护]]></entry>
+<entry id="upgrade_tree_name_philomath.absorbent_mind"><![CDATA[吸收心智]]></entry>
+<entry id="upgrade_tree_name_philomath.malevolent_pact"><![CDATA[恶意契约]]></entry>
+
+<entry id="combat_skill_name_philomath_move"><![CDATA[移动]]></entry>
+
+<entry id="buff_stat_tooltip_upgrade_discount_philo_breakdown_tooltip"><![CDATA[清除{colour_start|riposte}反击{colour_end}]]></entry>
+
+<entry id="effect_tooltip_steal_stress_dot"><![CDATA[转移{colour_start|stress}惊恐{colour_end}]]></entry>
+
+<entry id="effect_tooltip_clear_stress_dot"><![CDATA[清除{colour_start|stress}惊恐{colour_end}]]></entry>
+
+
+<entry id="buff_stat_tooltip_upgrade_discount_philo_safeguard_target_tooltip"><![CDATA[标记:]]></entry>
+<entry id="buff_stat_tooltip_upgrade_discount_philo_safeguard_block_tooltip"><![CDATA[2次 {colour_start|guard}护体隔挡{colour_end}]]></entry>
+<entry id="buff_stat_tooltip_upgrade_discount_philo_safeguard_guard_tooltip"><![CDATA[强制被友方 {colour_start|guard}守护{colour_end}]]></entry>
+<entry id="buff_stat_tooltip_upgrade_discount_philo_safeguard_target_horror_tooltip"><![CDATA[{colour_start|stress}压力{colour_end} +6/回合 持续 3 回合]]></entry>
+<entry id="buff_stat_tooltip_upgrade_discount_philo_safeguard_buff_tooltip_1"><![CDATA[+15%% {colour_start|bleed}流血{colour_end} / {colour_start|blight}腐蚀{colour_end} 抗性 当守护时]]></entry>
+<entry id="buff_stat_tooltip_upgrade_discount_philo_safeguard_buff_tooltip_2"><![CDATA[+20%% {colour_start|bleed}流血{colour_end} / {colour_start|blight}腐蚀{colour_end} 抗性 当守护时]]></entry>
+<entry id="buff_stat_tooltip_upgrade_discount_philo_safeguard_buff_tooltip_3"><![CDATA[+25%% {colour_start|bleed}流血{colour_end} / {colour_start|blight}腐蚀{colour_end} 抗性 当守护时]]></entry>
+<entry id="buff_stat_tooltip_upgrade_discount_philo_safeguard_buff_tooltip_4"><![CDATA[+30%% {colour_start|bleed}流血{colour_end} / {colour_start|blight}腐蚀{colour_end} 抗性 当守护时]]></entry>
+<entry id="buff_stat_tooltip_upgrade_discount_philo_safeguard_buff_tooltip_5"><![CDATA[+35%% {colour_start|bleed}流血{colour_end} / {colour_start|blight}腐蚀{colour_end} 抗性 当守护时]]></entry>
+
+<entry id="buff_stat_tooltip_upgrade_discount_philo_safeguard_other_tooltip"><![CDATA[其他英雄:]]></entry>
+<entry id="buff_stat_tooltip_upgrade_discount_philo_safeguard_other_horror_tooltip"><![CDATA[{colour_start|stress}压力{colour_end} +4/每回合 持续3回合]]></entry>
+
+<entry id="buff_stat_tooltip_upgrade_discount_philo_safeguard_self_tooltip"><![CDATA[自身:]]></entry>
+<entry id="buff_stat_tooltip_upgrade_discount_philo_safeguard_stress_tooltip_1"><![CDATA[{colour_start|stress}压力{colour_end} -4]]></entry>
+<entry id="buff_stat_tooltip_upgrade_discount_philo_safeguard_stress_tooltip_2"><![CDATA[{colour_start|stress}压力{colour_end} -5]]></entry>
+<entry id="buff_stat_tooltip_upgrade_discount_philo_safeguard_stress_tooltip_3"><![CDATA[{colour_start|stress}压力{colour_end} -6]]></entry>
+<entry id="buff_stat_tooltip_upgrade_discount_philo_safeguard_stress_tooltip_4"><![CDATA[{colour_start|stress}压力{colour_end} -7]]></entry>
+<entry id="buff_stat_tooltip_upgrade_discount_philo_safeguard_stress_tooltip_5"><![CDATA[{colour_start|stress}压力{colour_end} -8]]></entry>
+
+
+<entry id="camping_skill_name_cerebral_numbing"><![CDATA[大脑麻木]]></entry>
+<entry id="camping_skill_name_eldritch_restoration"><![CDATA[禁忌治疗]]></entry>
+<entry id="camping_skill_name_criticism"><![CDATA[批评艺术]]></entry>
+<entry id="camping_skill_name_unburden_mind"><![CDATA[发散思维]]></entry>
+<entry id="camping_skill_name_confront_oblivion"><![CDATA[面对遗忘]]></entry>
+<entry id="camping_skill_name_unsafe_dosage"><![CDATA[致死剂量]]></entry>
+<entry id="camping_skill_name_sleep_is_coming"><![CDATA[睡梦将至]]></entry>
+
+<entry id="str_bark_unburden_mind"><![CDATA[这些想法背叛了你。我要把它们擦掉……]]></entry>
+<entry id="str_bark_unburden_mind"><![CDATA[把沉重的思考留给我吧。]]></entry>
+<entry id="str_bark_unburden_mind"><![CDATA[你脑子里的那些话不值得你为之烦恼。]]></entry>
+
+<entry id="str_bark_confront_oblivion"><![CDATA[你已经看到结局了。还有什么好害怕的?]]></entry>
+<entry id="str_bark_confront_oblivion"><![CDATA[不要害怕那个深渊。我们最终都会加入的……]]></entry>
+<entry id="str_bark_confront_oblivion"><![CDATA[不要担心你的死亡。这是无关紧要的。]]></entry>
+
+<entry id="str_bark_unsafe_dosage"><![CDATA[任何东西……请尽一切可能帮助我…]]></entry>
+<entry id="str_bark_unsafe_dosage"><![CDATA[其中一个最终一定会帮到我。]]></entry>
+<entry id="str_bark_unsafe_dosage"><![CDATA[就一小口。一两个。或者五个。。。]]></entry>
+<entry id="str_bark_unsafe_dosage"><![CDATA[我早就不担心副作用了。]]></entry>
+<entry id="str_bark_unsafe_dosage"><![CDATA[这不是解决办法，但暂时可以。]]></entry>
+<entry id="str_bark_unsafe_dosage"><![CDATA[如此可怕的味觉解脱……]]></entry>
+<entry id="str_bark_unsafe_dosage"><![CDATA[这些不应该做出“太”糟糕的反应……我认为。]]></entry>
+
+<entry id="str_bark_sleep_is_coming"><![CDATA[我曾面对过这些恐怖。我将承受。]]></entry>
+<entry id="str_bark_sleep_is_coming"><![CDATA[他们来了…我准备好了。]]></entry>
+<entry id="str_bark_sleep_is_coming"><![CDATA[我准备好了。我准备好了。我准备好了。]]></entry>
+
+
+<entry id="philomath_weapon_0"><![CDATA[禁忌索引：卷一]]></entry>
+<entry id="philomath_weapon_1"><![CDATA[恶魔目录：二部曲]]></entry>
+<entry id="philomath_weapon_2"><![CDATA[深渊图集：图书三]]></entry>
+<entry id="philomath_weapon_3"><![CDATA[深渊日志（4/5）]]></entry>
+<entry id="philomath_weapon_4"><![CDATA["第五部黑色手抄本"]]></entry>
+<entry id="upgrade_tree_name_philomath.weapon"><![CDATA[切纸刀和书]]></entry>
+
+<entry id="philomath_armour_0"><![CDATA[入门制服]]></entry>
+<entry id="philomath_armour_1"><![CDATA[精致制服]]></entry>
+<entry id="philomath_armour_2"><![CDATA[进阶制服]]></entry>
+<entry id="philomath_armour_3"><![CDATA[高级制服]]></entry>
+<entry id="philomath_armour_4"><![CDATA["研究生"]]></entry>
+<entry id="upgrade_tree_name_philomath.armour"><![CDATA[学校制服]]></entry>
+
+<entry id="action_verbose_body_guild_philomath"><![CDATA[一位年轻的大学女子，其睡眠时间造成了一生的折磨。 她对知识的追求如此着迷，以至于没有文物或文学不值得检查，即使是那些被认为具有恶意性质的文学也不会不值得检查。 她的调查使她的脑海深受夜惊所困扰，以至于使他们对她表现出来并造成严重的身体伤害。 她正在寻找任何可以抚慰自己心胸的东西。 补品，药水甚至毒药，如果他们声称要帮助的话，那么她只能通过完全避免睡眠来逃避这些恐怖。 一项只能持续这么长时间的壮举... ]]></entry>
+<entry id="action_verbose_body_blacksmith_philomath"><![CDATA[禁忌学者的思想从书本和书本中汲取力量，将自己的意志施加给受害者。 如果这些能力不足以满足要求，则可以使用一把手术刀锋利的切纸刀来派遣过度自信的侵略者。]]></entry>
+<entry id="action_verbose_body_camping_trainer_philomath"><![CDATA[专注的思想可能比锻炼身体更重要。 竭尽全力可以恢复或伤害周围的人，或者她可能依靠个人提供的实验性和未经测试的药物。]]></entry>
+
+
+<entry id="party_name_philo1"><![CDATA[联谊会]]></entry>
+<entry id="party_name_philo2"><![CDATA[辍学]]></entry>
+<entry id="party_name_philo3"><![CDATA[睡美人]]></entry>
+<entry id="party_name_philo4"><![CDATA[科学项目 ]]></entry>
+<entry id="party_name_philo5"><![CDATA[成功服饰]]></entry>
+<entry id="party_name_philo4"><![CDATA[科学项目]]></entry>
+
+
+<entry id="town_event_title_first_philomath"><![CDATA[行走的噩梦]]></entry>
+<entry id="town_event_description_first_philomath"><![CDATA[今天，一名年轻女子进入小镇，当地居民称，当她靠近时，他们感到强烈的恐惧。建议居民暂时避开图书馆。]]></entry>
+
+<entry id="town_event_title_bonus_recruit_philomath"><![CDATA[出国留学]]></entry>
+<entry id="town_event_description_bonus_recruit_philomath"><![CDATA[大学里的智者们来到这里寻找困扰我们卑微的村庄的恐怖。居民们表示，她们在场时感到恐惧和绝望，他们非常希望这些年轻女子能很快离开。]]></entry>
+
+<entry id="town_event_title_idle_resolve_level_philomath"><![CDATA[失去了知识]]></entry>
+<entry id="town_event_description_idle_resolve_level_philomath"><![CDATA[从古老的废墟中又找到了一批新的阅读材料。特别敏锐的求知者们声称第一次阅读超过了公众。]]></entry>
+
+<entry id="philomath+str_roster_list_high_stress_bark"><![CDATA[它在我的脑海里爬行!这很伤我的心!]]></entry>
+<entry id="philomath+str_roster_list_high_stress_bark"><![CDATA[窃窃私语不会停止，不会停止!]]></entry>
+<entry id="philomath+str_roster_list_high_stress_bark"><![CDATA[那东西要把我带走了!]]></entry>
+<entry id="philomath+str_roster_list_high_stress_bark"><![CDATA[Pflught'tith gahrlfr mnemnt'dhahl，出现。起来，对不起出现！]]></entry>
+<entry id="philomath+str_roster_list_high_stress_bark"><![CDATA[继续……采取这种形式……相信我吧。]]></entry>
+
+
+<entry id="philomath+str_bar_rejection"><![CDATA[我会晕过去的。风险太大。]]></entry>
+<entry id="philomath+str_bar_rejection"><![CDATA[我体内有药物，酒可能是致命的。]]></entry>
+<entry id="philomath+str_bar_rejection"><![CDATA[我更喜欢保持我的智力完整。]]></entry>
+
+<entry id="philomath+str_override_invalid_rejection"><![CDATA[我会晕过去的。风险太大。]]></entry>
+<entry id="philomath+str_override_invalid_rejection"><![CDATA[我体内有药物，酒可能是致命的。]]></entry>
+<entry id="philomath+str_override_invalid_rejection"><![CDATA[我更喜欢保持我的智力完整。]]></entry>
+
+
+<entry id="philomath+str_treatment_committed"><![CDATA[如果你有问题，我已经……,涉足自我药疗。]]></entry>
+<entry id="philomath+str_treatment_committed"><![CDATA[我在找一个特定的瓶子……]]></entry>
+<entry id="philomath+str_treatment_committed"><![CDATA[我可以看一下你们的目录吗?我有一些比较喜欢的治疗方法。]]></entry>
+<entry id="philomath+str_treatment_committed"><![CDATA[你是哪所大学毕业的?…你还没有吗?]]></entry>
+<entry id="philomath+str_treatment_committed"><![CDATA[这里的"医生"一词用得太随便了吧。]]></entry>
+
+<entry id="philomath+str_disease_treatment_committed"><![CDATA[我知道一种治疗方法也许对你有用]]></entry>
+<entry id="philomath+str_disease_treatment_committed"><![CDATA[我很擅长自我治疗。]]></entry>
+<entry id="philomath+str_disease_treatment_committed"><![CDATA[别管那些水蛭了，它们治不了这种病。]]></entry>
+<entry id="philomath+str_disease_treatment_committed"><![CDATA[嗯。所以你是他们最好的?]]></entry>
+<entry id="philomath+str_disease_treatment_committed"><![CDATA[请允许我亲自给你注射。我已经用得够多了。]]></entry>
+
+<entry id="philomath+str_gambling_committed"><![CDATA[卡片在宿舍里很流行。]]></entry>
+<entry id="philomath+str_gambling_committed"><![CDATA[我向你保证，算牌不是真的…]]></entry>
+<entry id="philomath+str_gambling_committed"><![CDATA[你们在这里玩什么纸牌游戏?我知道22种不同的风格。]]></entry>
+
+<entry id="philomath+str_brothel_committed"><![CDATA[你的美女中哪位能坚持最久?]]></entry>
+<entry id="philomath+str_brothel_committed"><![CDATA[哦,我的……她是* * ?]]></entry>
+<entry id="philomath+str_brothel_committed"><![CDATA[请让更多的女性在身边……今晚会有很多人被请求。]]></entry>
+
+<entry id="philomath+str_meditation_committed"><![CDATA[请更多的蜡烛……我不能让自己迷迷糊糊地睡得太远。]]></entry>
+<entry id="philomath+str_meditation_committed"><![CDATA[这心灵是没有希望的，但我在平静中寻求慰藉。]]></entry>
+<entry id="philomath+str_meditation_committed"><![CDATA[请更多的蜡烛……我不能让自己迷迷糊糊地睡得太远。]]></entry>
+
+<entry id="philomath+str_prayer_committed"><![CDATA[多么奇特的地方啊。]]></entry>
+<entry id="philomath+str_prayer_committed"><![CDATA[我会对你的陪伴心存感激，仅此而已。]]></entry>
+<entry id="philomath+str_prayer_committed"><![CDATA[仁慈的神不会允许我目睹这一切，但我会迁就你。]]></entry>
+
+<entry id="philomath+str_flagellation_committed"><![CDATA[如果我开始昏倒，就继续注射。]]></entry>
+<entry id="philomath+str_flagellation_committed"><![CDATA[如果你认为这是为了悔改，那你就大错特错了。]]></entry>
+<entry id="philomath+str_flagellation_committed"><![CDATA[我的血不多了。让每一次睫毛都有意义。]]></entry>
+
+
+<entry id="str_roster_list_consumed_bark"><![CDATA[别让我睡觉!别让我来!]]></entry>
+<entry id="str_roster_list_consumed_bark"><![CDATA[更多的鸦片酊,现在!]]></entry>
+<entry id="str_roster_list_consumed_bark"><![CDATA[它撕裂了你的虚假实相，现在来见证它吧!]]></entry>
+<entry id="str_roster_list_consumed_bark"><![CDATA[这种形式减弱了，修复它!]]></entry>
+
+<entry id="philomath+str_roster_list_treatment_bark"><![CDATA[我以前从未有过这种感觉。]]></entry>
+<entry id="philomath+str_roster_list_treatment_bark"><![CDATA[我犯困了……最好保持距离。]]></entry>
+<entry id="philomath+str_roster_list_treatment_bark"><![CDATA[不是那一个!免得你和我有同样的梦。]]></entry>
+<entry id="philomath+str_roster_list_treatment_bark"><![CDATA[是的，是的，我知道这味道像烂肉。]]></entry>
+<entry id="philomath+str_roster_list_treatment_bark"><![CDATA[枷锁？把它们收起来。我是学生，不是动物。]]></entry>
+
+<entry id="philomath+str_roster_list_disease_treatment_bark"><![CDATA[最好把香油稀释一点。]]></entry>
+<entry id="philomath+str_roster_list_disease_treatment_bark"><![CDATA[那个在这里使用更有效……]]></entry>
+<entry id="philomath+str_roster_list_disease_treatment_bark"><![CDATA[我要自己涂那种药膏。我希望你别碰我那里。]]></entry>
+<entry id="philomath+str_roster_list_disease_treatment_bark"><![CDATA[你洗过手了吗?]]></entry>
+<entry id="philomath+str_roster_list_disease_treatment_bark"><![CDATA[你在干什么?把针放在火焰上!]]></entry>
+
+<entry id="philomath+str_roster_list_gambling_bark"><![CDATA[幸运的是一个叫珍妮特的女人……]]></entry>
+<entry id="philomath+str_roster_list_gambling_bark"><![CDATA[我看穿了你的虚张声势。]]></entry>
+<entry id="philomath+str_roster_list_gambling_bark"><![CDATA[我看穿了你的虚张声势。]]></entry>
+<entry id="philomath+str_roster_list_gambling_bark"><![CDATA[我看穿了你的虚张声势。]]></entry>
+<entry id="philomath+str_roster_list_gambling_bark"><![CDATA[猜猜我能用手指夹着这把刀捅多少次。]]></entry>
+<entry id="philomath+str_roster_list_gambling_bark"><![CDATA[猜猜我能用手指夹着这把刀捅多少次。]]></entry>
+<entry id="philomath+str_roster_list_gambling_bark"><![CDATA[猜猜我能用手指夹着这把刀捅多少次。]]></entry>
+<entry id="philomath+str_roster_list_gambling_bark"><![CDATA[你的现实掩盖不了你的虚张声势。]]></entry>
+<entry id="philomath+str_roster_list_gambling_bark"><![CDATA[你的现实掩盖不了你的虚张声势。]]></entry>
+<entry id="philomath+str_roster_list_gambling_bark"><![CDATA[你的现实掩盖不了你的虚张声势。]]></entry>
+
+<entry id="philomath+str_roster_list_brothel_bark"><![CDATA[如果你听到我叫你珍妮特，别介意……]]></entry>
+<entry id="philomath+str_roster_list_brothel_bark"><![CDATA[别把我累坏了!]]></entry>
+<entry id="philomath+str_roster_list_brothel_bark"><![CDATA[别把我累坏了!]]></entry>
+<entry id="philomath+str_roster_list_brothel_bark"><![CDATA[别把我累坏了!]]></entry>
+<entry id="philomath+str_roster_list_brothel_bark"><![CDATA[下一轮!有多少女人就有多少!]]></entry>
+<entry id="philomath+str_roster_list_brothel_bark"><![CDATA[下一轮!有多少女人就有多少!]]></entry>
+<entry id="philomath+str_roster_list_brothel_bark"><![CDATA[下一轮!有多少女人就有多少!]]></entry>
+<entry id="philomath+str_roster_list_brothel_bark"><![CDATA[一整夜……整个上午!一次又一次!]]></entry>
+<entry id="philomath+str_roster_list_brothel_bark"><![CDATA[一整夜……整个上午!一次又一次!]]></entry>
+<entry id="philomath+str_roster_list_brothel_bark"><![CDATA[一整夜……整个上午!一次又一次!]]></entry>
+
+<entry id="philomath+str_roster_list_meditation_bark"><![CDATA[珍妮特?我听到…吗?不…]]></entry>
+<entry id="philomath+str_roster_list_meditation_bark"><![CDATA[请回到我身边……]]></entry>
+<entry id="philomath+str_roster_list_meditation_bark"><![CDATA[请回到我身边……]]></entry>
+<entry id="philomath+str_roster_list_meditation_bark"><![CDATA[请回到我身边……]]></entry>
+<entry id="philomath+str_roster_list_meditation_bark"><![CDATA[思绪无法平静，但我必须试一试。]]></entry>
+<entry id="philomath+str_roster_list_meditation_bark"><![CDATA[思绪无法平静，但我必须试一试。]]></entry>
+<entry id="philomath+str_roster_list_meditation_bark"><![CDATA[思绪无法平静，但我必须试一试。]]></entry>
+<entry id="philomath+str_roster_list_meditation_bark"><![CDATA[心跳缓慢。吸气时间。]]></entry>
+<entry id="philomath+str_roster_list_meditation_bark"><![CDATA[心跳缓慢。吸气时间。]]></entry>
+<entry id="philomath+str_roster_list_meditation_bark"><![CDATA[心跳缓慢。吸气时间。]]></entry>
+
+<entry id="philomath+str_roster_list_prayer_bark"><![CDATA[我不是为自己祈祷，而是为你祈祷，珍妮特。]]></entry>
+<entry id="philomath+str_roster_list_prayer_bark"><![CDATA[你们神的殿是…平静。]]></entry>
+<entry id="philomath+str_roster_list_prayer_bark"><![CDATA[你们神的殿是…平静。]]></entry>
+<entry id="philomath+str_roster_list_prayer_bark"><![CDATA[你们神的殿是…平静。]]></entry>
+<entry id="philomath+str_roster_list_prayer_bark"><![CDATA[这些说教…幽默的方式。]]></entry>
+<entry id="philomath+str_roster_list_prayer_bark"><![CDATA[这些说教…幽默的方式。]]></entry>
+<entry id="philomath+str_roster_list_prayer_bark"><![CDATA[这些说教…幽默的方式。]]></entry>
+<entry id="philomath+str_roster_list_prayer_bark"><![CDATA[你圣经里的这些寓言…那么有趣。]]></entry>
+<entry id="philomath+str_roster_list_prayer_bark"><![CDATA[你圣经里的这些寓言…那么有趣。]]></entry>
+<entry id="philomath+str_roster_list_prayer_bark"><![CDATA[你圣经里的这些寓言…那么有趣。]]></entry>
+
+<entry id="philomath+str_roster_list_flagellation_bark"><![CDATA[甜蜜的珍妮特……如果你现在看到我，你会怎么说?]]></entry>
+<entry id="philomath+str_roster_list_flagellation_bark"><![CDATA[帮我把这血弄出来，变成了下药的烈酒。]]></entry>
+<entry id="philomath+str_roster_list_flagellation_bark"><![CDATA[帮我把这血弄出来，变成了下药的烈酒。]]></entry>
+<entry id="philomath+str_roster_list_flagellation_bark"><![CDATA[帮我把这血弄出来，变成了下药的烈酒。]]></entry>
+<entry id="philomath+str_roster_list_flagellation_bark"><![CDATA[后悔? !保持沉默，加大打击力度!]]></entry>
+<entry id="philomath+str_roster_list_flagellation_bark"><![CDATA[后悔? !保持沉默，加大打击力度!]]></entry>
+<entry id="philomath+str_roster_list_flagellation_bark"><![CDATA[后悔? !保持沉默，加大打击力度!]]></entry>
+<entry id="philomath+str_roster_list_flagellation_bark"><![CDATA[刺痛……让我清醒。]]></entry>
+<entry id="philomath+str_roster_list_flagellation_bark"><![CDATA[刺痛……让我清醒。]]></entry>
+<entry id="philomath+str_roster_list_flagellation_bark"><![CDATA[刺痛……让我清醒。]]></entry>
+
+<entry id="philomath+str_roster_list_low_stress_bark"><![CDATA[答案就在外面等着我!]]></entry>
+<entry id="philomath+str_roster_list_low_stress_bark"><![CDATA[我不能再清醒了!]]></entry>
+<entry id="philomath+str_roster_list_low_stress_bark"><![CDATA[诅咒不会自动解除。]]></entry>
+<entry id="philomath+str_roster_list_low_stress_bark"><![CDATA[那里有知识等着你去发现!]]></entry>
+<entry id="philomath+str_roster_list_low_stress_bark"><![CDATA[我只能闲坐这么久。]]></entry>
+<entry id="philomath+str_roster_list_low_stress_bark"><![CDATA[我的思路很清晰，准备充分]]></entry>
+
+<entry id="philomath+str_roster_list_medium_stress_bark"><![CDATA[我有点累了。]]></entry>
+<entry id="philomath+str_roster_list_medium_stress_bark"><![CDATA[它会侵蚀我的思想，但我有这个能力。]]></entry>
+<entry id="philomath+str_roster_list_medium_stress_bark"><![CDATA[如果你必须的话，就送我出去吧。]]></entry>
+<entry id="philomath+str_roster_list_medium_stress_bark"><![CDATA[我想在图书馆呆上一段时间。]]></entry>
+<entry id="philomath+str_roster_list_medium_stress_bark"><![CDATA[也许我可以给自己点时间?]]></entry>
+<entry id="philomath+str_roster_list_medium_stress_bark"><![CDATA[我吃了一些恶心的血清…我需要休息。]]></entry>
+
+<entry id="philomath+str_roster_list_high_stress_bark"><![CDATA[它进入了我的身体!请,不要了!]]></entry>
+<entry id="philomath+str_roster_list_high_stress_bark"><![CDATA[它进入了我的身体!请,不要了!]]></entry>
+<entry id="philomath+str_roster_list_high_stress_bark"><![CDATA[不会被压制的，求你了，发发慈悲吧!]]></entry>
+<entry id="philomath+str_roster_list_high_stress_bark"><![CDATA[不会被压制的，求你了，发发慈悲吧!]]></entry>
+<entry id="philomath+str_roster_list_high_stress_bark"><![CDATA[我累了…所以,太累了……]]></entry>
+<entry id="philomath+str_roster_list_high_stress_bark"><![CDATA[我累了…所以,太累了……]]></entry>
+<entry id="philomath+str_roster_list_high_stress_bark"><![CDATA[离开。我再也不能保持清醒了。]]></entry>
+<entry id="philomath+str_roster_list_high_stress_bark"><![CDATA[离开。我再也不能保持清醒了。]]></entry>
+<entry id="philomath+str_roster_list_high_stress_bark"><![CDATA[我将无法抗拒它的控制!]]></entry>
+<entry id="philomath+str_roster_list_high_stress_bark"><![CDATA[我将无法抗拒它的控制!]]></entry>
+<entry id="philomath+str_roster_list_high_stress_bark"><![CDATA[珍妮特……如果我能感受到你温柔的抚摸…]]></entry>
+	
+  </language>
+</root>

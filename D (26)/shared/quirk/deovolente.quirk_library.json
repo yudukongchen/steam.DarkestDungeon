@@ -1,0 +1,147 @@
+{
+   "quirks":
+   [
+      {
+         "id" : "Deo_fiend_ancestry",
+		 "show_explicit_buff_description" : false,
+		 "show_flavor_description" : true,
+		 "show_explicit_curio_tag_description" : false,
+		 "random_chance" : 0,
+         "is_positive" : true,
+         "is_disease" : false,
+         "classification" : "physical",
+         "incompatible_quirks" : 
+         [
+		 "disease_vampire_passive", "disease_vampire_crave", "disease_vampire_wasting", "disease_vampire_blood_lust"
+         ],
+         "curio_tag" : "",
+         "curio_tag_chance" : 0.0,
+         "keep_loot" : false,
+         "buffs" : 
+         [
+		    "Deo_QUIRK_DODGE_SIREN",
+			"Deo_Quirk_dmg_H",
+			"Deo_Quirk_dmg_L"
+         ],
+         "tags":
+         [
+            
+         ],
+         "can_modify_in_activity" : false,
+         "can_be_replaced_by_new_quirk" : false,
+		 "slot_size" : 2
+      },
+	  {
+         "id" : "Deo_superior_critical",
+		 "show_explicit_buff_description" : false,
+		 "show_flavor_description" : true,
+		 "show_explicit_curio_tag_description" : false,
+		 "random_chance" : 0,
+         "is_positive" : true,
+         "is_disease" : false,
+         "classification" : "physical",
+         "incompatible_quirks" : 
+         [
+		 
+         ],
+         "curio_tag" : "",
+         "curio_tag_chance" : 0.0,
+         "keep_loot" : false,
+         "buffs" : 
+         [
+		    "Deo_QUIRK_crit"
+         ],
+         "tags":
+         [
+            
+         ],
+         "can_modify_in_activity" : false,
+         "can_be_replaced_by_new_quirk" : false
+      },
+	  {
+         "id" : "Deo_lust",
+		 "show_explicit_buff_description" : false,
+		 "show_flavor_description" : true,
+		 "show_explicit_curio_tag_description" : false,
+		 "random_chance" : 0,
+         "is_positive" : false,
+         "is_disease" : false,
+         "classification" : "mental",
+         "incompatible_quirks" : 
+         [
+		 
+         ],
+         "curio_tag" : "",
+         "curio_tag_chance" : 0.0,
+         "keep_loot" : false,
+         "buffs" : 
+         [
+		    "Her_lust"
+         ],
+         "tags":
+         [
+            
+         ],
+         "can_modify_in_activity" : false,
+         "can_be_replaced_by_new_quirk" : false,
+		 "slot_size" : 3
+      },
+	  {
+         "id" : "Deo_wrath",
+		 "show_explicit_buff_description" : false,
+		 "show_flavor_description" : true,
+		 "show_explicit_curio_tag_description" : false,
+		 "random_chance" : 0,
+         "is_positive" : false,
+         "is_disease" : false,
+         "classification" : "mental",
+         "incompatible_quirks" : 
+         [
+         ],
+         "curio_tag" : "",
+         "curio_tag_chance" : 0.0,
+         "keep_loot" : false,
+         "buffs" : 
+         [
+         ],
+         "tags":
+         [
+            
+         ],
+         "can_modify_in_activity" : false,
+         "can_be_replaced_by_new_quirk" : false,
+		 "slot_size" : 2
+      },
+	  {
+         "id" : "Deo_devils_sight",
+		 "show_explicit_buff_description" : false,
+		 "show_flavor_description" : true,
+		 "show_explicit_curio_tag_description" : false,
+		 "random_chance" : 0,
+         "is_positive" : true,
+         "is_disease" : false,
+         "classification" : "physical",
+         "incompatible_quirks" : 
+         [
+         ],
+         "curio_tag" : "",
+         "curio_tag_chance" : 0.0,
+         "keep_loot" : false,
+         "buffs" : 
+         [
+		    "Light_crit",
+			"Light_dmg_H",
+			"Light_dmg_L",
+			"Deo_scout",
+			"Deo_quirk_ingore_stealth"
+         ],
+         "tags":
+         [
+            
+         ],
+         "can_modify_in_activity" : false,
+         "can_be_replaced_by_new_quirk" : false,
+		 "slot_size" : 2
+      }
+   ]
+}

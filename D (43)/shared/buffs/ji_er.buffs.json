@@ -1,0 +1,1314 @@
+{
+	"buffs":
+	[
+	  {
+         "id" : "ji_er_DisDaze",
+         "stat_type" : "disable_combat_skill_attribute",
+         "stat_sub_type" : "daze",
+         "amount" : 1,
+		 "duration":2,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : true,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },	
+	  {
+         "id" : "ji_er_DisBleed",
+         "stat_type" : "disable_combat_skill_attribute",
+         "stat_sub_type" : "bleed",
+         "amount" : 1,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : true,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+      {
+         "id" : "ji_er_skill_2_add_buff_1",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high",
+         "amount" : 12,
+		 "remove_on_battle_complete" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid": false,
+		 "has_description": true,
+         "rule_type" : "target_hpbelow",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0.25,
+            "string" : ""
+         }
+      },
+      {
+         "id" : "ji_er_skill_2_add_buff_2",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low",
+         "amount" : 12,
+		 "remove_on_battle_complete" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid": false,
+		 "has_description": true,
+         "rule_type" : "target_hpbelow",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0.25,
+            "string" : ""
+         }
+      },	  
+      {
+         "id" : "ji_er_loot_1",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high",
+         "amount" : 0,
+		 "remove_on_battle_complete" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid": false,
+		 "has_description": true,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "gele_uncontrol"
+         }
+      },
+      {
+         "id" : "ji_er_supply_2",
+         "stat_type" : "stress_dot",
+         "stat_sub_type" : "",
+         "amount" : 20,
+		 "duration":1,
+		 "remove_on_battle_complete" : false,
+         "remove_if_not_active" : true,
+		 "is_clear_debuff_valid": false,
+		 "has_description": true,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : true,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "gele_uncontrol"
+         }
+      },	  
+	  {
+         "id" : "ji_er_Tagged_Killer1_1",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high",
+         "amount" : 0.6,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : true,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "tagged"
+         }
+	  },
+	  {
+         "id" : "ji_er_Tagged_Killer1_2",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low",
+         "amount" : 0.6,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : true,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "tagged"
+         }
+	  },
+	  {
+         "id" : "ji_er_Tagged_Killer1_3",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "crit_chance",
+         "amount" : 0.1,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : true,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "tagged"
+         }
+	  },
+	  {
+         "id" : "ji_er_Tagged_Killer2_1",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high",
+         "amount" : 0.7,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : true,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "tagged"
+         }
+	  },
+	  {
+         "id" : "ji_er_Tagged_Killer2_2",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low",
+         "amount" : 0.7,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : true,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "tagged"
+         }
+	  },
+	  {
+         "id" : "ji_er_Tagged_Killer2_3",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "crit_chance",
+         "amount" : 0.12,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : true,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "tagged"
+         }
+	  },
+	  {
+         "id" : "ji_er_Tagged_Killer3_1",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high",
+         "amount" : 0.8,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : true,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "tagged"
+         }
+	  },
+	  {
+         "id" : "ji_er_Tagged_Killer3_2",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low",
+         "amount" : 0.8,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : true,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "tagged"
+         }
+	  },
+	  {
+         "id" : "ji_er_Tagged_Killer3_3",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "crit_chance",
+         "amount" : 0.14,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : true,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "tagged"
+         }
+	  },
+	  {
+         "id" : "ji_er_Tagged_Killer4_1",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high",
+         "amount" : 0.9,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : true,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "tagged"
+         }
+	  },
+	  {
+         "id" : "ji_er_Tagged_Killer4_2",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low",
+         "amount" : 0.9,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : true,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "tagged"
+         }
+	  },
+	  {
+         "id" : "ji_er_Tagged_Killer4_3",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "crit_chance",
+         "amount" : 0.16,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : true,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "tagged"
+         }
+	  },
+	  {
+         "id" : "ji_er_Tagged_Killer5_1",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high",
+         "amount" : 1,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : true,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "tagged"
+         }
+	  },
+	  {
+         "id" : "ji_er_Tagged_Killer5_2",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low",
+         "amount" : 1,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : true,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "tagged"
+         }
+	  },
+	  {
+         "id" : "ji_er_Tagged_Killer5_3",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "crit_chance",
+         "amount" : 0.2,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : true,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "tagged"
+         }
+	  },	  
+      {
+         "id" : "gele_Hp100_dmgL",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low",
+         "amount" : 0.4,
+         "remove_if_not_active" : false,
+         "rule_type" : "target_hpabove",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0.99,
+            "string" : ""
+         }
+      },
+      {
+         "id" : "gele_Hp100_dmgH",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high",
+         "amount" : 0.4,
+         "remove_if_not_active" : false,
+         "rule_type" : "target_hpabove",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0.99,
+            "string" : ""
+         }
+      },
+      {
+         "id" : "gele_man_cri10",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "crit_chance",
+         "amount" : 0.1,
+         "remove_if_not_active" : false,
+         "rule_type" : "monsterType",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "man"
+         }
+      },
+      {
+         "id" : "gele_guded_dmgL",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low",
+         "amount" : 0.3,
+         "remove_if_not_active" : false,
+         "rule_type" : "target_is_guarded",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+      {
+         "id" : "gele_guded_dmgH",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high",
+         "amount" : 0.3,
+         "remove_if_not_active" : false,
+         "rule_type" : "target_is_guarded",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+      {
+         "id" : "gele_gudin_dmgL",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low",
+         "amount" : 0.3,
+         "remove_if_not_active" : false,
+         "rule_type" : "target_is_guarding",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+      {
+         "id" : "gele_gudin_dmgH",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high",
+         "amount" : 0.3,
+         "remove_if_not_active" : false,
+         "rule_type" : "target_is_guarding",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+      {
+         "id" : "gele_steal_dmgL",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low",
+         "amount" : 0.3,
+         "remove_if_not_active" : false,
+         "rule_type" : "target_is_stealthed",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+      {
+         "id" : "gele_steal_dmgH",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high",
+         "amount" : 0.3,
+         "remove_if_not_active" : false,
+         "rule_type" : "target_is_stealthed",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+      {
+         "id" : "gele_HP20",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "max_hp",
+         "amount" : 0.2,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+      {
+         "id" : "gele_debuff30",
+         "stat_type" : "debuff_chance",
+         "stat_sub_type" : "",
+         "amount" : 0.3,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+      {
+         "id" : "gele_bleed30",
+         "stat_type" : "bleed_chance",
+         "stat_sub_type" : "",
+         "amount" : 0.3,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+      {
+         "id" : "ji_er_stun",
+         "stat_type" : "stun_chance",
+         "stat_sub_type" : "",
+         "amount" : 0.3,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+      {
+         "id" : "ji_er_stun",
+         "stat_type" : "stun_chance",
+         "stat_sub_type" : "",
+         "amount" : 0.3,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+      {
+         "id" : "ji_er_stress1",
+         "stat_type" : "stress_dmg_received_percent",
+         "stat_sub_type" : "",
+         "amount" : 0.2,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+      {
+         "id" : "ji_er_hp_damage1",
+         "stat_type" : "combat_stat_multiply max_hp",
+         "stat_sub_type" : "",
+         "amount" : -0.1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+      {
+         "id" : "ji_er_hp_rating1",
+         "stat_type" : "combat_stat_add attack_rating",
+         "stat_sub_type" : "",
+         "amount" : 0.1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+      {
+         "id" : "ji_er_attack_damage1",
+         "stat_type" : "combat_stat_multiply damage_low",
+         "stat_sub_type" : "",
+         "amount" : 0.25,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+      {
+         "id" : "ji_er_attack_damage2",
+         "stat_type" : "combat_stat_multiply damage_high",
+         "stat_sub_type" : "",
+         "amount" : 0.25,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+      {
+         "id" : "ji_er_stress2",
+         "stat_type" : "stress_dmg_received_percent",
+         "stat_sub_type" : "",
+         "amount" : 0.1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+      {
+         "id" : "ji_er_crit_damage1",
+         "stat_type" : "combat_stat_add crit_chance",
+         "stat_sub_type" : "",
+         "amount" : -0.06,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+      {
+         "id" : "ji_er_defense_damage1",
+         "stat_type" : "combat_stat_add defense_rating",
+         "stat_sub_type" : "",
+         "amount" : -0.1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+      {
+         "id" : "ji_er_crit_up10",
+         "stat_type" : "combat_stat_add crit_chance",
+         "stat_sub_type" : "",
+         "amount" : 0.12,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+      {
+         "id" : "ji_er_stress_heal",
+         "stat_type" : "stress_heal_received_percent",
+         "stat_sub_type" : "",
+         "amount" : 0.5,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+      {
+         "id" : "ji_er_skill3",
+         "stat_type" : "crit_chance",
+         "stat_sub_type" : "",
+         "amount" : 0.10,
+         "duration_type" : "combat_end",
+         "duration" : 4,
+         "remove_if_not_active" : false,
+         "rule_type" : "skill",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "flashbang"
+         }
+      },
+      {
+         "id" : "ji_er_trinket_1_1",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "bleed",
+         "amount" : 0.33,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+      {
+         "id" : "ji_er_trinket_1_2",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "poison",
+         "amount" : 0.33,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+      {
+         "id" : "ji_er_trinket_1_3",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "move",
+         "amount" : 0.33,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+      {
+         "id" : "ji_er_trinket_1_4",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "disease",
+         "amount" : 0.33,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+      {
+         "id" : "ji_er_trinket_1_5",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "protection_rating",
+         "amount" : 0.10,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },	
+      {
+         "id" : "ji_er_trinket_1_6",
+         "stat_type" : "debuff_chance",
+         "stat_sub_type" : "",
+         "amount" : 6.66,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+      {
+         "id" : "ji_er_trinket_1_7",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "debuff",
+         "amount" : 0.66,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },	
+      {
+         "id" : "ji_er_trinket_1_8",
+         "stat_type" : "stress_dmg_received_percent",
+         "stat_sub_type" : "",
+         "amount" : 0.2,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },	
+      {
+         "id" : "ji_er_trinket_1_9",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high",
+         "amount" : -0.20,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+      {
+         "id" : "ji_er_trinket_1_10",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low",
+         "amount" : -0.20,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+      {
+         "id" : "ji_er_trinket_1_11",
+         "stat_type" : "stress_dmg_received_percent",
+         "stat_sub_type" : "",
+         "amount" : 0.1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+      {
+         "id" : "ji_er_trinket_1_12",
+         "stat_type" : "hp_heal_percent",
+         "stat_sub_type" : "",
+         "amount" : -0.15,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },	  
+      {
+         "id" : "ji_er_cc_1_1",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low",
+         "amount" : -0.40,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+      {
+         "id" : "ji_er_cc_1_2",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high",
+         "amount" : -0.40,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+      {
+         "id" : "ji_er_cc_1_3",
+         "stat_type" : "resolve_check_percent",
+         "stat_sub_type" : "always",
+         "amount" : 0.50,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+       {
+		   "id" : "ji_er_cc_1_4",
+		   "stat_type" : "hp_heal_amount",
+		   "stat_sub_type" : "",
+		   "amount" : 3,
+		   "remove_if_not_active" : false,
+		   "rule_type" : "always",
+		   "is_false_rule" : false,
+		   "rule_data" : {
+			  "float" : 0,
+			  "string" : ""
+		   }
+	   },	   
+       {
+		   "id" : "ji_er_2_1",
+		   "stat_type" : "combat_stat_add",
+		   "stat_sub_type" : "protection_rating",
+		   "amount" : 0.25,
+		   "remove_if_not_active" : false,
+		   "rule_type" : "always",
+		   "is_false_rule" : false,
+		   "rule_data" : {
+			  "float" : 0,
+			  "string" : ""
+		   }
+	   },
+      {
+         "id" : "ji_er_2_2",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "bleed",
+         "amount" : 0.2,
+         "duration" : 2,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+      {
+         "id" : "ji_er_2_3",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "poison",
+         "amount" : 0.2,
+         "duration" : 2,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },	
+       {
+		   "id" : "ji_er_3_1",
+		   "stat_type" : "combat_stat_add",
+		   "stat_sub_type" : "attack_rating",
+		   "amount" : 0.2,
+		   "remove_if_not_active" : false,
+		   "rule_type" : "at_deaths_door",
+		   "is_false_rule" : false,
+		   "rule_data" : {
+			  "float" : 0,
+			  "string" : ""
+		   }
+	   },
+       {
+		   "id" : "ji_er_3_2",
+		   "stat_type" : "combat_stat_add",
+		   "stat_sub_type" : "speed_rating",
+		   "amount" : 8,
+		   "remove_if_not_active" : false,
+		   "rule_type" : "at_deaths_door",
+		   "is_false_rule" : false,
+		   "rule_data" : {
+			  "float" : 0,
+			  "string" : ""
+		   }
+	   },
+       {
+		   "id" : "ji_er_3_3",
+		   "stat_type" : "combat_stat_add",
+		   "stat_sub_type" : "crit_chance",
+		   "amount" : 0.1,
+		   "remove_if_not_active" : false,
+		   "rule_type" : "at_deaths_door",
+		   "is_false_rule" : false,
+		   "rule_data" : {
+			  "float" : 0,
+			  "string" : ""
+		   }
+	   },
+       {
+		   "id" : "ji_er_3_4",
+		   "stat_type" : "resistance",
+		   "stat_sub_type" : "death_blow",
+		   "amount" : 0.1,
+		   "remove_if_not_active" : false,
+		   "rule_type" : "at_deaths_door",
+		   "is_false_rule" : false,
+		   "rule_data" : {
+			  "float" : 0,
+			  "string" : ""
+		   }
+	   },
+       {
+		   "id" : "ji_er_3_5",
+		   "stat_type" : "hp_heal_percent",
+		   "stat_sub_type" : "",
+		   "amount" : 1,
+		   "remove_if_not_active" : false,
+		   "rule_type" : "at_deaths_door",
+		   "is_false_rule" : false,
+		   "rule_data" : {
+			  "float" : 0,
+			  "string" : ""
+		   }
+	   },	   
+       {
+		   "id" : "ji_er_5_1",
+		   "stat_type" : "hp_heal_received_percent",
+		   "stat_sub_type" : "",
+		   "amount" : 0.2,
+		   "remove_if_not_active" : false,
+		   "rule_type" : "always",
+		   "is_false_rule" : false,
+		   "rule_data" : {
+			  "float" : 0,
+			  "string" : ""
+		   }
+	   },
+       {
+		   "id" : "ji_er_5_2",
+		   "stat_type" : "stun_chance",
+		   "stat_sub_type" : "",
+		   "amount" : 0.2,
+		   "remove_if_not_active" : false,
+		   "rule_type" : "always",
+		   "is_false_rule" : false,
+		   "rule_data" : {
+			  "float" : 0,
+			  "string" : ""
+		   }
+	   },
+       {
+		   "id" : "ji_er_6_1",
+		   "stat_type" : "combat_stat_add",
+		   "stat_sub_type" : "speed_rating",
+		   "amount" : 4,
+		   "remove_if_not_active" : false,
+		   "rule_type" : "always",
+		   "is_false_rule" : false,
+		   "rule_data" : {
+			  "float" : 0,
+			  "string" : ""
+		   }
+	   },
+       {
+		   "id" : "ji_er_6_2",
+		   "stat_type" : "combat_stat_add",
+		   "stat_sub_type" : "attack_rating",
+		   "duration_type":"combat_end",
+		   "duration": 1,
+		   "amount" : 0.08,
+		   "remove_if_not_active" : false,
+		   "rule_type" : "always",
+		   "is_false_rule" : false,
+		   "rule_data" : {
+			  "float" : 0,
+			  "string" : ""
+		   }
+	   },
+      {
+		   "id" : "ji_er_6_3",
+		   "stat_type" : "combat_stat_add",
+		   "stat_sub_type" : "crit_chance",
+		   "duration_type":"combat_end",
+		   "duration": 1,
+		   "amount" : 0.03,
+		   "remove_if_not_active" : false,
+		   "rule_type" : "always",
+		   "is_false_rule" : false,
+		   "rule_data" : {
+			  "float" : 0,
+			  "string" : ""
+		   }
+	   },
+      {
+		   "id" : "ji_er_6_4",
+		   "stat_type" : "combat_stat_multiply",
+		   "stat_sub_type" : "damage_low",
+		   "duration_type":"combat_end",
+		   "duration": 1,		   
+		   "amount" : 0.15,
+		   "remove_if_not_active" : false,
+		   "rule_type" : "always",
+		   "is_false_rule" : false,
+		   "rule_data" : {
+			  "float" : 0,
+			  "string" : ""
+		   }
+	   },
+      {
+		   "id" : "ji_er_6_5",
+		   "stat_type" : "combat_stat_multiply",
+		   "stat_sub_type" : "damage_high",
+		   "duration_type":"combat_end",
+		   "duration": 1,		   
+		   "amount" : 0.15,
+		   "remove_if_not_active" : false,
+		   "rule_type" : "rangedonly",
+		   "is_false_rule" : false,
+		   "rule_data" : {
+			  "float" : 0,
+			  "string" : ""
+		   }
+	   },
+      {
+		   "id" : "ji_er_7_1",
+		   "stat_type" : "damage_received_percent",
+		   "stat_sub_type" : "",
+		   "amount" : 9,
+		   "remove_if_not_active" : false,
+		   "rule_type" : "always",
+		   "is_false_rule" : false,
+		   "rule_data" : {
+			  "float" : 0,
+			  "string" : ""
+		   }
+	   },
+      {
+		   "id" : "ji_er_7_2",
+		   "stat_type" : "stress_dmg_received_percent",
+		   "stat_sub_type" : "",
+		   "amount" : 9,
+		   "remove_if_not_active" : false,
+		   "rule_type" : "always",
+		   "is_false_rule" : false,
+		   "rule_data" : {
+			  "float" : 0,
+			  "string" : ""
+		   }
+	   },
+      {
+		   "id" : "ji_er_7_3",
+		   "stat_type" : "combat_stat_multiply",
+		   "stat_sub_type" : "damage_high",
+		   "amount" : 0.1,
+		   "remove_if_not_active" : false,
+		   "rule_type" : "always",
+		   "is_false_rule" : false,
+		   "rule_data" : {
+			  "float" : 2,
+			  "string" : ""
+		   }
+	   },
+      {
+		   "id" : "ji_er_7_4",
+		   "stat_type" : "combat_stat_multiply",
+		   "stat_sub_type" : "damage_high",
+		   "amount" : 0.1,
+		   "remove_if_not_active" : false,
+		   "rule_type" : "always",
+		   "is_false_rule" : false,
+		   "rule_data" : {
+			  "float" : 2,
+			  "string" : ""
+		   }
+	   },
+      {
+		   "id" : "ji_er_7_5",
+		   "stat_type" : "combat_stat_add",
+		   "stat_sub_type" : "crit_chance",
+		   "amount" : 0.02,
+		   "remove_if_not_active" : false,
+		   "rule_type" : "always",
+		   "is_false_rule" : false,
+		   "rule_data" : {
+			  "float" : 0,
+			  "string" : ""
+		   }
+	   },
+      {
+         "id" : "ji_er_7_6",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "monsterSize",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 2,
+            "string" : ""
+         }
+      },
+       {
+		   "id" : "ji_er_7_7",
+		   "stat_type" : "combat_stat_multiply",
+		   "stat_sub_type" : "damage_low",
+		   "amount" : 1,
+		   "remove_if_not_active" : false,
+		   "rule_type" : "monsterSize",
+		   "is_false_rule" : false,
+		   "rule_data" : {
+			  "float" : 2,
+			  "string" : ""
+		   }
+	   },
+       {
+		   "id" : "ji_er_7_8",
+		   "stat_type" : "resistance",
+		   "stat_sub_type" : "stun",
+		   "amount" : 0.50,
+		   "remove_if_not_active" : false,
+		   "rule_type" : "always",
+		   "is_false_rule" : false,
+		   "rule_data" : {
+			  "float" : 0,
+			  "string" : ""
+		   }
+	   },	   
+       {
+		   "id" : "ji_er_death_door_one",
+		   "stat_type" : "stun_chance",
+		   "stat_sub_type" : "",
+		   "amount" : -0.5,
+		   "remove_if_not_active" : false,
+		   "rule_type" : "always",
+		   "is_false_rule" : false,
+		   "rule_data" : {
+			  "float" : 0,
+			  "string" : ""
+		   }
+	   },
+       {
+		   "id" : "ji_er_death_door_two",
+		   "stat_type" : "hp_heal_received_percent",
+		   "stat_sub_type" : "",
+		   "amount" : -0.15,
+		   "remove_if_not_active" : false,
+		   "rule_type" : "always",
+		   "is_false_rule" : false,
+		   "rule_data" : {
+			  "float" : 0,
+			  "string" : ""
+		   }
+	   },	   
+      {
+		   "id" : "ji_er_camphpmax_1_1",
+		   "stat_type" : "combat_stat_multiply",
+		   "stat_sub_type" : "max_hp",
+		   "amount" : 1,
+           "duration_type" : "combat_end",
+           "duration" : 4,		   
+		   "remove_if_not_active" : false,
+		   "rule_type" : "always",
+		   "is_false_rule" : false,
+		   "rule_data" : {
+			  "float" : 0,
+			  "string" : ""
+		   }
+	   },
+      {
+		   "id" : "ji_er_camphpmax_1_2",
+		   "stat_type" : "combat_stat_add",
+		   "stat_sub_type" : "crit_chance",
+		   "amount" : 0.1,
+           "duration_type" : "combat_end",
+           "duration" : 4,		   
+		   "remove_if_not_active" : false,
+		   "rule_type" : "always",
+		   "is_false_rule" : false,
+		   "rule_data" : {
+			  "float" : 0,
+			  "string" : ""
+		   }
+	   },
+      {
+		   "id" : "ji_er_camphpmax_1_3",
+		   "stat_type" : "combat_stat_multiply",
+		   "stat_sub_type" : "damage_high",
+		   "amount" : 0.2,
+           "duration_type" : "combat_end",
+           "duration" : 4,		   
+		   "remove_if_not_active" : false,
+		   "rule_type" : "always",
+		   "is_false_rule" : false,
+		   "rule_data" : {
+			  "float" : 0,
+			  "string" : ""
+		   }
+	   },
+      {
+		   "id" : "ji_er_camphpmax_1_4",
+		   "stat_type" : "combat_stat_multiply",
+		   "stat_sub_type" : "damage_low",
+		   "amount" : 0.2,
+           "duration_type" : "combat_end",
+           "duration" : 4,		   
+		   "remove_if_not_active" : false,
+		   "rule_type" : "always",
+		   "is_false_rule" : false,
+		   "rule_data" : {
+			  "float" : 0,
+			  "string" : ""
+		   }
+	   },
+      {
+		   "id" : "ji_er_trinket_4_1_add",
+		   "stat_type" : "stun_chance",
+		   "stat_sub_type" : "",
+		   "amount" : 1.5,	   
+		   "remove_if_not_active" : false,
+		   "rule_type" : "at_deaths_door",
+		   "is_false_rule" : false,
+		   "rule_data" : {
+			  "float" : 0,
+			  "string" : ""
+		   }
+	   },	
+      {
+		   "id" : "ji_er_trinket_6_1_add",
+		   "stat_type" : "combat_stat_add",
+		   "stat_sub_type" : "speed_rating",
+		   "amount" : 1,
+           "duration_type":"combat_end",
+           "duration":1,		   
+		   "remove_if_not_active" : false,
+		   "rule_type" : "always",
+		   "is_false_rule" : false,
+		   "rule_data" : {
+			  "float" : 0,
+			  "string" : ""
+		   }
+	   },    
+      {
+		   "id" : "ji_er_refresh_1_1",
+		   "stat_type" : "combat_stat_add",
+		   "stat_sub_type" : "crit_chance",
+		   "amount" : 0.1,
+		   "remove_if_not_active" : false,
+		   "rule_type" : "monsterType",
+		   "is_false_rule" : false,
+		   "rule_data" : {
+			  "float" : 0,
+			  "string" : "man"
+		   }
+	   }	         	 
+	  ]
+}

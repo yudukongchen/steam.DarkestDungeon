@@ -1,0 +1,187 @@
+{
+   "buffs":
+   [
+	  {
+         "id" : "T_OCC_Skill1_Tooltip_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "OCC_Skill1_Tooltip_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "T_OCC_Skill1_Tooltip_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "OCC_Skill1_Tooltip_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "T_OCC_Skill1_Tooltip_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "OCC_Skill1_Tooltip_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "T_OCC_Skill1_Tooltip_4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "OCC_Skill1_Tooltip_4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "T_OCC_Skill1_Tooltip_5",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "OCC_Skill1_Tooltip_5",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "T_OCC_Skill2_Tooltip",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "OCC_Skill2_Tooltip",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "T_OCC_Skill3_Tooltip",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "OCC_Skill3_Tooltip",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "T_OCC_Skill4_Tooltip_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "OCC_Skill4_Tooltip_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "T_OCC_Skill4_Tooltip_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "OCC_Skill4_Tooltip_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "T_OCC_Skill4_Tooltip_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "OCC_Skill4_Tooltip_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "T_OCC_Skill4_Tooltip_4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "OCC_Skill4_Tooltip_4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "T_OCC_Skill4_Tooltip_5",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "OCC_Skill4_Tooltip_5",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "T_OCC_Skill5_TooltipA",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "OCC_Skill5_TooltipA",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "T_OCC_Skill5_TooltipB",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "OCC_Skill5_TooltipB",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      }
+   ]
+}

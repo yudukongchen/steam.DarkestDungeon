@@ -1,0 +1,41 @@
+
+deovolente.sprite.afflicted.png
+size: 1924,738
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+BackGround
+  rotate: true
+  xy: 824, 70
+  size: 666, 565
+  orig: 666, 565
+  offset: 0, 0
+  index: -1
+Body
+  rotate: false
+  xy: 2, 2
+  size: 820, 734
+  orig: 820, 734
+  offset: 0, 0
+  index: -1
+Clothes
+  rotate: true
+  xy: 1391, 438
+  size: 298, 395
+  orig: 298, 395
+  offset: 0, 0
+  index: -1
+Crown
+  rotate: true
+  xy: 1391, 29
+  size: 186, 150
+  orig: 186, 150
+  offset: 0, 0
+  index: -1
+Tail
+  rotate: false
+  xy: 1391, 217
+  size: 531, 219
+  orig: 531, 219
+  offset: 0, 0
+  index: -1

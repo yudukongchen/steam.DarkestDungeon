@@ -1,0 +1,22 @@
+{
+    "event_guid_overrides":
+    [
+	
+        {"event_id": "event:/char/ally/houndmaster_hounds_rush_Enidman",                   "guid_override":"{e0a0e0bc-2eae-450d-bb89-5636e500e9a4}"},
+        {"event_id": "event:/char/ally/houndmaster_hounds_rush_miss_Enidman",                   "guid_override":"{4932e5a9-d335-413f-9a56-816978ba9bcb}"},
+		{"event_id": "event:/char/ally/houndmaster_whistle_Enidman",                   "guid_override":"{db2c7e2b-61b6-4f21-bccc-ed9303ce8f5d}"},
+        {"event_id": "event:/char/ally/houndmaster_whistle_miss_Enidman",                   "guid_override":"{8826956a-379f-46eb-b238-53d15c058029}"},
+		{"event_id": "event:/char/ally/houndmaster_lick_wounds_Enidman",                   "guid_override":"{613d6b0c-36c2-4e49-a967-0ef2c6d7ed03}"},
+		{"event_id": "event:/char/ally/houndmaster_lick_wounds_miss_Enidman",                   "guid_override":"{c85da990-3ca2-4c65-bdb8-8042a41522d7}"},
+		{"event_id": "event:/char/ally/houndmaster_blackjack_Enidman",                   "guid_override":"{ecd39b1f-b818-45df-bc70-5e0f5346be88}"},
+		{"event_id": "event:/char/ally/houndmaster_blackjack_miss_Enidman",                   "guid_override":"{f3c8de50-1fc3-4eb7-bc70-f0800c98c48e}"},
+		
+		{"event_id": "event:/char/ally/houndmaster_hounds_harry_Eniddog",                   "guid_override":"{dc787556-3fef-4a6b-9612-b0391ad5b020}"},
+
+		{"event_id": "event:/char/ally/houndmaster_howl_Eniddog",                   "guid_override":"{6b95517d-7091-467f-8936-9d148432bd81}"},
+
+		{"event_id": "event:/char/ally/houndmaster_guard_dog_Eniddog",                   "guid_override":"{e485a5a0-7777-4bd3-b0be-9ac0d0db7219}"}
+
+		
+    ]
+}

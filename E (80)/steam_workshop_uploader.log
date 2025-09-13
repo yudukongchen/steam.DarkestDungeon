@@ -1,0 +1,125 @@
+
+-------------------------------------------------------------------------------
+Parsing project file - H:\DarkestDungeon Test Ver\dlc\305 Houndmaster Rework\project.xml
+Mod Data Directory = H:/DarkestDungeon Test Ver/dlc/305 Houndmaster Rework/
+
+-------------------------------------------------------------------------------
+Processing Map Files files...
+
+-------------------------------------------------------------------------------
+Running Localization...
+Parsing localization/KZHM_houndmaster.string_table.xml
+
+Building Languages
+Exporting .loc2 files
+
+-------------------------------------------------------------------------------
+Searching for preview icon file H:/DarkestDungeon Test Ver/dlc/305 Houndmaster Rework/preview_icon.png...FOUND!
+<UploadMode> - Set to direct_upload
+
+
+-------------------------------------------------------------------------------
+Detected 12 unchanged files
+The following files are unchanged and will be uploaded...
+H:/DarkestDungeon Test Ver/dlc/305 Houndmaster Rework/heroes/houndmaster/fx/houndmaster.sprite.baleful_howl.atlas
+H:/DarkestDungeon Test Ver/dlc/305 Houndmaster Rework/heroes/houndmaster/fx/houndmaster.sprite.baleful_howl.skel
+H:/DarkestDungeon Test Ver/dlc/305 Houndmaster Rework/heroes/houndmaster/fx/houndmaster.sprite.blackjack.atlas
+H:/DarkestDungeon Test Ver/dlc/305 Houndmaster Rework/heroes/houndmaster/fx/houndmaster.sprite.guard_dog.atlas
+H:/DarkestDungeon Test Ver/dlc/305 Houndmaster Rework/heroes/houndmaster/fx/houndmaster.sprite.guard_dog.skel
+H:/DarkestDungeon Test Ver/dlc/305 Houndmaster Rework/heroes/houndmaster/fx/houndmaster.sprite.hounds_harry.atlas
+H:/DarkestDungeon Test Ver/dlc/305 Houndmaster Rework/heroes/houndmaster/fx/houndmaster.sprite.hounds_harry.skel
+H:/DarkestDungeon Test Ver/dlc/305 Houndmaster Rework/heroes/houndmaster/fx/houndmaster.sprite.hounds_rush.skel
+H:/DarkestDungeon Test Ver/dlc/305 Houndmaster Rework/heroes/houndmaster/fx/houndmaster.sprite.lick_wounds.atlas
+H:/DarkestDungeon Test Ver/dlc/305 Houndmaster Rework/heroes/houndmaster/fx/houndmaster.sprite.lick_wounds.skel
+H:/DarkestDungeon Test Ver/dlc/305 Houndmaster Rework/heroes/houndmaster/fx/houndmaster.sprite.whistle.atlas
+H:/DarkestDungeon Test Ver/dlc/305 Houndmaster Rework/heroes/houndmaster/fx/houndmaster.sprite.whistle.skel
+
+-------------------------------------------------------------------------------
+Modded files...
+
+heroes/houndmaster/houndmaster_A/anim/houndmaster.sprite.afflicted.png
+heroes/houndmaster/houndmaster_A/anim/houndmaster.sprite.attack_club.png
+heroes/houndmaster/houndmaster_A/anim/houndmaster.sprite.attack_guard.png
+heroes/houndmaster/houndmaster_A/anim/houndmaster.sprite.attack_heal.png
+heroes/houndmaster/houndmaster_A/anim/houndmaster.sprite.attack_howl.png
+heroes/houndmaster/houndmaster_A/anim/houndmaster.sprite.attack_point.png
+heroes/houndmaster/houndmaster_A/anim/houndmaster.sprite.attack_rush.png
+heroes/houndmaster/houndmaster_A/anim/houndmaster.sprite.attack_sickem.png
+heroes/houndmaster/houndmaster_A/anim/houndmaster.sprite.camp.png
+heroes/houndmaster/houndmaster_A/anim/houndmaster.sprite.combat.png
+heroes/houndmaster/houndmaster_A/anim/houndmaster.sprite.defend.png
+heroes/houndmaster/houndmaster_A/anim/houndmaster.sprite.heroic.png
+heroes/houndmaster/houndmaster_A/anim/houndmaster.sprite.idle.png
+heroes/houndmaster/houndmaster_A/anim/houndmaster.sprite.investigate.png
+heroes/houndmaster/houndmaster_A/anim/houndmaster.sprite.walk.png
+heroes/houndmaster/houndmaster_B/anim/houndmaster.sprite.afflicted.png
+heroes/houndmaster/houndmaster_B/anim/houndmaster.sprite.attack_club.png
+heroes/houndmaster/houndmaster_B/anim/houndmaster.sprite.attack_guard.png
+heroes/houndmaster/houndmaster_B/anim/houndmaster.sprite.attack_heal.png
+heroes/houndmaster/houndmaster_B/anim/houndmaster.sprite.attack_howl.png
+heroes/houndmaster/houndmaster_B/anim/houndmaster.sprite.attack_point.png
+heroes/houndmaster/houndmaster_B/anim/houndmaster.sprite.attack_rush.png
+heroes/houndmaster/houndmaster_B/anim/houndmaster.sprite.attack_sickem.png
+heroes/houndmaster/houndmaster_B/anim/houndmaster.sprite.camp.png
+heroes/houndmaster/houndmaster_B/anim/houndmaster.sprite.combat.png
+heroes/houndmaster/houndmaster_B/anim/houndmaster.sprite.defend.png
+heroes/houndmaster/houndmaster_B/anim/houndmaster.sprite.heroic.png
+heroes/houndmaster/houndmaster_B/anim/houndmaster.sprite.idle.png
+heroes/houndmaster/houndmaster_B/anim/houndmaster.sprite.investigate.png
+heroes/houndmaster/houndmaster_B/anim/houndmaster.sprite.walk.png
+heroes/houndmaster/houndmaster_C/anim/houndmaster.sprite.afflicted.png
+heroes/houndmaster/houndmaster_C/anim/houndmaster.sprite.attack_club.png
+heroes/houndmaster/houndmaster_C/anim/houndmaster.sprite.attack_guard.png
+heroes/houndmaster/houndmaster_C/anim/houndmaster.sprite.attack_heal.png
+heroes/houndmaster/houndmaster_C/anim/houndmaster.sprite.attack_howl.png
+heroes/houndmaster/houndmaster_C/anim/houndmaster.sprite.attack_point.png
+heroes/houndmaster/houndmaster_C/anim/houndmaster.sprite.attack_rush.png
+heroes/houndmaster/houndmaster_C/anim/houndmaster.sprite.attack_sickem.png
+heroes/houndmaster/houndmaster_C/anim/houndmaster.sprite.camp.png
+heroes/houndmaster/houndmaster_C/anim/houndmaster.sprite.combat.png
+heroes/houndmaster/houndmaster_C/anim/houndmaster.sprite.defend.png
+heroes/houndmaster/houndmaster_C/anim/houndmaster.sprite.heroic.png
+heroes/houndmaster/houndmaster_C/anim/houndmaster.sprite.idle.png
+heroes/houndmaster/houndmaster_C/anim/houndmaster.sprite.investigate.png
+heroes/houndmaster/houndmaster_C/anim/houndmaster.sprite.walk.png
+heroes/houndmaster/houndmaster_D/anim/houndmaster.sprite.afflicted.png
+heroes/houndmaster/houndmaster_D/anim/houndmaster.sprite.attack_club.png
+heroes/houndmaster/houndmaster_D/anim/houndmaster.sprite.attack_guard.png
+heroes/houndmaster/houndmaster_D/anim/houndmaster.sprite.attack_heal.png
+heroes/houndmaster/houndmaster_D/anim/houndmaster.sprite.attack_howl.png
+heroes/houndmaster/houndmaster_D/anim/houndmaster.sprite.attack_point.png
+heroes/houndmaster/houndmaster_D/anim/houndmaster.sprite.attack_rush.png
+heroes/houndmaster/houndmaster_D/anim/houndmaster.sprite.attack_sickem.png
+heroes/houndmaster/houndmaster_D/anim/houndmaster.sprite.camp.png
+heroes/houndmaster/houndmaster_D/anim/houndmaster.sprite.combat.png
+heroes/houndmaster/houndmaster_D/anim/houndmaster.sprite.defend.png
+heroes/houndmaster/houndmaster_D/anim/houndmaster.sprite.heroic.png
+heroes/houndmaster/houndmaster_D/anim/houndmaster.sprite.idle.png
+heroes/houndmaster/houndmaster_D/anim/houndmaster.sprite.investigate.png
+heroes/houndmaster/houndmaster_D/anim/houndmaster.sprite.walk.png
+heroes/houndmaster/anim/houndmaster.sprite.afflicted.atlas
+heroes/houndmaster/anim/houndmaster.sprite.afflicted.skel
+heroes/houndmaster/anim/houndmaster.sprite.attack_club.atlas
+heroes/houndmaster/anim/houndmaster.sprite.attack_club.skel
+heroes/houndmaster/anim/houndmaster.sprite.attack_guard.atlas
+heroes/houndmaster/anim/houndmaster.sprite.attack_guard.skel
+heroes/houndmaster/anim/houndmaster.sprite.attack_heal.atlas
+heroes/houndmaster/anim/houndmaster.sprite.attack_heal.skel
+heroes/houndmaster/anim/houndmaster.sprite.attack_howl.atlas
+heroes/houndmaster/anim/houndmaster.sprite.attack_howl.skel
+heroes/houndmaster/anim/houndmaster.sprite.attack_point.atlas
+heroes/houndmaster/anim/houndmaster.sprite.attack_point.skel
+heroes/houndmaster/anim/houndmaster.sprite.attack_rush.atlas
+heroes/houndmaster/anim/houndmaster.sprite.attack_rush.skel
+heroes/houndmaster/anim/houndmaster.sprite.attack_sickem.atlas
+heroes/houndmaster/anim/houndmaster.sprite.attack_sickem.skel
+heroes/houndmaster/anim/houndmaster.sprite.camp.atlas
+heroes/houndmaster/anim/houndmaster.sprite.camp.skel
+heroes/houndmaster/anim/houndmaster.sprite.combat.atlas
+heroes/houndmaster/anim/houndmaster.sprite.combat.skel
+heroes/houndmaster/anim/houndmaster.sprite.defend.atlas
+heroes/houndmaster/anim/houndmaster.sprite.defend.skel
+heroes/houndmaster/anim/houndmaster.sprite.heroic.atlas
+heroes/houndmaster/anim/houndmaster.sprite.heroic.skel
+heroes/houndmaster/anim/houndmaster.sprite.idle.atlas
+heroes/houndmaster/anim/houndmaster.sprite.idle.skel

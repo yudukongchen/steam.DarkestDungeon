@@ -1,0 +1,337 @@
+{
+	"configuration": {
+		"class_specific_number_of_classes_threshold": 4
+	},
+
+	"skills": [
+
+		{
+			"id": "ji_er_camp_1",
+			"level": 0,
+			"cost": 2,
+			"use_limit": 1,
+			"effects": [{
+					"selection": "individual",
+					"requirements": [],
+					"chance": {
+						"code": "a",
+						"amount": 1.0
+					},
+					"type": "health_heal_max_health_percent",
+					"sub_type": "",
+					"amount": 0.2
+				},
+				{
+					"selection": "individual",
+					"requirements": [],
+					"chance": {
+						"code": "b",
+						"amount": 1
+					},
+					"type": "remove_bleeding",
+					"sub_type": "",
+					"amount": 0
+				}
+			],
+			"hero_classes": ["ji_er"],
+			"upgrade_requirements": [{
+				"code": "0",
+				"currency_cost": [{
+					"type": "gold",
+					"amount": 1750
+				}],
+				"prerequisite_requirements": [
+
+				]
+			}]
+		},
+
+
+		{
+
+			"id": "ji_er_camp_2",
+			"level": 0,
+			"cost": 3,
+			"use_limit": 1,
+			"effects": [{
+
+					"selection": "self",
+					"requirements": [],
+					"chance": {
+						"code": "a",
+						"amount": 1.0
+				    },
+			
+					"type": "buff",
+					"sub_type": "ji_er_refresh_1_1",
+					"amount": 0.08
+				},
+				{ 
+					"selection" : "self",
+					"requirements" : [],
+					"chance" : { "code" : "c", "amount": 1 },
+                    "type": "buff",
+                    "sub_type" : "campingSPDBuff",
+					"amount" : 4
+
+				},				
+				{ 
+					"selection" : "self",
+					"requirements" : [],
+					"chance" : { "code" : "d", "amount": 1 },
+                    "type": "health_heal_max_health_percent",
+                    "sub_type" : "",
+					"amount" : 0.5
+				}			
+			],
+			"hero_classes": ["ji_er"],
+			"upgrade_requirements": [{
+				"code": "0",
+				"currency_cost": [{
+					"type": "gold",
+					"amount": 1750
+				}],
+				"prerequisite_requirements": [
+
+
+				]
+			}]
+		},
+
+		{
+			"id": "ji_er_camp_3",
+			"level": 0,
+			"cost": 3,
+			"use_limit": 1,
+			"effects": [{
+					"selection": "self",
+					"requirements": [],
+					"chance": {
+						"code": "a",
+						"amount": 1.0
+					},
+					"type": "buff",
+					"sub_type": "ji_er_camphpmax_1_1",
+					"amount": 1
+				},
+				{ 
+					"selection" : "self",
+					"requirements" : [],
+					"chance" : { "code" : "b", "amount": 1.0 },
+                    "type": "buff",
+                    "sub_type" : "ji_er_camphpmax_1_2",
+					"amount" : 0.1
+
+				},
+				{ 
+					"selection" : "self",
+					"requirements" : [],
+					"chance" : { "code" : "c", "amount": 1.0 },
+                    "type": "buff",
+                    "sub_type" : "ji_er_camphpmax_1_3",
+					"amount" : 0.2
+				},
+				{ 
+					"selection" : "self",
+					"requirements" : [],
+					"chance" : { "code" : "d", "amount": 1.0 },
+                    "type": "buff",
+                    "sub_type" : "ji_er_camphpmax_1_4",
+					"amount" : 0.2
+				},
+				{ 
+					"selection" : "party_other",
+					"requirements" : [],
+					"chance" : { "code" : "e", "amount": 1.0 },
+                    "type": "stress_damage_amount",
+                    "sub_type" : "",
+					"amount" : 10
+				},
+				{ 
+					"selection" : "party_other",
+					"requirements" : [],
+					"chance" : { "code" : "f", "amount": 1.0 },
+                    "type": "health_damage_max_health_percent",
+                    "sub_type" : "",
+					"amount" : 0.2
+				}
+			],
+			"hero_classes": ["ji_er"],
+			"upgrade_requirements": [{
+				"code": "0",
+				"currency_cost": [{
+					"type": "gold",
+					"amount": 1750
+				}],
+				"prerequisite_requirements": [
+
+				]
+			}]
+		},
+
+		{
+
+			"id": "ji_er_camp_4",
+			"level": 0,
+			"cost": 3,
+			"use_limit": 1,
+			"effects": [{
+					"selection" : "self",
+					"requirements" : [],
+					"chance" : { "code" : "a", "amount": 1.0 },
+                    "type": "health_damage_max_health_percent",
+                    "sub_type" : "",
+					"amount" :  0.50
+				},
+				{
+					"selection": "self",
+					"requirements": [],
+					"chance": {
+						"code": "b",
+						"amount": 1
+					},
+					"type": "stress_heal_amount",
+					"sub_type": "",
+					"amount": 50
+				},
+				{
+					"selection": "self",
+					"requirements": [],
+					"chance": {
+						"code": "c",
+						"amount": 1
+					},
+					"type": "buff",
+					"sub_type": "campingSPDBuff",
+					"amount": -4
+				},
+				{
+					"selection": "self",
+					"requirements": [],
+					"chance": {
+						"code": "d",
+						"amount": 1
+					},
+					"type": "buff",
+					"sub_type": "campingACCBuff",
+					"amount": -0.10
+				},
+				{
+					"selection": "individual",
+					"requirements": [],
+					"chance": {
+						"code": "f",
+						"amount": 1
+					},
+					"type": "stress_heal_amount",
+					"sub_type": "",
+					"amount": 20
+				},
+				{
+					"selection": "individual",
+					"requirements": ["afflicted"],
+					"chance": {
+						"code": "g",
+						"amount": 1
+					},
+					"type": "stress_heal_amount",
+					"sub_type": "",
+					"amount": 50
+				},
+				{
+					"selection": "individual",
+					"requirements": [],
+					"chance": {
+						"code": "h",
+						"amount": 1
+					},
+					"type": "buff",
+					"sub_type": "campingACCBuff",
+					"amount": -0.05
+				},
+				{
+					"selection": "individual",
+					"requirements": [],
+					"chance": {
+						"code": "i",
+						"amount": 1
+					},
+					"type": "buff",
+					"sub_type": "campingSPDBuff",
+					"amount": -2
+				}			
+			],
+			"hero_classes": ["ji_er"],
+			"upgrade_requirements": [{
+				"code": "0",
+				"currency_cost": [{
+					"type": "gold",
+					"amount": 1750
+				}],
+				"prerequisite_requirements": [
+
+				]
+			}]
+		},
+
+		{
+			"id": "ji_er_camp_5",
+			"level": 0,
+			"cost": 5,
+			"use_limit": 1,
+			"effects": [{
+					"selection": "individual",
+					"requirements": ["afflicted"],
+					"chance": {
+						"code": "a",
+						"amount": 0.5
+					},
+					"type": "stress_heal_amount",
+					"sub_type": "",
+					"amount": 200
+				},
+				{
+					"selection": "party_other",
+					"requirements": [],
+					"chance": {
+						"code": "b",
+						"amount": 1
+					},
+					"type": "stress_heal_amount",
+					"sub_type": "",
+					"amount": 15
+				},				
+				{
+					"selection": "individual",
+					"requirements": ["afflicted"],
+					"chance": {
+						"code": "c",
+						"amount": 0.5
+					},
+					"type": "stress_damage_amount",
+					"sub_type": "",
+					"amount": 30
+				},
+				{
+					"selection" : "self",
+					"requirements" : [],
+					"chance" : { "code" : "d", "amount": 1.0 },
+                    "type": "reduce_ambush_chance",
+                    "sub_type" : "",
+					"amount" : 1.0
+				}				
+			],
+			"hero_classes": ["ji_er"],
+			"upgrade_requirements": [{
+				"code": "0",
+				"currency_cost": [{
+					"type": "gold",
+					"amount": 1750
+				}],
+				"prerequisite_requirements": [
+
+				]
+			}]
+		}
+	]
+}

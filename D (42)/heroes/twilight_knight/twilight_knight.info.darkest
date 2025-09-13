@@ -1,0 +1,90 @@
+resistances: .stun 60% .poison 40% .bleed 10% .disease 20% .move 60% .debuff 40% .death_blow 67% .trap 10%
+crit: .effects "on_crit_resolve"
+
+//Weapon Skills
+weapon: .name "twilight_knight_weapon_0" .atk 0% .dmg 8 12 .crit 4% .spd 3
+weapon: .name "twilight_knight_weapon_1" .atk 0% .dmg 9 14 .crit 5% .spd 3 .upgradeRequirementCode 0
+weapon: .name "twilight_knight_weapon_2" .atk 0% .dmg 10 15 .crit 6% .spd 4 .upgradeRequirementCode 1
+weapon: .name "twilight_knight_weapon_3" .atk 0% .dmg 11 17 .crit 7% .spd 4 .upgradeRequirementCode 2
+weapon: .name "twilight_knight_weapon_4" .atk 0% .dmg 12 18 .crit 8% .spd 5 .upgradeRequirementCode 3
+
+//Armour Skills
+armour: .name "twilight_knight_armour_0" .def 10% .prot 0 .hp 24 .spd 0
+armour: .name "twilight_knight_armour_1" .def 15% .prot 0 .hp 30 .spd 0 .upgradeRequirementCode 0
+armour: .name "twilight_knight_armour_2" .def 20% .prot 0 .hp 36 .spd 0 .upgradeRequirementCode 1
+armour: .name "twilight_knight_armour_3" .def 25% .prot 0 .hp 42 .spd 0 .upgradeRequirementCode 2
+armour: .name "twilight_knight_armour_4" .def 30% .prot 0 .hp 48 .spd 0 .upgradeRequirementCode 3
+
+//Combat Skills
+
+//Hack
+combat_skill: .id "hack" .level 0 .type "melee" .atk 85% .dmg 0% .crit 5% .launch 12 .target 12 .is_crit_valid True  .effect "hack_stress_heal_1" .generation_guaranteed true
+combat_skill: .id "hack" .level 1 .type "melee" .atk 90% .dmg 0% .crit 5% .launch 12 .target 12 .is_crit_valid True .effect "hack_stress_heal_2"
+combat_skill: .id "hack" .level 2 .type "melee" .atk 95% .dmg 0% .crit 6% .launch 12 .target 12 .is_crit_valid True .effect "hack_stress_heal_3"
+combat_skill: .id "hack" .level 3 .type "melee" .atk 100% .dmg 0% .crit 6% .launch 12 .target 12 .is_crit_valid True  .effect "hack_stress_heal_4"
+combat_skill: .id "hack" .level 4 .type "melee" .atk 105% .dmg 0% .crit 7% .launch 12 .target 12 .is_crit_valid True .effect "hack_stress_heal_5"
+
+//Cleave
+combat_skill: .id "cleave" .level 0 .type "melee" .atk 85% .dmg -60% .crit 2% .launch 12 .target ~32 .is_crit_valid True  .effect "Bolo Push 1A"
+combat_skill: .id "cleave" .level 1 .type "melee" .atk 90% .dmg -60% .crit 3% .launch 12 .target ~32 .is_crit_valid True  .effect "Bolo Push 1B"
+combat_skill: .id "cleave" .level 2 .type "melee" .atk 95% .dmg -60% .crit 3% .launch 12 .target ~32 .is_crit_valid True  .effect "Bolo Push 1C"
+combat_skill: .id "cleave" .level 3 .type "melee" .atk 100% .dmg -60% .crit 4% .launch 12 .target ~32 .is_crit_valid True  .effect "Bolo Push 1D"
+combat_skill: .id "cleave" .level 4 .type "melee" .atk 105% .dmg -60% .crit 4% .launch 12 .target ~32 .is_crit_valid True  .effect "Bolo Push 1E"
+
+//Slay The Beast
+combat_skill: .id "slay_the_beast" .level 0 .type "melee" .atk 85% .dmg 0% .crit 5% .launch 12 .target 12 .is_crit_valid True  .effect "STB_Beast_Dmg_1" "STB_Eld_Dmg_1" "STB_Exhaust" "TK Mark Self"
+combat_skill: .id "slay_the_beast" .level 1 .type "melee" .atk 90% .dmg 0% .crit 6% .launch 12 .target 12 .is_crit_valid True  .effect "STB_Beast_Dmg_2" "STB_Eld_Dmg_2" "STB_Exhaust" "TK Mark Self"
+combat_skill: .id "slay_the_beast" .level 2 .type "melee" .atk 95% .dmg 0% .crit 7% .launch 12 .target 12 .is_crit_valid True  .effect "STB_Beast_Dmg_3" "STB_Eld_Dmg_3" "STB_Exhaust" "TK Mark Self"
+combat_skill: .id "slay_the_beast" .level 3 .type "melee" .atk 100% .dmg 0% .crit 8% .launch 12 .target 12 .is_crit_valid True  .effect "STB_Beast_Dmg_4" "STB_Eld_Dmg_4" "STB_Exhaust" "TK Mark Self"
+combat_skill: .id "slay_the_beast" .level 4 .type "melee" .atk 105% .dmg 0% .crit 9% .launch 12 .target 12 .is_crit_valid True  .effect "STB_Beast_Dmg_5" "STB_Eld_Dmg_5" "STB_Exhaust" "TK Mark Self"
+
+//Strike to Stun
+combat_skill: .id "strike_to_stun" .level 0 .type "melee" .atk 80% .dmg -60% .crit 0% .launch 21 .target 12 .is_crit_valid True  .effect "s2s_stun_debuff" "Stun 1" 
+combat_skill: .id "strike_to_stun" .level 1 .type "melee" .atk 85% .dmg -60% .crit 0% .launch 21 .target 12 .is_crit_valid True  .effect "s2s_stun_debuff" "Stun 2" 
+combat_skill: .id "strike_to_stun" .level 2 .type "melee" .atk 90% .dmg -60% .crit 1% .launch 21 .target 12 .is_crit_valid True  .effect "s2s_stun_debuff" "Stun 3" 
+combat_skill: .id "strike_to_stun" .level 3 .type "melee" .atk 95% .dmg -60% .crit 2% .launch 21 .target 12 .is_crit_valid True  .effect "s2s_stun_debuff" "Stun 4" 
+combat_skill: .id "strike_to_stun" .level 4 .type "melee" .atk 100% .dmg -60% .crit 2% .launch 21 .target 12 .is_crit_valid True  .effect "s2s_stun_debuff" "Stun 5" 
+
+//Anticipation
+combat_skill: .id "anticipation" .level 0 .type "melee" .atk 0% .dmg 0% .crit 0% .launch 12 .target  .is_crit_valid True  .effect "anti_riposte" "anti_buff_1" "TK Mark Self"
+combat_skill: .id "anticipation" .level 1 .type "melee" .atk 0% .dmg 0% .crit 0% .launch 12 .target  .is_crit_valid True  .effect "anti_riposte" "anti_buff_2" "TK Mark Self"
+combat_skill: .id "anticipation" .level 2 .type "melee" .atk 0% .dmg 0% .crit 0% .launch 12 .target  .is_crit_valid True  .effect "anti_riposte" "anti_buff_3" "TK Mark Self"
+combat_skill: .id "anticipation" .level 3 .type "melee" .atk 0% .dmg 0% .crit 0% .launch 12 .target  .is_crit_valid True  .effect "anti_riposte" "anti_buff_4" "TK Mark Self"
+combat_skill: .id "anticipation" .level 4 .type "melee" .atk 0% .dmg 0% .crit 0% .launch 12 .target  .is_crit_valid True  .effect "anti_riposte" "anti_buff_5" "TK Mark Self"
+
+//Glimmer of Hope
+combat_skill: .id "glimmer_of_hope" .level 0 .type "ranged" .atk 0% .dmg 0% .crit 0% .launch 1234 .target @~1234  .effect "GOH_self_stress_1" "GOH_torch_1" "GOH_heal_stress_1" "GOH_remove_stealth" "TK Mark Self" .is_stall_invalidating false
+combat_skill: .id "glimmer_of_hope" .level 1 .type "ranged" .atk 0% .dmg 0% .crit 0% .launch 1234 .target @~1234  .effect "GOH_self_stress_2" "GOH_torch_2" "GOH_heal_stress_2" "GOH_remove_stealth" "TK Mark Self" .is_stall_invalidating false
+combat_skill: .id "glimmer_of_hope" .level 2 .type "ranged" .atk 0% .dmg 0% .crit 0% .launch 1234 .target @~1234  .effect "GOH_self_stress_3" "GOH_torch_3" "GOH_heal_stress_3" "GOH_remove_stealth" "TK Mark Self" .is_stall_invalidating false
+combat_skill: .id "glimmer_of_hope" .level 3 .type "ranged" .atk 0% .dmg 0% .crit 0% .launch 1234 .target @~1234  .effect "GOH_self_stress_4" "GOH_torch_4" "GOH_heal_stress_4" "GOH_remove_stealth" "TK Mark Self" .is_stall_invalidating false
+combat_skill: .id "glimmer_of_hope" .level 4 .type "ranged" .atk 0% .dmg 0% .crit 0% .launch 4321 .target @~1234  .effect "GOH_self_stress_5" "GOH_torch_5" "GOH_heal_stress_5" "GOH_remove_stealth" "TK Mark Self" .is_stall_invalidating false
+
+//Leap of Faith
+combat_skill: .id "leap_of_faith" .level 0 .type "melee" .atk 90% .dmg 10% .crit 4% .move 0 2 .launch 234 .target 12 .is_crit_valid True .effect "LOF_Exhaust" "LOF_buff_1" "TK Mark Self"
+combat_skill: .id "leap_of_faith" .level 1 .type "melee" .atk 95% .dmg 15% .crit 5% .move 0 2 .launch 234 .target 12 .is_crit_valid True .effect "LOF_Exhaust" "LOF_buff_2" "TK Mark Self"
+combat_skill: .id "leap_of_faith" .level 2 .type "melee" .atk 100% .dmg 20% .crit 6% .move 0 2 .launch 234 .target 12 .is_crit_valid True .effect "LOF_Exhaust" "LOF_buff_3" "TK Mark Self"
+combat_skill: .id "leap_of_faith" .level 3 .type "melee" .atk 105% .dmg 25% .crit 7% .move 0 2 .launch 234 .target 12 .is_crit_valid True .effect "LOF_Exhaust" "LOF_buff_4" "TK Mark Self"
+combat_skill: .id "leap_of_faith" .level 4 .type "melee" .atk 110% .dmg 30% .crit 8% .move 0 2 .launch 234 .target 12 .is_crit_valid True .effect "LOF_Exhaust" "LOF_buff_5" "TK Mark Self"
+
+
+
+//Riposte Skill
+riposte_skill: .id "riposte1" .level 0 .type "melee" .atk 90% .dmg -30% .crit 0% .launch 1234 .target 1234 .is_crit_valid True .effect "rip_crit_buff"
+
+//Move Skill
+combat_move_skill: .id "move" .level 0 .type "move" .move 1 1 .launch 4321
+
+//Tag-id-controlled-generation-etc
+
+tag: .id "heavy"
+tag: .id "non-religious"
+tag: .id "twilight_knight"
+
+//District Tag
+tag: .id "outsiders_bonfire"
+
+deaths_door: .buffs deathsdoorACCDebuff deathsdoorDMGLowDebuff deathsdoorDMGHighDebuff deathsdoorSPDDebuff deathsdoorSRDebuff .recovery_buffs mortalityACCDebuff mortalityDMGLowDebuff mortalityDMGHighDebuff mortalitySPDDebuff mortalitySRDebuff .recovery_heart_attack_buffs heartattackACCDebuff heartattackDMGLowDebuff heartattackDMGHighDebuff heartattackSPDDebuff heartattackSRDebuff
+controlled: .target_rank 1
+id_index: .index 24
+skill_selection: .can_select_combat_skills true .number_of_selected_combat_skills_max 4
+generation:  .is_generation_enabled true .number_of_positive_quirks_min 1 .number_of_positive_quirks_max 2 .number_of_negative_quirks_min 1 .number_of_negative_quirks_max 2 .number_of_class_specific_camping_skills 2 .number_of_shared_camping_skills 1 .number_of_random_combat_skills 4 .number_of_cards_in_deck 5 .card_chance 1.0

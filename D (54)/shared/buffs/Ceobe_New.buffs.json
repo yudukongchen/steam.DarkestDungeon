@@ -1,0 +1,2944 @@
+	{
+   "buffs":
+   [
+	  {
+			"id": "Ceobe_Des_1",
+			"stat_type": "upgrade_discount",
+			"stat_sub_type": "CeobeDes1",
+			"amount": 1,
+			"has_description" : true,
+			"remove_on_battle_complete" : false,
+			"remove_if_not_active": false,
+			"is_clear_debuff_valid" : false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+	  {
+			"id": "Ceobe_Des_2",
+			"stat_type": "upgrade_discount",
+			"stat_sub_type": "CeobeDes2",
+			"amount": 1,
+			"has_description" : true,
+			"remove_on_battle_complete" : false,
+			"remove_if_not_active": false,
+			"is_clear_debuff_valid" : false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "Ceobe_Des_3",
+			"stat_type": "upgrade_discount",
+			"stat_sub_type": "CeobeDes3",
+			"amount": 1,
+			"has_description" : true,
+			"remove_on_battle_complete" : false,
+			"remove_if_not_active": false,
+			"is_clear_debuff_valid" : false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "Ceobe_Des_4",
+			"stat_type": "upgrade_discount",
+			"stat_sub_type": "CeobeDes4",
+			"amount": 1,
+			"has_description" : true,
+			"remove_on_battle_complete" : false,
+			"remove_if_not_active": false,
+			"is_clear_debuff_valid" : false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "Ceobe_Des_5",
+			"stat_type": "upgrade_discount",
+			"stat_sub_type": "CeobeDes5",
+			"amount": 1,
+			"has_description" : true,
+			"remove_on_battle_complete" : false,
+			"remove_if_not_active": false,
+			"is_clear_debuff_valid" : false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "Ceobe_Des_6",
+			"stat_type": "upgrade_discount",
+			"stat_sub_type": "CeobeDes6",
+			"amount": 1,
+			"has_description" : true,
+			"remove_on_battle_complete" : false,
+			"remove_if_not_active": false,
+			"is_clear_debuff_valid" : false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "Ceobe_Des_7",
+			"stat_type": "upgrade_discount",
+			"stat_sub_type": "CeobeDes7",
+			"amount": 1,
+			"has_description" : true,
+			"remove_on_battle_complete" : false,
+			"remove_if_not_active": false,
+			"is_clear_debuff_valid" : false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "Ceobe_Des_8",
+			"stat_type": "upgrade_discount",
+			"stat_sub_type": "CeobeDes8",
+			"amount": 1,
+			"has_description" : true,
+			"remove_on_battle_complete" : false,
+			"remove_if_not_active": false,
+			"is_clear_debuff_valid" : false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "Ceobe_Des_9",
+			"stat_type": "upgrade_discount",
+			"stat_sub_type": "CeobeDes9",
+			"amount": 1,
+			"has_description" : true,
+			"remove_on_battle_complete" : false,
+			"remove_if_not_active": false,
+			"is_clear_debuff_valid" : false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "Ceobe_Des_10",
+			"stat_type": "upgrade_discount",
+			"stat_sub_type": "CeobeDes10",
+			"amount": 1,
+			"has_description" : true,
+			"remove_on_battle_complete" : false,
+			"remove_if_not_active": false,
+			"is_clear_debuff_valid" : false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "Ceobe_Des_11",
+			"stat_type": "upgrade_discount",
+			"stat_sub_type": "CeobeDes11",
+			"amount": 1,
+			"has_description" : true,
+			"remove_on_battle_complete" : false,
+			"remove_if_not_active": false,
+			"is_clear_debuff_valid" : false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+			"id": "Ceobe_Des_12",
+			"stat_type": "upgrade_discount",
+			"stat_sub_type": "CeobeDes12",
+			"amount": 1,
+			"has_description" : true,
+			"remove_on_battle_complete" : false,
+			"remove_if_not_active": false,
+			"is_clear_debuff_valid" : false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+		},
+		{
+         "id" : "Ceobe_Charge_Up_1_Tooltip",
+         "stat_type" : "quirk_tag_evolution_duration",
+         "stat_sub_type" : "AAA_Charge",
+         "amount" : 1,
+		 "remove_on_battle_complete" : false,
+         "remove_if_not_active" : true,
+		 "is_clear_debuff_valid": false,
+		 "has_description": true,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "Ceobe_Charge_Up_2_Tooltip",
+         "stat_type" : "quirk_tag_evolution_duration",
+         "stat_sub_type" : "AAA_Charge",
+         "amount" : 2,
+		 "remove_on_battle_complete" : false,
+         "remove_if_not_active" : true,
+		 "is_clear_debuff_valid": false,
+		 "has_description": true,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "Ceobe_Charge_Up_3_Tooltip",
+         "stat_type" : "quirk_tag_evolution_duration",
+         "stat_sub_type" : "AAA_Charge",
+         "amount" : 3,
+		 "remove_on_battle_complete" : false,
+         "remove_if_not_active" : true,
+		 "is_clear_debuff_valid": false,
+		 "has_description": true,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "Ceobe_Charge_Up_4_Tooltip",
+         "stat_type" : "quirk_tag_evolution_duration",
+         "stat_sub_type" : "AAA_Charge",
+         "amount" : 4,
+		 "remove_on_battle_complete" : false,
+         "remove_if_not_active" : true,
+		 "is_clear_debuff_valid": false,
+		 "has_description": true,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "Ceobe_Charge_Up_5_Tooltip",
+         "stat_type" : "quirk_tag_evolution_duration",
+         "stat_sub_type" : "AAA_Charge",
+         "amount" : 5,
+		 "remove_on_battle_complete" : false,
+         "remove_if_not_active" : true,
+		 "is_clear_debuff_valid": false,
+		 "has_description": true,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "Ceobe_Charge_Up_6_Tooltip",
+         "stat_type" : "quirk_tag_evolution_duration",
+         "stat_sub_type" : "AAA_Charge",
+         "amount" : 6,
+		 "remove_on_battle_complete" : false,
+         "remove_if_not_active" : true,
+		 "is_clear_debuff_valid": false,
+		 "has_description": true,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "Ceobe_DazeL1",
+         "stat_type" : "disable_combat_skill_attribute",
+         "stat_sub_type" : "daze",
+         "amount" : -1,
+		 "has_description": false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_DazeL2",
+         "stat_type" : "disable_combat_skill_attribute",
+         "stat_sub_type" : "daze",
+         "amount" : -2,
+		 "has_description": false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_DazeL3",
+         "stat_type" : "disable_combat_skill_attribute",
+         "stat_sub_type" : "daze",
+         "amount" : -3,
+		 "has_description": false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_DazeL4",
+         "stat_type" : "disable_combat_skill_attribute",
+         "stat_sub_type" : "daze",
+         "amount" : -4,
+		 "has_description": false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_DazeL5",
+         "stat_type" : "disable_combat_skill_attribute",
+         "stat_sub_type" : "daze",
+         "amount" : -5,
+		 "has_description": false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_DazeL6",
+         "stat_type" : "disable_combat_skill_attribute",
+         "stat_sub_type" : "daze",
+         "amount" : -6,
+		 "has_description": false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_DisDaze8",
+         "stat_type" : "disable_combat_skill_attribute",
+         "stat_sub_type" : "daze",
+         "amount" : 8,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_DisDaze",
+         "stat_type" : "disable_combat_skill_attribute",
+         "stat_sub_type" : "daze",
+         "amount" : 1,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_DisDaze1",
+         "stat_type" : "disable_combat_skill_attribute",
+         "stat_sub_type" : "daze",
+         "amount" : 1,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_GainDaze1",
+         "stat_type" : "disable_combat_skill_attribute",
+         "stat_sub_type" : "daze",
+         "amount" : -1,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_GainDaze2",
+         "stat_type" : "disable_combat_skill_attribute",
+         "stat_sub_type" : "daze",
+         "amount" : -2,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_DisDaze100",
+         "stat_type" : "disable_combat_skill_attribute",
+         "stat_sub_type" : "daze",
+         "amount" : 100,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_DisStress",
+         "stat_type" : "disable_combat_skill_attribute",
+         "stat_sub_type" : "stress",
+         "amount" : 1,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_DisStun",
+         "stat_type" : "disable_combat_skill_attribute",
+         "stat_sub_type" : "stun",
+         "amount" : 1,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_DisBleed",
+         "stat_type" : "disable_combat_skill_attribute",
+         "stat_sub_type" : "bleed",
+         "amount" : 10000,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_DisPoison",
+         "stat_type" : "disable_combat_skill_attribute",
+         "stat_sub_type" : "poison",
+         "amount" : 10000,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_DisGuard",
+         "stat_type" : "disable_combat_skill_attribute",
+         "stat_sub_type" : "guard",
+         "amount" : 10000,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_GainGuard",
+         "stat_type" : "disable_combat_skill_attribute",
+         "stat_sub_type" : "guard",
+         "amount" : -100000,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_IGNP",
+         "stat_type" : "ignore_protection",
+         "stat_sub_type" : "", 
+         "amount" : 1,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_IGNP50",
+         "stat_type" : "ignore_protection",
+         "stat_sub_type" : "", 
+         "amount" : 0.5,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_IGST",
+         "stat_type" : "ignore_stealth",
+         "stat_sub_type" : "", 
+         "amount" : 1,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_SPDL3",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "speed_rating", 
+         "amount" : -3,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_SPDL4",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "speed_rating", 
+         "amount" : -4,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_SPDL5",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "speed_rating", 
+         "amount" : -5,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_SPDL6",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "speed_rating", 
+         "amount" : -6,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_CRITL10Last",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "crit_chance", 
+         "amount" : -0.10,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "activated_last",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_CRITL12Last",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "crit_chance", 
+         "amount" : -0.12,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "activated_last",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_CRITL14Last",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "crit_chance", 
+         "amount" : -0.14,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "activated_last",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_CRITL16Last",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "crit_chance", 
+         "amount" : -0.16,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "activated_last",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_CRITL18Last",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "crit_chance", 
+         "amount" : -0.18,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "activated_last",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_STUN40",
+         "stat_type" : "stun_chance",
+         "stat_sub_type" : "", 
+         "amount" : 0.4,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_DEBUFF40",
+         "stat_type" : "debuff_chance",
+         "stat_sub_type" : "", 
+         "amount" : 0.4,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_PROTL20",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "protection_rating", 
+         "amount" : -0.2,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_CRIT20",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "crit_chance", 
+         "amount" : 0.2,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_SkillDisStress",
+         "stat_type" : "disable_combat_skill_attribute",
+         "stat_sub_type" : "stress",
+         "amount" : 1,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_ACCL7",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "attack_rating", 
+         "amount" : -0.07,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_ACCL9",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "attack_rating", 
+         "amount" : -0.09,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_ACCL11",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "attack_rating", 
+         "amount" : -0.11,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_ACCL13",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "attack_rating", 
+         "amount" : -0.13,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_ACCL15",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "attack_rating", 
+         "amount" : -0.15,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_ACC3",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "attack_rating", 
+         "amount" : 0.03,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_ACC4",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "attack_rating", 
+         "amount" : 0.04,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_ACC5",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "attack_rating", 
+         "amount" : 0.05,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_ACC6",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "attack_rating", 
+         "amount" : 0.06,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_ACC7",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "attack_rating", 
+         "amount" : 0.07,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_ACC9",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "attack_rating", 
+         "amount" : 0.09,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_ACC11",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "attack_rating", 
+         "amount" : 0.11,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_ACC13",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "attack_rating", 
+         "amount" : 0.13,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_ACC15",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "attack_rating", 
+         "amount" : 0.15,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_CRIT3",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "crit_chance", 
+         "amount" : 0.03,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_CRIT4",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "crit_chance", 
+         "amount" : 0.04,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_CRIT5",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "crit_chance", 
+         "amount" : 0.05,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_CRIT6",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "crit_chance", 
+         "amount" : 0.06,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_CRIT7",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "crit_chance", 
+         "amount" : 0.07,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_CRIT9",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "crit_chance", 
+         "amount" : 0.09,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_CRIT11",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "crit_chance", 
+         "amount" : 0.11,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_CRIT13",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "crit_chance", 
+         "amount" : 0.13,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_CRIT15",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "crit_chance", 
+         "amount" : 0.15,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_IGNP7",
+         "stat_type" : "ignore_protection",
+         "stat_sub_type" : "", 
+         "amount" : 0.07,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_IGNP8",
+         "stat_type" : "ignore_protection",
+         "stat_sub_type" : "", 
+         "amount" : 0.08,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_IGNP10",
+         "stat_type" : "ignore_protection",
+         "stat_sub_type" : "", 
+         "amount" : 0.1,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_IGNP11",
+         "stat_type" : "ignore_protection",
+         "stat_sub_type" : "", 
+         "amount" : 0.11,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_IGNP13",
+         "stat_type" : "ignore_protection",
+         "stat_sub_type" : "", 
+         "amount" : 0.13,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_IGNP15",
+         "stat_type" : "ignore_protection",
+         "stat_sub_type" : "", 
+         "amount" : 0.15,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_IGNP17",
+         "stat_type" : "ignore_protection",
+         "stat_sub_type" : "", 
+         "amount" : 0.17,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_IGNP20",
+         "stat_type" : "ignore_protection",
+         "stat_sub_type" : "", 
+         "amount" : 0.20,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_IGNP22",
+         "stat_type" : "ignore_protection",
+         "stat_sub_type" : "", 
+         "amount" : 0.22,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_IGNP25",
+         "stat_type" : "ignore_protection",
+         "stat_sub_type" : "", 
+         "amount" : 0.25,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_StressL20IfMB",
+         "stat_type" : "stress_dmg_received_percent",
+         "stat_sub_type" : "", 
+         "amount" : -0.2,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_item_id",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Ceobe_Stw"
+         }
+	  },
+	  {
+         "id" : "Ceobe_Stress20IfNOMB",
+         "stat_type" : "stress_dmg_received_percent",
+         "stat_sub_type" : "", 
+         "amount" : 0.2,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_item_id",
+         "is_false_rule" : true,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Ceobe_Stw"
+         }
+	  },
+	  {
+         "id" : "Ceobe_ACC10IfMB",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "attack_rating", 
+         "amount" : 0.1,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_item_id",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Ceobe_Stw"
+         }
+	  },
+	  {
+         "id" : "Ceobe_DMGH10IfMB",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high", 
+         "amount" : 0.1,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_item_id",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Ceobe_Stw"
+         }
+	  },
+	  {
+         "id" : "Ceobe_DMGL10IfMB",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low", 
+         "amount" : 0.1,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_item_id",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Ceobe_Stw"
+         }
+	  },
+	  {
+         "id" : "Ceobe_CRIT20IfModeB",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "crit_chance", 
+         "amount" : 0.2,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "in_mode",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Ceobe_B"
+         }
+	  },
+	  {
+         "id" : "Ceobe_CRIT20IfModeC",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "crit_chance", 
+         "amount" : 0.2,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "in_mode",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Ceobe_C"
+         }
+	  },
+	  {
+         "id" : "Ceobe_MaxHp10A",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "max_hp", 
+         "amount" : 10,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_DMGH8",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high", 
+         "amount" : 0.08,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_DMGL8",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low", 
+         "amount" : 0.08,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_PROT8",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "protection_rating", 
+         "amount" : 0.08,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_MaxHp8",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "max_hp", 
+         "amount" : 0.08,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_Stress10",
+         "stat_type" : "stress_dmg_received_percent",
+         "stat_sub_type" : "", 
+         "amount" : 0.1,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_DEF20",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "defense_rating", 
+         "amount" : 0.2,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_MaxHpL10",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "max_hp", 
+         "amount" : -0.1,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_Scout20",
+         "stat_type" : "scouting_chance",
+         "stat_sub_type" : "", 
+         "amount" : 0.2,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_StressL10",
+         "stat_type" : "stress_dmg_received_percent",
+         "stat_sub_type" : "", 
+         "amount" : -0.1,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_StressL10A",
+         "stat_type" : "stress_dmg_received_percent",
+         "stat_sub_type" : "", 
+         "amount" : -0.1,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_PartySurpriseL20",
+         "stat_type" : "party_surprise_chance",
+         "stat_sub_type" : "", 
+         "amount" : -0.2,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_StressL40",
+         "stat_type" : "stress_dmg_received_percent",
+         "stat_sub_type" : "", 
+         "amount" : -0.4,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_EatL50",
+         "stat_type" : "food_consumption_percent",
+         "stat_sub_type" : "", 
+         "amount" : -0.5,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_Stun20",
+         "stat_type" : "stun_chance",
+         "stat_sub_type" : "", 
+         "amount" : 0.2,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  
+	  
+	  
+	  
+	  {
+         "id" : "Ceobe_DEF3",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "defense_rating", 
+         "amount" : 0.03,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_DEF4",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "defense_rating", 
+         "amount" : 0.04,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_DEF5",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "defense_rating", 
+         "amount" : 0.05,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_DEF6",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "defense_rating", 
+         "amount" : 0.06,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_DEF7",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "defense_rating", 
+         "amount" : 0.07,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_DEF9",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "defense_rating", 
+         "amount" : 0.09,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_DEF11",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "defense_rating", 
+         "amount" : 0.11,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_DEF13",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "defense_rating", 
+         "amount" : 0.13,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_DEF15",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "defense_rating", 
+         "amount" : 0.15,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_PROT3",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "protection_rating", 
+         "amount" : 0.03,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_PROT4",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "protection_rating", 
+         "amount" : 0.04,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_PROT5",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "protection_rating", 
+         "amount" : 0.05,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_PROT6",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "protection_rating", 
+         "amount" : 0.06,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_PROT7",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "protection_rating", 
+         "amount" : 0.07,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_PROT9",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "protection_rating", 
+         "amount" : 0.09,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_PROT11",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "protection_rating", 
+         "amount" : 0.11,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_PROT13",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "protection_rating", 
+         "amount" : 0.13,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_PROT15",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "protection_rating", 
+         "amount" : 0.15,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_MaxHp7",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "max_hp", 
+         "amount" : 0.07,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_MaxHp8",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "max_hp", 
+         "amount" : 0.08,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_MaxHp10",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "max_hp", 
+         "amount" : 0.1,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_MaxHp11",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "max_hp", 
+         "amount" : 0.11,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_MaxHp13",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "max_hp", 
+         "amount" : 0.13,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_MaxHp15",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "max_hp", 
+         "amount" : 0.15,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_MaxHp17",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "max_hp", 
+         "amount" : 0.17,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_MaxHp20",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "max_hp", 
+         "amount" : 0.20,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_MaxHp22",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "max_hp", 
+         "amount" : 0.22,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_MaxHp25",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "max_hp", 
+         "amount" : 0.25,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_StressDmg66Camp",
+         "stat_type" : "stress_dmg_percent",
+         "stat_sub_type" : "", 
+         "amount" : 0.66,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "in_camp",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_StressHeal99Camp",
+         "stat_type" : "stress_heal_percent",
+         "stat_sub_type" : "", 
+         "amount" : 0.99,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "in_camp",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  {
+         "id" : "Ceobe_Vit_NOStressHealRec",
+         "stat_type" : "stress_heal_received_percent",
+         "stat_sub_type" : "", 
+         "amount" : -10,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_Vit_StressRecL50",
+         "stat_type" : "stress_dmg_received_percent",
+         "stat_sub_type" : "", 
+         "amount" : -0.5,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_Vit_ACC5",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "attack_rating", 
+         "amount" : 0.05,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_Vit_DEF5",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "defense_rating", 
+         "amount" : 0.05,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_Vit_ACC5STRESSH30",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "attack_rating", 
+         "amount" : 0.05,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "stress_above",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 30,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_Vit_DEF5STRESSH30",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "defense_rating", 
+         "amount" : 0.05,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "stress_above",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 30,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_Vit_ACC5STRESSH60",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "attack_rating", 
+         "amount" : 0.05,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "stress_above",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 60,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_Vit_DEF5STRESSH60",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "defense_rating", 
+         "amount" : 0.05,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "stress_above",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 60,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_Vit_ACC5STRESSH90",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "attack_rating", 
+         "amount" : 0.05,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "stress_above",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 90,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_Vit_DEF5STRESSH90",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "defense_rating", 
+         "amount" : 0.05,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "stress_above",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 90,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_Vit_ACC5STRESSH120",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "attack_rating", 
+         "amount" : 0.05,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "stress_above",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 120,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_Vit_DEF5STRESSH120",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "defense_rating", 
+         "amount" : 0.05,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "stress_above",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 120,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_Vit_ACC5STRESSH150",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "attack_rating", 
+         "amount" : 0.05,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "stress_above",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 150,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_Vit_DEF5STRESSH150",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "defense_rating", 
+         "amount" : 0.05,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "stress_above",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 150,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_Vit_ACC5STRESSH180",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "attack_rating", 
+         "amount" : 0.05,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "stress_above",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 180,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_Vit_DEF5STRESSH180",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "defense_rating", 
+         "amount" : 0.05,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "stress_above",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 180,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_Vit_MaxHPL10",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "max_hp", 
+         "amount" : -0.1,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_AFF_DMGH5STRESSH30",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high", 
+         "amount" : 0.05,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "stress_above",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 30,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_AFF_DMGL5STRESSH30",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low", 
+         "amount" : 0.05,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "stress_above",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 30,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_AFF_CRIT5STRESSH30",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "crit_chance", 
+         "amount" : 0.05,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "stress_above",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 30,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_AFF_DMGH5STRESSH60",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high", 
+         "amount" : 0.05,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "stress_above",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 60,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_AFF_DMGL5STRESSH60",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low", 
+         "amount" : 0.05,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "stress_above",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 60,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_AFF_CRIT5STRESSH60",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "crit_chance", 
+         "amount" : 0.05,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "stress_above",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 60,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_AFF_DMGH5STRESSH90",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high", 
+         "amount" : 0.05,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "stress_above",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 90,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_AFF_DMGL5STRESSH90",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low", 
+         "amount" : 0.05,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "stress_above",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 90,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_AFF_CRIT5STRESSH90",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "crit_chance", 
+         "amount" : 0.05,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "stress_above",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 90,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_AFF_DMGH5STRESSH120",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high", 
+         "amount" : 0.05,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "stress_above",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 120,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_AFF_DMGL5STRESSH120",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low", 
+         "amount" : 0.05,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "stress_above",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 120,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_AFF_CRIT5STRESSH120",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "crit_chance", 
+         "amount" : 0.05,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "stress_above",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 120,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_AFF_DMGH5STRESSH150",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high", 
+         "amount" : 0.05,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "stress_above",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 150,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_AFF_DMGL5STRESSH150",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low", 
+         "amount" : 0.05,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "stress_above",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 150,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_AFF_CRIT5STRESSH150",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "crit_chance", 
+         "amount" : 0.05,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "stress_above",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 150,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_AFF_DMGH5STRESSH180",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high", 
+         "amount" : 0.05,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "stress_above",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 180,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_AFF_DMGL5STRESSH180",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low", 
+         "amount" : 0.05,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "stress_above",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 180,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_AFF_CRIT5STRESSH180",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "crit_chance", 
+         "amount" : 0.05,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "stress_above",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 180,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Ceobe_riposte",
+         "stat_type" : "riposte",
+         "stat_sub_type" : "",
+         "amount" : 1,
+		 "has_description": false,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+      {
+         "id": "Ceobe_RiposteOnMiss",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "riposte_on_miss_chance",
+         "amount" : 1.0,
+         "has_description" : false,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id": "Ceobe_RiposteOnHit",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "riposte_on_hit_chance",
+         "amount" : 1.0,
+         "has_description" : false,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  {
+         "id" : "Ceobe_DotHpHeal10",
+         "stat_type" : "hp_dot_heal",
+         "stat_sub_type" : "",
+         "amount" : 10,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "Ceobe_CAMP_IGNP20",
+         "stat_type" : "ignore_protection",
+         "stat_sub_type" : "",
+         "amount" : 0.2,
+		 "duration" : 4,
+         "duration_type" : "combat_end",
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "Ceobe_CAMP_CRIT7",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "crit_chance",
+         "amount" : 0.07,
+		 "duration" : 4,
+         "duration_type" : "combat_end",
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "Ceobe_CAMP_DEF10",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "defense_rating",
+         "amount" : 0.1,
+		 "duration" : 4,
+         "duration_type" : "combat_end",
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "Ceobe_CAMP_PROT10",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "protection_rating",
+         "amount" : 0.1,
+		 "duration" : 4,
+         "duration_type" : "combat_end",
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      }
+   ]
+}

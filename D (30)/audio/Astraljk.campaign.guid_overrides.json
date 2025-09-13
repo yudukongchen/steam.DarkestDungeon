@@ -1,0 +1,46 @@
+{
+    "event_guid_overrides":
+    [
+	
+        {"event_id": "event:/char/ally/Astraljk_Astraljk_Skill_1_Astraljk_A",                   "guid_override":"{a5c38699-d619-49b7-b710-e689ca6dc518}"},
+        {"event_id": "event:/char/ally/Astraljk_Astraljk_Skill_1_miss_Astraljk_A",                   "guid_override":"{a5c38699-d619-49b7-b710-e689ca6dc518}"},
+		{"event_id": "event:/char/ally/Astraljk_Astraljk_Skill_1_Astraljk_B",                   "guid_override":"{a5c38699-d619-49b7-b710-e689ca6dc518}"},
+        {"event_id": "event:/char/ally/Astraljk_Astraljk_Skill_1_miss_Astraljk_B",                   "guid_override":"{a5c38699-d619-49b7-b710-e689ca6dc518}"},
+
+		{"event_id": "event:/char/ally/Astraljk_Astraljk_Skill_2_Astraljk_A",                   "guid_override":"{239ac5be-ee20-4457-8fc7-81e9a80d13c4}"},
+        {"event_id": "event:/char/ally/Astraljk_Astraljk_Skill_2_miss_Astraljk_A",                   "guid_override":"{239ac5be-ee20-4457-8fc7-81e9a80d13c4}"},
+		{"event_id": "event:/char/ally/Astraljk_Astraljk_Skill_2_Astraljk_B",                   "guid_override":"{239ac5be-ee20-4457-8fc7-81e9a80d13c4}"},
+        {"event_id": "event:/char/ally/Astraljk_Astraljk_Skill_2_miss_Astraljk_B",                   "guid_override":"{239ac5be-ee20-4457-8fc7-81e9a80d13c4}"},
+
+		{"event_id": "event:/char/ally/Astraljk_Astraljk_Skill_3_Astraljk_A",                   "guid_override":"{99a32ccd-97a2-4e2d-953a-9299908f2cb4}"},
+        {"event_id": "event:/char/ally/Astraljk_Astraljk_Skill_3_miss_Astraljk_A",                   "guid_override":"{99a32ccd-97a2-4e2d-953a-9299908f2cb4}"},
+		{"event_id": "event:/char/ally/Astraljk_Astraljk_Skill_3_Astraljk_B",                   "guid_override":"{99a32ccd-97a2-4e2d-953a-9299908f2cb4}"},
+        {"event_id": "event:/char/ally/Astraljk_Astraljk_Skill_3_miss_Astraljk_B",                   "guid_override":"{99a32ccd-97a2-4e2d-953a-9299908f2cb4}"},
+
+		{"event_id": "event:/char/ally/Astraljk_Astraljk_Skill_4_Astraljk_A",                   "guid_override":"{28c4cfb8-d037-4c47-b625-ea9ef5185a52}"},
+		{"event_id": "event:/char/ally/Astraljk_Astraljk_Skill_4_Astraljk_B",                   "guid_override":"{28c4cfb8-d037-4c47-b625-ea9ef5185a52}"},
+
+		{"event_id": "event:/char/ally/Astraljk_Astraljk_Skill_5_Astraljk_A",                   "guid_override":"{ea7fc94b-a7b9-4ef7-83fa-2099c91e22c2}"},
+		{"event_id": "event:/char/ally/Astraljk_Astraljk_Skill_5_Astraljk_B",                   "guid_override":"{ea7fc94b-a7b9-4ef7-83fa-2099c91e22c2}"},
+
+		{"event_id": "event:/char/ally/Astraljk_Astraljk_Skill_6_Astraljk_A",                   "guid_override":"{626c9c8b-e95f-43cf-b709-e9bd2c757ee0}"},
+        {"event_id": "event:/char/ally/Astraljk_Astraljk_Skill_6_miss_Astraljk_A",                   "guid_override":"{626c9c8b-e95f-43cf-b709-e9bd2c757ee0}"},
+		{"event_id": "event:/char/ally/Astraljk_Astraljk_Skill_6_Astraljk_B",                   "guid_override":"{626c9c8b-e95f-43cf-b709-e9bd2c757ee0}"},
+        {"event_id": "event:/char/ally/Astraljk_Astraljk_Skill_6_miss_Astraljk_B",                   "guid_override":"{626c9c8b-e95f-43cf-b709-e9bd2c757ee0}"},
+		
+		{"event_id": "event:/char/ally/Astraljk_Astraljk_Skill_7_Astraljk_A",                   "guid_override":"{d23450e6-eb6d-4bb6-a57f-1e23b4bc8144}"},
+        {"event_id": "event:/char/ally/Astraljk_Astraljk_Skill_7_miss_Astraljk_A",                   "guid_override":"{7c43a463-ec19-4ff9-a35c-76c886aa5f78}"},
+		{"event_id": "event:/char/ally/Astraljk_Astraljk_Skill_7_Astraljk_B",                   "guid_override":"{d23450e6-eb6d-4bb6-a57f-1e23b4bc8144}"},
+        {"event_id": "event:/char/ally/Astraljk_Astraljk_Skill_7_miss_Astraljk_B",                   "guid_override":"{7c43a463-ec19-4ff9-a35c-76c886aa5f78}"},
+		
+		{"event_id": "event:/char/ally/Astraljk_riposte1_Astraljk_A",	"guid_override":"{a5c38699-d619-49b7-b710-e689ca6dc518}"},
+		{"event_id": "event:/char/ally/Astraljk_riposte1_miss_Astraljk_A",	"guid_override":"{a5c38699-d619-49b7-b710-e689ca6dc518}"},
+		{"event_id": "event:/char/ally/Astraljk_riposte1_Astraljk_B",	"guid_override":"{2cc74d08-ae30-4349-a210-fa432bae54c3}"},
+		{"event_id": "event:/char/ally/Astraljk_riposte1_miss_Astraljk_B",	"guid_override":"{2cc74d08-ae30-4349-a210-fa432bae54c3}"},
+		
+		{"event_id": "event:/general/status/actor_dot_Astraljk_XL_onset",	"guid_override":"{cc09ddbc-ae0c-464a-8a77-7a1a46f67c23}"},
+		{"event_id": "event:/general/status/actor_dot_Astraljk_XL_increment",		"guid_override":"{49597f4f-ea7a-47d3-be1a-b5ccf3da0238}"},
+		{"event_id": "event:/general/status/actor_dot_Astraljk_XL_complete",		"guid_override":"{5b93bdb2-aabf-4e78-a9f1-13175e974356}"}
+		
+    ]
+}

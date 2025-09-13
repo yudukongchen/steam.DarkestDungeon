@@ -1,0 +1,27 @@
+
+ji_er.sprite.heroic.png
+size: 1512,939
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+background
+  rotate: true
+  xy: 2, 2
+  size: 935, 789
+  orig: 935, 789
+  offset: 0, 0
+  index: -1
+clhe
+  rotate: false
+  xy: 793, 220
+  size: 717, 717
+  orig: 717, 717
+  offset: 0, 0
+  index: -1
+halo
+  rotate: true
+  xy: 793, 2
+  size: 216, 209
+  orig: 216, 209
+  offset: 0, 0
+  index: -1

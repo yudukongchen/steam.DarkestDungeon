@@ -1,0 +1,14 @@
+{
+   "quirk_act_outs":
+   [
+      {
+         "quirk_id" : "Deo_wrath",
+         "reaction_act_outs":
+         [
+            { "id": "block_heal", "data":{ "effect": "" }, "chance": 0.1},
+            { "id": "comment_ally_hit", "data":{ "effect": "BarkStres_deo" }, "chance": 0.1},
+            { "id": "comment_ally_attack_missed", "data":{ "effect": "BarkStres_deo" }, "chance": 0.1}
+         ]
+      }
+   ]
+}

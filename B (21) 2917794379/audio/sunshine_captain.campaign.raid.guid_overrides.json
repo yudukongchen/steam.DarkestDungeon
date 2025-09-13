@@ -1,0 +1,9 @@
+{
+    "event_guid_overrides":
+    [
+        {"event_id": "event:/char/enemy/drowned_anchor_sunshine_grapple",			"guid_override":"{aad4cf6d-d196-4f7a-8584-b6f3ad04ba95}"},	
+        {"event_id": "event:/char/enemy/drowned_anchor_sunshine_grapple_miss",			"guid_override":"{39480069-7915-42fd-8976-75db21e2c07b}"},
+		{"event_id": "event:/char/enemy/drowned_anchored_sunshine_grapple",			"guid_override":"{aad4cf6d-d196-4f7a-8584-b6f3ad04ba95}"},
+		{"event_id": "event:/char/enemy/drowned_anchored_sunshine_grapple_miss",			"guid_override":"{39480069-7915-42fd-8976-75db21e2c07b}"}
+	]
+}

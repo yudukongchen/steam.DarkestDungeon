@@ -1,0 +1,27 @@
+
+Suzuran.sprite.afflicted.png
+size: 1499,2181
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+afflicted_body
+  rotate: false
+  xy: 2, 2
+  size: 1402, 850
+  orig: 1402, 850
+  offset: 0, 0
+  index: -1
+afflicted_halo
+  rotate: true
+  xy: 1203, 1810
+  size: 369, 294
+  orig: 369, 294
+  offset: 0, 0
+  index: -1
+afflicted_light
+  rotate: true
+  xy: 2, 854
+  size: 1325, 1199
+  orig: 1325, 1199
+  offset: 0, 0
+  index: -1

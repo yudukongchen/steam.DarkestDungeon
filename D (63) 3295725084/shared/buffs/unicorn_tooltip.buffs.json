@@ -1,0 +1,1218 @@
+{
+   "buffs":
+   [
+      {
+         "id" : "unicorn_skill_tooltip_0_0",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "unicorn_skill_tooltip_0_0",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "unicorn_skill_tooltip_1_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "unicorn_skill_tooltip_1_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "unicorn_skill_tooltip_1_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "unicorn_skill_tooltip_1_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "unicorn_skill_tooltip_1_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "unicorn_skill_tooltip_1_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "unicorn_skill_tooltip_1_4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "unicorn_skill_tooltip_1_4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "unicorn_skill_tooltip_1_5",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "unicorn_skill_tooltip_1_5",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "unicorn_skill_tooltip_1_6",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "unicorn_skill_tooltip_1_6",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "unicorn_skill_tooltip_1_7",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "unicorn_skill_tooltip_1_7",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "unicorn_skill_tooltip_1_8",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "unicorn_skill_tooltip_1_8",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "unicorn_skill_tooltip_1_9",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "unicorn_skill_tooltip_1_9",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "unicorn_skill_tooltip_1_10",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "unicorn_skill_tooltip_1_10",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "unicorn_skill_tooltip_1_11",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "unicorn_skill_tooltip_1_11",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "unicorn_skill_tooltip_1_12",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "unicorn_skill_tooltip_1_12",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "unicorn_skill_tooltip_1_13",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "unicorn_skill_tooltip_1_13",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "unicorn_skill_tooltip_1_14",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "unicorn_skill_tooltip_1_14",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "unicorn_skill_tooltip_1_15",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "unicorn_skill_tooltip_1_15",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "unicorn_skill_tooltip_1_16",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "unicorn_skill_tooltip_1_16",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "unicorn_skill_tooltip_1_17",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "unicorn_skill_tooltip_1_17",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "unicorn_skill_tooltip_1_18",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "unicorn_skill_tooltip_1_18",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "unicorn_skill_tooltip_1_19",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "unicorn_skill_tooltip_1_19",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "unicorn_skill_tooltip_1_20",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "unicorn_skill_tooltip_1_20",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "unicorn_U200BZWS",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "unicorn_U200BZWS",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "unicorn_skill_tooltip_2_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "unicorn_skill_tooltip_2_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "unicorn_skill_tooltip_2_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "unicorn_skill_tooltip_2_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "unicorn_skill_tooltip_2_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "unicorn_skill_tooltip_2_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "unicorn_skill_tooltip_2_4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "unicorn_skill_tooltip_2_4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "unicorn_skill_tooltip_2_5",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "unicorn_skill_tooltip_2_5",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "unicorn_skill_tooltip_2_6",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "unicorn_skill_tooltip_2_6",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "unicorn_skill_tooltip_2_7",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "unicorn_skill_tooltip_2_7",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "unicorn_skill_tooltip_2_8",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "unicorn_skill_tooltip_2_8",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "unicorn_skill_tooltip_2_9",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "unicorn_skill_tooltip_2_9",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "unicorn_skill_tooltip_2_10",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "unicorn_skill_tooltip_2_10",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "unicorn_skill_tooltip_2_11",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "unicorn_skill_tooltip_2_11",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "unicorn_skill_tooltip_2_12",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "unicorn_skill_tooltip_2_12",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "unicorn_skill_tooltip_3_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "unicorn_skill_tooltip_3_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "unicorn_skill_tooltip_3_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "unicorn_skill_tooltip_3_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "unicorn_skill_tooltip_3_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "unicorn_skill_tooltip_3_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "unicorn_skill_tooltip_3_4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "unicorn_skill_tooltip_3_4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "unicorn_skill_tooltip_3_5",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "unicorn_skill_tooltip_3_5",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "unicorn_skill_tooltip_3_6",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "unicorn_skill_tooltip_3_6",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "unicorn_skill_tooltip_3_7",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "unicorn_skill_tooltip_3_7",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "unicorn_skill_tooltip_3_8",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "unicorn_skill_tooltip_3_8",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "unicorn_skill_tooltip_3_9",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "unicorn_skill_tooltip_3_9",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "unicorn_skill_tooltip_3_10",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "unicorn_skill_tooltip_3_10",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "unicorn_skill_tooltip_3_11",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "unicorn_skill_tooltip_3_11",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "unicorn_skill_tooltip_3_12",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "unicorn_skill_tooltip_3_12",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "unicorn_skill_tooltip_4_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "unicorn_skill_tooltip_4_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "unicorn_skill_tooltip_4_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "unicorn_skill_tooltip_4_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "unicorn_skill_tooltip_4_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "unicorn_skill_tooltip_4_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "unicorn_skill_tooltip_4_4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "unicorn_skill_tooltip_4_4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "unicorn_skill_tooltip_4_5",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "unicorn_skill_tooltip_4_5",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "unicorn_skill_tooltip_4_6",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "unicorn_skill_tooltip_4_6",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "unicorn_skill_tooltip_4_7",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "unicorn_skill_tooltip_4_7",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "unicorn_skill_tooltip_4_8",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "unicorn_skill_tooltip_4_8",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "unicorn_skill_tooltip_4_9",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "unicorn_skill_tooltip_4_9",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "unicorn_skill_tooltip_4_10",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "unicorn_skill_tooltip_4_10",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "unicorn_skill_tooltip_4_11",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "unicorn_skill_tooltip_4_11",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "unicorn_skill_tooltip_4_12",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "unicorn_skill_tooltip_4_12",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "unicorn_skill_tooltip_4_13",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "unicorn_skill_tooltip_4_13",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "unicorn_skill_tooltip_4_14",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "unicorn_skill_tooltip_4_14",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "unicorn_skill_tooltip_4_15",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "unicorn_skill_tooltip_4_15",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "unicorn_skill_tooltip_4_16",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "unicorn_skill_tooltip_4_16",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "unicorn_skill_tooltip_4_17",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "unicorn_skill_tooltip_4_17",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "unicorn_skill_tooltip_5_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "unicorn_skill_tooltip_5_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "unicorn_skill_tooltip_5_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "unicorn_skill_tooltip_5_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "unicorn_skill_tooltip_5_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "unicorn_skill_tooltip_5_3",
+         "amount" : 1,
+         "duration_type" : "combat_end",
+         "duration" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "unicorn_skill_tooltip_5_4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "unicorn_skill_tooltip_5_4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "unicorn_skill_tooltip_6_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "unicorn_skill_tooltip_6_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "unicorn_skill_tooltip_6_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "unicorn_skill_tooltip_6_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "unicorn_skill_tooltip_6_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "unicorn_skill_tooltip_6_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "unicorn_skill_tooltip_6_4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "unicorn_skill_tooltip_6_4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "unicorn_skill_tooltip_6_5",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "unicorn_skill_tooltip_6_5",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "unicorn_skill_tooltip_6_6",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "unicorn_skill_tooltip_6_6",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "unicorn_skill_tooltip_6_7",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "unicorn_skill_tooltip_6_7",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "unicorn_skill_tooltip_6_8",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "unicorn_skill_tooltip_6_8",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "unicorn_skill_tooltip_6_9",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "unicorn_skill_tooltip_6_9",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "unicorn_skill_tooltip_6_10",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "unicorn_skill_tooltip_6_10",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "unicorn_skill_tooltip_6_11",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "unicorn_skill_tooltip_6_11",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "unicorn_skill_tooltip_6_12",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "unicorn_skill_tooltip_6_12",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "unicorn_skill_tooltip_6_13",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "unicorn_skill_tooltip_6_13",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "unicorn_skill_tooltip_6_14",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "unicorn_skill_tooltip_6_14",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "unicorn_skill_tooltip_6_15",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "unicorn_skill_tooltip_6_15",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "unicorn_skill_tooltip_6_16",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "unicorn_skill_tooltip_6_16",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "unicorn_skill_tooltip_6_17",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "unicorn_skill_tooltip_6_17",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "unicorn_skill_tooltip_7_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "unicorn_skill_tooltip_7_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "unicorn_skill_tooltip_7_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "unicorn_skill_tooltip_7_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "unicorn_skill_tooltip_7_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "unicorn_skill_tooltip_7_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "uni_StressHealAD_tooltip",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "uni_StressHealAD_tooltip",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "uni_StressHealAD2_tooltip",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "uni_StressHealAD2_tooltip",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "uni_sese_tooltip",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "uni_sese_tooltip",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+			"id": "Air_supremacy_1",
+			"stat_type": "upgrade_discount",
+			"stat_sub_type": "Air_supremacy_1",
+			"amount": 1,
+			"remove_on_battle_complete" : true,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+      },
+	  {
+			"id": "Air_supremacy_2",
+			"stat_type": "upgrade_discount",
+			"stat_sub_type": "Air_supremacy_2",
+			"amount": 1,
+			"remove_on_battle_complete" : true,
+			"remove_if_not_active": false,
+			"rule_type": "always",
+			"is_false_rule": false,
+			"rule_data": {
+				"float": 0,
+				"string": ""
+			}
+      },
+	  {
+         "id" : "unicorn_skill_tooltip_3_6",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "unicorn_skill_tooltip_3_6",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      }
+   ]
+}

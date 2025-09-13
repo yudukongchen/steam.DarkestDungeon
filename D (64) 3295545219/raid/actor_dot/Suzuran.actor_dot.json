@@ -1,0 +1,22 @@
+{
+    "entries":
+    [
+        {
+            "id": "Suzuran_The_lock",
+            "update_duration_type": "after_turn_attack",
+            "duration_elements": 
+            [
+                {
+                    "completion_chance": 1.00,
+                    "completion_effects":
+                    [
+					"Suzuran_AD_The_lock"
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                }
+            ]
+        }
+    ]
+}

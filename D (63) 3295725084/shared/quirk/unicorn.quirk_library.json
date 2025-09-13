@@ -1,0 +1,382 @@
+{
+   "quirks":
+   [
+      {
+         "id" : "unicorn_guardian_angel",
+         "show_explicit_buff_description" : false,
+         "show_flavor_description" : true,
+         "show_explicit_curio_tag_description" : false,
+         "random_chance" : 0.0,
+         "is_positive" : true,
+         "is_disease" : false,
+         "classification" : "physical",
+         "incompatible_quirks" : 
+         [
+            "disease_vampire_passive", "disease_vampire_crave", "disease_vampire_wasting", "disease_vampire_blood_lust"
+         ],
+         "curio_tag" : "",
+         "curio_tag_chance" : 0.0,
+         "keep_loot" : false,
+         "buffs" : 
+         [
+			"uni_sc35",
+			"uni_DMGrec10_rank4",
+			"uni_Heal50",
+			"uni_NoHeal_t1"
+         ],
+         "tags":
+         [
+         ],
+         "can_modify_in_activity" : false,
+         "can_remove_with_camping_skill" : false,
+         "can_be_replaced_by_new_quirk" : false,
+         "slot_size" : 1,
+         "use_item_dungeon_effects":
+         [
+            {
+               "item_type" : "estate",
+               "item_id" : "Unicorn_Gem",
+               "effect" : "use_theUnicorn_Gem"
+            },
+			{
+               "item_type" : "estate",
+               "item_id" : "Unicorn_Coin",
+               "effect" : "use_theUnicorn_Coin"
+            }
+         ]
+      },
+	  {
+         "id" : "unicorn_Gem25",
+         "show_explicit_buff_description" : false,
+         "show_flavor_description" : true,
+         "show_explicit_curio_tag_description" : false,
+         "random_chance" : 0.0,
+         "is_positive" : true,
+         "is_disease" : false,
+         "classification" : "physical",
+         "incompatible_quirks" : 
+         [
+            "disease_vampire_passive", "disease_vampire_crave", "disease_vampire_wasting", "disease_vampire_blood_lust", "unicorn_Gem50"
+         ],
+         "curio_tag" : "",
+         "curio_tag_chance" : 0.0,
+         "keep_loot" : false,
+         "buffs" : 
+         [
+			"uni_hp5",
+			"uni_SHeal5",
+			"uni_Heal5",
+			"uni_DOTHeal10",
+			"uni_Heal1_ct"
+         ],
+         "tags":
+         [
+         ],
+         "can_modify_in_activity" : false,
+         "can_remove_with_camping_skill" : false,
+         "can_be_replaced_by_new_quirk" : false,
+         "slot_size" : 1 ,
+         "use_item_changes":
+         [
+            {
+               "item_type" : "estate",
+               "item_id" : "Unicorn_Gem",
+               "change_quirk_class_id": "unicorn_Gem75"
+            },
+			{
+               "item_type" : "estate",
+               "item_id" : "Unicorn_Coin",
+               "change_quirk_class_id": "unicorn_Gem50"
+            }
+         ]
+      },
+	  {
+         "id" : "unicorn_Gem50",
+         "show_explicit_buff_description" : false,
+         "show_flavor_description" : true,
+         "show_explicit_curio_tag_description" : false,
+         "random_chance" : 0.0,
+         "is_positive" : true,
+         "is_disease" : false,
+         "classification" : "physical",
+         "incompatible_quirks" : 
+         [
+            "disease_vampire_passive", "disease_vampire_crave", "disease_vampire_wasting", "disease_vampire_blood_lust", "unicorn_Gem25"
+         ],
+         "curio_tag" : "",
+         "curio_tag_chance" : 0.0,
+         "keep_loot" : false,
+         "buffs" : 
+         [
+			"uni_hp8",
+			"uni_SHeal8",
+			"uni_Heal8",
+			"uni_DOTHeal13",
+			"uni_Heal1_ct"
+         ],
+         "tags":
+         [
+         ],
+         "can_modify_in_activity" : false,
+         "can_remove_with_camping_skill" : false,
+         "can_be_replaced_by_new_quirk" : false,
+         "slot_size" : 1 ,
+         "use_item_changes":
+         [
+            {
+               "item_type" : "estate",
+               "item_id" : "Unicorn_Gem",
+               "change_quirk_class_id": "unicorn_Gem"
+            },
+			{
+               "item_type" : "estate",
+               "item_id" : "Unicorn_Coin",
+               "change_quirk_class_id": "unicorn_Gem75"
+            }
+         ]
+      },
+	  {
+         "id" : "unicorn_Gem75",
+         "show_explicit_buff_description" : false,
+         "show_flavor_description" : true,
+         "show_explicit_curio_tag_description" : false,
+         "random_chance" : 0.0,
+         "is_positive" : true,
+         "is_disease" : false,
+         "classification" : "physical",
+         "incompatible_quirks" : 
+         [
+            "disease_vampire_passive", "disease_vampire_crave", "disease_vampire_wasting", "disease_vampire_blood_lust", "unicorn_Gem25", "unicorn_Gem50"
+         ],
+         "curio_tag" : "",
+         "curio_tag_chance" : 0.0,
+         "keep_loot" : false,
+         "buffs" : 
+         [
+			"uni_hp10",
+			"uni_SHeal10",
+			"uni_Heal10",
+			"uni_DOTHeal20",
+			"uni_Heal2_ct"
+         ],
+         "tags":
+         [
+         ],
+         "can_modify_in_activity" : false,
+         "can_remove_with_camping_skill" : false,
+         "can_be_replaced_by_new_quirk" : false,
+         "slot_size" : 1 ,
+         "use_item_changes":
+         [
+            {
+               "item_type" : "estate",
+               "item_id" : "Unicorn_Gem",
+               "change_quirk_class_id": "unicorn_Gem"
+            },
+			{
+               "item_type" : "estate",
+               "item_id" : "Unicorn_Coin",
+               "change_quirk_class_id": "unicorn_Gem"
+            }
+         ]
+      },
+	  {
+         "id" : "unicorn_Gem",
+         "show_explicit_buff_description" : false,
+         "show_flavor_description" : true,
+		 "analytics_enabled" : false,
+		 "is_explicit_buff_description_valid_in_character_sheet" : false,
+         "is_flavor_description_valid_in_tray_icon" : false,
+         "show_explicit_curio_tag_description" : false,
+         "random_chance" : 0.0,
+         "is_positive" : true,
+         "is_disease" : false,
+         "classification" : "physical",
+         "incompatible_quirks" : 
+         [
+            "disease_vampire_passive", "disease_vampire_crave", "disease_vampire_wasting", "disease_vampire_blood_lust", "unicorn_Gem25", "unicorn_Gem50", "unicorn_Gem_b"
+         ],
+         "curio_tag" : "",
+         "curio_tag_chance" : 0.0,
+         "keep_loot" : false,
+         "buffs" : 
+         [
+			"uni_spd999",
+			"uni_hp10",
+			"uni_SHeal10",
+			"uni_Heal10",
+			"uni_DOTHeal20",
+			"uni_Heal2_ct"
+         ],
+         "tags":
+         [
+         ],
+         "can_modify_in_activity" : false,
+         "can_remove_with_camping_skill" : false,
+         "can_be_replaced_by_new_quirk" : false,
+         "slot_size" : 1 ,
+         "use_item_changes":
+         [
+            {
+               "item_type" : "estate",
+               "item_id" : "unicorn_Gem_buff_b",
+               "change_quirk_class_id": "unicorn_Gem_b"
+            }
+         ],
+         "use_item_dungeon_effects":
+         [
+            {
+               "item_type" : "estate",
+               "item_id" : "Unicorn_Gem",
+               "effect" : "use_theUnicorn_Gem2"
+            },
+			{
+               "item_type" : "estate",
+               "item_id" : "Unicorn_Coin",
+               "effect" : "use_theUnicorn_Coin2"
+            }
+         ]
+      },
+	  {
+         "id" : "unicorn_Gem_b",
+         "show_explicit_buff_description" : false,
+         "show_flavor_description" : true,
+		 "analytics_enabled" : false,
+		 "is_explicit_buff_description_valid_in_character_sheet" : false,
+         "is_flavor_description_valid_in_tray_icon" : false,
+         "show_explicit_curio_tag_description" : false,
+         "random_chance" : 0.0,
+         "is_positive" : true,
+         "is_disease" : false,
+         "classification" : "physical",
+         "incompatible_quirks" : 
+         [
+            "disease_vampire_passive", "disease_vampire_crave", "disease_vampire_wasting", "disease_vampire_blood_lust", "unicorn_Gem25", "unicorn_Gem50", "unicorn_Gem"
+         ],
+         "curio_tag" : "",
+         "curio_tag_chance" : 0.0,
+         "keep_loot" : false,
+         "buffs" : 
+         [
+			"uni_spd999",
+			"uni_hp10",
+			"uni_SHeal10",
+			"uni_Heal10",
+			"uni_DOTHeal20",
+			"uni_Heal2_ct",
+			"uni_quirk_gem_b9999"
+         ],
+         "tags":
+         [
+            "unicorn_gem_b"
+         ],
+         "evolution_duration_min" : 1,
+         "evolution_duration_max" : 1,
+         "evolution_town_progression_duration_change" : 0,		 
+         "evolution_class_id" : "unicorn_Gem",
+         "can_modify_in_activity" : false,
+         "can_remove_with_camping_skill" : false,
+         "can_be_replaced_by_new_quirk" : false,
+         "slot_size" : 1 ,
+         "use_item_dungeon_effects":
+         [
+            {
+               "item_type" : "estate",
+               "item_id" : "Unicorn_Gem",
+               "effect" : "use_theUnicorn_Gem2"
+            },
+			{
+               "item_type" : "estate",
+               "item_id" : "Unicorn_Coin",
+               "effect" : "use_theUnicorn_Coin2"
+            }
+         ]
+      },
+	  {
+         "id" : "unicorn_vow",
+         "show_explicit_buff_description" : false,
+         "show_flavor_description" : true,
+		 "analytics_enabled" : false,
+		 "is_explicit_buff_description_valid_in_character_sheet" : false,
+         "is_flavor_description_valid_in_tray_icon" : false,
+		 "show_explicit_curio_tag_description" : false,
+         "random_chance" : 0.0,
+         "is_positive" : true,
+         "is_disease" : false,
+         "classification" : "physical",
+         "incompatible_quirks" : 
+         [
+		 ],
+         "curio_tag" : "",
+         "curio_tag_chance" : 0.0,
+         "keep_loot" : false,
+         "buffs" : 
+         [
+			"uni_vow_hp12",
+			"uni_vow_dmg12_l",
+			"uni_vow_dmg12_h",
+			"uni_vow_att12",
+			"uni_vow_crit12",
+			"uni_vow_def12",
+			"uni_vow_pro12",
+			"uni_vow_spd12",
+			"uni_vow_res_stun12",
+			"uni_vow_res_move12",
+			"uni_vow_res_poi12",
+			"uni_vow_res_bleed12",
+			"uni_vow_res_dis12",
+			"uni_vow_res_debuff12",
+			"uni_vow_res_death12",
+			"uni_vow_res_trap12",
+			"uni_vow_poison12",
+			"uni_vow_bleed12",
+			"uni_vow_debuff12",
+			"uni_vow_stun12",
+			"uni_vow_move12",
+			"uni_vow_heal12",
+			"uni_vow_stressheal12",
+			"uni_vow_dotheal12",
+			"uni_vow_bleed_am12",
+			"uni_vow_poi_am12",
+			"uni_vow_resheal12",
+			"uni_vow_resstressheal12",
+			"uni_vow_scouting12"
+		 ],
+         "tags":
+         [
+            "unicorn_vow"
+         ],
+         "can_modify_in_activity" : false,
+         "can_remove_with_camping_skill" : false,
+         "can_be_replaced_by_new_quirk" : false,
+         "slot_size" : 1
+      },
+      {
+         "id" : "unicorn_vow_0",
+         "show_explicit_buff_description" : false,
+         "show_flavor_description" : true,
+         "show_explicit_curio_tag_description" : false,
+		 "analytics_enabled" : false,
+		 "is_explicit_buff_description_valid_in_character_sheet" : false,
+         "is_flavor_description_valid_in_tray_icon" : false,
+		 "show_explicit_curio_tag_description" : false,
+         "random_chance" : 0.0,
+         "is_positive" : true,
+         "is_disease" : false,
+         "classification" : "physical",
+         "incompatible_quirks" : 
+         [
+		 ],
+         "curio_tag" : "",
+         "curio_tag_chance" : 0.0,
+         "keep_loot" : false,
+         "buffs" : 
+         [
+		 ],
+         "can_modify_in_activity" : false,
+         "can_remove_with_camping_skill" : false,
+         "can_be_replaced_by_new_quirk" : false,
+         "slot_size" : 0
+      }
+   ]
+}

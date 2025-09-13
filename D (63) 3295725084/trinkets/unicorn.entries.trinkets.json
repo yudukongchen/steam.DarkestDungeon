@@ -1,0 +1,525 @@
+{
+   "entries":
+   [
+	  {
+         "id" : "unicorn_Trinket_1",
+         "buffs" : 
+		 [
+		    "unicorn_Trinket_life5",
+			"unicorn_Trinket_def5",
+			"unicorn_Trinket_scou35",
+			"unicorn_Trinket_party35n",
+		    "unicorn_tooltip_trinket_1_2",
+		    "unicorn_U200BZWS"
+         ],
+         "hero_class_requirements":
+         [
+            "unicorn"
+         ],
+		 "set_id" : "unicorn_set_1",
+         "rarity" : "comet",
+         "visual_rarity" : "unicorn_try",
+         "shard" : 25,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "attack_skill_additional_effects":
+         [
+			"unicorn_Trinket_tag1",
+            "unicorn_Trinket_bleed4_1",
+			"unicorn_Trinket_bleed4_2",
+			"unicorn_Trinket_summon"
+         ],
+		 "friendly_skill_additional_effects":
+         [
+            "unicorn_Trinket_summon"
+         ]
+      },
+	  {
+         "id" : "unicorn_Trinket_2",
+         "buffs" : 
+         [
+		 	"unicorn_tooltip_trinket_2_2",
+		 	"unicorn_tooltip_trinket_2_3",
+		    "unicorn_Trinket_life5",
+			"unicorn_Trinket_size1_att15",
+			"unicorn_Trinket_size1_dam20_h",
+			"unicorn_Trinket_size1_dam20_l",
+			"unicorn_Trinket_stun50",
+			"unicorn_Trinket_debuff50"
+         ],
+         "hero_class_requirements":
+         [
+            "unicorn"
+         ],
+		 "set_id" : "unicorn_set_1",
+         "rarity" : "comet",
+         "visual_rarity" : "unicorn_try",
+         "shard" : 55,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "attack_skill_additional_effects":
+         [
+            "unicorn_Trinket_stun20n",
+			"unicorn_Tri_bleed_deb10000",
+			"unicorn_Tri_bleed4_5",
+			"unicorn_Tri_bleed_deb10000n"
+         ],
+		 "attack_crit_additional_effects":
+         [
+			"unicorn_Tri_bleed_deb10000",
+			"unicorn_Tri_bleed500n",
+			"unicorn_Tri_bleed_deb10000n"
+         ]
+      },
+	  {
+         "id" : "unicorn_Trinket_3",
+         "buffs" : 
+         [
+		    "unicorn_Trinket_life5",
+			"unicorn_Trinket_spd3",
+			"unicorn_Trinket_dmg20_h",
+			"unicorn_Trinket_dmg20_l",
+			"unicorn_Trinket_size1_ign50",
+			"unicorn_Trinket_str_heal30n"
+         ],
+         "hero_class_requirements":
+         [
+            "unicorn"
+         ],
+		 "set_id" : "unicorn_set_2",
+         "rarity" : "comet",
+         "visual_rarity" : "unicorn_try",
+         "shard" : 100,
+         "limit" : 1,
+         "origin_dungeon" : ""
+      },
+	  {
+         "id" : "unicorn_Trinket_4",
+         "buffs" : 
+         [
+			"unicorn_tooltip_trinket_4_2",
+		    "unicorn_Trinket_life5",
+			"unicorn_Trinket_att15",
+			"unicorn_Trinket_dam25_h",
+			"unicorn_Trinket_dam25_l",
+			"unicorn_Trinket_crit5",
+			"unicorn_Trinket_size1_crit20",
+			"unicorn_Trinket_heal30n"
+         ],
+         "hero_class_requirements":
+         [
+            "unicorn"
+         ],
+		 "set_id" : "unicorn_set_2",
+         "rarity" : "comet",
+         "visual_rarity" : "unicorn_try",
+         "shard" : 120,
+         "limit" : 1,
+         "origin_dungeon" : ""
+      },
+	  {
+         "id" : "unicorn_Trinket_5",
+         "buffs" : 
+         [
+		    "unicorn_Trinket_life5",
+			"unicorn_Trinket_resHeal25"
+         ],
+         "hero_class_requirements":
+         [
+            "unicorn"
+         ],
+		 "set_id" : "unicorn_set_3",
+         "rarity" : "crimson_court",
+         "visual_rarity" : "unicorn_Muses",
+         "price" : 25000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "friendly_skill_additional_effects":
+         [
+            "unicorn_Trinket_heal_1",
+			"unicorn_Trinket_heal_2",
+			"unicorn_Trinket_Heal4",
+			"unicorn_tooltip_trinket_5_2",
+			"unicorn_Trinket_HealB"
+         ],
+		 "was_hit_additional_effects":
+         [
+            "unicorn_Trinket_pro10"
+         ]
+      },
+	  {
+         "id" : "unicorn_Trinket_6",
+         "buffs" : 
+         [
+		    "unicorn_Trinket_life5",
+			"unicorn_Trinket_spd3",
+			"unicorn_Trinket_def10",
+			"unicorn_Trinket_tag_blocked",
+			"unicorn_Trinket_rank4_spd100",
+			"unicorn_Trinket_str_dmg30n",
+			"unicorn_Trinket_str_heal60",
+			"unicorn_Trinket_debuff10000_B1"
+         ],
+         "hero_class_requirements":
+         [
+            "unicorn"
+         ],
+		 "set_id" : "unicorn_set_3",
+         "rarity" : "crimson_court",
+         "visual_rarity" : "unicorn_Muses",
+         "price" : 25000,
+         "limit" : 1,
+         "origin_dungeon" : ""
+      },
+	  {
+         "id" : "unicorn_Trinket_7",
+         "buffs" : 
+         [
+		    "unicorn_Trinket_life5",
+			"unicorn_Trinket_shard100"
+         ],
+         "hero_class_requirements":
+         [
+            "unicorn"
+         ],
+         "rarity" : "unicorn_research",
+         "visual_rarity" : "unicorn_research",
+         "price" : 12000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "attack_skill_additional_effects":
+         [
+			"unicorn_tooltip_trinket_7_2",
+			"unicorn_Trinket_dmg1x3_1",
+			"unicorn_Trinket_dmg1x3_2",
+			"unicorn_Trinket_dmg1x3_3"
+         ],
+		 "friendly_skill_additional_effects":
+         [
+            "unicorn_Trinket_dmg1_combat1"
+         ],
+		 "was_hit_additional_effects":
+         [
+            "unicorn_tooltip_trinket_7_3",
+			"unicorn_Trinket_heal1",
+			"unicorn_Trinket_heal1_2",
+			"unicorn_Trinket_heal1_3"
+         ]
+      },
+	  {
+         "id" : "unicorn_Trinket_8",
+         "buffs" : 
+         [
+			"unicorn_tooltip_trinket_8_2",
+			"unicorn_tooltip_trinket_8_3",
+		    "unicorn_Trinket_life5",
+			"unicorn_Trinket_dmg30_h",
+			"unicorn_Trinket_dmg30_l",
+			"unicorn_Trinket_att15",
+			"unicorn_Trinket_ign100",
+			"unicorn_Trinket_dotheal30n",
+		    "unicorn_U200BZWS"
+         ],
+         "hero_class_requirements":
+         [
+            "unicorn"
+         ],
+		 "set_id" : "unicorn_set_4",
+         "rarity" : "ancestral",
+         "visual_rarity" : "unicorn_META",
+         "price" : 15000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "attack_skill_additional_effects":
+         [
+            "unicorn_Trinket_party_dmg15"
+         ],
+		 "kill_performer_additional_effects":
+         [
+            "unicorn_Trinket_crit1"
+         ]
+      },
+	  {
+         "id" : "unicorn_Trinket_9",
+         "buffs" : 
+         [
+			"unicorn_tooltip_trinket_9_2",
+		    "unicorn_Trinket_life5",
+			"unicorn_Trinket_dmg2_h",
+			"unicorn_Trinket_dmg2_l",
+			"unicorn_Trinket_heal30n",
+			"unicorn_Trinket_rip1",
+			"unicorn_Trinket_rip2",
+			"unicorn_Trinket_rip"
+         ],
+         "hero_class_requirements":
+         [
+            "unicorn"
+         ],
+		 "set_id" : "unicorn_set_4",
+         "rarity" : "ancestral",
+         "visual_rarity" : "unicorn_META",
+         "price" : 15000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "riposte_skill_additional_effects":
+         [
+            "unicorn_Trinket_poi2_5"
+         ]
+      },
+	  {
+         "id" : "unicorn_Trinket_10",
+         "buffs" : 
+         [
+			"unicorn_tooltip_trinket_10_1",
+		    "unicorn_Trinket_life5",
+		    "unicorn_Trinket_dmg3_h",
+			"unicorn_Trinket_dmg3_l",
+			"unicorn_Trinket_att10",
+			"unicorn_Trinket_debuff50_first"
+         ],
+         "hero_class_requirements":
+         [
+            "unicorn"
+         ],
+         "rarity" : "unicorn_research",
+         "visual_rarity" : "unicorn_research",
+         "price" : 12000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "attack_skill_additional_effects":
+         [
+            "unicorn_Trinket_dmg10_r",
+			"unicorn_Trinket_dmg10n_c"
+         ]
+      },
+	  {
+         "id" : "unicorn_Trinket_11",
+         "buffs" : 
+         [
+			"unicorn_tooltip_trinket_11_1",
+		    "unicorn_Trinket_life5",
+		    "unicorn_Trinket_att25",
+		    "unicorn_Trinket_dmg25n_h",
+		    "unicorn_Trinket_dmg25n_l",
+			"unicorn_Trinket_dotheal50",
+			"unicorn_Trinket_dotheal50_time"
+         ],
+         "hero_class_requirements":
+         [
+            "unicorn"
+         ],
+         "rarity" : "unicorn_research",
+         "visual_rarity" : "unicorn_research",
+         "price" : 12000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "friendly_skill_additional_effects":
+         [
+            "unicorn_Trinket_dmg1_2",
+			"unicorn_Trinket_spd5_3"
+         ]
+      },
+	  {
+         "id" : "unicorn_Trinket_12",
+         "buffs" : 
+         [
+			"unicorn_tooltip_trinket_12_1",
+		    "unicorn_Trinket_life5",
+		    "unicorn_Trinket_hp30",
+		    "unicorn_Trinket_heal4",
+		    "unicorn_Trinket_recBleed50n",
+			"unicorn_Trinket_recPoison50n"
+         ],
+         "hero_class_requirements":
+         [
+            "unicorn"
+         ],
+		 "set_id" : "unicorn_set_5",
+         "rarity" : "unicorn_research",
+         "visual_rarity" : "unicorn_research",
+         "price" : 12000,
+         "limit" : 1,
+         "origin_dungeon" : ""
+      },
+	  {
+         "id" : "unicorn_Trinket_13",
+         "buffs" : 
+         [
+			"unicorn_tooltip_trinket_13_1",
+		    "unicorn_Trinket_life5",
+		    "unicorn_Trinket_pro20",
+		    "unicorn_Trinket_death50",
+		    "unicorn_Trinket_recDmg10n"
+         ],
+         "hero_class_requirements":
+         [
+            "unicorn"
+         ],
+		 "set_id" : "unicorn_set_5",
+         "rarity" : "unicorn_research",
+         "visual_rarity" : "unicorn_research",
+         "price" : 12000,
+         "limit" : 1,
+         "origin_dungeon" : ""
+      },
+	  {
+         "id" : "unicorn_Trinket_14",
+         "buffs" : 
+         [
+			"unicorn_tooltip_trinket_14_1",
+		    "unicorn_Trinket_life5",
+		    "unicorn_Trinket_def10_nh",
+		    "unicorn_Trinket_resStun50",
+		    "unicorn_Trinket_def50b"
+         ],
+         "hero_class_requirements":
+         [
+            "unicorn"
+         ],
+		 "set_id" : "unicorn_set_5",
+         "rarity" : "unicorn_research",
+         "visual_rarity" : "unicorn_research",
+         "price" : 12000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "was_hit_additional_effects":
+         [
+            "unicorn_Trinket_def5_pty_2",
+			"unicorn_Trinket_def15_2"
+         ]
+      },
+	  {
+         "id" : "unicorn_Trinket_15",
+         "buffs" : 
+         [
+		    "unicorn_Trinket_life5",
+		    "unicorn_Trinket_spd6",
+		    "unicorn_Trinket_life10"
+         ],
+         "rarity" : "very_rare",
+         "visual_rarity" : "unicorn_T0",
+         "price" : 12000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "friendly_skill_additional_effects":
+         [
+            "unicorn_Trinket_spd2_pty_3"
+         ]
+      },
+	  {
+         "id" : "unicorn_Trinket_16",
+         "buffs" : 
+         [
+		    "unicorn_Trinket_life5",
+		    "unicorn_Trinket_sc15",
+		    "unicorn_Trinket_spd2_ft",
+		    "unicorn_Trinket_dmg15_ft_l",
+		    "unicorn_Trinket_dmg15_ft_h"
+         ],
+         "rarity" : "rare",
+         "visual_rarity" : "unicorn_T1",
+         "price" : 8000,
+         "limit" : 1,
+         "origin_dungeon" : ""
+      },
+	  {
+         "id" : "unicorn_Trinket_17",
+         "buffs" : 
+         [
+		    "unicorn_Trinket_life5",
+		    "unicorn_Trinket_life10n",
+		    "unicorn_Trinket_resbleed30",
+		    "unicorn_Trinket_respro30"
+         ],
+         "rarity" : "uncommon",
+         "visual_rarity" : "unicorn_T2",
+         "price" : 4000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "was_hit_additional_effects":
+         [
+            "unicorn_Trinket_healdot_30"
+         ]
+      },
+	  {
+         "id" : "unicorn_Trinket_18",
+         "buffs" : 
+         [
+		    "unicorn_Trinket_def7"
+         ],
+         "rarity" : "common",
+         "visual_rarity" : "unicorn_T3",
+         "price" : 4000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "was_hit_additional_effects":
+         [
+            "unicorn_Trinket_stealth_15"
+         ]
+      },
+	  {
+         "id" : "unicorn_Trinket_19",
+         "buffs" : 
+         [
+			"unicorn_tooltip_trinket_19_1",
+			"unicorn_tooltip_trinket_19_2",
+		    "unicorn_Trinket_life5",
+			"unicorn_15_wov"
+         ],
+         "hero_class_requirements":
+         [
+            "unicorn"
+         ],
+		 "set_id" : "unicorn_set_6",
+         "rarity" : "crow",
+         "visual_rarity" : "unicorn_otherworld",
+         "price" : 30000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+         "attack_skill_additional_effects": 
+		 [
+			"Unicorn_vow"
+		 ],
+         "friendly_skill_additional_effects":
+		 [
+			"Unicorn_vow"
+         ]
+      },
+	  {
+         "id" : "unicorn_Trinket_20",
+         "buffs" : 
+         [
+		    "unicorn_Trinket_life5",
+		    "unicorn_Trinket_spd2",
+		    "unicorn_Trinket_def10",
+			 "unicorn_tooltip_trinket_20_1",
+		    "unicorn_Trinket_dmg4_pw_l",
+		    "unicorn_Trinket_dmg4_pw_h",
+		    "unicorn_Trinket_heal500n_pw",
+		    "unicorn_Trinket_dmg4_pw_l_2",
+		    "unicorn_Trinket_dmg4_pw_h_2",
+		    "unicorn_Trinket_heal500n_pw_2",
+		    "unicorn_Trinket_dmg4_pw_l_3",
+		    "unicorn_Trinket_dmg4_pw_h_3",
+		    "unicorn_Trinket_heal500n_pw_3",
+		    "unicorn_Trinket_dmg4_pw_l_4",
+		    "unicorn_Trinket_dmg4_pw_h_4",
+		    "unicorn_Trinket_heal500n_pw_4",
+		    "unicorn_Trinket_dmg4_pw_l_5",
+		    "unicorn_Trinket_dmg4_pw_h_5",
+		    "unicorn_Trinket_heal500n_pw_5"
+         ],
+         "hero_class_requirements":
+         [
+            "unicorn"
+         ],
+         "rarity" : "unicorn_research",
+         "visual_rarity" : "unicorn_research",
+         "set_id" : "SBK_unicorn",
+         "price" : 12000,
+         "limit" : 1,
+         "origin_dungeon" : ""
+      }
+   ]
+}

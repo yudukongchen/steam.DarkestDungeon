@@ -1,0 +1,167 @@
+{
+  "entries": [
+    {
+      "id": "MingYuanHuiZi",
+      "buffs": [
+
+      ],
+      "hero_class_requirements": [
+        "mtgh"
+      ],
+      "rarity": "very_rare",
+      "visual_rarity": "MingJieYiZhen",
+      "price": 50000,
+      "limit": 1,
+      "origin_dungeon": "",
+      "attack_skill_additional_effects": [
+        "mtgh_MingYuanHuiZi_1"
+      ]
+    },
+
+
+
+    {
+      "id": "MingQuanCuiDi",
+      "buffs": [
+        "mtgh_MingQuanCuiDi_buff_1"
+
+      ],
+      "hero_class_requirements": [
+        "mtgh"
+      ],
+      "rarity": "very_rare",
+      "visual_rarity": "MingJieYiZhen",
+      "price": 50000,
+      "limit": 1,
+      "origin_dungeon": "",
+      "friendly_skill_additional_effects": [
+        "mtgh_MingQuanCuiDi_1",
+        "MTGH_quirk_recall_quirks_XieYingShiCui"
+      ]
+    },
+    {
+      "id": "MingHaiShenYing",
+      "buffs": [
+        "mtgh_MingHaiShenYing_buff_1",
+        "mtgh_MingHaiShenYing_buff_2",
+        "mtgh_MingHaiShenYing_buff_3"
+      ],
+      "hero_class_requirements": [
+        "mtgh"
+      ],
+      "rarity": "very_rare",
+      "visual_rarity": "MingJieYiZhen",
+      "price": 50000,
+      "limit": 1,
+      "origin_dungeon": "",
+      "was_hit_all_heroes_additional_effects": [
+        "mtgh_MingHaiShenYing_1"
+      ]
+    },
+
+
+
+    {
+      "id": "MingTanLuoKe",
+      "buffs": [
+      ],
+      "hero_class_requirements": [
+        "mtgh"
+      ],
+      "rarity": "very_rare",
+      "visual_rarity": "MingJieYiZhen",
+      "price": 50000,
+      "limit": 1,
+      "origin_dungeon": "",
+      "was_hit_all_heroes_additional_effects": [
+        "mtgh_MingTanLuoKe_1"
+      ]
+    },
+
+    {
+      "id": "MingSha",
+      "buffs": [
+        "mtgh_MingSha_buff_1",
+        "mtgh_MingSha_buff_2"
+      ],
+      "hero_class_requirements": [
+        "mtgh"
+      ],
+      "rarity": "common",
+      "price": 7500,
+      "limit": 4,
+      "origin_dungeon": ""
+    },
+
+    {
+      "id": "MingLiuHuFu",
+      "buffs": [
+        "mtgh_MingLiuHuFu_3"
+      ],
+      "hero_class_requirements": [
+        "mtgh"
+      ],
+      "rarity": "rare",
+      "shard": 25000,
+      "limit": 2,
+      "origin_dungeon": "",
+      "friendly_skill_additional_effects": [
+        "mtgh_MingLiuHuFu_1",
+        "mtgh_MingLiuHuFu_2",
+        "MTGH_quirk_recall_quirks_QuWuCunJing"
+      ]
+    },
+
+    {
+      "id": "MingLian",
+      "buffs": [
+        "mtgh_MingLian_tooltip"
+      ],
+      "hero_class_requirements": [
+        "mtgh"
+      ],
+      "rarity": "rare",
+      "price": 25000,
+      "limit": 2,
+      "origin_dungeon": "",
+      "attack_skill_additional_effects": [
+        "mtgh_MingLian_1",
+        "mtgh_MingLian_Bleed_1",
+        "mtgh_MingLian_SelfBuff_1"
+      ]
+    },
+    {
+      "id": "ShanYaoLingHun",
+      "buffs": [
+        "mtgh_ShanYaoLingHun_buff_1",
+        "mtgh_ShanYaoLingHun_buff_2"
+      ],
+      "hero_class_requirements": [
+        "mtgh"
+      ],
+      "set_id": "YongHenYueXian",
+      "rarity": "ancestral",
+      "visual_rarity": "YongHen",
+      "price": 60000,
+      "limit": 1,
+      "origin_dungeon": ""
+    },
+    {
+      "id": "ShanYaoYeLan",
+      "buffs": [
+        "mtgh_ShanYaoYeLan_buff_1",
+        "mtgh_ShanYaoYeLan_buff_2"
+      ],
+      "hero_class_requirements": [
+        "mtgh"
+      ],
+      "set_id": "YongHenYueXian",
+      "rarity": "YongHen",
+      "visual_rarity": "YongHen",
+      "price": 60000,
+      "limit": 1,
+      "origin_dungeon": ""
+    }
+
+  ]
+}

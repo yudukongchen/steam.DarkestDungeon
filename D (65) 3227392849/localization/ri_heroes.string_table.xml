@@ -1,0 +1,483 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+  <language id="english">
+  </language>
+	
+  <language id="schinese">
+	  
+    <entry id="hero_class_name_lyzm"><![CDATA[烈阳之眸]]></entry>
+
+    <entry id="combat_skill_name_lyzm_zmyg"><![CDATA[灼目烨光]]></entry>
+	<entry id="combat_skill_name_lyzm_GTLY"><![CDATA[钢铁烈阳]]></entry>
+	<entry id="combat_skill_name_lyzm_cklx"><![CDATA[摧枯拉朽]]></entry>
+	<entry id="combat_skill_name_lyzm_eypj"><![CDATA[恶意屏绝]]></entry>
+	<entry id="combat_skill_name_lyzm_ygpz"><![CDATA[阳光普照]]></entry>
+	<entry id="combat_skill_name_lyzm_guanri"><![CDATA[贯日]]></entry>
+	<entry id="combat_skill_name_lyzm_risheng"><![CDATA[日昇]]></entry>
+	<entry id="combat_skill_name_lyzm_move"><![CDATA[移动]]></entry>
+
+	<entry id="upgrade_tree_name_lyzm.zmyg"><![CDATA[灼目烨光]]></entry>
+	<entry id="upgrade_tree_name_lyzm.GTLY"><![CDATA[钢铁烈阳]]></entry>
+	<entry id="upgrade_tree_name_lyzm.cklx"><![CDATA[摧枯拉朽]]></entry>
+	<entry id="upgrade_tree_name_lyzm.eypj"><![CDATA[恶意屏绝]]></entry>
+	<entry id="upgrade_tree_name_lyzm.ygpz"><![CDATA[阳光普照]]></entry>
+	<entry id="upgrade_tree_name_lyzm.guanri"><![CDATA[贯日]]></entry>
+	<entry id="upgrade_tree_name_lyzm.risheng"><![CDATA[日昇]]></entry>
+
+    <entry id="buff_rule_data_tooltip_zmyg"><![CDATA[灼目烨光]]></entry>
+    <entry id="buff_rule_data_tooltip_GTLY"><![CDATA[钢铁烈阳]]></entry>
+    <entry id="buff_rule_data_tooltip_cklx"><![CDATA[摧枯拉朽]]></entry>
+	<entry id="buff_rule_data_tooltip_guanri"><![CDATA[贯日]]></entry>
+	  
+	<entry id="camping_skill_name_lyzm_campingskill_cy"><![CDATA[除影]]></entry>
+	<entry id="camping_skill_name_lyzm_campingskill_ry"><![CDATA[日浴]]></entry>
+	<entry id="camping_skill_name_lyzm_campingskill_by"><![CDATA[不夜]]></entry>
+	<entry id="camping_skill_name_lyzm_campingskill_xjqh"><![CDATA[洗净铅华]]></entry>
+	<entry id="camping_skill_name_lyzm_campingskill_rxcg"><![CDATA[熔心淬光]]></entry>
+	<entry id="camping_skill_name_lyzm_campingskill_pgyl"><![CDATA[偏光一缕]]></entry>
+	<entry id="camping_skill_name_lyzm_campingskill_mmjl"><![CDATA[明眸解厉]]></entry>
+
+	  <entry id="str_bark_lyzm_campingskill_cy"><![CDATA[去除身躯的幽影，洗练精神的黯淡]]></entry>
+	  <entry id="str_bark_lyzm_campingskill_ry"><![CDATA[暖阳下何须祈祷，伤痛不存]]></entry>
+	  <entry id="str_bark_lyzm_campingskill_by"><![CDATA[今夜烈阳在上]]></entry>
+	  <entry id="str_bark_lyzm_campingskill_xjqh"><![CDATA[为你洗去痛苦岁月留下的伤痕，祝你从此如初生之晨曦]]></entry>
+	  <entry id="str_bark_lyzm_campingskill_rxcg"><![CDATA[心血激荡，炙光盈身]]></entry>
+	  <entry id="str_bark_lyzm_campingskill_pgyl"><![CDATA[愿播撒下的阳光亦能慰藉你的心灵]]></entry>
+	  <entry id="str_bark_lyzm_campingskill_mmjl"><![CDATA[*眼睛发散着光*]]></entry>
+	  
+	  <!-- <技能自定义描述>// -->
+	  <entry id="buff_stat_tooltip_upgrade_discount_Skill_Buff_risheng_Tooltip"><![CDATA[ 为友方施加{colour_start|lyzm_risheng}“日昇”{colour_end}]]></entry>
+	  <entry id="buff_stat_tooltip_upgrade_discount_Skill_Buff_lieri_Tooltip"><![CDATA[ 为敌人施加{colour_start|lyzm_lieri}“烈日”{colour_end}]]></entry>
+	  <entry id="buff_stat_tooltip_upgrade_discount_Skill_jidang_Tooltip"><![CDATA[ {colour_start|lyzm_jidang}激荡{colour_end}；该技能伤害、穿甲提升]]></entry>
+	  <entry id="buff_stat_tooltip_upgrade_discount_Skill_andan_Tooltip"><![CDATA[  {colour_start|lyzm_andan}黯淡{colour_end}；该角色最大生命降低]]></entry>
+	  <entry id="buff_stat_tooltip_upgrade_discount_ZY_mmjl_sanbifanji_Tooltip"><![CDATA[闪避反击]]></entry>
+	  
+	  
+	  <entry id="lyzm_weapon_0"><![CDATA[陈旧骑枪]]></entry>
+	  <entry id="lyzm_weapon_1"><![CDATA[如新骑枪]]></entry>
+	  <entry id="lyzm_weapon_2"><![CDATA[精制骑枪]]></entry>
+	  <entry id="lyzm_weapon_3"><![CDATA[光芒攀附骑枪]]></entry>
+	  <entry id="lyzm_weapon_4"><![CDATA[“{colour_start|lyzm_lieri}破晓{colour_end}·恶孽除绝”]]></entry>
+	  <entry id="upgrade_tree_name_lyzm.weapon"><![CDATA[骑枪]]></entry>
+	  <entry id="lyzm_armour_0"><![CDATA[陈旧甲裙]]></entry>
+	  <entry id="lyzm_armour_1"><![CDATA[新制甲裙]]></entry>
+	  <entry id="lyzm_armour_2"><![CDATA[幽夜流光战裙]]></entry>
+	  <entry id="lyzm_armour_3"><![CDATA[璀璨灼目战裙]]></entry>
+	  <entry id="lyzm_armour_4"><![CDATA[“{colour_start|lyzm_jidang}黎明{colour_end}·鎏金琉璃”]]></entry>
+	  <entry id="upgrade_tree_name_lyzm.armour"><![CDATA[甲裙]]></entry>
+	  
+	  <!-- <饰品>// -->
+	  <entry id="str_inventory_title_trinketYaoYianDeHuangJing"><![CDATA[耀眼的黄晶]]></entry>
+	  <entry id="str_inventory_title_trinketZhuoMuTouJing"><![CDATA[灼目透镜]]></entry>
+	  <entry id="str_inventory_title_trinketGuangHuaDouPeng"><![CDATA[束光斗篷]]></entry>
+	  <entry id="str_inventory_title_trinketENieFanHuaZhiMou"><![CDATA[恶孽焚化之眸]]></entry>
+	  <entry id="str_inventory_title_trinketMiWangFenJinZhiXing"><![CDATA[迷惘焚烬之心]]></entry>
+	  <entry id="str_inventory_title_trinketNZ-HuFu"><![CDATA[莹火护符]]></entry>
+	  <entry id="str_inventory_title_trinketLiuGuangJiBengJiaJing"><![CDATA[流光激泵甲胫]]></entry>
+	  <entry id="str_inventory_title_trinketMiJian"><![CDATA[{colour_start|lyzm_simen}密剑-光下血{colour_end}]]></entry>
+
+
+	  <entry id="trinket_rarity_HeiYeLieSha"><![CDATA[{colour_start|lyzm_liesa}黑夜猎杀{colour_end}]]></entry>
+	  <entry id="trinket_rarity_ShengHua"><![CDATA[{colour_start|lyzm_jidang}升华{colour_end}]]></entry>
+
+	  <!-- <饰品自定义描述>// -->
+	  
+      <entry id="buff_stat_tooltip_torchlight_burn_percent"><![CDATA[ {colour_start|lyzm_risheng}“束光”{colour_end}行走不会降低亮度]]></entry>
+	  <entry id="buff_stat_tooltip_upgrade_discount_SP_GuangHuaDouPeng_Tooltip"><![CDATA[ 你始终得到一层{colour_start|lyzm_risheng}“日昇”{colour_end}]]></entry>
+	  <entry id="buff_stat_tooltip_upgrade_discount_SP_ENieFanHuaZhiMou_Tooltip">
+		  <![CDATA[击杀目标：+2%%伤害,压力高于50生效
+	  {colour_start|lyzm_simen}看破迷障，焚化恶孽{colour_end}]]>
+	  </entry>
+
+	  <entry id="buff_stat_tooltip_upgrade_discount_SP_MiWangFenJinZhiXing_Tooltip">
+		  <![CDATA[击杀目标：+2%%减伤,生命低于75%%生效
+	  {colour_start|lyzm_simen}焚烬迷惘，涤荡前路{colour_end}]]>
+	  </entry>
+
+	  <entry id="buff_stat_tooltip_upgrade_discount_SP_MiJian_Tooltip">
+		  <![CDATA[击杀目标：进入潜行，恢复10%%最大生命
+	  {colour_start|lyzm_simen}剑分两面，灯下黑，光下血{colour_end}]]>
+	  </entry>
+
+	  <entry id="buff_stat_tooltip_upgrade_discount_SP_LiuGuangJiBengJiaJing_Tooltip">
+		  <![CDATA[亮度低于25：命中敌人：+2速度、-10%%防御、+3%%暴击
+	  {colour_start|lyzm_simen}流光肆意，恶孽绝魂{colour_end}]]>
+	  </entry>
+
+
+
+
+	  <!-- <登场事件>// -->
+	  <entry id="town_event_title_lyzm"><![CDATA[烈阳降尘]]></entry>
+	  <entry id="town_event_description_lyzm"><![CDATA[小镇上空低压的云层罕见的透过了几缕日光，仅有的几缕日光下，教堂的塔顶上不知何时出现了一位少女，白色的甲裙在日光下生辉，稍许露出的躯体竟散发着琉璃的光彩。]]></entry>
+	  <entry id="action_verbose_body_guild_lyzm"><![CDATA[ 她总是伴随太阳的光辉出现，抑或是太阳的光辉因她而降临？澎湃熔炉般的心脏，鎏金炙热的血液，结晶密布的残躯，是烈阳的祝福，亦是烈阳的代价。]]></entry>
+	  <entry id="action_verbose_body_blacksmith_lyzm"><![CDATA[在被烈阳选中之前，她曾在黑夜里苦苦追寻黎明，亦在穷途末路时口中低声呢喃，烈阳不曾拯救她，或许，她就是自己的烈阳。]]></entry>
+	  <entry id="action_verbose_body_camping_trainer_lyzm"><![CDATA[天下绝幽，恶孽除绝。流光攀附的骑枪下，是恶孽们无声的哀嚎，鎏金琉璃的甲裙下，是晶莹剔透的残躯。在破碎的命运到来前，她始终践行。]]></entry>
+
+
+	  
+	   <!-- <专属怪癖>// -->
+	  <entry id="str_quirk_name_LieRiZhuoXin"><![CDATA[烈日灼心]]></entry>
+      <entry id="str_quirk_name_KongRiZheng"><![CDATA[恐日症]]></entry>
+      <entry id="str_quirk_name_LieYangZhiMou"><![CDATA[烈阳之眸]]></entry>
+      <entry id="str_quirk_name_GaoTianLiSi"><![CDATA[高天礼祀]]></entry>
+      <entry id="str_quirk_name_JingShenLiuLi"><![CDATA[晶身琉璃]]></entry>
+	  <entry id="str_quirk_name_MoLuNiNan"><![CDATA[末路呢喃]]></entry>
+	  <entry id="str_quirk_name_JinSeLiMing"><![CDATA[金色黎明]]></entry>
+
+	  <entry id="str_quirk_description_LieRiZhuoXin"><![CDATA[如何缓解心中炙热？唯有.....]]></entry>
+	  <entry id="str_quirk_description_KongRiZheng"><![CDATA[无法承受烈日者，亦愿践行。]]></entry>
+	  <entry id="str_quirk_description_LieYangZhiMou"><![CDATA[烈日之下，无所遁形。]]></entry>
+	  <entry id="str_quirk_description_GaoTianLiSi"><![CDATA[烈日之下蹒跚，终得烈日驻眸。]]></entry>
+	  <entry id="str_quirk_description_JingShenLiuLi"><![CDATA[血泛鎏金，身化琉璃。]]></entry>
+	  <entry id="str_quirk_description_MoLuNiNan"><![CDATA[黑夜之中彷徨，欲得黎明救赎。]]></entry>
+	  <entry id="str_quirk_description_JinSeLiMing"><![CDATA[烈阳啊，救赎！！]]></entry>
+
+
+	  <!-- <同队不兼容喊话>// -->
+	  <entry id="str_incompatible_party_member_executer_limit"><![CDATA[践行烈阳的道路上，孤光独行...]]></entry>
+	  <entry id="str_incompatible_party_member_executer_limit"><![CDATA[每一缕阳光，都有它该去的黑暗...]]></entry>
+	  <entry id="str_incompatible_party_member_crusader_limit"><![CDATA[...]]></entry>
+	  <entry id="str_incompatible_party_crusader_limit"><![CDATA[曾经我也像他一样......]]></entry>
+	  <!-- <暴击喊话>// -->
+
+	  <entry id="lyzm+str_critbyhero"><![CDATA[{colour_start|lyzm_jidang}正午，审判之时！{colour_end}]]></entry>
+	  <entry id="lyzm+str_critbyhero"><![CDATA[退散吧！]]></entry>
+	  <entry id="lyzm+str_critbyhero"><![CDATA[灰飞烟灭！]]></entry>
+	  <entry id="lyzm+str_critbyhero"><![CDATA[烈阳之下，恶孽不存。]]></entry>
+	  <entry id="lyzm+str_critbyhero"><![CDATA[我终将破碎，而你，就是现在！]]></entry>
+
+
+	  <!-- <（非必要）自身所受巨大伤害时>// -->
+
+	  <entry id="lyzm+str_bark_bigwound"><![CDATA[*躯体的裂痕中，发着光* ]]></entry>
+	  <entry id="lyzm+str_bark_bigwound"><![CDATA[“破碎将近了吗......”]]></entry>
+	  <entry id="lyzm+str_bark_bigwound"><![CDATA[*剧烈地摇晃与喘吸* ]]></entry>
+
+	  <!-- <（非必要）自身所受压力伤害时>// -->
+
+	  <entry id="lyzm+str_bark_increasingstress"><![CDATA[*沉重喘息*]]></entry>
+	  <entry id="lyzm+str_bark_increasingstress"><![CDATA[黑夜将近了吗……]]></entry>
+	  <entry id="lyzm+str_bark_increasingstress"><![CDATA[正午的太阳也终将黄昏……]]></entry>
+	  <entry id="lyzm+str_bark_increasingstress"><![CDATA[*逐渐咧开的嘴角*]]></entry>
+
+	  <!-- <（非必要）手贱时>// -->
+
+	  <entry id="lyzm+str_bark_hobby"><![CDATA[这儿有些什么？]]></entry>
+	  <entry id="lyzm+str_bark_hobby"><![CDATA[那儿有个东西在黑暗中发光。]]></entry>
+
+	  <!-- <（非必要）在走廊后退时>// -->
+
+	  <entry id="lyzm+str_bark_backingup"><![CDATA[我们要去哪？]]></entry>
+	  <entry id="lyzm+str_bark_backingup"><![CDATA[你有听说过阳光会后退？]]></entry>
+
+	  <!-- <（非必要）停止走路时>// -->
+
+	  <entry id="lyzm+str_bark_stopmoving"><![CDATA[*悠长地呼吸*]]></entry>
+	  <entry id="lyzm+str_bark_stopmoving"><![CDATA[阳光会为路边的花草驻足。]]></entry>
+	  <entry id="lyzm+str_bark_stopmoving"><![CDATA[**(￣︶￣)**]]></entry>
+
+	  <!-- <（非必要）开始走路时>// -->
+
+	  <entry id="lyzm+str_bark_startmoving"><![CDATA[动身吧，趁我还未破碎]]></entry>
+	  <entry id="lyzm+str_bark_startmoving"><![CDATA[为黑夜带去黎明。]]></entry>
+
+	  <!-- <（非必要）自身被腐蚀时>// -->
+
+	  <entry id="lyzm+str_bark_poisondot"><![CDATA[呵，不算什么]]></entry>
+	  <entry id="lyzm+str_bark_poisondot"><![CDATA[*痛苦的吸气*]]></entry>
+
+	  <!-- <（非必要）自身被流血时>// -->
+
+	  <entry id="lyzm+str_bark_bleeddot"><![CDATA[我的血，太烫了...]]></entry>
+	  <entry id="lyzm+str_bark_bleeddot"><![CDATA[希望包扎的人不要被烫伤。]]></entry>
+	  <entry id="lyzm+str_bark_bleeddot"><![CDATA[*痛苦的吸气*]]></entry>
+
+	  <!-- <（非必要）亮度为0时>// -->
+
+	  <entry id="lyzm+str_bark_torch_0"><![CDATA[灯熄了。]]></entry>
+	  <entry id="lyzm+str_bark_torch_0"><![CDATA[开始猎杀吗？]]></entry>
+	  <entry id="lyzm+str_bark_torch_0"><![CDATA[黑暗越深沉，光芒越璀璨。]]></entry>
+	  <entry id="lyzm+str_bark_torch_0"><![CDATA[我习惯黑暗，因为光芒总在我身后。]]></entry>
+
+	  <!-- <（非必要）亮度稍低时>// -->
+
+	  <entry id="lyzm+str_bark_torch_1"><![CDATA[黄昏...]]></entry>
+	  <entry id="lyzm+str_bark_torch_1"><![CDATA[我向往光明。]]></entry>
+
+	  <!-- <（非必要）亮度稍高时>// -->
+
+	  <entry id="lyzm+str_bark_torch_2"><![CDATA[加些灯油吧...]]></entry>
+	  <entry id="lyzm+str_bark_torch_2"><![CDATA[光变暗了。]]></entry>
+
+	  <!-- <（非必要）奇物互动产生好结果时>// -->
+
+	  <entry id="lyzm+str_bark_curiogood"><![CDATA[它真的在发光。]]></entry>
+	  <entry id="lyzm+str_bark_curiogood"><![CDATA[*用裹布擦拭*]]></entry>
+
+
+	  <!-- <（非必要）奇物互动产生坏结果时>// -->
+
+	  <entry id="lyzm+str_bark_curiobad"><![CDATA[……我没事。]]></entry>
+	  <entry id="lyzm+str_bark_curiobad"><![CDATA[这也是去除黑暗的一环·( ¬､¬)]]></entry>
+	  <entry id="lyzm+str_bark_curiobad"><![CDATA[唉...]]></entry>
+
+	  <!-- <（非必要）奇物互动产生空结果时>// -->
+
+	  <entry id="lyzm+str_bark_curiomeh"><![CDATA[呼...]]></entry>
+	  <entry id="lyzm+str_bark_curiomeh"><![CDATA[*释然的叹气*]]></entry>
+
+	  <!-- <濒死时>// -->
+
+	  <entry id="lyzm+str_bark_deathsdoor"><![CDATA[{colour_start|lyzm_simen}破碎之时……{colour_end}]]></entry>
+	  <entry id="lyzm+str_bark_deathsdoor"><![CDATA[以此残躯化琉璃，光华放尽无归路。]]></entry>
+	  <entry id="lyzm+str_bark_deathsdoor"><![CDATA[躯体里的光，在发散……]]></entry>
+	  <entry id="lyzm+str_bark_deathsdoor"><![CDATA[*低头抚胸*.我做的够吗……]]></entry>
+
+
+	  <!-- <（非必要）脱离濒死时>// -->
+
+	  <entry id="lyzm+str_bark_deathsdoorsurvive"><![CDATA[看来我还有时间....]]></entry>
+	  <entry id="lyzm+str_bark_deathsdoorsurvive"><![CDATA[继续折磨，继续蹒跚。]]></entry>
+	  <entry id="lyzm+str_bark_deathsdoorsurvive"><![CDATA[*身体的裂痕逐渐淡去*]]></entry>
+
+	  <!-- <（非必要）友军濒死时>// -->
+
+	  <entry id="lyzm+str_bark_deathsdoor_ally"><![CDATA[*轻声吟唱*]]></entry>
+	  <entry id="lyzm+str_bark_deathsdoor_ally"><![CDATA[唉。]]></entry>
+	  <entry id="lyzm+str_bark_deathsdoor_ally"><![CDATA[到我身后！]]></entry>
+
+	  <!-- <（非必要）友军脱离濒死时>// -->
+
+	  <entry id="lyzm+str_bark_deathsdoorsurvive_ally"><![CDATA[还要继续战斗..]]></entry>
+	  <entry id="lyzm+str_bark_deathsdoorsurvive_ally"><![CDATA[黑夜散去..]]></entry>
+	  <entry id="lyzm+str_bark_deathsdoorsurvive_ally"><![CDATA[还能前行..]]></entry>
+
+	  <!-- <（非必要）进入酒馆时>// -->
+
+	  <entry id="lyzm+str_bar_committed"><![CDATA[....]]></entry>
+
+	  <!-- <（非必要）进入赌场时>// -->
+
+	  <entry id="lyzm+str_gambling_committed"><![CDATA[....]]></entry>
+
+	  <!-- <（非必要）进入妓院时>// -->
+
+	  <entry id="lyzm+str_brothel_committed"><![CDATA[...可以吗？谢谢你。]]></entry>
+	  <entry id="lyzm+str_brothel_committed"><![CDATA[我..我不知道...]]></entry>
+	  <entry id="lyzm+str_brothel_committed"><![CDATA[{colour_start|lyzm_jiyuan}比..比我的血更烫...{colour_end}]]></entry>
+
+	  <!-- <（非必要）进入回廊时>// -->
+
+	  <entry id="lyzm+str_meditation_committed"><![CDATA[...阳光下静坐。]]></entry>
+	  <entry id="lyzm+str_meditation_committed"><![CDATA[和光洗身，大日无尘.......]]></entry>
+
+	  <!-- <（非必要）进入耳堂时>// -->
+
+	  <entry id="lyzm+str_prayer_committed"><![CDATA[为大地带来光明，却因此黑暗缠身.....]]></entry>
+	  <entry id="lyzm+str_prayer_committed"><![CDATA[...烈阳啊，请再给我些时间...]]></entry>
+	  <entry id="lyzm+str_prayer_committed"><![CDATA[回想过去黑夜中的挣扎彷徨，愈发坚定。]]></entry>
+	  <entry id="lyzm+str_prayer_committed"><![CDATA[回想过去烈日下的步履蹒跚，思绪明晰。]]></entry>
+
+	  <!-- <（非必要）进入苦修厅时>// -->
+
+	  <entry id="lyzm+str_flagellation_committed"><![CDATA[烈日催促着，以此缓解]]></entry>
+
+	  <!-- <（非必要）撤退时>// -->
+
+	  <entry id="lyzm+str_treatment_committed"><![CDATA[阳光偶尔也会绕行。]]></entry>
+	  <entry id="lyzm+str_treatment_committed"><![CDATA[这没什么，黎明终会来的。]]></entry>
+	  <entry id="lyzm+str_treatment_committed"><![CDATA[*叹息*]]></entry>
+
+	  <!-- <（非必要）进入病房时>// -->
+
+	  <entry id="lyzm+str_disease_treatment_committed"><![CDATA[…你们会缝合玻璃吗？]]></entry>
+	  <entry id="lyzm+str_disease_treatment_committed"><![CDATA[请小心些，我的血有些烫。]]></entry>
+
+	  <!-- <（非必要）当自身仅能进入酒馆（bar）而尝试进入其他区域时>// -->
+
+	  <entry id="lyzm+str_alcoholism_gambling_rejection"><![CDATA[我只想用酒精给我的血降降温。]]></entry>
+	  <entry id="lyzm+str_alcoholism_brothel_rejection"><![CDATA[我只想用酒精给我的血降降温。]]></entry>
+	  <entry id="lyzm+str_alcoholism_meditation_rejection"><![CDATA[我只想用酒精给我的血降降温。]]></entry>
+	  <entry id="lyzm+str_alcoholism_prayer_rejection"><![CDATA[我只想用酒精给我的血降降温。]]></entry>
+	  <entry id="lyzm+str_alcoholism_flagellation_rejection"><![CDATA[我只想用酒精给我的血降降温。]]></entry>
+
+	  <!-- <（非必要）当自身仅能进入赌场（gambling）而尝试进入其他区域时>// -->
+
+	  <entry id="lyzm+str_gambler_bar_rejection"><![CDATA[.....]]></entry>
+	  <entry id="lyzm+str_gambler_brothel_rejection"><![CDATA[......]]></entry>
+	  <entry id="lyzm+str_gambler_meditation_rejection"><![CDATA[.....]]></entry>
+	  <entry id="lyzm+str_gambler_prayer_rejection"><![CDATA[......]]></entry>
+	  <entry id="lyzm+str_gambler_flagellation_rejection"><![CDATA[.....]]></entry>
+
+	  <!-- <（非必要）当自身仅能进入妓院（brothel）而尝试进入其他区域时>// -->
+
+	  <entry id="lyzm+str_love_interest_gambling_rejection"><![CDATA[{colour_start|lyzm_jiyuan}我只想让我的身体再感受那股炙热。{colour_end}]]></entry>
+	  <entry id="lyzm+str_love_interest_bar_rejection"><![CDATA[{colour_start|lyzm_jiyuan}我只想让我的身体再感受那股炙热。{colour_end}]]></entry>
+	  <entry id="lyzm+str_love_interest_meditation_rejection"><![CDATA[{colour_start|lyzm_jiyuan}我只想让我的身体再感受那股炙热。{colour_end}]]></entry>
+	  <entry id="lyzm+str_love_interest_prayer_rejection"><![CDATA[{colour_start|lyzm_jiyuan}我只想让我的身体再感受那股炙热。{colour_end}]]></entry>
+	  <entry id="lyzm+str_love_interest_flagellation_rejection"><![CDATA[{colour_start|lyzm_jiyuan}我只想让我的身体再感受那股炙热。{colour_end}]]></entry>
+
+	  <!-- <（非必要）当自身仅能进入回廊（meditation）而尝试进入其他区域时>// -->
+
+	  <entry id="lyzm+str_enlightened_bar_rejection"><![CDATA[请让我在回廊独处，我只想要安静。]]></entry>
+	  <entry id="lyzm+str_enlightened_gambling_rejection"><![CDATA[请让我在回廊独处，我只想要安静。]]></entry>
+	  <entry id="lyzm+str_enlightened_brothel_rejection"><![CDATA[请让我在回廊独处，我只想要安静。]]></entry>
+	  <entry id="lyzm+str_enlightened_prayer_rejection"><![CDATA[请让我在回廊独处，我只想要安静。]]></entry>
+	  <entry id="lyzm+str_enlightened_flagellation_rejection"><![CDATA[请让我在回廊独处，我只想要安静。]]></entry>
+
+	  <!-- <（非必要）当自身仅能进入苦修厅（flagellation）而尝试进入其他区域时>// -->
+
+	  <entry id="lyzm+str_flagellant_gambling_rejection"><![CDATA[烈日在心中燃烧，我会被点燃。]]></entry>
+	  <entry id="lyzm+str_flagellant_bar_rejection"><![CDATA[烈日在心中燃烧，我会被点燃。]]></entry>
+	  <entry id="lyzm+str_flagellant_meditation_rejection"><![CDATA[烈日在心中燃烧，我会被点燃。]]></entry>
+	  <entry id="lyzm+str_flagellant_prayer_rejection"><![CDATA[烈日在心中燃烧，我会被点燃。]]></entry>
+	  <entry id="lyzm+str_flagellant_brothel_rejection"><![CDATA[烈日在心中燃烧，我会被点燃。]]></entry>
+
+	  <!-- <（非必要）拒绝进入教堂时>// -->
+
+	  <entry id="lyzm+str_override_invalid_rejection"><![CDATA[那里只能带来苦涩的回忆。]]></entry>
+	  <entry id="lyzm+str_override_invalid_rejection"><![CDATA[回忆苦涩的过去能得到教训，但相伴的悔恨更让我痛苦。]]></entry>
+	  <entry id="lyzm+str_override_invalid_rejection"><![CDATA[我不想害了那些善良的人。]]></entry>
+	  <entry id="lyzm+str_override_invalid_rejection"><![CDATA[这不再有救赎了。]]></entry>
+
+	  <!-- <（非必要）在马车中闲置时>// -->
+
+	  <entry id="lyzm+str_stagecoach_idle"><![CDATA[我不希望在这里碎成一地.....]]></entry>
+	  <entry id="lyzm+str_stagecoach_idle"><![CDATA[我为了宿命而来。]]></entry>
+
+	  <!-- <（非必要）在英雄列表中 低压力时>// -->
+
+	  <entry id="lyzm+str_roster_list_low_stress_bark"><![CDATA[*在城镇中闲逛*]]></entry>
+	  <entry id="lyzm+str_roster_list_low_stress_bark"><![CDATA[*偷偷爬上教堂的塔顶*]]></entry>
+	  <entry id="lyzm+str_roster_list_low_stress_bark"><![CDATA[*轻声哼唱*]]></entry>
+
+	  <!-- <（非必要）在英雄列表中 中压力时>// -->
+
+	  <entry id="lyzm+str_roster_list_medium_stress_bark"><![CDATA[……我得再睡一会。]]></entry>
+	  <entry id="lyzm+str_roster_list_medium_stress_bark"><![CDATA[*紧张的呼吸*]]></entry>
+	  <entry id="lyzm+str_roster_list_medium_stress_bark"><![CDATA[出发吧，不能总是停留……]]></entry>
+
+	  <!-- <（非必要）在英雄列表中 高压力时>// -->
+
+	  <entry id="lyzm+str_roster_list_high_stress_bark"><![CDATA[或许我从未走出黑夜，依旧彷徨。]]></entry>
+	  <entry id="lyzm+str_roster_list_high_stress_bark"><![CDATA[{colour_start|lyzm_simen}求求你，剖开我，烈阳在心口焚烧！{colour_end}]]></entry>
+	  <entry id="lyzm+str_roster_list_high_stress_bark"><![CDATA[*痛苦的啜泣*]]></entry>
+	  <entry id="lyzm+str_roster_list_high_stress_bark"><![CDATA[放了我！]]></entry>
+
+	  <!-- <被老祖点名时>// -->
+
+	  <entry id="lyzm+str_monster_user_selected_targets_kill_pill"><![CDATA[“准备灰飞烟灭了吗。”]]></entry>
+	  <entry id="lyzm+str_monster_user_selected_targets_kill_pill"><![CDATA[*不断摩挲着枪柄*]]></entry>
+
+	  <!-- <拒绝再次进入极暗地牢时>// -->
+
+	  <entry id="lyzm+str_roster_list_darkest_dungeon_survivor_bark"><![CDATA[是深渊，是冥流...]]></entry>
+	  <entry id="lyzm+str_roster_list_darkest_dungeon_survivor_bark"><![CDATA[我不想再看见它们，我不想再看见一切。]]></entry>
+	  <entry id="lyzm+str_roster_list_darkest_dungeon_survivor_bark"><![CDATA[那的黑夜太深沉了]]></entry>
+	  <entry id="lyzm+str_roster_list_darkest_dungeon_survivor_bark"><![CDATA[*痛苦的啜泣*]]></entry>
+
+	  <!-- <自身在酒馆中时在英雄列表中的喊话>// -->
+	  <entry id="lyzm+str_roster_list_bar_bark"><![CDATA[血液好像凉下来了.....]]></entry>
+	  <!-- <自身在赌场中时在英雄列表中的喊话>// -->
+	  <entry id="lyzm+str_roster_list_gambling_bark"><![CDATA[]]></entry>
+	  <!-- <自身在妓院中时在英雄列表中的喊话>// -->
+	  <entry id="lyzm+str_roster_list_brothel_bark"><![CDATA[比..比我的血更烫...]]></entry>
+	  <entry id="lyzm+str_roster_list_brothel_bark"><![CDATA[{colour_start|lyzm_jiyuan}*小声喘息*{colour_end}]]></entry>
+	  <!-- <自身在回廊中时在英雄列表中的喊话>// -->
+	  <entry id="lyzm+str_roster_list_meditation_bark"><![CDATA[{colour_start|lyzm_jidang}和光洗身，大日无尘......{colour_end}]]></entry>
+	  <!-- <自身在耳堂中时在英雄列表中的喊话>// -->
+	  <entry id="lyzm+str_roster_list_prayer_bark"><![CDATA[…树叶间洒下了荧光…]]></entry>
+	  <!-- <自身在苦修厅中时在英雄列表中的喊话>// -->
+	  <entry id="lyzm+str_roster_list_flagellation_bark"><![CDATA[*少女的啜泣*]]></entry>
+
+	  <!-- <自身在治疗室中时在英雄列表中的喊话>// -->
+	  <entry id="lyzm+str_roster_list_treatment_bark"><![CDATA[我自己来吧，结晶的身体很难处理...]]></entry>
+	  <!-- <自身在病房中时在英雄列表中的喊话>// -->
+	  <entry id="lyzm+str_roster_list_disease_treatment_bark"><![CDATA[*闷哼*]]></entry>
+
+	  <!-- <美德时喊话>// -->
+	  <entry id="str_virtue_name_DaRiLingKong-md"><![CDATA[{colour_start|lyzm_jidang}大日凌空！{colour_end}]]></entry>
+	  <entry id="str_virtued_stalwart"><![CDATA[“疯狂无用，烈阳降生！”]]></entry>
+	  <entry id="str_virtued_DaRiLingKong-md"><![CDATA[大日凌空，恶孽除绝！]]></entry>
+	  <entry id="str_virtued_DaRiLingKong-md"><![CDATA[“疯狂无用，烈阳降生！”]]></entry>
+	  <entry id="str_virtued_DaRiLingKong-md"><![CDATA[{colour_start|lyzm_jidang}烈日啊！升起吧！{colour_end}]]></entry>
+	  <entry id="str_virtued_focused"><![CDATA[斩断幽暗的触须！]]></entry>
+	  <entry id="str_virtued_DaRiLingKong-md"><![CDATA[“生如晨曦，今夜长明。”]]></entry>
+
+	  <!-- <美德回合开始说的话>// -->
+
+	  <entry id="str_nothing_DaRiLingKong-md"><![CDATA[“恶孽除尽，幽暗无存。”]]></entry>
+	  <entry id="str_nothing_DaRiLingKong-md"><![CDATA[“你能看到今夜的阳光吗，哈”]]></entry>
+	  <entry id="str_nothing_DaRiLingKong-md"><![CDATA[“破碎之前，我的心脏不会停止燃烧。”]]></entry>
+	  <entry id="str_stress_heal_self_DaRiLingKong-md"><![CDATA[“天要亮了！”]]></entry>
+	  <entry id="str_change_pos_DaRiLingKong-md"><![CDATA[“在我身后。”]]></entry>
+	  <entry id="str_mark_self_DaRiLingKong-md"><![CDATA[“身上的裂痕透着光，”]]></entry>
+	  <entry id="str_buff_party_DaRiLingKong-md"><![CDATA[“太阳升起吧！”]]></entry>
+	  <entry id="str_heal_self_DaRiLingKong-md"><![CDATA[“烈阳拥我入怀”]]></entry>
+	  <entry id="str_change_pos_fwd_DaRiLingKong-md"><![CDATA[“烈阳拥我入怀”]]></entry>
+	  <entry id="str_change_pos_fwd_DaRiLingKong-md"><![CDATA[“除恶！”]]></entry>
+
+
+
+	  <!-- <折磨时喊话>// -->
+	  <entry id="str_affliction_name_LieRiZhuoXin-zm"><![CDATA[{colour_start|lyzm_liesa}烈日灼心..{colour_end}]]></entry>
+	  <entry id="str_afflicted_LieRiZhuoXin-zm"><![CDATA[烈日灼心..]]></entry>
+	  <entry id="str_afflicted_LieRiZhuoXin-zm"><![CDATA[烈日点燃我的心脏，烈日烧制我的躯体。]]></entry>
+	  <entry id="str_afflicted_LieRiZhuoXin-zm"><![CDATA[烈日啊，拥我入怀！]]></entry>
+	  <entry id="str_afflicted_LieRiZhuoXin-zm"><![CDATA[世界在消失，万物在奔离！]]></entry>
+	  <entry id="str_afflicted_LieRiZhuoXin-zm"><![CDATA[前进，前进！烈日呼唤着我们的灵魂！]]></entry>
+	  <entry id="str_afflicted_LieRiZhuoXin-zm"><![CDATA[黑夜也无法遮盖您的光！]]></entry>
+	  <entry id="str_afflicted_masochistic"><![CDATA[胸口中喷薄的热，多么折磨。]]></entry>
+	  <entry id="str_afflicted_masochistic"><![CDATA[我不奢求原谅，只希望遮盖愧疚。]]></entry>
+
+
+	  <!-- <折磨回合开始说的话>// -->
+	
+	  <entry id="str_stress_heal_party_LieRiZhuoXin-zm"><![CDATA[*稍许冷静*烈日的光辉，也驱散着你们的幽暗。]]></entry>
+	  <entry id="str_stress_heal_party_LieRiZhuoXin-zm"><![CDATA[*稍许冷静*交给我吧，你们，只需在光辉下前行...]]></entry>
+	  <entry id="str_stress_heal_party_LieRiZhuoXin-zm"><![CDATA[*稍许冷静*我得趁现在，驱除你们的幽暗。]]></entry>
+	  <entry id="str_mark_self_LieRiZhuoXin-zm"><![CDATA[{colour_start|lyzm_liesa}我躲避太阳的苦，用你们的生命偿还。{colour_end}]]></entry>
+	  <entry id="str_mark_self_LieRiZhuoXin-zm"><![CDATA[{colour_start|lyzm_liesa}不，不！￥#1sfp@*5sFB#太阳！。{colour_end}]]></entry>
+	  <entry id="str_bark_stress_camp_LieRiZhuoXin-zm"><![CDATA[剖开我，烈阳在心口燃烧。]]></entry>
+	  <entry id="str_attack_self_LieRiZhuoXin-zm"><![CDATA[剖开我，烈阳在心口燃烧。]]></entry>
+	  <entry id="str_change_pos_LieRiZhuoXin-zm"><![CDATA[烈阳呼唤着我，前进，前进！ ]]></entry>
+	  <entry id="str_change_pos_fwd_LieRiZhuoXin-zm"><![CDATA[烈阳呼唤着我，前进，前进！ ]]></entry>
+	  <entry id="str_bark_stress_LieRiZhuoXin-zm"><![CDATA[请结束我的痛苦吧！]]></entry>
+	  <entry id="str_bark_stress_LieRiZhuoXin-zm"><![CDATA[我快自焚了.....]]></entry>
+	  
+	  <entry id="str_buff_random_party_member_LieRiZhuoXin-zm"><![CDATA[*稍许冷静*烈日啊，请不要吝惜你的光辉。]]></entry>
+	  <entry id="str_buff_random_party_member_LieRiZhuoXin-zm"><![CDATA[烈日啊！升起吧！]]></entry>
+	  <entry id="str_change_pos_LieRiZhuoXin-zm"><![CDATA[已无路可退！]]></entry>
+	  <entry id="str_change_pos_LieRiZhuoXin-zm"><![CDATA[烈阳的光华只会向前。]]></entry>
+	  <entry id="str_change_pos_fwd_LieRiZhuoXin-zm"><![CDATA[已无路可退！]]></entry>
+	  <entry id="str_change_pos_fwd_LieRiZhuoXin-zm"><![CDATA[烈阳的光华只会向前。]]></entry>
+	  <entry id="str_buff_party_LieRiZhuoXin-zm"><![CDATA[*稍许冷静*烈日啊！升起吧！]]></entry>
+	  <entry id="str_buff_party_LieRiZhuoXin-zm"><![CDATA[*稍许冷静*交给我吧，你们，只需在光辉下前行。]]></entry>
+	  <entry id="str_heal_self_LieRiZhuoXin-zm"><![CDATA[*稍许冷静*和光洗身，大日无尘。。]]></entry>
+	  
+	  <entry id="str_stress_heal_self_LieRiZhuoXin-zm"><![CDATA[*稍微清醒* 放心，我还在。]]></entry>
+	  <entry id="str_stress_heal_self_LieRiZhuoXin-zm"><![CDATA[*稍微清醒* 我开始习惯这中炙热了。]]></entry>
+	  
+	  <entry id="str_block_move_LieRiZhuoXin-zm"><![CDATA[别乱动。]]></entry>
+	  <entry id="str_block_item_LieRiZhuoXin-zm"><![CDATA[这不是正确的判断。]]></entry>
+	  <entry id="str_block_item_LieRiZhuoXin-zm"><![CDATA[无济于事。]]></entry>
+	  <entry id="str_block_item_LieRiZhuoXin-zm"><![CDATA[进攻。其余行动都是浪费！]]></entry>
+	  
+	  <entry id="str_block_combat_retreat_LieRiZhuoXin-zm"><![CDATA[不需要。]]></entry>
+	  
+	  <entry id="str_comment_self_hit_LieRiZhuoXin-zm"><![CDATA[只管前行，心中灼烧，唯有他们的死亡可以慰藉]]></entry>
+	  <entry id="str_comment_ally_attack_missed_LieRiZhuoXin-zm"><![CDATA[你一无是处。]]></entry>
+	  <entry id="str_comment_ally_hit_LieRiZhuoXin-zm"><![CDATA[你毫无用处，不配做烈日的燃料。]]></entry>
+	  <entry id="str_comment_curio_interaction_LieRiZhuoXin-zm"><![CDATA[你还在执迷什么？浪费时间！]]></entry>
+	  <entry id="str_comment_ally_attack_hit_LieRiZhuoXin-zm"><![CDATA[烈日啊！升起吧！]]></entry>
+	  <entry id="str_block_camping_meal_LieRiZhuoXin-zm"><![CDATA[*稍许冷静*我得趁现在，驱除你们的幽暗。]]></entry>
+	  
+	  <entry id="str_roster_list_LieRiZhuoXin-zm_bark"><![CDATA[我快自焚了.....]]></entry>
+
+
+
+  </language>
+  
+</root>
+

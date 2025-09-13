@@ -1,0 +1,49 @@
+////LOVE_GRADE
+effect: .name Love_Token_A .target performer .curio_result_type positive .item 1 .chance 100% .disease Love_Grade_A
+effect: .name Love_Token_B .target performer .curio_result_type positive .item 1 .chance 100% .disease Love_Grade_C
+effect: .name Love_Token_C .target performer .curio_result_type positive .item 1 .chance 100% .disease Love_Grade_C
+effect: .name Love_Token_D .target performer .curio_result_type positive .item 1 .chance 100% .disease Love_Grade_C
+effect: .name Love_Token_E .target performer .curio_result_type positive .item 1 .chance 100% .disease Love_Grade_C
+effect: .name Love_Token_F .target performer .curio_result_type positive .item 1 .chance 100% .disease Love_Grade_J
+effect: .name Love_Token_G .target performer .curio_result_type positive .item 1 .chance 100% .disease Love_Grade_C
+////JIAN
+effect: .name "jian_BUFF_T1" .target "target" .curio_result_type "positive" .chance 100% .combat_stat_buff 1 .damage_low_multiply 25% .damage_high_multiply 25% .crit_chance_add 5% .speed_rating_add 2 .duration 3 .on_hit true .on_miss false .queue true
+effect: .name "jian_BUFFDMG_P1" .target "performer" .curio_result_type "positive" .chance 100% .combat_stat_buff 1 .damage_low_multiply 25% .damage_high_multiply 25% .duration 1 .on_hit true .on_miss false .queue true
+effect: .name "jian_BUFFDMG_P2" .target "performer" .curio_result_type "positive" .chance 100% .combat_stat_buff 1 .damage_low_multiply 50% .damage_high_multiply 50% .duration 1 .on_hit true .on_miss false .queue true
+effect: .name "jian_BUFFDMG_P3" .target "performer" .curio_result_type "positive" .chance 100% .combat_stat_buff 1 .damage_low_multiply 100% .damage_high_multiply 100% .duration 1 .on_hit true .on_miss false .queue true
+effect: .name "jian_DEBUFF_P1" .target "performer" .curio_result_type "negative" .chance 100% .buff_ids  "LT_DMGL-25_JIAN"  "LT_DMGH-25_JIAN" .duration 3 .on_hit true .on_miss false .queue true
+effect: .name "jian_BUFFCRIT_P1" .target "performer" .curio_result_type "positive" .chance 100% .combat_stat_buff 1 .crit_chance_add 5% .duration 1 .on_hit true .on_miss false .queue true
+effect: .name "jian_BUFFACC_T1" .target "target" .curio_result_type "positive" .chance 100% .combat_stat_buff 1 .attack_rating_add 5% .duration 2 .on_hit true .on_miss false .queue true
+effect: .name "jian_BUFFCRIT_P2" .target "performer" .curio_result_type "positive" .chance 100% .combat_stat_buff 1 .crit_chance_add 100% .duration 1 .on_hit true .on_miss false .queue true
+////DUN
+effect: .name "dun_DEBUFF_P1" .target "performer" .curio_result_type "negative" .chance 100% .buff_ids "LT_DEDMG25_DUN" .duration 3 .on_hit true .on_miss false .queue true
+effect: .name "dun_BUFFPROT_PG1" .target "performer_group" .chance 100% .combat_stat_buff 1 .protection_rating_add 10% .duration 3 .on_hit true .on_miss false .queue true
+effect: .name "dun_YUHE_P1" .target "performer" .curio_result_type "positive" .chance 100% .dotHpHeal 1 .duration 3 .on_hit true .on_miss false .apply_once true .queue true
+effect: .name "dun_GEDANG_T1" .target "target" .curio_result_type "positive" .chance 100% .health_damage_blocks 1 .on_hit true .on_miss false .apply_once true .queue true
+effect: .name "dun_GEDANG_P1" .target "performer" .curio_result_type "positive" .chance 100% .health_damage_blocks 1 .on_hit true .on_miss false .apply_once true .queue true
+////ZHANG
+effect: .name "zhang_BUFFSTUN_P1" .target "performer" .curio_result_type "positive" .chance 100% .buff_ids  "LT_STUNCHANCE10_ZHANG" .duration 1 .on_hit true .on_miss false .queue true
+effect: .name "zhang_BUFFBLEED_P1" .target "performer" .curio_result_type "positive" .chance 100% .buff_ids  "LT_BLEED20_ZHANG" .duration 1 .on_hit true .on_miss false .queue true
+effect: .name "zhang_BUFFPOISON_P1" .target "performer" .curio_result_type "positive" .chance 100% .buff_ids  "LT_POISON20_ZHANG" .duration 1 .on_hit true .on_miss false .queue true
+effect: .name "zhang_CURE_T1" .target "target" .curio_result_type "positive" .chance 100% .unstun 1 .cure 1 .on_hit true .on_miss false .apply_once true .queue true
+////SHU
+effect: .name "shu_HEALSTRESS_PG1" .target "performer_group" .curio_result_type "positive" .chance 100% .healstress 3 .on_hit true .on_miss false .apply_once true .queue true
+effect: .name "shu_HEALHP_PG1" .target "performer_group" .curio_result_type "positive" .chance 100% .heal 2 .on_hit true .on_miss false .apply_once true .queue true
+effect: .name "shu_BAN_TG1" .target "target_enemy_group" .curio_result_type "negative" .chance 100% .duration 1  .buff_ids "LT_JINZHI_SHU" "LT_JINZHITOOLTIP_SHU" .on_hit true .on_miss false .apply_once true .queue true
+effect: .name "shu_BUFFDEF_P1" .target "performer" .curio_result_type "positive" .chance 100% .combat_stat_buff 1 .defense_rating_add 5% .duration 1 .on_hit true .on_miss false .queue true
+effect: .name "shu_HEAL_P1" .target "performer" .curio_result_type "positive" .chance 100% .heal 1 .on_hit true .on_miss false .apply_once true .queue true
+effect: .name "shu_HEAL_T1" .target "target" .curio_result_type "positive" .chance 100% .heal 1 .on_hit true .on_miss false .apply_once true .queue true
+////CHI
+effect: .name "chi_BUFFDMG_T1" .target "target" .chance 100% .combat_stat_buff 1 .damage_low_multiply 5% .damage_high_multiply 5% .duration 3 .on_hit true .on_miss false .apply_once true .queue true
+effect: .name "chi_BUFFACC_T1" .target "target" .chance 100% .combat_stat_buff 1 .attack_rating_add 5% .duration 3 .on_hit true .on_miss false .apply_once true .queue true
+effect: .name "chi_BUFFCRIT_T1" .target "target" .chance 100% .combat_stat_buff 1 .crit_chance_add 2% .duration 3 .on_hit true .on_miss false .apply_once true .queue true
+effect: .name "chi_BUFFSPD_T1" .target "target" .chance 100% .combat_stat_buff 1 .speed_rating_add 2 .duration 3 .on_hit true .on_miss false .apply_once true .queue true
+effect: .name "chi_BUFFPROT_T1" .target "target" .chance 100% .combat_stat_buff 1 .protection_rating_add 5% .duration 3 .on_hit true .on_miss false .apply_once true .queue true
+effect: .name "chi_CLEAR_T1" .target "target" .curio_result_type "positive" .chance 100% .clear_debuff 1 .untag 1 .on_hit true .on_miss false .apply_once true .queue true
+effect: .name "chi_TIANSHI_T1" .target "target" .curio_result_type "positive" .chance 100% .disease luminous .on_hit true .on_miss false .queue true
+effect: .name "chi_TIANSHI_T2" .target "target" .curio_result_type "positive" .chance 100% .disease corvids_grace .on_hit true .on_miss false .queue true
+effect: .name "chi_TIANSHI_T3" .target "target" .curio_result_type "positive" .chance 100% .disease corvids_eye .on_hit true .on_miss false .queue true
+////GU
+effect: .name "gu_BUFF_P1" .target "performer" .curio_result_type "positive" .chance 100% .buff_ids "LT_DMGL2_GU" "LT_DMGH2_GU" "LT_CRIT1_GU" "LT_STRESS2_GU" .buff_source_type bsrc_item .on_hit true .on_miss false .queue true
+effect: .name "gu_HEAL_P1" .target "performer" .curio_result_type "positive" .chance 100% .healstress 1 .heal 1 .on_hit true .on_miss false .queue true .apply_once true
+effect: .name "gu_DEBUFF_TG1" .target "target_enemy_group" .curio_result_type "negative" .chance 100% .buff_ids  "LT_DEDMG50_GU" .duration 1 .on_hit true .on_miss false .apply_once true .queue true

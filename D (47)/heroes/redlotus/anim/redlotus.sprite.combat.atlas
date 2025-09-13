@@ -1,0 +1,419 @@
+
+redlotus.sprite.combat.png
+size: 1481,1035
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ArmRight
+  rotate: false
+  xy: 1163, 60
+  size: 72, 57
+  orig: 72, 57
+  offset: 0, 0
+  index: -1
+ArmRightHand
+  rotate: true
+  xy: 1434, 690
+  size: 32, 18
+  orig: 32, 18
+  offset: 0, 0
+  index: -1
+ArmRightLight
+  rotate: false
+  xy: 1237, 2
+  size: 72, 57
+  orig: 72, 57
+  offset: 0, 0
+  index: -1
+BackHairLeft1
+  rotate: true
+  xy: 1255, 302
+  size: 57, 153
+  orig: 57, 153
+  offset: 0, 0
+  index: -1
+BackHairLeft1Light
+  rotate: true
+  xy: 1008, 60
+  size: 57, 153
+  orig: 57, 153
+  offset: 0, 0
+  index: -1
+BackHairLeft2
+  rotate: false
+  xy: 1008, 119
+  size: 196, 205
+  orig: 196, 205
+  offset: 0, 0
+  index: -1
+BackHairLeft2Light
+  rotate: false
+  xy: 1255, 483
+  size: 196, 205
+  orig: 196, 205
+  offset: 0, 0
+  index: -1
+BackHairRight1
+  rotate: true
+  xy: 446, 24
+  size: 68, 199
+  orig: 68, 199
+  offset: 0, 0
+  index: -1
+BackHairRight1Light
+  rotate: true
+  xy: 1255, 413
+  size: 68, 199
+  orig: 68, 199
+  offset: 0, 0
+  index: -1
+BackHairRight2
+  rotate: false
+  xy: 2, 2
+  size: 220, 250
+  orig: 220, 250
+  offset: 0, 0
+  index: -1
+BackHairRight2Light
+  rotate: false
+  xy: 224, 2
+  size: 220, 250
+  orig: 220, 250
+  offset: 0, 0
+  index: -1
+BackHairRo
+  rotate: true
+  xy: 647, 13
+  size: 79, 92
+  orig: 79, 92
+  offset: 0, 0
+  index: -1
+Body
+  rotate: true
+  xy: 1241, 118
+  size: 58, 95
+  orig: 58, 95
+  offset: 0, 0
+  index: -1
+Body-LeftArm1
+  rotate: false
+  xy: 1175, 2
+  size: 38, 26
+  orig: 38, 26
+  offset: 0, 0
+  index: -1
+Body-LeftArm2
+  rotate: true
+  xy: 1206, 119
+  size: 35, 28
+  orig: 35, 28
+  offset: 0, 0
+  index: -1
+BodyLight
+  rotate: true
+  xy: 1338, 118
+  size: 58, 95
+  orig: 58, 95
+  offset: 0, 0
+  index: -1
+BodyShirtM1
+  rotate: false
+  xy: 1011, 508
+  size: 242, 180
+  orig: 242, 180
+  offset: 0, 0
+  index: -1
+BodyShirtM1Light
+  rotate: false
+  xy: 1011, 326
+  size: 242, 180
+  orig: 242, 180
+  offset: 0, 0
+  index: -1
+BodyShoulder
+  rotate: true
+  xy: 1435, 110
+  size: 66, 30
+  orig: 66, 30
+  offset: 0, 0
+  index: -1
+BodyShoulderLight
+  rotate: false
+  xy: 1317, 42
+  size: 66, 30
+  orig: 66, 30
+  offset: 0, 0
+  index: -1
+BodySkirtL1
+  rotate: false
+  xy: 1241, 178
+  size: 118, 122
+  orig: 118, 122
+  offset: 0, 0
+  index: -1
+BodySkirtL1Light
+  rotate: false
+  xy: 1361, 178
+  size: 118, 122
+  orig: 118, 122
+  offset: 0, 0
+  index: -1
+BodySkirtR1
+  rotate: true
+  xy: 741, 14
+  size: 73, 128
+  orig: 73, 128
+  offset: 0, 0
+  index: -1
+BodySkirtR1Light
+  rotate: true
+  xy: 871, 14
+  size: 73, 128
+  orig: 73, 128
+  offset: 0, 0
+  index: -1
+GN1
+  rotate: false
+  xy: 843, 706
+  size: 327, 327
+  orig: 327, 327
+  offset: 0, 0
+  index: -1
+GN2
+  rotate: false
+  xy: 433, 685
+  size: 408, 348
+  orig: 408, 348
+  offset: 0, 0
+  index: -1
+GN3
+  rotate: true
+  xy: 1172, 690
+  size: 343, 260
+  orig: 343, 260
+  offset: 0, 0
+  index: -1
+GNX1
+  rotate: false
+  xy: 446, 94
+  size: 327, 327
+  orig: 327, 327
+  offset: 0, 0
+  index: -1
+GNX2
+  rotate: false
+  xy: 2, 254
+  size: 408, 353
+  orig: 408, 353
+  offset: 0, 0
+  index: -1
+GNX3
+  rotate: false
+  xy: 2, 609
+  size: 429, 424
+  orig: 429, 424
+  offset: 0, 0
+  index: -1
+GNX4
+  rotate: false
+  xy: 433, 423
+  size: 343, 260
+  orig: 343, 260
+  offset: 0, 0
+  index: -1
+Ground
+  rotate: true
+  xy: 1434, 889
+  size: 144, 26
+  orig: 144, 26
+  offset: 0, 0
+  index: -1
+HairFront1
+  rotate: true
+  xy: 1175, 30
+  size: 28, 59
+  orig: 28, 59
+  offset: 0, 0
+  index: -1
+HairFront1Light
+  rotate: true
+  xy: 1311, 12
+  size: 28, 59
+  orig: 28, 59
+  offset: 0, 0
+  index: -1
+HairFront2
+  rotate: true
+  xy: 1001, 15
+  size: 43, 92
+  orig: 43, 92
+  offset: 0, 0
+  index: -1
+HairFront2Light
+  rotate: false
+  xy: 1434, 795
+  size: 43, 92
+  orig: 43, 92
+  offset: 0, 0
+  index: -1
+HairFront3
+  rotate: false
+  xy: 1434, 724
+  size: 42, 69
+  orig: 42, 69
+  offset: 0, 0
+  index: -1
+HairFront3Light
+  rotate: true
+  xy: 1317, 74
+  size: 42, 69
+  orig: 42, 69
+  offset: 0, 0
+  index: -1
+HairFront4
+  rotate: true
+  xy: 544, 2
+  size: 20, 46
+  orig: 20, 46
+  offset: 0, 0
+  index: -1
+HairFront4Light
+  rotate: true
+  xy: 592, 2
+  size: 20, 46
+  orig: 20, 46
+  offset: 0, 0
+  index: -1
+HairFront5
+  rotate: true
+  xy: 446, 2
+  size: 20, 47
+  orig: 20, 47
+  offset: 0, 0
+  index: -1
+HairFront5Light
+  rotate: true
+  xy: 495, 2
+  size: 20, 47
+  orig: 20, 47
+  offset: 0, 0
+  index: -1
+Head
+  rotate: true
+  xy: 1095, 3
+  size: 55, 78
+  orig: 55, 78
+  offset: 0, 0
+  index: -1
+Head-EyeBrow
+  rotate: false
+  xy: 1311, 2
+  size: 32, 8
+  orig: 32, 8
+  offset: 0, 0
+  index: -1
+Head-LeftEyeBall
+  rotate: true
+  xy: 1241, 302
+  size: 6, 9
+  orig: 6, 9
+  offset: 0, 0
+  index: -1
+Head-LeftEyeLish1
+  rotate: false
+  xy: 1345, 2
+  size: 11, 8
+  orig: 11, 8
+  offset: 0, 0
+  index: -1
+Head-LeftEyeLish2
+  rotate: false
+  xy: 1311, 53
+  size: 4, 6
+  orig: 4, 6
+  offset: 0, 0
+  index: -1
+Head-LeftEyeWhite
+  rotate: true
+  xy: 1358, 2
+  size: 8, 10
+  orig: 8, 10
+  offset: 0, 0
+  index: -1
+Head-RightEyeBall
+  rotate: true
+  xy: 1241, 310
+  size: 14, 7
+  orig: 14, 7
+  offset: 0, 0
+  index: -1
+Head-RightEyeLish1
+  rotate: true
+  xy: 1001, 62
+  size: 25, 5
+  orig: 25, 5
+  offset: 0, 0
+  index: -1
+Head-RightEyeLish2
+  rotate: true
+  xy: 640, 12
+  size: 10, 5
+  orig: 10, 5
+  offset: 0, 0
+  index: -1
+Head-RightEyeWhite
+  rotate: false
+  xy: 741, 2
+  size: 18, 10
+  orig: 18, 10
+  offset: 0, 0
+  index: -1
+HeadLight
+  rotate: true
+  xy: 1237, 61
+  size: 55, 78
+  orig: 55, 78
+  offset: 0, 0
+  index: -1
+LegLeft
+  rotate: true
+  xy: 1255, 361
+  size: 50, 174
+  orig: 50, 174
+  offset: 0, 0
+  index: -1
+LegRight
+  rotate: false
+  xy: 1206, 156
+  size: 33, 168
+  orig: 33, 168
+  offset: 0, 0
+  index: -1
+Neck
+  rotate: false
+  xy: 412, 593
+  size: 18, 14
+  orig: 18, 14
+  offset: 0, 0
+  index: -1
+NeckLight
+  rotate: false
+  xy: 843, 690
+  size: 18, 14
+  orig: 18, 14
+  offset: 0, 0
+  index: -1
+Tail
+  rotate: false
+  xy: 778, 387
+  size: 231, 296
+  orig: 231, 296
+  offset: 0, 0
+  index: -1
+TailLight
+  rotate: false
+  xy: 775, 89
+  size: 231, 296
+  orig: 231, 296
+  offset: 0, 0
+  index: -1

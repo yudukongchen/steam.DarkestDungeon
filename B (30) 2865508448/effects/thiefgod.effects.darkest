@@ -1,0 +1,13 @@
+// tool_eye
+effect: .name "tool_eye" 
+    .target "performer" 
+    .item 1 
+    .chance 100%
+    .buff_ids TOOL_EYE_BUFF
+
+// tool_hand
+effect: .name "tool_hand" 
+    .target "performer" 
+    .item 1 
+    .chance 100%
+    .buff_ids TOOL_HAND_BUFF

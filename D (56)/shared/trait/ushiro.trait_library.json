@@ -1,0 +1,77 @@
+{
+   "traits":
+   [
+      {
+         "id" : "ushiro_balance",
+         "is_generated": false,
+         "overstress_type": "virtue",
+         "curio_tag" : "none",
+         "curio_tag_chance" : 0.5,
+         "keep_loot" : false,
+         "generate_chance_modifier" : 0.0,
+         "buff_ids" : 
+         [
+            "STUNRESIST25",
+            "BLIGHTRESIST25",
+            "BLEEDRESIST25",
+            "DISEASERESIST25",
+            "DEBUFFRESIST25",
+            "MOVERESIST25",
+            "virtuePowerfulBuff1",
+            "virtuePowerfulBuff2"
+         ],
+         "combat_start_turn_act_outs":
+         [
+            { "id": "nothing", "data": { "number_value": 0.0, "string_value": "" }, "chance": 3},
+            { "id": "buff_random_party_member", "data": { "number_value": 0.0, "string_value": "FocusedAllyBuff" }, "chance": 1},
+            { "id": "buff_party", "data": { "number_value": 0.0, "string_value": "PowerfulPartyBuff" }, "chance": 1},
+            { "id": "heal_self", "data": { "number_value": 0.1,"string_value": "" }, "chance": 1}
+         ],
+         "reaction_act_outs":
+         [
+            { "id": "comment_move", "data":{ "effect": "ushiro_virtue_sheal" }, "chance": 0.05}
+         ]
+      },
+      {
+         "id" : "ushiro_rage",
+         "is_generated": false,
+         "overstress_type": "affliction",
+         "curio_tag" : "none",
+         "curio_tag_chance" : 0,
+         "keep_loot" : false,
+         "generate_chance_modifier" : 0.0,
+         "buff_ids" : 
+         [
+            "DMGL20",
+            "DMGH20",
+            "DEF-10",
+            "SPD3",
+            "ushiro_afflict_acc",
+            "ushiro_afflict_block",
+            "ushiro_afflict_stress"
+         ],
+         "combat_start_turn_act_outs":
+         [
+            { "id": "nothing", "data": { "number_value": 0.0, "string_value": "" }, "chance": 6},
+            { "id": "change_pos", "data": { "number_value": -3.0, "string_value": "" }, "chance": 1},
+            { "id": "ignore_command", "data": { "number_value": 0.0, "string_value": "" }, "chance": 1},
+            { "id": "random_command", "data": { "number_value": 0.0, "string_value": "" }, "chance": 1}
+         ],
+         "reaction_act_outs":
+         [
+            { "id": "block_move", "data":{ "effect": "" }, "chance": 0.2},
+            { "id": "block_heal", "data":{ "effect": "" }, "chance": 0.2},
+            { "id": "block_buff", "data":{ "effect": "" }, "chance": 0.1},
+            { "id": "block_combat_retreat", "data":{ "effect": "" }, "chance": 0.33},
+            { "id": "comment_self_hit", "data":{ "effect": "BarkStress" }, "chance": 0.15},
+            { "id": "comment_ally_hit", "data":{ "effect": "BarkStress" }, "chance": 0.3},
+            { "id": "comment_ally_attack_hit", "data":{ "effect": "BarkStress" }, "chance": 0.2},
+            { "id": "comment_ally_attack_missed", "data":{ "effect": "BarkStress" }, "chance": 0.2},
+            { "id": "comment_curio_interaction", "data":{ "effect": "BarkStress" }, "chance": 0.5},
+            { "id": "block_camping_meal", "data":{ "effect": "" }, "chance": 0.33},
+            { "id": "block_camping_skill_performer", "data":{ "effect": "" }, "chance": 0.33},
+            { "id": "block_camping_skill_target", "data":{ "effect": "" }, "chance": 0.33}
+         ]
+      }
+   ]
+}

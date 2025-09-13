@@ -1,0 +1,1349 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>	
+	<language id="english">
+	
+    <entry id="hero_class_name_Ailuoli"><![CDATA[Ailuoli]]></entry>
+
+	<entry id="str_inventory_title_estateAiluoli_Stw"><![CDATA[{colour_start|notable}Ailuoli's Blood Bag{colour_end}]]></entry>
+	<entry id="str_inventory_description_estateAiluoli_Stw"><![CDATA[{colour_start|healhp}Heal{colour_end} 33% of own HP]]></entry>
+	
+	<entry id="str_inventory_title_estateAiluoli_Stw1"><![CDATA[{colour_start|notable}Scroll of Sanctuary{colour_end}]]></entry>
+	<entry id="str_inventory_description_estateAiluoli_Stw1"><![CDATA[Can be used as firewood
+	{colour_start|G1}
+	(Do not use in corridors
+	or during combat){colour_end}]]></entry>
+	
+	<entry id="str_skill_mode_info_Ailuoli_A"><![CDATA[]]></entry>
+	<entry id="str_skill_mode_info_Ailuoli_B"><![CDATA[]]></entry>
+	
+	<entry id="buff_rule_data_tooltip_tooltip"><![CDATA[]]></entry>
+	
+	<!-- <怪癖>// -->
+	
+	<entry id="str_quirk_name_Ailuoli_Quirk1"><![CDATA[Vampire Princess]]></entry>
+	<entry id="str_quirk_description_Ailuoli_Quirk1"><![CDATA[ Immune to {colour_start|bleed}Crimson Curse{colour_end} and {colour_start|bleed}Death's Door Debuffs{colour_end}
+	Using {colour_start|bleed}Blood Brew{colour_end} heals 15% of max HP instead]]></entry>
+	
+	<entry id="str_quirk_name_Ailuoli_Quirk2"><![CDATA[Knight of the Night]]></entry>
+	<entry id="str_quirk_description_Ailuoli_Quirk2"><![CDATA[ -50% max HP when {colour_start|notable}Brightness{colour_end} >1
+	+20% to primary attributes when {colour_start|notable}Brightness{colour_end} <1
+	{colour_start|G1}(Primary attributes: Damage, Accuracy, Dodge, Speed, Critical Chance, Received Healing Effect){colour_end}]]></entry>
+	
+	<entry id="str_quirk_name_Ailuoli_QuirkB1"><![CDATA[]]></entry>
+	<entry id="str_quirk_description_Ailuoli_QuirkB1"><![CDATA[]]></entry>
+	
+	<entry id="str_quirk_name_Ailuoli_QuirkB2"><![CDATA[]]></entry>
+	<entry id="str_quirk_description_Ailuoli_QuirkB1"><![CDATA[]]></entry>
+	
+	<entry id="quirk_transition_Ailuoli_QuirkB1_to_Ailuoli_QuirkB2"><![CDATA[]]></entry>
+	<entry id="quirk_transition_Ailuoli_QuirkB2_to_Ailuoli_QuirkB1"><![CDATA[]]></entry>
+	
+	<!-- <乱动发言>// -->
+	<entry id="str_random_command_Ailuoli_QuirkB1"><![CDATA[]]></entry>
+	<entry id="str_random_command_Ailuoli_QuirkB1"><![CDATA[]]></entry>
+	<entry id="str_random_command_Ailuoli_QuirkB1"><![CDATA[]]></entry>
+	<entry id="str_random_command_Ailuoli_QuirkB1"><![CDATA[]]></entry>
+	<entry id="str_random_command_Ailuoli_QuirkB1"><![CDATA[]]></entry>
+	<entry id="str_random_command_Ailuoli_QuirkB1"><![CDATA[]]></entry>
+	
+	<!-- <怪癖触发 （已弃用）>// -->
+	
+	<!-- <工会描述>// -->
+	<entry id="action_verbose_body_guild_Ailuoli"><![CDATA[]]></entry>
+	
+	<!-- <铁匠铺描述>// -->
+	<entry id="action_verbose_body_blacksmith_Ailuoli"><![CDATA[]]></entry>
+	<!-- <营地描述>// -->
+	<entry id="action_verbose_body_camping_trainer_Ailuoli"><![CDATA[]]></entry>
+	
+	<!-- <挨打后给予自身闪避>// -->
+	<entry id="str_comment_self_hit_Ailuoli_Quirk2"><![CDATA[]]></entry>
+	<!-- <挨打后给予自身治愈>// -->
+	<entry id="str_comment_self_hit_Ailuoli_Quirk4"><![CDATA[]]></entry>
+	<!-- <闪避后清除自身流血腐蚀>// -->
+	<entry id="str_comment_self_missed_Ailuoli_Quirk4"><![CDATA[]]></entry>
+	
+	<!-- <buff标签名字>// -->
+	<entry id="buff_rule_data_tooltip_Ailuoli_Skill_1"><![CDATA[Scarlet Gravity Slash]]></entry>
+	<entry id="buff_rule_data_tooltip_Ailuoli_Skill_2"><![CDATA["Bloody Wish • Hanged Man"]]></entry>
+	<entry id="buff_rule_data_tooltip_Ailuoli_Skill_3"><![CDATA[Chained Death Spear Yard]]></entry>
+	<entry id="buff_rule_data_tooltip_Ailuoli_Skill_4"><![CDATA["Ailuoli's Special Blood Brew"]]></entry>
+	<entry id="buff_rule_data_tooltip_Ailuoli_Skill_5"><![CDATA["Bloody Wish • Magician"]]></entry>
+	<entry id="buff_rule_data_tooltip_Ailuoli_Skill_6"><![CDATA["Bloody Wish • Priestess"]]></entry>
+	<entry id="buff_rule_data_tooltip_Ailuoli_Skill_7"><![CDATA[Priestess's Frenzied Dance]]></entry>
+	
+	<!-- <技能栏名字>// -->
+	<entry id="combat_skill_name_Ailuoli_Ailuoli_Skill_1"><![CDATA[Scarlet Gravity Slash]]></entry>
+	<entry id="combat_skill_name_Ailuoli_Ailuoli_Skill_2"><![CDATA["Bloody Wish • Hanged Man"]]></entry>
+	<entry id="combat_skill_name_Ailuoli_Ailuoli_Skill_3"><![CDATA[Chain Death Spear Yard]]></entry>
+	<entry id="combat_skill_name_Ailuoli_Ailuoli_Skill_4"><![CDATA["Ailuoli's Special Blood Brew"]]></entry>
+	<entry id="combat_skill_name_Ailuoli_Ailuoli_Skill_5"><![CDATA["Bloody Wish • Magician"]]></entry>
+	<entry id="combat_skill_name_Ailuoli_Ailuoli_Skill_6"><![CDATA["Bloody Wish • Priestess"]]></entry>
+	<entry id="combat_skill_name_Ailuoli_Ailuoli_Skill_7"><![CDATA[Priestess's Frenzied Dance]]></entry>
+	
+    <entry id="combat_skill_name_Ailuoli_move"><![CDATA[Move]]></entry>
+	
+	<!-- <铁匠铺升级名字>// -->
+	<entry id="upgrade_tree_name_Ailuoli.Ailuoli_Skill_1"><![CDATA[Scarlet Gravity Slash]]></entry>
+	<entry id="upgrade_tree_name_Ailuoli.Ailuoli_Skill_2"><![CDATA["Bloody Wish • Hanged Man"]]></entry>
+	<entry id="upgrade_tree_name_Ailuoli.Ailuoli_Skill_3"><![CDATA[Chain Death Spear Yard]]></entry>
+	<entry id="upgrade_tree_name_Ailuoli.Ailuoli_Skill_4"><![CDATA["Ailuoli's Special Blood Brew"]]></entry>
+	<entry id="upgrade_tree_name_Ailuoli.Ailuoli_Skill_5"><![CDATA["Bloody Wish • Magician"]]></entry>
+	<entry id="upgrade_tree_name_Ailuoli.Ailuoli_Skill_6"><![CDATA["Bloody Wish • Priestess"]]></entry>
+	<entry id="upgrade_tree_name_Ailuoli.Ailuoli_Skill_7"><![CDATA[Priestess's Frenzied Dance]]></entry>
+	
+	<!-- <武器护甲名字>// -->
+	<entry id="Ailuoli_weapon_0"><![CDATA[Rough Sword
+	{colour_start|neutral}Permanent{colour_end}{colour_start|riposte}Riposte{colour_end}]]></entry>
+	<entry id="Ailuoli_weapon_1"><![CDATA[Practice Sword
+	{colour_start|neutral}Permanent{colour_end}{colour_start|riposte}Riposte{colour_end}]]></entry>
+	<entry id="Ailuoli_weapon_2"><![CDATA[Greatsword
+	{colour_start|neutral}Permanent{colour_end}{colour_start|riposte}Riposte{colour_end}]]></entry>
+	<entry id="Ailuoli_weapon_3"><![CDATA[Massive Sword
+	{colour_start|neutral}Permanent{colour_end}{colour_start|riposte}Riposte{colour_end}]]></entry>
+	<entry id="Ailuoli_weapon_4"><![CDATA[Blood Wish · Chariot
+	{colour_start|neutral}Permanent{colour_end}{colour_start|riposte}Riposte{colour_end}]]></entry>
+	<entry id="upgrade_tree_name_Ailuoli.weapon"><![CDATA[Weapon]]></entry>
+	<entry id="Ailuoli_armour_0"><![CDATA[Casual Wear]]></entry>
+	<entry id="Ailuoli_armour_1"><![CDATA[Vampire Formal Attire]]></entry>
+	<entry id="Ailuoli_armour_2"><![CDATA[Vampire Knight Formal Attire]]></entry>
+	<entry id="Ailuoli_armour_3"><![CDATA[Night Formal Attire]]></entry>
+	<entry id="Ailuoli_armour_4"><![CDATA["Battle of the Red Gate"]]></entry>
+	<entry id="upgrade_tree_name_Ailuoli.armour"><![CDATA[Armor]]></entry>
+	
+	<!-- <技能自定义描述>// -->
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_AiluoliDes1"><![CDATA[{colour_start|bleed}"Bloody Wish • Hanged Man" Cooldown{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_AiluoliDes2"><![CDATA[{colour_start|bleed}Chain Death Spear Yard Cooldown{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_AiluoliDes3"><![CDATA[{colour_start|bleed}"Bloody Wish • Magician" Cooldown{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_AiluoliDes4"><![CDATA[{colour_start|bleed}"Bloody Wish • Priestess" Cooldown{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_AiluoliDes5"><![CDATA[{colour_start|bleed}Reserve{colour_end}]]></entry>
+	
+	<entry id="buff_stat_tooltip_disable_combat_skill_attribute_daze"><![CDATA[Disable {colour_start|notable}Daze{colour_end} skill]]></entry>
+	
+	<entry id="buff_stat_tooltip_quirk_tag_evolution_duration_AAA_Charge"><![CDATA[{colour_start|NA_Orange}Reserve: %d{colour_end} ]]></entry>
+	
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_SK2_Ailuoli1"><![CDATA[Hit: Heal {colour_start|healhp}1 HP{colour_end} per target]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_SK2_Ailuoli1_1"><![CDATA[Hit: Heal {colour_start|healhp}2 HP{colour_end} per target]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_SK2_Ailuoli1_2"><![CDATA[Hit: Heal {colour_start|healhp}3 HP{colour_end} per target]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_SK2_Ailuoli1_3"><![CDATA[Hit: Heal {colour_start|healhp}4 HP{colour_end} per target]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_SK2_Ailuoli1_4"><![CDATA[Hit: Heal {colour_start|healhp}5 HP{colour_end} per target]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_SK2_Ailuoli2"><![CDATA[{colour_start|notable}CD: 2 turns{colour_end}]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_SK3_Ailuoli1"><![CDATA[{colour_start|notable}CD: 3 turns{colour_end}]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_SK3_Ailuoli2"><![CDATA[{colour_start|stun}Stun{colour_end} {colour_start|G1}(80%% chance){colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_SK3_Ailuoli2_1"><![CDATA[{colour_start|stun}Stun{colour_end} {colour_start|G1}(90%% chance){colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_SK3_Ailuoli2_2"><![CDATA[{colour_start|stun}Stun{colour_end} {colour_start|G1}(100%% chance){colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_SK3_Ailuoli2_3"><![CDATA[{colour_start|stun}Stun{colour_end} {colour_start|G1}(110%% chance){colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_SK3_Ailuoli2_4"><![CDATA[{colour_start|stun}Stun{colour_end} {colour_start|G1}(120%% chance){colour_end}]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_SK4_Ailuoli1"><![CDATA[Hit: 
+	Forces the target into {colour_start|bleed}Crimson Curse · Blood Fury{colour_end}
+	]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_SK4_Ailuoli2"><![CDATA[{colour_start|buff}Buff Target: {colour_end} +10%% Damage / Speed / Accuracy / Critical Chance / Received Damage]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_SK4_Ailuoli2_1"><![CDATA[{colour_start|buff}Buff Target: {colour_end} +15%% Damage / Speed / Accuracy / Critical Chance / Received Damage]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_SK4_Ailuoli2_2"><![CDATA[{colour_start|buff}Buff Target: {colour_end} +20%% Damage / Speed / Accuracy / Critical Chance / Received Damage]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_SK4_Ailuoli3"><![CDATA[{colour_start|G1}(If infected with {colour_start|bleed}Crimson Curse{colour_end}){colour_end}]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_SK4_Ailuoli4"><![CDATA[Hit:
+	Heal the target for 50%% of max HP]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_SK4_Ailuoli5"><![CDATA[Forces the target into {colour_start|bleed}Crimson Curse · Blood Fury{colour_end}
+	]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_SK4_Ailuoli5_1"><![CDATA[{colour_start|G1}"Ailuoli, I remember asking you to make an antidote. So why... did everyone start going crazy after drinking it?"]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_SK4_Ailuoli5_2"><![CDATA["Hehe... Looks like I still need to keep improving it."{colour_end}]]></entry>
+
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_SK5_Ailuoli1"><![CDATA[{colour_start|notable}CD: 3 Rounds{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_SK5_Ailuoli2"><![CDATA[Hit: {colour_start|debuff}Debuff Target: {colour_end}-99%% damage against {colour_start|Cosmos}Ailuoli{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_SK5_Ailuoli3"><![CDATA[Miss: Self: {colour_start|bleed}Take 10 Damage{colour_end}]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_SK5_Ailuoli4"><![CDATA[{colour_start|G1}"This magician card, is my starting point now, it's the key to my future!"{colour_end}]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_SK6_Ailuoli1"><![CDATA[{colour_start|notable}CD: 1 quest{colour_end}
+	]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_SK6_Ailuoli2"><![CDATA[Enter {colour_start|Cosmos}Invincible Mode{colour_end}
+	{colour_start|G1}(Lasts for 1 battle){colour_end}]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_SK6_Ailuoli3"><![CDATA[Clear own {colour_start|stress}Stress{colour_end}
+	{colour_start|bleed}Cannot gain extra turns{colour_end}
+	]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_SK6_Ailuoli4"><![CDATA[{colour_start|G1}In full view of all, the young girl broke her own neck—she took her own life. If not driven to utter desperation, why would she resort to such a means?{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_SK6_Ailuoli5"><![CDATA[{colour_start|G1}Please, someone, anyone, save her, save her please!{colour_end}]]></entry>
+	
+	
+	
+	<!-- <饰品名>// -->
+	<entry id="str_inventory_title_trinketAiluoli_1"><![CDATA[Bloodstained Black 6 Letter]]></entry>
+	<entry id="str_inventory_title_trinketAiluoli_2"><![CDATA[The Biting Book]]></entry>
+	<entry id="str_inventory_title_trinketAiluoli_3"><![CDATA[Worn Photograph]]></entry>
+	<entry id="str_inventory_title_trinketAiluoli_4"><![CDATA[Rust Doll]]></entry>
+	<entry id="str_inventory_title_trinketAiluoli_5"><![CDATA[Nightblade Doll]]></entry>
+	<entry id="str_inventory_title_trinketAiluoli_6"><![CDATA[Greatsword]]></entry>
+	<entry id="str_inventory_title_trinketAiluoli_7"><![CDATA[Gabriel's Gift]]></entry>
+	<entry id="str_inventory_title_trinketAiluoli_8"><![CDATA[Crown of the Deathlord]]></entry>
+	<entry id="str_inventory_title_trinketAiluoli_9"><![CDATA[Bloodwing Pendant]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_AiluoliDes6"><![CDATA[{colour_start|bleed}Reserve{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_AiluoliDes7"><![CDATA[{colour_start|bleed}Reserve{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_AiluoliDes8"><![CDATA[{colour_start|bleed}Reserve{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_AiluoliDes9"><![CDATA[{colour_start|bleed}Reserve{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_AiluoliDes10"><![CDATA[{colour_start|bleed}Reserve{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_AiluoliDes11"><![CDATA[{colour_start|bleed}Reserve{colour_end}]]></entry>
+	
+	<!-- <饰品自定义描述>// -->
+	<entry id="buff_stat_tooltip_upgrade_discount_Ailuoli_1"><![CDATA[
+	{colour_start|bleed}"A letter stained with blood, Ailuoli always carries it with her."{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Ailuoli_46"><![CDATA[{colour_start|bleed}She said, this is where it all began with him."{colour_end}]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_Ailuoli_2"><![CDATA[+30%%{colour_start|debuff}Debuff{colour_end} Resistance/ Chance]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Ailuoli_3"><![CDATA[
+	{colour_start|stress}"An homage to the legendary magic tome—'The Book of Biting Pages'!!!"{colour_end}]]></entry>
+	<!--  Miss you, Grimoire (When will you win that revival match?)(翻译不能) -->
+	<entry id="buff_stat_tooltip_upgrade_discount_Ailuoli_4"><![CDATA[
+	{colour_start|comet1}"A worn photo, Ailuoli always carries it with her."{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Ailuoli_45"><![CDATA[{colour_start|comet1}A damaged corner, like the lost person, never to be seen again."{colour_end}]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_Ailuoli_5"><![CDATA[{colour_start|stress}"Imaginary Daylight"{colour_end}
+	Removes the negative effects of {colour_start|notable}"Knight of the Night"{colour_end}]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_Ailuoli_9"><![CDATA[And cancels the preconditions for the positive bonus effects]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_Ailuoli_6"><![CDATA[{colour_start|Cosmos}"Holy Demon Illusion"{colour_end}
+	Permanently {colour_start|bleed}Marked{colour_end}]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_Ailuoli_7"><![CDATA[-20%% Damage Taken
+	{colour_start|notable}"Knight of the Night"{colour_end}'s positive bonus effects doubled
+	]]></entry>
+	
+	<entry id="str_inventory_set_title_Ailuoli_Set_0"><![CDATA[
+	{colour_start|Cosmos}"Family"{colour_end}]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_Ailuoli_8"><![CDATA[-20%% Stress Damage +20%% Received Stress Healing]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_Ailuoli_10"><![CDATA[{colour_start|G1}"Dad, I'm doing well here.
+	Even though I somehow ended up here without warning{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Ailuoli_11"><![CDATA[{colour_start|G1}I also met a few strange people, but they treat me well."{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Ailuoli_12"><![CDATA[{colour_start|G1}"Dad, did you know, I met other vampires here.
+	Even though they are not from the same world as us, nor are they the same species."{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Ailuoli_13"><![CDATA[{colour_start|G1}"Dad, are you really still alive...?"{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Ailuoli_14"><![CDATA[{colour_start|G1}"Dad, I miss you so much..."{colour_end}]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_Ailuoli_16"><![CDATA[{colour_start|G1}“Damn you, Eggplant! Go to hell!”{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Ailuoli_17"><![CDATA[{colour_start|G1}“Hey, Eggplant! Take care while I’m gone, don’t you dare die on your own!”{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Ailuoli_18"><![CDATA[{colour_start|G1}“Eggplant, you know what? This world is strange, with different kinds of magic and creations,{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Ailuoli_19"><![CDATA[{colour_start|G1}there are even beings akin to gods. If you were here, you'd be beyond excited...”{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Ailuoli_20"><![CDATA[{colour_start|G1}“........”{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Ailuoli_21"><![CDATA[{colour_start|G1}“Nightblade, are you alright...?”{colour_end}]]></entry>
+
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_Ailuoli_22"><![CDATA[+100%% Armor Penetration
+	+20%% Defense +20%% Damage]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Ailuoli_23"><![CDATA[+30%% {colour_start|riposte}Riposte{colour_end} Damage / Crit]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_Ailuoli_24"><![CDATA[
+	{colour_start|G1}"Use this, as a substitute for the Break of Dragon's Breath."{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Ailuoli_25"><![CDATA[{colour_start|G1}Although it pales in comparison in every way, it's still effective enough against flesh and blood."{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Ailuoli_26"><![CDATA[{colour_start|G1}"Actually, I originally planned to give you 'Aatrox'. But considering it's too noisy"{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Ailuoli_27"><![CDATA[{colour_start|G1}And it has adverse effects on the user, so I changed it to this simple and unadorned greatsword."{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Ailuoli_28"><![CDATA[{colour_start|G1}"What is Aatrox?"{colour_end}]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_Ailuoli_29"><![CDATA[+5 Speed / Dodge
+	+99 Speed / Dodge in the first round]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_Ailuoli_30"><![CDATA[{colour_start|riposte}Riposte{colour_end} Hit: Heal {colour_start|healhp}5 HP{colour_end}, Remove {colour_start|debuff}Debuff{colour_end}]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_Ailuoli_31"><![CDATA[{colour_start|G1}
+"Your flight magic on your head wings must have failed. Take this, to replace your flight magic."{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Ailuoli_32"><![CDATA[{colour_start|G1}"The effect is not too strong, but at least it allows for short hovering."{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Ailuoli_33"><![CDATA[{colour_start|G1}"It's a shame my power has greatly diminished, otherwise, I might have been able to inscribe a flight rune directly on your back,"{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Ailuoli_34"><![CDATA[{colour_start|G1}"Or even generate wings outright..."{colour_end}]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_Ailuoli_35"><![CDATA[When hit: Self:
+	{colour_start|notable}1-time Body Block{colour_end} Removes {colour_start|stun}Stun{colour_end} / {colour_start|stress}Fear{colour_end}	]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_Ailuoli_36"><![CDATA[
+	{colour_start|G1}"Take good care of the borrowed power, little bat. Your soul is already locked by me."{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Ailuoli_37"><![CDATA[{colour_start|G1}"Huh? Huh?"{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Ailuoli_38"><![CDATA[{colour_start|G1}"Don't mind him, that tin can is always talking nervously. Anyway, take it, it'll come in handy."{colour_end}]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_Ailuoli_39"><![CDATA[+100%% Damage Reflection
+	+66%% Received {colour_start|healhp}Healing Effect{colour_end} / Max HP]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Ailuoli_47"><![CDATA[When hit: Heal {colour_start|healhp}25%% HP{colour_end} {colour_start|G1}(33%% chance){colour_end}]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_Ailuoli_40"><![CDATA[
+	{colour_start|G1}Ailuoli often thinks of the days in that little town.{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Ailuoli_41"><![CDATA[{colour_start|G1}Different races, different beliefs, different worlds, yet they could come together,{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Ailuoli_42"><![CDATA[{colour_start|G1}To work towards a common goal (probably).
+{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Ailuoli_43"><![CDATA[{colour_start|G1}Whenever she thinks it was all a dream, the amulet on her chest reminds her it wasn't a dream{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Ailuoli_44"><![CDATA[{colour_start|G1}"Take it; this is proof that you once visited this place, known as "Nexus.""{colour_end}]]></entry>
+
+	<entry id="str_inventory_set_title_Ailuoli_Set_3"><![CDATA[]]></entry>
+	
+	<entry id="trinket_rarity_Ailuoli_World"><![CDATA[{colour_start|bleed}Vampire{colour_end}]]></entry>	
+	<entry id="trinket_rarity_Ailuoli_Nexus"><![CDATA[{colour_start|elaina_purpledawn}Nexus{colour_end}]]></entry>	
+    
+	<!-- <事件>// -->
+	<entry id="town_event_title_First_Ailuoli"><![CDATA["Another Failed Summoning"]]></entry>
+	<entry id="town_event_description_First_Ailuoli"><![CDATA["Is this... the True Ancestor of the Vampires you were talking about?"
+"Could it be, the magic circle was drawn wrong again?"
+"Where... am I!!!!!!!"]]>></entry>
+	
+	<!-- <扎营技能名>// -->
+	<entry id="camping_skill_name_Ailuoli_1"><![CDATA[Blind Box Battle]]></entry>
+	<entry id="camping_skill_name_Ailuoli_2"><![CDATA[Gathering]]></entry>
+	<entry id="camping_skill_name_Ailuoli_3"><![CDATA[Ailuoli's Mysterious Shop]]></entry>
+	<entry id="camping_skill_name_Ailuoli_4"><![CDATA["Treat Infection, One Shot at a Time"]]></entry>
+	
+	<!-- <扎营技能描述>// -->
+	<entry id="camping_skill_effect_loot_Ailuoli_campskill_1_tooltip"><![CDATA[Gain 20 {colour_start|comet1}Star Crystals{colour_end}
+	Randomly receive {colour_start|notable}Trinket{colour_end}
+	10% chance to be replaced by {colour_start|elaina_purpledawn}Nexus{colour_end} trinket]]></entry>
+	<entry id="camping_skill_effect_loot_Ailuoli_campskill_2_tooltip"><![CDATA[
+	{colour_start|G1}"Using the Hermit as a means to briefly return to town for supplies, great idea!"
+"It's a shame the Hermit is a one-way door, you have to go back to close it, but at least it can be put to good use."{colour_end}]]></entry>
+
+	<entry id="camping_skill_effect_loot_Ailuoli_campskill_3_tooltip"><![CDATA[{colour_start|G1}"Happy hour is about to begin."{colour_end}]]></entry>
+	
+	<entry id="camping_skill_effect_loot_Ailuoli_campskill_4_tooltip"><![CDATA[Randomly gain {colour_start|notable}Supplies{colour_end}
+	{colour_start|G1}(Including Blood Brew, "Ailuoli's Blood Bag" and "Scroll of Sanctuary"){colour_end}]]></entry>
+	<entry id="camping_skill_effect_loot_Ailuoli_campskill_5_tooltip"><![CDATA[
+	{colour_start|G1}"Encounter the treasure of the evil dragon~ Steal the gold, the grain, and the girls~ Take it all, grab it all, leave nothing behind~"{colour_end}]]></entry>
+	<entry id="camping_skill_effect_loot_Ailuoli_campskill_6_tooltip"><![CDATA[{colour_start|G1}"Stop, little ancestor, please! My shop...!"{colour_end}]]></entry>
+	<!-- <英雄具体专属扎营台词>// -->
+	<!-- <格式：str_bark_接具体扎营ID，注意不需要添加英雄ID前缀>// -->
+    <entry id="str_bark_Ailuoli_1"><![CDATA[]]></entry>
+    <entry id="str_bark_Ailuoli_1"><![CDATA[]]></entry>
+	
+    <entry id="str_bark_Ailuoli_2"><![CDATA[]]></entry>
+    <entry id="str_bark_Ailuoli_2"><![CDATA[]]></entry>
+
+    <entry id="str_bark_Ailuoli_3"><![CDATA[]]></entry>
+	<entry id="str_bark_Ailuoli_3"><![CDATA[]]></entry>
+	
+    <entry id="str_bark_Ailuoli_4"><![CDATA[]]></entry>
+	<entry id="str_bark_Ailuoli_4"><![CDATA[]]></entry>
+	
+	<!-- <夜袭台词0~3>// -->
+	<!-- <注意！夜袭台词不遵循常规的同条多行写法，而是必须0123逐条>// -->
+    <entry id="Ailuoli+str_night_ambush_bark_0"><![CDATA[]]></entry>
+    <entry id="Ailuoli+str_night_ambush_bark_1"><![CDATA[]]></entry>
+    <entry id="Ailuoli+str_night_ambush_bark_2"><![CDATA[]]></entry>
+    <entry id="Ailuoli+str_night_ambush_bark_3"><![CDATA[]]></entry>
+		
+	<!-- <以下为哈姆雷特小镇台词>// -->
+	<!-- <确认进入酒馆>// -->
+    <entry id="Ailuoli+str_bar_committed"><![CDATA[]]></entry>
+    <entry id="Ailuoli+str_bar_committed"><![CDATA[]]></entry>
+	<!-- <确认进入赌场>// -->
+    <entry id="Ailuoli+str_gambling_committed"><![CDATA[]]></entry>
+	<entry id="Ailuoli+str_gambling_committed"><![CDATA[]]></entry>
+	<!-- <确认进入妓院>// -->
+    <entry id="Ailuoli+str_brothel_committed"><![CDATA[]]></entry>
+    <entry id="Ailuoli+str_brothel_committed"><![CDATA[]]></entry>
+	<!-- <确认进入冥想>// -->
+    <entry id="Ailuoli+str_meditation_committed"><![CDATA[]]></entry>
+    <entry id="Ailuoli+str_meditation_committed"><![CDATA[]]></entry>
+	<!-- <确认进入祈祷>// -->
+    <entry id="Ailuoli+str_prayer_committed"><![CDATA[]]></entry>
+    <entry id="Ailuoli+str_prayer_committed"><![CDATA[]]></entry>
+	<!-- <确认进入鞭挞>// -->
+    <entry id="Ailuoli+str_flagellation_committed"><![CDATA[]]></entry>
+    <entry id="Ailuoli+str_flagellation_committed"><![CDATA[]]></entry>
+	<!-- <确认进入病房(怪癖治疗)>// -->
+    <entry id="Ailuoli+str_treatment_committed"><![CDATA[]]></entry>
+    <entry id="Ailuoli+str_treatment_committed"><![CDATA[]]></entry>
+	<!-- <确认进入病房(疾病治疗)>// -->
+    <entry id="Ailuoli+str_disease_treatment_committed"><![CDATA[]]></entry>
+	
+	<!-- <注意！下述城镇活动受限写法并非内定，而是本质为怪癖概念下的原版怪癖对应受限拒绝台词，故自定义活动受限怪癖应具体对应更改条目的怪癖ID部分>// -->
+	<!-- <注意！自定义活动受限怪癖需要通过修改对应城镇建筑代码实现，与所有修改城镇建筑代码的mod冲突，故强烈不建议使用>// -->
+	<!-- <注意！因上述方法强烈不推荐，通常通过info下的活动受限直接编写城镇活动受限，此时无法使用下述具体怪癖城镇活动受限写法，而是直接使用str_override_invalid_rejection的通用拒绝台词>// -->
+	
+	<!-- <alcoholism怪癖：当自身仅能进入酒馆而尝试进入其他活动时>// -->
+    <entry id="Ailuoli+str_alcoholism_gambling_rejection"><![CDATA[]]></entry>
+    <entry id="Ailuoli+str_alcoholism_brothel_rejection"><![CDATA[]]></entry>
+    <entry id="Ailuoli+str_alcoholism_meditation_rejection"><![CDATA[]]></entry>
+    <entry id="Ailuoli+str_alcoholism_prayer_rejection"><![CDATA[]]></entry>
+    <entry id="Ailuoli+str_alcoholism_flagellation_rejection"><![CDATA[]]></entry>
+	<!-- <gambler怪癖：当自身仅能进入赌场而尝试进入其他活动时>// -->
+    <entry id="Ailuoli+str_gambler_bar_rejection"><![CDATA[]]></entry>
+    <entry id="Ailuoli+str_gambler_brothel_rejection"><![CDATA[]]></entry>
+    <entry id="Ailuoli+str_gambler_meditation_rejection"><![CDATA[]]></entry>
+    <entry id="Ailuoli+str_gambler_prayer_rejection"><![CDATA[]]></entry>
+    <entry id="Ailuoli+str_gambler_flagellation_rejection"><![CDATA[]]></entry>
+	<!-- <love_interest怪癖：当自身仅能进入妓院而尝试进入其他活动时>// -->
+    <entry id="Ailuoli+str_love_interest_gambling_rejection"><![CDATA[]]></entry>
+    <entry id="Ailuoli+str_love_interest_bar_rejection"><![CDATA[]]></entry>
+    <entry id="Ailuoli+str_love_interest_meditation_rejection"><![CDATA[]]></entry>
+    <entry id="Ailuoli+str_love_interest_prayer_rejection"><![CDATA[]]></entry>
+    <entry id="Ailuoli+str_love_interest_flagellation_rejection"><![CDATA[]]></entry>
+	<!-- <enlightened怪癖：当自身仅能进入冥想而尝试进入其他活动时>// -->
+    <entry id="Ailuoli+str_enlightened_bar_rejection"><![CDATA[]]></entry>
+    <entry id="Ailuoli+str_enlightened_gambling_rejection"><![CDATA[]]></entry>
+    <entry id="Ailuoli+str_enlightened_brothel_rejection"><![CDATA[]]></entry>
+    <entry id="Ailuoli+str_enlightened_prayer_rejection"><![CDATA[]]></entry>
+    <entry id="Ailuoli+str_enlightened_flagellation_rejection"><![CDATA[]]></entry>
+	<!-- <god_fearing怪癖：当自身仅能进入祈祷而尝试进入其他活动时>// -->
+    <entry id="Ailuoli+str_god_fearing_bar_rejection"><![CDATA[]]></entry>
+    <entry id="Ailuoli+str_god_fearing_gambling_rejection"><![CDATA[]]></entry>
+    <entry id="Ailuoli+str_god_fearing_brothel_rejection"><![CDATA[]]></entry>
+    <entry id="Ailuoli+str_god_fearing_meditation_rejection"><![CDATA[]]></entry>
+    <entry id="Ailuoli+str_god_fearing_flagellation_rejection"><![CDATA[]]></entry>
+	<!-- <flagellant怪癖：当自身仅能进入鞭挞而尝试进入其他活动时>// -->
+    <entry id="Ailuoli+str_flagellant_gambling_rejection"><![CDATA[]]></entry>
+    <entry id="Ailuoli+str_flagellant_bar_rejection"><![CDATA[]]></entry>
+    <entry id="Ailuoli+str_flagellant_meditation_rejection"><![CDATA[]]></entry>
+    <entry id="Ailuoli+str_flagellant_prayer_rejection"><![CDATA[]]></entry>
+    <entry id="Ailuoli+str_flagellant_brothel_rejection"><![CDATA[]]></entry>
+	
+	<!-- <resolution怪癖：当自身禁止进入酒馆而仍然尝试进入该活动时>// -->
+    <entry id="Ailuoli+str_resolution_bar_rejection"><![CDATA[]]></entry>
+    <entry id="Ailuoli+str_resolution_bar_rejection"><![CDATA[]]></entry>
+	<!-- <known_cheat怪癖：当自身禁止进入赌场而仍然尝试进入该活动时>// -->
+    <entry id="Ailuoli+str_known_cheat_gambling_rejection"><![CDATA[]]></entry>
+    <entry id="Ailuoli+str_known_cheat_gambling_rejection"><![CDATA[]]></entry>
+	<!-- <deviant_tastes怪癖：当自身禁止进入妓院而仍然尝试进入该活动时>// -->
+    <entry id="Ailuoli+str_deviant_tastes_brothel_rejection"><![CDATA[]]></entry>
+    <entry id="Ailuoli+str_deviant_tastes_brothel_rejection"><![CDATA[]]></entry>
+	<!-- <unquiet_mind怪癖：当自身禁止进入冥想而仍然尝试进入该活动时>// -->
+    <entry id="Ailuoli+str_unquiet_mind_meditation_rejection"><![CDATA[]]></entry>
+    <entry id="Ailuoli+str_unquiet_mind_meditation_rejection"><![CDATA[]]></entry>
+	<!-- <witness怪癖：当自身禁止进入祈祷而仍然尝试进入该活动时(注意！本条怪癖与下一条同为禁止祈祷，但怪癖及原由完全不同，本条为目击古神)>// -->
+    <entry id="Ailuoli+str_witness_prayer_rejection"><![CDATA[]]></entry>
+    <entry id="Ailuoli+str_witness_prayer_rejection"><![CDATA[]]></entry>
+	<!-- <faithless怪癖：当自身禁止进入祈祷而仍然尝试进入该活动时(注意！本条怪癖与上一条同为禁止祈祷，但怪癖及原由完全不同，本条为不信神明)>// -->
+    <entry id="Ailuoli+str_faithless_prayer_rejection"><![CDATA[]]></entry>
+    <entry id="Ailuoli+str_faithless_prayer_rejection"><![CDATA[]]></entry>
+	<!-- <faithless怪癖：当自身禁止进入鞭挞而仍然尝试进入该活动时(注意！本条怪癖与上一条为同一怪癖，但针对的禁止活动不同)>// -->
+    <entry id="Ailuoli+str_faithless_flagellation_rejection"><![CDATA[]]></entry>
+    <entry id="Ailuoli+str_faithless_flagellation_rejection"><![CDATA[]]></entry>
+	
+	<!-- <通用活动受限拒绝台词(注意！当info下直接编写活动受限时需使用本条，否则部分受限台词会采用上述怪癖部分，导致文不对题)>// -->
+    <entry id="Ailuoli+str_override_invalid_rejection"><![CDATA[]]></entry>
+    <entry id="Ailuoli+str_override_invalid_rejection"><![CDATA[]]></entry>
+	
+	<!-- <下述内容为英雄于城镇界面右侧列表闲置时的弹出式台词>// -->
+	<!-- <城镇闲置台词：自身在酒馆时>// -->
+    <entry id="Ailuoli+str_roster_list_bar_bark"><![CDATA[]]></entry>
+	<!-- <城镇闲置台词：自身在赌场时>// -->
+    <entry id="Ailuoli+str_roster_list_gambling_bark"><![CDATA[]]></entry>
+	<!-- <城镇闲置台词：自身在妓院时>// -->
+    <entry id="Ailuoli+str_roster_list_brothel_bark"><![CDATA[]]></entry>
+	<!-- <城镇闲置台词：自身在冥想时>// -->
+    <entry id="Ailuoli+str_roster_list_meditation_bark"><![CDATA[]]></entry>
+	<!-- <城镇闲置台词：自身在祈祷时>// -->
+    <entry id="Ailuoli+str_roster_list_prayer_bark"><![CDATA[]]></entry>
+	<!-- <城镇闲置台词：自身在鞭策时>// -->
+    <entry id="Ailuoli+str_roster_list_flagellation_bark"><![CDATA[]]></entry>
+	<!-- <城镇闲置台词：自身在病房时(怪癖治疗)>// -->
+    <entry id="Ailuoli+str_roster_list_treatment_bark"><![CDATA[]]></entry>
+	<!-- <城镇闲置台词：自身在病房时(疾病治疗)>// -->
+	<entry id="Ailuoli+str_roster_list_disease_treatment_bark"><![CDATA[]]></entry>
+	
+	<!-- <城镇闲置台词：自身低压力>// -->
+    <entry id="Ailuoli+str_roster_list_low_stress_bark"><![CDATA[]]></entry>
+	<!-- <城镇闲置台词：自身中压力>// -->
+    <entry id="Ailuoli+str_roster_list_medium_stress_bark"><![CDATA[]]></entry>
+	<!-- <城镇闲置台词：自身高压力>// -->
+    <entry id="Ailuoli+str_roster_list_high_stress_bark"><![CDATA[]]></entry>
+    <entry id="Ailuoli+str_roster_list_high_stress_bark"><![CDATA[]]></entry>
+	
+	<!-- <城镇闲置台词：自身曾经前往过暗黑地牢区域(自DD本归来，该英雄已目睹真相，且不再计入兵营英雄数量上限)>// -->
+    <entry id="Ailuoli+str_roster_list_darkest_dungeon_survivor_bark"><![CDATA[]]></entry>
+	
+	<!-- <马车闲置台词(招募列表台词)>// -->
+    <entry id="Ailuoli+str_stagecoach_idle"><![CDATA[]]></entry>
+	
+	<!-- <兵营满员台词(招募列表台词)>// -->
+	<entry id="Ailuoli+str_stagecoach_roster_full_rejection"><![CDATA[]]></entry>
+	
+	<!-- <地图出发界面台词：选定的副本难度与英雄等级差距过大>// -->
+	<entry id="Ailuoli+str_quest_too_hard"><![CDATA[]]></entry>
+	<entry id="Ailuoli+str_quest_too_easy"><![CDATA[]]></entry>
+	
+	<!-- <地图出发界面台词：英雄互斥>// -->
+	<!-- <注意！英雄互斥于info下定义，并非只能实现自身互斥，亦可实现已知不同英雄互斥，且可设定多种互斥，下述ainz_limit为互斥ID举例>// -->
+	<entry id="str_incompatible_party_Ailuoli_limit"><![CDATA[]]></entry>
+	<entry id="str_incompatible_party_member_Ailuoli_limit"><![CDATA[]]></entry>
+	
+	<!-- <以下为副本台词(探索及战斗)>// -->
+	<!-- <战斗台词：自身暴击>// -->
+    <entry id="Ailuoli+str_critbyhero"><![CDATA[]]></entry>
+    <entry id="Ailuoli+str_critbyhero"><![CDATA[]]></entry>
+    <entry id="Ailuoli+str_critbyhero"><![CDATA[]]></entry>
+    <entry id="Ailuoli+str_critbyhero"><![CDATA[]]></entry>
+	<!-- <战斗台词：被击退(包括自身和友方造成的击退)>// -->
+    <entry id="Ailuoli+str_combat_knockback"><![CDATA[]]></entry>
+	<!-- <探索台词：开始移动>// -->
+    <entry id="Ailuoli+str_bark_startmoving"><![CDATA[]]></entry>
+    <entry id="Ailuoli+str_bark_startmoving"><![CDATA[]]></entry>
+    <entry id="Ailuoli+str_bark_startmoving"><![CDATA[]]></entry>
+    <!-- <探索台词：停止移动>// -->
+    <entry id="Ailuoli+str_bark_stopmoving"><![CDATA[]]></entry>
+    <entry id="Ailuoli+str_bark_stopmoving"><![CDATA[]]></entry>
+	<!-- <探索台词：后退移动>// -->
+    <entry id="Ailuoli+str_bark_backingup"><![CDATA[]]></entry>
+    <entry id="Ailuoli+str_bark_backingup"><![CDATA[]]></entry>
+	<!-- <探索台词：触发陷阱>// -->
+    <entry id="Ailuoli+str_comment_trap_triggered"><![CDATA[]]></entry>
+    <entry id="Ailuoli+str_comment_trap_triggered"><![CDATA[]]></entry>
+	<!-- <探索及战斗台词：自身压力提升>// -->
+    <entry id="Ailuoli+str_bark_increasingstress"><![CDATA[]]></entry>
+    <entry id="Ailuoli+str_bark_increasingstress"><![CDATA[]]></entry>
+	<!-- <战斗台词：自身承受重伤>// -->
+    <entry id="Ailuoli+str_bark_bigwound"><![CDATA[]]></entry>
+    <entry id="Ailuoli+str_bark_bigwound"><![CDATA[]]></entry>
+	<!-- <战斗台词：友方承受重伤>// -->
+    <entry id="Ailuoli+str_bark_bigwound_ally"><![CDATA[]]></entry>
+    <entry id="Ailuoli+str_bark_bigwound_ally"><![CDATA[]]></entry>
+	<!-- <战斗台词：自身死门>// -->
+    <entry id="Ailuoli+str_bark_deathsdoor"><![CDATA[]]></entry>
+    <entry id="Ailuoli+str_bark_deathsdoor"><![CDATA[]]></entry>
+	<!-- <战斗台词：自身心衰(注意官方原版是存在单独且非折磨的心衰台词，意味不明)>// -->
+	<entry id="Ailuoli+str_heart_attack"><![CDATA[]]></entry>
+	<entry id="Ailuoli+str_heart_attack"><![CDATA[]]></entry>
+	<!-- <战斗台词：友方死门>// -->
+    <entry id="Ailuoli+str_bark_deathsdoor_ally"><![CDATA[]]></entry>
+    <entry id="Ailuoli+str_bark_deathsdoor_ally"><![CDATA[]]></entry>
+	<!-- <战斗台词：自身脱离死门>// -->
+    <entry id="Ailuoli+str_bark_deathsdoorsurvive"><![CDATA[]]></entry>
+    <entry id="Ailuoli+str_bark_deathsdoorsurvive"><![CDATA[]]></entry>
+	<!-- <战斗台词：友方脱离死门>// -->
+    <entry id="Ailuoli+str_bark_deathsdoorsurvive_ally"><![CDATA[]]></entry>
+    <entry id="Ailuoli+str_bark_deathsdoorsurvive_ally"><![CDATA[]]></entry>
+	<!-- <战斗台词：自身腐蚀生效>// -->
+    <entry id="Ailuoli+str_bark_poisondot"><![CDATA[]]></entry>
+	<!-- <战斗台词：自身流血生效>// -->
+    <entry id="Ailuoli+str_bark_bleeddot"><![CDATA[]]></entry>
+	<!-- <战斗台词：自身愈合生效>// -->
+	<entry id="Ailuoli+str_bark_hp_heal_dot"><![CDATA[]]></entry>
+	<!-- <战斗台词：拖延时间导致增援触发警告>// -->
+    <entry id="Ailuoli+str_combat_wastingtime"><![CDATA[]]></entry>
+    <entry id="Ailuoli+str_combat_wastingtime"><![CDATA[]]></entry>
+		
+	<!-- <亮度降低台词>// -->
+    <entry id="Ailuoli+str_bark_torch_0"><![CDATA[]]></entry>
+    <entry id="Ailuoli+str_bark_torch_0"><![CDATA[]]></entry>
+	
+	<entry id="Ailuoli+str_bark_torch_1"><![CDATA[]]></entry>
+    <entry id="Ailuoli+str_bark_torch_1"><![CDATA[]]></entry>
+	
+	<entry id="Ailuoli+str_bark_torch_2"><![CDATA[]]></entry>
+    <entry id="Ailuoli+str_bark_torch_2"><![CDATA[]]></entry>
+	
+	<entry id="Ailuoli+str_bark_torch0"><![CDATA[]]></entry>
+    <entry id="Ailuoli+str_bark_torch0"><![CDATA[]]></entry>
+		
+	<!-- <奇物互动台词>// -->
+	<!-- <奇物互动正面结果>// -->
+    <entry id="Ailuoli+str_bark_curiogood"><![CDATA[]]></entry>
+    <entry id="Ailuoli+str_bark_curiogood"><![CDATA[]]></entry>
+	<!-- <奇物互动负面结果>// -->
+    <entry id="Ailuoli+str_bark_curiobad"><![CDATA[]]></entry>
+    <entry id="Ailuoli+str_bark_curiobad"><![CDATA[]]></entry>
+	<!-- <奇物互动无事发生>// -->
+    <entry id="Ailuoli+str_bark_curiomeh"><![CDATA[]]></entry>
+    <entry id="Ailuoli+str_bark_curiomeh"><![CDATA[]]></entry>
+		
+	<!-- <以下为扎营台词>// -->
+	<!-- <队伍平均压力糟糕(压力高)>// -->
+    <entry id="Ailuoli+str_bark_stress_partyhigh"><![CDATA[]]></entry>
+    <entry id="Ailuoli+str_bark_stress_partyhigh"><![CDATA[]]></entry>
+	<!-- <队伍平均压力良好(压力低)>// -->
+    <entry id="Ailuoli+str_bark_stress_partylow"><![CDATA[]]></entry>
+    <entry id="Ailuoli+str_bark_stress_partylow"><![CDATA[]]></entry>
+	<!-- <队伍平均血量糟糕(血量低)>// -->
+    <entry id="Ailuoli+str_bark_hp_partylow"><![CDATA[]]></entry>
+    <entry id="Ailuoli+str_bark_hp_partylow"><![CDATA[]]></entry>
+	<!-- <队伍平均血量良好(血量高)>// -->
+    <entry id="Ailuoli+str_bark_hp_partyhigh"><![CDATA[]]></entry>
+    <entry id="Ailuoli+str_bark_hp_partyhigh"><![CDATA[]]></entry>
+
+	<!-- <自身压力糟糕(压力高)>// -->
+    <entry id="Ailuoli+str_bark_stress_selfhigh"><![CDATA[]]></entry>
+	<!-- <自身压力良好(压力低)>// -->
+    <entry id="Ailuoli+str_bark_stress_selflow"><![CDATA[]]></entry>
+	<!-- <自身血量糟糕(血量低)>// -->
+    <entry id="Ailuoli+str_bark_hp_selflow"><![CDATA[]]></entry>
+	<!-- <自身血量良好(血量高)>// -->
+    <entry id="Ailuoli+str_bark_hp_selfhigh"><![CDATA[]]></entry>
+
+	<!-- <队伍状态糟糕>// -->
+    <entry id="Ailuoli+str_bark_party_poor_condition"><![CDATA[]]></entry>
+    <entry id="Ailuoli+str_bark_party_poor_condition"><![CDATA[]]></entry>
+	<!-- <队伍状态良好>// -->
+    <entry id="Ailuoli+str_bark_party_great_condition"><![CDATA[]]></entry>
+    <entry id="Ailuoli+str_bark_party_great_condition"><![CDATA[]]></entry>
+	
+	<!-- <营火储备不足>// -->
+    <entry id="Ailuoli+str_bark_firewood_low"><![CDATA[]]></entry>
+	<!-- <营火储备富余>// -->
+    <entry id="Ailuoli+str_bark_firewood_high"><![CDATA[]]></entry>
+    <entry id="Ailuoli+str_bark_firewood_high"><![CDATA[]]></entry>
+	
+	<!-- <食物储备不足>// -->
+    <entry id="Ailuoli+str_bark_provisions_low"><![CDATA[]]></entry>
+    <entry id="Ailuoli+str_bark_provisions_low"><![CDATA[]]></entry>
+	
+	<!-- <食物储备富余>// -->
+    <entry id="Ailuoli+str_bark_provisions_high"><![CDATA[]]></entry>
+    <entry id="Ailuoli+str_bark_provisions_high"><![CDATA[]]></entry>
+	
+	<!-- <扎营友谊聊天(扎营收尾时)>// -->
+    <entry id="Ailuoli+str_bark_companionship"><![CDATA[]]></entry>
+
+	<!-- <折磨>// -->
+	<entry id="str_affliction_name_Ailuoli_Affliction"><![CDATA[苦痛思虑]]></entry>
+	<!-- <进入折磨时说的话>// -->
+	<entry id="str_virtued_Ailuoli_Affliction"><![CDATA[]]></entry>
+	<entry id="Ailuoli+str_virtued_Ailuoli_Affliction"><![CDATA[]]></entry>
+	
+	<!-- <美德>// -->
+	<entry id="str_virtue_name_Ailuoli_Virtued"><![CDATA[纯白恶魔]]></entry>
+	<!-- <进入美德时说的话>// -->
+	<entry id="str_virtued_Ailuoli_Virtued"><![CDATA[]]></entry>
+	<entry id="Ailuoli+str_virtued_Ailuoli_Virtued"><![CDATA[]]></entry>
+	
+	<!-- <以下为美德/折磨的"行为"台词，不按美德/折磨进行分类排列，而是按行为本身进行分类排列，具体填写时注意明确对应何种美德/折磨>// -->
+	<!-- <注意！通过对美德/折磨行为的迂回，能够实现与行为的设计本意完全不同的需求，此时台词另行考虑，此迂回通常用于自定义美德/折磨而非原版>// -->
+	<!-- <注意！下文不包括COM新增折磨"折射"，通常无需特别修改，如若需要则使用文末的"折射"模板进行归纳>// -->
+	
+	<!-- <combat_start_turn_act_outs 以下美德/折磨行为触发于自身回合开始>// -->
+	
+	<!-- <折磨行为台词：队伍加压>// -->
+	<entry id="Ailuoli+str_stress_heal_party_Ailuoli_Affliction"><![CDATA[]]></entry>
+	
+	<!-- <美德行为台词：队伍增益>// -->
+	<entry id="Ailuoli+str_heal_self_Ailuoli_Virtued"><![CDATA[]]></entry>
+	<entry id="Ailuoli+str_heal_self_Ailuoli_Virtued"><![CDATA[]]></entry>
+	
+	<entry id="Ailuoli+str_mark_self_Ailuoli_Virtued"><![CDATA[]]></entry>
+	<entry id="Ailuoli+str_mark_self_Ailuoli_Virtued"><![CDATA[]]></entry>
+	
+	<entry id="Ailuoli+str_afflicted_Ailuoli_Affliction"><![CDATA[]]></entry>
+
+	<entry id="Ailuoli+str_virtued_Ailuoli_Virtuedd"><![CDATA[]]></entry>
+	<entry id="Ailuoli+str_virtued_Ailuoli_Virtuedd"><![CDATA[]]></entry>
+
+	<!-- <因心衰死亡>// -->
+	<entry id="Ailuoli+str_heart_attack_Ailuoli_Affliction"><![CDATA[]]></entry>
+	
+	<!-- <营地时的骚话>// -->
+	<entry id="Ailuoli+str_bark_stress_camp_Ailuoli_Affliction"><![CDATA[]]></entry>
+	<entry id="Ailuoli+str_bark_stress_camp_Ailuoli_Affliction"><![CDATA[]]></entry>
+	
+	<!-- <折磨，队列中对话>// -->
+	<entry id="str_roster_list_Ailuoli_Affliction_bark"><![CDATA[……]]></entry>
+	
+	</language>
+	
+	<language id="schinese">
+	
+    <entry id="hero_class_name_Ailuoli"><![CDATA[莉萝艾]]></entry>
+	
+	<entry id="str_inventory_title_estateAiluoli_Stw"><![CDATA[{colour_start|notable}莉萝艾的血袋{colour_end}]]></entry>
+	<entry id="str_inventory_description_estateAiluoli_Stw"><![CDATA[{colour_start|healhp}治疗{colour_end}自身33%生命]]></entry>
+	
+	<entry id="str_inventory_title_estateAiluoli_Stw1"><![CDATA[{colour_start|notable}庇护所之卷{colour_end}]]></entry>
+	<entry id="str_inventory_description_estateAiluoli_Stw1"><![CDATA[可以作为柴火使用
+	{colour_start|G1}
+	(请不要在走廊中
+	或者战斗中使用){colour_end}]]></entry>
+	
+	<entry id="str_skill_mode_info_Ailuoli_A"><![CDATA[]]></entry>
+	<entry id="str_skill_mode_info_Ailuoli_B"><![CDATA[]]></entry>
+	
+	<entry id="buff_rule_data_tooltip_tooltip"><![CDATA[]]></entry>
+	<entry id="buff_rule_data_tooltip_Ailuoli"><![CDATA[莉萝艾]]></entry>
+	
+	<!-- <怪癖>// -->
+	
+	<entry id="str_quirk_name_Ailuoli_Quirk1"><![CDATA[血族公主]]></entry>
+	<entry id="str_quirk_description_Ailuoli_Quirk1"><![CDATA[ 免疫{colour_start|bleed}猩红诅咒{colour_end}和{colour_start|bleed}濒死减益{colour_end}
+	使用{colour_start|bleed}血酿{colour_end}效果变为{colour_start|healhp}治疗{colour_end}15%最大生命]]></entry>
+	
+	<entry id="str_quirk_name_Ailuoli_Quirk2"><![CDATA[黑夜骑士]]></entry>
+	<entry id="str_quirk_description_Ailuoli_Quirk2"><![CDATA[ -50%最大生命 当{colour_start|notable}亮度{colour_end}>1
+	+20%主属性 当{colour_start|notable}亮度{colour_end}<1
+	{colour_start|G1}(主属性：伤害 精准 闪避 速度 暴击 所受治疗效果){colour_end}]]></entry>
+	
+	<entry id="str_quirk_name_Ailuoli_QuirkB1"><![CDATA[]]></entry>
+	<entry id="str_quirk_description_Ailuoli_QuirkB1"><![CDATA[]]></entry>
+	
+	<entry id="str_quirk_name_Ailuoli_QuirkB2"><![CDATA[]]></entry>
+	<entry id="str_quirk_description_Ailuoli_QuirkB1"><![CDATA[]]></entry>
+	
+	<entry id="quirk_transition_Ailuoli_QuirkB1_to_Ailuoli_QuirkB2"><![CDATA[]]></entry>
+	<entry id="quirk_transition_Ailuoli_QuirkB2_to_Ailuoli_QuirkB1"><![CDATA[]]></entry>
+	
+	<!-- <乱动发言>// -->
+	<entry id="str_random_command_Ailuoli_QuirkB1"><![CDATA[（女祭司沉静的舞动着）]]></entry>
+	
+	<!-- <怪癖触发 （已弃用）>// -->
+	
+	<!-- <工会描述>// -->
+	<entry id="action_verbose_body_guild_Ailuoli"><![CDATA[血族元老拉斯特的女儿，被人称为最后的血族，是一位擅长使用各种武器的血族骑士，虽然不会法术，但是在拉斯特的教导下掌握了不少与法术相关的知识。]]></entry>
+	<!-- <铁匠铺描述>// -->
+	<entry id="action_verbose_body_blacksmith_Ailuoli"><![CDATA[在毁灭隆音的法师塔中不断的与异界的召唤生物作战磨练自己的技艺，解锁了新的血腥夜愿的莉萝·艾，已经成为了一位成熟强大的血族骑士。]]></entry>
+	<!-- <营地描述>// -->
+	<entry id="action_verbose_body_camping_trainer_Ailuoli"><![CDATA[创造了“空想白昼”的血族元老拉斯特之女，红门之战一战成名，黑夜的眷顾者，行走的血色灾难，永夜的公主，圣地眼中的“人类至敌”。]]></entry>
+	
+	<!-- <buff标签名字>// -->
+	<entry id="buff_rule_data_tooltip_Ailuoli_Skill_1"><![CDATA[绯色重力斩]]></entry>
+	<entry id="buff_rule_data_tooltip_Ailuoli_Skill_2"><![CDATA[“血腥夜愿•倒吊男”]]></entry>
+	<entry id="buff_rule_data_tooltip_Ailuoli_Skill_3"><![CDATA[链死枪庭院]]></entry>
+	<entry id="buff_rule_data_tooltip_Ailuoli_Skill_4"><![CDATA[“莉萝艾特制血酿”]]></entry>
+	<entry id="buff_rule_data_tooltip_Ailuoli_Skill_5"><![CDATA[“血腥夜愿•魔术师”]]></entry>
+	<entry id="buff_rule_data_tooltip_Ailuoli_Skill_6"><![CDATA[“血腥夜愿•女祭司”]]></entry>
+	<entry id="buff_rule_data_tooltip_Ailuoli_Skill_7"><![CDATA[女祭司之狂舞]]></entry>
+	
+	<!-- <技能栏名字>// -->
+	<entry id="combat_skill_name_Ailuoli_Ailuoli_Skill_1"><![CDATA[绯色重力斩]]></entry>
+	<entry id="combat_skill_name_Ailuoli_Ailuoli_Skill_2"><![CDATA[“血腥夜愿•倒吊男”]]></entry>
+	<entry id="combat_skill_name_Ailuoli_Ailuoli_Skill_3"><![CDATA[链死枪庭院]]></entry>
+	<entry id="combat_skill_name_Ailuoli_Ailuoli_Skill_4"><![CDATA[“莉萝艾特制血酿”]]></entry>
+	<entry id="combat_skill_name_Ailuoli_Ailuoli_Skill_5"><![CDATA[“血腥夜愿•魔术师”]]></entry>
+	<entry id="combat_skill_name_Ailuoli_Ailuoli_Skill_6"><![CDATA[“血腥夜愿•女祭司”]]></entry>
+	<entry id="combat_skill_name_Ailuoli_Ailuoli_Skill_7"><![CDATA[女祭司之狂舞]]></entry>
+	
+    <entry id="combat_skill_name_Ailuoli_move"><![CDATA[移动]]></entry>
+	
+	<!-- <铁匠铺升级名字>// -->
+	<entry id="upgrade_tree_name_Ailuoli.Ailuoli_Skill_1"><![CDATA[绯色重力斩]]></entry>
+	<entry id="upgrade_tree_name_Ailuoli.Ailuoli_Skill_2"><![CDATA[“血腥夜愿•倒吊男”]]></entry>
+	<entry id="upgrade_tree_name_Ailuoli.Ailuoli_Skill_3"><![CDATA[链死枪庭院]]></entry>
+	<entry id="upgrade_tree_name_Ailuoli.Ailuoli_Skill_4"><![CDATA[“莉萝艾特制血酿”]]></entry>
+	<entry id="upgrade_tree_name_Ailuoli.Ailuoli_Skill_5"><![CDATA[“血腥夜愿•魔术师”]]></entry>
+	<entry id="upgrade_tree_name_Ailuoli.Ailuoli_Skill_6"><![CDATA[“血腥夜愿•女祭司”]]></entry>
+	<entry id="upgrade_tree_name_Ailuoli.Ailuoli_Skill_7"><![CDATA[女祭司之狂舞]]></entry>
+	
+	<!-- <武器护甲名字>// -->
+	<entry id="Ailuoli_weapon_0"><![CDATA[粗制剑
+	{colour_start|neutral}永久{colour_end}{colour_start|riposte}反击{colour_end}]]></entry>
+	<entry id="Ailuoli_weapon_1"><![CDATA[练习剑
+	{colour_start|neutral}永久{colour_end}{colour_start|riposte}反击{colour_end}]]></entry>
+	<entry id="Ailuoli_weapon_2"><![CDATA[大剑
+	{colour_start|neutral}永久{colour_end}{colour_start|riposte}反击{colour_end}]]></entry>
+	<entry id="Ailuoli_weapon_3"><![CDATA[巨剑
+	{colour_start|neutral}永久{colour_end}{colour_start|riposte}反击{colour_end}]]></entry>
+	<entry id="Ailuoli_weapon_4"><![CDATA[血腥夜愿 · 战车
+	{colour_start|neutral}永久{colour_end}{colour_start|riposte}反击{colour_end}]]></entry>
+	<entry id="upgrade_tree_name_Ailuoli.weapon"><![CDATA[武器]]></entry>
+	<entry id="Ailuoli_armour_0"><![CDATA[便装]]></entry>
+	<entry id="Ailuoli_armour_1"><![CDATA[血族礼装]]></entry>
+	<entry id="Ailuoli_armour_2"><![CDATA[血族骑士礼装]]></entry>
+	<entry id="Ailuoli_armour_3"><![CDATA[黑夜礼装]]></entry>
+	<entry id="Ailuoli_armour_4"><![CDATA[“红门之战”]]></entry>
+	<entry id="upgrade_tree_name_Ailuoli.armour"><![CDATA[护甲]]></entry>
+	
+	<!-- <技能自定义描述>// -->
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_AiluoliDes1"><![CDATA[{colour_start|bleed}“血腥夜愿•倒吊男”冷却{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_AiluoliDes2"><![CDATA[{colour_start|bleed}链死枪庭院冷却{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_AiluoliDes3"><![CDATA[{colour_start|bleed}“血腥夜愿•魔术师”冷却{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_AiluoliDes4"><![CDATA[{colour_start|bleed}“血腥夜愿•女祭司”冷却{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_AiluoliDes5"><![CDATA[{colour_start|bleed}备用{colour_end}]]></entry>
+	
+	<entry id="buff_stat_tooltip_disable_combat_skill_attribute_daze"><![CDATA[禁用{colour_start|notable}迷乱{colour_end}技能]]></entry>
+	
+	<entry id="buff_stat_tooltip_quirk_tag_evolution_duration_AAA_Charge"><![CDATA[{colour_start|NA_Orange}备用: %d{colour_end} ]]></entry>
+	
+	
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_SK2_Ailuoli1"><![CDATA[命中：每个目标{colour_start|healhp}治疗{colour_end}自身1点生命]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_SK2_Ailuoli1_1"><![CDATA[命中：每个目标{colour_start|healhp}治疗{colour_end}自身2点生命]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_SK2_Ailuoli1_2"><![CDATA[命中：每个目标{colour_start|healhp}治疗{colour_end}自身3点生命]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_SK2_Ailuoli1_3"><![CDATA[命中：每个目标{colour_start|healhp}治疗{colour_end}自身4点生命]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_SK2_Ailuoli1_4"><![CDATA[命中：每个目标{colour_start|healhp}治疗{colour_end}自身5点生命]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_SK2_Ailuoli2"><![CDATA[{colour_start|notable}CD: 2回合{colour_end}]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_SK3_Ailuoli1"><![CDATA[{colour_start|notable}CD: 3回合{colour_end}]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_SK3_Ailuoli2"><![CDATA[{colour_start|stun}眩晕{colour_end} {colour_start|G1}(80%%概率){colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_SK3_Ailuoli2_1"><![CDATA[{colour_start|stun}眩晕{colour_end} {colour_start|G1}(90%%概率){colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_SK3_Ailuoli2_2"><![CDATA[{colour_start|stun}眩晕{colour_end} {colour_start|G1}(100%%概率){colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_SK3_Ailuoli2_3"><![CDATA[{colour_start|stun}眩晕{colour_end} {colour_start|G1}(110%%概率){colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_SK3_Ailuoli2_4"><![CDATA[{colour_start|stun}眩晕{colour_end} {colour_start|G1}(120%%概率){colour_end}]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_SK4_Ailuoli1"><![CDATA[命中时：
+	使目标直接进入{colour_start|bleed}猩红诅咒 · 血怒{colour_end}
+	]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_SK4_Ailuoli2"><![CDATA[{colour_start|buff}增益目标：{colour_end} +10%%伤害 / 速度 / 精准 / 暴击 / 所受伤害]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_SK4_Ailuoli2_1"><![CDATA[{colour_start|buff}增益目标：{colour_end} +15%%伤害 / 速度 / 精准 / 暴击 / 所受伤害]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_SK4_Ailuoli2_2"><![CDATA[{colour_start|buff}增益目标：{colour_end} +20%%伤害 / 速度 / 精准 / 暴击 / 所受伤害]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_SK4_Ailuoli3"><![CDATA[{colour_start|G1}(若感染{colour_start|bleed}猩红诅咒{colour_end}){colour_end}]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_SK4_Ailuoli4"><![CDATA[命中时：
+	{colour_start|healhp}治疗{colour_end}目标50%%最大生命]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_SK4_Ailuoli5"><![CDATA[使目标直接进入{colour_start|bleed}猩红诅咒 · 血怒{colour_end}
+	]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_SK4_Ailuoli5_1"><![CDATA[{colour_start|G1}“莉萝艾，我记得委托你制作的是解药。可为什么。。。大伙喝完就开始发癫了呢”]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_SK4_Ailuoli5_2"><![CDATA[“诶嘿嘿嘿。。。看来还得继续改进才行”{colour_end}]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_SK5_Ailuoli1"><![CDATA[{colour_start|notable}CD: 3轮次{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_SK5_Ailuoli2"><![CDATA[命中时：{colour_start|debuff}减益目标：{colour_end}-99%%伤害 对{colour_start|Cosmos}莉萝艾{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_SK5_Ailuoli3"><![CDATA[未命中时：自身：{colour_start|bleed}承受10点伤害{colour_end}]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_SK5_Ailuoli4"><![CDATA[{colour_start|G1}“这张魔术师，即是我现在的起点，是我通向未来的钥匙！”{colour_end}]]></entry>
+	
+	
+	
+	
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_SK6_Ailuoli1"><![CDATA[{colour_start|notable}CD：1任务{colour_end}
+	]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_SK6_Ailuoli2"><![CDATA[进入{colour_start|Cosmos}无敌模式{colour_end}
+	{colour_start|G1}(持续1场战斗){colour_end}]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_SK6_Ailuoli3"><![CDATA[清空自身{colour_start|stress}压力{colour_end}
+	{colour_start|bleed}无法获得额外回合{colour_end}
+	]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_SK6_Ailuoli4"><![CDATA[{colour_start|G1}少女在众目之下折断了自己的脖子，她自尽了
+若非万不得已，何苦她使用如此手段{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_SK6_Ailuoli5"><![CDATA[{colour_start|G1}拜托了，谁也好，快来人救救她，救救她啊{colour_end}]]></entry>
+	
+	
+	
+	<!-- <饰品名>// -->
+	<entry id="str_inventory_title_trinketAiluoli_1"><![CDATA[染血的黑6信]]></entry>
+	<entry id="str_inventory_title_trinketAiluoli_2"><![CDATA[咬人书]]></entry>
+	<entry id="str_inventory_title_trinketAiluoli_3"><![CDATA[破旧照片]]></entry>
+	<entry id="str_inventory_title_trinketAiluoli_4"><![CDATA[拉斯特玩偶]]></entry>
+	<entry id="str_inventory_title_trinketAiluoli_5"><![CDATA[夜刃玩偶]]></entry>
+	<entry id="str_inventory_title_trinketAiluoli_6"><![CDATA[巨剑]]></entry>
+	<entry id="str_inventory_title_trinketAiluoli_7"><![CDATA[加百列的赠礼]]></entry>
+	<entry id="str_inventory_title_trinketAiluoli_8"><![CDATA[死亡领主头冠]]></entry>
+	<entry id="str_inventory_title_trinketAiluoli_9"><![CDATA[血翼吊坠]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_AiluoliDes6"><![CDATA[{colour_start|bleed}备用{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_AiluoliDes7"><![CDATA[{colour_start|bleed}备用{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_AiluoliDes8"><![CDATA[{colour_start|bleed}备用{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_AiluoliDes9"><![CDATA[{colour_start|bleed}备用{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_AiluoliDes10"><![CDATA[{colour_start|bleed}备用{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_AiluoliDes11"><![CDATA[{colour_start|bleed}备用{colour_end}]]></entry>
+	
+	<!-- <饰品自定义描述>// -->
+	<entry id="buff_stat_tooltip_upgrade_discount_Ailuoli_1"><![CDATA[
+	{colour_start|bleed}“一封被血染污的信，莉萝艾一直把它带在身边。{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Ailuoli_46"><![CDATA[{colour_start|bleed}她说，这是她和他一切相遇的起始”{colour_end}]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_Ailuoli_2"><![CDATA[+30%%{colour_start|debuff}减益{colour_end}抗性/ 概率]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Ailuoli_3"><![CDATA[
+	{colour_start|stress}“致敬传奇魔法书——“咬人书之卷”！！！
+想你了，牢书（啥时候打赢复活赛啊）”{colour_end}]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_Ailuoli_4"><![CDATA[
+	{colour_start|comet1}“一张破旧的相片，莉萝艾一直把它带在身边。{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Ailuoli_45"><![CDATA[{colour_start|comet1}损坏的一角犹如失去的人一般，再也不见”{colour_end}]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_Ailuoli_5"><![CDATA[{colour_start|stress}“空想白昼”{colour_end}
+	抹除{colour_start|notable}“黑夜骑士”{colour_end}的负面影响]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_Ailuoli_9"><![CDATA[并且正面加成效果取消前置条件
+	]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_Ailuoli_6"><![CDATA[{colour_start|Cosmos}“圣魔虚像”{colour_end}
+	永久被{colour_start|bleed}标记{colour_end}]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_Ailuoli_7"><![CDATA[-20%%所受伤害
+	{colour_start|notable}“黑夜骑士”{colour_end}的正面加成效果翻倍
+	]]></entry>
+	
+	<entry id="str_inventory_set_title_Ailuoli_Set_0"><![CDATA[
+	{colour_start|Cosmos}“家人”{colour_end}]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_Ailuoli_8"><![CDATA[-20%%压力伤害 +20%%所受压力治疗]]></entry>
+	
+	
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_Ailuoli_10"><![CDATA[{colour_start|G1}“爸爸，我在这里很好。
+	虽然莫名其妙的就来到了这里{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Ailuoli_11"><![CDATA[{colour_start|G1}还见到了几个奇怪的人，但他们对我很好”{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Ailuoli_12"><![CDATA[{colour_start|G1}“爸爸，你知道吗，在这里我见到了其他的血族了。]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Ailuoli_13"><![CDATA[{colour_start|G1}虽然和我们不是同一个世界，甚至不算同一个物种”{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Ailuoli_14"><![CDATA[{colour_start|G1}“爸爸，你真的还活着吗。。。”{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Ailuoli_15"><![CDATA[{colour_start|G1}“爸爸，我好想你。。。”{colour_end}]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_Ailuoli_16"><![CDATA[{colour_start|G1}“色茄子，去死去死！”{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Ailuoli_17"><![CDATA[{colour_start|G1}“喂，色茄子！我不在的时候要好好的，别一个人就死了！”{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Ailuoli_18"><![CDATA[{colour_start|G1}“茄子，知道吗。这里的世界很奇特，不同的魔法不同的造物，{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Ailuoli_19"><![CDATA[{colour_start|G1}甚至还有如同神一般的存在。如果你在这的话，一定会兴奋的不得了。。。”{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Ailuoli_20"><![CDATA[{colour_start|G1}“。。。。。。”{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Ailuoli_21"><![CDATA[{colour_start|G1}“夜刃，你还好吗。。。”{colour_end}]]></entry>
+	
+	
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_Ailuoli_22"><![CDATA[+100%%穿甲
+	+20%%防御 +20%%伤害]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Ailuoli_23"><![CDATA[+30%%{colour_start|riposte}反击{colour_end}伤害 / 暴击]]></entry>
+	
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_Ailuoli_24"><![CDATA[
+	{colour_start|G1}“用这个吧，作为龙息之断的替代品。{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Ailuoli_25"><![CDATA[{colour_start|G1}虽然各方面都远不如龙息之断，但面对血肉之躯也够用了”{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Ailuoli_26"><![CDATA[{colour_start|G1}“其实本来想给你用那把“亚托克斯”的。但是鉴于它太吵{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Ailuoli_27"><![CDATA[{colour_start|G1}而且会对使用者造成恶劣的影响，所以换成这把朴实无华的巨剑了”{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Ailuoli_28"><![CDATA[{colour_start|G1}“什么是亚托克斯？”{colour_end}]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_Ailuoli_29"><![CDATA[+5速度 / 闪避
+	+99速度 / 闪避 在第一回合]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_Ailuoli_30"><![CDATA[{colour_start|riposte}反击{colour_end}命中：{colour_start|healhp}治疗{colour_end}5生命 清除{colour_start|debuff}减益{colour_end}]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_Ailuoli_31"><![CDATA[{colour_start|G1}
+“你头翅上的飞行魔法失效了吧。这个给你，用来代替你的飞行魔法”{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Ailuoli_32"><![CDATA[{colour_start|G1}“效果不算太强力，但至少是能短暂滞空飞行了。”{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Ailuoli_33"><![CDATA[{colour_start|G1}“可惜我的力量大不如前了，不然或许能直接在你的背上编写飞行符文，{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Ailuoli_34"><![CDATA[{colour_start|G1}乃至是直接生成翅膀。。。”{colour_end}]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_Ailuoli_35"><![CDATA[被命中时：自身：
+	{colour_start|notable}1次护体格挡{colour_end} 清除{colour_start|stun}眩晕{colour_end} /{colour_start|stress}恐惧{colour_end}	]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_Ailuoli_36"><![CDATA[
+	{colour_start|G1}“借来的力量可要保管好，小蝙蝠。你的灵魂已经被我锁定了”{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Ailuoli_37"><![CDATA[{colour_start|G1}“啊？啊？”{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Ailuoli_38"><![CDATA[{colour_start|G1}“你别理他，这铁罐头说话就这么神经质。总之收下吧，会有用的”{colour_end}]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_Ailuoli_39"><![CDATA[+100%%伤害反射
+	+66%%所受{colour_start|healhp}治疗{colour_end}效果 / 最大生命]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Ailuoli_47"><![CDATA[被命中时：{colour_start|healhp}治疗{colour_end}25%%生命 {colour_start|G1}(33%%概率){colour_end}]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_Ailuoli_40"><![CDATA[
+	{colour_start|G1}莉萝艾时常会想起在那个小镇里的日子。{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Ailuoli_41"><![CDATA[{colour_start|G1}不同种族不同信仰不同世界的人居然能集合在一起，{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Ailuoli_42"><![CDATA[{colour_start|G1}为了一个共同的目标（大概是）而努力。
+{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Ailuoli_43"><![CDATA[{colour_start|G1}每当觉得那就是一场幻梦时，胸前的护身符却又真实的提醒她那不是梦{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_Ailuoli_44"><![CDATA[{colour_start|G1}“收下吧，这是你曾来过这里的，名为“nexus”的证明。”{colour_end}]]></entry>
+
+	<entry id="str_inventory_set_title_Ailuoli_Set_3"><![CDATA[]]></entry>
+	
+	<entry id="trinket_rarity_Ailuoli_World"><![CDATA[{colour_start|bleed}血族{colour_end}]]></entry>	
+	<entry id="trinket_rarity_Ailuoli_Nexus"><![CDATA[{colour_start|elaina_purpledawn}Nexus{colour_end}]]></entry>	
+    
+	<!-- <事件>// -->
+	<entry id="town_event_title_First_Ailuoli"><![CDATA[“又一次错误的召唤”]]></entry>
+	<entry id="town_event_description_First_Ailuoli"><![CDATA[“这。。。就是你说的血族真祖？”
+“不是吧，法阵又画错了？”
+“这，这是哪儿呀！！！！”]]></entry>	
+	
+	<!-- <扎营技能名>// -->
+	<entry id="camping_skill_name_Ailuoli_1"><![CDATA[盲盒大作战]]></entry>
+	<entry id="camping_skill_name_Ailuoli_2"><![CDATA[欢聚一堂]]></entry>
+	<entry id="camping_skill_name_Ailuoli_3"><![CDATA[莉萝艾的神秘商店]]></entry>
+	<entry id="camping_skill_name_Ailuoli_4"><![CDATA[“治疗感染，一次一针”]]></entry>
+	
+	<!-- <扎营技能描述>// -->
+	<entry id="camping_skill_effect_loot_Ailuoli_campskill_1_tooltip"><![CDATA[获得20{colour_start|comet1}星晶{colour_end}
+	随机获得{colour_start|notable}饰品{colour_end}
+	有10%概率被替换成{colour_start|elaina_purpledawn}Nexus{colour_end}饰品]]></entry>
+	<entry id="camping_skill_effect_loot_Ailuoli_campskill_2_tooltip"><![CDATA[
+	{colour_start|G1}“将隐者作为短暂回归小镇获取补给的手段，好主意！”
+“可惜隐者是个单向门，必须回去才能关闭，但至少它能派上大用场了”{colour_end}]]></entry>
+
+	<entry id="camping_skill_effect_loot_Ailuoli_campskill_3_tooltip"><![CDATA[{colour_start|G1}“欢乐时光，就要开始了”{colour_end}]]></entry>
+	
+	<entry id="camping_skill_effect_loot_Ailuoli_campskill_4_tooltip"><![CDATA[随机获得{colour_start|notable}补给品{colour_end}
+	{colour_start|G1}(包括血酿、“莉萝艾的血袋”与“庇护所之卷”){colour_end}]]></entry>
+	<entry id="camping_skill_effect_loot_Ailuoli_campskill_5_tooltip"><![CDATA[
+	{colour_start|G1}“遇到恶龙的宝藏~抢钱抢粮抢姑娘~偷光拿光搬光光~”{colour_end}]]></entry>
+	<entry id="camping_skill_effect_loot_Ailuoli_campskill_6_tooltip"><![CDATA[{colour_start|G1}“姑奶奶快停手啊！！我的小店啊！！！”{colour_end}]]></entry>
+	
+	<!-- <英雄具体专属扎营台词>// -->
+	<!-- <格式：str_bark_接具体扎营ID，注意不需要添加英雄ID前缀>// -->
+    <entry id="str_bark_Ailuoli_1"><![CDATA[嘿，大伙还需要带点什么吗]]></entry>
+    <entry id="str_bark_Ailuoli_2"><![CDATA[有人要喝点什么不]]></entry>
+    <entry id="str_bark_Ailuoli_3"><![CDATA[……「遇到恶龙的宝藏~抢钱抢粮抢姑娘~偷光拿光搬光光]]></entry>
+    <entry id="str_bark_Ailuoli_4"><![CDATA[嘶，这医生下手可真够重的]]></entry>
+
+	<!-- <夜袭台词0~3>// -->
+	<!-- <注意！夜袭台词不遵循常规的同条多行写法，而是必须0123逐条>// -->
+    <entry id="Ailuoli+str_night_ambush_bark_0"><![CDATA[当心！]]></entry>
+    <entry id="Ailuoli+str_night_ambush_bark_1"><![CDATA[快起来！]]></entry>
+    <entry id="Ailuoli+str_night_ambush_bark_2"><![CDATA[有东西过来了！]]></entry>
+    <entry id="Ailuoli+str_night_ambush_bark_3"><![CDATA[别迷糊了，准备应敌！]]></entry>
+		
+	<!-- <技能反馈台词：理论上所有怪物技能均可进行反馈，但目前官方仅包含以下部分>// -->
+	<!-- <技能反馈台词：死灵法师：基本技能>// -->
+    <entry id="Ailuoli+str_monster_attack_unholy_judgement"><![CDATA[巫师？死灵学派？]]></entry>
+	<!-- <技能反馈台词：塞壬：心控施展、心控返回>// -->
+    <entry id="Ailuoli+str_control_before_turn_siren"><![CDATA[等等，发生了什么？]]></entry>
+    <entry id="Ailuoli+str_control_return_siren"><![CDATA[怎么可能……]]></entry>
+	<!-- <技能反馈台词：溺水船员：勾锚生效中、美德阻挡勾锚>// -->
+	<!-- <注意！任何自定义美德均需要额外添加对应的美德阻挡勾锚台词>// -->
+    <entry id="Ailuoli+str_prisoner_damage_drowned_anchored"><![CDATA[可恶，真是有够难缠的]]></entry>
+    <entry id="Ailuoli+str_prisoner_damage_drowned_anchored"><![CDATA[我的脚被砸断了，没事，过一会儿就好]]></entry>
+    <entry id="Ailuoli+str_block_effect_vigorous"><![CDATA[滚开！]]></entry>
+
+	<!-- <技能反馈台词：先知：落石预标记>// -->
+    <entry id="Ailuoli+str_monster_attack_prophet_mark"><![CDATA[凭空产生的石头？召唤学派？]]></entry>
+
+	<!-- <技能反馈台词：大炮：点火成功>// -->
+    <entry id="Ailuoli+str_monster_attack_light_fuse"><![CDATA[还好还好，和圣地的装甲车一比差远了]]></entry>
+    <entry id="Ailuoli+str_monster_attack_light_fuse"><![CDATA[和圣地的集团火力比起来，还真不算啥]]></entry>
+
+	<!-- <技能反馈台词：猪王：暴怒预警(攻击威尔伯时)>// -->
+    <entry id="Ailuoli+str_monster_attack_obliterate_enraged"><![CDATA[那头小猪才是真正的指挥么，看来得擒贼先擒王！]]></entry>
+
+	<!-- <技能反馈台词：巫婆：英雄处于锅中>// -->
+    <entry id="Ailuoli+str_prisoner_damage_cauldron_full"><![CDATA[呀！快帮我一下！]]></entry>
+
+	<!-- <技能反馈台词：先祖：点名剧情杀>// -->
+    <entry id="Ailuoli+str_monster_user_selected_targets_kill_pill"><![CDATA[呜。。。爸爸。。。夜刃。。。你们在哪]]></entry>
+		
+	<!-- <以下为CC相关技能反馈台词>// -->
+	<!-- <CC猩红诅咒相关台词通常无需特别指定，此处不再赘述，如有需求详见文末CC模板>// -->
+
+	<!-- <CC技能反馈台词：女伯爵：寄生蛋ActorDot进入第一阶段>// -->
+    <entry id="Ailuoli+egg_increment_bark_1"><![CDATA[啧，看样子不是所有的血族都长得像个样子]]></entry>
+   
+	<!-- <CC技能反馈台词：女伯爵：寄生蛋ActorDot进入第二阶段>// -->
+    <entry id="Ailuoli+egg_increment_bark_2"><![CDATA[咿！好恶心！]]></entry>
+
+	<!-- <CC技能反馈台词：女伯爵：寄生蛋ActorDot进入第三阶段>// -->
+    <entry id="Ailuoli+egg_increment_bark_3"><![CDATA[可恶，力气被。。。]]></entry>
+
+	<!-- <CC技能反馈台词：狂信者：英雄位于火刑柱>// -->
+    <entry id="Ailuoli+str_prisoner_damage_pyre_full"><![CDATA[啊啊啊啊啊啊！好痛！好痛啊！！！]]></entry>
+    <entry id="Ailuoli+str_prisoner_damage_pyre_full"><![CDATA[爸爸！夜刃！救救我！]]></entry>
+
+	<!-- <CC新增机制台词：监狱进门呼救、监狱营救感谢>// -->
+    <entry id="Ailuoli+str_prisoner_help_me"><![CDATA[hi？你们好？呃，总之我恍惚了下就来到了这里，请问这是哪]]></entry>
+
+		
+	<!-- <以下为哈姆雷特小镇台词>// -->
+	<!-- <确认进入酒馆>// -->
+    <entry id="Ailuoli+str_bar_committed"><![CDATA[霍，看看这有没有好喝的]]></entry>
+
+	<!-- <确认进入赌场>// -->
+    <entry id="Ailuoli+str_gambling_committed"><![CDATA[小玩一局，加百列大姐头应该不会说啥吧。嘿嘿，反正是“老爹”出的钱]]></entry>
+
+	<!-- <确认进入妓院>// -->
+
+	<!-- <确认进入冥想>// -->
+    <entry id="Ailuoli+str_meditation_committed"><![CDATA[呼。。呼。。西利欧的血。。。呼]]></entry>
+
+	<!-- <确认进入祈祷>// -->
+
+	<!-- <确认进入鞭挞>// -->
+
+	<!-- <确认进入病房(怪癖治疗)>// -->
+    <entry id="Ailuoli+str_treatment_committed"><![CDATA[啊？那需要在脑袋上开个洞吗？]]></entry>
+
+	<!-- <确认进入病房(疾病治疗)>// -->
+    <entry id="Ailuoli+str_disease_treatment_committed"><![CDATA[实在不行的话，我可以自己尝试自愈的]]></entry>
+
+	
+	<!-- <注意！下述城镇活动受限写法并非内定，而是本质为怪癖概念下的原版怪癖对应受限拒绝台词，故自定义活动受限怪癖应具体对应更改条目的怪癖ID部分>// -->
+	<!-- <注意！自定义活动受限怪癖需要通过修改对应城镇建筑代码实现，与所有修改城镇建筑代码的mod冲突，故强烈不建议使用>// -->
+	<!-- <注意！因上述方法强烈不推荐，通常通过info下的活动受限直接编写城镇活动受限，此时无法使用下述具体怪癖城镇活动受限写法，而是直接使用str_override_invalid_rejection的通用拒绝台词>// -->
+	
+	<!-- <alcoholism怪癖：当自身仅能进入酒馆而尝试进入其他活动时>// -->
+    <entry id="Ailuoli+str_alcoholism_gambling_rejection"><![CDATA[还是回去炫一杯番茄汁吧.]]></entry>
+    <entry id="Ailuoli+str_alcoholism_meditation_rejection"><![CDATA[还是回去炫一杯番茄汁吧.]]></entry>
+
+	<!-- <gambler怪癖：当自身仅能进入赌场而尝试进入其他活动时>// -->
+    <entry id="Ailuoli+str_gambler_bar_rejection"><![CDATA[（要不今天还是再去隔壁娱乐一把...）]]></entry>
+    <entry id="Ailuoli+str_gambler_meditation_rejection"><![CDATA[（要不今天还是再去隔壁娱乐一把...）]]></entry>
+
+	<!-- <enlightened怪癖：当自身仅能进入冥想而尝试进入其他活动时>// -->
+    <entry id="Ailuoli+str_enlightened_bar_rejection"><![CDATA[感觉，需要冷静下自己.]]></entry>
+    <entry id="Ailuoli+str_enlightened_gambling_rejection"><![CDATA[[感觉，需要冷静下自己.]]></entry>
+
+	
+	<!-- <resolution怪癖：当自身禁止进入酒馆而仍然尝试进入该活动时>// -->
+    <entry id="Ailuoli+str_resolution_bar_rejection"><![CDATA[诶，今天没有番茄汁了吗]]></entry>
+
+	<!-- <known_cheat怪癖：当自身禁止进入赌场而仍然尝试进入该活动时>// -->
+    <entry id="Ailuoli+str_known_cheat_gambling_rejection"><![CDATA[算了，今天就不去了]]></entry>
+
+	<!-- <unquiet_mind怪癖：当自身禁止进入冥想而仍然尝试进入该活动时>// -->
+    <entry id="Ailuoli+str_unquiet_mind_meditation_rejection"><![CDATA[这股心悸到底是什么，难道是夜刃他。。。]]></entry>
+
+	
+	<!-- <通用活动受限拒绝台词(注意！当info下直接编写活动受限时需使用本条，否则部分受限台词会采用上述怪癖部分，导致文不对题)>// -->
+    <entry id="Ailuoli+str_override_invalid_rejection"><![CDATA[要是能找到回去的方法就好了]]></entry>
+
+	
+	<!-- <下述内容为英雄于城镇界面右侧列表闲置时的弹出式台词>// -->
+	<!-- <城镇闲置台词：自身在酒馆时>// -->
+    <entry id="Ailuoli+str_roster_list_bar_bark"><![CDATA[老板，再来点番茄汁.]]></entry>
+	<!-- <城镇闲置台词：自身在赌场时>// -->
+    <entry id="Ailuoli+str_roster_list_gambling_bark"><![CDATA[王炸！哈，我又赢了！]]></entry>
+	<!-- <城镇闲置台词：自身在冥想时>// -->
+    <entry id="Ailuoli+str_roster_list_meditation_bark"><![CDATA[呣咪缪缪......]]></entry>
+
+	<!-- <城镇闲置台词：自身在病房时(怪癖治疗)>// -->
+    <entry id="Ailuoli+str_roster_list_treatment_bark"><![CDATA[可以的话，或许找加百列大姐头也是个主意]]></entry>
+
+	<!-- <城镇闲置台词：自身在病房时(疾病治疗)>// -->
+	<entry id="Ailuoli+str_roster_list_disease_treatment_bark"><![CDATA[简直是，和隆叔那一样恶趣味的实验场所.]]></entry>
+	<!-- <城镇闲置台词：自身低压力>// -->
+    <entry id="Ailuoli+str_roster_list_low_stress_bark"><![CDATA[今天没有小队可以一起出发吗]]></entry>
+	<!-- <城镇闲置台词：自身中压力>// -->
+    <entry id="Ailuoli+str_roster_list_medium_stress_bark"><![CDATA[要是有点事做就好了]]></entry>
+	<!-- <城镇闲置台词：自身高压力>// -->
+    <entry id="Ailuoli+str_roster_list_high_stress_bark"><![CDATA[什么时候，才能找到回家的路呢...]]></entry>
+	<!-- <城镇闲置台词：自身曾经前往过暗黑地牢区域(自DD本归来，该英雄已目睹真相，且不再计入兵营英雄数量上限)>// -->
+    <entry id="Ailuoli+str_roster_list_darkest_dungeon_survivor_bark"><![CDATA[那...那...那到底是什么...]]></entry>
+    <entry id="Ailuoli+str_roster_list_darkest_dungeon_survivor_bark"><![CDATA[那就是，这个世界的真相...吗...]]></entry>
+    <entry id="Ailuoli+str_roster_list_darkest_dungeon_survivor_bark"><![CDATA[我，还能回去吗？还能见到爸爸和夜刃吗？]]></entry>
+
+	
+	<!-- <马车闲置台词(招募列表台词)>// -->
+    <entry id="Ailuoli+str_stagecoach_idle"><![CDATA[我是血族元老拉斯特之女，血族骑士莉萝·艾勋爵]]></entry>
+    <entry id="Ailuoli+str_stagecoach_idle"><![CDATA[我，是莉萝·艾，古老的异族——血族中的一员]]></entry>
+	
+	<!-- <兵营满员台词(招募列表台词)>// -->
+	<entry id="Ailuoli+str_stagecoach_roster_full_rejection"><![CDATA[你的营房满了！升级马车或解雇的英雄。]]></entry>
+	
+	<!-- <地图出发界面台词：选定的副本难度与英雄等级差距过大>// -->
+	<entry id="Ailuoli+str_quest_too_hard"><![CDATA[你说错了一件事，不是“可以去”，而是“一定要去”的地方！]]></entry>
+	<entry id="Ailuoli+str_quest_too_easy"><![CDATA[如果这就是我回家路上的难题，那我就征服它！]]></entry>
+	
+	<!-- <地图出发界面台词：英雄互斥>// -->
+	<!-- <注意！英雄互斥于info下定义，并非只能实现自身互斥，亦可实现已知不同英雄互斥，且可设定多种互斥，下述ainz_limit为互斥ID举例>// -->
+    <entry id="str_incompatible_party_ainz_limit"><![CDATA[诶？诶！！！！]]></entry>
+    <entry id="str_incompatible_party_member_ainz_limit"><![CDATA[另一个我？哈？]]></entry>
+		
+	<!-- <以下为副本台词(探索及战斗)>// -->
+	<!-- <战斗台词：自身暴击>// -->
+    <entry id="Ailuoli+str_critbyhero"><![CDATA[看招！]]></entry>
+    <entry id="Ailuoli+str_critbyhero"><![CDATA[还没完呢！]]></entry>
+    <entry id="Ailuoli+str_critbyhero"><![CDATA[异能全开！]]></entry>
+    <entry id="Ailuoli+str_critbyhero"><![CDATA[血腥夜愿！]]></entry>
+    <entry id="Ailuoli+str_critbyhero"><![CDATA[战车！]]></entry>
+
+	<!-- <战斗台词：被击退(包括自身和友方造成的击退)>// -->
+    <entry id="Ailuoli+str_combat_knockback"><![CDATA[什么？]]></entry>
+    <entry id="Ailuoli+str_combat_knockback"><![CDATA[可恶！]]></entry>
+
+	<!-- <探索台词：开始移动>// -->
+    <entry id="Ailuoli+str_bark_startmoving"><![CDATA[出发吧，早点完工早点回去]]></entry>
+    <entry id="Ailuoli+str_bark_startmoving"><![CDATA[各位，合作愉快]]></entry>
+
+	<!-- <探索台词：停止移动>// -->
+    <entry id="Ailuoli+str_bark_stopmoving"><![CDATA[需要休息一下么？]]></entry>
+    <entry id="Ailuoli+str_bark_stopmoving"><![CDATA[庇护所之卷还有，需要展开么？]]></entry>
+
+	<!-- <探索台词：后退移动>// -->
+    <entry id="Ailuoli+str_bark_backingup"><![CDATA[注意我们的后方]]></entry>
+    <entry id="Ailuoli+str_bark_backingup"><![CDATA[打算撤退吗？]]></entry>
+
+	<!-- <探索台词：触发陷阱>// -->
+    <entry id="Ailuoli+str_comment_trap_triggered"><![CDATA[该死，没留意脚下]]></entry>
+    <entry id="Ailuoli+str_comment_trap_triggered"><![CDATA[哪怕能再生，受伤也是很痛的啊]]></entry>
+
+	<!-- <探索及战斗台词：自身压力提升>// -->
+    <entry id="Ailuoli+str_bark_increasingstress"><![CDATA[我、生、气、啦！]]></entry>
+    <entry id="Ailuoli+str_bark_increasingstress"><![CDATA[即使拥有非人的身体，可我们的心依旧是人类]]></entry>
+    <entry id="Ailuoli+str_bark_increasingstress"><![CDATA[该死，害我又回想了那些经历]]></entry>
+
+	<!-- <战斗台词：自身承受重伤>// -->
+    <entry id="Ailuoli+str_bark_bigwound"><![CDATA[这见鬼的属于人类的疼痛，依然如故]]></entry>
+    <entry id="Ailuoli+str_bark_bigwound"><![CDATA[若非500年的岁月使我麻木，这股疼痛只怕是早已让我痛厥过去了.]]></entry>
+    <entry id="Ailuoli+str_bark_bigwound"><![CDATA[我必须，要保持坚强，不能在这里倒下......]]></entry>
+  
+	<!-- <战斗台词：友方承受重伤>// -->
+    <entry id="Ailuoli+str_bark_bigwound_ally"><![CDATA[你们这些怪物，到底还要制造多少悲剧！！]]></entry>
+
+	<!-- <战斗台词：自身死门>// -->
+    <entry id="Ailuoli+str_bark_deathsdoor"><![CDATA[这一次，没有爸爸来救我了......]]></entry>
+    <entry id="Ailuoli+str_bark_deathsdoor"><![CDATA[大家.....快...逃....]]></entry>
+    <entry id="Ailuoli+str_bark_deathsdoor"><![CDATA[（于莉萝艾最后一丝理性所思考的是......要让血脉延续下去）]]></entry>
+
+	<!-- <战斗台词：自身心衰(注意官方原版是存在单独且非折磨的心衰台词，意味不明)>// -->
+
+	<!-- <战斗台词：友方死门>// -->
+    <entry id="Ailuoli+str_bark_deathsdoor_ally"><![CDATA[又是这样！又是这样！每次都是这样！]]></entry>
+    <entry id="Ailuoli+str_bark_deathsdoor_ally"><![CDATA[神明啊！！我恨你！！！]]></entry>
+    <entry id="Ailuoli+str_bark_deathsdoor_ally"><![CDATA[以吾之鲜血，实现吾之愿望：“遮蔽日光，消灭仇敌！”]]></entry>
+
+
+	<!-- <战斗台词：自身脱离死门>// -->
+    <entry id="Ailuoli+str_bark_deathsdoorsurvive"><![CDATA[还没到结束的时候！]]></entry>
+    <entry id="Ailuoli+str_bark_deathsdoorsurvive"><![CDATA[爸爸，保佑我！]]></entry>
+
+	<!-- <战斗台词：友方脱离死门>// -->
+    <entry id="Ailuoli+str_bark_deathsdoorsurvive_ally"><![CDATA[还不能让你死在这里]]></entry>
+
+	<!-- <战斗台词：自身腐蚀生效>// -->
+    <entry id="Ailuoli+str_bark_poisondot"><![CDATA[无限再生的身体？非也。]]></entry>
+
+	<!-- <战斗台词：自身流血生效>// -->
+    <entry id="Ailuoli+str_bark_bleeddot"><![CDATA[哪怕是神，也会流血，何况血族]]></entry>
+
+	<!-- <战斗台词：自身愈合生效>// -->
+	<entry id="Ailuoli+str_bark_hp_heal_dot"><![CDATA[即使能慢慢复原，我们的皮肤也仍会被撕裂，我们的骨骼扔会被粉碎]]></entry>
+
+	<!-- <战斗台词：拖延时间导致增援触发警告>// -->
+    <entry id="Ailuoli+str_combat_wastingtime"><![CDATA[快速战速决！]]></entry>
+    <entry id="Ailuoli+str_combat_wastingtime"><![CDATA[快点，敌人的增援正在朝这里来了！]]></entry>
+		
+	<!-- <亮度降低台词>// -->
+    <entry id="Ailuoli+str_bark_torch_0"><![CDATA[该死，这个火把居然等效于阳光吗！]]></entry>
+	
+    <entry id="Ailuoli+str_bark_torch_1"><![CDATA[不行，还是太亮了点]]></entry>
+	
+    <entry id="Ailuoli+str_bark_torch_2"><![CDATA[光亮还在灼烧我的皮肤！]]></entry>
+	
+    <entry id="Ailuoli+str_bark_torch0"><![CDATA[呼，终于，现在是我的主场！]]></entry>
+
+		
+	<!-- <奇物互动台词>// -->
+	<!-- <奇物互动正面结果>// -->
+    <entry id="Ailuoli+str_bark_curiogood"><![CDATA[诶嘿，运气不错]]></entry>
+	<!-- <奇物互动负面结果>// -->
+    <entry id="Ailuoli+str_bark_curiobad"><![CDATA[该死！那是什么？]]></entry>
+	<!-- <奇物互动无事发生>// -->
+    <entry id="Ailuoli+str_bark_curiomeh"><![CDATA[继续走吧。我们没时间浪费在这种东西上面。]]></entry>
+
+		
+	<!-- <以下为扎营台词>// -->
+	<!-- <队伍平均压力糟糕(压力高)>// -->
+    <entry id="Ailuoli+str_bark_stress_partyhigh"><![CDATA[可以的话，进隐者里去小镇休息下吧]]></entry>
+	<!-- <队伍平均压力良好(压力低)>// -->
+    <entry id="Ailuoli+str_bark_stress_partylow"><![CDATA[目前还算轻松，但还是不能大意]]></entry>
+	<!-- <队伍平均血量糟糕(血量低)>// -->
+    <entry id="Ailuoli+str_bark_hp_partylow"><![CDATA[我这还有些血袋，虽然对你们来说等于是饮鸩止渴]]></entry>
+	<!-- <队伍平均血量良好(血量高)>// -->
+    <entry id="Ailuoli+str_bark_hp_partyhigh"><![CDATA[那就好好休息吧，晚安]]></entry>
+
+
+	<!-- <自身压力糟糕(压力高)>// -->
+    <entry id="Ailuoli+str_bark_stress_selfhigh"><![CDATA[爸爸，夜刃，你们还好吗......]]></entry>
+	<!-- <自身压力良好(压力低)>// -->
+    <entry id="Ailuoli+str_bark_stress_selflow"><![CDATA[让我想起了你呢，崇音......]]></entry>
+	<!-- <自身血量糟糕(血量低)>// -->
+    <entry id="Ailuoli+str_bark_hp_selflow"><![CDATA[我能依靠再生慢慢复原，所以医疗物品就让你们先用吧]]></entry>
+	<!-- <自身血量良好(血量高)>// -->
+    <entry id="Ailuoli+str_bark_hp_selfhigh"><![CDATA[血酿还有剩余，但也得省点用了]]></entry>
+
+
+	<!-- <扎营结束时队伍状态糟糕>// -->
+    <entry id="Ailuoli+str_bark_party_poor_condition"><![CDATA[如果坚持不下去的话，就准备撤退吧]]></entry>
+
+	<!-- <扎营结束时队伍状态良好>// -->
+    <entry id="Ailuoli+str_bark_party_great_condition"><![CDATA[这个副本确实很适合锻炼新生儿，可惜夜刃不在这.]]></entry>
+	
+	<!-- <营火储备不足>// -->
+    <entry id="Ailuoli+str_bark_firewood_low"><![CDATA[没有柴火了？我这还有庇护所之卷可以用]]></entry>
+
+	<!-- <营火储备富余>// -->
+    <entry id="Ailuoli+str_bark_firewood_high"><![CDATA[围坐在篝火旁进餐也是冒险必经的环节呢。]]></entry>
+	
+	<!-- <食物储备不足>// -->
+    <entry id="Ailuoli+str_bark_provisions_low"><![CDATA[作为血族，我倒是用不着吃饭]]></entry>
+
+	<!-- <食物储备富余>// -->
+    <entry id="Ailuoli+str_bark_provisions_high"><![CDATA[就把我的那份给你们吧]]></entry>
+	
+	<!-- <扎营友谊聊天(扎营收尾时)>// -->
+    <entry id="Ailuoli+str_bark_companionship"><![CDATA[其实，我的那些技能名都是自己取的，诶嘿嘿......]]></entry>
+    <entry id="Ailuoli+str_bark_companionship"><![CDATA[我确实有爸爸授予的骑士勋爵职位，但这只是一个职介，我扔需要修行]]></entry>
+    <entry id="Ailuoli+str_bark_companionship"><![CDATA[为了成为合格的血族骑士，我要不断的战斗下去]]></entry>
+
+	
+	<!-- <以下为COM相关机制新增台词>// -->
+	<!-- <无尽本：刷新波次>// -->
+    <entry id="Ailuoli+str_wave_spawn_mash"><![CDATA[穿越位面的魔法可不常见……]]></entry>
+    <entry id="Ailuoli+str_wave_spawn_mash"><![CDATA[这里是以太界？星界？还是幽影界？]]></entry>
+	<!-- <无尽本：抵达房间>// -->
+    <entry id="Ailuoli+str_wave_curio_room"><![CDATA[看来这里的时空终于稳定了。]]></entry>
+	<!-- <无尽本：时空转移：荒野>// -->
+    <entry id="Ailuoli+str_wave_dungeon_weald"><![CDATA[传送法术？]]></entry>
+	<!-- <无尽本：时空转移：兽窟>// -->
+    <entry id="Ailuoli+str_wave_dungeon_warrens"><![CDATA[无论真实还是幻影，这些可悲的造物一成不变。]]></entry>
+	<!-- <无尽本：时空转移：遗迹>// -->
+    <entry id="Ailuoli+str_wave_dungeon_crypts"><![CDATA[又一次空间转移？]]></entry>
+	<!-- <无尽本：时空转移：海湾>// -->
+    <entry id="Ailuoli+str_wave_dungeon_cove"><![CDATA[又回到了这里...]]></entry>
+	<!-- <无尽本：时空转移：极暗地牢>// -->
+    <entry id="Ailuoli+str_wave_dungeon_darkestdungeon"><![CDATA[等等，为什么是这里？]]></entry>
+	<!-- <无尽本：时空转移：小镇>// -->
+    <entry id="Ailuoli+str_wave_dungeon_town"><![CDATA[小镇？不对，隐者不在这里！]]></entry>
+	<!-- <无尽本：副本开始>// -->
+    <entry id="Ailuoli+str_wave_dungeon_farm"><![CDATA[无论如何，先从这里出去再说]]></entry>
+    <entry id="Ailuoli+str_wave_dungeon_farm"><![CDATA[也许，这里能找到回去的办法？]]></entry>
+	<!-- <无尽本：农场主收割：英雄已装备米尔德里德的坠饰>// -->
+    <entry id="Ailuoli+str_boss_miller_sadness"><![CDATA[一个被命运和恶意所玩弄之人吗......]]></entry>
+
+
+	<!-- <行为台词：无视命令(跳过回合)>// -->
+    <entry id="Ailuoli+str_ignore_command_fearful"><![CDATA[我...累了...]]></entry>
+    <entry id="Ailuoli+str_ignore_command_paranoid"><![CDATA[果然，并没有什么奇迹...]]></entry>
+
+	
+	<!-- <reaction_act_outs 以下美德/折磨行为触发于特定时机反馈>// -->
+	
+
+	<!-- <Non_trait_library 以下美德/折磨行为不存在于trait文件，但是固有存在>// -->
+	
+	<!-- <行为台词：扎营骚话>// -->
+    <entry id="Ailuoli+str_bark_stress_camp_fearful"><![CDATA[本来，一切都挺顺利的......直到我遇到了，圣武士]]></entry>
+    <entry id="Ailuoli+str_bark_stress_camp_fearful"><![CDATA[三年了......我像爸爸一样，觉醒了自己的异能]]></entry>
+    <entry id="Ailuoli+str_bark_stress_camp_fearful"><![CDATA[像爸爸一样，自信地做好决定的事情，甚至像爸爸一样的语气说话......但就是没法像爸爸一样厉害......]]></entry>
+    <entry id="Ailuoli+str_bark_stress_camp_fearful"><![CDATA[那个圣武士，只用一根手指就打败了我......]]></entry>
+    <entry id="Ailuoli+str_bark_stress_camp_fearful"><![CDATA[就因为......他们才是正义]]></entry>
+	<!-- <行为台词：心衰台词>// -->
+    <entry id="Ailuoli+str_heart_attack_fearful"><![CDATA[没有脚，就用手；没有手，就用牙；]]></entry>
+    <entry id="Ailuoli+str_heart_attack_paranoid"><![CDATA[前进......前进......然后就能，见到爸爸了.]]></entry>
+    <entry id="Ailuoli+str_heart_attack_masochistic"><![CDATA[骗人的......]]></entry>
+    <entry id="Ailuoli+str_heart_attack_abusive"><![CDATA[其实连我自己，也已经不信了吧.]]></entry>
+    <entry id="Ailuoli+str_heart_attack_selfish"><![CDATA[爸爸也许早就先我一步，“回归太阳”了吧]]></entry>
+
+	<!-- <行为台词：折磨带回城镇，闲置随机触发台词>// -->
+    <entry id="str_roster_list_Ailuoli_Affliction_bark"><![CDATA[最终，又只剩我一个人了吗。。。]]></entry>
+
+	<!-- <折磨>// -->
+	<entry id="str_affliction_name_Ailuoli_Affliction"><![CDATA[苦痛思虑]]></entry>
+	<!-- <进入折磨时说的话>// -->
+	<entry id="str_virtued_Ailuoli_Affliction"><![CDATA[爸爸...夜刃...你们在哪...]]></entry>
+	<entry id="Ailuoli+str_virtued_Ailuoli_Affliction"><![CDATA[爸爸...夜刃...你们在哪...]]></entry>
+	
+	<!-- <美德>// -->
+	<entry id="str_virtue_name_Ailuoli_Virtued"><![CDATA[纯白恶魔]]></entry>
+	<!-- <进入美德时说的话>// -->
+	<entry id="str_virtued_Ailuoli_Virtued"><![CDATA[不论敌人多么强大；多么狡猾；多么神奇；勇者最后总能战胜恶龙的！]]></entry>
+	<entry id="Ailuoli+str_virtued_Ailuoli_Virtued"><![CDATA[不论敌人多么强大；多么狡猾；多么神奇；勇者最后总能战胜恶龙的！]]></entry>
+	
+	<!-- <以下为美德/折磨的"行为"台词，不按美德/折磨进行分类排列，而是按行为本身进行分类排列，具体填写时注意明确对应何种美德/折磨>// -->
+	<!-- <注意！通过对美德/折磨行为的迂回，能够实现与行为的设计本意完全不同的需求，此时台词另行考虑，此迂回通常用于自定义美德/折磨而非原版>// -->
+	<!-- <注意！下文不包括COM新增折磨"折射"，通常无需特别修改，如若需要则使用文末的"折射"模板进行归纳>// -->
+	
+	<!-- <combat_start_turn_act_outs 以下美德/折磨行为触发于自身回合开始>// -->
+	
+	<!-- <折磨行为台词：队伍加压>// -->
+	<entry id="Ailuoli+str_stress_heal_party_Ailuoli_Affliction"><![CDATA[]]></entry>
+	
+	<!-- <美德行为台词：队伍增益>// -->
+	<entry id="Ailuoli+str_heal_self_Ailuoli_Virtued"><![CDATA[]]></entry>
+	<entry id="Ailuoli+str_heal_self_Ailuoli_Virtued"><![CDATA[]]></entry>
+	
+	<entry id="Ailuoli+str_mark_self_Ailuoli_Virtued"><![CDATA[]]></entry>
+	<entry id="Ailuoli+str_mark_self_Ailuoli_Virtued"><![CDATA[]]></entry>
+	
+	<entry id="Ailuoli+str_afflicted_Ailuoli_Affliction"><![CDATA[]]></entry>
+
+	<entry id="Ailuoli+str_virtued_Ailuoli_Virtuedd"><![CDATA[]]></entry>
+	<entry id="Ailuoli+str_virtued_Ailuoli_Virtuedd"><![CDATA[]]></entry>
+	
+	</language>
+</root>

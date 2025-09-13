@@ -1,0 +1,502 @@
+<?xml ersion="1.0" encoding="UTF-8"?>
+<root>
+  <language id="english">
+  </language>
+  <language id="schinese">
+    <!-- 通用怪物  -->
+    <!-- 邪教斗士 -->
+    <entry id="str_monster_skill_brawler_claw"><![CDATA[XX{colour_start|mynotable}OO{colour_end}{colour_start|mybleed}OO{colour_end}XX旧神祭刺]]></entry>
+    <entry id="str_monster_skill_brawler_claw_weak"><![CDATA[XX{colour_start|mynotable}OO{colour_end}XX{colour_start|mybleed}OO{colour_end}踉跄一划]]></entry>
+    <!-- 邪教侍僧-->
+    <entry id="str_monster_skill_cultist_incantation"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}摄魂密咒]]></entry>
+    <entry id="str_monster_skill_cultist_pull"><![CDATA[{colour_start|mynotable}OO{colour_end}XXX{colour_start|mybleed}OOO{colour_end}邪术拉扯]]></entry>
+    <entry id="str_monster_skill_cultist_push"><![CDATA[XX{colour_start|mynotable}OO{colour_end}{colour_start|mybleed}OOOO{colour_end}邪术推搡]]></entry>
+    <!-- 土匪割喉者 -->
+    <entry id="str_monster_skill_double_slice"><![CDATA[XX{colour_start|mynotable}OO{colour_end}{colour_start|mybleed}OOO{colour_end}X割皮切肉]]></entry>
+    <entry id="str_monster_skill_uppercut_slice"><![CDATA[X{colour_start|mynotable}OOO{colour_end}{colour_start|mybleed}OO{colour_end}XX上钩切击]]></entry>
+    <entry id="str_monster_skill_bandit_stabby"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOO{colour_end}X割裂]]></entry>
+    <entry id="str_monster_skill_bandit_stabby_weak"><![CDATA[{colour_start|mynotable}OOOO{colour_end}XXX{colour_start|mybleed}O{colour_end}试探一戳]]></entry>
+    <!-- 土匪火枪手 -->
+    <entry id="str_monster_skill_blunderbuss_shot"><![CDATA[{colour_start|myorg}OOOO{colour_end}X{colour_start|mybleed}OOO{colour_end}火力压制]]></entry>
+    <entry id="str_monster_skill_rushed_shot"><![CDATA[X{colour_start|mynotable}OOO{colour_end}{colour_start|mybleed}O{colour_end}XXX匆忙射击]]></entry>
+    <!-- 土匪放血者 -->
+    <entry id="str_monster_skill_whip_party"><![CDATA[{colour_start|myorg}OOOO{colour_end}{colour_start|mybleed}OO{colour_end}XX鞭笞之雨]]></entry>
+    <entry id="str_monster_skill_whip_single"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}惩罚]]></entry>
+    <entry id="str_monster_skill_point_blank_shot"><![CDATA[XXX{colour_start|mynotable}O{colour_end}{colour_start|mybleed}O{colour_end}XXX近距射击]]></entry>
+    <!-- 疯子 -->
+    <entry id="str_monster_skill_accusation"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}失声控诉]]></entry>
+    <entry id="str_monster_skill_doomsay"><![CDATA[{colour_start|myorg}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}末日悲鸣]]></entry>
+    <!-- 蛆虫 -->
+    <entry id="str_monster_skill_grave_nibble"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}墓穴啃噬]]></entry>
+    <!-- 结网蛛 -->
+    <entry id="str_monster_skill_spider_web"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}结网]]></entry>
+    <entry id="str_monster_skill_spider_bite"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}噬咬]]></entry>
+    <!-- 喷毒蛛 -->
+    <entry id="str_monster_skill_spider_spit"><![CDATA[{colour_start|mynotable}OOOO{colour_end}XX{colour_start|mybleed}OO{colour_end}喷毒]]></entry>
+    <entry id="str_monster_skill_spitter_bite"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OO{colour_end}XX噬咬]]></entry>
+    <!-- 骸骨暴民 -->
+    <entry id="str_monster_skill_cudgel"><![CDATA[XX{colour_start|mynotable}OO{colour_end}{colour_start|mybleed}OOO{colour_end}X夜幕碰撞]]></entry>
+    <entry id="str_monster_skill_cudgel_weak"><![CDATA[XX{colour_start|mynotable}OO{colour_end}XXX{colour_start|mybleed}O{colour_end}抽搐]]></entry>
+    <!-- 食尸鬼 -->
+    <entry id="str_monster_skill_rend"><![CDATA[XX{colour_start|mynotable}OO{colour_end}{colour_start|mybleed}OO{colour_end}XX撕裂]]></entry>
+    <entry id="str_monster_skill_skull_toss"><![CDATA[{colour_start|mynotable}OO{colour_end}XX{colour_start|mybleed}OOOO{colour_end}骸骨投掷]]></entry>
+    <entry id="str_monster_skill_howl"><![CDATA[{colour_start|myorg}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}嚎叫]]></entry>
+    <!-- 石像鬼 -->
+    <entry id="str_monster_skill_claw_flurry"><![CDATA[XX{colour_start|mynotable}OO{colour_end}{colour_start|mybleed}OOO{colour_end}X迅捷利爪]]></entry>
+    <entry id="str_monster_skill_tail_whip"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}尾部抽打]]></entry>
+    <!-- 跛行者 -->
+    <entry id="str_monster_skill_shamble_fwd"><![CDATA[{colour_start|myorg}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}形体怪异的蠕进]]></entry>
+    <entry id="str_monster_skill_shamble_back"><![CDATA[{colour_start|myorg}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}起伏不定的撤缩]]></entry>
+    <entry id="str_monster_skill_shambler_howl"><![CDATA[{colour_start|myorg}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}搅动黑暗的挽鸣]]></entry>
+    <!-- 跛行衍生 -->
+    <entry id="str_monster_skill_tentacle_slap"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}钩爪拍刺]]></entry>
+    <!-- 收藏家 -->
+    <entry id="str_monster_skill_show_collection"><![CDATA[XX{colour_start|mynotable}OO{colour_end}{colour_start|mybleed}OOOO{colour_end}展示收藏]]></entry>
+    <entry id="str_monster_skill_collect_call"><![CDATA[XXXX{colour_start|mygreen}OOOO{colour_end}收藏召唤]]></entry>
+    <entry id="str_monster_skill_life_steal"><![CDATA[{colour_start|mynotable}OO{colour_end}XX{colour_start|mybleed}OOOO{colour_end}生命汲取]]></entry>
+    <entry id="str_monster_skill_collect_call_battle"><![CDATA[XXXX{colour_start|mygreen}OOOO{colour_end}收藏召唤]]></entry>
+    <!-- 被收藏的强盗 -->
+    <entry id="str_monster_skill_head_chomp"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}狩猎藏品]]></entry>
+    <!-- 被收藏的老兵 -->
+    <entry id="str_monster_skill_head_guard"><![CDATA[XXXX{colour_start|mygreen}OOOO{colour_end}心理战术]]></entry>
+    <entry id="str_monster_skill_head_crush"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}怪头飞撞]]></entry>
+    <!-- 被收藏的修女 -->
+    <entry id="str_monster_skill_head_heal"><![CDATA[XXXX{colour_start|mygreen}OOOO{colour_end}心思顽韧]]></entry>
+    <entry id="str_monster_skill_head_buff"><![CDATA[XXXX{colour_start|mygreen}OOOO{colour_end}头疼欲裂]]></entry>
+    <entry id="str_monster_skill_head_stress"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}怪头飞袭]]></entry>
+
+    <!-- 事件boss -->
+    <!-- 头狼 -->
+    <entry id="str_monster_skill_sapper_throw"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}投弹]]></entry>
+    <entry id="str_monster_skill_sapper_detonate"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}时间到！]]></entry>
+    <entry id="str_monster_skill_sapper_summon"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOO{colour_end}X干掉他们！]]></entry>
+    <entry id="str_monster_skill_sapper_guard"><![CDATA[XXXX{colour_start|mygreen}OOO{colour_end}X壁垒盾牌]]></entry>
+    <entry id="str_monster_skill_sapper_stress"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOO{colour_end}X战嚎]]></entry>
+    
+    <!-- 尖叫魔 -->
+    <entry id="str_monster_skill_peck"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}啄击]]></entry>
+    <entry id="str_monster_skill_caw"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}鸹！]]></entry>
+    <entry id="str_monster_skill_flutter"><![CDATA[{colour_start|myorg}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}呼唤帮凶]]></entry>
+    <entry id="str_monster_skill_distract"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}分神]]></entry>
+    <entry id="str_monster_skill_escape"><![CDATA[{colour_start|myorg}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}惊叫弃巢]]></entry>
+
+
+    <!-- 遗迹 -->
+    <!-- 骸骨战士 -->
+    <entry id="str_monster_skill_sword_strike"><![CDATA[X{colour_start|mynotable}OOO{colour_end}{colour_start|mybleed}OOO{colour_end}X坟场挥击]]></entry>
+    <entry id="str_monster_skill_sword_strike_weak"><![CDATA[XX{colour_start|mynotable}OO{colour_end}XXX{colour_start|mybleed}O{colour_end}坟场磕绊]]></entry>
+    <!-- 骸骨官僚 -->
+    <entry id="str_monster_skill_tempting_goblet"><![CDATA[{colour_start|mynotable}OOOO{colour_end}X{colour_start|mybleed}OOO{colour_end}诱惑酒杯]]></entry>
+    <entry id="str_monster_skill_dagger_jab"><![CDATA[XX{colour_start|mynotable}OO{colour_end}{colour_start|mybleed}OO{colour_end}XX暗中算计]]></entry>
+    <!-- 骸骨弩手 -->
+    <entry id="str_monster_skill_crossbow_shot"><![CDATA[{colour_start|mynotable}OOO{colour_end}XXX{colour_start|mybleed}OO{colour_end}箭矢]]></entry>
+    <entry id="str_monster_skill_bayonet_jab"><![CDATA[XX{colour_start|mynotable}OO{colour_end}{colour_start|mybleed}OO{colour_end}XX刺刀]]></entry>
+    <!-- 骸骨抵御者 -->
+    <entry id="str_monster_skill_axe_strike"><![CDATA[XX{colour_start|mynotable}OO{colour_end}{colour_start|mybleed}OO{colour_end}XX斧刃]]></entry>
+    <entry id="str_monster_skill_shield_bash"><![CDATA[XX{colour_start|mynotable}OO{colour_end}{colour_start|mybleed}OO{colour_end}XX死亡之重]]></entry>
+    <entry id="str_monster_skill_axe_strike_weak"><![CDATA[XX{colour_start|mynotable}OO{colour_end}XX{colour_start|mybleed}OO{colour_end}笨拙斧刃]]></entry>
+    <entry id="str_monster_skill_shield_defend"><![CDATA[XXXX{colour_start|mygreen}OOOO{colour_end}亵渎守护]]></entry>
+    <!-- 骸骨矛手 -->
+    <entry id="str_monster_skill_spear_thrust"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}长矛突刺]]></entry>
+    <entry id="str_monster_skill_impale"><![CDATA[{colour_start|myorg}OOOO{colour_end}{colour_start|mybleed}OO{colour_end}XX贯穿]]></entry>
+    <!-- 骸骨队长 -->
+    <entry id="str_monster_skill_crushing_blow"><![CDATA[XX{colour_start|mynotable}OO{colour_end}{colour_start|mybleed}OO{colour_end}XX粉碎巨锤]]></entry>
+    <entry id="str_monster_skill_ground_pound"><![CDATA[{colour_start|myorg}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}裂地震击]]></entry>
+    <!-- 骸骨旗手 -->
+    <entry id="str_monster_skill_into_the_ranks"><![CDATA[XX{colour_start|mynotable}OO{colour_end}{colour_start|mybleed}OO{colour_end}XX保护旗帜]]></entry>
+    <entry id="str_monster_skill_wicked_surge"><![CDATA[XXXX{colour_start|mygreen}OOOO{colour_end}邪恶加持]]></entry>
+    <entry id="str_monster_skill_unholy_rally"><![CDATA[XXXX{colour_start|mygreen}OOOO{colour_end}亵渎召唤]]></entry>
+    <!-- 死灵法师 -->
+    <entry id="str_monster_skill_unholy_smite"><![CDATA[XX{colour_start|mynotable}OO{colour_end}{colour_start|mybleed}OOOO{colour_end}血肉所欲]]></entry>
+    <entry id="str_monster_skill_unholy_judgement"><![CDATA[{colour_start|myorg}OO{colour_end}XX{colour_start|mybleed}OOOO{colour_end}逝者不休]]></entry>
+    <entry id="str_monster_skill_unholy_curse"><![CDATA[{colour_start|myorg}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}入土埋葬]]></entry>
+    <!-- 先知 -->
+    <entry id="str_monster_skill_prophet_mark"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}预言]]></entry>
+    <entry id="str_monster_skill_prophet_attack"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}废墟碎石]]></entry>
+    <entry id="str_monster_skill_eye_on_you"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}空洞注视]]></entry>
+    <entry id="str_monster_skill_fulminate"><![CDATA[{colour_start|myorg}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}怒斥]]></entry>
+
+    <!-- 兽窟 -->
+    <!-- 猪人切割者 -->
+    <entry id="str_monster_skill_butcher_cut"><![CDATA[X{colour_start|mynotable}OOO{colour_end}{colour_start|mybleed}OO{colour_end}XX屠宰切割]]></entry>
+    <entry id="str_monster_skill_ball_and_chain"><![CDATA[{colour_start|mynotable}OO{colour_end}XX{colour_start|mybleed}OOOO{colour_end}链锤打击]]></entry>
+    <!-- 猪人钩手 -->
+    <entry id="str_monster_skill_hook_where_it_hurts"><![CDATA[X{colour_start|mynotable}OOO{colour_end}{colour_start|mybleed}OOOO{colour_end}钩其痛处]]></entry>
+    <!-- 猪人残废 -->
+    <entry id="str_monster_skill_vomit"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}呕吐]]></entry>
+    <!-- 猪人鼓手 -->
+    <entry id="str_monster_skill_drum_fear"><![CDATA[{colour_start|myorg}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}末日鼓点]]></entry>
+    <entry id="str_monster_skill_drum_debuff"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}衰弱奏鸣]]></entry>
+    <!-- 腐肉吞吃者 -->
+    <entry id="str_monster_skill_munch"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}吞嚼]]></entry>
+    <!-- 大型腐肉吞吃者 -->
+    <entry id="str_monster_skill_weaken_prey"><![CDATA[X{colour_start|mynotable}OOO{colour_end}{colour_start|mybleed}OOOO{colour_end}虚弱猎物]]></entry>
+    <entry id="str_monster_skill_tentacle_devour"><![CDATA[X{colour_start|mynotable}OOO{colour_end}{colour_start|mybleed}OOOO{colour_end}触手吞噬]]></entry>
+    <!-- 猪人骑士 -->
+    <entry id="str_monster_skill_pig_spear"><![CDATA[{colour_start|myorg}OOOO{colour_end}XX{colour_start|mybleed}OO{colour_end}猪人枪矛]]></entry>
+    <entry id="str_monster_skill_bull_rush"><![CDATA[XX{colour_start|mynotable}OO{colour_end}XX{colour_start|mybleed}OO{colour_end}狂野猪突]]></entry>
+    <entry id="str_monster_skill_trot_retreat"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OO{colour_end}XX碎步撤场]]></entry>
+    <entry id="str_monster_skill_backhand"><![CDATA[X{colour_start|mynotable}OOO{colour_end}{colour_start|mybleed}O{colour_end}XXX反手碎击]]></entry>
+    <!-- 迷窟追猎者 -->
+    <entry id="str_monster_skill_spit_to_roast"><![CDATA[X{colour_start|mynotable}OOO{colour_end}X{colour_start|mybleed}OOO{colour_end}尽数击残]]></entry>
+    <entry id="str_monster_skill_cripple_them"><![CDATA[{colour_start|myorg}OOO{colour_end}XX{colour_start|mybleed}OOO{colour_end}砧上钉肉]]></entry>
+    <entry id="str_monster_skill_goring_flight"><![CDATA[XX{colour_start|mynotable}OO{colour_end}{colour_start|mybleed}OO{colour_end}XX獠牙刺击]]></entry>
+    <!-- 猪人王子 -->
+    <entry id="str_monster_skill_obliterate_marked_one"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}毁灭肉体]]></entry>
+    <entry id="str_monster_skill_obliterate_marked_two"><![CDATA[XX{colour_start|mynotable}OO{colour_end}{colour_start|mybleed}OOOO{colour_end}群体毁灭]]></entry>
+    <entry id="str_monster_skill_obliterate_enraged"><![CDATA[{colour_start|myorg}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}暴怒碾压]]></entry>
+    <entry id="str_monster_skill_obliterate_blind"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}狂乱挥舞]]></entry>
+    <!-- 威尔伯 -->
+    <entry id="str_monster_skill_squeal"><![CDATA[{colour_start|myorg}OOOO{colour_end}{colour_start|mybleed}O{colour_end}XXX刺耳尖叫]]></entry>
+    <entry id="str_monster_skill_wilbur_mark_1"><![CDATA[{colour_start|mynotable}OOOO{colour_end}X{colour_start|mybleed}OOO{colour_end}了结这个！]]></entry>
+    <entry id="str_monster_skill_wilbur_mark_2"><![CDATA[XX{colour_start|mynotable}OO{colour_end}X{colour_start|mybleed}OOO{colour_end}了结这俩！]]></entry>
+    <entry id="str_monster_skill_squeal_single"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}刺声尖叫]]></entry>
+    <!-- 未成之血肉-猪头 -->
+    <entry id="str_monster_skill_formless_melee_attack"><![CDATA[XX{colour_start|mynotable}OO{colour_end}{colour_start|mybleed}OO{colour_end}XX生吞活剥]]></entry>
+    <!-- 未成之血肉-猪肠 -->
+    <entry id="str_monster_skill_formless_weak_heal"><![CDATA[XXXX{colour_start|mygreen}OOOO{colour_end}鲜血涌动]]></entry>
+    <!-- 未成之血肉-脊柱 -->
+    <entry id="str_monster_skill_formless_guard_attack"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOO{colour_end}X骨椎劲扫]]></entry>
+    <!-- 未成之血肉-尾部 -->
+    <entry id="str_monster_skill_formless_ranged_attack"><![CDATA[{colour_start|mynotable}OO{colour_end}XXXX{colour_start|mybleed}OO{colour_end}畸变突袭]]></entry>
+
+    <!-- 荒野 -->
+    <!-- 胞质体 -->
+    <entry id="str_monster_skill_slime"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}黏液攻击]]></entry>
+    <entry id="str_monster_skill_summon_slime"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}胞质分裂]]></entry>
+    <entry id="str_monster_skill_summon_big_slime"><![CDATA[{colour_start|myorg}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}外质溢出]]></entry>
+    <!-- 大型胞质体 -->
+    <entry id="str_monster_skill_slime_lg"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}黏液倾倒]]></entry>
+    <entry id="str_monster_skill_slime_stun"><![CDATA[XX{colour_start|mynotable}OO{colour_end}{colour_start|mybleed}OOOO{colour_end}黏液猛击]]></entry>
+    <entry id="str_monster_skill_summon_little_slime"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}胶质分裂]]></entry>
+    <!-- 袭人狂狗 -->
+    <entry id="str_monster_skill_rabid_rush"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}狂犬急袭]]></entry>
+    <!-- 真菌刮擦者 -->
+    <entry id="str_monster_skill_groping_swipe"><![CDATA[XX{colour_start|mynotable}OO{colour_end}{colour_start|mybleed}OO{colour_end}XX摸黑扑抓]]></entry>
+    <entry id="str_monster_skill_fierce_swipe"><![CDATA[XX{colour_start|mynotable}OO{colour_end}{colour_start|mybleed}OO{colour_end}XX撕扯猎物]]></entry>
+    <entry id="str_monster_skill_groping_swipe_weak"><![CDATA[XX{colour_start|mynotable}OO{colour_end}XX{colour_start|mybleed}OO{colour_end}无力扑击]]></entry>
+    <!-- 真菌孢子炮 -->
+    <entry id="str_monster_skill_artillery_tag"><![CDATA[XX{colour_start|mynotable}OO{colour_end}XX{colour_start|mybleed}OO{colour_end}标记猎物]]></entry>
+    <entry id="str_monster_skill_artillery_blight"><![CDATA[{colour_start|myorg}OO{colour_end}XXXX{colour_start|mybleed}OO{colour_end}疫瘴之雨]]></entry>
+    <entry id="str_monster_skill_escape_cloud"><![CDATA[XX{colour_start|mynotable}OO{colour_end}{colour_start|mybleed}OO{colour_end}XX逃窜毒云]]></entry>
+    <!-- 巫妪 -->
+    <entry id="str_monster_skill_curse_vulnerability"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}孱弱咒文]]></entry>
+    <entry id="str_monster_skill_fetid_censer"><![CDATA[XX{colour_start|mynotable}OO{colour_end}{colour_start|mybleed}OO{colour_end}XX恶臭熏炉]]></entry>
+    <entry id="str_monster_skill_embrace_the_dark"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}拥抱黑暗]]></entry>
+    <!-- 不洁巨人 -->
+    <entry id="str_monster_skill_club_smack"><![CDATA[XX{colour_start|mynotable}OO{colour_end}{colour_start|mybleed}OOOO{colour_end}树干猛击]]></entry>
+    <entry id="str_monster_skill_confusion_spores"><![CDATA[{colour_start|myorg}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}迷惑孢子]]></entry>
+    <entry id="str_monster_skill_poison_spores"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}剧毒孢子]]></entry>
+    <!-- 林中恶妇 -->
+    <entry id="str_monster_skill_ruinous_hex"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}毁灭诅咒]]></entry>
+    <entry id="str_monster_skill_putrefying_breath"><![CDATA[X{colour_start|mynotable}OOO{colour_end}{colour_start|mybleed}OOOO{colour_end}腐毒之息]]></entry>
+    <entry id="str_monster_skill_from_death_comes_life"><![CDATA[XXXX{colour_start|mygreen}OOOO{colour_end}由死而生]]></entry>
+    <!-- 巫婆 -->
+    <entry id="str_monster_skill_hag_grab"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}请君入瓮！]]></entry>
+    <entry id="str_monster_skill_hag_tenderize"><![CDATA[{colour_start|myorg}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}松筋嫩肉]]></entry>
+    <entry id="str_monster_skill_hag_season"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}调味至美]]></entry>
+    <entry id="str_monster_skill_hag_taste"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}尝尝鲜炖]]></entry>
+    <!-- 土匪大炮 -->
+    <entry id="str_monster_skill_cannon_boom"><![CDATA[{colour_start|myorg}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}轰——！]]></entry>
+    <entry id="str_monster_skill_cannon_misfire"><![CDATA[XXXX{colour_start|mygreen}OOOO{colour_end}哑火！]]></entry>
+    <entry id="str_monster_skill_cannon_summon"><![CDATA[XXXX{colour_start|mygreen}OOOO{colour_end}增援！]]></entry>
+    <!-- 土匪点火者 -->
+    <entry id="str_monster_skill_light_fuse"><![CDATA[XXXX{colour_start|mygreen}OOOO{colour_end}开火！]]></entry>
+    <entry id="str_monster_skill_hot_shot"><![CDATA[{colour_start|myorg}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}炙热一击]]></entry>
+
+    <!-- 海湾 -->
+    <!-- 深潜群居者(剑圣) -->
+    <entry id="str_monster_skill_fish_cutlass"><![CDATA[XX{colour_start|mynotable}OO{colour_end}{colour_start|mybleed}OO{colour_end}XX海族斩击]]></entry>
+    <entry id="str_monster_skill_fish_harpoon"><![CDATA[{colour_start|mynotable}OO{colour_end}XXXX{colour_start|mybleed}OO{colour_end}猎鲸矛钩]]></entry>
+    <!-- 深潜萨满 -->
+    <entry id="str_monster_skill_fish_stresscast"><![CDATA[{colour_start|mynotable}OOOO{colour_end}X{colour_start|mybleed}OOO{colour_end}窒息波涛]]></entry>
+    <entry id="str_monster_skill_call_of_the_deep"><![CDATA[XXXXX{colour_start|mygreen}OOO{colour_end}深海呼唤]]></entry>
+    <entry id="str_monster_skill_shaman_stab"><![CDATA[XX{colour_start|mynotable}OO{colour_end}{colour_start|mybleed}O{colour_end}XXX祭仪切割]]></entry>
+    <entry id="str_monster_skill_shaman_heal"><![CDATA[XXXXX{colour_start|mygreen}OOO{colour_end}海风润泽]]></entry>
+    <!-- 深潜守卫 -->
+    <entry id="str_monster_skill_octo_cestus"><![CDATA[XX{colour_start|mynotable}OO{colour_end}{colour_start|mybleed}OOOO{colour_end}巨鱿拳刃]]></entry>
+    <entry id="str_monster_skill_octo_guard"><![CDATA[XXXX{colour_start|mygreen}OOOO{colour_end}珊瑚屏障]]></entry>
+    <!-- 蜗牛 -->
+    <entry id="str_monster_skill_snail_slime"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}黏渍]]></entry>
+    <!-- 水母 -->
+    <entry id="str_monster_skill_jellyfish_sting"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}电击]]></entry>
+    <entry id="str_monster_skill_jellyfish_rend"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}盐涩剜刺]]></entry>
+    <!-- 溺亡行尸 -->
+    <entry id="str_monster_skill_bloated_swipe"><![CDATA[XX{colour_start|mynotable}OO{colour_end}{colour_start|mybleed}OOOO{colour_end}溺亡抓扑]]></entry>
+    <entry id="str_monster_skill_explode"><![CDATA[{colour_start|myorg}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}溺者复仇]]></entry>
+    <!-- 巨钳潮蟹 -->
+    <entry id="str_monster_skill_the_pinch"><![CDATA[X{colour_start|mynotable}OOO{colour_end}{colour_start|mybleed}OOO{colour_end}X钳断动脉]]></entry>
+    <entry id="str_monster_skill_pincer_smack"><![CDATA[XX{colour_start|mynotable}OO{colour_end}{colour_start|mybleed}OO{colour_end}XX潮汐拍袭]]></entry>
+    <!-- 微醺怨鬼 -->
+    <entry id="str_monster_skill_maddening_shanty"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}摄心船曲]]></entry>
+    <entry id="str_monster_skill_offkilter_jig"><![CDATA[{colour_start|myorg}OOOO{colour_end}{colour_start|mybleed}OO{colour_end}XX摇曳小曲]]></entry>
+    <!-- 海妖塞壬 -->
+    <entry id="str_monster_skill_siren_song"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}媚惑歌调]]></entry>
+    <entry id="str_monster_skill_conch_summon"><![CDATA[XXXX{colour_start|mygreen}OOOO{colour_end}高潮迭起]]></entry>
+    <entry id="str_monster_skill_conch_horror"><![CDATA[{colour_start|myorg}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}惊骇轰鸣]]></entry>
+    <entry id="str_monster_skill_conch_celldisrupt"><![CDATA[{colour_start|myorg}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}吞噬盛宴]]></entry>
+    <!-- 淹浸船员 -->
+    <entry id="str_monster_skill_all_hands"><![CDATA[{colour_start|mynotable}OOO{colour_end}X{colour_start|mybleed}OOOO{colour_end}紧急集合！]]></entry>
+    <entry id="str_monster_skill_gaffer_hook"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}钩逮上船]]></entry>
+    <entry id="str_monster_skill_captain_shout"><![CDATA[{colour_start|mynotable}OOO{colour_end}X{colour_start|mybleed}OOOO{colour_end}与溺同醉]]></entry>
+    <entry id="str_monster_skill_captain_shout_debuff"><![CDATA[{colour_start|mynotable}OOO{colour_end}X{colour_start|mybleed}OOOO{colour_end}哗变]]></entry>
+    <!-- 淹浸水手 -->
+    <entry id="str_monster_skill_anchor_grapple"><![CDATA[XXX{colour_start|mynotable}O{colour_end}{colour_start|mybleed}O{colour_end}XXX抛锚！]]></entry>
+
+    <!-- 极暗地牢 -->
+    <!-- 飞升教士 -->
+    <entry id="str_monster_skill_brawler_claw_D"><![CDATA[XX{colour_start|mynotable}OO{colour_end}{colour_start|mybleed}OO{colour_end}XX新神祭刺]]></entry>
+    <!-- 飞升女巫 -->
+    <entry id="str_monster_skill_cultist_pull_D"><![CDATA[{colour_start|mynotable}OO{colour_end}XX{colour_start|mybleed}OOOO{colour_end}命运拉扯]]></entry>
+    <entry id="str_monster_skill_cultist_push_D"><![CDATA[XX{colour_start|mynotable}OO{colour_end}{colour_start|mybleed}OOOO{colour_end}命运推搡]]></entry>
+    <entry id="str_monster_skill_cultist_incantation_D"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}命运示现]]></entry>
+    <!-- 狂喜教众 -->
+    <entry id="str_monster_skill_orgiastic_heal"><![CDATA[XXXX{colour_start|mygreen}OOOO{colour_end}血肉相济]]></entry>
+    <entry id="str_monster_skill_orgiastic_guard"><![CDATA[XXXX{colour_start|mygreen}OOOO{colour_end}血肉之墙]]></entry>
+    <!-- 邪教祭司 -->
+    <entry id="str_monster_skill_shrouded_melee"><![CDATA[XX{colour_start|mynotable}OO{colour_end}{colour_start|mybleed}OOOO{colour_end}死亡鞭挞]]></entry>
+    <entry id="str_monster_skill_shrouded_ranged"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}深祭一指]]></entry>
+    <!-- 恶性增生物 -->
+    <entry id="str_monster_skill_totem_maul"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}撕离血肉]]></entry>
+    <entry id="str_monster_skill_totem_stun"><![CDATA[XX{colour_start|mynotable}OO{colour_end}{colour_start|mybleed}OOOO{colour_end}迷乱心灵]]></entry>
+    <!-- 良性增生物 -->
+    <entry id="str_monster_skill_totem_guard"><![CDATA[XXXX{colour_start|mygreen}OOOO{colour_end}宏伟屏障]]></entry>
+    <entry id="str_monster_skill_totem_bolster"><![CDATA[XXXX{colour_start|mygreen}OOOO{colour_end}“鼓动”]]></entry>
+    <entry id="str_monster_skill_totem_heal"><![CDATA[XXXX{colour_start|mygreen}OOOO{colour_end}复生仪式]]></entry>
+    <entry id="str_monster_skill_totem_stressblast"><![CDATA[{colour_start|myorg}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}难耐振颤]]></entry>
+    <!-- 血肉猎犬 -->
+    <entry id="str_monster_skill_errant_bite"><![CDATA[X{colour_start|mynotable}OOO{colour_end}{colour_start|mybleed}OOO{colour_end}X磨咬]]></entry>
+    <entry id="str_monster_skill_errant_nip"><![CDATA[{colour_start|mynotable}OOOO{colour_end}XXX{colour_start|mybleed}O{colour_end}蚕食]]></entry>
+    <entry id="str_monster_skill_errant_pull"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOO{colour_end}X攫捉]]></entry>
+    <!-- 螅肉 -->
+    <entry id="str_monster_skill_errant_spit"><![CDATA[{colour_start|mynotable}OOO{colour_end}XX{colour_start|mybleed}OOO{colour_end}毒痰]]></entry>
+    <entry id="str_monster_skill_errant_cough"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}O{colour_end}XXX剧咳]]></entry>
+    <entry id="str_monster_skill_errant_push"><![CDATA[XX{colour_start|mynotable}OO{colour_end}X{colour_start|mybleed}OOO{colour_end}放逐]]></entry>
+    <!-- 圣堂斗士 & 狙手-->
+    <entry id="str_monster_skill_templar_pinch"><![CDATA[XX{colour_start|mynotable}OO{colour_end}{colour_start|mybleed}OOOO{colour_end}折磨]]></entry>
+    <entry id="str_monster_skill_darkest_eye"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}启示]]></entry>
+    <!-- 圣堂斗士 -->
+    <entry id="str_monster_skill_templar_sting"><![CDATA[X{colour_start|mynotable}OOO{colour_end}{colour_start|mybleed}OO{colour_end}XX蛰刺]]></entry>
+    <entry id="str_monster_skill_templar_slam"><![CDATA[X{colour_start|mynotable}OOO{colour_end}{colour_start|mybleed}OOO{colour_end}X冲撞]]></entry>
+    <!-- 圣堂狙手 -->
+    <entry id="str_monster_skill_templar_aoe"><![CDATA[{colour_start|myorg}OOOO{colour_end}XX{colour_start|mybleed}OO{colour_end}天谴]]></entry>
+    <entry id="str_monster_skill_templar_snipe"><![CDATA[{colour_start|mynotable}OOO{colour_end}XXX{colour_start|mybleed}OO{colour_end}针狙]]></entry>
+    <!-- 抗体 -->
+    <entry id="str_monster_skill_battlecell_bam"><![CDATA[X{colour_start|mynotable}OOO{colour_end}{colour_start|mybleed}OOOO{colour_end}麻醉泌物]]></entry>
+    <!-- 白细胞柄 -->
+    <entry id="str_monster_skill_cell_reconstruct"><![CDATA[XXXX{colour_start|mygreen}OOOO{colour_end}重塑]]></entry>
+    <entry id="str_monster_skill_cell_teleport"><![CDATA[XXXX{colour_start|mygreen}OOOO{colour_end}传送]]></entry>
+    <entry id="str_monster_skill_cell_shuffle"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}错置]]></entry>
+    <!-- 巨噬胞体 -->
+    <entry id="str_monster_skill_beholder_gaze"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}惊悚凝视]]></entry>
+    <entry id="str_monster_skill_beholder_burn"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}消化]]></entry>
+    <entry id="str_monster_skill_beholder_healself"><![CDATA[XXXX{colour_start|mygreen}OOOO{colour_end}再生]]></entry>
+    <entry id="str_monster_skill_beholder_summon"><![CDATA[XXXX{colour_start|mygreen}OOOO{colour_end}召唤]]></entry>
+    <!-- 错乱恐魔 -->
+    <entry id="str_monster_skill_shuffler_eat"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}深深撕裂]]></entry>
+    <entry id="str_monster_skill_shuffler_howl"><![CDATA[{colour_start|myorg}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}崩坏回响]]></entry>
+    <entry id="str_monster_skill_shuffler_shuffle"><![CDATA[{colour_start|myorg}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}错乱动摇]]></entry>
+    <!-- 先祖 -->
+    <entry id="str_monster_skill_summon_perfect"><![CDATA[XXXX{colour_start|mygreen}OOOO{colour_end}完美复刻]]></entry>
+    <entry id="str_monster_skill_summon_mixed"><![CDATA[XXXX{colour_start|mygreen}OOOO{colour_end}零星繁育]]></entry>
+    <entry id="str_monster_skill_summon_flawed"><![CDATA[XXXX{colour_start|mygreen}OOOO{colour_end}偏倚繁育]]></entry>
+    <entry id="str_monster_skill_ancestor_aoe_heal"><![CDATA[XXXXX{colour_start|mygreen}OOO{colour_end}时间令一切复原]]></entry>
+    <entry id="str_monster_skill_ancestor_fuse_two"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}重塑他们]]></entry>
+    <entry id="str_monster_skill_ancestor_fuse_all"><![CDATA[{colour_start|myorg}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}回炉重造]]></entry>
+    <entry id="str_monster_skill_ancestor_contemplate"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}徒劳无益]]></entry>
+    <!-- 瑕疵复制体 -->
+    <entry id="str_monster_skill_flawed_mark"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}无名之选]]></entry>
+    <entry id="str_monster_skill_flawed_reveal"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}彼此同根]]></entry>
+    <!-- 完美复制体 -->
+    <entry id="str_monster_skill_perfect_bloodsteal"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}团聚]]></entry>
+    <entry id="str_monster_skill_perfect_reveal"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}吾等同源]]></entry>    
+    <!-- 孕育之心 -->
+    <entry id="str_monster_skill_pod_emit"><![CDATA[{colour_start|myorg}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}驱散]]></entry>
+    <entry id="str_monster_skill_pod_die"><![CDATA[XXXX{colour_start|mygreen}OOOO{colour_end}飞升]]></entry>
+    <!-- 黑暗之心 -->
+    <entry id="str_monster_skill_kill_pill"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}到汝之造物主身边来]]></entry>
+    <entry id="str_monster_skill_heart_stress"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}知晓真相]]></entry>
+    <entry id="str_monster_skill_heart_pierce"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}贯穿身心]]></entry>
+    <entry id="str_monster_skill_heart_stun"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}血肉消融]]></entry>
+
+    <!-- 破盾者 DLC -->
+    <!-- 眼镜蛇 -->
+    <entry id="str_monster_skill_cobra_spit"><![CDATA[{colour_start|mynotable}OOOO{colour_end}XX{colour_start|mybleed}OO{colour_end}剧毒诡计]]></entry>
+    <entry id="str_monster_skill_cobra_bite"><![CDATA[XX{colour_start|mynotable}OO{colour_end}{colour_start|mybleed}OO{colour_end}XX注入毒液]]></entry>
+    <!-- 响尾蛇 -->
+    <entry id="str_monster_skill_snake_guard"><![CDATA[XXXX{colour_start|mygreen}OOOO{colour_end}响尾警示]]></entry>
+    <entry id="str_monster_skill_snake_bite"><![CDATA[X{colour_start|mynotable}OOO{colour_end}{colour_start|mybleed}OOO{colour_end}X蛇咬]]></entry>
+    <entry id="str_monster_skill_slither_forward"><![CDATA[XX{colour_start|mynotable}OO{colour_end}XXX{colour_start|mybleed}O{colour_end}蛇行]]></entry>
+    <!-- 蝰蛇 -->
+    <entry id="str_monster_skill_snake_head_poison"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}梦蝰之牙]]></entry>
+    <entry id="str_monster_skill_snake_head_stun"><![CDATA[X{colour_start|mynotable}OOO{colour_end}{colour_start|mybleed}OOO{colour_end}X瘫痪之刺]]></entry>
+    <entry id="str_monster_skill_molt"><![CDATA[XXXXX{colour_start|mygreen}OO{colour_end}X蜕皮]]></entry>
+
+    <!-- 猩红庭院 DLC -->
+    <entry id="str_monster_skill_the_hunger_human"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}饥渴]]></entry>
+    <entry id="str_monster_skill_the_hunger_beast"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}饥渴]]></entry>
+    <!-- 乞血者 -->
+    <entry id="str_monster_skill_gather_the_blood"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OO{colour_end}XX采集鲜血]]></entry>
+    <entry id="str_monster_skill_predigestion"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}预先消化]]></entry>
+    <!-- 谄媚者 -->
+    <entry id="str_monster_skill_maddening_whine"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}萦悸嗡鸣]]></entry>
+    <entry id="str_monster_skill_deafening_whine"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}鼎沸嗡鸣]]></entry>
+    <entry id="str_monster_skill_bombing_run"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}轰炸]]></entry>
+    <!-- 守门人 & 男仆 -->
+    <entry id="str_monster_skill_enraging_slight"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}恶意怠慢]]></entry>
+    <entry id="str_monster_skill_elusive_exit"><![CDATA[{colour_start|myorg}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}无声离席]]></entry>
+    <entry id="str_monster_skill_infallible_servant"><![CDATA[XXXX{colour_start|mygreen}OOOO{colour_end}尽心服务]]></entry>
+    <entry id="str_monster_skill_refined_palate"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}精致菜式]]></entry>
+    <entry id="str_monster_skill_choice_cut"><![CDATA[{colour_start|mynotable}OO{colour_end}XX{colour_start|mybleed}OOOO{colour_end}精选切割]]></entry>
+    <entry id="str_monster_skill_gibbering_entourage"><![CDATA[XXXX{colour_start|mygreen}OOOO{colour_end}服伺到家]]></entry>
+    <!-- 骑士 -->
+    <entry id="str_monster_skill_buried_blast"><![CDATA[{colour_start|mynotable}OOOO{colour_end}X{colour_start|mybleed}OOO{colour_end}深埋奇袭]]></entry>
+    <entry id="str_monster_skill_buried_skewer"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}地下叉刺]]></entry>
+    <!-- 绅士 -->
+    <entry id="str_monster_skill_rib_cracker"><![CDATA[XX{colour_start|mynotable}OO{colour_end}{colour_start|mybleed}OO{colour_end}XX枪击软肋]]></entry>
+    <entry id="str_monster_skill_skewering_repartee"><![CDATA[{colour_start|myorg}OOOO{colour_end}XX{colour_start|mybleed}OO{colour_end}长刺回击]]></entry>
+    <entry id="str_monster_skill_piercing_foreleg"><![CDATA[{colour_start|myorg}OOOO{colour_end}XX{colour_start|mybleed}OO{colour_end}前腿穿刺]]></entry>
+    <entry id="str_monster_skill_needling_execration"><![CDATA[X{colour_start|mynotable}OOO{colour_end}{colour_start|mybleed}OOO{colour_end}X恶变刺击]]></entry>
+    <!-- 舞女 -->
+    <entry id="str_monster_skill_careless_whispers"><![CDATA[{colour_start|myorg}OOOO{colour_end}X{colour_start|mybleed}OOO{colour_end}无心私语]]></entry>
+    <entry id="str_monster_skill_midnight_minuet"><![CDATA[XXXX{colour_start|mygreen}OOOO{colour_end}午夜舞曲]]></entry>
+    <entry id="str_monster_skill_damsel_in_distress"><![CDATA[XXXX{colour_start|mygreen}OOOO{colour_end}保护小女！]]></entry>
+    <entry id="str_monster_skill_renewed_appetite"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}品位过时]]></entry>
+    <entry id="str_monster_skill_expose_the_vein"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}血管露出]]></entry>
+    <entry id="str_monster_skill_rebuff_slap"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}注意礼仪！]]></entry>
+    <!-- 鳄鱼 -->
+    <entry id="str_monster_skill_angry_hive"><![CDATA[{colour_start|myorg}OOOO{colour_end}X{colour_start|mybleed}OOO{colour_end}腐化虫群]]></entry>
+    <entry id="str_monster_skill_teeth_rake"><![CDATA[{colour_start|mynotable}OOO{colour_end}X{colour_start|mybleed}OOO{colour_end}X撕扯抓咬]]></entry>
+    <entry id="str_monster_skill_submerge"><![CDATA[XXXXX{colour_start|mygreen}OO{colour_end}X潜入泥沼]]></entry>
+    <entry id="str_monster_skill_submerge_nuke"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}凶残猎食]]></entry>
+    <entry id="str_monster_skill_move_from_right"><![CDATA[XXXXXXX{colour_start|mygreen}O{colour_end}蛰伏之惧]]></entry>
+    <entry id="str_monster_skill_move_from_left"><![CDATA[XXXX{colour_start|mygreen}O{colour_end}XXX蛰伏之惧]]></entry>
+    <!-- 男爵 -->
+    <entry id="str_monster_skill_necessary_discipline"><![CDATA[{colour_start|mynotable}OOO{colour_end}X{colour_start|mybleed}OOOO{colour_end}必要的管教]]></entry>
+    <entry id="str_monster_skill_forced_enthusiasm"><![CDATA[XXXX{colour_start|mygreen}OOOO{colour_end}强迫演出]]></entry>
+    <entry id="str_monster_skill_baron_hunger"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}饥渴]]></entry>
+    <entry id="str_monster_skill_intro_change_to_curtain"><![CDATA[XXXX{colour_start|mygreen}OOOO{colour_end}表演开始！]]></entry>
+    <entry id="str_monster_skill_change_to_curtain_1-3"><![CDATA[XXXX{colour_start|mygreen}OOOO{colour_end}第三幕]]></entry>
+    <entry id="str_monster_skill_change_to_curtain_2-3"><![CDATA[XXXX{colour_start|mygreen}OOOO{colour_end}第二幕]]></entry>
+    <entry id="str_monster_skill_crowd_pleaser"><![CDATA[{colour_start|myorg}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}哗众取宠]]></entry>
+    <!-- 子爵 -->
+    <entry id="str_monster_skill_feed_on_emaciated"><![CDATA[XXXX{colour_start|mygreen}OOOO{colour_end}小嘬尝鲜]]></entry>
+    <entry id="str_monster_skill_feed_on_average"><![CDATA[XXXX{colour_start|mygreen}OOOO{colour_end}享用大餐]]></entry>
+    <entry id="str_monster_skill_hungry_eyes"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}虎视眈眈]]></entry>
+    <entry id="str_monster_skill_fine_pairing"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}精制配菜]]></entry>
+    <entry id="str_monster_skill_riposte_attack"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}先用甜点]]></entry>
+    <entry id="str_monster_skill_feed_on_bloated"><![CDATA[XXXX{colour_start|mygreen}OOOO{colour_end}贪婪盛宴]]></entry>
+    <entry id="str_monster_skill_served_rare"><![CDATA[XX{colour_start|mynotable}OO{colour_end}{colour_start|mybleed}OOOO{colour_end}呈以珍馐]]></entry>
+    <!-- 伯爵夫人-1 -->
+    <entry id="str_monster_skill_transform_to_weak"><![CDATA[XXXX{colour_start|mygreen}OOOO{colour_end}两颊绯红]]></entry>
+    <entry id="str_monster_skill_claw_swipe_normal"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}为卿宽衣]]></entry>
+    <entry id="str_monster_skill_pheromonal_delirium"><![CDATA[{colour_start|myorg}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}翩翩摇曳]]></entry>
+    <entry id="str_monster_skill_life_feeds_on_life"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}一封情书]]></entry>
+    <!-- 伯爵夫人-2 -->
+    <entry id="str_monster_skill_fan_flutter"><![CDATA[XXXX{colour_start|mygreen}OOOO{colour_end}短暂的休憩]]></entry>
+    <entry id="str_monster_skill_transform_to_berserk"><![CDATA[{colour_start|myorg}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}情感蜕变]]></entry>
+    <!-- 伯爵夫人-3 -->
+    <entry id="str_monster_skill_clear_the_court"><![CDATA[{colour_start|myorg}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}难堪求婚]]></entry>
+    <entry id="str_monster_skill_transform_to_normal"><![CDATA[XXXX{colour_start|mygreen}OOOO{colour_end}再次求爱]]></entry>
+    <entry id="str_monster_skill_claw_swipe_berserk"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}为卿宽衣]]></entry>
+    <entry id="str_monster_skill_feed_berserk"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}饥渴]]></entry>
+    <entry id="str_monster_skill_be_silent"><![CDATA[{colour_start|myorg}OO{colour_end}XX{colour_start|mybleed}OOOO{colour_end}迷醉之痛]]></entry>
+    <!-- 花园守卫 -->
+    <entry id="str_monster_skill_head_prep"><![CDATA[XXXX{colour_start|mygreen}OOOO{colour_end}超越时间的憎恶]]></entry>
+    <entry id="str_monster_skill_head_spew"><![CDATA[{colour_start|myorg}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}湮灭眩光]]></entry>
+    <!-- 石盾 -->
+    <entry id="str_monster_skill_shield_launch"><![CDATA[XXXX{colour_start|mygreen}OOOO{colour_end}飞向苍穹]]></entry>
+    <entry id="str_monster_skill_shield_smash"><![CDATA[XX{colour_start|mynotable}OO{colour_end}{colour_start|mybleed}OOOO{colour_end}厄运降临]]></entry>    
+    <!-- 血泉之源 -->
+    <entry id="str_monster_skill_blood_rain"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}血祭土壤]]></entry>
+    <!-- 狂信者 -->
+    <entry id="str_monster_skill_sentence_rendered"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}执行裁决]]></entry>
+    <entry id="str_monster_skill_righteous_condemnation"><![CDATA[{colour_start|myorg}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}正义责难]]></entry>
+    <entry id="str_monster_skill_holy_stake"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}神圣钉桩]]></entry>
+    <entry id="str_monster_skill_brand_tainted"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}烙印血裔]]></entry>
+    <entry id="str_monster_skill_beat_down"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}祛除异教]]></entry>
+    <entry id="str_monster_skill_crush_tainted"><![CDATA[{colour_start|myorg}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}正义之怒]]></entry>
+
+    <!-- Color of Madness DLC -->
+    <!-- 冰封工人 -->
+    <entry id="str_monster_skill_xform_to_farmhand"><![CDATA[XXXX{colour_start|mygreen}OOOO{colour_end}土壤解冻]]></entry>
+    <entry id="str_monster_skill_murmurs"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}虚伪哭丧]]></entry>
+    <!-- 鳄鱼 -->
+    <entry id="str_monster_skill_com_angry_hive"><![CDATA[{colour_start|myorg}OOOO{colour_end}X{colour_start|mybleed}OOO{colour_end}腐化虫群]]></entry>
+    <entry id="str_monster_skill_com_teeth_rake"><![CDATA[{colour_start|mynotable}OOO{colour_end}X{colour_start|mybleed}OOO{colour_end}X撕扯抓咬]]></entry>
+    <entry id="str_monster_skill_com_submerge"><![CDATA[XXXXX{colour_start|mygreen}OO{colour_end}X潜入泥沼]]></entry>
+    <entry id="str_monster_skill_com_submerge_nuke"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}凶残猎食]]></entry>
+    <entry id="str_monster_skill_com_move_from_right"><![CDATA[XXXXXXX{colour_start|mygreen}O{colour_end}蛰伏之惧]]></entry>
+    <entry id="str_monster_skill_com_mofrom_righte_from_left"><![CDATA[XXXX{colour_start|mygreen}O{colour_end}XXX蛰伏之惧]]></entry>
+    <!-- 水晶畸变 -->
+    <entry id="str_monster_skill_crystal_ranged_suicide"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}不稳定共振]]></entry>
+    <entry id="str_monster_skill_crystal_suicide"><![CDATA[{colour_start|myorg}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}爆炸毁灭]]></entry>
+    <!-- 农场工人 -->
+    <entry id="str_monster_skill_sowing_seeds"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}播种]]></entry>
+    <entry id="str_monster_skill_pause_from_labour"><![CDATA[XXXX{colour_start|mygreen}OOOO{colour_end}定身]]></entry>
+    <entry id="str_monster_skill_farmer_attack"><![CDATA[XX{colour_start|mynotable}OO{colour_end}{colour_start|mybleed}OOOO{colour_end}不懈劳动]]></entry>
+    <!-- 工头 -->
+    <entry id="str_monster_skill_hasten_sowing"><![CDATA[XXXX{colour_start|mygreen}OOOO{colour_end}搅拌]]></entry>
+    <entry id="str_monster_skill_no_tresspassers"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}不准擅闯]]></entry>
+    <entry id="str_monster_skill_many_hands"><![CDATA[XXXX{colour_start|mygreen}OOOO{colour_end}多方援手]]></entry>
+    <!-- 沉睡者 -->
+    <entry id="str_monster_skill_rend_the_warp"><![CDATA[{colour_start|myorg}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}沉睡者苏醒]]></entry>
+    <entry id="str_monster_skill_the_husking"><![CDATA[{colour_start|myorg}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}沉睡者晃动]]></entry>
+    <!-- 沉睡者之梦 -->
+    <entry id="str_monster_skill_dimensional_gate"><![CDATA[XXXX{colour_start|mygreen}OOOO{colour_end}超越时空]]></entry>
+    <!-- 磨坊主 -->
+    <entry id="str_monster_skill_harvest"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}收获]]></entry>
+    <entry id="str_monster_skill_winters_breath"><![CDATA[XXXX{colour_start|mygreen}OOOO{colour_end}冬天气息]]></entry>
+    <entry id="str_monster_skill_grind_the_grist"><![CDATA[{colour_start|myorg}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}收割]]></entry>
+    <entry id="str_monster_skill_sadness"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}不朽真情]]></entry>
+    <entry id="str_monster_skill_summon_scarecrow"><![CDATA[XXXX{colour_start|mygreen}OOOO{colour_end}主人召唤]]></entry>
+    <entry id="str_monster_skill_summon_farmers"><![CDATA[XXXX{colour_start|mygreen}OOOO{colour_end}主人召唤]]></entry>
+    <entry id="str_monster_skill_summon_revenant"><![CDATA[XXXX{colour_start|mygreen}OOOO{colour_end}主人召唤]]></entry>
+    <!-- 犁马 -->
+    <entry id="str_monster_skill_trample"><![CDATA[{colour_start|myorg}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}践踏]]></entry>
+    <entry id="str_monster_skill_rearing_stomp"><![CDATA[XX{colour_start|mynotable}OO{colour_end}{colour_start|mybleed}OOOO{colour_end}蹄踢]]></entry>
+    <entry id="str_monster_skill_paw_ground"><![CDATA[XXXX{colour_start|mygreen}OOOO{colour_end}利爪刨地]]></entry>
+    <entry id="str_monster_skill_scream"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}野兽怒吼]]></entry>
+    <!-- 沉睡使者 -->
+    <entry id="str_monster_skill_nothing_is_right"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}扭曲现实]]></entry>
+    <!-- 稻草人 -->
+    <entry id="str_monster_skill_the_wonders"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}难忘的启示]]></entry>
+    <entry id="str_monster_skill_insistent_grasp"><![CDATA[XX{colour_start|mynotable}OO{colour_end}{colour_start|mybleed}OOOO{colour_end}打谷]]></entry>
+    <entry id="str_monster_skill_root_down"><![CDATA[{colour_start|mynotable}OOO{colour_end}X{colour_start|mybleed}OOOO{colour_end}根深蒂固]]></entry>
+    <entry id="str_monster_skill_ashen_breeze"><![CDATA[XXXX{colour_start|mygreen}OOOOɭ{colour_end}生长碎片]]></entry>
+    <!-- 创伤畸变 -->
+    <entry id="str_monster_skill_black_seed_suicide"><![CDATA[{colour_start|myorg}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}永恒之花]]></entry>
+    <!-- 短暂畸变 -->
+    <entry id="str_monster_skill_purple_seed_suicide"><![CDATA[{colour_start|myorg}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}永恒之花]]></entry>
+    <!-- 不稳定畸变 -->
+    <entry id="str_monster_skill_red_seed_suicide"><![CDATA[{colour_start|myorg}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}永恒之花]]></entry>
+    <!-- 瘟疫畸变 -->
+    <entry id="str_monster_skill_yellow_seed_suicide"><![CDATA[{colour_start|myorg}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}永恒之花]]></entry>
+    <!-- 破裂水晶怪 -->
+    <entry id="str_monster_skill_spawn_sprout"><![CDATA[XXXX{colour_start|mygreen}OOOO{colour_end}卑微集聚]]></entry>
+    <entry id="str_monster_skill_initial_sprouts"><![CDATA[XXXX{colour_start|mygreen}OOOO{colour_end}绝望种子]]></entry>
+    <entry id="str_monster_skill_grow_seed_yellow"><![CDATA[XXXX{colour_start|mygreen}OOOO{colour_end}不断膨胀]]></entry>
+    <entry id="str_monster_skill_grow_seed_red"><![CDATA[XXXX{colour_start|mygreen}OOOO{colour_end}不断膨胀]]></entry>
+    <entry id="str_monster_skill_grow_seed_black"><![CDATA[XXXX{colour_start|mygreen}OOOO{colour_end}不断膨胀]]></entry>
+    <entry id="str_monster_skill_grow_seed_purple"><![CDATA[XXXX{colour_start|mygreen}OOOO{colour_end}不断膨胀]]></entry>
+    <entry id="str_monster_skill_grow_seed_grey"><![CDATA[XXXX{colour_start|mygreen}OOOO{colour_end}不断膨胀]]></entry>
+    <entry id="str_monster_skill_slow_the_sands"><![CDATA[{colour_start|myorg}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}减慢时光]]></entry>
+    <entry id="str_monster_skill_xform_to_galaxy"><![CDATA[XXXX{colour_start|mygreen}OOOO{colour_end}嘈杂银河]]></entry>
+    <entry id="str_monster_skill_sprout_to_seedling_grey"><![CDATA[XXXX{colour_start|mygreen}OOOO{colour_end}污染痕迹]]></entry>
+    <entry id="str_monster_skill_sprout_to_seedling_red"><![CDATA[XXXX{colour_start|mygreen}OOOO{colour_end}污染痕迹]]></entry>
+    <entry id="str_monster_skill_sprout_to_seedling_black"><![CDATA[XXXX{colour_start|mygreen}OOOO{colour_end}污染痕迹]]></entry>
+    <entry id="str_monster_skill_sprout_to_seedling_purple"><![CDATA[XXXX{colour_start|mygreen}OOOO{colour_end}污染痕迹]]></entry>
+    <entry id="str_monster_skill_sprout_to_seedling_yellow"><![CDATA[XXXX{colour_start|mygreen}OOOO{colour_end}污染痕迹]]></entry>
+    <!-- 星空怪 -->
+    <entry id="str_monster_skill_phase_gnaw"><![CDATA[XX{colour_start|mynotable}OO{colour_end}{colour_start|mybleed}OOOO{colour_end}跨时空撕咬]]></entry>
+    <entry id="str_monster_skill_consume_self"><![CDATA[{colour_start|myorg}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}重返星空]]></entry>
+    <entry id="str_monster_skill_tainting_touch"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}夺命一击]]></entry>
+    <entry id="str_monster_skill_emit_globule_stun"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}麻痹碎片]]></entry>
+    <entry id="str_monster_skill_emit_globule_debuff"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}虚弱碎片]]></entry>
+    <entry id="str_monster_skill_emit_globule_combatnerf"><![CDATA[{colour_start|mynotable}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}刺穿碎片]]></entry>
+    <entry id="str_monster_skill_consume_self_once"><![CDATA[{colour_start|myorg}OOOO{colour_end}{colour_start|mybleed}OOOO{colour_end}重返星空]]></entry>
+
+  </language>
+
+
+</root>

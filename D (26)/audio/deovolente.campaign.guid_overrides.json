@@ -1,0 +1,49 @@
+{
+    "event_guid_overrides":
+    [
+        {"event_id": "event:/char/ally/deovolente_deovolente_etherealness_a_etherealness_a",      "guid_override":"{8ba5005f-f179-4946-b6fd-117e541586d0}"},
+        {"event_id": "event:/char/ally/deovolente_deovolente_etherealness_a_miss_etherealness_a", "guid_override":"{8ba5005f-f179-4946-b6fd-117e541586d0}"},
+		{"event_id": "event:/char/ally/deovolente_deovolente_etherealness_a_etherealness_c",      "guid_override":"{8ba5005f-f179-4946-b6fd-117e541586d0}"},
+        {"event_id": "event:/char/ally/deovolente_deovolente_etherealness_a_miss_etherealness_c", "guid_override":"{8ba5005f-f179-4946-b6fd-117e541586d0}"},
+		
+        {"event_id": "event:/char/ally/deovolente_deovolente_etherealness_b_etherealness_b",      "guid_override":"{5ff1537b-aa1a-4b9f-8dea-2695a4ec806d}"},
+        {"event_id": "event:/char/ally/deovolente_deovolente_etherealness_b_miss_etherealness_b", "guid_override":"{5ff1537b-aa1a-4b9f-8dea-2695a4ec806d}"},
+		
+        {"event_id": "event:/char/ally/deovolente_deovolente_dusk_etherealness_b",       "guid_override":"{b2b6fe4d-91bd-4a3f-bf36-dc585e373cee}"},
+        {"event_id": "event:/char/ally/deovolente_deovolente_dusk_miss_etherealness_b",  "guid_override":"{e558af90-e1ad-4bb0-a1e4-bdf626b88b54}"},
+		
+        {"event_id": "event:/char/ally/deovolente_deovolente_nightfall_etherealness_b",       "guid_override":"{00ad2d23-e1b1-436f-a1f6-278ba2ef8519}"},
+        {"event_id": "event:/char/ally/deovolente_deovolente_nightfall_miss_etherealness_b",  "guid_override":"{7b2c533a-8d42-4bf0-81f1-f8ce3219e777}"},		
+		
+        {"event_id": "event:/char/ally/deovolente_deovolente_guardian_fiend_etherealness_b",         "guid_override":"{684ad495-6dda-40ce-9e53-07378f39ef1c}"},
+        {"event_id": "event:/char/ally/deovolente_deovolente_guardian_fiend_miss_etherealness_b",    "guid_override":"{684ad495-6dda-40ce-9e53-07378f39ef1c}"},
+		
+        {"event_id": "event:/char/ally/deovolente_deovolente_dawn_etherealness_a",         "guid_override":"{b2b6fe4d-91bd-4a3f-bf36-dc585e373cee}"},
+        {"event_id": "event:/char/ally/deovolente_deovolente_dawn_miss_etherealness_a",    "guid_override":"{e558af90-e1ad-4bb0-a1e4-bdf626b88b54}"},
+        
+		{"event_id": "event:/char/ally/deovolente_deovolente_starfall_etherealness_a",        "guid_override":"{00ad2d23-e1b1-436f-a1f6-278ba2ef8519}"},
+        {"event_id": "event:/char/ally/deovolente_deovolente_starfall_miss_etherealness_a",   "guid_override":"{7b2c533a-8d42-4bf0-81f1-f8ce3219e777}"},
+		
+		{"event_id": "event:/char/ally/deovolente_deovolente_wine_of_arrogance_etherealness_a",        "guid_override":"{7b3e0f6a-66e9-4826-ab12-a745464afd7a}"},
+        {"event_id": "event:/char/ally/deovolente_deovolente_wine_of_arrogance_miss_etherealness_a",   "guid_override":"{34aed302-6efa-486c-9d4b-d7029edacbfc}"},
+		
+		{"event_id": "event:/char/ally/deovolente_deovolente_ephemeral_echo_etherealness_c",        "guid_override":"{b1ee16c6-2a94-47bd-ae65-8b64d6c9e38c}"},
+        {"event_id": "event:/char/ally/deovolente_deovolente_ephemeral_echo_miss_etherealness_c",   "guid_override":"{b6b92bcc-ba84-4c56-a553-ed4aa25a2e3d}"},
+		
+		{"event_id": "event:/char/ally/deovolente_deovolente_riposte1_etherealness_c",        "guid_override":"{b2b6fe4d-91bd-4a3f-bf36-dc585e373cee}"},
+        {"event_id": "event:/char/ally/deovolente_deovolente_riposte1_miss_etherealness_c",   "guid_override":"{e558af90-e1ad-4bb0-a1e4-bdf626b88b54}"},
+		
+		{"event_id": "event:/char/ally/deovolente_deovolente_riposte1_etherealness_a",        "guid_override":"{b2b6fe4d-91bd-4a3f-bf36-dc585e373cee}"},
+        {"event_id": "event:/char/ally/deovolente_deovolente_riposte1_miss_etherealness_a",   "guid_override":"{e558af90-e1ad-4bb0-a1e4-bdf626b88b54}"},
+		
+		{"event_id": "event:/char/ally/deovolente_deovolente_riposte1_etherealness_b",        "guid_override":"{b2b6fe4d-91bd-4a3f-bf36-dc585e373cee}"},
+        {"event_id": "event:/char/ally/deovolente_deovolente_riposte1_miss_etherealness_b",   "guid_override":"{e558af90-e1ad-4bb0-a1e4-bdf626b88b54}"},
+				
+        {"event_id": "event:/vo/town/recruit_deovolente",         "guid_override":"{5ff1537b-aa1a-4b9f-8dea-2695a4ec806d}"},
+        {"event_id": "event:/camp/skill/magical_essence",         "guid_override":"{5ff1537b-aa1a-4b9f-8dea-2695a4ec806d}"},
+        {"event_id": "event:/camp/skill/inner_power",         "guid_override":"{5ff1537b-aa1a-4b9f-8dea-2695a4ec806d}"},
+        {"event_id": "event:/camp/skill/light_the_darkness",         "guid_override":"{5ff1537b-aa1a-4b9f-8dea-2695a4ec806d}"},
+        {"event_id": "event:/camp/skill/arcane_path",         "guid_override":"{5ff1537b-aa1a-4b9f-8dea-2695a4ec806d}"}
+        
+    ]
+}

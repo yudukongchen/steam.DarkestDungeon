@@ -1,0 +1,41 @@
+
+ushiro.sprite.attack_riposte.png
+size: 2048,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+hellion.sprite.iron_swan
+  rotate: true
+  xy: 639, 393
+  size: 216, 702
+  orig: 220, 706
+  offset: 2, 2
+  index: -1
+shadow
+  rotate: false
+  xy: 1354, 758
+  size: 25, 143
+  orig: 49, 161
+  offset: 22, 2
+  index: -1
+ushiro.sprite.attack_claw
+  rotate: false
+  xy: 2, 338
+  size: 635, 563
+  orig: 658, 580
+  offset: 5, 12
+  index: -1
+ushiro.sprite.attack_kneel
+  rotate: false
+  xy: 2, 2
+  size: 507, 334
+  orig: 538, 338
+  offset: 2, 2
+  index: -1
+ushiro.sprite.rake
+  rotate: false
+  xy: 639, 611
+  size: 713, 290
+  orig: 736, 298
+  offset: 4, 4
+  index: -1

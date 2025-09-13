@@ -1,0 +1,128 @@
+resistances: .stun 40% .poison 90% .bleed 90% .disease 100% .move 40% .debuff 20% .death_blow 87% .trap 0%
+
+crit: .effects "Ailuoli On Crit"
+
+weapon: .name "Ailuoli_weapon_0" .atk 0% .dmg 8 14 .crit 5% .spd 5
+weapon: .name "Ailuoli_weapon_1" .atk 0% .dmg 8 16 .crit 6% .spd 5 .upgradeRequirementCode 0
+weapon: .name "Ailuoli_weapon_2" .atk 0% .dmg 10 18 .crit 7% .spd 6 .upgradeRequirementCode 1
+weapon: .name "Ailuoli_weapon_3" .atk 0% .dmg 10 22 .crit 8% .spd 6 .upgradeRequirementCode 2
+weapon: .name "Ailuoli_weapon_4" .atk 0% .dmg 12 24 .crit 9% .spd 7 .upgradeRequirementCode 3
+armour: .name "Ailuoli_armour_0" .def 10% .prot 0 .hp 33 .spd 0
+armour: .name "Ailuoli_armour_1" .def 10% .prot 0 .hp 36 .spd 0 .upgradeRequirementCode 0
+armour: .name "Ailuoli_armour_2" .def 15% .prot 0 .hp 39 .spd 0 .upgradeRequirementCode 1
+armour: .name "Ailuoli_armour_3" .def 15% .prot 0 .hp 42 .spd 0 .upgradeRequirementCode 2
+armour: .name "Ailuoli_armour_4" .def 20% .prot 0 .hp 45 .spd 0 .upgradeRequirementCode 3
+
+//SK1 SK1_Ailuoli_tooltip1
+combat_skill: .id "Ailuoli_Skill_1" .level 0 .type "melee" .atk 100% .dmg -20% .crit 0% .launch 12 .target ~12 .is_crit_valid True .effect .valid_modes Ailuoli_A
+combat_skill: .id "Ailuoli_Skill_1" .level 1 .type "melee" .atk 105% .dmg -15% .crit 5% .launch 12 .target ~12 .is_crit_valid True .effect .valid_modes Ailuoli_A
+combat_skill: .id "Ailuoli_Skill_1" .level 2 .type "melee" .atk 110% .dmg -10% .crit 10% .launch 12 .target ~12 .is_crit_valid True .effect .valid_modes Ailuoli_A
+combat_skill: .id "Ailuoli_Skill_1" .level 3 .type "melee" .atk 115% .dmg -5% .crit 15% .launch 12 .target ~12 .is_crit_valid True .effect .valid_modes Ailuoli_A
+combat_skill: .id "Ailuoli_Skill_1" .level 4 .type "melee" .atk 120% .dmg 0% .crit 20% .launch 12 .target ~12 .is_crit_valid True .effect .valid_modes Ailuoli_A
+
+combat_skill: .id "Ailuoli_Skill_1" .level 0 .effect .valid_modes Ailuoli_A
+combat_skill: .id "Ailuoli_Skill_1" .level 1 .effect .valid_modes Ailuoli_A
+combat_skill: .id "Ailuoli_Skill_1" .level 2 .effect .valid_modes Ailuoli_A
+combat_skill: .id "Ailuoli_Skill_1" .level 3 .effect .valid_modes Ailuoli_A
+combat_skill: .id "Ailuoli_Skill_1" .level 4 .effect .valid_modes Ailuoli_A
+
+//SK2
+combat_skill: .id "Ailuoli_Skill_2" .level 0 .type "ranged" .atk 90% .dmg -60% .crit 5% .launch 123 .target ~1234 .is_crit_valid True .effect "Ailuoli Daze CD" "Ailuoli Dis Daze" "Ailuoli SK2 Heal 1" .valid_modes Ailuoli_A
+combat_skill: .id "Ailuoli_Skill_2" .level 1 .type "ranged" .atk 95% .dmg -60% .crit 10% .launch 123 .target ~1234 .is_crit_valid True .effect "Ailuoli Daze CD" "Ailuoli Dis Daze" "Ailuoli SK2 Heal 2" .valid_modes Ailuoli_A
+combat_skill: .id "Ailuoli_Skill_2" .level 2 .type "ranged" .atk 100% .dmg -60% .crit 15% .launch 123 .target ~1234 .is_crit_valid True .effect "Ailuoli Daze CD" "Ailuoli Dis Daze" "Ailuoli SK2 Heal 3" .valid_modes Ailuoli_A
+combat_skill: .id "Ailuoli_Skill_2" .level 3 .type "ranged" .atk 105% .dmg -60% .crit 20% .launch 123 .target ~1234 .is_crit_valid True .effect "Ailuoli Daze CD" "Ailuoli Dis Daze" "Ailuoli SK2 Heal 4" .valid_modes Ailuoli_A
+combat_skill: .id "Ailuoli_Skill_2" .level 4 .type "ranged" .atk 110% .dmg -60% .crit 25% .launch 123 .target ~1234 .is_crit_valid True .effect "Ailuoli Daze CD" "Ailuoli Dis Daze" "Ailuoli SK2 Heal 5" .valid_modes Ailuoli_A
+
+combat_skill: .id "Ailuoli_Skill_2" .level 0 .effect "SK2_Ailuoli_tooltip2" "SK2_Ailuoli_tooltip1" .valid_modes Ailuoli_A
+combat_skill: .id "Ailuoli_Skill_2" .level 1 .effect "SK2_Ailuoli_tooltip2" "SK2_Ailuoli_tooltip1_1" .valid_modes Ailuoli_A
+combat_skill: .id "Ailuoli_Skill_2" .level 2 .effect "SK2_Ailuoli_tooltip2" "SK2_Ailuoli_tooltip1_2" .valid_modes Ailuoli_A
+combat_skill: .id "Ailuoli_Skill_2" .level 3 .effect "SK2_Ailuoli_tooltip2" "SK2_Ailuoli_tooltip1_3" .valid_modes Ailuoli_A
+combat_skill: .id "Ailuoli_Skill_2" .level 4 .effect "SK2_Ailuoli_tooltip2" "SK2_Ailuoli_tooltip1_4" .valid_modes Ailuoli_A
+
+//SK3
+combat_skill: .id "Ailuoli_Skill_3" .level 0 .type "ranged" .atk 90% .dmg -70% .crit 0% .launch 123 .target ~1234 .is_crit_valid True .effect "Ailuoli Bleed CD" "Ailuoli Dis Bleed" "Ailuoli SK3Stun 1" .valid_modes Ailuoli_A
+combat_skill: .id "Ailuoli_Skill_3" .level 1 .type "ranged" .atk 95% .dmg -65% .crit 0% .launch 123 .target ~1234 .is_crit_valid True .effect "Ailuoli Bleed CD" "Ailuoli Dis Bleed" "Ailuoli SK3Stun 2" .valid_modes Ailuoli_A
+combat_skill: .id "Ailuoli_Skill_3" .level 2 .type "ranged" .atk 100% .dmg -60% .crit 0% .launch 123 .target ~1234 .is_crit_valid True .effect "Ailuoli Bleed CD" "Ailuoli Dis Bleed" "Ailuoli SK3Stun 3" .valid_modes Ailuoli_A
+combat_skill: .id "Ailuoli_Skill_3" .level 3 .type "ranged" .atk 105% .dmg -55% .crit 0% .launch 123 .target ~1234 .is_crit_valid True .effect "Ailuoli Bleed CD" "Ailuoli Dis Bleed" "Ailuoli SK3Stun 4" .valid_modes Ailuoli_A
+combat_skill: .id "Ailuoli_Skill_3" .level 4 .type "ranged" .atk 110% .dmg -50% .crit 0% .launch 123 .target ~1234 .is_crit_valid True .effect "Ailuoli Bleed CD" "Ailuoli Dis Bleed" "Ailuoli SK3Stun 5" .valid_modes Ailuoli_A
+
+combat_skill: .id "Ailuoli_Skill_3" .level 0 .effect "SK3_Ailuoli_tooltip1" "SK3_Ailuoli_tooltip2" .valid_modes Ailuoli_A
+combat_skill: .id "Ailuoli_Skill_3" .level 1 .effect "SK3_Ailuoli_tooltip1" "SK3_Ailuoli_tooltip2_1" .valid_modes Ailuoli_A
+combat_skill: .id "Ailuoli_Skill_3" .level 2 .effect "SK3_Ailuoli_tooltip1" "SK3_Ailuoli_tooltip2_2" .valid_modes Ailuoli_A
+combat_skill: .id "Ailuoli_Skill_3" .level 3 .effect "SK3_Ailuoli_tooltip1" "SK3_Ailuoli_tooltip2_3" .valid_modes Ailuoli_A
+combat_skill: .id "Ailuoli_Skill_3" .level 4 .effect "SK3_Ailuoli_tooltip1" "SK3_Ailuoli_tooltip2_4" .valid_modes Ailuoli_A
+
+//SK4
+combat_skill: .id "Ailuoli_Skill_4" .level 0 .launch 1234 .target @1234 .self_target_valid false .is_crit_valid True .per_battle_limit 3 .effect "Ailuoli SK4 NODisease" "Ailuoli_CureVampire" "Ailuoli_HasVampire" "Ailuoli SK4 Buff 1" .valid_modes Ailuoli_A
+combat_skill: .id "Ailuoli_Skill_4" .level 1 .launch 1234 .target @1234 .self_target_valid false .is_crit_valid True .per_battle_limit 3 .effect "Ailuoli SK4 NODisease" "Ailuoli_CureVampire" "Ailuoli_HasVampire" "Ailuoli SK4 Buff 2" .valid_modes Ailuoli_A
+combat_skill: .id "Ailuoli_Skill_4" .level 2 .launch 1234 .target @1234 .self_target_valid false .is_crit_valid True .per_battle_limit 3 .effect "Ailuoli SK4 NODisease" "Ailuoli_CureVampire" "Ailuoli_HasVampire" "Ailuoli SK4 Buff 3" "Ailuoli SK4 Heal" .valid_modes Ailuoli_A
+
+combat_skill: .id "Ailuoli_Skill_4" .level 0 .effect "SK4_Ailuoli_tooltip1" "SK4_Ailuoli_tooltip2" "SK4_Ailuoli_tooltip3" "SK4_Ailuoli_tooltip5_1" "SK4_Ailuoli_tooltip5_2" .valid_modes Ailuoli_A
+combat_skill: .id "Ailuoli_Skill_4" .level 1 .effect "SK4_Ailuoli_tooltip1" "SK4_Ailuoli_tooltip2_1" "SK4_Ailuoli_tooltip3" "SK4_Ailuoli_tooltip5_1" "SK4_Ailuoli_tooltip5_2" .valid_modes Ailuoli_A
+combat_skill: .id "Ailuoli_Skill_4" .level 2 .effect "SK4_Ailuoli_tooltip4" "SK4_Ailuoli_tooltip5" "SK4_Ailuoli_tooltip2_2" "SK4_Ailuoli_tooltip3" "SK4_Ailuoli_tooltip5_1" "SK4_Ailuoli_tooltip5_2"  .valid_modes Ailuoli_A
+
+//SK5
+combat_skill: .id "Ailuoli_Skill_5" .level 0 .type "ranged" .atk 100% .dmg -100% .crit 0% .launch 1234 .target 1234 .is_crit_valid false .effect "Ailuoli Poison CD" "Ailuoli Dis Poison" "Ailuoli SK5 DeBuff" "Ailuoli TrueDamage" .valid_modes Ailuoli_A
+combat_skill: .id "Ailuoli_Skill_5" .level 1 .type "ranged" .atk 100% .dmg -100% .crit 0% .launch 1234 .target 1234 .is_crit_valid false .effect "Ailuoli Poison CD" "Ailuoli Dis Poison" "Ailuoli SK5 DeBuff" "Ailuoli TrueDamage" .valid_modes Ailuoli_A
+combat_skill: .id "Ailuoli_Skill_5" .level 2 .type "ranged" .atk 100% .dmg -100% .crit 0% .launch 1234 .target 1234 .is_crit_valid false .effect "Ailuoli Poison CD" "Ailuoli Dis Poison" "Ailuoli SK5 DeBuff" "Ailuoli TrueDamage" .valid_modes Ailuoli_A
+combat_skill: .id "Ailuoli_Skill_5" .level 3 .type "ranged" .atk 100% .dmg -100% .crit 0% .launch 1234 .target 1234 .is_crit_valid false .effect "Ailuoli Poison CD" "Ailuoli Dis Poison" "Ailuoli SK5 DeBuff" "Ailuoli TrueDamage" .valid_modes Ailuoli_A
+combat_skill: .id "Ailuoli_Skill_5" .level 4 .type "ranged" .atk 100% .dmg -100% .crit 0% .launch 1234 .target 1234 .is_crit_valid false .effect "Ailuoli Poison CD" "Ailuoli Dis Poison" "Ailuoli SK5 DeBuff" "Ailuoli TrueDamage" .valid_modes Ailuoli_A
+
+combat_skill: .id "Ailuoli_Skill_5" .level 0 .effect "SK5_Ailuoli_tooltip1" "SK5_Ailuoli_tooltip2" "SK5_Ailuoli_tooltip3" "SK5_Ailuoli_tooltip4" .valid_modes Ailuoli_A
+combat_skill: .id "Ailuoli_Skill_5" .level 1 .effect "SK5_Ailuoli_tooltip1" "SK5_Ailuoli_tooltip2" "SK5_Ailuoli_tooltip3" "SK5_Ailuoli_tooltip4" .valid_modes Ailuoli_A
+combat_skill: .id "Ailuoli_Skill_5" .level 2 .effect "SK5_Ailuoli_tooltip1" "SK5_Ailuoli_tooltip2" "SK5_Ailuoli_tooltip3" "SK5_Ailuoli_tooltip4" .valid_modes Ailuoli_A
+combat_skill: .id "Ailuoli_Skill_5" .level 3 .effect "SK5_Ailuoli_tooltip1" "SK5_Ailuoli_tooltip2" "SK5_Ailuoli_tooltip3" "SK5_Ailuoli_tooltip4" .valid_modes Ailuoli_A
+combat_skill: .id "Ailuoli_Skill_5" .level 4 .effect "SK5_Ailuoli_tooltip1" "SK5_Ailuoli_tooltip2" "SK5_Ailuoli_tooltip3" "SK5_Ailuoli_tooltip4" .valid_modes Ailuoli_A
+
+//SK6
+combat_skill: .id "Ailuoli_Skill_6" .level 0 .launch 1234 .target @ .move 0 3 .is_crit_valid True .effect "Ailuoli Tag CD" "Ailuoli Dis Tag" "Ailuoli Mode B" "Ailuoli SK6 HealStress" "Ailuoli SK6 Riposte 1" "Ailuoli SK6 Buff 1" "Ailuoli SK6 NOTurn" .valid_modes Ailuoli_A
+combat_skill: .id "Ailuoli_Skill_6" .level 0 .effect "Ailuoli Summon A" "Ailuoli ADNOTurnA" "Ailuoli ADNOTurnB" "Ailuoli ADNOTurnC" "Ailuoli_HasQuirk B1" .valid_modes Ailuoli_A
+combat_skill: .id "Ailuoli_Skill_6" .level 0 .effect "SK6_Ailuoli_tooltip1" "SK6_Ailuoli_tooltip2" "SK6_Ailuoli_tooltip3" "SK6_Ailuoli_tooltip4" "SK6_Ailuoli_tooltip5" .valid_modes Ailuoli_A
+
+//SK7
+combat_skill: .id "Ailuoli_Skill_7" .level 0 .type "melee" .atk 200% .dmg 10% .crit 50% .launch 1234 .target ~1234 .is_crit_valid True .ignore_protection true .ignore_guard true .effect "Ailuoli Uncontrol" .valid_modes Ailuoli_B
+combat_skill: .id "Ailuoli_Skill_7" .level 1 .type "melee" .atk 200% .dmg 15% .crit 50% .launch 1234 .target ~1234 .is_crit_valid True .ignore_protection true .ignore_guard true .effect "Ailuoli Uncontrol" .valid_modes Ailuoli_B
+combat_skill: .id "Ailuoli_Skill_7" .level 2 .type "melee" .atk 200% .dmg 20% .crit 50% .launch 1234 .target ~1234 .is_crit_valid True .ignore_protection true .ignore_guard true .effect "Ailuoli Uncontrol" .valid_modes Ailuoli_B
+combat_skill: .id "Ailuoli_Skill_7" .level 3 .type "melee" .atk 200% .dmg 25% .crit 50% .launch 1234 .target ~1234 .is_crit_valid True .ignore_protection true .ignore_guard true .effect "Ailuoli Uncontrol" .valid_modes Ailuoli_B
+combat_skill: .id "Ailuoli_Skill_7" .level 4 .type "melee" .atk 200% .dmg 30% .crit 50% .launch 1234 .target ~1234 .is_crit_valid True .ignore_protection true .ignore_guard true .effect "Ailuoli Uncontrol" .valid_modes Ailuoli_B
+
+combat_skill: .id "Ailuoli_Skill_7" .level 0 .effect .valid_modes Ailuoli_B
+combat_skill: .id "Ailuoli_Skill_7" .level 1 .effect .valid_modes Ailuoli_B
+combat_skill: .id "Ailuoli_Skill_7" .level 2 .effect .valid_modes Ailuoli_B
+combat_skill: .id "Ailuoli_Skill_7" .level 3 .effect .valid_modes Ailuoli_B
+combat_skill: .id "Ailuoli_Skill_7" .level 4 .effect .valid_modes Ailuoli_B
+
+//Rip
+riposte_skill: .id "riposte1" .level 0 .type "melee" .atk 90% .dmg -40% .crit 10% .launch 1234 .target 1234 .is_crit_valid True .effect
+
+combat_move_skill: .id "move" .level 0 .type "move" .move 2 2 .launch 4321 .effect "Ailuoli Mode A" "Ailuoli_HasQuirk1" "Ailuoli_HasQuirk2"
+
+activity_modifier: .override_valid_activity_ids bar gambling meditation treatment disease_treatment
+
+mode: .id Ailuoli_A .is_raid_default true .battle_complete_combat_skill_id move
+mode: .id Ailuoli_B .battle_complete_combat_skill_id move
+mode: .id Ailuoli_C .battle_complete_combat_skill_id move
+
+mode: .id tooltip
+
+tag: .id "light"
+tag: .id "non-religious"
+tag: .id "outsiders_bonfire"
+
+//extra_battle_loot: .code "Ailuoli_Bing" .count 1
+
+//免疫疾病
+//quirk_modifier: .incompatible_class_ids bad_humours creeping_cough hemophilia the_runs wasting_sickness tetanus rabies syphilis stomach_cramp bulimic lethargy spotted_fever vertigo vampiric_spirits ennui the_ague hysterical_blindness scurvy the_worries the_fits tapeworm the_red_plague the_black_plague sky_taint grey_rot
+
+overstressed_modifier: .override_trait_type_ids Ailuoli_Affliction Ailuoli_Virtued .override_trait_type_chances 0.5 0.5
+
+incompatible_party_member: .id Ailuoli_limit .hero_tag Ailuoli
+
+deaths_door: .buffs .recovery_buffs .recovery_heart_attack_buffs 
+//死门触发
+.enter_effects "Ailuoli DeathSteal" .enter_effect_round_cooldown 9999
+
+controlled: .target_rank 4
+id_index: .index 10
+skill_selection: .can_select_combat_skills false .number_of_selected_combat_skills_max 7
+generation: .is_generation_enabled true .number_of_positive_quirks_min 1 .number_of_positive_quirks_max 2 .number_of_negative_quirks_min 1 .number_of_negative_quirks_max 2 .number_of_class_specific_camping_skills 0 .number_of_random_combat_skills 7 .number_of_cards_in_deck 6 .card_chance 1.0

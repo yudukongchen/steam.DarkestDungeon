@@ -1,0 +1,25 @@
+commonfx: .deathfx death_medium
+
+weapon: .name "redlotus_weapon_0" .icon "eqp_weapon_0.png"
+weapon: .name "redlotus_weapon_1" .icon "eqp_weapon_1.png"
+weapon: .name "redlotus_weapon_2" .icon "eqp_weapon_2.png"
+weapon: .name "redlotus_weapon_3" .icon "eqp_weapon_3.png"
+weapon: .name "redlotus_weapon_4" .icon "eqp_weapon_4.png"
+
+armour: .name "redlotus_armour_0" .icon "eqp_armour_0.png"
+armour: .name "redlotus_armour_1" .icon "eqp_armour_1.png"
+armour: .name "redlotus_armour_2" .icon "eqp_armour_2.png"
+armour: .name "redlotus_armour_3" .icon "eqp_armour_3.png"
+armour: .name "redlotus_armour_4" .icon "eqp_armour_4.png"
+
+combat_skill: .id "redlotus_Ranged_1" .icon "1" .anim "attack_strike" .condensed_tooltip_stats true
+combat_skill: .id "redlotus_Ranged_2" .icon "2" .anim "attack_ray" .condensed_tooltip_stats true
+combat_skill: .id "redlotus_Ranged_3" .icon "3" .anim "attack_howl" .condensed_tooltip_stats true
+combat_skill: .id "redlotus_Ranged_4" .icon "4" .anim "attack_soar" .condensed_tooltip_stats true
+combat_skill: .id "redlotus_Ranged_5" .icon "5" .anim "attack_fall" .condensed_tooltip_stats true
+combat_skill: .id "redlotus_Ranged_6" .icon "6" .anim "attack_radiate" .condensed_tooltip_stats true
+combat_skill: .id "redlotus_Ranged_7" .icon "7" .anim "attack_radiate2" .condensed_tooltip_stats true
+
+combat_move_skill: .id "move" .icon "generic_move" .anim "combat"
+
+act_out_display: .attack_friendly_anim "attack_strike" .attack_friendly_fx "attack_strike"

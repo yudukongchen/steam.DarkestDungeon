@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+	<language id="schinese">
+  
+	<entry id="buff_rule_data_tooltip_siphon_life"><![CDATA[{colour_start|healhp}生命虹吸{colour_end}]]></entry>
+	<entry id="buff_rule_data_tooltip_vampiric_embrace"><![CDATA[{colour_start|healhp}吸血缠绕{colour_end}]]></entry>
+	<entry id="buff_rule_data_tooltip_bloodfury"><![CDATA[{colour_start|bleed}血之狂怒{colour_end}]]></entry>
+	<entry id="buff_rule_data_tooltip_riposte1"><![CDATA[{colour_start|riposte}反击{colour_end}]]></entry>
+	<entry id="buff_rule_data_tooltip_obliterate"><![CDATA[{colour_start|bleed}抹杀{colour_end}]]></entry>
+	<entry id="buff_rule_data_tooltip_sanguine_strike"><![CDATA[{colour_start|bleed}赤红之击{colour_end}]]></entry>
+  <entry id="buff_stat_tooltip_damage_received_percent"><![CDATA[%+d%% 承受伤害]]></entry>
+    <entry id="skill_performer_hp_max"><![CDATA[当生命值低于 %d%% 时可用]]></entry>
+    <entry id="skill_performer_hp_min"><![CDATA[当生命值高于 %d%% 时可用]]></entry>
+    <entry id="skill_performer_hp_range"><![CDATA[当生命值在 %d%% 到 %d%% 时可用]]></entry>
+    <entry id="effect_health_damage_format"><![CDATA[-%d生命]]></entry>
+	<entry id="str_inventory_set_title_revenant_trinket_crimson_set"><![CDATA[血色绝望]]></entry>
+	<entry id="str_inventory_title_trinketcc_chains_of_dismay"><![CDATA[沮丧之链]]></entry>
+	<entry id="str_inventory_title_trinketcc_skulls_of_despair"><![CDATA[绝望颅骨]]></entry>
+	<entry id="str_inventory_title_trinketcom_insatiable_reaver"><![CDATA[贪得无厌的掠夺者]]></entry>
+
+  <entry id="buff_stat_tooltip_hp_dot_bleed_duration_percent"><![CDATA[%+d%% {colour_start|bleed}流血{colour_end}持续时间]]></entry>
+	<entry id="buff_stat_tooltip_hp_dot_bleed_amount_percent"><![CDATA[%+d%% {colour_start|bleed}流血{colour_end}伤害]]></entry>
+  
+	</language>
+	
+  
+</root>

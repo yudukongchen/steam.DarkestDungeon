@@ -1,0 +1,309 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+  <language id="schinese">
+  
+    <!-- General Buff Types	-->
+	<entry id="buff_stat_tooltip_ignore_protection"><![CDATA[%+d%% 穿甲]]></entry>
+	<entry id="buff_stat_tooltip_damage_received_percent"><![CDATA[%+d%% 承受伤害]]></entry>
+	<entry id="buff_stat_tooltip_crit_received_chance"><![CDATA[%+d%% 承受暴击率]]></entry>
+	<entry id="buff_stat_tooltip_damage_reflect_percent"><![CDATA[%d%% 伤害反弹]]></entry>
+	<entry id="buff_stat_tooltip_torchlight_burn_percent"><![CDATA[%+d%% 火把燃烧速率]]></entry>
+	
+  <entry id="buff_stat_tooltip_random_target_friendly_chance"><![CDATA[友方技能: 随机目标几率为 %d%%]]></entry>
+	<entry id="buff_stat_tooltip_random_target_attack_chance"><![CDATA[攻击: 随机目标几率为 %d%%]]></entry>
+	
+	<entry id="buff_stat_tooltip_transfer_buff_from_attacker_chance"><![CDATA[%+d%% 受到攻击时吸收{colour_start|buff}增益{colour_end}几率]]></entry>
+  <entry id="buff_stat_tooltip_transfer_debuff_from_attacker_chance"><![CDATA[%+d%% 受到攻击时吸收{colour_start|debuff}减益{colour_end}几率]]></entry>
+	
+	<entry id="buff_stat_tooltip_shard_consume_percent"><![CDATA[%+d%% 支付的星晶碎片]]></entry>
+	<entry id="buff_stat_tooltip_shard_reward_percent"><![CDATA[%+d%% 获得的星晶碎片]]></entry>
+	
+	<entry id="buff_stat_tooltip_ambush_chance"><![CDATA[%+d%% 夜袭几率]]></entry>
+	
+	<!-- Combat Stat Mods -->
+	<entry id="buff_stat_tooltip_combat_stat_multiply_crit_chance"><![CDATA[%+d%% 暴击系数]]></entry>
+	<entry id="buff_stat_tooltip_combat_stat_multiply_speed_rating"><![CDATA[%+d%% 速度系数]]></entry>
+	<entry id="buff_stat_tooltip_combat_stat_multiply_attack_rating"><![CDATA[%+d%% 精准系数]]></entry>
+	<entry id="buff_stat_tooltip_combat_stat_multiply_defense_rating"><![CDATA[%+d%% 闪避系数]]></entry>
+	<entry id="buff_stat_tooltip_combat_stat_multiply_protection_rating"><![CDATA[%+d%% 防御系数]]></entry>
+	
+	<entry id="buff_stat_tooltip_combat_stat_add_max_hp"><![CDATA[%+d 最大生命]]></entry>
+	<entry id="buff_stat_tooltip_combat_stat_add_damage_low"><![CDATA[%+d 伤害]]></entry>
+  <entry id="buff_stat_tooltip_combat_stat_add_damage_high"><![CDATA[%+d 伤害]]></entry>
+	
+	<entry id="buff_stat_tooltip_combat_stat_add_riposte_on_hit_chance"><![CDATA[%+d%% {colour_start|riposte}反击{colour_end}几率 (受到攻击时)]]></entry>
+	<entry id="buff_stat_tooltip_combat_stat_add_riposte_on_miss_chance"><![CDATA[%+d%% {colour_start|riposte}反击{colour_end}几率 (闪避时)]]></entry>
+	
+	<!-- Healing Buffs -->
+	<entry id="buff_stat_tooltip_hp_heal_amount"><![CDATA[%+d 额外生命{colour_start|healhp}治疗{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_hp_heal_amount_hero_skill"><![CDATA[%+d 额外生命{colour_start|healhp}治疗{colour_end}(单体技能)]]></entry>
+	<entry id="buff_stat_tooltip_hp_heal_amount_hero_skill_multi_target"><![CDATA[%+d 额外生命{colour_start|healhp}治疗{colour_end}(范围技能)]]></entry>
+	<entry id="buff_stat_tooltip_hp_heal_amount_eat"><![CDATA[%+d 额外生命{colour_start|healhp}治疗{colour_end}(进食)]]></entry>
+	
+	<entry id="buff_stat_tooltip_hp_heal_percent_hero_skill"><![CDATA[%+d%% 额外生命{colour_start|healhp}治疗{colour_end}系数(单体技能)]]></entry>
+	<entry id="buff_stat_tooltip_hp_heal_percent_hero_skill_multi_target"><![CDATA[%+d%% 额外生命{colour_start|healhp}治疗{colour_end}系数(范围技能)]]></entry>
+	<entry id="buff_stat_tooltip_hp_heal_percent_eat"><![CDATA[%+d%% 额外生命{{colour_start|healhp}治疗{colour_end}系数(进食)]]></entry>
+	
+	<entry id="buff_stat_tooltip_hp_heal_received_percent_hero_skill"><![CDATA[%+d%% 受到 额外生命{colour_start|healhp}治疗{colour_end}系数(单体技能)]]></entry>
+	<entry id="buff_stat_tooltip_hp_heal_received_percent_hero_skill_multi_target"><![CDATA[%+d%% 受到 额外生命{colour_start|healhp}治疗{colour_end}系数(范围技能)]]></entry>
+	<entry id="buff_stat_tooltip_hp_heal_received_percent_monster_skill"><![CDATA[%+d%% 受到 额外生命{colour_start|healhp}治疗{colour_end}系数(敌方技能)]]></entry>
+	<entry id="buff_stat_tooltip_hp_heal_received_percent_eat"><![CDATA[%+d%% 受到 额外生命{colour_start|healhp}治疗{colour_end}系数(进食)]]></entry>
+	
+	<!-- Stress Buffs -->
+  <entry id="buff_stat_tooltip_stress_dmg_percent"><![CDATA[%+d%% 队伍所受{colour_start|stress}压力{colour_end}伤害]]></entry>
+  <entry id="buff_stat_tooltip_stress_heal_percent"><![CDATA[%+d%% {colour_start|stress}减压类{colour_end}技能]]></entry>
+  <entry id="buff_stat_tooltip_stress_dmg_received_percent"><![CDATA[%+d%% 所受{colour_start|stress}压力{colour_end}伤害]]></entry>
+  <entry id="buff_stat_tooltip_stress_heal_received_percent"><![CDATA[%+d%% 所受{colour_start|stress}压力{colour_end}治疗]]></entry>
+  <entry id="buff_stat_tooltip_stress_heal_received_percent_hero_skill"><![CDATA[%+d%% 受到英雄技能的{colour_start|stress}压力{colour_end}治疗]]></entry>
+	
+	<entry id="buff_stat_tooltip_stress_dmg_received_percent_hero_crit"><![CDATA[%+d%% 受到{colour_start|stress}压力{colour_end} (因暴击)]]></entry>
+	<entry id="buff_stat_tooltip_stress_heal_percent_hero_crit"><![CDATA[%+d%% 额外{colour_start|stress}压力{colour_end}治疗 (因暴击)]]></entry>
+	<entry id="buff_stat_tooltip_stress_heal_received_percent_hero_crit"><![CDATA[%+d%% 额外{colour_start|stress}压力{colour_end}治疗 (因暴击)]]></entry>
+	<entry id="buff_stat_tooltip_stress_heal_received_percent_hero_killing_blow"><![CDATA[%+d%% 受到{colour_start|stress}压力{colour_end}治疗 (因击杀)]]></entry>
+	
+  <entry id="buff_stat_tooltip_stress_dmg_received_percent_mode"><![CDATA[%+d%% 变身的{colour_start|stress}压力{colour_end}伤害}]]></entry>
+	<entry id="buff_stat_tooltip_stress_dmg_received_percent_death_blow"><![CDATA[%+d%% {colour_start|stress}压力{colour_end}伤害 (因友方死亡)]]></entry>
+	<entry id="buff_stat_tooltip_stress_dmg_received_percent_control"><![CDATA[%+d%% {colour_start|stress}压力{colour_end}伤害 (因被控制)]]></entry>
+	<entry id="buff_stat_tooltip_stress_dmg_received_percent_quest_fail"><![CDATA[%+d%% {colour_start|stress}压力{colour_end}伤害 (因任务失败)]]></entry>
+	<entry id="buff_stat_tooltip_stress_dmg_received_percent_pass"><![CDATA[%+d%% {colour_start|stress}压力{colour_end}伤害 (因略过回合)]]></entry>
+	<entry id="buff_stat_tooltip_stress_dmg_received_percent_tile"><![CDATA[%+d%% {colour_start|stress}压力{colour_end}伤害 (因步行)]]></entry>
+	<entry id="buff_stat_tooltip_stress_dmg_received_percent_retreat"><![CDATA[%+d%% {colour_start|stress}压力{colour_end}伤害 (因撤退)]]></entry>
+	<entry id="buff_stat_tooltip_stress_dmg_received_percent_town_idle"><![CDATA[%+d%% {colour_start|stress}压力{colour_end}伤害 (闲置于小镇时)]]></entry>
+	
+	<entry id="buff_stat_tooltip_stress_on_miss"><![CDATA[%+d {colour_start|stress}压力{colour_end} (未命中时)]]></entry>
+  <entry id="buff_stat_tooltip_stress_from_idle_in_town"><![CDATA[%+d {colour_start|stress}压力{colour_end} (闲置于小镇时)]]></entry>
+	
+	<!-- Effect Chance/Amount/Duration -->
+	<entry id="buff_stat_tooltip_hp_dot_poison_duration_percent"><![CDATA[%+d%% {colour_start|blight}腐蚀{colour_end}持续时间]]></entry>
+	<entry id="buff_stat_tooltip_hp_dot_poison_duration_received_percent"><![CDATA[%+d%% 所受{colour_start|blight}腐蚀{colour_end}持续时间]]></entry>
+	
+	<entry id="buff_stat_tooltip_hp_dot_poison_amount_percent"><![CDATA[%+d%% {colour_start|blight}腐蚀{colour_end}伤害]]></entry>
+	<entry id="buff_stat_tooltip_hp_dot_poison_amount_received_percent"><![CDATA[%+d%% 所受{colour_start|blight}腐蚀{colour_end}伤害]]></entry>
+	
+	<entry id="buff_stat_tooltip_hp_dot_bleed_duration_percent"><![CDATA[%+d%% {colour_start|bleed}流血{colour_end}持续时间]]></entry>
+	<entry id="buff_stat_tooltip_hp_dot_bleed_duration_received_percent"><![CDATA[%+d%% 所受{colour_start|bleed}流血{colour_end}持续时间]]></entry>
+	
+	<entry id="buff_stat_tooltip_hp_dot_bleed_amount_percent"><![CDATA[%+d%% {colour_start|bleed}流血{colour_end}伤害]]></entry>
+	<entry id="buff_stat_tooltip_hp_dot_bleed_amount_received_percent"><![CDATA[%+d%% 所受{colour_start|bleed}流血{colour_end}伤害]]></entry>
+
+	<entry id="buff_stat_tooltip_stress_dot_amount_percent"><![CDATA[%+d%% {colour_start|stress}惊恐{colour_end}伤害]]></entry>
+	<entry id="buff_stat_tooltip_stress_dot_amount_received_percent"><![CDATA[%+d%% 所受{colour_start|stress}惊恐{colour_end}伤害]]></entry>
+	
+	<entry id="buff_stat_tooltip_stress_dot_duration_percent"><![CDATA[%+d%% {colour_start|stress}惊恐{colour_end}持续时间]]></entry>
+	<entry id="buff_stat_tooltip_stress_dot_duration_received_percent"><![CDATA[%+d%% 所受{colour_start|stress}惊恐{colour_end}持续时间]]></entry>
+	
+	<entry id="buff_stat_tooltip_hp_heal_dot_duration_percent"><![CDATA[%+d%% {colour_start|healhp}愈合{colour_end}持续时间]]></entry>
+	<entry id="buff_stat_tooltip_hp_heal_dot_duration_received_percent"><![CDATA[%+d%% 所受{colour_start|healhp}愈合{colour_end}持续时间]]></entry>
+	
+	<entry id="buff_stat_tooltip_hp_heal_dot_amount_percent"><![CDATA[%+d%% {colour_start|healhp}愈合{colour_end}效果]]></entry>
+	<entry id="buff_stat_tooltip_hp_heal_dot_amount_received_percent"><![CDATA[%+d%% 所受{colour_start|healhp}愈合{colour_end}效果]]></entry>
+  <entry id="buff_stat_tooltip_hp_heal_received_percent_dot"><![CDATA[%+d%% {colour_start|healhp}治疗{colour_end}从{colour_start|healhp}愈合{colour_end}]]></entry>
+	
+	<entry id="buff_stat_tooltip_cure_bleed_received_chance"><![CDATA[%+d%% 所受{colour_start|bleed}流血{colour_end}治愈几率]]></entry>
+	<entry id="buff_stat_tooltip_cure_poison_received_chance"><![CDATA[%+d%% 所受{colour_start|blight}腐蚀{colour_end}治愈几率]]></entry>
+	
+	<entry id="buff_stat_tooltip_cure_bleed_chance"><![CDATA[%+d%% {colour_start|bleed}流血{colour_end}治愈几率]]></entry>
+	<entry id="buff_stat_tooltip_cure_poison_chance"><![CDATA[%+d%% {colour_start|blight}腐蚀{colour_end}治愈几率]]></entry>
+	
+	<entry id="buff_stat_tooltip_guard_duration_percent"><![CDATA[%+d%% {colour_start|guard}守护{colour_end}持续时间]]></entry>
+	<entry id="buff_stat_tooltip_guard_duration_received_percent"><![CDATA[%+d%% 所受{colour_start|guard}守护{colour_end}持续时间]]></entry>
+  
+  <entry id="buff_stat_tooltip_riposte_duration_percent"><![CDATA[%+d%% {colour_start|riposte}反击{colour_end}持续时间]]></entry>
+	
+  <entry id="buff_stat_tooltip_torch_increase_percent"><![CDATA[%+d%% {colour_start|wos_rarity}火炬增加{colour_end}技能]]></entry>
+	<entry id="buff_stat_tooltip_torch_decrease_percent"><![CDATA[%+d%% {colour_start|wos_rarity}火炬减少{colour_end}技能]]></entry>
+	
+	<entry id="buff_stat_tooltip_bleed_chance"><![CDATA[%+d%% {colour_start|bleed}流血{colour_end}技能概率]]></entry>
+	<entry id="buff_stat_tooltip_debuff_chance"><![CDATA[%+d%% {colour_start|debuff}减益{colour_end}技能概率]]></entry>
+	<entry id="buff_stat_tooltip_move_chance"><![CDATA[%+d%% {colour_start|move}位移{colour_end}技能概率]]></entry>
+	<entry id="buff_stat_tooltip_poison_chance"><![CDATA[%+d%% {colour_start|blight}腐蚀{colour_end}技能概率]]></entry>
+	<entry id="buff_stat_tooltip_stun_chance"><![CDATA[%+d%% {colour_start|stun}眩晕{colour_end}技能概率]]></entry>
+	
+	<entry id="buff_stat_tooltip_quirk_tag_evolution_duration"><![CDATA[%+d%% 疾病恶化延迟(例如猩红诅咒)]]></entry>
+	
+	<!-- Buff Rules -->
+	<entry id="buff_rule_tooltip_has_quirk"><![CDATA[%s 如果 %s]]></entry>
+	<entry id="buff_rule_tooltip_has_quirk_false"><![CDATA[%s 如果不是 %s]]></entry>
+	
+	<entry id="buff_rule_tooltip_monster_type_count_min"><![CDATA[%s 对战 %s]]></entry>
+	<entry id="buff_rule_tooltip_monster_type_count_min_false"><![CDATA[%s 对战非 %s]]></entry>
+	
+	<entry id="buff_rule_tooltip_riposte"><![CDATA[{colour_start|riposte}反击{colour_end}: %s]]></entry>
+	<entry id="buff_rule_tooltip_riposte_false"><![CDATA[若不是{colour_start|riposte}反击{colour_end}: %s]]></entry>
+	
+	<entry id="buff_rule_tooltip_is_vampire"><![CDATA[%s (身患腥红诅咒时)]]></entry>
+	<entry id="buff_rule_tooltip_is_vampire_false"><![CDATA[%s (没有身患腥红诅咒时)]]></entry>
+	
+	<entry id="buff_rule_tooltip_has_item_id"><![CDATA[%s, 如果背包有%s]]></entry>
+	<entry id="buff_rule_tooltip_has_item_id_false"><![CDATA[%s, 如果背包没有%s]]></entry>
+  <entry id="buff_rule_tooltip_has_item_type"><![CDATA[%s 如果 %s 在背包中]]></entry>
+  <entry id="buff_rule_tooltip_has_item_type_false"><![CDATA[%s 如果 %s 不在背包中]]></entry>
+	
+	<entry id="buff_rule_tooltip_is_guarded"><![CDATA[%s 被{colour_start|guard}守护{colour_end}时]]></entry>
+	<entry id="buff_rule_tooltip_is_guarded_false"><![CDATA[%s 没有被{colour_start|guard}守护{colour_end}时]]></entry>
+	<entry id="buff_rule_tooltip_is_guarding"><![CDATA[%s {colour_start|guard}守护{colour_end}时]]></entry>
+	<entry id="buff_rule_tooltip_is_guarding_false"><![CDATA[%s 没有{colour_start|guard}守护{colour_end}时]]></entry>
+  <entry id="buff_rule_tooltip_target_is_guarded"><![CDATA[%s 对被{colour_start|guard}守护{colour_end}者]]></entry>
+	<entry id="buff_rule_tooltip_target_is_guarded_false"><![CDATA[%s 对被{colour_start|guard}守护{colour_end}者以外]]></entry>
+	<entry id="buff_rule_tooltip_target_is_guarding"><![CDATA[%s 对{colour_start|guard}守护{colour_end}者]]></entry>
+	<entry id="buff_rule_tooltip_target_is_guarding_false"><![CDATA[%s 对{colour_start|guard}守护{colour_end}者以外]]></entry>
+
+	<entry id="buff_rule_tooltip_afflicted"><![CDATA[%s 如果处于{colour_start|afflicted}折磨{colour_end}]]></entry>
+	<entry id="buff_rule_tooltip_afflicted_false"><![CDATA[%s 如果不处于{colour_start|afflicted}折磨{colour_end}]]></entry>
+  <entry id="buff_rule_tooltip_virtued"><![CDATA[%s 如果处于{colour_start|virtue}美德{colour_end}]]></entry>
+  <entry id="buff_rule_tooltip_virtued_false"><![CDATA[%s 如果不处于{colour_start|virtue}美德{colour_end}]]></entry>
+	
+	<entry id="buff_rule_tooltip_target_hpabove"><![CDATA[{?string1}%s 目标生命高于{?percent1} %d%% 时]]></entry>
+	<entry id="buff_rule_tooltip_target_hpbelow"><![CDATA[{?string1}%s 目标生命低于{?percent1} %d%% 时]]></entry>
+	<entry id="buff_rule_tooltip_attacking_monster_type"><![CDATA[%s，受到%s攻击时]]></entry>
+	<entry id="buff_rule_tooltip_no_trinkets"><![CDATA[不戴任何饰品时 %s]]></entry>
+	
+  <entry id="buff_rule_tooltip_is_stealthed"><![CDATA[%s 当{colour_start|stealth}潜行{colour_end}时]]></entry>
+	<entry id="buff_rule_tooltip_is_stealthed_false"><![CDATA[%s 当不是{colour_start|stealth}潜行{colour_end}时]]></entry>
+	<entry id="buff_rule_tooltip_target_is_stealthed"><![CDATA[%s 对 {colour_start|stealth}潜行{colour_end}]]></entry>
+	<entry id="buff_rule_tooltip_target_is_stealthed_false"><![CDATA[%s 对非{colour_start|stealth}潜行{colour_end}]]></entry>
+  <entry id="buff_stat_tooltip_ignore_stealth"><![CDATA[无视{colour_start|stealth}潜行{colour_end}]]></entry>
+  <entry id="effect_tooltip_steal_stealth"><![CDATA[偷取{colour_start|stealth}潜行{colour_end}]]></entry>
+	
+	<entry id="buff_rule_tooltip_in_room"><![CDATA[%s 在房间时]]></entry>
+	<entry id="buff_rule_tooltip_in_corridor"><![CDATA[%s 在走廊时]]></entry>
+  
+	<entry id="buff_rule_tooltip_actorStatus_false"><![CDATA[%s 对非 %s]]></entry>
+	<entry id="buff_rule_tooltip_monsterStatus_false"><![CDATA[%s 对非 %s]]></entry>
+  <entry id="buff_rule_tooltip_monsterType_false"><![CDATA[%s 对非 %s]]></entry>
+  <entry id="buff_rule_tooltip_at_deaths_door_false"><![CDATA[%s 如果未处于{colour_start|deathdoor}濒死{colour_end}]]></entry>
+	<entry id="buff_rule_tooltip_skill_false"><![CDATA[除了%s: %s]]></entry>
+	<entry id="buff_rule_tooltip_in_dungeon_false"><![CDATA[%s 不在%s时]]></entry>
+	<entry id="buff_rule_tooltip_in_mode_false"><![CDATA[{?string1}%s 不在{?string}%s模式时]]></entry>
+	<entry id="buff_rule_tooltip_is_actor_status_false"><![CDATA[%s 不是%s时]]></entry>
+	
+  <!-- XL Fix -->
+
+  <entry id="buff_stat_tooltip_disable_combat_skill_attribute_stun"><![CDATA[%+d%% 几率眩晕技能被禁用]]></entry>
+  <entry id="buff_stat_tooltip_disable_combat_skill_attribute_poison"><![CDATA[%+d%% 几率腐蚀技能被禁用]]></entry>
+  <entry id="buff_stat_tooltip_disable_combat_skill_attribute_bleed"><![CDATA[%+d%% 几率流血技能被禁用]]></entry>
+  <entry id="buff_stat_tooltip_disable_combat_skill_attribute_buff"><![CDATA[%+d%% 几率增益技能被禁用]]></entry>
+  <entry id="buff_stat_tooltip_disable_combat_skill_attribute_debuff"><![CDATA[%+d%% 几率减益技能被禁用]]></entry>
+  <entry id="buff_stat_tooltip_disable_combat_skill_attribute_move"><![CDATA[%+d%% 几率位移技能被禁用]]></entry>
+  <entry id="buff_stat_tooltip_disable_combat_skill_attribute_tag"><![CDATA[%+d%% 几率标记技能被禁用]]></entry>
+  <entry id="buff_stat_tooltip_disable_combat_skill_attribute_stress"><![CDATA[%+d%% 几率压力技能被禁用]]></entry>
+  <entry id="buff_stat_tooltip_disable_combat_skill_attribute_stressheal"><![CDATA[%+d%% 几率压力治疗技能被禁用]]></entry>
+	
+	<entry id="buff_rule_data_tooltip_vomit"><![CDATA[腐蚀]]></entry>
+  <entry id="buff_rule_data_tooltip_heroic_end"><![CDATA[谢幕]]></entry>
+
+  <entry id="trinket_rarity_choportal"><![CDATA[宇宙]]></entry>
+  <entry id="trinket_rarity_sakura"><![CDATA[太阳]]></entry>
+	<entry id="str_inventory_title_trinketchogex_portal_trophy_1"><![CDATA[狂怒印记]]></entry>
+	<entry id="str_inventory_title_trinketchogex_portal_trophy_3"><![CDATA[天灾印记]]></entry>
+	<entry id="str_inventory_title_trinketcho_portal_umbra"><![CDATA[腐败印记]]></entry>
+  <entry id="effect_tooltip_cure_bleed"><![CDATA[治愈{colour_start|bleed}流血{colour_end}]]></entry>
+	<entry id="effect_tooltip_cure_poison"><![CDATA[治愈{colour_start|poison}腐蚀{colour_end}]]></entry>
+	<entry id="effect_tooltip_cure_disease"><![CDATA[治愈{colour_start|disease}疾病{colour_end}]]></entry>
+  
+  <entry id="buff_stat_tooltip_resistance_poison"><![CDATA[%+d%%{colour_start|blight}腐蚀{colour_end}抗性]]></entry>
+  <entry id="buff_stat_tooltip_resistance_blight"><![CDATA[%+d%%{colour_start|blight}腐蚀{colour_end}抗性]]></entry>
+  
+  <entry id="buff_stat_tooltip_hp_dot_stress_amount_received_percent"><![CDATA[+%d%% 受到惊恐效果]]></entry>
+  <entry id="buff_stat_tooltip_hp_dot_stress_amount_percent"><![CDATA[+%d%% 惊恐效果]]></entry>
+  
+  <entry id="buff_rule_data_tooltip_torch"><![CDATA[火把]]></entry>
+  
+  <entry id="skill_performer_hp_max"><![CDATA[当生命值低于 %d%% 时可用]]></entry>
+  <entry id="skill_performer_hp_min"><![CDATA[当生命值高于 %d%% 时可用]]></entry>
+  <entry id="skill_performer_hp_range"><![CDATA[当生命值在 %d%% 到 %d%% 时可用]]></entry>
+  <entry id="buff_rule_tooltip_actor_base_class"><![CDATA[%s 对 %s]]></entry>
+  <entry id="tray_icon_tooltip_hp_heal_dot_format"><![CDATA[%d 回复下次行动(持续%d回合)]]></entry>
+  <entry id="effect_tooltip_steal_hp_dot_heal"><![CDATA[偷取{colour_start|healhp}愈合{colour_end}]]></entry>
+
+  <entry id="buff_rule_data_tooltip_defense"><![CDATA[{colour_start|buff}防御{colour_end}]]></entry>
+	<entry id="buff_rule_data_tooltip_offense"><![CDATA[{colour_start|stun}触怒{colour_end}]]></entry>
+  
+  <entry id="buff_stat_tooltip_upgrade_discount_combat_skill"><![CDATA[%+d%% 战斗技能升级花费]]></entry>
+  <entry id="buff_stat_tooltip_upgrade_discount_camping_skill"><![CDATA[%+d%% 营地技能升级花费]]></entry>
+  <entry id="effect_tooltip_clear_stress_dot"><![CDATA[清除{colour_start|stress}惊恐{colour_end}]]></entry>
+  <entry id="buff_rule_data_tooltip_corpse"><![CDATA[尸骸]]></entry>
+  <entry id="tray_icon_tooltip_shuffle_dot_format"><![CDATA[扰乱 (%d 每回合)]]></entry>
+
+  <entry id="effect_tooltip_immobilize"><![CDATA[{colour_start|move}固定{colour_end}]]></entry>
+  <entry id="effect_tooltip_target_enemy_group_debuff"><![CDATA[{colour_start|debuff}减益敌方全体: {colour_end}]]></entry>
+
+   
+  <entry id="str_inventory_set_title_revenant_trinket_crimson_set"><![CDATA[血色绝望]]></entry>
+  <entry id="str_quirk_name_bloodletter"><![CDATA[嗜血狂魔]]></entry>
+     <entry id="buff_rule_data_tooltip_vampire"><![CDATA[血裔]]></entry>
+  
+  <entry id="trinket_rarity_collector"><![CDATA[非常稀有]]></entry>
+  <entry id="trinket_rarity_courtier"><![CDATA[非常稀有]]></entry>
+  <entry id="trinket_rarity_madman"><![CDATA[非常稀有]]></entry>
+	
+  <entry id="buff_rule_data_tooltip_faithless"><![CDATA[没有信仰]]></entry>
+  <entry id="buff_stat_tooltip_remove_negative_quirk_chance"><![CDATA[%+d%% 移除负面特质概率]]></entry>
+  <entry id="camping_skill_effect_loot_G"><![CDATA[得到一枚随机的宝石]]></entry>
+  
+  <entry id="str_skill_mode_info_beast"><![CDATA[野兽形态时: ]]></entry>
+  <entry id="str_skill_mode_info_human"><![CDATA[人类形态时: ]]></entry>
+  
+  <entry id="str_skill_tooltip_acc_base"><![CDATA[基础精准: %.0f]]></entry>
+  <entry id="str_skill_tooltip_crit_mod"><![CDATA[暴击修正: %+.1f%%]]></entry>
+  <entry id="str_skill_tooltip_dmg_mod"><![CDATA[伤害修正: %+.0f%%]]></entry>
+  
+	<entry id="effect_tooltip_party"><![CDATA[所有英雄: ]]></entry>
+  <entry id="effect_tooltip_party_buff"><![CDATA[{colour_start|buff}增益队伍: {colour_end}]]></entry>
+  <entry id="effect_tooltip_party_debuff"><![CDATA[{colour_start|debuff}减益队伍: {colour_end}]]></entry>
+  <entry id="effect_tooltip_party_other"><![CDATA[其他英雄: ]]></entry>
+
+  <entry id="effect_tooltip_party_other_buff"><![CDATA[{colour_start|buff}增益其他: {colour_end}]]></entry>
+  <entry id="effect_tooltip_party_other_debuff"><![CDATA[{colour_start|debuff}减益其他: {colour_end}]]></entry>
+  <entry id="effect_tooltip_riposte"><![CDATA[激活{colour_start|riposte}反击{colour_end}]]></entry>
+  <entry id="effect_tooltip_self"><![CDATA[自身: ]]></entry>
+  <entry id="effect_tooltip_self_buff"><![CDATA[{colour_start|buff}增益自身: {colour_end}]]></entry>
+  <entry id="effect_tooltip_self_debuff"><![CDATA[{colour_start|debuff}减益自身: {colour_end}]]></entry>
+  <entry id="effect_tooltip_set_actor_mode_format"><![CDATA[切换为模式: %s]]></entry>
+  
+	<entry id="effect_tooltip_target_buff"><![CDATA[{colour_start|buff}增益目标: {colour_end}]]></entry>
+  <entry id="effect_tooltip_target_debuff"><![CDATA[{colour_start|debuff}减益目标: {colour_end}]]></entry>
+	<entry id="effect_tooltip_target_group"><![CDATA[敌方全体: ]]></entry>
+  <entry id="effect_tooltip_target_group_other"><![CDATA[{colour_start|buff}其它敌人: {colour_end}]]></entry>
+  <entry id="effect_tooltip_target_group_buff"><![CDATA[{colour_start|buff}增益敌方全体: {colour_end}]]></entry>
+  <entry id="effect_tooltip_target_group_debuff"><![CDATA[{colour_start|debuff}减益敌方全体: {colour_end}]]></entry>
+  <entry id="effect_tooltip_target_group_other_buff"><![CDATA[{colour_start|buff}增益其他敌人: {colour_end}]]></entry>
+  <entry id="effect_tooltip_target_group_other_debuff"><![CDATA[{colour_start|debuff}减益其他敌人: {colour_end}]]></entry>
+	
+  <entry id="effect_tooltip_target_enemy_group_buff"><![CDATA[{colour_start|debuff}增益敌方全体: {colour_end}]]></entry>
+  <entry id="effect_tooltip_target_enemy_group"><![CDATA[{colour_start|buff}敌方全体: {colour_end}]]></entry>
+  
+  <entry id="effect_tooltip_cure_debuff"><![CDATA[清除{colour_start|debuff}减益{colour_end}]]></entry>
+	
+	<entry id="trinket_attack_skill_additional_effects_hit_miss"><![CDATA[攻击: ]]></entry>
+  <entry id="trinket_attack_skill_additional_effects_hit"><![CDATA[攻击命中: ]]></entry>
+  <entry id="trinket_attack_skill_additional_effects_miss"><![CDATA[攻击未中: ]]></entry>
+  <entry id="trinket_friendly_skill_additional_effects"><![CDATA[友军技能: ]]></entry>
+	<entry id="trinket_kill_performer_additional_effects"><![CDATA[击杀怪物: ]]></entry>
+	<entry id="trinket_kill_all_heroes_additional_effects"><![CDATA[击杀怪物时: 友方群体: ]]></entry>
+  <entry id="trinket_kill_all_monsters_additional_effects"><![CDATA[击杀怪物时: 所有敌人: ]]></entry>
+  <entry id="trinket_was_killed_all_heroes_additional_effects"><![CDATA[英雄被杀: 队伍: ]]></entry>
+	<entry id="trinket_was_killed_all_monsters_additional_effects"><![CDATA[英雄击杀: 所有敌人: ]]></entry>
+	<entry id="trinket_was_hit_additional_effects"><![CDATA[被命中: ]]></entry>
+	<entry id="trinket_was_hit_all_heroes_additional_effects"><![CDATA[被击中时: 队伍: ]]></entry>
+	<entry id="trinket_was_hit_all_monsters_additional_effects"><![CDATA[被击中时: 所有敌人: ]]></entry>
+  
+  <entry id="buff_rule_tooltip_lightabove"><![CDATA[%s 如果亮度高于 %d]]></entry>
+  <entry id="buff_rule_tooltip_lightbelow"><![CDATA[%s 如果亮度低于 %d]]></entry>	
+  
+  <entry id="effect_base_chance_format"><![CDATA[{colour_start|skill_unselectable}(%d%% 基础概率){colour_end}]]></entry>
+  <entry id="effect_tooltip_dot_format"><![CDATA[%d 伤害/每回合，持续%d回合]]></entry>
+  <entry id="effect_tooltip_hp_heal_dot_format"><![CDATA[{colour_start|healhp}治疗{colour_end} %d 生命/每回合，持续%d回合]]></entry>
+  <entry id="effect_tooltip_hp_heal_party_dot_format"><![CDATA[{colour_start|healhp}治疗{colour_end}队伍 %d 生命/每回合，持续%d回合]]></entry>
+  <entry id="effect_tooltip_stress_format"><![CDATA[{colour_start|stress}压力{colour_end} %+d]]></entry>
+  <entry id="effect_tooltip_stress_dot_format"><![CDATA[{colour_start|stress}压力{colour_end}%+d/每回合，持续%d回合]]></entry>
+  
+  <!--下面这些我不知道会不会有同样调用的不同词条的 先写着备注一下-->
+  <entry id="buff_stat_tooltip_upgrade_discount_heartattack_heal_tooltip"><![CDATA[+100%% 心力衰竭 {colour_start|stress}压力{colour_end} 治疗]]></entry>
+  <entry id="buff_rule_data_tooltip_stealth"><![CDATA[当敌人{colour_start|stealth}潜行{colour_end}时]]></entry>
+  <entry id="tray_icon_tooltip_buff_duration_none_format"><![CDATA[%s]]></entry>
+  <entry id="buff_stat_tooltip_resistance_stun"><![CDATA[%+d%% {colour_start|stun}眩晕{colour_end}抗性]]></entry>
+   
+ </language>
+ 
+</root>

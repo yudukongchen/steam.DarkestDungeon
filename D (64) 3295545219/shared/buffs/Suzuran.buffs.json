@@ -1,0 +1,1407 @@
+{
+	"buffs": 
+	[
+		{
+         "id" : "Suzuran_buff_1",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "speed_rating", 
+         "amount" : -2,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Suzuran_buff_2",
+         "stat_type" : "damage_received_percent",
+         "stat_sub_type" : "", 
+         "amount" : 0.35,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Suzuran_buff_3",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "speed_rating", 
+         "amount" : -2,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Suzuran_buff_4",
+         "stat_type" : "damage_received_percent",
+         "stat_sub_type" : "", 
+         "amount" : 0.35,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Suzuran_buff_5",
+         "stat_type" : "guard_blocked",
+         "stat_sub_type" : "", 
+         "amount" : 1,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Suzuran_buff_6",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "poison", 
+         "amount" : 0.23,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Suzuran_buff_7",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "bleed", 
+         "amount" : 0.2,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Suzuran_buff_8",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "poison", 
+         "amount" : 0.28,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Suzuran_buff_9",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "bleed", 
+         "amount" : 0.28,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Suzuran_buff_10",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "poison", 
+         "amount" : 0.33,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Suzuran_buff_11",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "bleed", 
+         "amount" : 0.33,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Suzuran_buff_12",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "speed_rating", 
+         "amount" : -4,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Suzuran_buff_13",
+         "stat_type" : "damage_received_percent",
+         "stat_sub_type" : "", 
+         "amount" : 0.70,
+			"duration": 3,
+		 "duration_type" : "after_round",
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : true,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Suzuran_buff_14",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "speed_rating", 
+         "amount" : -1,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Suzuran_buff_15",
+         "stat_type" : "damage_received_percent",
+         "stat_sub_type" : "", 
+         "amount" : 0.15,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Suzuran_buff_16",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "defense_rating", 
+         "amount" : 0.20,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+     {
+         "id" : "Suzuran_buff_16_1",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "speed_rating", 
+         "amount" : 5,
+       "has_description" : true,
+         "remove_if_not_active" : false,
+       "is_clear_debuff_valid" : false,
+       "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+     },
+	  {
+         "id" : "Suzuran_buff_17",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "defense_rating", 
+         "amount" : 999.99,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "skill",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "siren_song"
+         }
+	  },
+	  {
+         "id" : "Suzuran_buff_18",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "defense_rating", 
+         "amount" : 999.99,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "skill",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "hag_grab"
+         }
+	  },
+	  {
+         "id" : "Suzuran_buff_19",
+         "stat_type" : "party_surprise_chance",
+         "stat_sub_type" : "", 
+         "amount" : 1,
+		 "duration_type": "combat_end",
+		 "duration": 4,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Suzuran_buff_20",
+         "stat_type" : "damage_received_percent",
+         "stat_sub_type" : "", 
+         "amount" : -1,
+		 "duration_type": "combat_end",
+		 "duration": 4,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Suzuran_buff_21",
+         "stat_type" : "stress_dmg_received_percent",
+         "stat_sub_type" : "", 
+         "amount" : -1,
+		 "duration_type": "combat_end",
+		 "duration": 4,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Suzuran_buff_22",
+         "stat_type" : "stress_heal_percent",
+         "stat_sub_type" : "", 
+         "amount" : 0.05,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Suzuran_buff_23",
+         "stat_type" : "hp_heal_percent",
+         "stat_sub_type" : "", 
+         "amount" : 0.05,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Suzuran_buff_24",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "max_hp", 
+         "amount" : 0.20,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Suzuran_buff_25",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "speed_rating", 
+         "amount" : 4,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+     {
+         "id" : "SZR_Tri1_HPHEAL_B30",
+         "stat_type" : "hp_heal_percent",
+         "stat_sub_type" : "", 
+         "amount" : 0.30,
+       "has_description" : true,
+         "remove_if_not_active" : false,
+       "is_clear_debuff_valid" : false,
+       "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+     },
+     {
+         "id" : "SZR_Tri1_STRSHEAL_B30",
+         "stat_type" : "stress_heal_percent",
+         "stat_sub_type" : "", 
+         "amount" : 0.30,
+       "has_description" : true,
+         "remove_if_not_active" : false,
+       "is_clear_debuff_valid" : false,
+       "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+     },
+     {
+         "id" : "SZR_Tri1_DMGL_D30",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low", 
+         "amount" : -0.30,
+       "has_description" : true,
+         "remove_if_not_active" : false,
+       "is_clear_debuff_valid" : false,
+       "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+     },
+     {
+         "id" : "SZR_Tri1_DMGH_D30",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high", 
+         "amount" : -0.30,
+       "has_description" : true,
+         "remove_if_not_active" : false,
+       "is_clear_debuff_valid" : false,
+       "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+     },
+	  {
+         "id" : "Suzuran_buff_26",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low", 
+         "amount" : 0.2,
+		 "duration_type": "after_round",
+		 "duration": 1,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : true,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Suzuran_buff_27",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high", 
+         "amount" : 0.2,
+		 "duration_type": "after_round",
+		 "duration": 1,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : true,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Suzuran_buff_28",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low", 
+         "amount" : 0.15,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Suzuran_buff_29",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high", 
+         "amount" : 0.15,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+     {
+         "id" : "SZR_Tri2_HPHEAL_D50",
+         "stat_type" : "hp_heal_percent",
+         "stat_sub_type" : "", 
+         "amount" : -0.50,
+       "has_description" : true,
+         "remove_if_not_active" : false,
+       "is_clear_debuff_valid" : false,
+       "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+     },
+     {
+         "id" : "SZR_Tri2_STRSHEAL_D50",
+         "stat_type" : "stress_heal_percent",
+         "stat_sub_type" : "", 
+         "amount" : -0.50,
+       "has_description" : true,
+         "remove_if_not_active" : false,
+       "is_clear_debuff_valid" : false,
+       "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+     },
+     {
+         "id" : "SZR_Tri3_SPD_D1",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "speed_rating", 
+         "amount" : -1,
+       "has_description" : true,
+         "remove_if_not_active" : false,
+       "is_clear_debuff_valid" : false,
+       "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+     },
+     {
+         "id" : "SZR_Tri3_BECRIT_B9",
+         "stat_type" : "crit_received_chance",
+         "stat_sub_type" : "", 
+         "amount" : 0.09,
+       "has_description" : true,
+         "remove_if_not_active" : false,
+       "is_clear_debuff_valid" : false,
+       "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+     },
+     {
+         "id" : "SZR_Tri4_BFDR_B33",
+         "stat_type" : "buff_duration_percent",
+         "stat_sub_type" : "", 
+         "amount" : 0.33,
+       "has_description" : false,
+         "remove_if_not_active" : false,
+       "is_clear_debuff_valid" : false,
+       "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+     },
+     {
+         "id" : "SZR_Tri4_DMGL_D20",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low", 
+         "amount" : -0.20,
+       "has_description" : true,
+         "remove_if_not_active" : false,
+       "is_clear_debuff_valid" : false,
+       "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+     },
+     {
+         "id" : "SZR_Tri4_DMGH_D20",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high", 
+         "amount" : -0.20,
+       "has_description" : true,
+         "remove_if_not_active" : false,
+       "is_clear_debuff_valid" : false,
+       "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+     },
+	  {
+         "id" : "Suzuran_buff_30",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low", 
+         "amount" : -0.2,
+		 "duration_type": "after_round",
+		 "duration": 1,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : true,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Suzuran_buff_31",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high", 
+         "amount" : -0.2,
+		 "duration_type": "after_round",
+		 "duration": 1,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : true,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Suzuran_buff_32",
+         "stat_type" : "debuff_chance",
+         "stat_sub_type" : "", 
+         "amount" : 0.35,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+     {
+         "id" : "Suzuran_buff_32_1",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "defense_rating", 
+         "amount" : 0.20,
+       "has_description" : true,
+         "remove_if_not_active" : false,
+       "is_clear_debuff_valid" : false,
+       "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+     },
+	  {
+         "id" : "Suzuran_buff_33",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "max_hp", 
+         "amount" : 0.1,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Suzuran_buff_34",
+         "stat_type" : "stress_heal_percent",
+         "stat_sub_type" : "", 
+         "amount" : 0.1,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+     {
+         "id" : "SZR_Tri5_HPHEAL_B50",
+         "stat_type" : "hp_heal_percent",
+         "stat_sub_type" : "", 
+         "amount" : 0.50,
+       "has_description" : true,
+         "remove_if_not_active" : false,
+       "is_clear_debuff_valid" : false,
+       "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+     },
+     {
+         "id" : "SZR_Tri5_STRSHEAL_B50",
+         "stat_type" : "stress_heal_percent",
+         "stat_sub_type" : "", 
+         "amount" : 0.50,
+       "has_description" : true,
+         "remove_if_not_active" : false,
+       "is_clear_debuff_valid" : false,
+       "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+     },
+     {
+         "id" : "SZR_Tri5_PSNRES_D33",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "poison", 
+         "amount" : -0.33,
+       "has_description" : true,
+         "remove_if_not_active" : false,
+       "is_clear_debuff_valid" : false,
+       "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+     },
+     {
+         "id" : "SZR_Tri5_SPD_D7",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "speed_rating", 
+         "amount" : -7,
+       "has_description" : true,
+         "remove_if_not_active" : false,
+       "is_clear_debuff_valid" : false,
+       "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+     },
+	  {
+         "id" : "Suzuran_buff_35",
+         "stat_type" : "food_consumption_percent",
+         "stat_sub_type" : "", 
+         "amount" : -0.5,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Suzuran_buff_36",
+         "stat_type" : "hp_heal_percent",
+         "stat_sub_type" : "", 
+         "amount" : 0.5,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Suzuran_buff_37",
+         "stat_type" : "stress_heal_percent",
+         "stat_sub_type" : "", 
+         "amount" : 0.5,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+	  {
+         "id" : "Suzuran_buff_38",
+         "stat_type" : "buff_duration_percent",
+         "stat_sub_type" : "", 
+         "amount" : 0.33,
+		 "has_description" : true,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+     {
+         "id" : "SZR_Tri6_Riposte",
+         "stat_type" : "riposte",
+         "stat_sub_type" : "",
+         "amount" : 1,
+       "has_description": false,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+      {
+         "id": "SZR_Tri6_Riposte_OnMiss",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "riposte_on_miss_chance",
+         "amount" : 1.0,
+         "has_description" : false,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+     {
+         "id": "SZR_Tri6_Riposte_OnHit",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "riposte_on_hit_chance",
+         "amount" : 1.0,
+         "has_description" : false,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+     {
+         "id" : "SZR_Tri6_meleeDMGL_B50",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low", 
+         "amount" : 0.50,
+       "has_description" : true,
+         "remove_if_not_active" : false,
+       "is_clear_debuff_valid" : false,
+       "remove_on_battle_complete" : false,
+         "rule_type" : "meleeonly",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+     },
+     {
+         "id" : "SZR_Tri6_meleeDMGH_B50",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high", 
+         "amount" : -0.50,
+       "has_description" : true,
+         "remove_if_not_active" : false,
+       "is_clear_debuff_valid" : false,
+       "remove_on_battle_complete" : false,
+         "rule_type" : "meleeonly",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+     },
+     {
+         "id" : "SZR_Tri3_BECRIT_B9",
+         "stat_type" : "crit_received_chance",
+         "stat_sub_type" : "", 
+         "amount" : 0.16,
+       "has_description" : true,
+         "remove_if_not_active" : false,
+       "is_clear_debuff_valid" : false,
+       "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+     },
+     {
+         "id" : "SZR_Tri6_STNRES_D33",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "stun", 
+         "amount" : -0.33,
+       "has_description" : true,
+         "remove_if_not_active" : false,
+       "is_clear_debuff_valid" : false,
+       "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+     },
+     {
+         "id" : "SZR_Tri6_STNRES_D33",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "debuff", 
+         "amount" : -0.33,
+       "has_description" : true,
+         "remove_if_not_active" : false,
+       "is_clear_debuff_valid" : false,
+       "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+     },
+	  {
+         "id" : "Suzuran_buff_39",
+         "stat_type" : "disable_combat_skill_attribute",
+         "stat_sub_type" : "daze",
+         "amount" : 8,
+         "duration_type" : "round",
+         "duration" : 1,
+         "has_description" :false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+	  },
+     {
+         "id" : "SZR_QRK_diableSKL",
+         "stat_type" : "disable_combat_skill_attribute",
+         "stat_sub_type" : "heal",
+         "amount" : 9999,
+         "has_description" :false,
+         "remove_if_not_active" : false,
+         "is_clear_debuff_valid" : false,
+         "remove_on_battle_complete" : false,
+         "rule_type" : "in_rank",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+     },
+     {
+         "id" : "SZR_CMPSKL4_tooltip_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SZR_CMPSKL4",
+         "amount" : 1,
+         "duration" : 4,
+         "duration_type" : "combat_end",
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+     },
+     {
+         "id" : "SZR_CMPSKL4_HPHEAL_B5",
+         "stat_type" : "hp_heal_percent",
+         "stat_sub_type" : "", 
+         "amount" : 0.05,
+         "duration" : 4,
+         "duration_type" : "combat_end",
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+     },
+     {
+         "id" : "SZR_CMPSKL4_HPHEAL_B10",
+         "stat_type" : "hp_heal_percent",
+         "stat_sub_type" : "", 
+         "amount" : 0.10,
+         "duration" : 4,
+         "duration_type" : "combat_end",
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+     },
+     {
+         "id" : "SZR_CMPSKL4_HPHEAL_B15",
+         "stat_type" : "hp_heal_percent",
+         "stat_sub_type" : "", 
+         "amount" : 0.15,
+         "duration" : 4,
+         "duration_type" : "combat_end",
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+     },
+     {
+         "id" : "SZR_CMPSKL4_HPHEAL_B20",
+         "stat_type" : "hp_heal_percent",
+         "stat_sub_type" : "", 
+         "amount" : 0.20,
+         "duration" : 4,
+         "duration_type" : "combat_end",
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+     },
+     {
+         "id" : "SZR_CMPSKL4_STRSHEAL_B5",
+         "stat_type" : "stress_heal_percent",
+         "stat_sub_type" : "", 
+         "amount" : 0.05,
+         "duration" : 4,
+         "duration_type" : "combat_end",
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+     },
+     {
+         "id" : "SZR_CMPSKL4_STRSHEAL_B10",
+         "stat_type" : "stress_heal_percent",
+         "stat_sub_type" : "", 
+         "amount" : 0.10,
+         "duration" : 4,
+         "duration_type" : "combat_end",
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+     },
+     {
+         "id" : "SZR_CMPSKL4_STRSHEAL_B15",
+         "stat_type" : "stress_heal_percent",
+         "stat_sub_type" : "", 
+         "amount" : 0.15,
+         "duration" : 4,
+         "duration_type" : "combat_end",
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+     },
+     {
+         "id" : "SZR_CMPSKL4_STRSHEAL_B20",
+         "stat_type" : "stress_heal_percent",
+         "stat_sub_type" : "", 
+         "amount" : 0.20,
+         "duration" : 4,
+         "duration_type" : "combat_end",
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+     },
+     {
+         "id" : "SZR_CMPSKL4_DBFchance_B5",
+         "stat_type" : "debuff_chance",
+         "stat_sub_type" : "", 
+         "amount" : 0.05,
+         "duration" : 4,
+         "duration_type" : "combat_end",
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+     },
+     {
+         "id" : "SZR_CMPSKL4_DBFchance_B10",
+         "stat_type" : "debuff_chance",
+         "stat_sub_type" : "", 
+         "amount" : 0.10,
+         "duration" : 4,
+         "duration_type" : "combat_end",
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+     },
+     {
+         "id" : "SZR_CMPSKL4_DBFchance_B15",
+         "stat_type" : "debuff_chance",
+         "stat_sub_type" : "", 
+         "amount" : 0.15,
+         "duration" : 4,
+         "duration_type" : "combat_end",
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+     },
+     {
+         "id" : "SZR_CMPSKL4_DBFchance_B20",
+         "stat_type" : "debuff_chance",
+         "stat_sub_type" : "", 
+         "amount" : 0.20,
+         "duration" : 4,
+         "duration_type" : "combat_end",
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+     },
+     {
+         "id" : "SZR_SKL7_unusable",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SZR_SKL7_unusable",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+      {
+         "id" : "Suzuran_Kaguramai_buff",
+         "stat_type" : "stress_dmg_received_percent",
+         "stat_sub_type" : "",
+         "amount" : -0.20,
+         "duration_type" : "quest_end",
+         "duration" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+      {
+         "id" : "SZR_EVNT_STRShealREC_B200",
+         "stat_type" : "stress_heal_received_percent",
+         "stat_sub_type" : "",
+         "amount" : 2,
+         "duration_type" : "idle_start_town_visit",
+         "duration" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+      {
+         "id" : "Suzuran_Reunion_buff2",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "max_hp",
+         "amount" : 0.30,
+         "has_description" : false,
+         "remove_if_not_active" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Suzuran_Quirk1"
+         }
+      },
+      {
+         "id" : "Suzuran_Reunion_buff3",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low",
+         "amount" : 0.30,
+         "has_description" : false,
+         "remove_if_not_active" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Suzuran_Quirk1"
+         }
+      },
+      {
+         "id" : "Suzuran_Reunion_buff4",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high",
+         "amount" : 0.30,
+         "has_description" : false,
+         "remove_if_not_active" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Suzuran_Quirk1"
+         }
+      },
+      {
+         "id" : "Suzuran_Reunion_buff5",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "attack_rating",
+         "amount" : 0.30,
+         "has_description" : false,
+         "remove_if_not_active" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Suzuran_Quirk1"
+         }
+      },
+      {
+         "id" : "Suzuran_Reunion_buff6",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "speed_rating",
+         "amount" : 0.30,
+         "has_description" : false,
+         "remove_if_not_active" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Suzuran_Quirk1"
+         }
+      },
+      {
+         "id" : "Suzuran_Reunion_buff7",
+         "stat_type" : "hp_heal_percent",
+         "stat_sub_type" : "",
+         "amount" : 0.30,
+         "has_description" : false,
+         "remove_if_not_active" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Suzuran_Quirk1"
+         }
+      },
+      {
+         "id" : "Suzuran_Reunion_buff8",
+         "stat_type" : "stress_heal_percent",
+         "stat_sub_type" : "",
+         "amount" : 0.30,
+         "has_description" : false,
+         "remove_if_not_active" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Suzuran_Quirk1"
+         }
+      },
+      {
+         "id" : "Suzuran_Reunion_buff9",
+         "stat_type" : "buff_duration_percent",
+         "stat_sub_type" : "",
+         "amount" : 0.30,
+         "has_description" : false,
+         "remove_if_not_active" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Suzuran_Quirk1"
+         }
+      }
+	]
+}

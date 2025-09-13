@@ -1,0 +1,3900 @@
+{
+	"buffs": 
+	[
+		{
+         "id" : "Astraljk_QuirkTri_MaxHp1",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "max_hp", 
+         "amount" : 0.01,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk1"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_ACC1",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "attack_rating", 
+         "amount" : 0.01,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk1"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_DEF1",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "defense_rating", 
+         "amount" : 0.01,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk1"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_CRIT1",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "crit_chance", 
+         "amount" : 0.01,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk1"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_PROT1",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "protection_rating", 
+         "amount" : 0.01,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk1"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_DMGH1",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high", 
+         "amount" : 0.01,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk1"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_DMGL1",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low", 
+         "amount" : 0.01,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk1"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_HealRec1",
+         "stat_type" : "hp_heal_received_percent",
+         "stat_sub_type" : "", 
+         "amount" : 0.01,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk1"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_StressHealRec1",
+         "stat_type" : "stress_heal_received_percent",
+         "stat_sub_type" : "", 
+         "amount" : 0.01,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk1"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_Rec1Stun",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "stun", 
+         "amount" : 0.01,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk1"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_Rec1Move",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "move", 
+         "amount" : 0.01,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk1"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_Rec1Poison",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "poison", 
+         "amount" : 0.01,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk1"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_Rec1Bleed",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "bleed", 
+         "amount" : 0.01,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk1"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_Rec1Disease",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "disease", 
+         "amount" : 0.01,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk1"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_Rec1Debuff",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "debuff", 
+         "amount" : 0.01,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk1"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_Rec1DeathBlow",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "death_blow", 
+         "amount" : 0.01,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk1"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_Rec1Trap",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "trap", 
+         "amount" : 0.01,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk1"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_StressRecL1",
+         "stat_type" : "stress_dmg_received_percent",
+         "stat_sub_type" : "", 
+         "amount" : -0.01,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk1"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_DMGRecL1",
+         "stat_type" : "damage_received_percent",
+         "stat_sub_type" : "", 
+         "amount" : -0.01,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk1"
+         }
+	  },
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  {
+         "id" : "Astraljk_QuirkTri_MaxHp2",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "max_hp", 
+         "amount" : 0.02,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk2"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_ACC2",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "attack_rating", 
+         "amount" : 0.02,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk2"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_DEF2",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "defense_rating", 
+         "amount" : 0.02,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk2"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_CRIT2",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "crit_chance", 
+         "amount" : 0.02,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk2"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_PROT2",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "protection_rating", 
+         "amount" : 0.02,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk2"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_DMGH2",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high", 
+         "amount" : 0.02,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk2"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_DMGL2",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low", 
+         "amount" : 0.02,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk2"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_HealRec2",
+         "stat_type" : "hp_heal_received_percent",
+         "stat_sub_type" : "", 
+         "amount" : 0.02,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk2"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_StressHealRec2",
+         "stat_type" : "stress_heal_received_percent",
+         "stat_sub_type" : "", 
+         "amount" : 0.02,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk2"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_SPD_BL2",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "speed_rating", 
+         "amount" : 0.02,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk2"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_ACC_BL2",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "attack_rating", 
+         "amount" : 0.02,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk2"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_DEF_BL2",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "defense_rating", 
+         "amount" : 0.02,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk2"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_CRIT_BL2",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "crit_chance", 
+         "amount" : 0.02,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk2"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_PROT_BL2",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "protection_rating", 
+         "amount" : 0.02,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk2"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_Rec2Stun",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "stun", 
+         "amount" : 0.02,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk2"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_Rec2Move",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "move", 
+         "amount" : 0.02,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk2"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_Rec2Poison",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "poison", 
+         "amount" : 0.02,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk2"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_Rec2Bleed",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "bleed", 
+         "amount" : 0.02,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk2"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_Rec2Disease",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "disease", 
+         "amount" : 0.02,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk2"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_Rec2Debuff",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "debuff", 
+         "amount" : 0.02,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk2"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_Rec2DeathBlow",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "death_blow", 
+         "amount" : 0.02,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk2"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_Rec2Trap",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "trap", 
+         "amount" : 0.02,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk2"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_StressRecL2",
+         "stat_type" : "stress_dmg_received_percent",
+         "stat_sub_type" : "", 
+         "amount" : -0.02,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk2"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_DMGRecL2",
+         "stat_type" : "damage_received_percent",
+         "stat_sub_type" : "", 
+         "amount" : -0.02,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk2"
+         }
+	  },
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  {
+         "id" : "Astraljk_QuirkTri_MaxHp3",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "max_hp", 
+         "amount" : 0.03,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk3"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_ACC3",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "attack_rating", 
+         "amount" : 0.03,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk3"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_DEF3",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "defense_rating", 
+         "amount" : 0.03,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk3"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_CRIT3",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "crit_chance", 
+         "amount" : 0.03,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk3"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_PROT3",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "protection_rating", 
+         "amount" : 0.03,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk3"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_DMGH3",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high", 
+         "amount" : 0.03,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk3"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_DMGL3",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low", 
+         "amount" : 0.03,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk3"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_HealRec3",
+         "stat_type" : "hp_heal_received_percent",
+         "stat_sub_type" : "", 
+         "amount" : 0.03,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk3"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_StressHealRec3",
+         "stat_type" : "stress_heal_received_percent",
+         "stat_sub_type" : "", 
+         "amount" : 0.03,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk3"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_SPD_BL3",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "speed_rating", 
+         "amount" : 0.03,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk3"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_ACC_BL3",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "attack_rating", 
+         "amount" : 0.03,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk3"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_DEF_BL3",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "defense_rating", 
+         "amount" : 0.03,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk3"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_CRIT_BL3",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "crit_chance", 
+         "amount" : 0.03,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk3"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_PROT_BL3",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "protection_rating", 
+         "amount" : 0.03,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk3"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_Rec3Stun",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "stun", 
+         "amount" : 0.03,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk3"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_Rec3Move",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "move", 
+         "amount" : 0.03,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk3"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_Rec3Poison",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "poison", 
+         "amount" : 0.03,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk3"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_Rec3Bleed",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "bleed", 
+         "amount" : 0.03,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk3"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_Rec3Disease",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "disease", 
+         "amount" : 0.03,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk3"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_Rec3Debuff",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "debuff", 
+         "amount" : 0.03,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk3"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_Rec3DeathBlow",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "death_blow", 
+         "amount" : 0.03,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk3"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_Rec3Trap",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "trap", 
+         "amount" : 0.03,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk3"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_StressRecL3",
+         "stat_type" : "stress_dmg_received_percent",
+         "stat_sub_type" : "", 
+         "amount" : -0.03,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk3"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_DMGRecL3",
+         "stat_type" : "damage_received_percent",
+         "stat_sub_type" : "", 
+         "amount" : -0.03,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk3"
+         }
+	  },
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  {
+         "id" : "Astraljk_QuirkTri_MaxHp4",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "max_hp", 
+         "amount" : 0.04,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk4"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_ACC4",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "attack_rating", 
+         "amount" : 0.04,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk4"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_DEF4",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "defense_rating", 
+         "amount" : 0.04,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk4"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_CRIT4",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "crit_chance", 
+         "amount" : 0.04,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk4"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_PROT4",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "protection_rating", 
+         "amount" : 0.04,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk4"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_DMGH4",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high", 
+         "amount" : 0.04,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk4"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_DMGL4",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low", 
+         "amount" : 0.04,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk4"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_HealRec4",
+         "stat_type" : "hp_heal_received_percent",
+         "stat_sub_type" : "", 
+         "amount" : 0.04,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk4"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_StressHealRec4",
+         "stat_type" : "stress_heal_received_percent",
+         "stat_sub_type" : "", 
+         "amount" : 0.04,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk4"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_SPD_BL4",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "speed_rating", 
+         "amount" : 0.04,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk4"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_ACC_BL4",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "attack_rating", 
+         "amount" : 0.04,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk4"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_DEF_BL4",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "defense_rating", 
+         "amount" : 0.04,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk4"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_CRIT_BL4",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "crit_chance", 
+         "amount" : 0.04,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk4"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_PROT_BL4",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "protection_rating", 
+         "amount" : 0.04,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk4"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_Rec4Stun",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "stun", 
+         "amount" : 0.04,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk4"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_Rec4Move",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "move", 
+         "amount" : 0.04,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk4"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_Rec4Poison",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "poison", 
+         "amount" : 0.04,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk4"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_Rec4Bleed",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "bleed", 
+         "amount" : 0.04,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk4"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_Rec4Disease",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "disease", 
+         "amount" : 0.04,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk4"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_Rec4Debuff",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "debuff", 
+         "amount" : 0.04,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk4"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_Rec4DeathBlow",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "death_blow", 
+         "amount" : 0.04,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk4"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_Rec4Trap",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "trap", 
+         "amount" : 0.04,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk4"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_StressRecL4",
+         "stat_type" : "stress_dmg_received_percent",
+         "stat_sub_type" : "", 
+         "amount" : -0.04,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk4"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_DMGRecL4",
+         "stat_type" : "damage_received_percent",
+         "stat_sub_type" : "", 
+         "amount" : -0.04,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk4"
+         }
+	  },
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  {
+         "id" : "Astraljk_QuirkTri_MaxHp5",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "max_hp", 
+         "amount" : 0.05,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk5"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_ACC5",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "attack_rating", 
+         "amount" : 0.05,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk5"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_DEF5",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "defense_rating", 
+         "amount" : 0.05,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk5"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_CRIT5",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "crit_chance", 
+         "amount" : 0.05,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk5"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_PROT5",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "protection_rating", 
+         "amount" : 0.05,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk5"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_DMGH5",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high", 
+         "amount" : 0.05,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk5"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_DMGL5",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low", 
+         "amount" : 0.05,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk5"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_HealRec5",
+         "stat_type" : "hp_heal_received_percent",
+         "stat_sub_type" : "", 
+         "amount" : 0.05,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk5"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_StressHealRec5",
+         "stat_type" : "stress_heal_received_percent",
+         "stat_sub_type" : "", 
+         "amount" : 0.05,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk5"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_SPD_BL5",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "speed_rating", 
+         "amount" : 0.05,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk5"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_ACC_BL5",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "attack_rating", 
+         "amount" : 0.05,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk5"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_DEF_BL5",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "defense_rating", 
+         "amount" : 0.05,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk5"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_CRIT_BL5",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "crit_chance", 
+         "amount" : 0.05,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk5"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_PROT_BL5",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "protection_rating", 
+         "amount" : 0.05,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk5"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_Rec5Stun",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "stun", 
+         "amount" : 0.05,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk5"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_Rec5Move",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "move", 
+         "amount" : 0.05,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk5"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_Rec5Poison",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "poison", 
+         "amount" : 0.05,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk5"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_Rec5Bleed",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "bleed", 
+         "amount" : 0.05,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk5"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_Rec5Disease",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "disease", 
+         "amount" : 0.05,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk5"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_Rec5Debuff",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "debuff", 
+         "amount" : 0.05,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk5"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_Rec5DeathBlow",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "death_blow", 
+         "amount" : 0.05,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk5"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_Rec5Trap",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "trap", 
+         "amount" : 0.05,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk5"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_StressRecL5",
+         "stat_type" : "stress_dmg_received_percent",
+         "stat_sub_type" : "", 
+         "amount" : -0.05,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk5"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_DMGRecL5",
+         "stat_type" : "damage_received_percent",
+         "stat_sub_type" : "", 
+         "amount" : -0.05,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk5"
+         }
+	  },
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  {
+         "id" : "Astraljk_QuirkTri_MaxHp6",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "max_hp", 
+         "amount" : 0.06,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk6"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_ACC6",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "attack_rating", 
+         "amount" : 0.06,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk6"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_DEF6",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "defense_rating", 
+         "amount" : 0.06,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk6"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_CRIT6",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "crit_chance", 
+         "amount" : 0.06,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk6"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_PROT6",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "protection_rating", 
+         "amount" : 0.06,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk6"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_DMGH6",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high", 
+         "amount" : 0.06,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk6"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_DMGL6",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low", 
+         "amount" : 0.06,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk6"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_HealRec6",
+         "stat_type" : "hp_heal_received_percent",
+         "stat_sub_type" : "", 
+         "amount" : 0.06,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk6"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_StressHealRec6",
+         "stat_type" : "stress_heal_received_percent",
+         "stat_sub_type" : "", 
+         "amount" : 0.06,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk6"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_SPD_BL6",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "speed_rating", 
+         "amount" : 0.06,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk6"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_ACC_BL6",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "attack_rating", 
+         "amount" : 0.06,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk6"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_DEF_BL6",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "defense_rating", 
+         "amount" : 0.06,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk6"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_CRIT_BL6",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "crit_chance", 
+         "amount" : 0.06,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk6"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_PROT_BL6",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "protection_rating", 
+         "amount" : 0.06,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk6"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_Rec6Stun",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "stun", 
+         "amount" : 0.06,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk6"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_Rec6Move",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "move", 
+         "amount" : 0.06,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk6"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_Rec6Poison",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "poison", 
+         "amount" : 0.06,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk6"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_Rec6Bleed",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "bleed", 
+         "amount" : 0.06,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk6"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_Rec6Disease",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "disease", 
+         "amount" : 0.06,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk6"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_Rec6Debuff",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "debuff", 
+         "amount" : 0.06,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk6"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_Rec6DeathBlow",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "death_blow", 
+         "amount" : 0.06,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk6"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_Rec6Trap",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "trap", 
+         "amount" : 0.06,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk6"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_StressRecL6",
+         "stat_type" : "stress_dmg_received_percent",
+         "stat_sub_type" : "", 
+         "amount" : -0.06,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk6"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_DMGRecL6",
+         "stat_type" : "damage_received_percent",
+         "stat_sub_type" : "", 
+         "amount" : -0.06,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk6"
+         }
+	  },
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  {
+         "id" : "Astraljk_QuirkTri_MaxHp7",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "max_hp", 
+         "amount" : 0.07,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk7"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_ACC7",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "attack_rating", 
+         "amount" : 0.07,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk7"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_DEF7",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "defense_rating", 
+         "amount" : 0.07,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk7"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_CRIT7",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "crit_chance", 
+         "amount" : 0.07,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk7"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_PROT7",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "protection_rating", 
+         "amount" : 0.07,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk7"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_DMGH7",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high", 
+         "amount" : 0.07,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk7"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_DMGL7",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low", 
+         "amount" : 0.07,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk7"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_HealRec7",
+         "stat_type" : "hp_heal_received_percent",
+         "stat_sub_type" : "", 
+         "amount" : 0.07,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk7"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_StressHealRec7",
+         "stat_type" : "stress_heal_received_percent",
+         "stat_sub_type" : "", 
+         "amount" : 0.07,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk7"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_SPD_BL7",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "speed_rating", 
+         "amount" : 0.07,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk7"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_ACC_BL7",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "attack_rating", 
+         "amount" : 0.07,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk7"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_DEF_BL7",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "defense_rating", 
+         "amount" : 0.07,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk7"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_CRIT_BL7",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "crit_chance", 
+         "amount" : 0.07,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk7"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_PROT_BL7",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "protection_rating", 
+         "amount" : 0.07,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk7"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_Rec7Stun",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "stun", 
+         "amount" : 0.07,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk7"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_Rec7Move",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "move", 
+         "amount" : 0.07,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk7"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_Rec7Poison",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "poison", 
+         "amount" : 0.07,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk7"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_Rec7Bleed",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "bleed", 
+         "amount" : 0.07,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk7"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_Rec7Disease",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "disease", 
+         "amount" : 0.07,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk7"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_Rec7Debuff",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "debuff", 
+         "amount" : 0.07,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk7"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_Rec7DeathBlow",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "death_blow", 
+         "amount" : 0.07,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk7"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_Rec7Trap",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "trap", 
+         "amount" : 0.07,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk7"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_StressRecL7",
+         "stat_type" : "stress_dmg_received_percent",
+         "stat_sub_type" : "", 
+         "amount" : -0.07,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk7"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_DMGRecL7",
+         "stat_type" : "damage_received_percent",
+         "stat_sub_type" : "", 
+         "amount" : -0.07,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk7"
+         }
+	  },
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  {
+         "id" : "Astraljk_QuirkTri_MaxHp8",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "max_hp", 
+         "amount" : 0.08,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk8"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_ACC8",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "attack_rating", 
+         "amount" : 0.08,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk8"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_DEF8",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "defense_rating", 
+         "amount" : 0.08,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk8"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_CRIT8",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "crit_chance", 
+         "amount" : 0.08,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk8"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_PROT8",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "protection_rating", 
+         "amount" : 0.08,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk8"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_DMGH8",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high", 
+         "amount" : 0.08,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk8"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_DMGL8",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low", 
+         "amount" : 0.08,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk8"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_HealRec8",
+         "stat_type" : "hp_heal_received_percent",
+         "stat_sub_type" : "", 
+         "amount" : 0.08,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk8"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_StressHealRec8",
+         "stat_type" : "stress_heal_received_percent",
+         "stat_sub_type" : "", 
+         "amount" : 0.08,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk8"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_SPD_BL8",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "speed_rating", 
+         "amount" : 0.08,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk8"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_ACC_BL8",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "attack_rating", 
+         "amount" : 0.08,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk8"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_DEF_BL8",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "defense_rating", 
+         "amount" : 0.08,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk8"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_CRIT_BL8",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "crit_chance", 
+         "amount" : 0.08,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk8"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_PROT_BL8",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "protection_rating", 
+         "amount" : 0.08,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk8"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_Rec8Stun",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "stun", 
+         "amount" : 0.08,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk8"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_Rec8Move",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "move", 
+         "amount" : 0.08,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk8"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_Rec8Poison",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "poison", 
+         "amount" : 0.08,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk8"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_Rec8Bleed",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "bleed", 
+         "amount" : 0.08,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk8"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_Rec8Disease",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "disease", 
+         "amount" : 0.08,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk8"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_Rec8Debuff",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "debuff", 
+         "amount" : 0.08,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk8"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_Rec8DeathBlow",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "death_blow", 
+         "amount" : 0.08,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk8"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_Rec8Trap",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "trap", 
+         "amount" : 0.08,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk8"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_StressRecL8",
+         "stat_type" : "stress_dmg_received_percent",
+         "stat_sub_type" : "", 
+         "amount" : -0.08,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk8"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_DMGRecL8",
+         "stat_type" : "damage_received_percent",
+         "stat_sub_type" : "", 
+         "amount" : -0.08,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk8"
+         }
+	  },
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  {
+         "id" : "Astraljk_QuirkTri_MaxHp9",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "max_hp", 
+         "amount" : 0.09,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk9"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_ACC9",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "attack_rating", 
+         "amount" : 0.09,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk9"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_DEF9",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "defense_rating", 
+         "amount" : 0.09,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk9"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_CRIT9",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "crit_chance", 
+         "amount" : 0.09,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk9"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_PROT9",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "protection_rating", 
+         "amount" : 0.09,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk9"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_DMGH9",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high", 
+         "amount" : 0.09,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk9"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_DMGL9",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low", 
+         "amount" : 0.09,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk9"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_HealRec9",
+         "stat_type" : "hp_heal_received_percent",
+         "stat_sub_type" : "", 
+         "amount" : 0.09,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk9"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_StressHealRec9",
+         "stat_type" : "stress_heal_received_percent",
+         "stat_sub_type" : "", 
+         "amount" : 0.09,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk9"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_SPD_BL9",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "speed_rating", 
+         "amount" : 0.09,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk9"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_ACC_BL9",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "attack_rating", 
+         "amount" : 0.09,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk9"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_DEF_BL9",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "defense_rating", 
+         "amount" : 0.09,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk9"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_CRIT_BL9",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "crit_chance", 
+         "amount" : 0.09,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk9"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_PROT_BL9",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "protection_rating", 
+         "amount" : 0.09,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk9"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_Rec9Stun",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "stun", 
+         "amount" : 0.09,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk9"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_Rec9Move",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "move", 
+         "amount" : 0.09,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk9"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_Rec9Poison",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "poison", 
+         "amount" : 0.09,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk9"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_Rec9Bleed",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "bleed", 
+         "amount" : 0.09,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk9"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_Rec9Disease",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "disease", 
+         "amount" : 0.09,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk9"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_Rec9Debuff",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "debuff", 
+         "amount" : 0.09,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk9"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_Rec9DeathBlow",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "death_blow", 
+         "amount" : 0.09,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk9"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_Rec9Trap",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "trap", 
+         "amount" : 0.09,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk9"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_StressRecL9",
+         "stat_type" : "stress_dmg_received_percent",
+         "stat_sub_type" : "", 
+         "amount" : -0.09,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk9"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_DMGRecL9",
+         "stat_type" : "damage_received_percent",
+         "stat_sub_type" : "", 
+         "amount" : -0.09,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk9"
+         }
+	  },
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  
+	  {
+         "id" : "Astraljk_QuirkTri_MaxHp10",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "max_hp", 
+         "amount" : 0.10,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk10"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_ACC10",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "attack_rating", 
+         "amount" : 0.10,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk10"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_DEF10",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "defense_rating", 
+         "amount" : 0.10,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk10"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_CRIT10",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "crit_chance", 
+         "amount" : 0.10,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk10"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_PROT10",
+         "stat_type" : "combat_stat_add",
+         "stat_sub_type" : "protection_rating", 
+         "amount" : 0.10,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk10"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_DMGH10",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_high", 
+         "amount" : 0.10,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk10"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_DMGL10",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "damage_low", 
+         "amount" : 0.10,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk10"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_HealRec10",
+         "stat_type" : "hp_heal_received_percent",
+         "stat_sub_type" : "", 
+         "amount" : 0.10,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk10"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_StressHealRec10",
+         "stat_type" : "stress_heal_received_percent",
+         "stat_sub_type" : "", 
+         "amount" : 0.10,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk10"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_SPD_BL10",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "speed_rating", 
+         "amount" : 0.10,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk10"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_ACC_BL10",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "attack_rating", 
+         "amount" : 0.10,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk10"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_DEF_BL10",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "defense_rating", 
+         "amount" : 0.10,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk10"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_CRIT_BL10",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "crit_chance", 
+         "amount" : 0.10,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk10"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_PROT_BL10",
+         "stat_type" : "combat_stat_multiply",
+         "stat_sub_type" : "protection_rating", 
+         "amount" : 0.10,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : false,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk10"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_Rec10Stun",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "stun", 
+         "amount" : 0.10,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk10"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_Rec10Move",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "move", 
+         "amount" : 0.10,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk10"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_Rec10Poison",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "poison", 
+         "amount" : 0.10,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk10"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_Rec10Bleed",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "bleed", 
+         "amount" : 0.10,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk10"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_Rec10Disease",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "disease", 
+         "amount" : 0.10,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk10"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_Rec10Debuff",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "debuff", 
+         "amount" : 0.10,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk10"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_Rec10DeathBlow",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "death_blow", 
+         "amount" : 0.10,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk10"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_Rec10Trap",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "trap", 
+         "amount" : 0.10,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk10"
+			}
+         },
+		 {
+         "id" : "Astraljk_QuirkTri_StressRecL10",
+         "stat_type" : "stress_dmg_received_percent",
+         "stat_sub_type" : "", 
+         "amount" : -0.1,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk10"
+         }
+	  },
+	  {
+         "id" : "Astraljk_QuirkTri_DMGRecL10",
+         "stat_type" : "damage_received_percent",
+         "stat_sub_type" : "", 
+         "amount" : -0.1,
+		 "has_description" : false,
+         "remove_if_not_active" : false,
+		 "is_clear_debuff_valid" : true,
+		 "remove_on_battle_complete" : false,
+         "rule_type" : "has_quirk",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "Astraljk_Quirk10"
+         }
+	  }
+	]
+}

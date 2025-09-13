@@ -1,0 +1,20 @@
+
+twilight_knight.sprite.attack_charge.png
+size: 865,865
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+attack_charge
+  rotate: false
+  xy: 2, 175
+  size: 861, 688
+  orig: 861, 688
+  offset: 0, 0
+  index: -1
+shadow
+  rotate: false
+  xy: 2, 110
+  size: 357, 63
+  orig: 357, 63
+  offset: 0, 0
+  index: -1

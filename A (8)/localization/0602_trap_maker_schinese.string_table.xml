@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+	<language id="schinese">
+	
+		<entry id="hero_class_name_trap_maker"><![CDATA[陷阱师]]></entry>
+		<entry id="action_verbose_body_blacksmith_trap_maker"><![CDATA[陷阱师的道具是傻瓜的玩物,傻瓜常常死得很快.陷阱师是脆弱的,他很少穿护具,但他致命的陷阱利用技巧,再配上一把巨大的火铳,足以使他面对最强大的怪物.]]></entry>
+		<entry id="action_verbose_body_guild_trap_maker"><![CDATA[好奇心,像扭动的蠕虫,是引诱死亡的一个很好的诱饵,陷阱师技能不仅包括制造和探查哪里有陷阱,而且还可以部署,触发,并且引诱猎物到陷阱之中.陷阱师有几个致命的战斗技能,不仅能造成伤害,而且可以削弱他们的目标.但是陷阱师们不喜欢粗暴的肉搏战,最好放在后排.]]></entry>
+		<entry id="action_verbose_body_camping_trainer_trap_maker"><![CDATA[陷阱师也是一个伟大的玩具制造商.他们经常带着自己的作品,在营地给队友用来取乐.然而,这些玩具往往不那么安全,有爆炸的可能.陷阱师也经常在晚上准备他们的装备,但是吵闹声是对队友的另一种骚扰.]]></entry>
+		<entry id="combat_skill_name_trap_maker_tm_skill1"><![CDATA[胡乱射击]]></entry>
+		<entry id="combat_skill_name_trap_maker_tm_skill2"><![CDATA[铁处女]]></entry>
+		<entry id="combat_skill_name_trap_maker_tm_skill3"><![CDATA[刀轮]]></entry>
+		<entry id="combat_skill_name_trap_maker_tm_skill4"><![CDATA[尖刺陷阱]]></entry>
+		<entry id="combat_skill_name_trap_maker_tm_skill5"><![CDATA[落石]]></entry>
+		<entry id="combat_skill_name_trap_maker_tm_skill6"><![CDATA[盔甲粉碎者]]></entry>
+		<entry id="combat_skill_name_trap_maker_tm_skill7"><![CDATA[逃生门]]></entry>
+		<entry id="combat_skill_name_trap_maker_move"><![CDATA[移动]]></entry>
+		<entry id="upgrade_tree_name_trap_maker.tm_skill1"><![CDATA[胡乱射击]]></entry>
+		<entry id="upgrade_tree_name_trap_maker.tm_skill2"><![CDATA[铁处女]]></entry>
+		<entry id="upgrade_tree_name_trap_maker.tm_skill3"><![CDATA[刀轮]]></entry>
+		<entry id="upgrade_tree_name_trap_maker.tm_skill4"><![CDATA[尖刺陷阱]]></entry>
+		<entry id="upgrade_tree_name_trap_maker.tm_skill5"><![CDATA[落石]]></entry>
+		<entry id="upgrade_tree_name_trap_maker.tm_skill6"><![CDATA[盔甲粉碎者]]></entry>
+		<entry id="upgrade_tree_name_trap_maker.tm_skill7"><![CDATA[逃生门]]></entry>
+		<entry id="trap_maker_weapon_0"><![CDATA[生锈的工具]]></entry>
+		<entry id="trap_maker_weapon_1"><![CDATA[破旧的工具]]></entry>
+		<entry id="trap_maker_weapon_2"><![CDATA[崭新的工具]]></entry>
+		<entry id="trap_maker_weapon_3"><![CDATA[致命的工具]]></entry>
+		<entry id="trap_maker_weapon_4"><![CDATA["好奇心"]]></entry>
+		<entry id="upgrade_tree_name_trap_maker.weapon"><![CDATA[工具与蓝图]]></entry>
+		<entry id="trap_maker_armour_0"><![CDATA[破旧的外套]]></entry>
+		<entry id="trap_maker_armour_1"><![CDATA[普通的外套]]></entry>
+		<entry id="trap_maker_armour_2"><![CDATA[合适的外套]]></entry>
+		<entry id="trap_maker_armour_3"><![CDATA[坚固的外套]]></entry>
+		<entry id="trap_maker_armour_4"><![CDATA["玩具箱"]]></entry>
+		<entry id="upgrade_tree_name_trap_maker.armour"><![CDATA[陷阱师的外套]]></entry>
+		<entry id="camping_skill_name_trap_maker_campskill1"><![CDATA[惊吓玩具]]></entry>
+		<entry id="camping_skill_name_trap_maker_campskill2"><![CDATA[敲锣猴]]></entry>
+		<entry id="camping_skill_name_trap_maker_campskill3"><![CDATA[上弹]]></entry>
+		<entry id="camping_skill_name_trap_maker_campskill4"><![CDATA[设置预警装置]]></entry>
+		<entry id="str_bark_trap_maker_campskill1"><![CDATA[看这里,打开这个箱子看看里面有什么,嘿嘿]]></entry>
+		<entry id="str_bark_trap_maker_campskill2"><![CDATA[一个有趣的小玩具,就是有点吵]]></entry>
+		<entry id="str_bark_trap_maker_campskill3"><![CDATA[*嗒嗒嗒* *嗒嗒嗒* *嗒嗒嗒* 一整晚]]></entry>
+		<entry id="str_bark_trap_maker_campskill4"><![CDATA[预警装置设好了,现在我们等着看谁上钩了]]></entry>
+		<entry id="trap_maker+str_critbyhero"><![CDATA[好奇心可不只能杀死猫]]></entry>
+		<entry id="trap_maker+str_critbyhero"><![CDATA[很好先生,你的脚已经踩到机关了]]></entry>
+		<entry id="trap_maker+str_critbyhero"><![CDATA[BOOM!]]></entry>
+		<entry id="trap_maker+str_critbyhero"><![CDATA[惊喜吗？一个天才的发明]]></entry>
+		<entry id="trap_maker+str_critbyhero"><![CDATA[春天就要到了,而你却看不到了]]></entry>
+		<entry id="trap_maker+str_monster_attack_unholy_smite"><![CDATA[…]]></entry>
+		<entry id="trap_maker+str_monster_attack_unholy_judgement"><![CDATA[…]]></entry>
+		<entry id="trap_maker+str_monster_attack_unholy_curse"><![CDATA[…]]></entry>
+		<entry id="camping_skill_requirement_bleeding"><![CDATA[谁能给我一卷绷带？]]></entry>
+
+
+
+
+	    
+	</language>
+</root>
+

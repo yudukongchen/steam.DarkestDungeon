@@ -1,0 +1,73 @@
+{
+	"plot_quests": [
+		{
+			"id": "TanXunMingHaiZhiQuan",
+			"plot_quest_dependency": "",
+			"has_achievement": false,
+			"is_started_by_event": true,
+			"dungeon_level": 0,
+			"quest": {
+				"is_plot_quest": true,
+				"counted_in_generation": false,
+				"type": "inventory_activate",
+				"dungeon": "cove",
+				"difficulty": 1,
+				"length": 2,
+				"goal_ids": [
+					"inventory_activate_MingQuan"
+				],
+				"completion_reward": {
+					"resolve_xp": 4,
+					"items_definition": {
+						"system_config_type": "quest_rewards",
+						"items": {
+							"0": {
+								"id": "",
+								"type": "gold",
+								"amount": 4500
+							},
+							"1": {
+								"id": "crest",
+								"type": "heirloom",
+								"amount": 10
+							}
+						}
+					}
+				}
+			},
+			"additional_trinket_completion_rewards": [
+				{
+					"rarity": "YongHen",
+					"amount": 1
+				}
+			],
+			"is_progression": false,
+			"is_repeatable": false,
+			"has_statue_contents": false,
+			"completion_dungeon_xp": false,
+			"is_town_progression_goals_enabled": false,
+			"can_retreat": true,
+			"retreat_always_from_raid": true,
+			"retreat_party_kill_count": 0,
+			"is_surprise_enabled": false,
+			"is_scouting_enabled": false,
+			"is_roster_stress_cleared_on_completion": false,
+			"roster_buff_on_failure_minimum_party_resolve_level": 0,
+			"upgrade_tags_to_remove_on_ignore": [],
+			"upgrade_tags_to_remove_on_failure": [],
+			"roster_buffs_to_apply_on_failure": [],
+			"party_quirks_to_apply_on_completion": [],
+			"party_quirks_to_apply_on_failure": [],
+			"trinket_retention_minimum_rarity": "",
+			"trinket_retention_count": 0,
+			"has_quest_select_warnings": true,
+			"has_provision_warnings": true,
+			"suggested_trinkets": [],
+			"additional_provisions": {
+				"system_config_type": "quest_provision",
+				"items": {}
+			},
+			"town_event_result_id_on_complete": "mtgh_YingXiongDengChang"
+		}
+	]
+}

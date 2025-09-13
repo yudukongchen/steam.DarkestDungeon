@@ -1,0 +1,52 @@
+{
+   "loot_tables" :
+   [
+   
+
+      
+      {
+         "id" : "mtgh_MingQuan_trinket",
+         "difficulty" : 0,
+         "dungeon" : "",
+         "entries" :
+         [
+			{ "type" : "nothing", "chances" : 1, "data" : { }},
+      { "type" : "item", "chances" : 2, "data" : { "type" : "trinket", "id" : "MingYuanHuiZi", "amount" : 1 }},
+      { "type" : "item", "chances" : 2, "data" : { "type" : "trinket", "id" : "MingQuanCuiDi", "amount" : 1 }},
+			{ "type" : "item", "chances" : 2, "data" : { "type" : "trinket", "id" : "MingHaiShenYing", "amount" : 1 }},
+			{ "type" : "item", "chances" : 2, "data" : { "type" : "trinket", "id" : "MingTanLuoKe", "amount" : 1 }},
+			{ "type" : "item", "chances" : 1, "data" : { "type" : "trinket", "id" : "ShanYaoYeLan", "amount" : 1 }}
+
+         ]
+      },
+      {
+         "id" : "mtgh_MingQuan_WuPing",
+         "difficulty" : 0,
+         "dungeon" : "",
+         "entries" :
+         [
+			{ "type" : "nothing", "chances" : 0, "data" : { }},
+      { "type" : "item", "chances" : 1, "data" : { "type" : "supply", "id" : "aiyi", "amount" : 1 }},
+      { "type" : "item", "chances" : 2, "data" : { "type" : "supply", "id" : "bugan", "amount" : 1 }},
+			{ "type" : "item", "chances" : 2, "data" : { "type" : "supply", "id" : "chouhen", "amount" : 1 }},
+			{ "type" : "item", "chances" : 2, "data" : { "type" : "supply", "id" : "chousi", "amount" : 1 }},
+			{ "type" : "item", "chances" : 3, "data" : { "type" : "supply", "id" : "liulian", "amount" : 1 }}
+         ]
+      },
+      {
+         "id" : "mtgh_campingskill_WuPing",
+         "difficulty" : 0,
+         "dungeon" : "",
+         "entries" :
+         [
+			{ "type" : "nothing", "chances" : 0, "data" : { }},
+      { "type" : "item", "chances" : 1, "data" : { "type" : "supply", "id" : "aiyi", "amount" : 1 }},
+      { "type" : "item", "chances" : 2, "data" : { "type" : "supply", "id" : "bugan", "amount" : 1 }},
+			{ "type" : "item", "chances" : 2, "data" : { "type" : "supply", "id" : "chouhen", "amount" : 1 }},
+			{ "type" : "item", "chances" : 2, "data" : { "type" : "supply", "id" : "chousi", "amount" : 1 }},
+			{ "type" : "item", "chances" : 3, "data" : { "type" : "supply", "id" : "liulian", "amount" : 1 }}
+         ]
+      }
+
+   ]
+}

@@ -1,0 +1,21 @@
+{
+   "loot_tables" :
+   [
+	  {
+         "id" : "Love_token",
+         "difficulty" : 0,
+         "dungeon" : "",
+         "entries" :
+         [
+            { "type" : "nothing", "chances" : 0, "data" : { }},
+            { "type" : "item", "chances" : 1, "data" : { "type" : "estate", "id" : "Love_Token_A", "amount" : 1 }},
+			{ "type" : "item", "chances" : 0.05, "data" : { "type" : "estate", "id" : "Love_Token_B", "amount" : 1 }},
+                                                   { "type" : "item", "chances" : 0.05, "data" : { "type" : "estate", "id" : "Love_Token_C", "amount" : 1 }},
+			{ "type" : "item", "chances" : 0.05, "data" : { "type" : "estate", "id" : "Love_Token_D", "amount" : 1 }},
+                                                   { "type" : "item", "chances" : 0.05, "data" : { "type" : "estate", "id" : "Love_Token_E", "amount" : 1 }},
+                                                   { "type" : "item", "chances" : 0.05, "data" : { "type" : "estate", "id" : "Love_Token_G", "amount" : 1 }},
+                                                   { "type" : "item", "chances" : 0.01, "data" : { "type" : "estate", "id" : "Love_Token_F", "amount" : 1 }}
+         ]
+      }
+	]
+}

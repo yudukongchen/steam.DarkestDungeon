@@ -1,0 +1,218 @@
+{
+   "entries":
+   [
+     {
+         "id" : "Ceobe_1",
+         "buffs" : 
+         [
+		  "Ceobe_StressL20IfMB",
+		  "Ceobe_Stress20IfNOMB",
+		  "Ceobe_tooltip_1",
+		  "Ceobe_tooltip_2",
+		  "Ceobe_tooltip_3",
+		  "Ceobe_tooltip_4"
+         ],
+         "hero_class_requirements":
+         [
+		 "Ceobe"
+         ],
+		 "set_id" : "Ceobe_Set_0",
+		 "rarity" : "crimson_court",
+         "visual_rarity" : "crimson_court",
+         "price" : 50000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "kill_performer_additional_effects": 
+		  [
+		  "Ceobe Summon MB"
+		  ]
+      },
+	  {
+         "id" : "Ceobe_2",
+         "buffs" : 
+         [
+		  "Ceobe_ACC10IfMB",
+		  "Ceobe_DMGH10IfMB",
+		  "Ceobe_DMGL10IfMB",
+		  "Ceobe_CRIT20IfModeB",
+		  "Ceobe_CRIT20IfModeC",
+		  "Ceobe_tooltip_5",
+		  "Ceobe_tooltip_6",
+		  "Ceobe_tooltip_7"
+         ],
+         "hero_class_requirements":
+         [
+		 "Ceobe"
+         ],
+		 "set_id" : "Ceobe_Set_0",
+		 "rarity" : "crimson_court",
+         "visual_rarity" : "crimson_court",
+         "price" : 50000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "attack_crit_additional_effects": 
+		  [
+		  "Ceobe Tri Charge1"
+		  ]
+      },
+	  {
+         "id" : "Ceobe_3",
+         "buffs" : 
+         [
+		  "Ceobe_DMGH8",
+		  "Ceobe_DMGL8",
+		  "Ceobe_PROT8",
+		  "Ceobe_MaxHp8",
+		  "Ceobe_Stress10",
+		  "Ceobe_tooltip_9"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+		 "set_id" : "Ceobe_Set_1",
+		 "rarity" : "ancestral",
+         "visual_rarity" : "ancestral",
+         "price" : 50000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "ranged_attack_skill_additional_effects": 
+		  [
+		  "Ceobe Tri Mark target"
+		  ]
+      },
+	  {
+         "id" : "Ceobe_4",
+         "buffs" : 
+         [
+		  "Ceobe_DEF20",
+		  "Ceobe_MaxHpL10",
+		  "Ceobe_tooltip_10",
+		  "Ceobe_tooltip_11",
+		  "Ceobe_tooltip_12"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+		 "set_id" : "Ceobe_Set_1",
+		 "rarity" : "ancestral",
+         "visual_rarity" : "ancestral",
+         "price" : 50000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "attack_skill_additional_effects": 
+		  [
+		  "Ceobe Tri Push 1"
+		  ],
+		 "friendly_skill_additional_effects": 
+		  [
+		  "Ceobe Tri Push 1"
+		  ]
+      },
+	  {
+         "id" : "Ceobe_5",
+         "buffs" : 
+         [
+		 "Ceobe_StressL10A",
+		 "Ceobe_tooltip_13",
+		 "Ceobe_tooltip_14",
+		 "Ceobe_tooltip_15",
+		 "Ceobe_tooltip_16"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+		 "rarity" : "very_rare",
+         "visual_rarity" : "very_rare",
+         "price" : 50000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "attack_skill_additional_effects": 
+		  [
+		  "Ceobe Tri HealStress 1"
+		  ],
+		 "friendly_skill_additional_effects": 
+		  [
+		  "Ceobe Tri HealStress 1"
+		  ]
+      },
+	  {
+         "id" : "Ceobe_6",
+         "buffs" : 
+         [
+		  "Ceobe_EatL50",
+		  "DMGH15",
+		  "DMGL15",
+		  "Ceobe_tooltip_17"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+		 "set_id" : "Ceobe_Set_2",
+		 "rarity" : "rare",
+         "visual_rarity" : "rare",
+         "price" : 15000,
+         "limit" : 1,
+         "origin_dungeon" : ""
+      },
+	  {
+         "id" : "Ceobe_7",
+         "buffs" : 
+         [
+		  "Ceobe_EatL50",
+		  "PROT20",
+		  "Ceobe_tooltip_18"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+		 "set_id" : "Ceobe_Set_2",
+		 "rarity" : "rare",
+         "visual_rarity" : "rare",
+         "price" : 15000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "kill_performer_additional_effects": 
+		  [
+		  "Ceobe Tri HealStress"
+		  ]
+      },
+	  {
+         "id" : "Ceobe_8",
+         "buffs" : 
+         [
+		  "Ceobe_StressL10",
+		  "Ceobe_PartySurpriseL20",
+		  "Ceobe_tooltip_19",
+		  "Ceobe_tooltip_20"
+         ],
+         "hero_class_requirements":
+         [
+         ],
+		 "rarity" : "uncommon",
+         "visual_rarity" : "uncommon",
+         "price" : 10000,
+         "limit" : 1,
+         "origin_dungeon" : ""
+      },
+	  {
+         "id" : "Ceobe_9",
+         "buffs" : 
+         [
+		  "Ceobe_StressDmg66Camp",
+		  "Ceobe_StressHeal99Camp",
+		  "Ceobe_tooltip_21",
+		  "Ceobe_tooltip_22",
+		  "Ceobe_tooltip_23"
+         ],
+         "hero_class_requirements":
+         [
+		 "Ceobe"
+         ],
+		 "rarity" : "comet",
+         "visual_rarity" : "comet",
+         "shard" : 10,
+         "limit" : 1,
+         "origin_dungeon" : ""
+      }
+   ]
+}

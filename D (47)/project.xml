@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<project>
+	<PreviewIconFile>preview_icon.png</PreviewIconFile>
+	<ItemDescriptionShort/>
+	<ModDataPath>E:/Steam/steamapps/common/DarkestDungeon/mods/300 Red Lotus Weaken/</ModDataPath>
+	<Title>「红莲」Red Lotus</Title>
+	<Language>english</Language>
+	<UpdateDetails/>
+	<Visibility>public</Visibility>
+	<UploadMode>direct_upload</UploadMode>
+	<VersionMajor>1</VersionMajor>
+	<VersionMinor>22</VersionMinor>
+	<TargetBuild>0</TargetBuild>
+	<Tags>
+		<Tags>Class</Tags>
+		<Tags>New Class</Tags>
+	</Tags>
+	<ItemDescription>This version should be used in the vanilla environment, If you use some mods that increase the difficulty of the game, you can switch to this version [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2615346950]Red Lotus Enhance[/url]
+——————————————————————————
+包含语言 Including languages：
+English: full translation
+中文：完整
+Русский
+
+My other works
+[url=https://steamcommunity.com/sharedfiles/filedetails/?id=2200558948][img]https://i.imgur.com/semsAUz.png[/img][/url] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2200558948]Lilith[/url]
+[url=https://steamcommunity.com/sharedfiles/filedetails/?id=2537880572][img]https://i.imgur.com/rmeFQWi.png[/img][/url][url=https://steamcommunity.com/sharedfiles/filedetails/?id=2537880572]Enid Houndmaster Skin[/url]
+[img]https://i.imgur.com/FfTkMpD.png[/img]Shambler Class([url=https://www.patreon.com/GhastRiv]Patreon[/url] only)
+————————————————————
+This mod is licensed under the Creative Commons license(BY-NC-ND)except for Red Hook and Wizards of the Coast&apos;s copyrighted content.
+[img]https://i.imgur.com/wXbHzIf.png[/img]
+You can check the specifics of that agreement here: https://creativecommons.org/licenses/by-nc-nd/4.0/deed.en
+
+You are free to:Share — copy and redistribute the material in any medium or format
+The licensor cannot revoke these freedoms as long as you follow the license terms.
+Under the following terms:
+Attribution — You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.
+NonCommercial — You may not use the material for commercial purposes.
+NoDerivatives — If you remix, transform, or build upon the material, you may not distribute the modified material.
+No additional restrictions — You may not apply legal terms or technological measures that legally restrict others from doing anything the license permits.
+————————————————————
+Core Mechanic 1 - Additional Attack: An attack that does not kill the target adds a true damage, varying according to skill level
+[img]https://i.imgur.com/3DDwE1H.gif[/img]（The figure performs an additional attack after using the skill once）
+
+Core Mechanic 2 - Recharge: Some skills have a chance to unlock special skills after being used in battle
+
+Detest Strike
+[img]https://i.imgur.com/TXz5aLC.png[/img]
+○○●●|●-●○○
+Melee skill, high recharge rate, backing herself up and dealing extra damage to units with high HP status
+
+Reaction Ray
+[img]https://i.imgur.com/DvywHxD.png[/img]
+●●○○|●●●●
+Single shot skill with average charge rate, deals extra damage to units with high HP status
+
+Crimson Roar
+[img]https://i.imgur.com/asWMRia.png[/img]
+●●●○|●-●-●-●
+Cooldown 4 turns, low recharge rate, very low damage AOE attack, provides buffs
+
+Flame Up
+[img]https://i.imgur.com/E3MYA4B.png[/img]
+●●●●
+Skip next turn, prepare Huge Fall skill, immune to most skills and dots while in the air
+
+Huge Fall
+[img]https://i.imgur.com/oalcYDP.png[/img]
+●●●●|●-●-●-●
+Fall, dealing damage to all enemies, low chance to stun target, adds dot to enemy
+
+Intense Radiation
+[img]https://i.imgur.com/hUoT1ED.png[/img]
+●●○○|○●-●-●
+A skill that can only be used after it has been charged up, dealing massive damage and boosting the effects of the Reaction Ray skill
+
+Burn Out
+[img]https://i.imgur.com/2KgCkyN.png[/img]
+●○○○|●-●-●-●
+A skill that can only be used after it has been charged up, dealing massive damage and boosting the effects of the Reaction Ray skill
+
+————————————————————
+
+[img]https://i.imgur.com/4EiXyBs.png[/img]
+Radiation sample 
+Reduces stun and displacement resistance by 50%, increases Debuff resistance by 50% and Bleed and Blight resistance by 25%
+CRIT+10%
+SPD-2
+
+[img]https://i.imgur.com/J7Tek2t.png[/img]
+&quot;Caesar&quot; fluctuation
+Change in recharge probability: Each time you use an offensive skill you have an additional probability of completing a recharge or even a jump phase. There is a 37% chance of completing the first charge immediately and a 15% chance of completing the second charge immediately
+DMG-5%
+SPD-3
+
+[img]https://i.imgur.com/bQ3XogT.png[/img]
+Pilgrim&apos;s gifts
+Reduces the wait time for a round after the Flame Up skill is used
+When herself is the last unit to start its turn each round +5%DMG +5ACC
+Huge Fall +25%DMG +5ACC
+SPD-4
+
+[img]https://i.imgur.com/KJlo4tP.png[/img]
+Professor&apos;s answer
+Additional attack adds 3 extra points of damage
+Based on 50% of the target&apos;s HP. Skill damage is reduced by 10% for every 10% of that HP above the target and increased by 15% for every 10% of that HP below that HP
+SPD-5
+
+[img]https://i.imgur.com/Iomz3rI.png[/img]
+&quot;Oxygen Destroyer&quot; CC
+Reaction Ray has a 33% chance of gaining an extra turn on a hit and does +25% damage in the extra turn
+Charge lock, can no longer use Intense Radiation and Burn Out
+Reaction Ray +5%CRIT 15ACC
+SPD-1
+
+DESTROY
+-100%% MAX HP/ DMG / ACC
+
+[img]https://i.imgur.com/ErYWbYe.png[/img]
+MOP2 Bomb CC
+Reaction Ray has a 33% chance of gaining an extra turn on a hit and does -50% damage in the extra turn
+Reaction Ray and Red lotus skill: +10% CRIT
+SPD-1
+
+DESTROY
+-100%% MAX HP/ DMG / ACC
+
+[img]https://i.imgur.com/w53gskn.png[/img]
+Titan&apos;s booty
+DMG-35%
+All Red lotus skill +6 DMG
+
+Problems that are known but cannot be fixed or are difficult to fix perfectly and do not need to be resubmitted if you encounter these issues:
+
+She will not display her model when she is selected as targets by friendly skills in combat and at the end of combat, there is no technical solution to this
+
+————————————————————
+List of Producers，In no particular order
+
+Main Producer: Deovolente
+Programmer, Sound: Kaze*
+Art, Copywriter: 猪麻
+Animation: Deovolente
+Translator: an a the end  Лейтенант Смайли
+————————————————————
+If you think this mod is not bad.Perhaps you could buy me a cup of coffee to keep me going with my new creation.
+
+Here&apos;s my patreon: https://www.patreon.com/GhastRiv</ItemDescription>
+	<PublishedFileId>2615347226</PublishedFileId>
+</project>
+

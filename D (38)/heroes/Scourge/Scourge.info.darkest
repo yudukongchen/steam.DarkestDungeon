@@ -1,0 +1,236 @@
+resistances: .stun 500% .poison 0% .bleed 0% .disease 300% .move 50% .debuff 100% .death_blow 150% .trap 20%
+
+crit:  .effects "Scourge CRIT 99DamageHeal" "Scourge Crit Re" "Scourge Summon CG" "Scourge Crit HealStress"
+
+weapon: .name "Scourge_weapon_0" .atk 0% .dmg 8 20 .crit -10000% .spd 9
+weapon: .name "Scourge_weapon_1" .atk 0% .dmg 10 24 .crit -10000% .spd 10 .upgradeRequirementCode 0
+weapon: .name "Scourge_weapon_2" .atk 0% .dmg 12 28 .crit -10000% .spd 11 .upgradeRequirementCode 1
+weapon: .name "Scourge_weapon_3" .atk 0% .dmg 16 32 .crit -10000% .spd 12 .upgradeRequirementCode 2
+weapon: .name "Scourge_weapon_4" .atk 0% .dmg 18 36 .crit -10000% .spd 13 .upgradeRequirementCode 3
+armour: .name "Scourge_armour_0" .def 25% .prot 0 .hp 56 .spd 0
+armour: .name "Scourge_armour_1" .def 33% .prot 0 .hp 68 .spd 0 .upgradeRequirementCode 0
+armour: .name "Scourge_armour_2" .def 40% .prot 0 .hp 80 .spd 0 .upgradeRequirementCode 1
+armour: .name "Scourge_armour_3" .def 50% .prot 0 .hp 92 .spd 0 .upgradeRequirementCode 2
+armour: .name "Scourge_armour_4" .def 50% .prot 0 .hp 104 .spd 0 .upgradeRequirementCode 3
+
+//SK1 
+combat_skill: .id "Scourge_Skill_1" .level 0 .type "melee" .atk 100% .dmg -65% .crit 0% .launch 12 .target 123 .is_crit_valid True .per_battle_limit 2 .rank_damage_modifiers 0 0 0 0.1 .damage_heal_base_class_ids Scourge .effect "Scourge Uncontrol" "Scourge SK1 Mark" "Scourge SK1 DeBuff" "Scourge SK1CG33 Poison 1" "Scourge 66_DamageHeal" "Scourge Stun 99" .valid_modes Scourge_A1 Scourge_A2
+combat_skill: .id "Scourge_Skill_1" .level 1 .type "melee" .atk 105% .dmg -65% .crit 0% .launch 12 .target 123 .is_crit_valid True .per_battle_limit 2 .rank_damage_modifiers 0 0 0 0.1 .damage_heal_base_class_ids Scourge .effect "Scourge Uncontrol" "Scourge SK1 Mark" "Scourge SK1 DeBuff" "Scourge SK1CG33 Poison 1" "Scourge 66_DamageHeal" "Scourge Stun 99" .valid_modes Scourge_A1 Scourge_A2
+combat_skill: .id "Scourge_Skill_1" .level 2 .type "melee" .atk 110% .dmg -65% .crit 0% .launch 12 .target 123 .is_crit_valid True .per_battle_limit 2 .rank_damage_modifiers 0 0 0 0.1 .damage_heal_base_class_ids Scourge .effect "Scourge Uncontrol" "Scourge SK1 Mark" "Scourge SK1 DeBuff" "Scourge SK1CG33 Poison 2" "Scourge 66_DamageHeal" "Scourge Stun 99" .valid_modes Scourge_A1 Scourge_A2
+combat_skill: .id "Scourge_Skill_1" .level 3 .type "melee" .atk 115% .dmg -65% .crit 0% .launch 12 .target 123 .is_crit_valid True .per_battle_limit 2 .rank_damage_modifiers 0 0 0 0.1 .damage_heal_base_class_ids Scourge .effect "Scourge Uncontrol" "Scourge SK1 Mark" "Scourge SK1 DeBuff" "Scourge SK1CG33 Poison 2" "Scourge 66_DamageHeal" "Scourge Stun 99" .valid_modes Scourge_A1 Scourge_A2
+combat_skill: .id "Scourge_Skill_1" .level 4 .type "melee" .atk 120% .dmg -65% .crit 0% .launch 12 .target 123 .is_crit_valid True .per_battle_limit 2 .rank_damage_modifiers 0 0 0 0.1 .damage_heal_base_class_ids Scourge .effect "Scourge Uncontrol" "Scourge SK1 Mark" "Scourge SK1 DeBuff" "Scourge SK1CG33 Poison 3" "Scourge 66_DamageHeal" "Scourge Stun 99" .valid_modes Scourge_A1 Scourge_A2
+
+combat_skill: .id "Scourge_Skill_1" .level 0 .Scourge_A1_effects "Scourge SK1 DMGL20" "Scourge 1Turn" "Scourge Party ACC5" "Scourge Mode A2Q" .valid_modes Scourge_A1 Scourge_A2
+combat_skill: .id "Scourge_Skill_1" .level 1 .Scourge_A1_effects "Scourge SK1 DMGL20" "Scourge 1Turn" "Scourge Party ACC5" "Scourge Mode A2Q" .valid_modes Scourge_A1 Scourge_A2
+combat_skill: .id "Scourge_Skill_1" .level 2 .Scourge_A1_effects "Scourge SK1 DMGL20" "Scourge 1Turn" "Scourge Party ACC5" "Scourge Mode A2Q" .valid_modes Scourge_A1 Scourge_A2
+combat_skill: .id "Scourge_Skill_1" .level 3 .Scourge_A1_effects "Scourge SK1 DMGL20" "Scourge 1Turn" "Scourge Party ACC5" "Scourge Mode A2Q" .valid_modes Scourge_A1 Scourge_A2
+combat_skill: .id "Scourge_Skill_1" .level 4 .Scourge_A1_effects "Scourge SK1 DMGL20" "Scourge 1Turn" "Scourge Party ACC5" "Scourge Mode A2Q" .valid_modes Scourge_A1 Scourge_A2
+
+combat_skill: .id "Scourge_Skill_1" .level 0 .Scourge_A2_effects "Scourge Party ACC10" "Scourge BIG Charge1" "Scourge Charge1" "Scourge Charge1 Tooltip" "Scourge Mode A1" .valid_modes Scourge_A1 Scourge_A2
+combat_skill: .id "Scourge_Skill_1" .level 1 .Scourge_A2_effects "Scourge Party ACC10" "Scourge BIG Charge1" "Scourge Charge1" "Scourge Charge1 Tooltip" "Scourge Mode A1" .valid_modes Scourge_A1 Scourge_A2
+combat_skill: .id "Scourge_Skill_1" .level 2 .Scourge_A2_effects "Scourge Party ACC10" "Scourge BIG Charge1" "Scourge Charge1" "Scourge Charge1 Tooltip" "Scourge Mode A1" .valid_modes Scourge_A1 Scourge_A2
+combat_skill: .id "Scourge_Skill_1" .level 3 .Scourge_A2_effects "Scourge Party ACC10" "Scourge BIG Charge1" "Scourge Charge1" "Scourge Charge1 Tooltip" "Scourge Mode A1" .valid_modes Scourge_A1 Scourge_A2
+combat_skill: .id "Scourge_Skill_1" .level 4 .Scourge_A2_effects "Scourge Party ACC10" "Scourge BIG Charge1" "Scourge Charge1" "Scourge Charge1 Tooltip" "Scourge Mode A1" .valid_modes Scourge_A1 Scourge_A2
+
+combat_skill: .id "Scourge_Skill_1" .level 0 .effect "SK1_Scourge_tooltip1" "SK1_Scourge_tooltip4" .Scourge_A1_effects "SK1_Scourge_tooltip2" .Scourge_A2_effects "SK1_Scourge_tooltip3" .valid_modes Scourge_A1 Scourge_A2
+combat_skill: .id "Scourge_Skill_1" .level 1 .effect "SK1_Scourge_tooltip1" "SK1_Scourge_tooltip4" .Scourge_A1_effects "SK1_Scourge_tooltip2" .Scourge_A2_effects "SK1_Scourge_tooltip3" .valid_modes Scourge_A1 Scourge_A2
+combat_skill: .id "Scourge_Skill_1" .level 2 .effect "SK1_Scourge_tooltip1" "SK1_Scourge_tooltip4" .Scourge_A1_effects "SK1_Scourge_tooltip2" .Scourge_A2_effects "SK1_Scourge_tooltip3" .valid_modes Scourge_A1 Scourge_A2
+combat_skill: .id "Scourge_Skill_1" .level 3 .effect "SK1_Scourge_tooltip1" "SK1_Scourge_tooltip4" .Scourge_A1_effects "SK1_Scourge_tooltip2" .Scourge_A2_effects "SK1_Scourge_tooltip3" .valid_modes Scourge_A1 Scourge_A2
+combat_skill: .id "Scourge_Skill_1" .level 4 .effect "SK1_Scourge_tooltip1" "SK1_Scourge_tooltip4" .Scourge_A1_effects "SK1_Scourge_tooltip2" .Scourge_A2_effects "SK1_Scourge_tooltip3" .valid_modes Scourge_A1 Scourge_A2
+
+//SK2
+combat_skill: .id "Scourge_Skill_2" .level 0 .type "melee" .atk 110% .dmg -80% .crit 0% .launch 12 .target ~12 .is_crit_valid True .per_battle_limit 1 .rank_damage_modifiers 0 0 0 0.1 .damage_heal_base_class_ids Scourge .effect "Scourge Uncontrol" "Scourge SK2 Mark" "Scourge SK2 DeBuff" "Scourge SK2CG33 Poison 1" "Scourge SK2CG66 DeBuffA" "Scourge SK2CG66 DeBuffB" "Scourge 99_DamageHeal" .valid_modes Scourge_A1 Scourge_A2
+combat_skill: .id "Scourge_Skill_2" .level 1 .type "melee" .atk 115% .dmg -80% .crit 0% .launch 12 .target ~12 .is_crit_valid True .per_battle_limit 1 .rank_damage_modifiers 0 0 0 0.1 .damage_heal_base_class_ids Scourge .effect "Scourge Uncontrol" "Scourge SK2 Mark" "Scourge SK2 DeBuff" "Scourge SK2CG33 Poison 1" "Scourge SK2CG66 DeBuffA" "Scourge SK2CG66 DeBuffB" "Scourge 99_DamageHeal" .valid_modes Scourge_A1 Scourge_A2
+combat_skill: .id "Scourge_Skill_2" .level 2 .type "melee" .atk 120% .dmg -80% .crit 0% .launch 12 .target ~12 .is_crit_valid True .per_battle_limit 1 .rank_damage_modifiers 0 0 0 0.1 .damage_heal_base_class_ids Scourge .effect "Scourge Uncontrol" "Scourge SK2 Mark" "Scourge SK2 DeBuff" "Scourge SK2CG33 Poison 2" "Scourge SK2CG66 DeBuffA" "Scourge SK2CG66 DeBuffB" "Scourge 99_DamageHeal" .valid_modes Scourge_A1 Scourge_A2
+combat_skill: .id "Scourge_Skill_2" .level 3 .type "melee" .atk 125% .dmg -80% .crit 0% .launch 12 .target ~12 .is_crit_valid True .per_battle_limit 1 .rank_damage_modifiers 0 0 0 0.1 .damage_heal_base_class_ids Scourge .effect "Scourge Uncontrol" "Scourge SK2 Mark" "Scourge SK2 DeBuff" "Scourge SK2CG33 Poison 2" "Scourge SK2CG66 DeBuffA" "Scourge SK2CG66 DeBuffB" "Scourge 99_DamageHeal" .valid_modes Scourge_A1 Scourge_A2
+combat_skill: .id "Scourge_Skill_2" .level 4 .type "melee" .atk 130% .dmg -80% .crit 0% .launch 12 .target ~12 .is_crit_valid True .per_battle_limit 1 .rank_damage_modifiers 0 0 0 0.1 .damage_heal_base_class_ids Scourge .effect "Scourge Uncontrol" "Scourge SK2 Mark" "Scourge SK2 DeBuff" "Scourge SK2CG33 Poison 3" "Scourge SK2CG66 DeBuffA" "Scourge SK2CG66 DeBuffB" "Scourge 99_DamageHeal" .valid_modes Scourge_A1 Scourge_A2
+
+combat_skill: .id "Scourge_Skill_2" .level 0 .effect "Scourge BIG Charge2" "Scourge Charge2" "Scourge Charge2 Tooltip" "Scourge Party DEF10" .valid_modes Scourge_A1 Scourge_A2
+combat_skill: .id "Scourge_Skill_2" .level 1 .effect "Scourge BIG Charge2" "Scourge Charge2" "Scourge Charge2 Tooltip" "Scourge Party DEF10" .valid_modes Scourge_A1 Scourge_A2
+combat_skill: .id "Scourge_Skill_2" .level 2 .effect "Scourge BIG Charge2" "Scourge Charge2" "Scourge Charge2 Tooltip" "Scourge Party DEF10" .valid_modes Scourge_A1 Scourge_A2
+combat_skill: .id "Scourge_Skill_2" .level 3 .effect "Scourge BIG Charge2" "Scourge Charge2" "Scourge Charge2 Tooltip" "Scourge Party DEF10" .valid_modes Scourge_A1 Scourge_A2
+combat_skill: .id "Scourge_Skill_2" .level 4 .effect "Scourge BIG Charge2" "Scourge Charge2" "Scourge Charge2 Tooltip" "Scourge Party DEF10" .valid_modes Scourge_A1 Scourge_A2
+
+combat_skill: .id "Scourge_Skill_2" .level 0 .effect "SK2_Scourge_tooltip1" "SK2_Scourge_tooltip2" "SK2_Scourge_tooltip3" "SK2_Scourge_tooltip4" "SK2_Scourge_tooltip5" .valid_modes Scourge_A1 Scourge_A2
+combat_skill: .id "Scourge_Skill_2" .level 1 .effect "SK2_Scourge_tooltip1" "SK2_Scourge_tooltip2" "SK2_Scourge_tooltip3" "SK2_Scourge_tooltip4" "SK2_Scourge_tooltip5" .valid_modes Scourge_A1 Scourge_A2
+combat_skill: .id "Scourge_Skill_2" .level 2 .effect "SK2_Scourge_tooltip1" "SK2_Scourge_tooltip2" "SK2_Scourge_tooltip3" "SK2_Scourge_tooltip4" "SK2_Scourge_tooltip5" .valid_modes Scourge_A1 Scourge_A2
+combat_skill: .id "Scourge_Skill_2" .level 3 .effect "SK2_Scourge_tooltip1" "SK2_Scourge_tooltip2" "SK2_Scourge_tooltip3" "SK2_Scourge_tooltip4" "SK2_Scourge_tooltip5" .valid_modes Scourge_A1 Scourge_A2
+combat_skill: .id "Scourge_Skill_2" .level 4 .effect "SK2_Scourge_tooltip1" "SK2_Scourge_tooltip2" "SK2_Scourge_tooltip3" "SK2_Scourge_tooltip4" "SK2_Scourge_tooltip5" .valid_modes Scourge_A1 Scourge_A2
+
+//SK3
+combat_skill: .id "Scourge_Skill_3" .level 0 .type "ranged" .atk 500% .dmg -70% .crit 0% .launch 12 .target 1234 .is_crit_valid True .can_miss false .per_battle_limit 1 .rank_damage_modifiers 0 0 0 0.1 .move 3 0 .damage_heal_base_class_ids Scourge .effect "Scourge Uncontrol" "Scourge Party BleedPoisonBuff" "Scourge SK3CG66 DeBuff" "Scourge SK3CG99 DeBuff" "Scourge Stun 132" "Scourge 33_DamageHeal" .valid_modes Scourge_A1 Scourge_A2
+combat_skill: .id "Scourge_Skill_3" .level 0 .effect "Scourge Clear Guard Target" "Scourge Block Guard" "Scourge BIG Charge1" "Scourge Charge1" "Scourge Charge1 Tooltip" "Scourge Party DEF10" .valid_modes Scourge_A1 Scourge_A2
+combat_skill: .id "Scourge_Skill_3" .level 0 .effect "SK3_Scourge_tooltip1" "SK3_Scourge_tooltip2" "SK3_Scourge_tooltip3" "SK3_Scourge_tooltip4" "SK3_Scourge_tooltip5" "SK3_Scourge_tooltip5_1" .valid_modes Scourge_A1 Scourge_A2
+
+//SK4
+combat_skill: .id "Scourge_Skill_4" .level 0 .type "melee" .atk 95% .dmg -60% .crit 0% .launch 12 .target 1234 .is_crit_valid True .per_battle_limit 2 .rank_damage_modifiers 0 0 0 0.1 .damage_heal_base_class_ids Scourge .effect "Scourge Uncontrol" "Scourge SK4 Mark" "Scourge SK4 DeBuff" "Scourge SK4CG33 Bleed 1" "Scourge 66_DamageHeal" "Scourge SK4CG99 DeBuff" .valid_modes Scourge_B1 Scourge_B2
+combat_skill: .id "Scourge_Skill_4" .level 1 .type "melee" .atk 100% .dmg -60% .crit 0% .launch 12 .target 1234 .is_crit_valid True .per_battle_limit 2 .rank_damage_modifiers 0 0 0 0.1 .damage_heal_base_class_ids Scourge .effect "Scourge Uncontrol" "Scourge SK4 Mark" "Scourge SK4 DeBuff" "Scourge SK4CG33 Bleed 1" "Scourge 66_DamageHeal" "Scourge SK4CG99 DeBuff" .valid_modes Scourge_B1 Scourge_B2
+combat_skill: .id "Scourge_Skill_4" .level 2 .type "melee" .atk 105% .dmg -60% .crit 0% .launch 12 .target 1234 .is_crit_valid True .per_battle_limit 2 .rank_damage_modifiers 0 0 0 0.1 .damage_heal_base_class_ids Scourge .effect "Scourge Uncontrol" "Scourge SK4 Mark" "Scourge SK4 DeBuff" "Scourge SK4CG33 Bleed 2" "Scourge 66_DamageHeal" "Scourge SK4CG99 DeBuff" .valid_modes Scourge_B1 Scourge_B2
+combat_skill: .id "Scourge_Skill_4" .level 3 .type "melee" .atk 110% .dmg -60% .crit 0% .launch 12 .target 1234 .is_crit_valid True .per_battle_limit 2 .rank_damage_modifiers 0 0 0 0.1 .damage_heal_base_class_ids Scourge .effect "Scourge Uncontrol" "Scourge SK4 Mark" "Scourge SK4 DeBuff" "Scourge SK4CG33 Bleed 2" "Scourge 66_DamageHeal" "Scourge SK4CG99 DeBuff" .valid_modes Scourge_B1 Scourge_B2
+combat_skill: .id "Scourge_Skill_4" .level 4 .type "melee" .atk 115% .dmg -60% .crit 0% .launch 12 .target 1234 .is_crit_valid True .per_battle_limit 2 .rank_damage_modifiers 0 0 0 0.1 .damage_heal_base_class_ids Scourge .effect "Scourge Uncontrol" "Scourge SK4 Mark" "Scourge SK4 DeBuff" "Scourge SK4CG33 Bleed 3" "Scourge 66_DamageHeal" "Scourge SK4CG99 DeBuff" .valid_modes Scourge_B1 Scourge_B2
+
+combat_skill: .id "Scourge_Skill_4" .level 0 .Scourge_B1_effects "Scourge SK4 DMGL20" "Scourge 1Turn" "Scourge Party DMG5" "Scourge Mode B2Q" .valid_modes Scourge_B1 Scourge_B2
+combat_skill: .id "Scourge_Skill_4" .level 1 .Scourge_B1_effects "Scourge SK4 DMGL20" "Scourge 1Turn" "Scourge Party DMG5" "Scourge Mode B2Q" .valid_modes Scourge_B1 Scourge_B2
+combat_skill: .id "Scourge_Skill_4" .level 2 .Scourge_B1_effects "Scourge SK4 DMGL20" "Scourge 1Turn" "Scourge Party DMG5" "Scourge Mode B2Q" .valid_modes Scourge_B1 Scourge_B2
+combat_skill: .id "Scourge_Skill_4" .level 3 .Scourge_B1_effects "Scourge SK4 DMGL20" "Scourge 1Turn" "Scourge Party DMG5" "Scourge Mode B2Q" .valid_modes Scourge_B1 Scourge_B2
+combat_skill: .id "Scourge_Skill_4" .level 4 .Scourge_B1_effects "Scourge SK4 DMGL20" "Scourge 1Turn" "Scourge Party DMG5" "Scourge Mode B2Q" .valid_modes Scourge_B1 Scourge_B2
+
+combat_skill: .id "Scourge_Skill_4" .level 0 .Scourge_B2_effects "Scourge Party DMG1" "Scourge BIG Charge1" "Scourge Charge1" "Scourge Charge1 Tooltip" "Scourge Mode B1" .valid_modes Scourge_B1 Scourge_B2
+combat_skill: .id "Scourge_Skill_4" .level 1 .Scourge_B2_effects "Scourge Party DMG1" "Scourge BIG Charge1" "Scourge Charge1" "Scourge Charge1 Tooltip" "Scourge Mode B1" .valid_modes Scourge_B1 Scourge_B2
+combat_skill: .id "Scourge_Skill_4" .level 2 .Scourge_B2_effects "Scourge Party DMG1" "Scourge BIG Charge1" "Scourge Charge1" "Scourge Charge1 Tooltip" "Scourge Mode B1" .valid_modes Scourge_B1 Scourge_B2
+combat_skill: .id "Scourge_Skill_4" .level 3 .Scourge_B2_effects "Scourge Party DMG1" "Scourge BIG Charge1" "Scourge Charge1" "Scourge Charge1 Tooltip" "Scourge Mode B1" .valid_modes Scourge_B1 Scourge_B2
+combat_skill: .id "Scourge_Skill_4" .level 4 .Scourge_B2_effects "Scourge Party DMG1" "Scourge BIG Charge1" "Scourge Charge1" "Scourge Charge1 Tooltip" "Scourge Mode B1" .valid_modes Scourge_B1 Scourge_B2
+
+combat_skill: .id "Scourge_Skill_4" .level 0 .effect "SK4_Scourge_tooltip1" "SK4_Scourge_tooltip4" "SK4_Scourge_tooltip5" .Scourge_B1_effects "SK4_Scourge_tooltip2" .Scourge_B2_effects "SK4_Scourge_tooltip3" .valid_modes Scourge_B1 Scourge_B2
+combat_skill: .id "Scourge_Skill_4" .level 1 .effect "SK4_Scourge_tooltip1" "SK4_Scourge_tooltip4" "SK4_Scourge_tooltip5" .Scourge_B1_effects "SK4_Scourge_tooltip2" .Scourge_B2_effects "SK4_Scourge_tooltip3" .valid_modes Scourge_B1 Scourge_B2
+combat_skill: .id "Scourge_Skill_4" .level 2 .effect "SK4_Scourge_tooltip1" "SK4_Scourge_tooltip4" "SK4_Scourge_tooltip5" .Scourge_B1_effects "SK4_Scourge_tooltip2" .Scourge_B2_effects "SK4_Scourge_tooltip3" .valid_modes Scourge_B1 Scourge_B2
+combat_skill: .id "Scourge_Skill_4" .level 3 .effect "SK4_Scourge_tooltip1" "SK4_Scourge_tooltip4" "SK4_Scourge_tooltip5" .Scourge_B1_effects "SK4_Scourge_tooltip2" .Scourge_B2_effects "SK4_Scourge_tooltip3" .valid_modes Scourge_B1 Scourge_B2
+combat_skill: .id "Scourge_Skill_4" .level 4 .effect "SK4_Scourge_tooltip1" "SK4_Scourge_tooltip4" "SK4_Scourge_tooltip5" .Scourge_B1_effects "SK4_Scourge_tooltip2" .Scourge_B2_effects "SK4_Scourge_tooltip3" .valid_modes Scourge_B1 Scourge_B2
+
+//SK5
+combat_skill: .id "Scourge_Skill_5" .level 0 .type "melee" .atk 100% .dmg -85% .crit 0% .launch 12 .target ~1234 .is_crit_valid True .per_battle_limit 1 .rank_damage_modifiers 0 0 0 0.1 .damage_heal_base_class_ids Scourge .effect "Scourge Uncontrol" "Scourge SK5 Mark" "Scourge SK5 DeBuff" "Scourge SK5CG33 Bleed 1" "Scourge SK5CG66 DeBuff" "Scourge 99_DamageHeal" .valid_modes Scourge_B1 Scourge_B2
+combat_skill: .id "Scourge_Skill_5" .level 1 .type "melee" .atk 105% .dmg -85% .crit 0% .launch 12 .target ~1234 .is_crit_valid True .per_battle_limit 1 .rank_damage_modifiers 0 0 0 0.1 .damage_heal_base_class_ids Scourge .effect "Scourge Uncontrol" "Scourge SK5 Mark" "Scourge SK5 DeBuff" "Scourge SK5CG33 Bleed 1" "Scourge SK5CG66 DeBuff" "Scourge 99_DamageHeal" .valid_modes Scourge_B1 Scourge_B2
+combat_skill: .id "Scourge_Skill_5" .level 2 .type "melee" .atk 110% .dmg -85% .crit 0% .launch 12 .target ~1234 .is_crit_valid True .per_battle_limit 1 .rank_damage_modifiers 0 0 0 0.1 .damage_heal_base_class_ids Scourge .effect "Scourge Uncontrol" "Scourge SK5 Mark" "Scourge SK5 DeBuff" "Scourge SK5CG33 Bleed 2" "Scourge SK5CG66 DeBuff" "Scourge 99_DamageHeal" .valid_modes Scourge_B1 Scourge_B2
+combat_skill: .id "Scourge_Skill_5" .level 3 .type "melee" .atk 115% .dmg -85% .crit 0% .launch 12 .target ~1234 .is_crit_valid True .per_battle_limit 1 .rank_damage_modifiers 0 0 0 0.1 .damage_heal_base_class_ids Scourge .effect "Scourge Uncontrol" "Scourge SK5 Mark" "Scourge SK5 DeBuff" "Scourge SK5CG33 Bleed 2" "Scourge SK5CG66 DeBuff" "Scourge 99_DamageHeal" .valid_modes Scourge_B1 Scourge_B2
+combat_skill: .id "Scourge_Skill_5" .level 4 .type "melee" .atk 120% .dmg -85% .crit 0% .launch 12 .target ~1234 .is_crit_valid True .per_battle_limit 1 .rank_damage_modifiers 0 0 0 0.1 .damage_heal_base_class_ids Scourge .effect "Scourge Uncontrol" "Scourge SK5 Mark" "Scourge SK5 DeBuff" "Scourge SK5CG33 Bleed 3" "Scourge SK5CG66 DeBuff" "Scourge 99_DamageHeal" .valid_modes Scourge_B1 Scourge_B2
+
+combat_skill: .id "Scourge_Skill_5" .level 0 .effect "Scourge BIG Charge2" "Scourge Charge2" "Scourge Charge2 Tooltip" "Scourge Party DEF10" .valid_modes Scourge_B1 Scourge_B2
+combat_skill: .id "Scourge_Skill_5" .level 1 .effect "Scourge BIG Charge2" "Scourge Charge2" "Scourge Charge2 Tooltip" "Scourge Party DEF10" .valid_modes Scourge_B1 Scourge_B2
+combat_skill: .id "Scourge_Skill_5" .level 2 .effect "Scourge BIG Charge2" "Scourge Charge2" "Scourge Charge2 Tooltip" "Scourge Party DEF10" .valid_modes Scourge_B1 Scourge_B2
+combat_skill: .id "Scourge_Skill_5" .level 3 .effect "Scourge BIG Charge2" "Scourge Charge2" "Scourge Charge2 Tooltip" "Scourge Party DEF10" .valid_modes Scourge_B1 Scourge_B2
+combat_skill: .id "Scourge_Skill_5" .level 4 .effect "Scourge BIG Charge2" "Scourge Charge2" "Scourge Charge2 Tooltip" "Scourge Party DEF10" .valid_modes Scourge_B1 Scourge_B2
+
+combat_skill: .id "Scourge_Skill_5" .level 0 .effect "SK5_Scourge_tooltip1" "SK5_Scourge_tooltip2" "SK5_Scourge_tooltip3" "SK5_Scourge_tooltip4" "SK5_Scourge_tooltip5" .valid_modes Scourge_B1 Scourge_B2
+combat_skill: .id "Scourge_Skill_5" .level 1 .effect "SK5_Scourge_tooltip1" "SK5_Scourge_tooltip2" "SK5_Scourge_tooltip3" "SK5_Scourge_tooltip4" "SK5_Scourge_tooltip5" .valid_modes Scourge_B1 Scourge_B2
+combat_skill: .id "Scourge_Skill_5" .level 2 .effect "SK5_Scourge_tooltip1" "SK5_Scourge_tooltip2" "SK5_Scourge_tooltip3" "SK5_Scourge_tooltip4" "SK5_Scourge_tooltip5" .valid_modes Scourge_B1 Scourge_B2
+combat_skill: .id "Scourge_Skill_5" .level 3 .effect "SK5_Scourge_tooltip1" "SK5_Scourge_tooltip2" "SK5_Scourge_tooltip3" "SK5_Scourge_tooltip4" "SK5_Scourge_tooltip5" .valid_modes Scourge_B1 Scourge_B2
+combat_skill: .id "Scourge_Skill_5" .level 4 .effect "SK5_Scourge_tooltip1" "SK5_Scourge_tooltip2" "SK5_Scourge_tooltip3" "SK5_Scourge_tooltip4" "SK5_Scourge_tooltip5" .valid_modes Scourge_B1 Scourge_B2
+
+//SK6
+combat_skill: .id "Scourge_Skill_6" .level 0 .type "ranged" .atk 500% .dmg -80% .crit 0% .launch 34 .target 1234 .is_crit_valid True .can_miss false .per_battle_limit 1 .rank_damage_modifiers 0 0 0 0.1 .move 0 1 .damage_heal_base_class_ids Scourge .effect "Scourge Uncontrol" "Scourge Party HealBuff" "Scourge SK6 DeBuff" "Scourge SK6 Party DeBuff" "Scourge SK6 TrueDamage 1" "Scourge 66_DamageHeal" .valid_modes Scourge_B1 Scourge_B2
+combat_skill: .id "Scourge_Skill_6" .level 1 .type "ranged" .atk 500% .dmg -80% .crit 0% .launch 34 .target 1234 .is_crit_valid True .can_miss false .per_battle_limit 1 .rank_damage_modifiers 0 0 0 0.1 .move 0 1 .damage_heal_base_class_ids Scourge .effect "Scourge Uncontrol" "Scourge Party HealBuff" "Scourge SK6 DeBuff" "Scourge SK6 Party DeBuff" "Scourge SK6 TrueDamage 1" "Scourge 66_DamageHeal" .valid_modes Scourge_B1 Scourge_B2
+combat_skill: .id "Scourge_Skill_6" .level 2 .type "ranged" .atk 500% .dmg -80% .crit 0% .launch 34 .target 1234 .is_crit_valid True .can_miss false .per_battle_limit 1 .rank_damage_modifiers 0 0 0 0.1 .move 0 1 .damage_heal_base_class_ids Scourge .effect "Scourge Uncontrol" "Scourge Party HealBuff" "Scourge SK6 DeBuff" "Scourge SK6 Party DeBuff" "Scourge SK6 TrueDamage 2" "Scourge 66_DamageHeal" .valid_modes Scourge_B1 Scourge_B2
+combat_skill: .id "Scourge_Skill_6" .level 3 .type "ranged" .atk 500% .dmg -80% .crit 0% .launch 34 .target 1234 .is_crit_valid True .can_miss false .per_battle_limit 1 .rank_damage_modifiers 0 0 0 0.1 .move 0 1 .damage_heal_base_class_ids Scourge .effect "Scourge Uncontrol" "Scourge Party HealBuff" "Scourge SK6 DeBuff" "Scourge SK6 Party DeBuff" "Scourge SK6 TrueDamage 2" "Scourge 66_DamageHeal" .valid_modes Scourge_B1 Scourge_B2
+combat_skill: .id "Scourge_Skill_6" .level 4 .type "ranged" .atk 500% .dmg -80% .crit 0% .launch 34 .target 1234 .is_crit_valid True .can_miss false .per_battle_limit 1 .rank_damage_modifiers 0 0 0 0.1 .move 0 1 .damage_heal_base_class_ids Scourge .effect "Scourge Uncontrol" "Scourge Party HealBuff" "Scourge SK6 DeBuff" "Scourge SK6 Party DeBuff" "Scourge SK6 TrueDamage 3" "Scourge 66_DamageHeal" .valid_modes Scourge_B1 Scourge_B2
+
+combat_skill: .id "Scourge_Skill_6" .level 0 .effect "Scourge SK6 Selfbuff" "Scourge SK6CG33 DeBuff" "Scourge SK6CG99 DeBuff 1" "Scourge SK6CG132 DeBuff" .valid_modes Scourge_B1 Scourge_B2
+combat_skill: .id "Scourge_Skill_6" .level 1 .effect "Scourge SK6 Selfbuff" "Scourge SK6CG33 DeBuff" "Scourge SK6CG99 DeBuff 2" "Scourge SK6CG132 DeBuff" .valid_modes Scourge_B1 Scourge_B2
+combat_skill: .id "Scourge_Skill_6" .level 2 .effect "Scourge SK6 Selfbuff" "Scourge SK6CG33 DeBuff" "Scourge SK6CG99 DeBuff 3" "Scourge SK6CG132 DeBuff" .valid_modes Scourge_B1 Scourge_B2
+combat_skill: .id "Scourge_Skill_6" .level 3 .effect "Scourge SK6 Selfbuff" "Scourge SK6CG33 DeBuff" "Scourge SK6CG99 DeBuff 4" "Scourge SK6CG132 DeBuff" .valid_modes Scourge_B1 Scourge_B2
+combat_skill: .id "Scourge_Skill_6" .level 4 .effect "Scourge SK6 Selfbuff" "Scourge SK6CG33 DeBuff" "Scourge SK6CG99 DeBuff 5" "Scourge SK6CG132 DeBuff" .valid_modes Scourge_B1 Scourge_B2
+
+combat_skill: .id "Scourge_Skill_6" .level 0 .effect "SK6_Scourge_tooltip1" "SK6_Scourge_tooltip2" "SK6_Scourge_tooltip3" "SK6_Scourge_tooltip4" "SK6_Scourge_tooltip5" .valid_modes Scourge_B1 Scourge_B2
+combat_skill: .id "Scourge_Skill_6" .level 1 .effect "SK6_Scourge_tooltip1" "SK6_Scourge_tooltip2_1" "SK6_Scourge_tooltip3" "SK6_Scourge_tooltip4" "SK6_Scourge_tooltip5" .valid_modes Scourge_B1 Scourge_B2
+combat_skill: .id "Scourge_Skill_6" .level 2 .effect "SK6_Scourge_tooltip1" "SK6_Scourge_tooltip2_1" "SK6_Scourge_tooltip3" "SK6_Scourge_tooltip4" "SK6_Scourge_tooltip5" .valid_modes Scourge_B1 Scourge_B2
+combat_skill: .id "Scourge_Skill_6" .level 3 .effect "SK6_Scourge_tooltip1" "SK6_Scourge_tooltip2_2" "SK6_Scourge_tooltip3" "SK6_Scourge_tooltip4" "SK6_Scourge_tooltip5" .valid_modes Scourge_B1 Scourge_B2
+combat_skill: .id "Scourge_Skill_6" .level 4 .effect "SK6_Scourge_tooltip1" "SK6_Scourge_tooltip2_2" "SK6_Scourge_tooltip3" "SK6_Scourge_tooltip4" "SK6_Scourge_tooltip5" .valid_modes Scourge_B1 Scourge_B2
+
+//SK7
+combat_skill: .id "Scourge_Skill_7" .level 0 .type "ranged" .atk 500% .dmg -95% .crit 0% .launch 1234 .target ~1234 .is_crit_valid True .can_miss false .per_battle_limit 1 .rank_damage_modifiers 0 0 0 0.1 .move 0 2 .damage_heal_base_class_ids Scourge .effect "Scourge Uncontrol" "Scourge SK7 MarkSelf" "Scourge SK7 SelfBuff" "Scourge SK7 TargetBuff" "Scourge SK7CG99 Bleed 1" "Scourge SK7CG99 Poison 1" "Scourge 33_DamageHeal" .valid_modes Scourge_A1 Scourge_A2 Scourge_B1 Scourge_B2
+combat_skill: .id "Scourge_Skill_7" .level 0 .effect "Scourge SK7CG66 DeBuff" "Scourge Stun 132" "Scourge BIG Charge2" "Scourge Charge2" "Scourge Charge2 Tooltip" .valid_modes Scourge_A1 Scourge_A2 Scourge_B1 Scourge_B2
+combat_skill: .id "Scourge_Skill_7" .level 0 .effect "SK7_Scourge_tooltip1" "SK7_Scourge_tooltip2" "SK7_Scourge_tooltip3" "SK7_Scourge_tooltip4" "SK7_Scourge_tooltip5" .valid_modes Scourge_A1 Scourge_A2 Scourge_B1 Scourge_B2
+
+//SK8
+combat_skill: .id "Scourge_Skill_8" .level 0 .launch 1234 .target @ .per_battle_limit 1 .is_continue_turn true .effect "SK8_Scourge_tooltip1" .Scourge_A1_effects "Scourge Mode B1" .Scourge_B1_effects "Scourge Mode A1Q" .valid_modes Scourge_A1 Scourge_A2 Scourge_B1 Scourge_B2
+combat_skill: .id "Scourge_Skill_8" .level 0 .Scourge_A2_effects "Scourge Mode B1" .Scourge_B2_effects "Scourge Mode A1Q" .valid_modes Scourge_A1 Scourge_A2 Scourge_B1 Scourge_B2
+
+//SK9
+combat_skill: .id "Scourge_Skill_9" .level 0 .launch 1234 .target @ .per_battle_limit 1 .effect "Scourge Uncontrol" "Scourge Daze CD" "Scourge SK9 TrueDamage P" "Scourge SK9 TrueDamage T" "Scourge Summon LiMe" "Scourge Mode C" .valid_modes Scourge_A1 Scourge_A2 Scourge_B1 Scourge_B2
+combat_skill: .id "Scourge_Skill_9" .level 0 .effect "Scourge SK9 NOGUARD" "SK9_Scourge_tooltip1" "SK9_Scourge_tooltip2" "SK9_Scourge_tooltip3" "SK9_Scourge_tooltip4" .valid_modes Scourge_A1 Scourge_A2 Scourge_B1 Scourge_B2
+
+//SK10
+combat_skill: .id "Scourge_Skill_10" .level 0 .type "melee" .atk 140% .dmg -15% .crit 0% .launch 12 .target 1234 .is_crit_valid True .rank_damage_modifiers 0 0 0 0.1 .move 1 0 .effect "Scourge Uncontrol" "Scourge SK10 GCbuffA" "Scourge SK10 GCbuffB" "Scourge SK10 GCbuffC" "Scourge SK10 PUSH 3" "Scourge SK10 STUN 1" "Scourge SK10 SelfBuff" .valid_modes Scourge_C
+combat_skill: .id "Scourge_Skill_10" .level 1 .type "melee" .atk 150% .dmg -15% .crit 0% .launch 12 .target 1234 .is_crit_valid True .rank_damage_modifiers 0 0 0 0.1 .move 1 0 .effect "Scourge Uncontrol" "Scourge SK10 GCbuffA" "Scourge SK10 GCbuffB" "Scourge SK10 GCbuffC" "Scourge SK10 PUSH 3" "Scourge SK10 STUN 1" "Scourge SK10 SelfBuff" .valid_modes Scourge_C
+combat_skill: .id "Scourge_Skill_10" .level 2 .type "melee" .atk 160% .dmg -15% .crit 0% .launch 12 .target 1234 .is_crit_valid True .rank_damage_modifiers 0 0 0 0.1 .move 1 0 .effect "Scourge Uncontrol" "Scourge SK10 GCbuffA" "Scourge SK10 GCbuffB" "Scourge SK10 GCbuffC" "Scourge SK10 PUSH 3" "Scourge SK10 STUN 1" "Scourge SK10 SelfBuff" .valid_modes Scourge_C
+combat_skill: .id "Scourge_Skill_10" .level 3 .type "melee" .atk 170% .dmg -15% .crit 0% .launch 12 .target 1234 .is_crit_valid True .rank_damage_modifiers 0 0 0 0.1 .move 1 0 .effect "Scourge Uncontrol" "Scourge SK10 GCbuffA" "Scourge SK10 GCbuffB" "Scourge SK10 GCbuffC" "Scourge SK10 PUSH 3" "Scourge SK10 STUN 1" "Scourge SK10 SelfBuff" .valid_modes Scourge_C
+combat_skill: .id "Scourge_Skill_10" .level 4 .type "melee" .atk 180% .dmg -15% .crit 0% .launch 12 .target 1234 .is_crit_valid True .rank_damage_modifiers 0 0 0 0.1 .move 1 0 .effect "Scourge Uncontrol" "Scourge SK10 GCbuffA" "Scourge SK10 GCbuffB" "Scourge SK10 GCbuffC" "Scourge SK10 PUSH 3" "Scourge SK10 STUN 1" "Scourge SK10 SelfBuff" .valid_modes Scourge_C
+
+combat_skill: .id "Scourge_Skill_10" .level 0 .effect "Scourge SK10 TrueDamage 7P" "Scourge SK10 TrueDamage 7T" "Scourge SK10 DMGRecBuffP" "Scourge SK10 DMGRecBuffT" .valid_modes Scourge_C
+combat_skill: .id "Scourge_Skill_10" .level 1 .effect "Scourge SK10 TrueDamage 7P" "Scourge SK10 TrueDamage 7T" "Scourge SK10 DMGRecBuffP" "Scourge SK10 DMGRecBuffT" .valid_modes Scourge_C
+combat_skill: .id "Scourge_Skill_10" .level 2 .effect "Scourge SK10 TrueDamage 8P" "Scourge SK10 TrueDamage 8T" "Scourge SK10 DMGRecBuffP" "Scourge SK10 DMGRecBuffT" .valid_modes Scourge_C
+combat_skill: .id "Scourge_Skill_10" .level 3 .effect "Scourge SK10 TrueDamage 8P" "Scourge SK10 TrueDamage 8T" "Scourge SK10 DMGRecBuffP" "Scourge SK10 DMGRecBuffT" .valid_modes Scourge_C
+combat_skill: .id "Scourge_Skill_10" .level 4 .effect "Scourge SK10 TrueDamage 9P" "Scourge SK10 TrueDamage 9T" "Scourge SK10 DMGRecBuffP" "Scourge SK10 DMGRecBuffT" .valid_modes Scourge_C
+
+combat_skill: .id "Scourge_Skill_10" .level 0 .effect "SK10_Scourge_tooltip1" "SK10_Scourge_tooltip2" "SK10_Scourge_tooltip3" "SK10_Scourge_tooltip4" .valid_modes Scourge_C
+combat_skill: .id "Scourge_Skill_10" .level 1 .effect "SK10_Scourge_tooltip1" "SK10_Scourge_tooltip2" "SK10_Scourge_tooltip3" "SK10_Scourge_tooltip4" .valid_modes Scourge_C
+combat_skill: .id "Scourge_Skill_10" .level 2 .effect "SK10_Scourge_tooltip1" "SK10_Scourge_tooltip2" "SK10_Scourge_tooltip3" "SK10_Scourge_tooltip4_1" .valid_modes Scourge_C
+combat_skill: .id "Scourge_Skill_10" .level 3 .effect "SK10_Scourge_tooltip1" "SK10_Scourge_tooltip2" "SK10_Scourge_tooltip3" "SK10_Scourge_tooltip4_1" .valid_modes Scourge_C
+combat_skill: .id "Scourge_Skill_10" .level 4 .effect "SK10_Scourge_tooltip1" "SK10_Scourge_tooltip2" "SK10_Scourge_tooltip3" "SK10_Scourge_tooltip4_2" .valid_modes Scourge_C
+
+//SK11
+combat_skill: .id "Scourge_Skill_11" .level 0 .type "melee" .atk 120% .dmg -30% .crit 0% .launch 1234 .target 1234 .is_crit_valid True .rank_damage_modifiers 0 0 0 0.1 .move 0 1 .effect "Scourge Uncontrol" "Scourge SK10 GCbuffA" "Scourge SK10 GCbuffB" "Scourge SK10 GCbuffC" "Scourge SK11 SelfBuff" "Scourge Turn Performer 50" .valid_modes Scourge_C
+combat_skill: .id "Scourge_Skill_11" .level 1 .type "melee" .atk 130% .dmg -30% .crit 0% .launch 1234 .target 1234 .is_crit_valid True .rank_damage_modifiers 0 0 0 0.1 .move 0 1 .effect "Scourge Uncontrol" "Scourge SK10 GCbuffA" "Scourge SK10 GCbuffB" "Scourge SK10 GCbuffC" "Scourge SK11 SelfBuff" "Scourge Turn Performer 50" .valid_modes Scourge_C
+combat_skill: .id "Scourge_Skill_11" .level 2 .type "melee" .atk 140% .dmg -30% .crit 0% .launch 1234 .target 1234 .is_crit_valid True .rank_damage_modifiers 0 0 0 0.1 .move 0 1 .effect "Scourge Uncontrol" "Scourge SK10 GCbuffA" "Scourge SK10 GCbuffB" "Scourge SK10 GCbuffC" "Scourge SK11 SelfBuff" "Scourge Turn Performer 50" .valid_modes Scourge_C
+combat_skill: .id "Scourge_Skill_11" .level 3 .type "melee" .atk 150% .dmg -30% .crit 0% .launch 1234 .target 1234 .is_crit_valid True .rank_damage_modifiers 0 0 0 0.1 .move 0 1 .effect "Scourge Uncontrol" "Scourge SK10 GCbuffA" "Scourge SK10 GCbuffB" "Scourge SK10 GCbuffC" "Scourge SK11 SelfBuff" "Scourge Turn Performer 50" .valid_modes Scourge_C
+combat_skill: .id "Scourge_Skill_11" .level 4 .type "melee" .atk 160% .dmg -30% .crit 0% .launch 1234 .target 1234 .is_crit_valid True .rank_damage_modifiers 0 0 0 0.1 .move 0 1 .effect "Scourge Uncontrol" "Scourge SK10 GCbuffA" "Scourge SK10 GCbuffB" "Scourge SK10 GCbuffC" "Scourge SK11 SelfBuff" "Scourge Turn Performer 50" .valid_modes Scourge_C
+
+combat_skill: .id "Scourge_Skill_11" .level 0 .effect "Scourge SK11 Bleed 1" "Scourge SK11 Poison 1" "Scourge SK11 TrueDamage 5P" "Scourge SK11 TrueDamage 5T" "Scourge SK11 DMGRecBuffP" "Scourge SK11 DMGRecBuffT" .valid_modes Scourge_C
+combat_skill: .id "Scourge_Skill_11" .level 1 .effect "Scourge SK11 Bleed 1" "Scourge SK11 Poison 1" "Scourge SK11 TrueDamage 5P" "Scourge SK11 TrueDamage 5T" "Scourge SK11 DMGRecBuffP" "Scourge SK11 DMGRecBuffT" .valid_modes Scourge_C
+combat_skill: .id "Scourge_Skill_11" .level 2 .effect "Scourge SK11 Bleed 2" "Scourge SK11 Poison 2" "Scourge SK11 TrueDamage 6P" "Scourge SK11 TrueDamage 6T" "Scourge SK11 DMGRecBuffP" "Scourge SK11 DMGRecBuffT" .valid_modes Scourge_C
+combat_skill: .id "Scourge_Skill_11" .level 3 .effect "Scourge SK11 Bleed 2" "Scourge SK11 Poison 2" "Scourge SK11 TrueDamage 6P" "Scourge SK11 TrueDamage 6T" "Scourge SK11 DMGRecBuffP" "Scourge SK11 DMGRecBuffT" .valid_modes Scourge_C
+combat_skill: .id "Scourge_Skill_11" .level 4 .effect "Scourge SK11 Bleed 3" "Scourge SK11 Poison 3" "Scourge SK11 TrueDamage 7P" "Scourge SK11 TrueDamage 7T" "Scourge SK11 DMGRecBuffP" "Scourge SK11 DMGRecBuffT" .valid_modes Scourge_C
+
+combat_skill: .id "Scourge_Skill_11" .level 0 .effect "SK11_Scourge_tooltip1" "SK11_Scourge_tooltip2" "SK11_Scourge_tooltip3" "SK11_Scourge_tooltip4" .valid_modes Scourge_C
+combat_skill: .id "Scourge_Skill_11" .level 1 .effect "SK11_Scourge_tooltip1" "SK11_Scourge_tooltip2" "SK11_Scourge_tooltip3" "SK11_Scourge_tooltip4" .valid_modes Scourge_C
+combat_skill: .id "Scourge_Skill_11" .level 2 .effect "SK11_Scourge_tooltip1" "SK11_Scourge_tooltip2" "SK11_Scourge_tooltip3" "SK11_Scourge_tooltip4_1" .valid_modes Scourge_C
+combat_skill: .id "Scourge_Skill_11" .level 3 .effect "SK11_Scourge_tooltip1" "SK11_Scourge_tooltip2" "SK11_Scourge_tooltip3" "SK11_Scourge_tooltip4_1" .valid_modes Scourge_C
+combat_skill: .id "Scourge_Skill_11" .level 4 .effect "SK11_Scourge_tooltip1" "SK11_Scourge_tooltip2" "SK11_Scourge_tooltip3" "SK11_Scourge_tooltip4_2" .valid_modes Scourge_C
+
+//SK12
+combat_skill: .id "Scourge_Skill_12" .level 0 .type "ranged" .atk 120% .dmg -5% .crit 0% .launch 34 .target 1234 .is_crit_valid True .rank_damage_modifiers 0 0 0 0.1 .move 0 3 .effect "Scourge Uncontrol" "Scourge SK10 GCbuffA" "Scourge SK10 GCbuffB" "Scourge SK10 GCbuffC" "Scourge SK12 SelfBuff" "Scourge SK12 PULL 3" "Scourge SK12IMM" .valid_modes Scourge_C
+combat_skill: .id "Scourge_Skill_12" .level 1 .type "ranged" .atk 130% .dmg -5% .crit 0% .launch 34 .target 1234 .is_crit_valid True .rank_damage_modifiers 0 0 0 0.1 .move 0 3 .effect "Scourge Uncontrol" "Scourge SK10 GCbuffA" "Scourge SK10 GCbuffB" "Scourge SK10 GCbuffC" "Scourge SK12 SelfBuff" "Scourge SK12 PULL 3" "Scourge SK12IMM" .valid_modes Scourge_C
+combat_skill: .id "Scourge_Skill_12" .level 2 .type "ranged" .atk 140% .dmg -5% .crit 0% .launch 34 .target 1234 .is_crit_valid True .rank_damage_modifiers 0 0 0 0.1 .move 0 3 .effect "Scourge Uncontrol" "Scourge SK10 GCbuffA" "Scourge SK10 GCbuffB" "Scourge SK10 GCbuffC" "Scourge SK12 SelfBuff" "Scourge SK12 PULL 3" "Scourge SK12IMM" .valid_modes Scourge_C
+combat_skill: .id "Scourge_Skill_12" .level 3 .type "ranged" .atk 150% .dmg -5% .crit 0% .launch 34 .target 1234 .is_crit_valid True .rank_damage_modifiers 0 0 0 0.1 .move 0 3 .effect "Scourge Uncontrol" "Scourge SK10 GCbuffA" "Scourge SK10 GCbuffB" "Scourge SK10 GCbuffC" "Scourge SK12 SelfBuff" "Scourge SK12 PULL 3" "Scourge SK12IMM" .valid_modes Scourge_C
+combat_skill: .id "Scourge_Skill_12" .level 4 .type "ranged" .atk 160% .dmg -5% .crit 0% .launch 34 .target 1234 .is_crit_valid True .rank_damage_modifiers 0 0 0 0.1 .move 0 3 .effect "Scourge Uncontrol" "Scourge SK10 GCbuffA" "Scourge SK10 GCbuffB" "Scourge SK10 GCbuffC" "Scourge SK12 SelfBuff" "Scourge SK12 PULL 3" "Scourge SK12IMM" .valid_modes Scourge_C
+
+combat_skill: .id "Scourge_Skill_12" .level 0 .effect "Scourge SK12 AD" "Scourge SK12 Shuffle TargetGroup" "Scourge SK12 Shuffle PerformerGroup" "Scourge SK12 TrueDamage 4P" "Scourge SK12 TrueDamage 4T" "Scourge SK12 DMGRecBuffP" "Scourge SK12 DMGRecBuffT" .valid_modes Scourge_C
+combat_skill: .id "Scourge_Skill_12" .level 1 .effect "Scourge SK12 AD" "Scourge SK12 Shuffle TargetGroup" "Scourge SK12 Shuffle PerformerGroup" "Scourge SK12 TrueDamage 4P" "Scourge SK12 TrueDamage 4T" "Scourge SK12 DMGRecBuffP" "Scourge SK12 DMGRecBuffT" .valid_modes Scourge_C
+combat_skill: .id "Scourge_Skill_12" .level 2 .effect "Scourge SK12 AD" "Scourge SK12 Shuffle TargetGroup" "Scourge SK12 Shuffle PerformerGroup" "Scourge SK12 TrueDamage 5P" "Scourge SK12 TrueDamage 5T" "Scourge SK12 DMGRecBuffP" "Scourge SK12 DMGRecBuffT" .valid_modes Scourge_C
+combat_skill: .id "Scourge_Skill_12" .level 3 .effect "Scourge SK12 AD" "Scourge SK12 Shuffle TargetGroup" "Scourge SK12 Shuffle PerformerGroup" "Scourge SK12 TrueDamage 5P" "Scourge SK12 TrueDamage 5T" "Scourge SK12 DMGRecBuffP" "Scourge SK12 DMGRecBuffT" .valid_modes Scourge_C
+combat_skill: .id "Scourge_Skill_12" .level 4 .effect "Scourge SK12 AD" "Scourge SK12 Shuffle TargetGroup" "Scourge SK12 Shuffle PerformerGroup" "Scourge SK12 TrueDamage 6P" "Scourge SK12 TrueDamage 6T" "Scourge SK12 DMGRecBuffP" "Scourge SK12 DMGRecBuffT" .valid_modes Scourge_C
+
+combat_skill: .id "Scourge_Skill_12" .level 0 .effect "SK12_Scourge_tooltip1" "SK12_Scourge_tooltip2" "SK12_Scourge_tooltip3" "SK12_Scourge_tooltip4" .valid_modes Scourge_C
+combat_skill: .id "Scourge_Skill_12" .level 1 .effect "SK12_Scourge_tooltip1" "SK12_Scourge_tooltip2" "SK12_Scourge_tooltip3" "SK12_Scourge_tooltip4" .valid_modes Scourge_C
+combat_skill: .id "Scourge_Skill_12" .level 2 .effect "SK12_Scourge_tooltip1" "SK12_Scourge_tooltip2" "SK12_Scourge_tooltip3" "SK12_Scourge_tooltip4_1" .valid_modes Scourge_C
+combat_skill: .id "Scourge_Skill_12" .level 3 .effect "SK12_Scourge_tooltip1" "SK12_Scourge_tooltip2" "SK12_Scourge_tooltip3" "SK12_Scourge_tooltip4_1" .valid_modes Scourge_C
+combat_skill: .id "Scourge_Skill_12" .level 4 .effect "SK12_Scourge_tooltip1" "SK12_Scourge_tooltip2" "SK12_Scourge_tooltip3" "SK12_Scourge_tooltip4_2" .valid_modes Scourge_C
+
+//SK13
+combat_skill: .id "Scourge_Skill_13" .level 0 .launch 1234 .target @ .effect "Scourge SK13 Heal" "Scourge steel DMGRec A" "Scourge steel DMGRec B" "Scourge steel DMGRec C" "Scourge steel BIGCharge" "Scourge Mode A1" .valid_modes Scourge_C
+combat_skill: .id "Scourge_Skill_13" .level 0 .effect "SK13_Scourge_tooltip1" "SK13_Scourge_tooltip2" "SK13_Scourge_tooltip3" .valid_modes Scourge_C
+
+//Rip
+riposte_skill: .id "riposte1" .level 0 .type "melee" .atk 100% .dmg 0% .crit -100000% .launch 1234 .target 1234 .is_crit_valid True .effect
+
+combat_move_skill: .id "move" .level 0 .type "move" .move 2 2 .launch 4321 .effect "Scourge steel Charge" "Scourge steel BIGCharge" "Scourge Mode A1" "Scourge_HasQuirk1" "Scourge_HasQuirk2" "Scourge_HasQuirk3" "Scourge_HasQuirk4" "Scourge_HasQuirk5"
+
+activity_modifier: .override_valid_activity_ids bar gambling treatment disease_treatment
+
+mode: .id Scourge_A1 .is_raid_default true .battle_complete_combat_skill_id move
+mode: .id Scourge_A2 .battle_complete_combat_skill_id move
+mode: .id Scourge_B1 .battle_complete_combat_skill_id move
+mode: .id Scourge_B2 .battle_complete_combat_skill_id move
+mode: .id Scourge_C .battle_complete_combat_skill_id move
+
+mode: .id tooltip
+
+
+tag: .id "light"
+tag: .id "non-religious"
+tag: .id "outsiders_bonfire"
+
+//免疫疾病
+//quirk_modifier: .incompatible_class_ids bad_humours creeping_cough hemophilia the_runs wasting_sickness tetanus rabies syphilis stomach_cramp bulimic lethargy spotted_fever vertigo vampiric_spirits ennui the_ague hysterical_blindness scurvy the_worries the_fits tapeworm the_red_plague the_black_plague sky_taint grey_rot
+
+overstressed_modifier: .override_trait_type_ids Scourge_Affliction Scourge_Virtued .override_trait_type_chances 0.75 0.25
+
+incompatible_party_member: .id Scourge_limit .hero_tag Scourge
+
+deaths_door: .buffs deathsdoorACCDebuff deathsdoorDMGLowDebuff deathsdoorDMGHighDebuff deathsdoorSPDDebuff deathsdoorSRDebuff .recovery_buffs mortalityACCDebuff mortalityDMGLowDebuff mortalityDMGHighDebuff mortalitySPDDebuff mortalitySRDebuff .recovery_heart_attack_buffs heartattackACCDebuff heartattackDMGLowDebuff heartattackDMGHighDebuff heartattackSPDDebuff heartattackSRDebuff 
+//死门触发
+.enter_effects "Scourge DeathHeal" "Scourge DeathDebuff" "Scourge Death DeSkillA" "Scourge Death DeSkillB" "Scourge Death ClearGuard"
+
+controlled: .target_rank 1
+id_index: .index 10
+skill_selection: .can_select_combat_skills true .number_of_selected_combat_skills_max 13
+generation: .is_generation_enabled true .number_of_positive_quirks_min 0 .number_of_positive_quirks_max 0 .number_of_negative_quirks_min 0 .number_of_negative_quirks_max 0 .number_of_class_specific_camping_skills 0 .number_of_random_combat_skills 13 .number_of_cards_in_deck 6 .card_chance 1.0

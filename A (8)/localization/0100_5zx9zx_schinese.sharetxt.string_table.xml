@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<root>
+  <language id="schinese">
+    <entry id="buff_rule_tooltip_is_guarding"><![CDATA[%s {colour_start|guard}守护{colour_end}时]]></entry>
+    <entry id="buff_stat_tooltip_damage_reflect_percent"><![CDATA[%d%% 伤害反弹]]></entry>
+    <entry id="buff_stat_tooltip_random_target_chance"><![CDATA[%d%% 的几率目标随机。]]></entry>
+    <entry id="tray_icon_tooltip_guard_no_duration"><![CDATA[%s]]></entry>
+    <entry id="buff_stat_tooltip_hp_dot_poison_duration_percent"><![CDATA[%+d%% {colour_start|blight}腐蚀{colour_end}持续时间]]></entry>
+    <entry id="buff_stat_tooltip_transfer_debuff_from_attacker_chance"><![CDATA[%+d%% 受到攻击时吸收{colour_start|debuff}减益{colour_end}几率]]></entry>
+    <entry id="trinket_attack_skill_additional_effects_hit_miss"><![CDATA[攻击: ]]></entry>
+    <entry id="trinket_attack_skill_additional_effects_hit"><![CDATA[攻击命中: ]]></entry>
+    <entry id="trinket_attack_skill_additional_effects_miss"><![CDATA[攻击未中: ]]></entry>
+    <entry id="trinket_friendly_skill_additional_effects"><![CDATA[友军技能: ]]></entry>
+    <entry id="effect_health_damage_format"><![CDATA[-%d生命]]></entry>
+    <entry id="buff_stat_tooltip_random_target_attack_chance"><![CDATA[攻击: 随机目标几率为 %d%%]]></entry>
+    <entry id="buff_stat_tooltip_guard_duration_percent"><![CDATA[+%d%% {colour_start|guard}守护{colour_end}持续时间]]></entry>
+    <entry id="buff_rule_tooltip_has_item_id"><![CDATA[%s, 如果背包有%s]]></entry>
+    <entry id="tray_icon_tooltip_riposte_no_duration"><![CDATA[{colour_start|riposte}反击{colour_end}有效]]></entry>
+    <entry id="buff_rule_tooltip_attacking_monster_type"><![CDATA[%s，受到%s攻击时]]></entry>
+    <entry id="effect_clear_virtue"><![CDATA[将移除一名英雄的美德。]]></entry>
+    <entry id="trinket_kill_performer_additional_effects"><![CDATA[击杀怪物: ]]></entry>
+    <entry id="trinket_was_killed_all_heroes_additional_effects"><![CDATA[英雄被杀: 队伍: ]]></entry>
+    <entry id="trinket_kill_all_monsters_additional_effects"><![CDATA[击杀怪物时: 所有敌人: ]]></entry>
+    
+  </language>
+</root>

@@ -1,0 +1,28 @@
+{
+    "events": [
+        {
+            "id": "dead_recruit111",
+            "base_chance": 100.0,
+            "per_not_rolled_additional_chance": 100.0,
+            "cooldown": 0,
+            "requirements": {
+                "minimum_week": 0,
+                "dead_heroes": 1,
+                "hero_level_counts": [],
+                "upgrades_purchased": [],
+                "trinket_storage_count": 0
+            },
+            "town_ambience_paramater_ids": [],
+            "tone": "good",
+            "sprite": "town_event_day_of_the_dead",
+            "sprite_attachment": "graveyard",
+            "data": [
+                {
+                    "type": "dead_recruit",
+                    "string_data": "",
+                    "number_data": 3.0
+                }
+            ]
+        }
+    ]
+}

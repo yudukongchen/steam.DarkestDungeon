@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+<language id="schinese">
+    <!-- New Monster -->
+  <entry id="str_monstername_soul_swallower_C"><![CDATA[深渊恐惧]]></entry>
+  <entry id="str_monstername_unformed_C"><![CDATA[无形]]></entry>
+  <!-- Monster Attacks -->
+  <entry id="str_monster_skill_swallow_howl"><![CDATA[异界神识]]></entry>
+  <entry id="str_monster_skill_swallow_clamp"><![CDATA[深渊之胃]]></entry>
+  <entry id="str_monster_skill_swallow_invade"><![CDATA[腐化血肉]]></entry>
+  <entry id="str_monster_skill_swallow_swallow1"><![CDATA[消耗生命]]></entry>
+  <entry id="str_monster_skill_swallow_swallow2"><![CDATA[消耗生命]]></entry>
+  <entry id="str_monster_skill_swallow_swallow3"><![CDATA[消耗生命]]></entry>
+  <entry id="str_monster_skill_swallow_summon1"><![CDATA[化身血肉]]></entry>
+  <entry id="str_monster_skill_swallow_summon2"><![CDATA[化身血肉]]></entry>
+  <entry id="str_monster_skill_swallow_summon3"><![CDATA[化身血肉]]></entry>
+  <entry id="str_monster_skill_unform_guard"><![CDATA[祈祷护卫]]></entry>
+  <entry id="str_monster_skill_unform_heal"><![CDATA[祈祷生命]]></entry>
+  <!-- Buffs -->
+  <entry id="buff_stat_tooltip_upgrade_discount_soul_swallow_tooltip_1"><![CDATA[无法化身血肉]]></entry>
+  <entry id="buff_stat_tooltip_upgrade_discount_soul_number_tooltip_1"><![CDATA[1 灵魂吞噬]]></entry>
+  <entry id="buff_stat_tooltip_upgrade_discount_soul_number_tooltip_2"><![CDATA[2 灵魂吞噬]]></entry>
+  <entry id="buff_stat_tooltip_upgrade_discount_soul_number_tooltip_3"><![CDATA[3 灵魂吞噬]]></entry>
+  <entry id="buff_rule_tooltip_monster_type_count_min"><![CDATA[%s 对战 %s]]></entry>
+  <entry id="buff_stat_tooltip_torchlight_burn_percent"><![CDATA[%+d%% 火把燃烧速率]]></entry>
+  <entry id="buff_stat_tooltip_damage_received_percent"><![CDATA[%+d%% 承受伤害]]></entry>
+  <!-- Trinkets -->
+  <entry id="str_inventory_title_trinketabyssal_light"><![CDATA[魅影诱惑]]></entry>
+  <entry id="str_inventory_title_trinketshard_of_soul"><![CDATA[灵魂碎片]]></entry>
+  <entry id="str_inventory_set_title_soul_swallow_set"><![CDATA["在另一个的灵魂碎片中,生活还饱含希望"]]></entry>
+   <entry id="trinket_rarity_soul_swallow"><![CDATA[深渊勋章]]></entry>
+  <!-- Plot Quest and Town Events -->
+  <entry id="town_quest_name_plot_soul_swallow_attack"><![CDATA[深渊构筑]]></entry>
+  <entry id="str_embarked_on_plot_soul_swallow_attack"><![CDATA[逃离异界]]></entry>
+  <entry id="str_plot_soul_swallow_attack_tip"><![CDATA[当心持续伤害, 尽量带来可以治疗的东西]]></entry>
+  <entry id="loading_screen_override_soul_swallow"><![CDATA[连接已被建立...]]></entry>
+  <entry id="str_soul_swallow_tip"><![CDATA[当心持续伤害, 尽量带来可以治疗的东西]]></entry>
+  <entry id="str_returned_from_plot_soul_swallow_attack_failure"><![CDATA[{?hero_names}%s 遭到了吞噬]]></entry>
+  <entry id="str_returned_from_plot_soul_swallow_attack_success"><![CDATA[{?hero_names}%s 暂时阻止了恐怖之物的聚合]]></entry>
+  <entry id="town_quest_description_plot_soul_swallow_attack"><![CDATA[险恶的异物笼罩着潮湿的洞穴，小心行事，你永远不知道另一边潜伏着什么...]]></entry>
+  
+  <entry id="town_event_description_soul_swallow_attack"><![CDATA[海湾中正在发生某种异常情况。某物正在建立与另一个世界的联系。 我们的队伍不需要额外的负担，找到带来这异象力量并消除它. ]]></entry>
+  <entry id="town_event_title_soul_swallow_attack"><![CDATA[深渊裂口]]></entry>
+  
+  
+  </language>
+</root>
+

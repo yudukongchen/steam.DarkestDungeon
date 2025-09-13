@@ -1,0 +1,200 @@
+resistances: .stun 40% .poison 40% .bleed 40% .disease 999% .move 40% .debuff 40% .death_blow 67% .trap 40%
+
+crit: .effects "Astraljk On Crit"
+
+weapon: .name "Astraljk_weapon_0" .atk 0% .dmg 5 8 .crit 5% .spd 7
+weapon: .name "Astraljk_weapon_1" .atk 0% .dmg 6 10 .crit 6% .spd 7 .upgradeRequirementCode 0
+weapon: .name "Astraljk_weapon_2" .atk 0% .dmg 7 12 .crit 7% .spd 8 .upgradeRequirementCode 1
+weapon: .name "Astraljk_weapon_3" .atk 0% .dmg 8 14 .crit 8% .spd 8 .upgradeRequirementCode 2
+weapon: .name "Astraljk_weapon_4" .atk 0% .dmg 9 16 .crit 9% .spd 9 .upgradeRequirementCode 3
+armour: .name "Astraljk_armour_0" .def 7% .prot 0 .hp 27 .spd 0
+armour: .name "Astraljk_armour_1" .def 14% .prot 0 .hp 32 .spd 0 .upgradeRequirementCode 0
+armour: .name "Astraljk_armour_2" .def 21% .prot 0 .hp 37 .spd 0 .upgradeRequirementCode 1
+armour: .name "Astraljk_armour_3" .def 28% .prot 0 .hp 42 .spd 0 .upgradeRequirementCode 2
+armour: .name "Astraljk_armour_4" .def 35% .prot 0 .hp 47 .spd 0 .upgradeRequirementCode 3
+
+//SK1 SK1_Astraljk_tooltip1
+combat_skill: .id "Astraljk_Skill_1" .level 0 .type "melee" .atk 85% .dmg 0% .crit 3% .launch 12 .target 12 .is_crit_valid True .damage_heal_base_class_ids Astraljk .effect "SK1_Astraljk_tooltip1" "SK1_Astraljk_tooltip2" "SK1_Astraljk_tooltip3" .valid_modes Astraljk_A
+combat_skill: .id "Astraljk_Skill_1" .level 1 .type "melee" .atk 90% .dmg 0% .crit 4% .launch 12 .target 12 .is_crit_valid True .damage_heal_base_class_ids Astraljk .effect "SK1_Astraljk_tooltip1" "SK1_Astraljk_tooltip2" "SK1_Astraljk_tooltip3" .valid_modes Astraljk_A
+combat_skill: .id "Astraljk_Skill_1" .level 2 .type "melee" .atk 95% .dmg 0% .crit 5% .launch 12 .target 12 .is_crit_valid True .damage_heal_base_class_ids Astraljk .effect "SK1_Astraljk_tooltip1" "SK1_Astraljk_tooltip2" "SK1_Astraljk_tooltip3" .valid_modes Astraljk_A
+combat_skill: .id "Astraljk_Skill_1" .level 3 .type "melee" .atk 100% .dmg 0% .crit 6% .launch 12 .target 12 .is_crit_valid True .damage_heal_base_class_ids Astraljk .effect "SK1_Astraljk_tooltip1" "SK1_Astraljk_tooltip2" "SK1_Astraljk_tooltip3" .valid_modes Astraljk_A
+combat_skill: .id "Astraljk_Skill_1" .level 4 .type "melee" .atk 105% .dmg 0% .crit 7% .launch 12 .target 12 .is_crit_valid True .damage_heal_base_class_ids Astraljk .effect "SK1_Astraljk_tooltip1" "SK1_Astraljk_tooltip2" "SK1_Astraljk_tooltip3" .valid_modes Astraljk_A
+
+combat_skill: .id "Astraljk_Skill_1" .level 0 .effect "Astraljk Anti Lifesteal Self 80"
+combat_skill: .id "Astraljk_Skill_1" .level 1 .effect "Astraljk Anti Lifesteal Self 80"
+combat_skill: .id "Astraljk_Skill_1" .level 2 .effect "Astraljk Anti Lifesteal Self 80"
+combat_skill: .id "Astraljk_Skill_1" .level 3 .effect "Astraljk Anti Lifesteal Self 80"
+combat_skill: .id "Astraljk_Skill_1" .level 4 .effect "Astraljk Anti Lifesteal Self 80"
+
+combat_skill: .id "Astraljk_Skill_1" .level 0 .effect "Astraljk ADXL" "Astraljk XL1" "Astraljk Steal XL DeBuff 30" "Astraljk XL DeBuff 1" "Astraljk XL DeBuff 2" "Astraljk XL DeBuff 3" 
+combat_skill: .id "Astraljk_Skill_1" .level 0 .effect "Astraljk XL DeBuff 4" "Astraljk XL DeBuff 5" "Astraljk XL DeBuff 6" "Astraljk XL DeBuff 7" "Astraljk XL DeBuff 8" "Astraljk XL2" "Astraljk Steal XL DeBuff Self"
+combat_skill: .id "Astraljk_Skill_1" .level 1 .effect "Astraljk ADXL" "Astraljk XL1" "Astraljk Steal XL DeBuff 30" "Astraljk XL DeBuff 1" "Astraljk XL DeBuff 2" "Astraljk XL DeBuff 3" 
+combat_skill: .id "Astraljk_Skill_1" .level 1 .effect "Astraljk XL DeBuff 4" "Astraljk XL DeBuff 5" "Astraljk XL DeBuff 6" "Astraljk XL DeBuff 7" "Astraljk XL DeBuff 8" "Astraljk XL2" "Astraljk Steal XL DeBuff Self"
+combat_skill: .id "Astraljk_Skill_1" .level 2 .effect "Astraljk ADXL" "Astraljk XL1" "Astraljk Steal XL DeBuff 30" "Astraljk XL DeBuff 1" "Astraljk XL DeBuff 2" "Astraljk XL DeBuff 3" 
+combat_skill: .id "Astraljk_Skill_1" .level 2 .effect "Astraljk XL DeBuff 4" "Astraljk XL DeBuff 5" "Astraljk XL DeBuff 6" "Astraljk XL DeBuff 7" "Astraljk XL DeBuff 8" "Astraljk XL2" "Astraljk Steal XL DeBuff Self"
+combat_skill: .id "Astraljk_Skill_1" .level 3 .effect "Astraljk ADXL" "Astraljk XL1" "Astraljk Steal XL DeBuff 30" "Astraljk XL DeBuff 1" "Astraljk XL DeBuff 2" "Astraljk XL DeBuff 3" 
+combat_skill: .id "Astraljk_Skill_1" .level 3 .effect "Astraljk XL DeBuff 4" "Astraljk XL DeBuff 5" "Astraljk XL DeBuff 6" "Astraljk XL DeBuff 7" "Astraljk XL DeBuff 8" "Astraljk XL2" "Astraljk Steal XL DeBuff Self"
+combat_skill: .id "Astraljk_Skill_1" .level 4 .effect "Astraljk ADXL" "Astraljk XL1" "Astraljk Steal XL DeBuff 30" "Astraljk XL DeBuff 1" "Astraljk XL DeBuff 2" "Astraljk XL DeBuff 3" 
+combat_skill: .id "Astraljk_Skill_1" .level 4 .effect "Astraljk XL DeBuff 4" "Astraljk XL DeBuff 5" "Astraljk XL DeBuff 6" "Astraljk XL DeBuff 7" "Astraljk XL DeBuff 8" "Astraljk XL2" "Astraljk Steal XL DeBuff Self"
+
+//SK2 
+combat_skill: .id "Astraljk_Skill_2" .level 0 .type "melee" .atk 85% .dmg 0% .crit 3% .launch 234 .target 234 .move 0 1 .is_crit_valid True .damage_heal_base_class_ids Astraljk .effect "Astraljk SK2FXBleedChance" "Astraljk SK2FXBleedChance2" "Astraljk SK2 Bleed 1" .valid_modes Astraljk_A
+combat_skill: .id "Astraljk_Skill_2" .level 1 .type "melee" .atk 90% .dmg 0% .crit 4% .launch 234 .target 234 .move 0 1 .is_crit_valid True .damage_heal_base_class_ids Astraljk .effect "Astraljk SK2FXBleedChance" "Astraljk SK2FXBleedChance2" "Astraljk SK2 Bleed 2" .valid_modes Astraljk_A
+combat_skill: .id "Astraljk_Skill_2" .level 2 .type "melee" .atk 95% .dmg 0% .crit 5% .launch 234 .target 234 .move 0 1 .is_crit_valid True .damage_heal_base_class_ids Astraljk .effect "Astraljk SK2FXBleedChance" "Astraljk SK2FXBleedChance2" "Astraljk SK2 Bleed 3" .valid_modes Astraljk_A
+combat_skill: .id "Astraljk_Skill_2" .level 3 .type "melee" .atk 100% .dmg 0% .crit 6% .launch 234 .target 234 .move 0 1 .is_crit_valid True .damage_heal_base_class_ids Astraljk .effect "Astraljk SK2FXBleedChance" "Astraljk SK2FXBleedChance2" "Astraljk SK2 Bleed 4" .valid_modes Astraljk_A
+combat_skill: .id "Astraljk_Skill_2" .level 4 .type "melee" .atk 105% .dmg 0% .crit 7% .launch 234 .target 234 .move 0 1 .is_crit_valid True .damage_heal_base_class_ids Astraljk .effect "Astraljk SK2FXBleedChance" "Astraljk SK2FXBleedChance2" "Astraljk SK2 Bleed 5" .valid_modes Astraljk_A
+
+combat_skill: .id "Astraljk_Skill_2" .level 0 .effect "SK1_Astraljk_tooltip1" "SK1_Astraljk_tooltip2" "SK2_Astraljk_tooltip1" "SK2_Astraljk_tooltip2"
+combat_skill: .id "Astraljk_Skill_2" .level 1 .effect "SK1_Astraljk_tooltip1" "SK1_Astraljk_tooltip2" "SK2_Astraljk_tooltip1" "SK2_Astraljk_tooltip2_1"
+combat_skill: .id "Astraljk_Skill_2" .level 2 .effect "SK1_Astraljk_tooltip1" "SK1_Astraljk_tooltip2" "SK2_Astraljk_tooltip1" "SK2_Astraljk_tooltip2_2"
+combat_skill: .id "Astraljk_Skill_2" .level 3 .effect "SK1_Astraljk_tooltip1" "SK1_Astraljk_tooltip2" "SK2_Astraljk_tooltip1" "SK2_Astraljk_tooltip2_3"
+combat_skill: .id "Astraljk_Skill_2" .level 4 .effect "SK1_Astraljk_tooltip1" "SK1_Astraljk_tooltip2" "SK2_Astraljk_tooltip1" "SK2_Astraljk_tooltip2_4"
+
+combat_skill: .id "Astraljk_Skill_2" .level 0 .effect "Astraljk Anti Lifesteal Self 80"
+combat_skill: .id "Astraljk_Skill_2" .level 1 .effect "Astraljk Anti Lifesteal Self 80"
+combat_skill: .id "Astraljk_Skill_2" .level 2 .effect "Astraljk Anti Lifesteal Self 80"
+combat_skill: .id "Astraljk_Skill_2" .level 3 .effect "Astraljk Anti Lifesteal Self 80"
+combat_skill: .id "Astraljk_Skill_2" .level 4 .effect "Astraljk Anti Lifesteal Self 80"
+
+combat_skill: .id "Astraljk_Skill_2" .level 0 .effect "Astraljk ADXL" "Astraljk XL1" "Astraljk Steal XL DeBuff 30" "Astraljk XL DeBuff 1" "Astraljk XL DeBuff 2" "Astraljk XL DeBuff 3" 
+combat_skill: .id "Astraljk_Skill_2" .level 0 .effect "Astraljk XL DeBuff 4" "Astraljk XL DeBuff 5" "Astraljk XL DeBuff 6" "Astraljk XL DeBuff 7" "Astraljk XL DeBuff 8" "Astraljk XL2" "Astraljk Steal XL DeBuff Self"
+combat_skill: .id "Astraljk_Skill_2" .level 1 .effect "Astraljk ADXL" "Astraljk XL1" "Astraljk Steal XL DeBuff 30" "Astraljk XL DeBuff 1" "Astraljk XL DeBuff 2" "Astraljk XL DeBuff 3" 
+combat_skill: .id "Astraljk_Skill_2" .level 1 .effect "Astraljk XL DeBuff 4" "Astraljk XL DeBuff 5" "Astraljk XL DeBuff 6" "Astraljk XL DeBuff 7" "Astraljk XL DeBuff 8" "Astraljk XL2" "Astraljk Steal XL DeBuff Self"
+combat_skill: .id "Astraljk_Skill_2" .level 2 .effect "Astraljk ADXL" "Astraljk XL1" "Astraljk Steal XL DeBuff 30" "Astraljk XL DeBuff 1" "Astraljk XL DeBuff 2" "Astraljk XL DeBuff 3" 
+combat_skill: .id "Astraljk_Skill_2" .level 2 .effect "Astraljk XL DeBuff 4" "Astraljk XL DeBuff 5" "Astraljk XL DeBuff 6" "Astraljk XL DeBuff 7" "Astraljk XL DeBuff 8" "Astraljk XL2" "Astraljk Steal XL DeBuff Self"
+combat_skill: .id "Astraljk_Skill_2" .level 3 .effect "Astraljk ADXL" "Astraljk XL1" "Astraljk Steal XL DeBuff 30" "Astraljk XL DeBuff 1" "Astraljk XL DeBuff 2" "Astraljk XL DeBuff 3" 
+combat_skill: .id "Astraljk_Skill_2" .level 3 .effect "Astraljk XL DeBuff 4" "Astraljk XL DeBuff 5" "Astraljk XL DeBuff 6" "Astraljk XL DeBuff 7" "Astraljk XL DeBuff 8" "Astraljk XL2" "Astraljk Steal XL DeBuff Self"
+combat_skill: .id "Astraljk_Skill_2" .level 4 .effect "Astraljk ADXL" "Astraljk XL1" "Astraljk Steal XL DeBuff 30" "Astraljk XL DeBuff 1" "Astraljk XL DeBuff 2" "Astraljk XL DeBuff 3" 
+combat_skill: .id "Astraljk_Skill_2" .level 4 .effect "Astraljk XL DeBuff 4" "Astraljk XL DeBuff 5" "Astraljk XL DeBuff 6" "Astraljk XL DeBuff 7" "Astraljk XL DeBuff 8" "Astraljk XL2" "Astraljk Steal XL DeBuff Self"
+
+
+//SK3
+combat_skill: .id "Astraljk_Skill_3" .level 0 .type "melee" .atk 85% .dmg 0% .crit 1% .launch 4 .target ~1234 .rank_damage_modifiers -0.80 -0.60 -0.40 -0.20 .move 0 3 .is_crit_valid True .effect "Astraljk SK3 Buff 1" .valid_modes Astraljk_A
+combat_skill: .id "Astraljk_Skill_3" .level 1 .type "melee" .atk 90% .dmg 0% .crit 1% .launch 4 .target ~1234 .rank_damage_modifiers -0.80 -0.60 -0.40 -0.20 .move 0 3 .is_crit_valid True .effect "Astraljk SK3 Buff 2" .valid_modes Astraljk_A
+combat_skill: .id "Astraljk_Skill_3" .level 2 .type "melee" .atk 95% .dmg 0% .crit 2% .launch 4 .target ~1234 .rank_damage_modifiers -0.80 -0.60 -0.40 -0.20 .move 0 3 .is_crit_valid True .effect "Astraljk SK3 Buff 3" .valid_modes Astraljk_A
+combat_skill: .id "Astraljk_Skill_3" .level 3 .type "melee" .atk 100% .dmg 0% .crit 3% .launch 4 .target ~1234 .rank_damage_modifiers -0.80 -0.60 -0.40 -0.20 .move 0 3 .is_crit_valid True .effect "Astraljk SK3 Buff 4" .valid_modes Astraljk_A
+combat_skill: .id "Astraljk_Skill_3" .level 4 .type "melee" .atk 105% .dmg 0% .crit 4% .launch 4 .target ~1234 .rank_damage_modifiers -0.80 -0.60 -0.40 -0.20 .move 0 3 .is_crit_valid True .effect "Astraljk SK3 Buff 5" .valid_modes Astraljk_A
+
+combat_skill: .id "Astraljk_Skill_3" .level 0 .effect "SK3_Astraljk_tooltip1" "SK3_Astraljk_tooltip2" "SK3_Astraljk_tooltip3"
+combat_skill: .id "Astraljk_Skill_3" .level 1 .effect "SK3_Astraljk_tooltip1" "SK3_Astraljk_tooltip2_1" "SK3_Astraljk_tooltip3"
+combat_skill: .id "Astraljk_Skill_3" .level 2 .effect "SK3_Astraljk_tooltip1" "SK3_Astraljk_tooltip2_2" "SK3_Astraljk_tooltip3"
+combat_skill: .id "Astraljk_Skill_3" .level 3 .effect "SK3_Astraljk_tooltip1" "SK3_Astraljk_tooltip2_3" "SK3_Astraljk_tooltip3"
+combat_skill: .id "Astraljk_Skill_3" .level 4 .effect "SK3_Astraljk_tooltip1" "SK3_Astraljk_tooltip2_4" "SK3_Astraljk_tooltip3"
+
+//SK4
+combat_skill: .id "Astraljk_Skill_4" .level 0 .launch @1234 .target @1234 .self_target_valid false .is_crit_valid True .effect "Astraljk SK4 PushBuff 1" "Astraljk SK4 Push3" "Astraljk SK4 HealStress 1" "Astraljk SK4 Heal 1" "Astraljk SK4 Buff 1" .valid_modes Astraljk_A
+combat_skill: .id "Astraljk_Skill_4" .level 1 .launch @1234 .target @1234 .self_target_valid false .is_crit_valid True .effect "Astraljk SK4 PushBuff 1" "Astraljk SK4 Push3" "Astraljk SK4 HealStress 1" "Astraljk SK4 Heal 1" "Astraljk SK4 Buff 2" .valid_modes Astraljk_A
+combat_skill: .id "Astraljk_Skill_4" .level 2 .launch @1234 .target @1234 .self_target_valid false .is_crit_valid True .effect "Astraljk SK4 PushBuff 1" "Astraljk SK4 Push3" "Astraljk SK4 HealStress 2" "Astraljk SK4 Heal 2" "Astraljk SK4 Buff 3" .valid_modes Astraljk_A
+combat_skill: .id "Astraljk_Skill_4" .level 3 .launch @1234 .target @1234 .self_target_valid false .is_crit_valid True .effect "Astraljk SK4 PushBuff 1" "Astraljk SK4 Push3" "Astraljk SK4 HealStress 2" "Astraljk SK4 Heal 2" "Astraljk SK4 Buff 4" .valid_modes Astraljk_A
+combat_skill: .id "Astraljk_Skill_4" .level 4 .launch @1234 .target @1234 .self_target_valid false .is_crit_valid True .effect "Astraljk SK4 PushBuff 1" "Astraljk SK4 Push3" "Astraljk SK4 HealStress 3" "Astraljk SK4 Heal 3" "Astraljk SK4 Buff 5" .valid_modes Astraljk_A
+
+combat_skill: .id "Astraljk_Skill_4" .level 0 .effect  "SK4_Astraljk_tooltip1" "SK4_Astraljk_tooltip2" "SK4_Astraljk_tooltip3"
+combat_skill: .id "Astraljk_Skill_4" .level 1 .effect  "SK4_Astraljk_tooltip1" "SK4_Astraljk_tooltip2" "SK4_Astraljk_tooltip3"
+combat_skill: .id "Astraljk_Skill_4" .level 2 .effect  "SK4_Astraljk_tooltip1" "SK4_Astraljk_tooltip2_1" "SK4_Astraljk_tooltip3"
+combat_skill: .id "Astraljk_Skill_4" .level 3 .effect  "SK4_Astraljk_tooltip1" "SK4_Astraljk_tooltip2_1" "SK4_Astraljk_tooltip3"
+combat_skill: .id "Astraljk_Skill_4" .level 4 .effect  "SK4_Astraljk_tooltip1" "SK4_Astraljk_tooltip2_2" "SK4_Astraljk_tooltip3"
+
+//SK5
+combat_skill: .id "Astraljk_Skill_5" .level 0 .launch 1234 .target @1234 .self_target_valid false .is_crit_valid True .effect "Astraljk Mode B" "Astraljk SK5 Buff 1" .valid_modes Astraljk_A
+combat_skill: .id "Astraljk_Skill_5" .level 1 .launch 1234 .target @1234 .self_target_valid false .is_crit_valid True .effect "Astraljk Mode B" "Astraljk SK5 Buff 2" .valid_modes Astraljk_A
+combat_skill: .id "Astraljk_Skill_5" .level 2 .launch 1234 .target @1234 .self_target_valid false .is_crit_valid True .effect "Astraljk Mode B" "Astraljk SK5 Buff 3" .valid_modes Astraljk_A
+combat_skill: .id "Astraljk_Skill_5" .level 3 .launch 1234 .target @1234 .self_target_valid false .is_crit_valid True .effect "Astraljk Mode B" "Astraljk SK5 Buff 4" .valid_modes Astraljk_A
+combat_skill: .id "Astraljk_Skill_5" .level 4 .launch 1234 .target @1234 .self_target_valid false .is_crit_valid True .effect "Astraljk Mode B" "Astraljk Target Mode B" "Astraljk SK5 Buff 5" .valid_modes Astraljk_A
+
+combat_skill: .id "Astraljk_Skill_5" .level 0 .effect "SK5_Astraljk_tooltip1" "SK5_Astraljk_tooltip2" "Astraljk_HasQuirk1" "Astraljk_HasQuirk2" "Astraljk_HasQuirk3"
+combat_skill: .id "Astraljk_Skill_5" .level 1 .effect "SK5_Astraljk_tooltip1" "SK5_Astraljk_tooltip2_1" "Astraljk_HasQuirk1" "Astraljk_HasQuirk2" "Astraljk_HasQuirk3"
+combat_skill: .id "Astraljk_Skill_5" .level 2 .effect "SK5_Astraljk_tooltip1" "SK5_Astraljk_tooltip2_2" "Astraljk_HasQuirk1" "Astraljk_HasQuirk2" "Astraljk_HasQuirk3"
+combat_skill: .id "Astraljk_Skill_5" .level 3 .effect "SK5_Astraljk_tooltip1" "SK5_Astraljk_tooltip2_3" "Astraljk_HasQuirk1" "Astraljk_HasQuirk2" "Astraljk_HasQuirk3"
+combat_skill: .id "Astraljk_Skill_5" .level 4 .effect "SK5_Astraljk_tooltip1_1" "SK5_Astraljk_tooltip2_4" "Astraljk_HasQuirk1" "Astraljk_HasQuirk2" "Astraljk_HasQuirk3"
+
+//SK6
+combat_skill: .id "Astraljk_Skill_6" .level 0 .type "ranged" .nil true .atk 95% .dmg -20% .crit 5% .launch 1234 .target ~1234 .is_crit_valid True .effect "Astraljk SK6 Heal 1" "Astraljk Mode A" .valid_modes Astraljk_B
+combat_skill: .id "Astraljk_Skill_6" .level 1 .type "ranged" .nil true .atk 100% .dmg -20% .crit 6% .launch 1234 .target ~1234 .is_crit_valid True .effect "Astraljk SK6 Heal 1" "Astraljk Mode A" .valid_modes Astraljk_B
+combat_skill: .id "Astraljk_Skill_6" .level 2 .type "ranged" .nil true .atk 105% .dmg -20% .crit 7% .launch 1234 .target ~1234 .is_crit_valid True .effect "Astraljk SK6 Heal 2" "Astraljk Mode A" .valid_modes Astraljk_B
+combat_skill: .id "Astraljk_Skill_6" .level 3 .type "ranged" .nil true .atk 110% .dmg -20% .crit 8% .launch 1234 .target ~1234 .is_crit_valid True .effect "Astraljk SK6 Heal 2" "Astraljk Mode A" .valid_modes Astraljk_B
+combat_skill: .id "Astraljk_Skill_6" .level 4 .type "ranged" .nil true .atk 115% .dmg -20% .crit 9% .launch 1234 .target ~1234 .is_crit_valid True .effect "Astraljk SK6 Heal 3" "Astraljk Mode A" .valid_modes Astraljk_B
+
+combat_skill: .id "Astraljk_Skill_6" .level 0 .effect "SK8_Astraljk_tooltip1_1" "SK8_Astraljk_tooltip2" "SK6_Astraljk_tooltip1" "SK6_Astraljk_tooltip2" 
+combat_skill: .id "Astraljk_Skill_6" .level 1 .effect "SK8_Astraljk_tooltip1_1" "SK8_Astraljk_tooltip2_1" "SK6_Astraljk_tooltip1" "SK6_Astraljk_tooltip2" 
+combat_skill: .id "Astraljk_Skill_6" .level 2 .effect "SK8_Astraljk_tooltip1_1" "SK8_Astraljk_tooltip2_2" "SK6_Astraljk_tooltip1_1" "SK6_Astraljk_tooltip2" 
+combat_skill: .id "Astraljk_Skill_6" .level 3 .effect "SK8_Astraljk_tooltip1_1" "SK8_Astraljk_tooltip2_3" "SK6_Astraljk_tooltip1_1" "SK6_Astraljk_tooltip2" 
+combat_skill: .id "Astraljk_Skill_6" .level 4 .effect "SK8_Astraljk_tooltip1_1" "SK8_Astraljk_tooltip2_4" "SK6_Astraljk_tooltip1_2" "SK6_Astraljk_tooltip2" 
+
+//SK7
+combat_skill: .id "Astraljk_Skill_7" .level 0 .type "melee" .nil true .atk 105% .dmg 15% .crit 10% .launch 1234 .target 1234 .is_crit_valid True .effect "Astraljk SK7 NOStress1" "Astraljk SK7 HealStress 1" "Astraljk SK7 NOStress2" "Astraljk SK7 TrueDamage 1" "Astraljk Mode A" .valid_modes Astraljk_B
+combat_skill: .id "Astraljk_Skill_7" .level 1 .type "melee" .nil true .atk 110% .dmg 15% .crit 13% .launch 1234 .target 1234 .is_crit_valid True .effect "Astraljk SK7 NOStress1" "Astraljk SK7 HealStress 1" "Astraljk SK7 NOStress2" "Astraljk SK7 TrueDamage 2" "Astraljk Mode A" .valid_modes Astraljk_B
+combat_skill: .id "Astraljk_Skill_7" .level 2 .type "melee" .nil true .atk 115% .dmg 15% .crit 15% .launch 1234 .target 1234 .is_crit_valid True .effect "Astraljk SK7 NOStress1" "Astraljk SK7 HealStress 2" "Astraljk SK7 NOStress2" "Astraljk SK7 TrueDamage 3" "Astraljk Mode A" .valid_modes Astraljk_B
+combat_skill: .id "Astraljk_Skill_7" .level 3 .type "melee" .nil true .atk 120% .dmg 15% .crit 17% .launch 1234 .target 1234 .is_crit_valid True .effect "Astraljk SK7 NOStress1" "Astraljk SK7 HealStress 2" "Astraljk SK7 NOStress2" "Astraljk SK7 TrueDamage 4" "Astraljk Mode A" .valid_modes Astraljk_B
+combat_skill: .id "Astraljk_Skill_7" .level 4 .type "melee" .nil true .atk 125% .dmg 15% .crit 20% .launch 1234 .target 1234 .is_crit_valid True .effect "Astraljk SK7 NOStress1" "Astraljk SK7 HealStress 3" "Astraljk SK7 NOStress2" "Astraljk SK7 TrueDamage 5" "Astraljk Mode A" .valid_modes Astraljk_B
+
+combat_skill: .id "Astraljk_Skill_7" .level 0 .effect "Astraljk SK7 SelfBuff 1"
+combat_skill: .id "Astraljk_Skill_7" .level 1 .effect "Astraljk SK7 SelfBuff 1"
+combat_skill: .id "Astraljk_Skill_7" .level 2 .effect "Astraljk SK7 SelfBuff 1"
+combat_skill: .id "Astraljk_Skill_7" .level 3 .effect "Astraljk SK7 SelfBuff 1"
+combat_skill: .id "Astraljk_Skill_7" .level 4 .effect "Astraljk SK7 SelfBuff 1"
+
+combat_skill: .id "Astraljk_Skill_7" .level 0 .effect "SK8_Astraljk_tooltip1" "SK8_Astraljk_tooltip3" "SK7_Astraljk_tooltip2" "SK7_Astraljk_tooltip1" "SK7_Astraljk_tooltip3" "SK7_Astraljk_tooltip4"  "SK7_Astraljk_tooltip5"
+combat_skill: .id "Astraljk_Skill_7" .level 1 .effect "SK8_Astraljk_tooltip1" "SK8_Astraljk_tooltip3_1" "SK7_Astraljk_tooltip2" "SK7_Astraljk_tooltip1_1" "SK7_Astraljk_tooltip3" "SK7_Astraljk_tooltip4"  "SK7_Astraljk_tooltip5"
+combat_skill: .id "Astraljk_Skill_7" .level 2 .effect "SK8_Astraljk_tooltip1" "SK8_Astraljk_tooltip3_2" "SK7_Astraljk_tooltip2" "SK7_Astraljk_tooltip1_2" "SK7_Astraljk_tooltip3_1" "SK7_Astraljk_tooltip4"  "SK7_Astraljk_tooltip5"
+combat_skill: .id "Astraljk_Skill_7" .level 3 .effect "SK8_Astraljk_tooltip1" "SK8_Astraljk_tooltip3_3" "SK7_Astraljk_tooltip2" "SK7_Astraljk_tooltip1_3" "SK7_Astraljk_tooltip3_1" "SK7_Astraljk_tooltip4"  "SK7_Astraljk_tooltip5"
+combat_skill: .id "Astraljk_Skill_7" .level 4 .effect "SK8_Astraljk_tooltip1" "SK8_Astraljk_tooltip3_4" "SK7_Astraljk_tooltip2" "SK7_Astraljk_tooltip1_4" "SK7_Astraljk_tooltip3_2" "SK7_Astraljk_tooltip4"  "SK7_Astraljk_tooltip5"
+ 
+combat_skill: .id "Astraljk_Skill_7" .level 0 .effect "Astraljk ADXL 100" "Astraljk XL1 100" "Astraljk Steal XL DeBuff 100" "Astraljk XL DeBuff 1" "Astraljk XL DeBuff 2" "Astraljk XL DeBuff 3" 
+combat_skill: .id "Astraljk_Skill_7" .level 0 .effect "Astraljk XL DeBuff 4" "Astraljk XL DeBuff 5" "Astraljk XL DeBuff 6" "Astraljk XL DeBuff 7" "Astraljk XL DeBuff 8" "Astraljk XL2 100" "Astraljk Steal XL DeBuff Self"
+combat_skill: .id "Astraljk_Skill_7" .level 1 .effect "Astraljk ADXL 100" "Astraljk XL1 100" "Astraljk Steal XL DeBuff 100" "Astraljk XL DeBuff 1" "Astraljk XL DeBuff 2" "Astraljk XL DeBuff 3" 
+combat_skill: .id "Astraljk_Skill_7" .level 1 .effect "Astraljk XL DeBuff 4" "Astraljk XL DeBuff 5" "Astraljk XL DeBuff 6" "Astraljk XL DeBuff 7" "Astraljk XL DeBuff 8" "Astraljk XL2 100" "Astraljk Steal XL DeBuff Self"
+combat_skill: .id "Astraljk_Skill_7" .level 2 .effect "Astraljk ADXL 100" "Astraljk XL1 100" "Astraljk Steal XL DeBuff 100" "Astraljk XL DeBuff 1" "Astraljk XL DeBuff 2" "Astraljk XL DeBuff 3" 
+combat_skill: .id "Astraljk_Skill_7" .level 2 .effect "Astraljk XL DeBuff 4" "Astraljk XL DeBuff 5" "Astraljk XL DeBuff 6" "Astraljk XL DeBuff 7" "Astraljk XL DeBuff 8" "Astraljk XL2 100" "Astraljk Steal XL DeBuff Self"
+combat_skill: .id "Astraljk_Skill_7" .level 3 .effect "Astraljk ADXL 100" "Astraljk XL1 100" "Astraljk Steal XL DeBuff 100" "Astraljk XL DeBuff 1" "Astraljk XL DeBuff 2" "Astraljk XL DeBuff 3" 
+combat_skill: .id "Astraljk_Skill_7" .level 3 .effect "Astraljk XL DeBuff 4" "Astraljk XL DeBuff 5" "Astraljk XL DeBuff 6" "Astraljk XL DeBuff 7" "Astraljk XL DeBuff 8" "Astraljk XL2 100" "Astraljk Steal XL DeBuff Self"
+combat_skill: .id "Astraljk_Skill_7" .level 4 .effect "Astraljk ADXL 100" "Astraljk XL1 100" "Astraljk Steal XL DeBuff 100" "Astraljk XL DeBuff 1" "Astraljk XL DeBuff 2" "Astraljk XL DeBuff 3" 
+combat_skill: .id "Astraljk_Skill_7" .level 4 .effect "Astraljk XL DeBuff 4" "Astraljk XL DeBuff 5" "Astraljk XL DeBuff 6" "Astraljk XL DeBuff 7" "Astraljk XL DeBuff 8" "Astraljk XL2 100" "Astraljk Steal XL DeBuff Self"
+
+//Rip
+riposte_skill: .id "riposte1" .level 0 .type "melee" .atk 120% .dmg 0% .crit 10% .launch 1234 .target 1234 .is_crit_valid True .effect 
+
+combat_move_skill: .id "move" .level 0 .type "move" .move 3 3 .launch 4321 .effect "Astraljk Mode A" "Astraljk_HasQuirk1" "Astraljk_HasQuirk2" "Astraljk_HasQuirk3"
+
+activity_modifier: .override_valid_activity_ids bar gambling treatment disease_treatment
+
+mode: .id Astraljk_A .is_raid_default true
+mode: .id Astraljk_B .is_raid_default true
+
+mode: .id tooltip
+
+tag: .id "light"
+tag: .id "non-religious"
+tag: .id "outsiders_bonfire"
+
+extra_battle_loot: .code "Astraljk_Loot" .count 1
+extra_battle_loot: .code "Astraljk_LootOmega" .count 1
+
+//免疫疾病
+quirk_modifier: .incompatible_class_ids bad_humours creeping_cough hemophilia the_runs tetanus rabies syphilis stomach_cramp 
+quirk_modifier: .incompatible_class_ids lethargy spotted_fever vertigo vampiric_spirits the_ague hysterical_blindness scurvy the_worries the_fits 
+quirk_modifier: .incompatible_class_ids tapeworm the_red_plague the_black_plague sky_taint grey_rot
+//冲突图标怪癖 猩红诅咒 太阳骑士 鼠疫 猩红庭院 吸血鬼大公 远洋瘟疫 太阳骑士 老E 贴吧怪癖 好感度
+quirk_modifier: .incompatible_class_ids disease_vampire_passive disease_vampire_crave disease_vampire_wasting disease_vampire_blood_lust warp_stone_addiction_exposed warp_stone_addiction_enlaced warp_stone_addiction_radiating warp_stone_addiction_warped warp_stone_addiction_corrupted warp_stone_addiction_tended
+quirk_modifier: .incompatible_class_ids cryophilic frostbite_passive frostbite_evolved frostbite_active VV_quirk_light VV_quirk_Rage VV_quirk_2 VV_quirk_1
+quirk_modifier: .incompatible_class_ids contagions_immune fishman_quirk fishman_disease wos_quirk_1 wos_quirk_2 wos_quirk_3 wos_quirk_4
+quirk_modifier: .incompatible_class_ids scarlet_bloodrage scarlet_bloodrage_B scarlet_bloodlight scarlet_toughness scarlet_resilience scarlet_dexterity scarlet_agility scarlet_bloodlight_B scarlet_sight scarlet_sight_B
+quirk_modifier: .incompatible_class_ids scarlet_healing scarlet_healing_B scarlet_protection scarlet_protection_B scarlet_bloodrage_evo scarlet_bloodlight_evo scarlet_resilience_evo scarlet_agility_evo scarlet_sight_evo scarlet_protection_evo
+quirk_modifier: .incompatible_class_ids scarlet_healing_evo scarlet_strength scarlet_strength_B scarlet_strength_evo scarlet_piercing scarlet_piercing_B scarlet_piercing_evo scarlet_finesse scarlet_finesse_B scarlet_finesse_evo
+quirk_modifier: .incompatible_class_ids scarlet_toxicity scarlet_toxicity_B scarlet_toxicity_evo
+quirk_modifier: .incompatible_class_ids ARD_SOULSTONE_1 ARD_SOULSTONE_2 ARD_SOULSTONE_3 ARD_SOULSTONE_4 ARD_SOULSTONE_5 ARD_SOULSTONE_6
+quirk_modifier: .incompatible_class_ids ARD_SPIRITSTONE_1 ARD_SPIRITSTONE_2 ARD_SPIRITSTONE_3 ARD_SPIRITSTONE_4 ARD_SPIRITSTONE_5 ARD_SPIRITSTONE_6 
+quirk_modifier: .incompatible_class_ids tongzhiduanjian guangzhiquzhu yongyezhiren zhenyongyezhiren tailazhiren
+quirk_modifier: .incompatible_class_ids Love_Grade_A Love_Grade_B Love_Grade_C Love_Grade_D Love_Grade_E Love_Grade_F Love_Grade_G Love_Grade_H Love_Grade_I Love_Grade_J
+quirk_modifier: .incompatible_class_ids Love_Grade_X Love_Grade_Y Love_Grade_Z Love_Grade_M Love_Grade_O Love_Grade_N Love_Grade_X2 Love_Grade_Y2 Love_Grade_Z2
+quirk_modifier: .incompatible_class_ids Love_Grade_M2 Love_Grade_O2 Love_Grade_N2
+
+overstressed_modifier: .override_trait_type_ids Astraljk_Affliction Astraljk_Virtued .override_trait_type_chances 0.7 0.3
+deaths_door: .buffs .recovery_buffs  .recovery_heart_attack_buffs 
+
+//死门触发
+//.enter_effects "Astraljk DeathStealth" "Astraljk DeathSteal" .enter_effect_round_cooldown 9999
+//incompatible_party_member: .id Astraljk_limit .hero_tag Astraljk
+controlled: .target_rank 4
+id_index: .index 10
+skill_selection: .can_select_combat_skills false .number_of_selected_combat_skills_max 7
+generation: .is_generation_enabled true .number_of_positive_quirks_min 1 .number_of_positive_quirks_max 2 .number_of_negative_quirks_min 1 .number_of_negative_quirks_max 2 .number_of_class_specific_camping_skills 0 .number_of_random_combat_skills 7 .number_of_cards_in_deck 6 .card_chance 10.0

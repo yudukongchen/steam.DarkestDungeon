@@ -1,0 +1,140 @@
+{
+  "buffs": [
+    {
+      "id": "SP_GuangHuaDouPeng_Tooltip",
+      "stat_type": "upgrade_discount",
+      "stat_sub_type": "SP_GuangHuaDouPeng_Tooltip",
+      "amount": 1,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+
+    {
+      "id": "SP_ENieFanHuaZhiMou_Tooltip",
+      "stat_type": "upgrade_discount",
+      "stat_sub_type": "SP_ENieFanHuaZhiMou_Tooltip",
+      "amount": 1,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+
+    {
+      "id": "SP_MiWangFenJinZhiXing_Tooltip",
+      "stat_type": "upgrade_discount",
+      "stat_sub_type": "SP_MiWangFenJinZhiXing_Tooltip",
+      "amount": 1,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "SP_LiuGuangJiBengJiaJing_Tooltip",
+      "stat_type": "upgrade_discount",
+      "stat_sub_type": "SP_LiuGuangJiBengJiaJing_Tooltip",
+      "amount": 1,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "SP_MiJian_Tooltip",
+      "stat_type": "upgrade_discount",
+      "stat_sub_type": "SP_MiJian_Tooltip",
+      "amount": 1,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "Skill_andan_Tooltip",
+      "stat_type": "upgrade_discount",
+      "stat_sub_type": "Skill_andan_Tooltip",
+      "amount": 1,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "Skill_jidang_Tooltip",
+      "stat_type": "upgrade_discount",
+      "stat_sub_type": "Skill_jidang_Tooltip",
+      "amount": 1,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "Skill_Buff_risheng_Tooltip",
+      "stat_type": "upgrade_discount",
+      "stat_sub_type": "Skill_Buff_risheng_Tooltip",
+      "amount": 1,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+
+    {
+      "id": "Skill_Buff_lieri_Tooltip",
+      "stat_type": "upgrade_discount",
+      "stat_sub_type": "Skill_Buff_lieri_Tooltip",
+      "amount": 1,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+
+    {
+      "id": "ZY_mmjl_sanbifanji_Tooltip",
+      "stat_type": "upgrade_discount",
+      "stat_sub_type": "ZY_mmjl_sanbifanji_Tooltip",
+      "amount": 1,
+      "duration": 2,
+      "duration_type": "combat_end",
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    }
+  ]
+}

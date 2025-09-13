@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+  <language id="english">
+  </language>
+  <language id="schinese">
+ <!--party_names.string_table-->
+    <entry id="party_name_397"><![CDATA[团结之蛇]]></entry>
+	<entry id="party_name_396"><![CDATA[毒果酱]]></entry>
+    <entry id="party_name_398"><![CDATA[姐妹情仇]]></entry>
+    <entry id="party_name_399"><![CDATA[东方的承诺]]></entry>
+    <entry id="party_name_400"><![CDATA[密集人群]]></entry>
+    <entry id="party_name_401"><![CDATA[不受欢迎者]]></entry>
+    <entry id="party_name_402"><![CDATA[沙漠流浪者]]></entry>
+    <entry id="party_name_403"><![CDATA[商户商队]]></entry>
+    <entry id="party_name_404"><![CDATA[阿尔法冲击]]></entry>
+    <entry id="party_name_405"><![CDATA[最高抑制者]]></entry>
+    <entry id="party_name_406"><![CDATA[今夜无眠]]></entry>
+    <entry id="party_name_407"><![CDATA[伪装]]></entry>
+    <entry id="party_name_408"><![CDATA[胡桃夹子组曲]]></entry>
+    <entry id="party_name_409"><![CDATA[天鹅湖]]></entry>
+<!-- names.string_table -->
+    <entry id="hero_name_reynauld"><![CDATA[雷纳德]]></entry>
+    <entry id="hero_name_dismas"><![CDATA[迪斯马]]></entry>
+<!-- miscellaneous.string_table.xml	 -->
+    <entry id="enemy_type_name_thatchery"><![CDATA[枯木]]></entry>
+	<entry id="str_dlc_title_color_of_madness"><![CDATA[繁星之彩]]></entry>
+	<entry id="menu_options_element_screen_scale"><![CDATA[屏幕缩放]]></entry>
+	<entry id="tutorial_popup_districts_panel_description"><![CDATA[扩建小镇需要蓝图、传家宝和金币。蓝图由地牢首领把守。
+	如果您实装了“繁星之彩”DLC，那么您需注意此DLC中的区域建筑需要星晶碎片，其只能在农庄获得。磨坊的建造需要老磨坊的回忆，可以在“无尽收获”之战击败深眠者获得。
+	要想获得全部建筑，需要实装“猩红庭院”和“繁星之彩”DLC。]]></entry>
+	<entry id="str_confirm_dlc_details_color_of_madness"><![CDATA[“繁星之彩”DLC增加了新的地牢：农庄。其拥有全新的任务，全新的魔物与那难以抗拒的“宝藏”。同时会为城镇增加新的区域建筑。]]></entry>
+    <entry id="str_confirm_dlc_color_of_madness"><![CDATA[启用“繁星之彩”]]></entry>
+    <entry id="str_confirm_dlc_color_of_madness_yes"><![CDATA[启用“繁星之彩”]]></entry>
+	<entry id="combat_skill_name_jester_heroic_end"><![CDATA[终曲]]></entry>
+	<entry id="upgrade_tree_name_jester.heroic_end"><![CDATA[终曲]]></entry>
+	<!-- CoM.string_table.xml -->
+	<entry id="str_media_color_of_madness"><![CDATA[繁星之彩]]></entry>
+	<entry id="str_monster_skill_com_move_from_right"><![CDATA[蛰伏之惧]]></entry>
+    <entry id="str_monster_skill_com_move_from_left"><![CDATA[蛰伏之惧]]></entry>
+	<!-- arena_base.string_table -->
+	    <entry id="str_glossary_term_definition_2001"><![CDATA[{colour_start|notable}屠夫竞技场DLC{colour_end}
+  一种迫使英雄在本轮中最后行动的效果。如果英雄已在本轮行动，则下一轮将最后行动。]]></entry>
+    <entry id="str_glossary_term_definition_2002"><![CDATA[{colour_start|notable}The Crimson CourtDLC{colour_end}
+  {colour_start|notable}屠夫竞技场DLC{colour_end}
+  一种在英雄回合开始时恢复生命值的效果。]]></entry>
+    <entry id="str_glossary_term_definition_2003"><![CDATA[{colour_start|notable}屠夫竞技场DLC{colour_end}
+  一种在赛场上衡量受欢迎程度的标准，用于奖励角逐者再次参战。当前声望和奖励可在“奖品箱”中查看。]]></entry>
+    <entry id="str_glossary_term_definition_2004"><![CDATA[{colour_start|notable}屠夫竞技场DLC{colour_end}
+  一种赛场上的战力标志。角逐者胜利可获得骷髅头来提升排名，失败将失去骷髅头，降低排名。排名进度可在排行榜中查看。]]></entry>
+    <entry id="str_glossary_term_definition_2005"><![CDATA[{colour_start|notable}屠夫竞技场DLC{colour_end}
+  赛场中每个排名联赛均包括多个层级。联赛中最小的层级排名最高。]]></entry>
+    <entry id="str_glossary_term_definition_2006"><![CDATA[{colour_start|notable}屠夫竞技场DLC{colour_end}
+  赛场中一系列排名均由多个层级组成。角逐者进入新联赛后，比赛失败也不会降低联赛。]]></entry>
+    <entry id="str_glossary_term_definition_2007"><![CDATA[{colour_start|notable}屠夫竞技场DLC{colour_end}
+  一个血腥的狂欢之地，在这里你可以与其他角逐者对战。你必须在线登录Steam才能进入赛场。]]></entry>
+    <entry id="str_glossary_term_definition_2008"><![CDATA[{colour_start|notable}屠夫竞技场DLC{colour_end}
+  赛场中的一个战斗场，你可在这里寻找对战的对手。]]></entry>
+    <entry id="str_glossary_term_definition_2009"><![CDATA[{colour_start|notable}屠夫竞技场DLC{colour_end}
+  一种决斗场的战斗邀请。你可向Steam好友列表中的玩家发送挑战。]]></entry>
+    <entry id="str_glossary_term_definition_2010"><![CDATA[{colour_start|notable}屠夫竞技场DLC{colour_end}
+  赛场上显示的个人徽章，可使用旗帜设计器进行自定义。]]></entry>
+    <entry id="str_open_store_1117860"><![CDATA[下载屠夫竞技场DLC]]></entry>
+    <entry id="str_open_store_ans_no"><![CDATA[取消]]></entry>
+    <entry id="str_open_store_ans_yes"><![CDATA[商店]]></entry>
+	<entry id="str_confirm_dlc_arena_mp"><![CDATA[启用屠夫竞技场？]]></entry>
+    <entry id="str_start_screen_circus_button"><![CDATA[屠夫竞技场]]></entry>
+	<entry id="town_event_title_arena_first"><![CDATA[屠夫竞技场]]></entry>
+	<entry id="town_name_circus"><![CDATA[屠夫竞技场]]></entry>
+	<entry id="str_circus_title" arena_priority="1"><![CDATA[屠夫竞技场]]></entry>
+	<entry id="allow_analytics_and_multiplayer_query"><![CDATA[为了访问屠夫竞技场DLC中的多人游戏功能，你必须启用数据收集。
+ 你可以随时在选项菜单中更改此设置。]]></entry>
+    <entry id="menu_options_element_tooltip_allow_analytics_and_multiplayer"><![CDATA[有关我们的隐私政策，请参阅《极暗地牢》Steam商店页面上的最终用户许可协议。]]></entry>
+    <entry id="str_backend_disabled"><![CDATA[为了访问屠夫竞技场DLC中的多人游戏功能，你必须启用数据收集。
+ 你可以随时在选项菜单中更改此设置。]]></entry>
+    <entry id="str_dlc_title_arena_mp" arena_priority="1"><![CDATA[屠夫竞技场]]></entry>
+	<entry id="str_confirm_dlc_details_arena_mp" arena_priority="1"><![CDATA[屠夫竞技场添加了新的赛场区和多人战斗。]]></entry>
+	<entry id="str_vo_pit_arrive_first_0" arena_priority="1"><![CDATA[一场狂欢之行，一场恣意的生死角逐——尽在惊喜连连的屠夫竞技场。]]></entry>
+	<!-- backertrinkets.string_table-->
+	<entry id="str_inventory_title_trinketarzacs_tome_of_incantations"><![CDATA[阿尔扎克的魔法书]]></entry>
+    <entry id="str_inventory_title_trinkettome_of_agh_be"><![CDATA[阿泊之书]]></entry>
+	<entry id="str_inventory_title_trinketloris_lantern"><![CDATA[萝蕊的提灯]]></entry>
+	<entry id="str_inventory_title_trinketralackks_visage"><![CDATA[瑞拉克之面]]></entry>
+	<entry id="str_inventory_title_trinketeye_of_sathariel"><![CDATA[萨里尔之眼]]></entry>
+	<entry id="str_inventory_title_trinketamulet_of_superior_asphyxiation"><![CDATA[窒息项链]]></entry>
+    <entry id="str_inventory_title_trinketajs_growling_tome_of_madness"><![CDATA[疯狂咆哮之书]]></entry>
+	<entry id="str_inventory_title_trinketk_scorpio_necklace"><![CDATA[天蝎座项链]]></entry>
+  </language>
+</root>
+

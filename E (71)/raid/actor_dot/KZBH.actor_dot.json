@@ -1,0 +1,508 @@
+{
+    "entries":
+    [
+		{
+            "id": "UNIMMA",
+            "update_duration_type": "after_turn_attack",
+            "duration_elements": 
+            [
+                {
+                    "completion_chance": 1.0,
+                    "completion_effects":
+                    [
+						"KZBH UNIMM"
+                    ],
+                    "increment_effects":
+                    [
+					
+                    ]
+                }
+            ]
+        },
+		{
+            "id": "UNIMMB",
+            "update_duration_type": "after_turn_friendly",
+            "duration_elements": 
+            [
+                {
+                    "completion_chance": 1.0,
+                    "completion_effects":
+                    [
+						"KZBH UNIMM"
+                    ],
+                    "increment_effects":
+                    [
+					
+                    ]
+                }
+            ]
+        },
+		{
+            "id": "Dingzi1",
+            "update_duration_type": "after_turn_attack",
+            "duration_elements": 
+            [
+                {
+                    "completion_chance": 0.0,
+                    "completion_effects":
+                    [
+
+                    ],
+                    "increment_effects":
+                    [
+                        "KZBH ActorBleed 1",
+						"KZBH ActorDamage 1",
+						"KZBH ActorDeBuffA 1",
+						"KZBH ActorDeBuffB 1"
+                    ]
+                },
+				{
+                    "completion_chance": 0.0,
+                    "completion_effects":
+                    [
+
+                    ],
+                    "increment_effects":
+                    [
+                        "KZBH ActorBleed 1",
+						"KZBH ActorDamage 1",
+						"KZBH ActorDeBuffA 1",
+						"KZBH ActorDeBuffB 1"
+                    ]
+                },
+				{
+                    "completion_chance": 0.0,
+                    "completion_effects":
+                    [
+
+                    ],
+                    "increment_effects":
+                    [
+                        "KZBH ActorBleed 1",
+						"KZBH ActorDamage 1",
+						"KZBH ActorDeBuffA 1",
+						"KZBH ActorDeBuffB 1"
+                    ]
+                },
+				{
+                    "completion_chance": 0.0,
+                    "completion_effects":
+                    [
+
+                    ],
+                    "increment_effects":
+                    [
+                        "KZBH ActorBleed 1",
+						"KZBH ActorDamage 1",
+						"KZBH ActorDeBuffA 1",
+						"KZBH ActorDeBuffB 1"
+                    ]
+                },
+                {
+                    "completion_chance": 1.00,
+                    "completion_effects":
+                    [
+                        "KZBH ActorBleed 1",
+						"KZBH ActorDamage 1",
+						"KZBH ActorDeBuffA 1",
+						"KZBH ActorDeBuffB 1"
+                    ],
+                    "increment_effects":
+                    []
+                }
+            ]
+        },
+		{
+            "id": "Dingzi2",
+            "update_duration_type": "after_turn_attack",
+            "duration_elements": 
+            [
+                {
+                    "completion_chance": 0.0,
+                    "completion_effects":
+                    [
+
+                    ],
+                    "increment_effects":
+                    [
+                        "KZBH ActorBleed 1",
+						"KZBH ActorDamage 1",
+						"KZBH ActorDeBuffA 2",
+						"KZBH ActorDeBuffB 2"
+                    ]
+                },
+				{
+                    "completion_chance": 0.0,
+                    "completion_effects":
+                    [
+
+                    ],
+                    "increment_effects":
+                    [
+                        "KZBH ActorBleed 1",
+						"KZBH ActorDamage 1",
+						"KZBH ActorDeBuffA 2",
+						"KZBH ActorDeBuffB 2"
+                    ]
+                },
+				{
+                    "completion_chance": 0.0,
+                    "completion_effects":
+                    [
+
+                    ],
+                    "increment_effects":
+                    [
+                        "KZBH ActorBleed 1",
+						"KZBH ActorDamage 1",
+						"KZBH ActorDeBuffA 2",
+						"KZBH ActorDeBuffB 2"
+                    ]
+                },
+				{
+                    "completion_chance": 0.0,
+                    "completion_effects":
+                    [
+
+                    ],
+                    "increment_effects":
+                    [
+                        "KZBH ActorBleed 1",
+						"KZBH ActorDamage 1",
+						"KZBH ActorDeBuffA 2",
+						"KZBH ActorDeBuffB 2"
+                    ]
+                },
+                {
+                    "completion_chance": 1.00,
+                    "completion_effects":
+                    [
+                        "KZBH ActorBleed 1",
+						"KZBH ActorDamage 1",
+						"KZBH ActorDeBuffA 2",
+						"KZBH ActorDeBuffB 2"
+                    ],
+                    "increment_effects":
+                    []
+                }
+            ]
+        },
+		{
+            "id": "Dingzi3",
+            "update_duration_type": "after_turn_attack",
+            "duration_elements": 
+            [
+                {
+                    "completion_chance": 0.0,
+                    "completion_effects":
+                    [
+
+                    ],
+                    "increment_effects":
+                    [
+                        "KZBH ActorBleed 2",
+						"KZBH ActorDamage 2",
+						"KZBH ActorDeBuffA 3",
+						"KZBH ActorDeBuffB 3"
+                    ]
+                },
+				{
+                    "completion_chance": 0.0,
+                    "completion_effects":
+                    [
+
+                    ],
+                    "increment_effects":
+                    [
+                        "KZBH ActorBleed 2",
+						"KZBH ActorDamage 2",
+						"KZBH ActorDeBuffA 3",
+						"KZBH ActorDeBuffB 3"
+                    ]
+                },
+				{
+                    "completion_chance": 0.0,
+                    "completion_effects":
+                    [
+
+                    ],
+                    "increment_effects":
+                    [
+                        "KZBH ActorBleed 2",
+						"KZBH ActorDamage 2",
+						"KZBH ActorDeBuffA 3",
+						"KZBH ActorDeBuffB 3"
+                    ]
+                },
+				{
+                    "completion_chance": 0.0,
+                    "completion_effects":
+                    [
+
+                    ],
+                    "increment_effects":
+                    [
+                        "KZBH ActorBleed 2",
+						"KZBH ActorDamage 2",
+						"KZBH ActorDeBuffA 3",
+						"KZBH ActorDeBuffB 3"
+                    ]
+                },
+                {
+                    "completion_chance": 1.00,
+                    "completion_effects":
+                    [
+                        "KZBH ActorBleed 2",
+						"KZBH ActorDamage 2",
+						"KZBH ActorDeBuffA 3",
+						"KZBH ActorDeBuffB 3"
+                    ],
+                    "increment_effects":
+                    []
+                }
+            ]
+        },
+		{
+            "id": "Dingzi4",
+            "update_duration_type": "after_turn_attack",
+            "duration_elements": 
+            [
+                {
+                    "completion_chance": 0.0,
+                    "completion_effects":
+                    [
+
+                    ],
+                    "increment_effects":
+                    [
+                        "KZBH ActorBleed 2",
+						"KZBH ActorDamage 2",
+						"KZBH ActorDeBuffA 4",
+						"KZBH ActorDeBuffB 4"
+                    ]
+                },
+				{
+                    "completion_chance": 0.0,
+                    "completion_effects":
+                    [
+
+                    ],
+                    "increment_effects":
+                    [
+                        "KZBH ActorBleed 2",
+						"KZBH ActorDamage 2",
+						"KZBH ActorDeBuffA 4",
+						"KZBH ActorDeBuffB 4"
+                    ]
+                },
+				{
+                    "completion_chance": 0.0,
+                    "completion_effects":
+                    [
+
+                    ],
+                    "increment_effects":
+                    [
+                        "KZBH ActorBleed 2",
+						"KZBH ActorDamage 2",
+						"KZBH ActorDeBuffA 4",
+						"KZBH ActorDeBuffB 4"
+                    ]
+                },
+				{
+                    "completion_chance": 0.0,
+                    "completion_effects":
+                    [
+
+                    ],
+                    "increment_effects":
+                    [
+                        "KZBH ActorBleed 2",
+						"KZBH ActorDamage 2",
+						"KZBH ActorDeBuffA 4",
+						"KZBH ActorDeBuffB 4"
+                    ]
+                },
+                {
+                    "completion_chance": 1.00,
+                    "completion_effects":
+                    [
+                        "KZBH ActorBleed 2",
+						"KZBH ActorDamage 2",
+						"KZBH ActorDeBuffA 4",
+						"KZBH ActorDeBuffB 4"
+                    ],
+                    "increment_effects":
+                    []
+                }
+            ]
+        },
+		{
+            "id": "Dingzi5",
+            "update_duration_type": "after_turn_attack",
+            "duration_elements": 
+            [
+                {
+                    "completion_chance": 0.0,
+                    "completion_effects":
+                    [
+
+                    ],
+                    "increment_effects":
+                    [
+                        "KZBH ActorBleed 3",
+						"KZBH ActorDamage 3",
+						"KZBH ActorDeBuffA 5",
+						"KZBH ActorDeBuffB 5"
+                    ]
+                },
+				{
+                    "completion_chance": 0.0,
+                    "completion_effects":
+                    [
+
+                    ],
+                    "increment_effects":
+                    [
+                        "KZBH ActorBleed 3",
+						"KZBH ActorDamage 3",
+						"KZBH ActorDeBuffA 5",
+						"KZBH ActorDeBuffB 5"
+                    ]
+                },
+				{
+                    "completion_chance": 0.0,
+                    "completion_effects":
+                    [
+
+                    ],
+                    "increment_effects":
+                    [
+                        "KZBH ActorBleed 3",
+						"KZBH ActorDamage 3",
+						"KZBH ActorDeBuffA 5",
+						"KZBH ActorDeBuffB 5"
+                    ]
+                },
+				{
+                    "completion_chance": 0.0,
+                    "completion_effects":
+                    [
+
+                    ],
+                    "increment_effects":
+                    [
+                        "KZBH ActorBleed 3",
+						"KZBH ActorDamage 3",
+						"KZBH ActorDeBuffA 5",
+						"KZBH ActorDeBuffB 5"
+                    ]
+                },
+                {
+                    "completion_chance": 1.00,
+                    "completion_effects":
+                    [
+                        "KZBH ActorBleed 3",
+						"KZBH ActorDamage 3",
+						"KZBH ActorDeBuffA 5",
+						"KZBH ActorDeBuffB 5"
+                    ],
+                    "increment_effects":
+                    []
+                }
+            ]
+        },
+		{
+            "id": "BurnSmall",
+            "update_duration_type": "after_turn_attack",
+            "duration_elements": 
+            [
+                {
+                    "completion_chance": 0.0,
+                    "completion_effects":
+                    [
+
+                    ],
+                    "increment_effects":
+                    [
+                        "KZBH ActorDot Fire 3"
+                    ]
+                },
+                {
+                    "completion_chance": 1.00,
+                    "completion_effects":
+                    [
+                        "KZBH ActorDot Fire 2"
+                    ],
+                    "increment_effects":
+                    []
+                }
+            ]
+        },
+		{
+            "id": "BurnNormal",
+            "update_duration_type": "after_turn_attack",
+            "duration_elements": 
+            [
+                {
+                    "completion_chance": 0.0,
+                    "completion_effects":
+                    [
+
+                    ],
+                    "increment_effects":
+                    [
+                        "KZBH ActorDot Fire 6"
+                    ]
+                },
+                {
+                    "completion_chance": 1.00,
+                    "completion_effects":
+                    [
+                        "KZBH ActorDot Fire 4"
+                    ],
+                    "increment_effects":
+                    []
+                }
+            ]
+        },
+		{
+            "id": "BurnLarge",
+            "update_duration_type": "after_turn_attack",
+            "duration_elements": 
+            [
+                {
+                    "completion_chance": 0.0,
+                    "completion_effects":
+                    [
+
+                    ],
+                    "increment_effects":
+                    [
+                        "KZBH ActorDot Fire 9"
+                    ]
+                },
+				{
+                    "completion_chance": 0.0,
+                    "completion_effects":
+                    [
+
+                    ],
+                    "increment_effects":
+                    [
+                        "KZBH ActorDot Fire 6"
+                    ]
+                },
+                {
+                    "completion_chance": 1.00,
+                    "completion_effects":
+                    [
+                        "KZBH ActorDot Fire 4"
+                    ],
+                    "increment_effects":
+                    []
+                }
+            ]
+        }
+    ]
+}

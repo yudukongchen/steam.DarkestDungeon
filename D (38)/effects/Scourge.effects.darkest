@@ -1,0 +1,839 @@
+
+effect: .name "Scourge DeathHeal" .target "performer" .curio_result_type "positive" .chance 100% .heal 2 .on_hit true .on_miss true .queue false .has_description false .can_crit_heal false .apply_once true
+effect: .name "Scourge DeathDebuff" .curio_result_type "negative" .target "performer" .chance 10000% .buff_ids Scourge_DMGHL500 Scourge_DMGLL500 Scourge_DMGFL500 .duration 2 .on_hit true .on_miss true .has_description false .apply_once true
+
+effect: .name "Scourge Death DeSkillA" .curio_result_type "negative" .target "performer" .chance 10000% .buff_ids Scourge_DeathDisheal Scourge_DeathDisbuff Scourge_DeathDisdebuff Scourge_DeathDisbleed Scourge_DeathDispoison Scourge_DeathDisstun Scourge_DeathDistag .duration 1 .on_hit true .on_miss true .has_description false .apply_once true
+effect: .name "Scourge Death DeSkillB" .curio_result_type "negative" .target "performer" .chance 10000% .buff_ids Scourge_DeathDisstress Scourge_DeathDismove Scourge_DeathDisdisease Scourge_DeathDisguard .duration 1 .on_hit true .on_miss true .has_description false .apply_once true
+
+effect: .name "Scourge Death ClearGuard" .target "performer" .chance 100% .clearguarding 1 .clearguarded 1 .on_hit true .on_miss true .has_description false
+effect: .name "Scourge DeathStun" .target "performer" .curio_result_type "negative" .chance 100000% .stun 1	.on_hit true .on_miss false .has_description false
+
+//--------------------------------------------------充能
+effect: .name "Scourge BIG Charge1" .curio_result_type "positive" .target "performer" .chance 10000% .buff_ids Scourge_DazeL1 .duration 1 .buff_duration_type quest_end .buff_source_type bsrc_companion .on_hit true .on_miss true .has_description false .apply_once true
+effect: .name "Scourge BIG Charge2" .curio_result_type "positive" .target "performer" .chance 10000% .buff_ids Scourge_DazeL2 .duration 1 .buff_duration_type quest_end .buff_source_type bsrc_companion .on_hit true .on_miss true .has_description false .apply_once true
+
+effect: .name "Scourge Charge1" .curio_result_type "positive" .target "performer" .chance 10000% .buff_ids Scourge_DMGRec15A Scourge_DMGF25 Scourge_DamageHeal50 Scourge_Crit4000 Scourge_Bleed4000 Scourge_Poison4000 Scourge_Stun4000 Scourge_Debuff4000 .duration 1 .buff_duration_type combat_end .buff_source_type bsrc_never_again .queue true .on_hit true .on_miss true .has_description false .apply_once true
+effect: .name "Scourge Charge1 Tooltip" .curio_result_type "positive" .target "performer" .chance 10000% .buff_ids Scourge_Charge_Up_1_Tooltip .duration 1 .buff_duration_type combat_end .buff_source_type bsrc_never_again .on_hit true .on_miss true .has_description false .apply_once true .queue true
+
+effect: .name "Scourge Charge2" .curio_result_type "positive" .target "performer" .chance 10000% .buff_ids Scourge_DMGRec30A Scourge_DMGF50 Scourge_DamageHeal100 Scourge_Crit8000 Scourge_Bleed8000 Scourge_Poison8000 Scourge_Stun8000 Scourge_Debuff8000 .duration 1 .buff_duration_type combat_end .buff_source_type bsrc_never_again .queue true .on_hit true .on_miss true .has_description false .apply_once true
+effect: .name "Scourge Charge2 Tooltip" .curio_result_type "positive" .target "performer" .chance 10000% .buff_ids Scourge_Charge_Up_2_Tooltip .duration 1 .buff_duration_type combat_end .buff_source_type bsrc_never_again .on_hit true .on_miss true .has_description false .apply_once true .queue true
+
+effect: .name "Scourge steel Charge" .target "performer" .chance 100% .on_hit true .on_miss false .steal_buff_source_type bsrc_never_again .queue true .has_description false .apply_once true
+
+//--------------------------------------------------暴击
+effect: .name "Scourge Summon CG" .target "performer" .chance 100% .summon_count 1 .summon_can_spawn_loot true .summon_monsters Scourge_OndeadCG_A .summon_chances 1 .summon_limits 1 .summon_ranks 4 .on_hit true .on_miss true .has_description false .summon_does_roll_initiatives 0 .queue true .apply_once true
+
+effect: .name "Scourge_Ondead_K" .target "performer" .chance 100% .kill_enemy_types Scourge_Ondead .on_hit true .on_miss false .queue true .can_apply_on_death true
+
+effect: .name "Scourge_STBF" .spawn_target_actor_base_class_id Scourge .target "target" .chance 10000% .steal_buff_source_type bsrc_never_again .on_hit true .on_miss true .queue true
+
+effect: .name "Scourge CRIT 99DamageHeal" .curio_result_type "positive" .target "performer" .chance 10000% .buff_ids Scourge_DamageHeal150 .duration 1 .on_hit true .on_miss true .has_description false
+
+effect: .name "Scourge Crit Re" .target "performer" .curio_result_type "positive" .chance 100% .refreshes_skill_uses true .on_hit true .on_miss false .apply_once true
+effect: .name "Scourge Crit Steal" .target "performer" .curio_result_type "positive" .chance 100% .steal_buff_source_type bsrc_never_again .on_hit true .on_miss false .apply_once true
+effect: .name "Scourge Crit HealStress" .target "performer" .curio_result_type "positive" .chance 100% .healstress 2 .on_hit true .on_miss false .apply_once true
+
+//--------------------------------------------------模式
+
+effect: .name "Scourge Mode A1" .target "performer" .set_mode Scourge_A1 .chance 10000% .on_hit true .on_miss true .apply_once true .queue false .has_description false 
+effect: .name "Scourge Mode A2" .target "performer" .set_mode Scourge_A2 .chance 10000% .on_hit true .on_miss true .apply_once true .queue false .has_description false 
+effect: .name "Scourge Mode B1" .target "performer" .set_mode Scourge_B1 .chance 10000% .on_hit true .on_miss true .apply_once true .queue false .has_description false 
+effect: .name "Scourge Mode B2" .target "performer" .set_mode Scourge_B2 .chance 10000% .on_hit true .on_miss true .apply_once true .queue false .has_description false 
+effect: .name "Scourge Mode C" .target "performer" .set_mode Scourge_C .chance 10000% .on_hit true .on_miss true .apply_once true .queue false .has_description false 
+
+effect: .name "Scourge Mode A1Q" .target "performer" .set_mode Scourge_A1 .chance 10000% .on_hit true .on_miss true .apply_once true .queue true .has_description false 
+effect: .name "Scourge Mode A2Q" .target "performer" .set_mode Scourge_A2 .chance 10000% .on_hit true .on_miss true .apply_once true .queue true .has_description false 
+effect: .name "Scourge Mode B1Q" .target "performer" .set_mode Scourge_B1 .chance 10000% .on_hit true .on_miss true .apply_once true .queue true .has_description false 
+effect: .name "Scourge Mode B2Q" .target "performer" .set_mode Scourge_B2 .chance 10000% .on_hit true .on_miss true .apply_once true .queue true .has_description false 
+effect: .name "Scourge Mode CQ" .target "performer" .set_mode Scourge_C .chance 10000% .on_hit true .on_miss true .apply_once true .queue true .has_description false 
+
+//--------------------------------------------------美德折磨
+effect: .name "Scourge Vit HealStress 5" .target "target"  .chance 100% .healstress 5 .on_hit true .on_miss false .apply_once true .has_description false
+
+effect: .name "Scourge Vit BuffMember DMG5" .curio_result_type "positive" .target "target_group" .chance 100% .buff_ids Scourge_DMGH5 Scourge_DMGL5 .duration 1 .buff_duration_type combat_end .on_hit true .on_miss true .has_description false .apply_once true
+
+effect: .name "Scourge Vit BuffMember DMG1" .curio_result_type "positive" .target "target_group" .chance 100% .buff_ids Scourge_DMGH1 Scourge_DMGL1 .duration 3 .on_hit true .on_miss true .has_description false .apply_once true
+
+effect: .name "Scourge Vit BuffMember ACC10" .curio_result_type "positive" .target "target" .chance 100% .buff_ids ACC10 .duration 1 .buff_duration_type combat_end .on_hit true .on_miss true .has_description false .apply_once true
+
+effect: .name "Scourge Vit BuffMember 1Turn" .curio_result_type "positive" .target "target" .chance 100%  .initiative_change 1 .on_hit true .on_miss true .has_description false .apply_once true
+
+
+
+effect: .name "Scourge Ass Stress 3" .target "target"  .chance 100% .stress 3 .buff_ids Scourge_PROT50 .duration 2 .on_hit true .on_miss false .apply_once true .has_description false
+
+effect: .name "Scourge Ass Stress 4" .target "target"  .chance 100% .stress 4 .buff_ids Scourge_DMGH5 Scourge_DMGL5 .duration 1 .buff_duration_type combat_end .on_hit true .on_miss false .apply_once true .has_description false
+
+effect: .name "Scourge Ass Stress 5" .target "target_group"  .chance 100% .stress 5 .buff_ids ACC10 .duration 1 .buff_duration_type combat_end .on_hit true .on_miss false .apply_once true .has_description false
+
+
+
+//--------------------------------------------------物品
+effect: .name "Scourge_Stw" .target "performer" .item 1 .chance 100% .set_mode Scourge_C .heal_percent 0.1 .on_hit true .on_miss true .queue true
+
+//--------------------------------------------------CD
+
+effect: .name "Scourge Daze CD" .target "performer" .curio_result_type "negative" .chance 0%  .daze 1 .duration 1 .on_hit false .on_miss false .can_apply_on_death true .has_description false
+effect: .name "Scourge Dis Daze" .target "performer" .chance 100% .buff_ids "Scourge_DisDaze" .apply_once true .on_hit true .on_miss true .duration 6 .has_description false 
+effect: .name "Scourge Gain Daze" .target "performer" .chance 100% .buff_ids "Scourge_GainDaze2" .apply_once true .on_hit true .on_miss true .duration 6 .has_description false 
+
+effect: .name "Scourge Stress CD" .target "performer" .curio_result_type "negative" .chance 0%  .stress 1 .on_hit false .on_miss false .can_apply_on_death true .has_description false
+effect: .name "Scourge Dis Stress" .target "performer" .chance 100% .buff_ids "Scourge_DisStress" .apply_once true .on_hit true .on_miss true .duration 5 .has_description false 
+
+effect: .name "Scourge Stun CD" .target "performer" .curio_result_type "negative" .chance 0%  .stun 1 .on_hit false .on_miss false .can_apply_on_death true .has_description false
+effect: .name "Scourge Dis Stun 6" .target "performer" .chance 100% .buff_ids Scourge_DisStun Scourge_Des_3 .buff_source_type bsrc_companion .apply_once true .on_hit true .on_miss true .duration 7 .has_description false 
+effect: .name "Scourge Dis Stun 7" .target "performer" .chance 100% .buff_ids Scourge_DisStun Scourge_Des_3 .buff_source_type bsrc_companion .apply_once true .on_hit true .on_miss true .duration 8 .has_description false 
+effect: .name "Scourge Dis Stun 9" .target "performer" .chance 100% .buff_ids Scourge_DisStun Scourge_Des_3 .buff_source_type bsrc_companion .apply_once true .on_hit true .on_miss true .duration 10 .has_description false 
+
+effect: .name "Scourge Bleed CD" .target "performer" .curio_result_type "negative" .chance 0%  .dotBleed 1 .duration 1 .on_hit false .on_miss false .can_apply_on_death true .has_description false
+effect: .name "Scourge Dis Bleed" .target "performer" .chance 100% .buff_ids "Scourge_DisBleed" .apply_once true .on_hit true .on_miss true .duration 1 .has_description false 
+
+effect: .name "Scourge Poison CD" .target "performer" .curio_result_type "negative" .chance 0%  .dotPoison 1 .duration 1 .on_hit false .on_miss false .can_apply_on_death true .has_description false
+effect: .name "Scourge Dis Poison 1" .target "performer" .chance 100% .buff_ids Scourge_DisPoison Scourge_Des_2 .apply_once true .on_hit true .on_miss true .duration 6 .has_description false 
+effect: .name "Scourge Dis Poison 2" .target "performer" .chance 100% .buff_ids Scourge_DisPoison Scourge_Des_2 .apply_once true .on_hit true .on_miss true .duration 5 .has_description false 
+
+effect: .name "Scourge Guard CD" .target "performer" .curio_result_type "negative" .chance 0%  .guard 1 .duration 1 .on_hit false .on_miss false .can_apply_on_death true .has_description false
+effect: .name "Scourge Dis Guard 1" .target "performer" .chance 100% .buff_ids Scourge_DisGuard Scourge_Des_1 .apply_once true .on_hit true .on_miss true .duration 6 .has_description false 
+effect: .name "Scourge Dis Guard 2" .target "performer" .chance 100% .buff_ids Scourge_DisGuard Scourge_Des_1 .apply_once true .on_hit true .on_miss true .duration 5 .has_description false 
+
+effect: .name "Scourge UnTag" .target "performer_group" .curio_result_type "positive" .chance 100% .untag 1 .on_hit true .on_miss false .has_description true
+effect: .name "Scourge IGNP" .curio_result_type "positive" .target "performer" .chance 100% .buff_ids Scourge_IGNP .on_hit true .on_miss false .has_description false .skill_instant true
+effect: .name "Scourge Destealth" .target "target" .chance 100% .unstealth 1 .on_hit true .on_miss false .apply_once true .has_description false
+
+//怪癖
+effect: .name "Scourge_HasQuirk1" .target "performer" .curio_result_type "positive" .chance 10000% .on_hit true .on_miss true .disease Scourge_Quirk1 .apply_once true .has_description false
+effect: .name "Scourge_HasQuirk2" .target "performer" .curio_result_type "positive" .chance 10000% .on_hit true .on_miss true .disease Scourge_Quirk2 .apply_once true .has_description false
+effect: .name "Scourge_HasQuirk3" .target "performer" .curio_result_type "positive" .chance 10000% .on_hit true .on_miss true .disease Scourge_Quirk3 .apply_once true .has_description false
+effect: .name "Scourge_HasQuirk4" .target "performer" .curio_result_type "positive" .chance 10000% .on_hit true .on_miss true .disease Scourge_Quirk4 .apply_once true .has_description false
+effect: .name "Scourge_HasQuirk5" .target "performer" .curio_result_type "positive" .chance 10000% .on_hit true .on_miss true .disease Scourge_Quirk5 .apply_once true .has_description false
+
+//.individual_target_actor_rolls true .crit_doesnt_apply_to_roll true
+
+//--------------------------------------------------解魅惑
+
+effect: .name "Scourge Uncontrol" .target "performer" .chance 10000% .uncontrol 1 .on_hit true .on_miss true .queue false .has_description false .apply_once true
+
+//--------------------------------------------------充能
+
+effect: .name "Scourge 33_DamageHeal" .curio_result_type "positive" .target "performer" .chance 10000% .buff_ids Scourge_AntiLifeSteal_33 .duration 1 .on_hit true .on_miss true .has_description false
+effect: .name "Scourge 66_DamageHeal" .curio_result_type "positive" .target "performer" .chance 10000% .buff_ids Scourge_AntiLifeSteal_66 .duration 1 .on_hit true .on_miss true .has_description false
+effect: .name "Scourge 99_DamageHeal" .curio_result_type "positive" .target "performer" .chance 10000% .buff_ids Scourge_AntiLifeSteal_99 .duration 1 .on_hit true .on_miss true .has_description false
+effect: .name "Scourge NO_DamageHeal" .curio_result_type "positive" .target "performer" .chance 10000% .buff_ids Scourge_AntiLifeSteal_NO .duration 1 .on_hit true .on_miss true .has_description false
+
+effect: .name "Scourge Stun 33" .target "target" .curio_result_type "negative" .chance -2000% .stun 1	.on_hit true .on_miss false .has_description false
+effect: .name "Scourge Stun 66" .target "target" .curio_result_type "negative" .chance -6000% .stun 1	.on_hit true .on_miss false .has_description false
+effect: .name "Scourge Stun 99" .target "target" .curio_result_type "negative" .chance -10000% .stun 1	.on_hit true .on_miss false .has_description false
+effect: .name "Scourge Stun 132" .target "target" .curio_result_type "negative" .chance -14000% .stun 1	.on_hit true .on_miss false .has_description false
+
+//--------------------------------------------------SK1
+
+//effect: .name "NightAlpha Target Bleed 2" .target "target" .curio_result_type "negative" .chance -2000%  .dotBleed 2 .duration 3	.on_hit true .on_miss false .can_apply_on_death true .has_description false
+
+effect: .name "Scourge SK1 Mark" .target "target" .curio_result_type "positive" .chance 1000%	.tag 1  .duration 3	.on_hit true .on_miss false .has_description false
+
+effect: .name "Scourge SK1 DeBuff" .target "target" .chance 10000% .buff_ids Scourge_PROTL33 .duration 1 .buff_duration_type combat_end .on_hit true .on_miss false .has_description false
+
+effect: .name "Scourge SK1 DMGL20" .curio_result_type "positive" .target "performer" .chance 10000% .buff_ids Scourge_DMGHL20 Scourge_DMGLL20 .on_hit true .on_miss true .has_description false .skill_instant true
+
+effect: .name "Scourge 1Turn" .target "performer" .chance 100% .initiative_change 1 .apply_once true .on_hit true .on_miss false .has_description false
+
+effect: .name "Scourge Party ACC5" .target "performer_group" .chance 100% .buff_ids ACC5 .duration 1 .buff_duration_type combat_end .apply_once true .on_hit true .on_miss false .has_description false
+effect: .name "Scourge Party ACC10" .target "performer_group" .chance 100% .buff_ids ACC10 .duration 1 .buff_duration_type combat_end .apply_once true .on_hit true .on_miss false .has_description false
+
+effect: .name "Scourge SK1CG33 Poison 1" .target "target" .curio_result_type "negative" .chance -2000%  .dotPoison 2 .duration 6 .buff_duration_type after_round .on_hit true .on_miss false .can_apply_on_death true .has_description false
+effect: .name "Scourge SK1CG33 Poison 2" .target "target" .curio_result_type "negative" .chance -2000%  .dotPoison 3 .duration 6 .buff_duration_type after_round .on_hit true .on_miss false .can_apply_on_death true .has_description false
+effect: .name "Scourge SK1CG33 Poison 3" .target "target" .curio_result_type "negative" .chance -2000%  .dotPoison 4 .duration 6 .buff_duration_type after_round .on_hit true .on_miss false .can_apply_on_death true .has_description false
+
+//--------------------------------------------------SK2
+
+effect: .name "Scourge SK2 Mark" .target "target" .curio_result_type "positive" .chance 1000%	.tag 1  .duration 2	.on_hit true .on_miss false .has_description false
+effect: .name "Scourge SK2 DeBuff" .target "target" .chance 10000% .buff_ids Scourge_PROTL20 .duration 1 .buff_duration_type combat_end .on_hit true .on_miss false .has_description false
+
+effect: .name "Scourge SK2CG33 Poison 1" .target "target" .curio_result_type "negative" .chance -2000%  .dotPoison 1 .duration 6 .buff_duration_type after_round .on_hit true .on_miss false .can_apply_on_death true .has_description false
+effect: .name "Scourge SK2CG33 Poison 2" .target "target" .curio_result_type "negative" .chance -2000%  .dotPoison 2 .duration 6 .buff_duration_type after_round .on_hit true .on_miss false .can_apply_on_death true .has_description false
+effect: .name "Scourge SK2CG33 Poison 3" .target "target" .curio_result_type "negative" .chance -2000%  .dotPoison 3 .duration 6 .buff_duration_type after_round .on_hit true .on_miss false .can_apply_on_death true .has_description false
+
+effect: .name "Scourge SK2CG66 DeBuffA" .target "target" .chance -6000% .buff_ids Scourge_BleedRecL500 Scourge_PoisonRecL500 .duration 2 .on_hit true .on_miss false .has_description false
+effect: .name "Scourge SK2CG66 DeBuffB" .target "target" .chance -6000% .buff_ids Scourge_StunRecL200 .duration 1 .on_hit true .on_miss false .has_description false
+
+effect: .name "Scourge Party DEF10" .target "performer_group" .chance 100% .buff_ids DEF10 .duration 1 .buff_duration_type combat_end .apply_once true .on_hit true .on_miss false .has_description false
+
+//--------------------------------------------------SK3
+
+effect: .name "Scourge Party BleedPoisonBuff" .target "performer_group" .chance 10000% .buff_ids Scourge_PoisonAmount20 Scourge_BleedAmount20 .duration 1 .buff_duration_type combat_end .apply_once true .on_hit true .on_miss false .has_description false
+
+effect: .name "Scourge Clear Guard Target" .target "target" .chance 100% .clearguarding 1 .clearguarded 1 .on_hit true .on_miss true .has_description false
+effect: .name "Scourge Block Guard" .target target .chance 500% .buff_ids "block_guard" .duration 3 .on_hit true .on_miss false .queue true .has_description false
+
+effect: .name "Scourge SK3CG66 DeBuff" .target "target" .chance -6000% .buff_ids Scourge_DMGHL10 Scourge_DMGLL10 Scourge_ACCL10 Scourge_DEFL10 .duration 3 .on_hit true .on_miss false .has_description false
+effect: .name "Scourge SK3CG99 DeBuff" .target "target" .chance -10000% .buff_ids Scourge_DMGHL15 Scourge_DMGLL15 Scourge_ACCL15 Scourge_DEFL15 .duration 3 .on_hit true .on_miss false .has_description false
+
+//--------------------------------------------------SK4
+
+effect: .name "Scourge SK4 Mark" .target "target" .curio_result_type "positive" .chance 1000%	.tag 1  .duration 3	 .on_hit true .on_miss false .has_description false
+effect: .name "Scourge SK4 DeBuff" .target "target" .chance 10000% .buff_ids Scourge_PROTL33 .duration 1 .buff_duration_type combat_end .on_hit true .on_miss false .has_description false
+
+effect: .name "Scourge Party DMG1" .target "performer_group" .chance 100% .buff_ids Scourge_DMGH1 Scourge_DMGL1 .duration 1 .buff_duration_type combat_end .apply_once true .on_hit true .on_miss false .has_description false
+effect: .name "Scourge Party DMG5" .target "performer_group" .chance 100% .buff_ids DMGH5 DMGL5 .duration 1 .buff_duration_type combat_end .apply_once true .on_hit true .on_miss false .has_description false
+
+effect: .name "Scourge SK4CG33 Bleed 1" .target "target" .curio_result_type "negative" .chance -2000%  .dotBleed 3 .duration 6 .on_hit true .on_miss false .can_apply_on_death true .has_description false
+effect: .name "Scourge SK4CG33 Bleed 2" .target "target" .curio_result_type "negative" .chance -2000%  .dotBleed 4 .duration 6 .on_hit true .on_miss false .can_apply_on_death true .has_description false
+effect: .name "Scourge SK4CG33 Bleed 3" .target "target" .curio_result_type "negative" .chance -2000%  .dotBleed 5 .duration 6 .on_hit true .on_miss false .can_apply_on_death true .has_description false
+
+effect: .name "Scourge SK4CG99 DeBuff" .target "target" .chance -10000% .buff_ids Scourge_NOStress Scourge_DMGRec5 .duration 1 .buff_duration_type combat_end .on_hit true .on_miss false .has_description false
+
+//--------------------------------------------------SK5
+
+effect: .name "Scourge SK5 Mark" .target "target" .curio_result_type "positive" .chance 1000%	.tag 1  .duration 2 	.on_hit true .on_miss false .has_description false
+effect: .name "Scourge SK5 DeBuff" .target "target" .chance 10000% .buff_ids Scourge_PROTL20 .duration 1 .buff_duration_type combat_end .on_hit true .on_miss false .has_description false
+
+effect: .name "Scourge SK5CG33 Bleed 1" .target "target" .curio_result_type "negative" .chance -2000%  .dotBleed 1 .duration 6 .buff_duration_type after_round .on_hit true .on_miss false .can_apply_on_death true .has_description false
+effect: .name "Scourge SK5CG33 Bleed 2" .target "target" .curio_result_type "negative" .chance -2000%  .dotBleed 2 .duration 6 .buff_duration_type after_round .on_hit true .on_miss false .can_apply_on_death true .has_description false
+effect: .name "Scourge SK5CG33 Bleed 3" .target "target" .curio_result_type "negative" .chance -2000%  .dotBleed 3 .duration 6 .buff_duration_type after_round .on_hit true .on_miss false .can_apply_on_death true .has_description false
+
+effect: .name "Scourge SK5CG66 DeBuff" .target "target" .chance -6000% .buff_ids Scourge_PoisonAmount50 Scourge_BleedAmount50 .duration 2 .on_hit true .on_miss false .has_description false
+
+effect: .name "Scourge SK5 Party Buff" .target "performer_group" .chance 100% .buff_ids Scourge_PROT15 Scourge_StressL10 .duration 1 .buff_duration_type combat_end .apply_once true .on_hit true .on_miss false .has_description false
+
+//--------------------------------------------------SK6
+
+effect: .name "Scourge Party HealBuff" .target "performer_group" .chance 10000% .buff_ids Scourge_Heal15 .duration 1 .buff_duration_type combat_end .apply_once true .on_hit true .on_miss false .has_description false
+
+effect: .name "Scourge SK6 Selfbuff" .curio_result_type "positive" .target "performer" .chance 100% .buff_ids Scourge_DMGH40VsTag Scourge_DMGL40VsTag Scourge_DMGH40VsBleed Scourge_DMGL40VsBleed Scourge_DMGH40VsPoison Scourge_DMGL40VsPoison Scourge_DMGH40VsStun Scourge_DMGL40VsStun .on_hit true .on_miss false .has_description false .skill_instant true
+
+effect: .name "Scourge SK6 DeBuff" .target "target" .chance 10000% .buff_ids Scourge_DMGRec20 .duration 2 .on_hit true .on_miss false .has_description false
+effect: .name "Scourge SK6 Party DeBuff" .target "target" .chance 10000% .buff_ids Scourge_DMGRec5 Scourge_HealL33 .duration 1 .buff_duration_type combat_end .on_hit true .on_miss false .has_description false
+
+effect: .name "Scourge SK6 TrueDamage 1" .target "target" .chance 100% .health_damage 2 .on_hit true .on_miss true .apply_once true .has_description false
+effect: .name "Scourge SK6 TrueDamage 2" .target "target" .chance 100% .health_damage 4 .on_hit true .on_miss true .apply_once true .has_description false
+effect: .name "Scourge SK6 TrueDamage 3" .target "target" .chance 100% .health_damage 6 .on_hit true .on_miss true .apply_once true .has_description false
+
+effect: .name "Scourge SK6CG33 DeBuff" .target "target" .chance -2000% .buff_ids Scourge_DMGRec25 .duration 1 .on_hit true .on_miss false .has_description false
+
+effect: .name "Scourge SK6CG99 DeBuff 1" .target "target" .chance -10000% .buff_ids Scourge_Rec50Stun Scourge_Rec50Move Scourge_Rec50Poison Scourge_Rec50Bleed Scourge_Rec50Debuff .duration 1 .on_hit true .on_miss false .has_description false
+effect: .name "Scourge SK6CG99 DeBuff 2" .target "target" .chance -10000% .buff_ids Scourge_Rec70Stun Scourge_Rec70Move Scourge_Rec70Poison Scourge_Rec70Bleed Scourge_Rec70Debuff .duration 1 .on_hit true .on_miss false .has_description false
+effect: .name "Scourge SK6CG99 DeBuff 3" .target "target" .chance -10000% .buff_ids Scourge_Rec90Stun Scourge_Rec90Move Scourge_Rec90Poison Scourge_Rec90Bleed Scourge_Rec90Debuff .duration 1 .on_hit true .on_miss false .has_description false
+effect: .name "Scourge SK6CG99 DeBuff 4" .target "target" .chance -10000% .buff_ids Scourge_Rec110Stun Scourge_Rec110Move Scourge_Rec110Poison Scourge_Rec110Bleed Scourge_Rec110Debuff .duration 1 .on_hit true .on_miss false .has_description false
+effect: .name "Scourge SK6CG99 DeBuff 5" .target "target" .chance -10000% .buff_ids Scourge_Rec130Stun Scourge_Rec130Move Scourge_Rec130Poison Scourge_Rec130Bleed Scourge_Rec130Debuff .duration 1 .on_hit true .on_miss false .has_description false
+
+effect: .name "Scourge SK6CG132 DeBuff" .target "target" .chance -14000% .buff_ids Scourge_DMGRec25 .duration 1 .on_hit true .on_miss false .has_description false
+
+//--------------------------------------------------SK7
+
+effect: .name "Scourge SK7 MarkSelf" .target "performer" .curio_result_type "positive" .chance 1000%	.tag 1  .duration 2 .on_hit true .on_miss false .has_description false
+effect: .name "Scourge SK7 SelfBuff" .target "performer" .chance 10000% .buff_ids Scourge_CRITRecL100 .duration 3 .on_hit true .on_miss false .has_description false
+effect: .name "Scourge SK7 TargetBuff" .target "target" .chance 10000% .buff_ids Scourge_SPEED25 Scourge_DEFL45 .duration 3 .on_hit true .on_miss false .has_description false
+
+effect: .name "Scourge SK7CG66 DeBuff" .target "target" .chance -6000% .buff_ids Scourge_DMGHL50 Scourge_DMGLL50 .duration 1 .on_hit true .on_miss false .has_description false
+
+effect: .name "Scourge SK7CG99 Bleed 1" .target "target" .curio_result_type "negative" .chance -10000%  .dotBleed 1 .duration 6 .on_hit true .on_miss false .can_apply_on_death true .has_description false
+effect: .name "Scourge SK7CG99 Poison 1" .target "target" .curio_result_type "negative" .chance -10000%  .dotPoison 1 .duration 6 .on_hit true .on_miss false .can_apply_on_death true .has_description false
+
+//--------------------------------------------------SK8
+
+effect: .name "Scourge Mode A1 instant" .target "performer" .chance 10000% .set_mode Scourge_A1 .on_hit true .on_miss true .has_description false .apply_once true .queue true .skill_instant true
+effect: .name "Scourge Mode B1 instant" .target "performer" .chance 10000% .set_mode Scourge_B1 .on_hit true .on_miss true .has_description false .apply_once true .queue true .skill_instant true
+
+//--------------------------------------------------SK9
+
+effect: .name "Scourge SK9 NOGUARD" .target "performer" .chance 10000% .buff_ids Scourge_DMGRec500IfGuard .duration 1 .buff_source_type bsrc_last_hero .buff_duration_type combat_end .on_hit true .on_miss true .has_description false
+
+effect: .name "Scourge Shuffle TargetGroup" 	.target "target_enemy_group" 	.shuffletarget .chance 100%		.on_hit true .on_miss false .apply_once true .can_apply_on_death true .has_description false
+effect: .name "Scourge Shuffle PerformerGroup" 	.target "performer_group" 	.shuffletarget .chance 100%		.on_hit true .on_miss false .apply_once true .can_apply_on_death true .has_description false
+
+effect: .name "Scourge SK9 TrueDamage P" .target "performer_group_other" .chance 10000% .health_damage 5 .on_hit true .on_miss true .apply_once true .has_description false
+effect: .name "Scourge SK9 TrueDamage T" .target "target_enemy_group" .chance 10000% .health_damage 5 .on_hit true .on_miss true .apply_once true .has_description false
+
+effect: .name "Scourge Summon LiMe" .target "performer" .chance 100% .summon_count 1 .summon_can_spawn_loot true .summon_monsters Scourge_OndeadLiMe_A .summon_chances 1 .summon_limits 1 .summon_ranks 4 .on_hit true .on_miss true .has_description false .summon_does_roll_initiatives 0 .queue true .apply_once true
+
+effect: .name "Scourge_LiLiA" .spawn_target_actor_base_class_id deovolente .target "target" .chance 10000% .buff_ids Scourge_DMGRecL50 .duration 2 .buff_duration_type after_round .on_hit true .on_miss true .queue true
+effect: .name "Scourge_LiLiB" .spawn_target_actor_base_class_id deovolente .target "target" .chance 10000% .buff_ids Scourge_DMGRecL50 .duration 1 .on_hit true .on_miss true .queue true
+effect: .name "Scourge_MeA" .spawn_target_actor_base_class_id Mesmer .target "target" .chance 10000% .buff_ids Scourge_DMGRecL50 .duration 2 .buff_duration_type after_round .on_hit true .on_miss true .queue true
+effect: .name "Scourge_MeB" .spawn_target_actor_base_class_id Mesmer .target "target" .chance 10000% .buff_ids Scourge_DMGRecL50 .duration 1 .on_hit true .on_miss true .queue true
+
+//--------------------------------------------------SK10
+
+effect: .name "Scourge SK10 GCbuffA" .curio_result_type "positive" .target "performer" .chance 100% .buff_ids Scourge_GCH_brigand_barrel Scourge_GCH_pew_small Scourge_GCH_pew_medium Scourge_GCH_pew_large Scourge_GCH_cauldron_full Scourge_GCH_brigand_cannon Scourge_GCH_pyre_full Scourge_GCH_body_average .on_hit true .on_miss false .has_description false .skill_instant true
+effect: .name "Scourge SK10 GCbuffB" .curio_result_type "positive" .target "performer" .chance 100% .buff_ids Scourge_GCL_brigand_barrel Scourge_GCL_pew_small Scourge_GCL_pew_medium Scourge_GCL_pew_large Scourge_GCL_cauldron_full Scourge_GCL_brigand_cannon Scourge_GCL_pyre_full Scourge_GCL_body_average .on_hit true .on_miss false .has_description false .skill_instant true
+effect: .name "Scourge SK10 GCbuffC" .curio_result_type "positive" .target "performer" .chance 100% .buff_ids Scourge_GCH_body_bloated Scourge_GCH_body_emaciated Scourge_GCH_STONEWORK Scourge_GCH_HUSK Scourge_GCL_body_bloated Scourge_GCL_body_emaciated Scourge_GCL_STONEWORK Scourge_GCL_HUSK .on_hit true .on_miss false .has_description false .skill_instant true
+
+effect: .name "Scourge SK10 PUSH 3" .target "target" .chance 10000% .push 3 .on_hit true .on_miss false .has_description false
+effect: .name "Scourge SK10 STUN 1" .target "target" .chance 10000% .stun 1 .on_hit true .on_miss false .has_description false
+
+effect: .name "Scourge SK10 SelfBuff" .target "performer" .chance 10000% .buff_ids Scourge_Crit100000 Scourge_DMGHL50SK10 Scourge_DMGLL50SK10 .duration 2 .buff_source_type bsrc_last_hero .on_hit true .on_miss true .has_description false
+
+effect: .name "Scourge SK10 TrueDamage 7P" .target "performer_group_other" .chance 10000% .health_damage 7 .on_hit true .on_miss true .apply_once true .has_description false
+effect: .name "Scourge SK10 TrueDamage 7T" .target "target_group" .chance 10000% .health_damage 7 .on_hit true .on_miss true .apply_once true .has_description false
+
+effect: .name "Scourge SK10 TrueDamage 8P" .target "performer_group_other" .chance 10000% .health_damage 8 .on_hit true .on_miss true .apply_once true .has_description false
+effect: .name "Scourge SK10 TrueDamage 8T" .target "target_group" .chance 10000% .health_damage 8 .on_hit true .on_miss true .apply_once true .has_description false
+
+effect: .name "Scourge SK10 TrueDamage 9P" .target "performer_group_other" .chance 10000% .health_damage 9 .on_hit true .on_miss true .apply_once true .has_description false
+effect: .name "Scourge SK10 TrueDamage 9T" .target "target_group" .chance 10000% .health_damage 9 .on_hit true .on_miss true .apply_once true .has_description false
+
+effect: .name "Scourge SK10 DMGRecBuffP" .target "performer_group_other" .chance 10000% .buff_ids Scourge_DMGRec20 .duration 3 .buff_source_type bsrc_last_hero .on_hit true .on_miss false .has_description false
+effect: .name "Scourge SK10 DMGRecBuffT" .target "target_group" .chance 10000% .buff_ids Scourge_DMGRec20 .duration 3 .buff_source_type bsrc_last_hero .on_hit true .on_miss false .has_description false
+
+//--------------------------------------------------SK11
+
+effect: .name "Scourge SK11 SelfBuff" .curio_result_type "positive" .target "performer" .chance 100% .buff_ids Scourge_DMGH75VsStun Scourge_DMGL75VsStun .on_hit true .on_miss false .has_description false .skill_instant true
+
+effect: .name "Scourge SK11 TrueDamage 5P" .target "performer_group_other" .chance 10000% .health_damage 5 .on_hit true .on_miss true .apply_once true .has_description false
+effect: .name "Scourge SK11 TrueDamage 5T" .target "target_group" .chance 10000% .health_damage 5 .on_hit true .on_miss true .apply_once true .has_description false
+
+effect: .name "Scourge SK11 TrueDamage 6P" .target "performer_group_other" .chance 10000% .health_damage 6 .on_hit true .on_miss true .apply_once true .has_description false
+effect: .name "Scourge SK11 TrueDamage 6T" .target "target_group" .chance 10000% .health_damage 6 .on_hit true .on_miss true .apply_once true .has_description false
+
+effect: .name "Scourge SK11 TrueDamage 7P" .target "performer_group_other" .chance 10000% .health_damage 7 .on_hit true .on_miss true .apply_once true .has_description false
+effect: .name "Scourge SK11 TrueDamage 7T" .target "target_group" .chance 10000% .health_damage 7 .on_hit true .on_miss true .apply_once true .has_description false
+
+effect: .name "Scourge SK11 DMGRecBuffP" .target "performer_group_other" .chance 10000% .buff_ids Scourge_DMGRec15 .duration 3 .buff_source_type bsrc_last_hero .on_hit true .on_miss false .has_description false
+effect: .name "Scourge SK11 DMGRecBuffT" .target "target_group" .chance 10000% .buff_ids Scourge_DMGRec15 .duration 3 .buff_source_type bsrc_last_hero .on_hit true .on_miss false .has_description false
+
+effect: .name "Scourge Turn Performer 50" .target "performer" .chance 50% .initiative_change 1 .on_hit true .on_miss false .apply_once true .has_description false .queue true
+
+effect: .name "Scourge SK11 Bleed 1" .target "target" .curio_result_type "negative" .chance 10000%  .dotBleed 1 .duration 1 .buff_duration_type combat_end .on_hit true .on_miss false .can_apply_on_death true .has_description false
+effect: .name "Scourge SK11 Poison 1" .target "target" .curio_result_type "negative" .chance 10000%  .dotPoison 1 .duration 1 .buff_duration_type combat_end .on_hit true .on_miss false .can_apply_on_death true .has_description false
+
+effect: .name "Scourge SK11 Bleed 2" .target "target" .curio_result_type "negative" .chance 10000%  .dotBleed 2 .duration 1 .buff_duration_type combat_end .on_hit true .on_miss false .can_apply_on_death true .has_description false
+effect: .name "Scourge SK11 Poison 2" .target "target" .curio_result_type "negative" .chance 10000%  .dotPoison 2 .duration 1 .buff_duration_type combat_end .on_hit true .on_miss false .can_apply_on_death true .has_description false
+
+effect: .name "Scourge SK11 Bleed 3" .target "target" .curio_result_type "negative" .chance 10000%  .dotBleed 3 .duration 1 .buff_duration_type combat_end .on_hit true .on_miss false .can_apply_on_death true .has_description false
+effect: .name "Scourge SK11 Poison 3" .target "target" .curio_result_type "negative" .chance 10000%  .dotPoison 3 .duration 1 .buff_duration_type combat_end .on_hit true .on_miss false .can_apply_on_death true .has_description false
+
+//--------------------------------------------------SK12
+
+effect: .name "Scourge SK12 SelfBuff" .curio_result_type "positive" .target "performer" .chance 100% .buff_ids Scourge_DMGH25VsBleed Scourge_DMGL25VsBleed Scourge_DMGH25VsPoison Scourge_DMGL25VsPoison .on_hit true .on_miss false .has_description false .skill_instant true
+
+effect: .name "Scourge SK12 PULL 3" .target "target" .chance 10000% .pull 3 .on_hit true .on_miss false .has_description false
+effect: .name "Scourge SK12IMM" .target "target" .curio_result_type "negative" .chance 10000% .immobilize 1 .duration 3 .buff_duration_type after_round .on_hit true .on_miss true .queue true .has_description false
+
+effect: .name "Scourge UNIMM" .target "target" .curio_result_type "negative" .chance 100% .unimmobilize 1 .on_hit true .on_miss true .queue true
+effect: .name "Scourge SK12 AD" .target "target" .chance 100% .actor_dot "buff_fx_g3" .on_hit true .on_miss false .queue false
+
+effect: .name "Scourge SK12 Shuffle TargetGroup" 	.target "target_group" 	.shuffletarget .chance 10000%		.on_hit true .on_miss false .apply_once true .can_apply_on_death true .has_description false
+effect: .name "Scourge SK12 Shuffle PerformerGroup" 	.target "performer_group" 	.shuffletarget .chance 10000%		.on_hit true .on_miss false .apply_once true .can_apply_on_death true .has_description false
+
+effect: .name "Scourge SK12 TrueDamage 4P" .target "performer_group_other" .chance 10000% .health_damage 4 .on_hit true .on_miss true .apply_once true .has_description false
+effect: .name "Scourge SK12 TrueDamage 4T" .target "target_group" .chance 10000% .health_damage 4 .on_hit true .on_miss true .apply_once true .has_description false
+
+effect: .name "Scourge SK12 TrueDamage 5P" .target "performer_group_other" .chance 10000% .health_damage 5 .on_hit true .on_miss true .apply_once true .has_description false
+effect: .name "Scourge SK12 TrueDamage 5T" .target "target_group" .chance 10000% .health_damage 5 .on_hit true .on_miss true .apply_once true .has_description false
+
+effect: .name "Scourge SK12 TrueDamage 6P" .target "performer_group_other" .chance 10000% .health_damage 6 .on_hit true .on_miss true .apply_once true .has_description false
+effect: .name "Scourge SK12 TrueDamage 6T" .target "target_group" .chance 10000% .health_damage 6 .on_hit true .on_miss true .apply_once true .has_description false
+
+effect: .name "Scourge SK12 DMGRecBuffP" .target "performer_group_other" .chance 10000% .buff_ids Scourge_DMGRec25 .duration 3 .buff_source_type bsrc_last_hero .on_hit true .on_miss false .has_description false
+effect: .name "Scourge SK12 DMGRecBuffT" .target "target_group" .chance 10000% .buff_ids Scourge_DMGRec25 .duration 3 .buff_source_type bsrc_last_hero .on_hit true .on_miss false .has_description false
+
+//--------------------------------------------------SK13
+
+effect: .name "Scourge SK13 Heal" .target "performer_group_other" .curio_result_type "positive" .chance 100% .heal_percent 0.33	.on_hit true .on_miss true	.queue true .apply_once true .has_description false
+
+effect: .name "Scourge SK13 TrueDamage 3P" .target "performer_group_other" .chance 10000% .health_damage 3 .on_hit true .on_miss true .apply_once true .has_description false
+effect: .name "Scourge SK13 TrueDamage 3T" .target "target_enemy_group" .chance 10000% .health_damage 3 .on_hit true .on_miss true .apply_once true .has_description false
+
+effect: .name "Scourge steel DMGRec A" .target "performer_group_other" .chance 100% .on_hit true .on_miss false .steal_buff_source_type bsrc_last_hero .queue true .has_description false .apply_once true
+effect: .name "Scourge steel DMGRec B" .target "target_enemy_group" .chance 100% .on_hit true .on_miss false .steal_buff_source_type bsrc_last_hero .queue true .has_description false .apply_once true
+effect: .name "Scourge steel DMGRec C" .target "performer" .chance 100% .on_hit true .on_miss false .steal_buff_source_type bsrc_last_hero .queue true .has_description false .apply_once true
+
+effect: .name "Scourge steel BIGCharge" .target "performer" .chance 100% .on_hit true .on_miss false .steal_buff_source_type bsrc_companion .queue true .has_description false .apply_once true
+
+//--------------------------------------------------饰品
+effect: .name "Scourge Clear Guard Target" .target "performer_group_other" .chance 100% .clearguarding 1 .clearguarded 1 .on_hit true .on_miss true .has_description false
+effect: .name "Scourge Clear Guard Performer" .target "performer" .chance 100% .clearguarding 1 .clearguarded 1 .on_hit true .on_miss true .has_description false
+effect: .name "Scourge Tri Guard 2"  .target "performer_group_other" .curio_result_type "positive" .guard 1 .on_hit true .on_miss true .apply_once true .duration 3 .queue true .has_description false
+
+
+//--------------------------------------------------1
+effect: .name "Scourge Tri HealStress 1" .target "performer" .curio_result_type "positive" .chance 100% .healstress 1	.on_hit true .on_miss true	.queue true .apply_once true .has_description false
+effect: .name "Scourge Tri GroupBuff 1" .target "performer_group" .curio_result_type "positive" .chance 100% .buff_ids Scourge_DMGH5 Scourge_DMGL5 Scourge_ACC5 .buff_duration_type combat_end .duration 1 .on_hit true .on_miss true	.queue true .apply_once true .has_description false
+//--------------------------------------------------2
+effect: .name "Scourge Tri HealStress 2" .target "performer" .curio_result_type "positive" .chance 100% .healstress 3	.on_hit true .on_miss true	.queue true .apply_once true .has_description false
+effect: .name "Scourge Tri Heal 1" .target "performer_group" .curio_result_type "positive" .chance 50% .heal 1	.on_hit true .on_miss true	.queue true .apply_once true .has_description false
+//--------------------------------------------------3
+effect: .name "Scourge Summon PT" .target "performer" .chance 50% .summon_count 1 .summon_can_spawn_loot true .summon_monsters Scourge_OndeadPT_A .summon_chances 1 .summon_limits 1 .summon_ranks 4 .on_hit true .on_miss true .has_description false .summon_does_roll_initiatives 0 .queue true .apply_once true
+
+effect: .name "SC_BC1" .spawn_target_actor_base_class_id Scourge .target "target" .chance 10000% .buff_ids Scourge_DazeL1 .duration 1 .buff_duration_type quest_end .buff_source_type bsrc_companion .on_hit true .on_miss true .has_description false .apply_once true
+effect: .name "SC_C1" .spawn_target_actor_base_class_id Scourge .target "target" .chance 10000% .buff_ids Scourge_DMGRec15A Scourge_DMGF25 Scourge_DamageHeal50 Scourge_Crit4000 Scourge_Bleed4000 Scourge_Poison4000 Scourge_Stun4000 Scourge_Debuff4000 .duration 1 .buff_duration_type combat_end .buff_source_type bsrc_never_again .queue true .on_hit true .on_miss true .has_description false .apply_once true
+effect: .name "SC_CT" .spawn_target_actor_base_class_id Scourge .target "target" .chance 10000% .buff_ids Scourge_Charge_Up_1_Tooltip .duration 1 .buff_duration_type combat_end .buff_source_type bsrc_never_again .on_hit true .on_miss true .has_description false .apply_once true .queue true
+
+effect: .name "Scourge Tri NO TrueDMG" .target "performer" .chance 10000% .buff_ids Scourge_DMGRecL200 .duration 1 .on_hit true .on_miss false .has_description false
+
+effect: .name "Scourge Tri TrueDamage 5" .target "performer" .chance 10000% .health_damage 5 .on_hit true .on_miss true .apply_once true .has_description false .queue true
+
+effect: .name "Scourge Tri DMGRecDEBuff" .target "performer" .chance 10000% .buff_ids Scourge_DMGRec15_C .duration 3 .on_hit true .on_miss false .has_description false .apply_once true
+//--------------------------------------------------4
+effect: .name "Scourge Tri DeBuff 1" .target "target_group" .chance 10000% .buff_ids Scourge_PROTL50 .duration 1 .buff_duration_type combat_end .on_hit true .on_miss false .has_description false .apply_once true
+effect: .name "Scourge Tri DeBuff 2" .target "target_enemy_group" .chance 10000% .buff_ids Scourge_PROTL50 .duration 1 .buff_duration_type combat_end .on_hit true .on_miss false .has_description false .apply_once true
+
+effect: .name "Scourge Tri Buff 1" .target "performer_group" .chance 10000% .buff_ids DMGH20 DMGL20 ACC10 Scourge_PoisonAmount25 Scourge_BleedAmount25 .duration 3 .on_hit true .on_miss false .has_description false .apply_once true
+//--------------------------------------------------5
+effect: .name "Scourge Tri Riposte 1" .target "performer" .chance 10000% .on_hit true .on_miss true .apply_once true .riposte 1 .riposte_on_hit_chance_add 100% .riposte_on_miss_chance_add 100% .duration 3 .attack_rating_add 0%  .damage_low_multiply 0%  .damage_high_multiply 0%  .crit_chance_add 0% .has_description false
+effect: .name "Scourge Tri Heal 2" .target "performer_group" .curio_result_type "positive" .chance 100% .heal_percent 0.1	.on_hit true .on_miss true	.queue true .apply_once true .has_description false
+//--------------------------------------------------6
+effect: .name "Scourge Tri Re" .target "performer" .curio_result_type "positive" .chance 100% .refreshes_skill_uses true .on_hit true .on_miss false .apply_once true .has_description false
+//--------------------------------------------------7
+effect: .name "Scourge Clear Guard Target" .target "performer_group_other" .chance 100% .clearguarding 1 .clearguarded 1 .on_hit true .on_miss true .has_description false
+effect: .name "Scourge Clear Guard Performer" .target "performer" .chance 100% .clearguarding 1 .clearguarded 1 .on_hit true .on_miss true .has_description false
+effect: .name "Scourge Tri Guard 1"  .target "performer_group_other" .curio_result_type "positive" .guard 1 .on_hit true .on_miss true .apply_once true .duration 2 .queue true .has_description false
+//--------------------------------------------------8
+effect: .name "Scourge Tri DeBuff 3" .target "performer" .chance 75% .buff_ids Scourge_ACCL30 .duration 2 .on_hit true .on_miss false .has_description false
+effect: .name "Scourge Tri DeBuff 4" .target "performer" .chance 50% .buff_ids Scourge_DMGHL50 Scourge_DMGLL50 Scourge_PoisonAmountL25 Scourge_BleedAmountL25 .duration 2 .on_hit true .on_miss false .has_description false .apply_once true
+
+effect: .name "Scourge Tri 1Turn" .curio_result_type "positive" .target "performer" .chance 33%  .initiative_change 1 .on_hit true .on_miss true .has_description false .apply_once true
+effect: .name "Scourge Tri Buff 2" .target "performer" .chance 5% .buff_ids Scourge_ACC30 Scourge_DMGH50 Scourge_DMGL50 Scourge_PoisonAmount25 Scourge_BleedAmount25 .duration 2 .on_hit true .on_miss false .has_description false .apply_once true
+//--------------------------------------------------9
+effect: .name "Scourge Summon PT2" .target "performer" .chance 100% .summon_count 1 .summon_can_spawn_loot true .summon_monsters Scourge_OndeadPT2_A .summon_chances 1 .summon_limits 1 .summon_ranks 4 .on_hit true .on_miss true .has_description false .summon_does_roll_initiatives 0 .queue true .apply_once true
+
+effect: .name "Scourge Tri TrueDamage 7P" .target "performer" .chance 10000% .health_damage 7 .on_hit true .on_miss true .apply_once true .has_description false .queue true
+
+effect: .name "Scourge Tri NO TrueDMG" .target "performer" .chance 10000% .buff_ids Scourge_DMGRecL200 .duration 1 .on_hit true .on_miss false .has_description false .apply_once true
+effect: .name "Scourge Tri DeBuff 5" .target "performer" .chance 10000% .buff_ids Scourge_DMGRec10C .duration 1 .buff_duration_type combat_end .on_hit true .on_miss false .has_description false .apply_once true
+//--------------------------------------------------10
+effect: .name "Scourge Tri DeBuff 6" .target "performer" .chance 10000% .buff_ids Scourge_BleedRecL200 Scourge_PoisonRecL200 Scourge_PoisonAmount33Des Scourge_BleedAmount33Des .duration 2 .on_hit true .on_miss false .has_description false .apply_once true
+
+
+//Tooltip
+
+effect: .name "SK1_Scourge_tooltip1" .chance 100% .target "performer" .buff_ids "SK1_Scourge_BFTT1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK1_Scourge_tooltip1_1" .chance 100% .target "performer" .buff_ids "SK1_Scourge_BFTT1_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK1_Scourge_tooltip1_2" .chance 100% .target "performer" .buff_ids "SK1_Scourge_BFTT1_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK1_Scourge_tooltip1_3" .chance 100% .target "performer" .buff_ids "SK1_Scourge_BFTT1_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK1_Scourge_tooltip1_4" .chance 100% .target "performer" .buff_ids "SK1_Scourge_BFTT1_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK1_Scourge_tooltip2" .chance 100% .target "performer" .buff_ids "SK1_Scourge_BFTT2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK1_Scourge_tooltip2_1" .chance 100% .target "performer" .buff_ids "SK1_Scourge_BFTT2_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK1_Scourge_tooltip2_2" .chance 100% .target "performer" .buff_ids "SK1_Scourge_BFTT2_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK1_Scourge_tooltip2_3" .chance 100% .target "performer" .buff_ids "SK1_Scourge_BFTT2_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK1_Scourge_tooltip2_4" .chance 100% .target "performer" .buff_ids "SK1_Scourge_BFTT2_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK1_Scourge_tooltip3" .chance 100% .target "performer" .buff_ids "SK1_Scourge_BFTT3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK1_Scourge_tooltip3_1" .chance 100% .target "performer" .buff_ids "SK1_Scourge_BFTT3_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK1_Scourge_tooltip3_2" .chance 100% .target "performer" .buff_ids "SK1_Scourge_BFTT3_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK1_Scourge_tooltip3_3" .chance 100% .target "performer" .buff_ids "SK1_Scourge_BFTT3_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK1_Scourge_tooltip3_4" .chance 100% .target "performer" .buff_ids "SK1_Scourge_BFTT3_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK1_Scourge_tooltip4" .chance 100% .target "performer" .buff_ids "SK1_Scourge_BFTT4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK1_Scourge_tooltip4_1" .chance 100% .target "performer" .buff_ids "SK1_Scourge_BFTT4_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK1_Scourge_tooltip4_2" .chance 100% .target "performer" .buff_ids "SK1_Scourge_BFTT4_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK1_Scourge_tooltip4_3" .chance 100% .target "performer" .buff_ids "SK1_Scourge_BFTT4_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK1_Scourge_tooltip4_4" .chance 100% .target "performer" .buff_ids "SK1_Scourge_BFTT4_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK1_Scourge_tooltip5" .chance 100% .target "performer" .buff_ids "SK1_Scourge_BFTT5" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK1_Scourge_tooltip5_1" .chance 100% .target "performer" .buff_ids "SK1_Scourge_BFTT5_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK1_Scourge_tooltip5_2" .chance 100% .target "performer" .buff_ids "SK1_Scourge_BFTT5_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK1_Scourge_tooltip5_3" .chance 100% .target "performer" .buff_ids "SK1_Scourge_BFTT5_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK1_Scourge_tooltip5_4" .chance 100% .target "performer" .buff_ids "SK1_Scourge_BFTT5_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+
+effect: .name "SK2_Scourge_tooltip1" .chance 100% .target "performer" .buff_ids "SK2_Scourge_BFTT1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK2_Scourge_tooltip1_1" .chance 100% .target "performer" .buff_ids "SK2_Scourge_BFTT1_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK2_Scourge_tooltip1_2" .chance 100% .target "performer" .buff_ids "SK2_Scourge_BFTT1_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK2_Scourge_tooltip1_3" .chance 100% .target "performer" .buff_ids "SK2_Scourge_BFTT1_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK2_Scourge_tooltip1_4" .chance 100% .target "performer" .buff_ids "SK2_Scourge_BFTT1_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK2_Scourge_tooltip2" .chance 100% .target "performer" .buff_ids "SK2_Scourge_BFTT2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK2_Scourge_tooltip2_1" .chance 100% .target "performer" .buff_ids "SK2_Scourge_BFTT2_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK2_Scourge_tooltip2_2" .chance 100% .target "performer" .buff_ids "SK2_Scourge_BFTT2_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK2_Scourge_tooltip2_3" .chance 100% .target "performer" .buff_ids "SK2_Scourge_BFTT2_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK2_Scourge_tooltip2_4" .chance 100% .target "performer" .buff_ids "SK2_Scourge_BFTT2_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK2_Scourge_tooltip3" .chance 100% .target "performer" .buff_ids "SK2_Scourge_BFTT3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK2_Scourge_tooltip3_1" .chance 100% .target "performer" .buff_ids "SK2_Scourge_BFTT3_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK2_Scourge_tooltip3_2" .chance 100% .target "performer" .buff_ids "SK2_Scourge_BFTT3_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK2_Scourge_tooltip3_3" .chance 100% .target "performer" .buff_ids "SK2_Scourge_BFTT3_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK2_Scourge_tooltip3_4" .chance 100% .target "performer" .buff_ids "SK2_Scourge_BFTT3_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK2_Scourge_tooltip4" .chance 100% .target "performer" .buff_ids "SK2_Scourge_BFTT4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK2_Scourge_tooltip4_1" .chance 100% .target "performer" .buff_ids "SK2_Scourge_BFTT4_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK2_Scourge_tooltip4_2" .chance 100% .target "performer" .buff_ids "SK2_Scourge_BFTT4_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK2_Scourge_tooltip4_3" .chance 100% .target "performer" .buff_ids "SK2_Scourge_BFTT4_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK2_Scourge_tooltip4_4" .chance 100% .target "performer" .buff_ids "SK2_Scourge_BFTT4_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK2_Scourge_tooltip5" .chance 100% .target "performer" .buff_ids "SK2_Scourge_BFTT5" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK2_Scourge_tooltip5_1" .chance 100% .target "performer" .buff_ids "SK2_Scourge_BFTT5_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK2_Scourge_tooltip5_2" .chance 100% .target "performer" .buff_ids "SK2_Scourge_BFTT5_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK2_Scourge_tooltip5_3" .chance 100% .target "performer" .buff_ids "SK2_Scourge_BFTT5_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK2_Scourge_tooltip5_4" .chance 100% .target "performer" .buff_ids "SK2_Scourge_BFTT5_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+
+effect: .name "SK3_Scourge_tooltip1" .chance 100% .target "performer" .buff_ids "SK3_Scourge_BFTT1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK3_Scourge_tooltip1_1" .chance 100% .target "performer" .buff_ids "SK3_Scourge_BFTT1_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK3_Scourge_tooltip1_2" .chance 100% .target "performer" .buff_ids "SK3_Scourge_BFTT1_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK3_Scourge_tooltip1_3" .chance 100% .target "performer" .buff_ids "SK3_Scourge_BFTT1_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK3_Scourge_tooltip1_4" .chance 100% .target "performer" .buff_ids "SK3_Scourge_BFTT1_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK3_Scourge_tooltip2" .chance 100% .target "performer" .buff_ids "SK3_Scourge_BFTT2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK3_Scourge_tooltip2_1" .chance 100% .target "performer" .buff_ids "SK3_Scourge_BFTT2_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK3_Scourge_tooltip2_2" .chance 100% .target "performer" .buff_ids "SK3_Scourge_BFTT2_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK3_Scourge_tooltip2_3" .chance 100% .target "performer" .buff_ids "SK3_Scourge_BFTT2_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK3_Scourge_tooltip2_4" .chance 100% .target "performer" .buff_ids "SK3_Scourge_BFTT2_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK3_Scourge_tooltip3" .chance 100% .target "performer" .buff_ids "SK3_Scourge_BFTT3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK3_Scourge_tooltip3_1" .chance 100% .target "performer" .buff_ids "SK3_Scourge_BFTT3_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK3_Scourge_tooltip3_2" .chance 100% .target "performer" .buff_ids "SK3_Scourge_BFTT3_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK3_Scourge_tooltip3_3" .chance 100% .target "performer" .buff_ids "SK3_Scourge_BFTT3_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK3_Scourge_tooltip3_4" .chance 100% .target "performer" .buff_ids "SK3_Scourge_BFTT3_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK3_Scourge_tooltip4" .chance 100% .target "performer" .buff_ids "SK3_Scourge_BFTT4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK3_Scourge_tooltip4_1" .chance 100% .target "performer" .buff_ids "SK3_Scourge_BFTT4_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK3_Scourge_tooltip4_2" .chance 100% .target "performer" .buff_ids "SK3_Scourge_BFTT4_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK3_Scourge_tooltip4_3" .chance 100% .target "performer" .buff_ids "SK3_Scourge_BFTT4_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK3_Scourge_tooltip4_4" .chance 100% .target "performer" .buff_ids "SK3_Scourge_BFTT4_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK3_Scourge_tooltip5" .chance 100% .target "performer" .buff_ids "SK3_Scourge_BFTT5" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK3_Scourge_tooltip5_1" .chance 100% .target "performer" .buff_ids "SK3_Scourge_BFTT5_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK3_Scourge_tooltip5_2" .chance 100% .target "performer" .buff_ids "SK3_Scourge_BFTT5_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK3_Scourge_tooltip5_3" .chance 100% .target "performer" .buff_ids "SK3_Scourge_BFTT5_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK3_Scourge_tooltip5_4" .chance 100% .target "performer" .buff_ids "SK3_Scourge_BFTT5_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+
+effect: .name "SK4_Scourge_tooltip1" .chance 100% .target "performer" .buff_ids "SK4_Scourge_BFTT1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK4_Scourge_tooltip1_1" .chance 100% .target "performer" .buff_ids "SK4_Scourge_BFTT1_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK4_Scourge_tooltip1_2" .chance 100% .target "performer" .buff_ids "SK4_Scourge_BFTT1_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK4_Scourge_tooltip1_3" .chance 100% .target "performer" .buff_ids "SK4_Scourge_BFTT1_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK4_Scourge_tooltip1_4" .chance 100% .target "performer" .buff_ids "SK4_Scourge_BFTT1_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK4_Scourge_tooltip2" .chance 100% .target "performer" .buff_ids "SK4_Scourge_BFTT2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK4_Scourge_tooltip2_1" .chance 100% .target "performer" .buff_ids "SK4_Scourge_BFTT2_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK4_Scourge_tooltip2_2" .chance 100% .target "performer" .buff_ids "SK4_Scourge_BFTT2_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK4_Scourge_tooltip2_3" .chance 100% .target "performer" .buff_ids "SK4_Scourge_BFTT2_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK4_Scourge_tooltip2_4" .chance 100% .target "performer" .buff_ids "SK4_Scourge_BFTT2_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK4_Scourge_tooltip3" .chance 100% .target "performer" .buff_ids "SK4_Scourge_BFTT3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK4_Scourge_tooltip3_1" .chance 100% .target "performer" .buff_ids "SK4_Scourge_BFTT3_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK4_Scourge_tooltip3_2" .chance 100% .target "performer" .buff_ids "SK4_Scourge_BFTT3_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK4_Scourge_tooltip3_3" .chance 100% .target "performer" .buff_ids "SK4_Scourge_BFTT3_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK4_Scourge_tooltip3_4" .chance 100% .target "performer" .buff_ids "SK4_Scourge_BFTT3_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK4_Scourge_tooltip4" .chance 100% .target "performer" .buff_ids "SK4_Scourge_BFTT4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK4_Scourge_tooltip4_1" .chance 100% .target "performer" .buff_ids "SK4_Scourge_BFTT4_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK4_Scourge_tooltip4_2" .chance 100% .target "performer" .buff_ids "SK4_Scourge_BFTT4_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK4_Scourge_tooltip4_3" .chance 100% .target "performer" .buff_ids "SK4_Scourge_BFTT4_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK4_Scourge_tooltip4_4" .chance 100% .target "performer" .buff_ids "SK4_Scourge_BFTT4_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK4_Scourge_tooltip5" .chance 100% .target "performer" .buff_ids "SK4_Scourge_BFTT5" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK4_Scourge_tooltip5_1" .chance 100% .target "performer" .buff_ids "SK4_Scourge_BFTT5_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK4_Scourge_tooltip5_2" .chance 100% .target "performer" .buff_ids "SK4_Scourge_BFTT5_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK4_Scourge_tooltip5_3" .chance 100% .target "performer" .buff_ids "SK4_Scourge_BFTT5_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK4_Scourge_tooltip5_4" .chance 100% .target "performer" .buff_ids "SK4_Scourge_BFTT5_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+
+effect: .name "SK5_Scourge_tooltip1" .chance 100% .target "performer" .buff_ids "SK5_Scourge_BFTT1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK5_Scourge_tooltip1_1" .chance 100% .target "performer" .buff_ids "SK5_Scourge_BFTT1_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK5_Scourge_tooltip1_2" .chance 100% .target "performer" .buff_ids "SK5_Scourge_BFTT1_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK5_Scourge_tooltip1_3" .chance 100% .target "performer" .buff_ids "SK5_Scourge_BFTT1_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK5_Scourge_tooltip1_4" .chance 100% .target "performer" .buff_ids "SK5_Scourge_BFTT1_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK5_Scourge_tooltip2" .chance 100% .target "performer" .buff_ids "SK5_Scourge_BFTT2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK5_Scourge_tooltip2_1" .chance 100% .target "performer" .buff_ids "SK5_Scourge_BFTT2_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK5_Scourge_tooltip2_2" .chance 100% .target "performer" .buff_ids "SK5_Scourge_BFTT2_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK5_Scourge_tooltip2_3" .chance 100% .target "performer" .buff_ids "SK5_Scourge_BFTT2_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK5_Scourge_tooltip2_4" .chance 100% .target "performer" .buff_ids "SK5_Scourge_BFTT2_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK5_Scourge_tooltip3" .chance 100% .target "performer" .buff_ids "SK5_Scourge_BFTT3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK5_Scourge_tooltip3_1" .chance 100% .target "performer" .buff_ids "SK5_Scourge_BFTT3_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK5_Scourge_tooltip3_2" .chance 100% .target "performer" .buff_ids "SK5_Scourge_BFTT3_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK5_Scourge_tooltip3_3" .chance 100% .target "performer" .buff_ids "SK5_Scourge_BFTT3_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK5_Scourge_tooltip3_4" .chance 100% .target "performer" .buff_ids "SK5_Scourge_BFTT3_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK5_Scourge_tooltip4" .chance 100% .target "performer" .buff_ids "SK5_Scourge_BFTT4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK5_Scourge_tooltip4_1" .chance 100% .target "performer" .buff_ids "SK5_Scourge_BFTT4_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK5_Scourge_tooltip4_2" .chance 100% .target "performer" .buff_ids "SK5_Scourge_BFTT4_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK5_Scourge_tooltip4_3" .chance 100% .target "performer" .buff_ids "SK5_Scourge_BFTT4_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK5_Scourge_tooltip4_4" .chance 100% .target "performer" .buff_ids "SK5_Scourge_BFTT4_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK5_Scourge_tooltip5" .chance 100% .target "performer" .buff_ids "SK5_Scourge_BFTT5" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK5_Scourge_tooltip5_1" .chance 100% .target "performer" .buff_ids "SK5_Scourge_BFTT5_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK5_Scourge_tooltip5_2" .chance 100% .target "performer" .buff_ids "SK5_Scourge_BFTT5_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK5_Scourge_tooltip5_3" .chance 100% .target "performer" .buff_ids "SK5_Scourge_BFTT5_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK5_Scourge_tooltip5_4" .chance 100% .target "performer" .buff_ids "SK5_Scourge_BFTT5_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+
+effect: .name "SK6_Scourge_tooltip1" .chance 100% .target "performer" .buff_ids "SK6_Scourge_BFTT1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK6_Scourge_tooltip1_1" .chance 100% .target "performer" .buff_ids "SK6_Scourge_BFTT1_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK6_Scourge_tooltip1_2" .chance 100% .target "performer" .buff_ids "SK6_Scourge_BFTT1_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK6_Scourge_tooltip1_3" .chance 100% .target "performer" .buff_ids "SK6_Scourge_BFTT1_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK6_Scourge_tooltip1_4" .chance 100% .target "performer" .buff_ids "SK6_Scourge_BFTT1_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK6_Scourge_tooltip2" .chance 100% .target "performer" .buff_ids "SK6_Scourge_BFTT2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK6_Scourge_tooltip2_1" .chance 100% .target "performer" .buff_ids "SK6_Scourge_BFTT2_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK6_Scourge_tooltip2_2" .chance 100% .target "performer" .buff_ids "SK6_Scourge_BFTT2_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK6_Scourge_tooltip2_3" .chance 100% .target "performer" .buff_ids "SK6_Scourge_BFTT2_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK6_Scourge_tooltip2_4" .chance 100% .target "performer" .buff_ids "SK6_Scourge_BFTT2_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK6_Scourge_tooltip3" .chance 100% .target "performer" .buff_ids "SK6_Scourge_BFTT3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK6_Scourge_tooltip3_1" .chance 100% .target "performer" .buff_ids "SK6_Scourge_BFTT3_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK6_Scourge_tooltip3_2" .chance 100% .target "performer" .buff_ids "SK6_Scourge_BFTT3_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK6_Scourge_tooltip3_3" .chance 100% .target "performer" .buff_ids "SK6_Scourge_BFTT3_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK6_Scourge_tooltip3_4" .chance 100% .target "performer" .buff_ids "SK6_Scourge_BFTT3_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK6_Scourge_tooltip4" .chance 100% .target "performer" .buff_ids "SK6_Scourge_BFTT4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK6_Scourge_tooltip4_1" .chance 100% .target "performer" .buff_ids "SK6_Scourge_BFTT4_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK6_Scourge_tooltip4_2" .chance 100% .target "performer" .buff_ids "SK6_Scourge_BFTT4_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK6_Scourge_tooltip4_3" .chance 100% .target "performer" .buff_ids "SK6_Scourge_BFTT4_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK6_Scourge_tooltip4_4" .chance 100% .target "performer" .buff_ids "SK6_Scourge_BFTT4_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK6_Scourge_tooltip5" .chance 100% .target "performer" .buff_ids "SK6_Scourge_BFTT5" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK6_Scourge_tooltip5_1" .chance 100% .target "performer" .buff_ids "SK6_Scourge_BFTT5_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK6_Scourge_tooltip5_2" .chance 100% .target "performer" .buff_ids "SK6_Scourge_BFTT5_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK6_Scourge_tooltip5_3" .chance 100% .target "performer" .buff_ids "SK6_Scourge_BFTT5_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK6_Scourge_tooltip5_4" .chance 100% .target "performer" .buff_ids "SK6_Scourge_BFTT5_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+
+effect: .name "SK7_Scourge_tooltip1" .chance 100% .target "performer" .buff_ids "SK7_Scourge_BFTT1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK7_Scourge_tooltip1_1" .chance 100% .target "performer" .buff_ids "SK7_Scourge_BFTT1_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK7_Scourge_tooltip1_2" .chance 100% .target "performer" .buff_ids "SK7_Scourge_BFTT1_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK7_Scourge_tooltip1_3" .chance 100% .target "performer" .buff_ids "SK7_Scourge_BFTT1_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK7_Scourge_tooltip1_4" .chance 100% .target "performer" .buff_ids "SK7_Scourge_BFTT1_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK7_Scourge_tooltip2" .chance 100% .target "performer" .buff_ids "SK7_Scourge_BFTT2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK7_Scourge_tooltip2_1" .chance 100% .target "performer" .buff_ids "SK7_Scourge_BFTT2_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK7_Scourge_tooltip2_2" .chance 100% .target "performer" .buff_ids "SK7_Scourge_BFTT2_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK7_Scourge_tooltip2_3" .chance 100% .target "performer" .buff_ids "SK7_Scourge_BFTT2_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK7_Scourge_tooltip2_4" .chance 100% .target "performer" .buff_ids "SK7_Scourge_BFTT2_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK7_Scourge_tooltip3" .chance 100% .target "performer" .buff_ids "SK7_Scourge_BFTT3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK7_Scourge_tooltip3_1" .chance 100% .target "performer" .buff_ids "SK7_Scourge_BFTT3_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK7_Scourge_tooltip3_2" .chance 100% .target "performer" .buff_ids "SK7_Scourge_BFTT3_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK7_Scourge_tooltip3_3" .chance 100% .target "performer" .buff_ids "SK7_Scourge_BFTT3_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK7_Scourge_tooltip3_4" .chance 100% .target "performer" .buff_ids "SK7_Scourge_BFTT3_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK7_Scourge_tooltip4" .chance 100% .target "performer" .buff_ids "SK7_Scourge_BFTT4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK7_Scourge_tooltip4_1" .chance 100% .target "performer" .buff_ids "SK7_Scourge_BFTT4_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK7_Scourge_tooltip4_2" .chance 100% .target "performer" .buff_ids "SK7_Scourge_BFTT4_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK7_Scourge_tooltip4_3" .chance 100% .target "performer" .buff_ids "SK7_Scourge_BFTT4_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK7_Scourge_tooltip4_4" .chance 100% .target "performer" .buff_ids "SK7_Scourge_BFTT4_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK7_Scourge_tooltip5" .chance 100% .target "performer" .buff_ids "SK7_Scourge_BFTT5" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK7_Scourge_tooltip5_1" .chance 100% .target "performer" .buff_ids "SK7_Scourge_BFTT5_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK7_Scourge_tooltip5_2" .chance 100% .target "performer" .buff_ids "SK7_Scourge_BFTT5_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK7_Scourge_tooltip5_3" .chance 100% .target "performer" .buff_ids "SK7_Scourge_BFTT5_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK7_Scourge_tooltip5_4" .chance 100% .target "performer" .buff_ids "SK7_Scourge_BFTT5_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+
+effect: .name "SK8_Scourge_tooltip1" .chance 100% .target "performer" .buff_ids "SK8_Scourge_BFTT1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK8_Scourge_tooltip1_1" .chance 100% .target "performer" .buff_ids "SK8_Scourge_BFTT1_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK8_Scourge_tooltip1_2" .chance 100% .target "performer" .buff_ids "SK8_Scourge_BFTT1_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK8_Scourge_tooltip1_3" .chance 100% .target "performer" .buff_ids "SK8_Scourge_BFTT1_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK8_Scourge_tooltip1_4" .chance 100% .target "performer" .buff_ids "SK8_Scourge_BFTT1_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK8_Scourge_tooltip2" .chance 100% .target "performer" .buff_ids "SK8_Scourge_BFTT2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK8_Scourge_tooltip2_1" .chance 100% .target "performer" .buff_ids "SK8_Scourge_BFTT2_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK8_Scourge_tooltip2_2" .chance 100% .target "performer" .buff_ids "SK8_Scourge_BFTT2_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK8_Scourge_tooltip2_3" .chance 100% .target "performer" .buff_ids "SK8_Scourge_BFTT2_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK8_Scourge_tooltip2_4" .chance 100% .target "performer" .buff_ids "SK8_Scourge_BFTT2_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK8_Scourge_tooltip3" .chance 100% .target "performer" .buff_ids "SK8_Scourge_BFTT3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK8_Scourge_tooltip3_1" .chance 100% .target "performer" .buff_ids "SK8_Scourge_BFTT3_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK8_Scourge_tooltip3_2" .chance 100% .target "performer" .buff_ids "SK8_Scourge_BFTT3_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK8_Scourge_tooltip3_3" .chance 100% .target "performer" .buff_ids "SK8_Scourge_BFTT3_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK8_Scourge_tooltip3_4" .chance 100% .target "performer" .buff_ids "SK8_Scourge_BFTT3_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK8_Scourge_tooltip4" .chance 100% .target "performer" .buff_ids "SK8_Scourge_BFTT4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK8_Scourge_tooltip4_1" .chance 100% .target "performer" .buff_ids "SK8_Scourge_BFTT4_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK8_Scourge_tooltip4_2" .chance 100% .target "performer" .buff_ids "SK8_Scourge_BFTT4_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK8_Scourge_tooltip4_3" .chance 100% .target "performer" .buff_ids "SK8_Scourge_BFTT4_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK8_Scourge_tooltip4_4" .chance 100% .target "performer" .buff_ids "SK8_Scourge_BFTT4_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK8_Scourge_tooltip5" .chance 100% .target "performer" .buff_ids "SK8_Scourge_BFTT5" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK8_Scourge_tooltip5_1" .chance 100% .target "performer" .buff_ids "SK8_Scourge_BFTT5_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK8_Scourge_tooltip5_2" .chance 100% .target "performer" .buff_ids "SK8_Scourge_BFTT5_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK8_Scourge_tooltip5_3" .chance 100% .target "performer" .buff_ids "SK8_Scourge_BFTT5_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK8_Scourge_tooltip5_4" .chance 100% .target "performer" .buff_ids "SK8_Scourge_BFTT5_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+
+effect: .name "SK9_Scourge_tooltip1" .chance 100% .target "performer" .buff_ids "SK9_Scourge_BFTT1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK9_Scourge_tooltip1_1" .chance 100% .target "performer" .buff_ids "SK9_Scourge_BFTT1_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK9_Scourge_tooltip1_2" .chance 100% .target "performer" .buff_ids "SK9_Scourge_BFTT1_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK9_Scourge_tooltip1_3" .chance 100% .target "performer" .buff_ids "SK9_Scourge_BFTT1_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK9_Scourge_tooltip1_4" .chance 100% .target "performer" .buff_ids "SK9_Scourge_BFTT1_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK9_Scourge_tooltip2" .chance 100% .target "performer" .buff_ids "SK9_Scourge_BFTT2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK9_Scourge_tooltip2_1" .chance 100% .target "performer" .buff_ids "SK9_Scourge_BFTT2_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK9_Scourge_tooltip2_2" .chance 100% .target "performer" .buff_ids "SK9_Scourge_BFTT2_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK9_Scourge_tooltip2_3" .chance 100% .target "performer" .buff_ids "SK9_Scourge_BFTT2_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK9_Scourge_tooltip2_4" .chance 100% .target "performer" .buff_ids "SK9_Scourge_BFTT2_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK9_Scourge_tooltip3" .chance 100% .target "performer" .buff_ids "SK9_Scourge_BFTT3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK9_Scourge_tooltip3_1" .chance 100% .target "performer" .buff_ids "SK9_Scourge_BFTT3_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK9_Scourge_tooltip3_2" .chance 100% .target "performer" .buff_ids "SK9_Scourge_BFTT3_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK9_Scourge_tooltip3_3" .chance 100% .target "performer" .buff_ids "SK9_Scourge_BFTT3_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK9_Scourge_tooltip3_4" .chance 100% .target "performer" .buff_ids "SK9_Scourge_BFTT3_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK9_Scourge_tooltip4" .chance 100% .target "performer" .buff_ids "SK9_Scourge_BFTT4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK9_Scourge_tooltip4_1" .chance 100% .target "performer" .buff_ids "SK9_Scourge_BFTT4_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK9_Scourge_tooltip4_2" .chance 100% .target "performer" .buff_ids "SK9_Scourge_BFTT4_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK9_Scourge_tooltip4_3" .chance 100% .target "performer" .buff_ids "SK9_Scourge_BFTT4_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK9_Scourge_tooltip4_4" .chance 100% .target "performer" .buff_ids "SK9_Scourge_BFTT4_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK9_Scourge_tooltip5" .chance 100% .target "performer" .buff_ids "SK9_Scourge_BFTT5" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK9_Scourge_tooltip5_1" .chance 100% .target "performer" .buff_ids "SK9_Scourge_BFTT5_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK9_Scourge_tooltip5_2" .chance 100% .target "performer" .buff_ids "SK9_Scourge_BFTT5_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK9_Scourge_tooltip5_3" .chance 100% .target "performer" .buff_ids "SK9_Scourge_BFTT5_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK9_Scourge_tooltip5_4" .chance 100% .target "performer" .buff_ids "SK9_Scourge_BFTT5_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+
+effect: .name "SK10_Scourge_tooltip1" .chance 100% .target "performer" .buff_ids "SK10_Scourge_BFTT1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK10_Scourge_tooltip1_1" .chance 100% .target "performer" .buff_ids "SK10_Scourge_BFTT1_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK10_Scourge_tooltip1_2" .chance 100% .target "performer" .buff_ids "SK10_Scourge_BFTT1_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK10_Scourge_tooltip1_3" .chance 100% .target "performer" .buff_ids "SK10_Scourge_BFTT1_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK10_Scourge_tooltip1_4" .chance 100% .target "performer" .buff_ids "SK10_Scourge_BFTT1_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK10_Scourge_tooltip2" .chance 100% .target "performer" .buff_ids "SK10_Scourge_BFTT2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK10_Scourge_tooltip2_1" .chance 100% .target "performer" .buff_ids "SK10_Scourge_BFTT2_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK10_Scourge_tooltip2_2" .chance 100% .target "performer" .buff_ids "SK10_Scourge_BFTT2_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK10_Scourge_tooltip2_3" .chance 100% .target "performer" .buff_ids "SK10_Scourge_BFTT2_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK10_Scourge_tooltip2_4" .chance 100% .target "performer" .buff_ids "SK10_Scourge_BFTT2_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK10_Scourge_tooltip3" .chance 100% .target "performer" .buff_ids "SK10_Scourge_BFTT3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK10_Scourge_tooltip3_1" .chance 100% .target "performer" .buff_ids "SK10_Scourge_BFTT3_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK10_Scourge_tooltip3_2" .chance 100% .target "performer" .buff_ids "SK10_Scourge_BFTT3_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK10_Scourge_tooltip3_3" .chance 100% .target "performer" .buff_ids "SK10_Scourge_BFTT3_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK10_Scourge_tooltip3_4" .chance 100% .target "performer" .buff_ids "SK10_Scourge_BFTT3_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK10_Scourge_tooltip4" .chance 100% .target "performer" .buff_ids "SK10_Scourge_BFTT4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK10_Scourge_tooltip4_1" .chance 100% .target "performer" .buff_ids "SK10_Scourge_BFTT4_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK10_Scourge_tooltip4_2" .chance 100% .target "performer" .buff_ids "SK10_Scourge_BFTT4_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK10_Scourge_tooltip4_3" .chance 100% .target "performer" .buff_ids "SK10_Scourge_BFTT4_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK10_Scourge_tooltip4_4" .chance 100% .target "performer" .buff_ids "SK10_Scourge_BFTT4_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK10_Scourge_tooltip5" .chance 100% .target "performer" .buff_ids "SK10_Scourge_BFTT5" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK10_Scourge_tooltip5_1" .chance 100% .target "performer" .buff_ids "SK10_Scourge_BFTT5_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK10_Scourge_tooltip5_2" .chance 100% .target "performer" .buff_ids "SK10_Scourge_BFTT5_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK10_Scourge_tooltip5_3" .chance 100% .target "performer" .buff_ids "SK10_Scourge_BFTT5_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK10_Scourge_tooltip5_4" .chance 100% .target "performer" .buff_ids "SK10_Scourge_BFTT5_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+
+effect: .name "SK11_Scourge_tooltip1" .chance 100% .target "performer" .buff_ids "SK11_Scourge_BFTT1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK11_Scourge_tooltip1_1" .chance 100% .target "performer" .buff_ids "SK11_Scourge_BFTT1_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK11_Scourge_tooltip1_2" .chance 100% .target "performer" .buff_ids "SK11_Scourge_BFTT1_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK11_Scourge_tooltip1_3" .chance 100% .target "performer" .buff_ids "SK11_Scourge_BFTT1_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK11_Scourge_tooltip1_4" .chance 100% .target "performer" .buff_ids "SK11_Scourge_BFTT1_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK11_Scourge_tooltip2" .chance 100% .target "performer" .buff_ids "SK11_Scourge_BFTT2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK11_Scourge_tooltip2_1" .chance 100% .target "performer" .buff_ids "SK11_Scourge_BFTT2_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK11_Scourge_tooltip2_2" .chance 100% .target "performer" .buff_ids "SK11_Scourge_BFTT2_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK11_Scourge_tooltip2_3" .chance 100% .target "performer" .buff_ids "SK11_Scourge_BFTT2_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK11_Scourge_tooltip2_4" .chance 100% .target "performer" .buff_ids "SK11_Scourge_BFTT2_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK11_Scourge_tooltip3" .chance 100% .target "performer" .buff_ids "SK11_Scourge_BFTT3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK11_Scourge_tooltip3_1" .chance 100% .target "performer" .buff_ids "SK11_Scourge_BFTT3_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK11_Scourge_tooltip3_2" .chance 100% .target "performer" .buff_ids "SK11_Scourge_BFTT3_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK11_Scourge_tooltip3_3" .chance 100% .target "performer" .buff_ids "SK11_Scourge_BFTT3_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK11_Scourge_tooltip3_4" .chance 100% .target "performer" .buff_ids "SK11_Scourge_BFTT3_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK11_Scourge_tooltip4" .chance 100% .target "performer" .buff_ids "SK11_Scourge_BFTT4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK11_Scourge_tooltip4_1" .chance 100% .target "performer" .buff_ids "SK11_Scourge_BFTT4_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK11_Scourge_tooltip4_2" .chance 100% .target "performer" .buff_ids "SK11_Scourge_BFTT4_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK11_Scourge_tooltip4_3" .chance 100% .target "performer" .buff_ids "SK11_Scourge_BFTT4_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK11_Scourge_tooltip4_4" .chance 100% .target "performer" .buff_ids "SK11_Scourge_BFTT4_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK11_Scourge_tooltip5" .chance 100% .target "performer" .buff_ids "SK11_Scourge_BFTT5" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK11_Scourge_tooltip5_1" .chance 100% .target "performer" .buff_ids "SK11_Scourge_BFTT5_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK11_Scourge_tooltip5_2" .chance 100% .target "performer" .buff_ids "SK11_Scourge_BFTT5_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK11_Scourge_tooltip5_3" .chance 100% .target "performer" .buff_ids "SK11_Scourge_BFTT5_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK11_Scourge_tooltip5_4" .chance 100% .target "performer" .buff_ids "SK11_Scourge_BFTT5_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+
+effect: .name "SK12_Scourge_tooltip1" .chance 100% .target "performer" .buff_ids "SK12_Scourge_BFTT1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK12_Scourge_tooltip1_1" .chance 100% .target "performer" .buff_ids "SK12_Scourge_BFTT1_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK12_Scourge_tooltip1_2" .chance 100% .target "performer" .buff_ids "SK12_Scourge_BFTT1_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK12_Scourge_tooltip1_3" .chance 100% .target "performer" .buff_ids "SK12_Scourge_BFTT1_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK12_Scourge_tooltip1_4" .chance 100% .target "performer" .buff_ids "SK12_Scourge_BFTT1_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK12_Scourge_tooltip2" .chance 100% .target "performer" .buff_ids "SK12_Scourge_BFTT2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK12_Scourge_tooltip2_1" .chance 100% .target "performer" .buff_ids "SK12_Scourge_BFTT2_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK12_Scourge_tooltip2_2" .chance 100% .target "performer" .buff_ids "SK12_Scourge_BFTT2_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK12_Scourge_tooltip2_3" .chance 100% .target "performer" .buff_ids "SK12_Scourge_BFTT2_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK12_Scourge_tooltip2_4" .chance 100% .target "performer" .buff_ids "SK12_Scourge_BFTT2_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK12_Scourge_tooltip3" .chance 100% .target "performer" .buff_ids "SK12_Scourge_BFTT3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK12_Scourge_tooltip3_1" .chance 100% .target "performer" .buff_ids "SK12_Scourge_BFTT3_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK12_Scourge_tooltip3_2" .chance 100% .target "performer" .buff_ids "SK12_Scourge_BFTT3_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK12_Scourge_tooltip3_3" .chance 100% .target "performer" .buff_ids "SK12_Scourge_BFTT3_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK12_Scourge_tooltip3_4" .chance 100% .target "performer" .buff_ids "SK12_Scourge_BFTT3_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK12_Scourge_tooltip4" .chance 100% .target "performer" .buff_ids "SK12_Scourge_BFTT4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK12_Scourge_tooltip4_1" .chance 100% .target "performer" .buff_ids "SK12_Scourge_BFTT4_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK12_Scourge_tooltip4_2" .chance 100% .target "performer" .buff_ids "SK12_Scourge_BFTT4_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK12_Scourge_tooltip4_3" .chance 100% .target "performer" .buff_ids "SK12_Scourge_BFTT4_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK12_Scourge_tooltip4_4" .chance 100% .target "performer" .buff_ids "SK12_Scourge_BFTT4_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK12_Scourge_tooltip5" .chance 100% .target "performer" .buff_ids "SK12_Scourge_BFTT5" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK12_Scourge_tooltip5_1" .chance 100% .target "performer" .buff_ids "SK12_Scourge_BFTT5_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK12_Scourge_tooltip5_2" .chance 100% .target "performer" .buff_ids "SK12_Scourge_BFTT5_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK12_Scourge_tooltip5_3" .chance 100% .target "performer" .buff_ids "SK12_Scourge_BFTT5_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK12_Scourge_tooltip5_4" .chance 100% .target "performer" .buff_ids "SK12_Scourge_BFTT5_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+
+effect: .name "SK13_Scourge_tooltip1" .chance 100% .target "performer" .buff_ids "SK13_Scourge_BFTT1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK13_Scourge_tooltip1_1" .chance 100% .target "performer" .buff_ids "SK13_Scourge_BFTT1_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK13_Scourge_tooltip1_2" .chance 100% .target "performer" .buff_ids "SK13_Scourge_BFTT1_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK13_Scourge_tooltip1_3" .chance 100% .target "performer" .buff_ids "SK13_Scourge_BFTT1_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK13_Scourge_tooltip1_4" .chance 100% .target "performer" .buff_ids "SK13_Scourge_BFTT1_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK13_Scourge_tooltip2" .chance 100% .target "performer" .buff_ids "SK13_Scourge_BFTT2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK13_Scourge_tooltip2_1" .chance 100% .target "performer" .buff_ids "SK13_Scourge_BFTT2_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK13_Scourge_tooltip2_2" .chance 100% .target "performer" .buff_ids "SK13_Scourge_BFTT2_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK13_Scourge_tooltip2_3" .chance 100% .target "performer" .buff_ids "SK13_Scourge_BFTT2_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK13_Scourge_tooltip2_4" .chance 100% .target "performer" .buff_ids "SK13_Scourge_BFTT2_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK13_Scourge_tooltip3" .chance 100% .target "performer" .buff_ids "SK13_Scourge_BFTT3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK13_Scourge_tooltip3_1" .chance 100% .target "performer" .buff_ids "SK13_Scourge_BFTT3_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK13_Scourge_tooltip3_2" .chance 100% .target "performer" .buff_ids "SK13_Scourge_BFTT3_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK13_Scourge_tooltip3_3" .chance 100% .target "performer" .buff_ids "SK13_Scourge_BFTT3_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK13_Scourge_tooltip3_4" .chance 100% .target "performer" .buff_ids "SK13_Scourge_BFTT3_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK13_Scourge_tooltip4" .chance 100% .target "performer" .buff_ids "SK13_Scourge_BFTT4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK13_Scourge_tooltip4_1" .chance 100% .target "performer" .buff_ids "SK13_Scourge_BFTT4_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK13_Scourge_tooltip4_2" .chance 100% .target "performer" .buff_ids "SK13_Scourge_BFTT4_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK13_Scourge_tooltip4_3" .chance 100% .target "performer" .buff_ids "SK13_Scourge_BFTT4_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK13_Scourge_tooltip4_4" .chance 100% .target "performer" .buff_ids "SK13_Scourge_BFTT4_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK13_Scourge_tooltip5" .chance 100% .target "performer" .buff_ids "SK13_Scourge_BFTT5" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK13_Scourge_tooltip5_1" .chance 100% .target "performer" .buff_ids "SK13_Scourge_BFTT5_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK13_Scourge_tooltip5_2" .chance 100% .target "performer" .buff_ids "SK13_Scourge_BFTT5_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK13_Scourge_tooltip5_3" .chance 100% .target "performer" .buff_ids "SK13_Scourge_BFTT5_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK13_Scourge_tooltip5_4" .chance 100% .target "performer" .buff_ids "SK13_Scourge_BFTT5_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+
+effect: .name "SK14_Scourge_tooltip1" .chance 100% .target "performer" .buff_ids "SK14_Scourge_BFTT1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK14_Scourge_tooltip1_1" .chance 100% .target "performer" .buff_ids "SK14_Scourge_BFTT1_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK14_Scourge_tooltip1_2" .chance 100% .target "performer" .buff_ids "SK14_Scourge_BFTT1_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK14_Scourge_tooltip1_3" .chance 100% .target "performer" .buff_ids "SK14_Scourge_BFTT1_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK14_Scourge_tooltip1_4" .chance 100% .target "performer" .buff_ids "SK14_Scourge_BFTT1_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK14_Scourge_tooltip2" .chance 100% .target "performer" .buff_ids "SK14_Scourge_BFTT2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK14_Scourge_tooltip2_1" .chance 100% .target "performer" .buff_ids "SK14_Scourge_BFTT2_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK14_Scourge_tooltip2_2" .chance 100% .target "performer" .buff_ids "SK14_Scourge_BFTT2_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK14_Scourge_tooltip2_3" .chance 100% .target "performer" .buff_ids "SK14_Scourge_BFTT2_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK14_Scourge_tooltip2_4" .chance 100% .target "performer" .buff_ids "SK14_Scourge_BFTT2_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK14_Scourge_tooltip3" .chance 100% .target "performer" .buff_ids "SK14_Scourge_BFTT3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK14_Scourge_tooltip3_1" .chance 100% .target "performer" .buff_ids "SK14_Scourge_BFTT3_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK14_Scourge_tooltip3_2" .chance 100% .target "performer" .buff_ids "SK14_Scourge_BFTT3_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK14_Scourge_tooltip3_3" .chance 100% .target "performer" .buff_ids "SK14_Scourge_BFTT3_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK14_Scourge_tooltip3_4" .chance 100% .target "performer" .buff_ids "SK14_Scourge_BFTT3_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK14_Scourge_tooltip4" .chance 100% .target "performer" .buff_ids "SK14_Scourge_BFTT4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK14_Scourge_tooltip4_1" .chance 100% .target "performer" .buff_ids "SK14_Scourge_BFTT4_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK14_Scourge_tooltip4_2" .chance 100% .target "performer" .buff_ids "SK14_Scourge_BFTT4_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK14_Scourge_tooltip4_3" .chance 100% .target "performer" .buff_ids "SK14_Scourge_BFTT4_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK14_Scourge_tooltip4_4" .chance 100% .target "performer" .buff_ids "SK14_Scourge_BFTT4_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK14_Scourge_tooltip5" .chance 100% .target "performer" .buff_ids "SK14_Scourge_BFTT5" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK14_Scourge_tooltip5_1" .chance 100% .target "performer" .buff_ids "SK14_Scourge_BFTT5_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK14_Scourge_tooltip5_2" .chance 100% .target "performer" .buff_ids "SK14_Scourge_BFTT5_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK14_Scourge_tooltip5_3" .chance 100% .target "performer" .buff_ids "SK14_Scourge_BFTT5_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK14_Scourge_tooltip5_4" .chance 100% .target "performer" .buff_ids "SK14_Scourge_BFTT5_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+
+effect: .name "SK15_Scourge_tooltip1" .chance 100% .target "performer" .buff_ids "SK15_Scourge_BFTT1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK15_Scourge_tooltip1_1" .chance 100% .target "performer" .buff_ids "SK15_Scourge_BFTT1_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK15_Scourge_tooltip1_2" .chance 100% .target "performer" .buff_ids "SK15_Scourge_BFTT1_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK15_Scourge_tooltip1_3" .chance 100% .target "performer" .buff_ids "SK15_Scourge_BFTT1_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK15_Scourge_tooltip1_4" .chance 100% .target "performer" .buff_ids "SK15_Scourge_BFTT1_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK15_Scourge_tooltip2" .chance 100% .target "performer" .buff_ids "SK15_Scourge_BFTT2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK15_Scourge_tooltip2_1" .chance 100% .target "performer" .buff_ids "SK15_Scourge_BFTT2_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK15_Scourge_tooltip2_2" .chance 100% .target "performer" .buff_ids "SK15_Scourge_BFTT2_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK15_Scourge_tooltip2_3" .chance 100% .target "performer" .buff_ids "SK15_Scourge_BFTT2_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK15_Scourge_tooltip2_4" .chance 100% .target "performer" .buff_ids "SK15_Scourge_BFTT2_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK15_Scourge_tooltip3" .chance 100% .target "performer" .buff_ids "SK15_Scourge_BFTT3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK15_Scourge_tooltip3_1" .chance 100% .target "performer" .buff_ids "SK15_Scourge_BFTT3_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK15_Scourge_tooltip3_2" .chance 100% .target "performer" .buff_ids "SK15_Scourge_BFTT3_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK15_Scourge_tooltip3_3" .chance 100% .target "performer" .buff_ids "SK15_Scourge_BFTT3_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK15_Scourge_tooltip3_4" .chance 100% .target "performer" .buff_ids "SK15_Scourge_BFTT3_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK15_Scourge_tooltip4" .chance 100% .target "performer" .buff_ids "SK15_Scourge_BFTT4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK15_Scourge_tooltip4_1" .chance 100% .target "performer" .buff_ids "SK15_Scourge_BFTT4_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK15_Scourge_tooltip4_2" .chance 100% .target "performer" .buff_ids "SK15_Scourge_BFTT4_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK15_Scourge_tooltip4_3" .chance 100% .target "performer" .buff_ids "SK15_Scourge_BFTT4_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK15_Scourge_tooltip4_4" .chance 100% .target "performer" .buff_ids "SK15_Scourge_BFTT4_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK15_Scourge_tooltip5" .chance 100% .target "performer" .buff_ids "SK15_Scourge_BFTT5" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK15_Scourge_tooltip5_1" .chance 100% .target "performer" .buff_ids "SK15_Scourge_BFTT5_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK15_Scourge_tooltip5_2" .chance 100% .target "performer" .buff_ids "SK15_Scourge_BFTT5_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK15_Scourge_tooltip5_3" .chance 100% .target "performer" .buff_ids "SK15_Scourge_BFTT5_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK15_Scourge_tooltip5_4" .chance 100% .target "performer" .buff_ids "SK15_Scourge_BFTT5_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+
+effect: .name "SK16_Scourge_tooltip1" .chance 100% .target "performer" .buff_ids "SK16_Scourge_BFTT1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK16_Scourge_tooltip1_1" .chance 100% .target "performer" .buff_ids "SK16_Scourge_BFTT1_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK16_Scourge_tooltip1_2" .chance 100% .target "performer" .buff_ids "SK16_Scourge_BFTT1_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK16_Scourge_tooltip1_3" .chance 100% .target "performer" .buff_ids "SK16_Scourge_BFTT1_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK16_Scourge_tooltip1_4" .chance 100% .target "performer" .buff_ids "SK16_Scourge_BFTT1_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK16_Scourge_tooltip2" .chance 100% .target "performer" .buff_ids "SK16_Scourge_BFTT2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK16_Scourge_tooltip2_1" .chance 100% .target "performer" .buff_ids "SK16_Scourge_BFTT2_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK16_Scourge_tooltip2_2" .chance 100% .target "performer" .buff_ids "SK16_Scourge_BFTT2_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK16_Scourge_tooltip2_3" .chance 100% .target "performer" .buff_ids "SK16_Scourge_BFTT2_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK16_Scourge_tooltip2_4" .chance 100% .target "performer" .buff_ids "SK16_Scourge_BFTT2_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK16_Scourge_tooltip3" .chance 100% .target "performer" .buff_ids "SK16_Scourge_BFTT3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK16_Scourge_tooltip3_1" .chance 100% .target "performer" .buff_ids "SK16_Scourge_BFTT3_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK16_Scourge_tooltip3_2" .chance 100% .target "performer" .buff_ids "SK16_Scourge_BFTT3_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK16_Scourge_tooltip3_3" .chance 100% .target "performer" .buff_ids "SK16_Scourge_BFTT3_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK16_Scourge_tooltip3_4" .chance 100% .target "performer" .buff_ids "SK16_Scourge_BFTT3_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK16_Scourge_tooltip4" .chance 100% .target "performer" .buff_ids "SK16_Scourge_BFTT4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK16_Scourge_tooltip4_1" .chance 100% .target "performer" .buff_ids "SK16_Scourge_BFTT4_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK16_Scourge_tooltip4_2" .chance 100% .target "performer" .buff_ids "SK16_Scourge_BFTT4_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK16_Scourge_tooltip4_3" .chance 100% .target "performer" .buff_ids "SK16_Scourge_BFTT4_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK16_Scourge_tooltip4_4" .chance 100% .target "performer" .buff_ids "SK16_Scourge_BFTT4_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK16_Scourge_tooltip5" .chance 100% .target "performer" .buff_ids "SK16_Scourge_BFTT5" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK16_Scourge_tooltip5_1" .chance 100% .target "performer" .buff_ids "SK16_Scourge_BFTT5_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK16_Scourge_tooltip5_2" .chance 100% .target "performer" .buff_ids "SK16_Scourge_BFTT5_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK16_Scourge_tooltip5_3" .chance 100% .target "performer" .buff_ids "SK16_Scourge_BFTT5_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK16_Scourge_tooltip5_4" .chance 100% .target "performer" .buff_ids "SK16_Scourge_BFTT5_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+
+effect: .name "SK17_Scourge_tooltip1" .chance 100% .target "performer" .buff_ids "SK17_Scourge_BFTT1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK17_Scourge_tooltip1_1" .chance 100% .target "performer" .buff_ids "SK17_Scourge_BFTT1_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK17_Scourge_tooltip1_2" .chance 100% .target "performer" .buff_ids "SK17_Scourge_BFTT1_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK17_Scourge_tooltip1_3" .chance 100% .target "performer" .buff_ids "SK17_Scourge_BFTT1_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK17_Scourge_tooltip1_4" .chance 100% .target "performer" .buff_ids "SK17_Scourge_BFTT1_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK17_Scourge_tooltip2" .chance 100% .target "performer" .buff_ids "SK17_Scourge_BFTT2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK17_Scourge_tooltip2_1" .chance 100% .target "performer" .buff_ids "SK17_Scourge_BFTT2_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK17_Scourge_tooltip2_2" .chance 100% .target "performer" .buff_ids "SK17_Scourge_BFTT2_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK17_Scourge_tooltip2_3" .chance 100% .target "performer" .buff_ids "SK17_Scourge_BFTT2_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK17_Scourge_tooltip2_4" .chance 100% .target "performer" .buff_ids "SK17_Scourge_BFTT2_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK17_Scourge_tooltip3" .chance 100% .target "performer" .buff_ids "SK17_Scourge_BFTT3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK17_Scourge_tooltip3_1" .chance 100% .target "performer" .buff_ids "SK17_Scourge_BFTT3_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK17_Scourge_tooltip3_2" .chance 100% .target "performer" .buff_ids "SK17_Scourge_BFTT3_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK17_Scourge_tooltip3_3" .chance 100% .target "performer" .buff_ids "SK17_Scourge_BFTT3_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK17_Scourge_tooltip3_4" .chance 100% .target "performer" .buff_ids "SK17_Scourge_BFTT3_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK17_Scourge_tooltip4" .chance 100% .target "performer" .buff_ids "SK17_Scourge_BFTT4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK17_Scourge_tooltip4_1" .chance 100% .target "performer" .buff_ids "SK17_Scourge_BFTT4_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK17_Scourge_tooltip4_2" .chance 100% .target "performer" .buff_ids "SK17_Scourge_BFTT4_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK17_Scourge_tooltip4_3" .chance 100% .target "performer" .buff_ids "SK17_Scourge_BFTT4_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK17_Scourge_tooltip4_4" .chance 100% .target "performer" .buff_ids "SK17_Scourge_BFTT4_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK17_Scourge_tooltip5" .chance 100% .target "performer" .buff_ids "SK17_Scourge_BFTT5" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK17_Scourge_tooltip5_1" .chance 100% .target "performer" .buff_ids "SK17_Scourge_BFTT5_1" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK17_Scourge_tooltip5_2" .chance 100% .target "performer" .buff_ids "SK17_Scourge_BFTT5_2" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK17_Scourge_tooltip5_3" .chance 100% .target "performer" .buff_ids "SK17_Scourge_BFTT5_3" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
+effect: .name "SK17_Scourge_tooltip5_4" .chance 100% .target "performer" .buff_ids "SK17_Scourge_BFTT5_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true

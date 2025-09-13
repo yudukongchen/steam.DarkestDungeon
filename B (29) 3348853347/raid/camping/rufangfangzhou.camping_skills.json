@@ -1,0 +1,66 @@
+{
+	"configuration" : 
+	{
+        "class_specific_number_of_classes_threshold" :  4
+	},
+
+	"skills" :
+	[
+		{
+
+			"id" : "souxunxiezhen2",
+			"level" : 0,
+			"cost" : 2,
+			"use_limit" : 1,
+			"effects" : 
+			[
+				{
+					"selection" : "self",
+					"requirements" : [],
+					"chance" : { "code" : "a", "amount": 1.0 },
+					"type": "loot",
+					"sub_type": "loot_shiping2",
+					"amount": 1
+				},
+				{
+					"selection" : "self",
+					"requirements" : [],
+					"chance" : { "code" : "b", "amount": 1.0 },
+					"type": "loot",
+					"sub_type": "loot_xiezhenji",
+					"amount": 1
+				},
+				{
+					"selection" : "self",
+					"requirements" : [],
+					"chance" : { "code" : "c", "amount": 1.0 },
+					"type": "health_damage_max_health_percent",
+					"sub_type": "",
+					"amount": 0.25
+				}
+			],
+			"hero_classes" : 
+["abomination","antiquarian","arbalest","bounty_hunter","crusader","grave_robber","hellion","highwayman","houndmaster","jester","leper","man_at_arms",
+			"occultist","plague_doctor","vestal","fool","fawn","hollow","skeletoness","hood","shrapnel","succubus","drowner","JoanofArc","Atalanta","JoanofArcAlter","ushiro","gshambler","minstrel","prince","nin_robber","Shao","Geburah","lucia",
+			"Abigail","nicorote","Earth_Enchanter","skadi","stars","Hepvier-Nygat","greyhawk","Ayamiko","mikoF","qipaofox","red_sikadi","Kaltsit","saria_hero","redlotus","Octopus","jiangshi","Diana_hero","Livia","orca","witchLibra","Gabriel","shuten","lyzm",
+			"healer","Storm_Enchanter","seidoreiseijyo","vigilante","crocodile","offering","ji_er","KZwolfhime","Mordekaiser","Eulogy","MP40","Flan","Yumemi","Baiken","Ceobe","Yujin","littlepiglet","Mesmer","newrugal","newlucia","Scourge","fault_robot",
+			"Shiva","elaina","Serona","kikuchiyo","AbigailWilliams","banished_hunter","bloodyhunter","velvet","Altria","librarian","swordswoman","guardsman","deovolente","remilia_scarlet","revenant_deadlist","lortwins","twilight_knight","Whisperain","fountain_statue","chiyofox","Astraljk","commander","nielyjs","IochiMari","onikenshi",
+			"wolfhime","yama","musketeer","flagellant","shieldbreaker","butcher","tama","shangjinyuanban","shizijunyuanban","wenyiyuanban","feixingdeshangjin","commandant","Hatsune_Miku","big_Hatsune_Miku","xcl_weiqi","rescuer","LB_Privateer","thrall","shaman","dragonslayer","ballista","cook","assaulter","tpn_RyougiShiki","xiaohongmao","acolyte","Satori","Suzuran","midnighthunter","Nagato","Shu","Marika","Xunhui","ringmaster","exorcist","executioner","quixote","Kuuga","akmudrock","lxx_xtq","yutori_natsu","mai_shiranui","rabbithole","Yoto_Hime","yuzao","Akofa_Taliris","Crimson","BRS",
+			"keeper","hexer","zhulong","shixin","Arina","Chainsaw_power","lyzm","Floss","JS_Lynn","bogatyr","Ailuoli","Arachne","Aeroides","unicorn","NIER","foreman","Hotaru","Habi","fleshgolem","beastmaster","apostate_shroom","exterminator","veiled","bowman","okaMiscreant","uncrownedS","tempest","sawhunter","monk","bogatyr","lawbringer_fh","Patriot","judicator","eternal","duchess","lamia","dredge","latiao","Doombringer","EosScourge","EosNyx","skull_knight","herald","knightpig","helli","solution","prefect","graveborn","VH_oni","Clara","Charmwitch","mtgh","EosOceanDragonMaid","Kwal","wplily","snor_ui","eureshyall","entrenched","Revknight"],
+			"upgrade_requirements" :  	
+			[
+				{
+					"code" : "0",
+					"currency_cost" :			
+					[
+						{ "type" : "gold", "amount" : 114 }
+					],
+					"prerequisite_requirements" :
+					[
+						
+					]
+				}
+			]
+		}
+	] 
+}

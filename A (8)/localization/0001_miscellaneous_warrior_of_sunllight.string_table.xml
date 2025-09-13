@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+	 <language id="schinese">
+   
+  <!--Color of Madness-->  
+    <entry id="buff_stat_tooltip_random_target_chance"><![CDATA[%d%% 的几率目标随机。]]></entry>
+    <entry id="buff_stat_tooltip_random_target_attack_chance"><![CDATA[攻击: 随机目标几率为 %d%%]]></entry>
+    <entry id="buff_stat_tooltip_random_target_friendly_chance"><![CDATA[友方技能：随机目标几率为 %d%%]]></entry>
+
+    <entry id="buff_rule_tooltip_has_item_id"><![CDATA[%s, 如果背包有%s]]></entry>
+    <entry id="buff_rule_tooltip_has_item_id_false"><![CDATA[%s, 如果背包没有%s]]></entry>
+    <entry id="buff_rule_tooltip_attacking_monster_type"><![CDATA[%s，受到%s攻击时]]></entry>
+    <entry id="tray_icon_tooltip_riposte_no_duration"><![CDATA[{colour_start|riposte}反击{colour_end}有效]]></entry>
+
+    <entry id="buff_stat_tooltip_stress_on_miss"><![CDATA[攻击未中时%+d压力]]></entry>
+    <entry id="buff_stat_tooltip_stress_from_idle_in_town"><![CDATA[%+d {colour_start|stress}压力{colour_end} (闲置于小镇时)]]></entry>
+	
+	<!--Light-->
+  <entry id="buff_stat_tooltip_torchlight_burn_percent"><![CDATA[%+d%% 火把燃烧速率]]></entry>
+	<entry id="buff_stat_tooltip_torch_increase_percent"><![CDATA[%+d%% {colour_start|wos_rarity}火炬增加{colour_end}技能]]></entry>
+	<entry id="buff_stat_tooltip_torch_decrease_percent"><![CDATA[%+d%% {colour_start|wos_rarity}火炬减少{colour_end}技能]]></entry>
+	<entry id="buff_rule_data_tooltip_torch"><![CDATA[火把]]></entry>
+	
+	<!--Horror-->
+	<entry id="effect_tooltip_clear_stress_dot"><![CDATA[清除{colour_start|stress}惊恐{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_stress_dot_amount_received_percent"><![CDATA[%+d%% 受到{colour_start|stress}惊恐{colour_end}伤害]]></entry>
+	<entry id="buff_stat_tooltip_stress_dot_duration_received_percent"><![CDATA[%+d%% 所受{colour_start|stress}惊恐{colour_end}持续时间]]></entry>
+	<entry id="buff_stat_tooltip_stress_dot_amount_percent"><![CDATA[%+d%% {colour_start|stress}惊恐{colour_end}伤害]]></entry>
+	
+	<!--Blight-->
+	<entry id="buff_stat_tooltip_hp_dot_poison_duration_received_percent"><![CDATA[%+d%% 所受{colour_start|blight}腐蚀{colour_end}持续时间]]></entry>
+	<entry id="buff_stat_tooltip_hp_dot_poison_amount_percent"><![CDATA[%+d%% {colour_start|blight}腐蚀{colour_end}伤害]]></entry>
+	<entry id="buff_stat_tooltip_hp_dot_poison_amount_received_percent"><![CDATA[%+d%% 所受{colour_start|blight}腐蚀{colour_end}伤害]]></entry>
+	
+	
+	<!--Guard-->
+  <entry id="buff_stat_tooltip_guard_duration_percent"><![CDATA[+%d%% {colour_start|guard}守护{colour_end}持续时间]]></entry>
+  <entry id="buff_stat_tooltip_guard_duration_received_percent"><![CDATA[%+d%% 所受{colour_start|guard}守护{colour_end}持续时间]]></entry>
+	
+	<!--Trinkets-->
+	<entry id="trinket_was_hit_additional_effects"><![CDATA[被命中: ]]></entry>
+	<entry id="trinket_kill_all_heroes_additional_effects"><![CDATA[击杀怪物时: 友方群体: ]]></entry>
+	
+
+    </language>
+</root>
