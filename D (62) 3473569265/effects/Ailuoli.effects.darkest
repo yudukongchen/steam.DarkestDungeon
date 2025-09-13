@@ -1,7 +1,7 @@
 
 effect: .name "Ailuoli DeathHeal" .target "performer" .curio_result_type "positive" .chance 100% .heal_percent 0.2	.on_hit true .on_miss true .queue false .has_description false .can_crit_heal false .apply_once true
 effect: .name "Ailuoli DeathSteal" .target "performer" .curio_result_type "positive" .chance 100% .steal_buff_source_type bsrc_deathsdoor_recovery 1	.on_hit true .on_miss true .queue true .has_description false .can_crit_heal false .apply_once true
-effect: .name "Ailuoli DeathStealth" .target "performer" .chance 10000% .stealth 1 .duration 2 .on_hit true .on_miss true 
+effect: .name "Ailuoli DeathStealth" .target "performer" .chance 10000% .stealth 1 .duration 2 .on_hit true .on_miss true
 
 //--------------------------------------------------充能
 effect: .name "Ailuoli Charge1" .curio_result_type "positive" .target "performer" .chance 10000% .buff_ids Ailuoli_Charge_Up_1_Tooltip Ailuoli_DazeL1 .duration 1 .buff_duration_type quest_end .buff_source_type bsrc_never_again .on_hit true .on_miss true .has_description false .apply_once true
@@ -19,11 +19,11 @@ effect: .name "Ailuoli On Crit" .target "performer" .curio_result_type "positive
 
 //--------------------------------------------------模式
 
-effect: .name "Ailuoli Mode A" .target "performer" .set_mode Ailuoli_A .chance 10000% .on_hit true .on_miss true .apply_once true .queue false .has_description false 
-effect: .name "Ailuoli Mode B" .target "performer" .set_mode Ailuoli_B .chance 10000% .on_hit true .on_miss true .apply_once true .queue false .has_description false 
+effect: .name "Ailuoli Mode A" .target "performer" .set_mode Ailuoli_A .chance 10000% .on_hit true .on_miss true .apply_once true .queue false .has_description false
+effect: .name "Ailuoli Mode B" .target "performer" .set_mode Ailuoli_B .chance 10000% .on_hit true .on_miss true .apply_once true .queue false .has_description false
 
-effect: .name "Ailuoli Mode AQ" .target "performer" .set_mode Ailuoli_A .chance 10000% .on_hit true .on_miss true .apply_once true .queue true .has_description false 
-effect: .name "Ailuoli Mode BQ" .target "performer" .set_mode Ailuoli_B .chance 10000% .on_hit true .on_miss true .apply_once true .queue true .has_description false 
+effect: .name "Ailuoli Mode AQ" .target "performer" .set_mode Ailuoli_A .chance 10000% .on_hit true .on_miss true .apply_once true .queue true .has_description false
+effect: .name "Ailuoli Mode BQ" .target "performer" .set_mode Ailuoli_B .chance 10000% .on_hit true .on_miss true .apply_once true .queue true .has_description false
 
 //--------------------------------------------------怪癖
 
@@ -41,28 +41,28 @@ effect: .name "Ailuoli BarkStress" .target "performer_group" .curio_result_type 
 
 //--------------------------------------------------CD
 
-effect: .name "Ailuoli Daze CD" .target "performer" .curio_result_type "negative" .chance 0%  .daze 1 .duration 1 .on_hit false .on_miss false .can_apply_on_death true .has_description false
-effect: .name "Ailuoli Dis Daze" .target "performer" .chance 100% .buff_ids Ailuoli_DisDaze Ailuoli_Des_1 .apply_once true .on_hit true .on_miss true .duration 3 .has_description false 
-effect: .name "Ailuoli Gain Daze" .target "performer" .chance 100% .buff_ids "Ailuoli_GainDaze2" .apply_once true .on_hit true .on_miss true .duration 6 .has_description false 
+effect: .name "Ailuoli Daze CD" .target "performer" .curio_result_type "negative" .chance 0%  .daze 1 .duration 1 .on_hit true .on_miss false .can_apply_on_death true .has_description false
+effect: .name "Ailuoli Dis Daze" .target "performer" .chance 100% .buff_ids Ailuoli_DisDaze Ailuoli_Des_1 .apply_once true .on_hit true .on_miss true .duration 3 .has_description false
+effect: .name "Ailuoli Gain Daze" .target "performer" .chance 100% .buff_ids "Ailuoli_GainDaze2" .apply_once true .on_hit true .on_miss true .duration 6 .has_description false
 
-effect: .name "Ailuoli Stress CD" .target "performer" .curio_result_type "negative" .chance 0%  .stress 1 .on_hit false .on_miss false .can_apply_on_death true .has_description false
-effect: .name "Ailuoli Dis Stress" .target "performer" .chance 100% .buff_ids "Ailuoli_DisStress" .apply_once true .on_hit true .on_miss true .duration 5 .has_description false 
+effect: .name "Ailuoli Stress CD" .target "performer" .curio_result_type "negative" .chance 0%  .stress 1 .on_hit true .on_miss false .can_apply_on_death true .has_description false
+effect: .name "Ailuoli Dis Stress" .target "performer" .chance 100% .buff_ids "Ailuoli_DisStress" .apply_once true .on_hit true .on_miss true .duration 5 .has_description false
 
-effect: .name "Ailuoli Stun CD" .target "performer" .curio_result_type "negative" .chance 0%  .stun 1 .on_hit false .on_miss false .can_apply_on_death true .has_description false
-effect: .name "Ailuoli Dis Stun" .target "performer" .chance 100% .buff_ids Ailuoli_DisStun .buff_source_type bsrc_companion .apply_once true .on_hit true .on_miss true .duration 7 .has_description false 
+effect: .name "Ailuoli Stun CD" .target "performer" .curio_result_type "negative" .chance 0%  .stun 1 .on_hit true .on_miss false .can_apply_on_death true .has_description false
+effect: .name "Ailuoli Dis Stun" .target "performer" .chance 100% .buff_ids Ailuoli_DisStun .buff_source_type bsrc_companion .apply_once true .on_hit true .on_miss true .duration 7 .has_description false
 
-effect: .name "Ailuoli Bleed CD" .target "performer" .curio_result_type "negative" .chance 0%  .dotBleed 1 .duration 1 .on_hit false .on_miss false .can_apply_on_death true .has_description false
-effect: .name "Ailuoli Dis Bleed" .target "performer" .chance 100% .buff_ids Ailuoli_DisBleed Ailuoli_Des_2 .apply_once true .on_hit true .on_miss true .duration 4 .has_description false 
+effect: .name "Ailuoli Bleed CD" .target "performer" .curio_result_type "negative" .chance 0%  .dotBleed 1 .duration 1 .on_hit true .on_miss false .can_apply_on_death true .has_description false
+effect: .name "Ailuoli Dis Bleed" .target "performer" .chance 100% .buff_ids Ailuoli_DisBleed Ailuoli_Des_2 .apply_once true .on_hit true .on_miss true .duration 4 .has_description false
 
-effect: .name "Ailuoli Poison CD" .target "performer" .curio_result_type "negative" .chance 0%  .dotPoison 1 .duration 1 .on_hit false .on_miss false .can_apply_on_death true .has_description false
-effect: .name "Ailuoli Dis Poison" .target "performer" .chance 100% .buff_ids Ailuoli_DisPoison Ailuoli_Des_3 .apply_once true .on_hit true .on_miss true .duration 3 .buff_duration_type after_round .has_description false 
+effect: .name "Ailuoli Poison CD" .target "performer" .curio_result_type "negative" .chance 0%  .dotPoison 1 .duration 1 .on_hit true .on_miss false .can_apply_on_death true .has_description false
+effect: .name "Ailuoli Dis Poison" .target "performer" .chance 100% .buff_ids Ailuoli_DisPoison Ailuoli_Des_3 .apply_once true .on_hit true .on_miss true .duration 3 .buff_duration_type after_round .has_description false
 
-effect: .name "Ailuoli Tag CD" .target "performer" .curio_result_type "negative" .chance 0%  .tag 1 .on_hit false .on_miss false .can_apply_on_death true .has_description false
-effect: .name "Ailuoli Dis Tag" .target "performer" .chance 100% .buff_ids Ailuoli_DisTag Ailuoli_Des_4 .apply_once true .duration 1 .buff_duration_type quest_end .on_hit true .on_miss true .has_description false 
+effect: .name "Ailuoli Tag CD" .target "performer" .curio_result_type "negative" .chance 0%  .tag 1 .on_hit true .on_miss false .can_apply_on_death true .has_description false
+effect: .name "Ailuoli Dis Tag" .target "performer" .chance 100% .buff_ids Ailuoli_DisTag Ailuoli_Des_4 .apply_once true .duration 1 .buff_duration_type quest_end .on_hit true .on_miss true .has_description false
 
-effect: .name "Ailuoli Guard CD" .target "performer" .curio_result_type "negative" .chance 0%  .guard 1 .duration 1 .on_hit false .on_miss false .can_apply_on_death true .has_description false
-effect: .name "Ailuoli Dis Guard 1" .target "performer" .chance 100% .buff_ids Ailuoli_DisGuard Ailuoli_Des_1 .apply_once true .on_hit true .on_miss true .duration 6 .has_description false 
-effect: .name "Ailuoli Dis Guard 2" .target "performer" .chance 100% .buff_ids Ailuoli_DisGuard Ailuoli_Des_1 .apply_once true .on_hit true .on_miss true .duration 5 .has_description false 
+effect: .name "Ailuoli Guard CD" .target "performer" .curio_result_type "negative" .chance 0%  .guard 1 .duration 1 .on_hit true .on_miss false .can_apply_on_death true .has_description false
+effect: .name "Ailuoli Dis Guard 1" .target "performer" .chance 100% .buff_ids Ailuoli_DisGuard Ailuoli_Des_1 .apply_once true .on_hit true .on_miss true .duration 6 .has_description false
+effect: .name "Ailuoli Dis Guard 2" .target "performer" .chance 100% .buff_ids Ailuoli_DisGuard Ailuoli_Des_1 .apply_once true .on_hit true .on_miss true .duration 5 .has_description false
 
 effect: .name "Ailuoli UnTag" .target "performer_group" .curio_result_type "positive" .chance 100% .untag 1 .on_hit true .on_miss false .has_description true
 effect: .name "Ailuoli IGNP" .curio_result_type "positive" .target "performer" .chance 100% .buff_ids Ailuoli_IGNP .on_hit true .on_miss false .has_description false .skill_instant true
@@ -110,12 +110,13 @@ effect: .name "Ailuoli SK2 Heal 4" .target "performer" .curio_result_type "posit
 effect: .name "Ailuoli SK2 Heal 5" .target "performer" .curio_result_type "positive" .chance 100% .heal 5 .on_hit true .on_miss false .apply_once false .has_description false
 
 //--------------------------------------------------SK3
+buff: .name "Ailuoli_SK3_stun_buff" .buff_type "debuff" .duration 2 .stun true .has_description true .description_string "Stunned"
 
-effect: .name "Ailuoli SK3Stun 1" .target "target" .stun 1 .chance 80% .on_hit true .on_miss false .can_apply_on_death true .has_description false
-effect: .name "Ailuoli SK3Stun 2" .target "target" .stun 1 .chance 90% .on_hit true .on_miss false .can_apply_on_death true .has_description false
-effect: .name "Ailuoli SK3Stun 3" .target "target" .stun 1 .chance 100% .on_hit true .on_miss false .can_apply_on_death true .has_description false
-effect: .name "Ailuoli SK3Stun 4" .target "target" .stun 1 .chance 110% .on_hit true .on_miss false .can_apply_on_death true .has_description false
-effect: .name "Ailuoli SK3Stun 5" .target "target" .stun 1 .chance 120% .on_hit true .on_miss false .can_apply_on_death true .has_description false
+effect: .name "Ailuoli SK3Stun 1" .target "target" .chance 80% .on_hit true .on_miss false .can_apply_on_death true .has_description false .buffs Ailuoli_SK3_stun_buff
+effect: .name "Ailuoli SK3Stun 2" .target "target" .chance 90% .on_hit true .on_miss false .can_apply_on_death true .has_description false .buffs Ailuoli_SK3_stun_buff
+effect: .name "Ailuoli SK3Stun 3" .target "target" .chance 100% .on_hit true .on_miss false .can_apply_on_death true .has_description false .buffs Ailuoli_SK3_stun_buff
+effect: .name "Ailuoli SK3Stun 4" .target "target" .chance 110% .on_hit true .on_miss false .can_apply_on_death true .has_description false .buffs Ailuoli_SK3_stun_buff
+effect: .name "Ailuoli SK3Stun 5" .target "target" .chance 120% .on_hit true .on_miss false .can_apply_on_death true .has_description false .buffs Ailuoli_SK3_stun_buff
 
 //--------------------------------------------------SK4
 
@@ -175,7 +176,9 @@ effect: .name "Ailuoli Tri ClearHorror" .target "performer" .chance 100% .clearD
 
 effect: .name "Ailuoli Tri Heal 25" .target "performer" .chance 33% .heal_percent 0.25 .on_hit true .on_miss true .queue true .has_description false
 
-effect: .name "Ailuoli Summon B" .target "performer" .chance 10% .summon_count 1 .summon_can_spawn_loot true .summon_monsters Ailuoli_OndeadA_B .summon_chances 1 .summon_limits 1 .summon_ranks 4 .on_hit true .on_miss true .has_description false .summon_does_roll_initiatives 0 .apply_once true
+effect: .name "Ailuoli Tri Mark target" .target "target" .chance 100% .on_hit true .on_miss false .queue true .apply_once false .duration 3 .mark 1 .has_description true
+
+effect: .name "Ailuoli Summon B" .target "performer" .chance 50% .summon_count 1 .summon_can_spawn_loot true .summon_monsters Ailuoli_OndeadA_B .summon_chances 1 .summon_limits 2 .summon_ranks 3 4 .on_hit true .on_miss true .has_description false .summon_does_roll_initiatives 0 .apply_once true
 
 
 

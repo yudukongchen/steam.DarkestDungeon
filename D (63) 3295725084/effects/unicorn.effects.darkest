@@ -29,7 +29,7 @@ effect: .name "uni_Heal30" .target "target" .buff_ids "uni_Heal30" .chance 100% 
 
 //死亡效果
 
-effect: .name unicorn_Last_Gift" .target "target" .curio_result_type "positive" .chance 100% .heal 20  .on_hit true .on_miss false .queue true .source_heal_type hero_skill
+effect: .name "unicorn_Last_Gift" .target "target" .curio_result_type "positive" .chance 100% .heal 20  .on_hit true .on_miss false .queue true .source_heal_type hero_skill
 
 //怪癖
 
@@ -64,72 +64,72 @@ effect: .name "unicorn_Gem_atk" .target "target_enemy_group"  .chance 100% .heal
 //反击
 
 //无视守护潜行
- 
-effect: .name "unicorn_ignore_stealth_guard" .target performer .chance 100% .buff_ids "unicorn_ignore_stealth" "unicorn_ignore_guard" .skill_instant true .on_hit true .on_miss true .has_description false 
+
+effect: .name "unicorn_ignore_stealth_guard" .target performer .chance 100% .buff_ids "unicorn_ignore_stealth" "unicorn_ignore_guard" .skill_instant true .on_hit true .on_miss true .has_description false
 
 //形态转换
 
-effect: .name "uni_modes_A" .target performer .set_mode unicornA .chance 100% .on_hit true .on_miss true .apply_once true .queue true .has_description false 
-effect: .name "uni_modes_B" .target performer .set_mode unicornB .chance 100% .on_hit true .on_miss true .apply_once true .queue true .has_description false 
-effect: .name "uni_modes_C" .target performer .set_mode unicornC0 .chance 100% .on_hit true .on_miss true .apply_once true .queue true .has_description false 
-effect: .name "uni_modes_D" .target performer .set_mode unicornD0 .chance 100% .on_hit true .on_miss true .apply_once true .queue true .has_description false 
+effect: .name "uni_modes_A" .target performer .set_mode unicornA .chance 100% .on_hit true .on_miss true .apply_once true .queue true .has_description false
+effect: .name "uni_modes_B" .target performer .set_mode unicornB .chance 100% .on_hit true .on_miss true .apply_once true .queue true .has_description false
+effect: .name "uni_modes_C" .target performer .set_mode unicornC0 .chance 100% .on_hit true .on_miss true .apply_once true .queue true .has_description false
+effect: .name "uni_modes_D" .target performer .set_mode unicornD0 .chance 100% .on_hit true .on_miss true .apply_once true .queue true .has_description false
 
 //形态转换-召唤size0
 
 //c0的效果
-effect: .name "uni_modes_C0" .target "performer" .chance 10000% .summon_count 1 .summon_can_spawn_loot false .summon_monsters unicorn_modeC0_A .summon_chances 1.0 .summon_ranks 4 .summon_does_roll_initiatives 1 .summon_rank_is_previous_monster_class false .summon_limits 1 .on_hit true .on_miss true .apply_once true .queue true .has_description false 
+effect: .name "uni_modes_C0" .target "performer" .chance 10000% .summon_count 1 .summon_can_spawn_loot false .summon_monsters unicorn_modeC0_A .summon_chances 1.0 .summon_ranks 4 .summon_does_roll_initiatives 1 .summon_rank_is_previous_monster_class false .summon_limits 1 .on_hit true .on_miss true .apply_once true .queue true .has_description false
 //c1的效果
-effect: .name "uni_modes_C1" .target "performer" .chance 10000% .summon_count 1 .summon_can_spawn_loot false .summon_monsters unicorn_modeC1_A .summon_chances 1.0 .summon_ranks 4 .summon_does_roll_initiatives 1 .summon_rank_is_previous_monster_class false .summon_limits 1 .on_hit true .on_miss true .apply_once true .queue true .has_description false 
+effect: .name "uni_modes_C1" .target "performer" .chance 10000% .summon_count 1 .summon_can_spawn_loot false .summon_monsters unicorn_modeC1_A .summon_chances 1.0 .summon_ranks 4 .summon_does_roll_initiatives 1 .summon_rank_is_previous_monster_class false .summon_limits 1 .on_hit true .on_miss true .apply_once true .queue true .has_description false
 //c2的效果
-effect: .name "uni_modes_C2" .target "performer" .chance 10000% .summon_count 1 .summon_can_spawn_loot false .summon_monsters unicorn_modeC2_A .summon_chances 1.0 .summon_ranks 4 .summon_does_roll_initiatives 1 .summon_rank_is_previous_monster_class false .summon_limits 1 .on_hit true .on_miss true .apply_once true .queue true .has_description false 
+effect: .name "uni_modes_C2" .target "performer" .chance 10000% .summon_count 1 .summon_can_spawn_loot false .summon_monsters unicorn_modeC2_A .summon_chances 1.0 .summon_ranks 4 .summon_does_roll_initiatives 1 .summon_rank_is_previous_monster_class false .summon_limits 1 .on_hit true .on_miss true .apply_once true .queue true .has_description false
 //c3的效果
-effect: .name "uni_modes_C3" .target "performer" .chance 10000% .summon_count 1 .summon_can_spawn_loot false .summon_monsters unicorn_modeC3_A .summon_chances 1.0 .summon_ranks 4 .summon_does_roll_initiatives 1 .summon_rank_is_previous_monster_class false .summon_limits 1 .on_hit true .on_miss true .apply_once true .queue true .has_description false 
+effect: .name "uni_modes_C3" .target "performer" .chance 10000% .summon_count 1 .summon_can_spawn_loot false .summon_monsters unicorn_modeC3_A .summon_chances 1.0 .summon_ranks 4 .summon_does_roll_initiatives 1 .summon_rank_is_previous_monster_class false .summon_limits 1 .on_hit true .on_miss true .apply_once true .queue true .has_description false
 //c4的效果
-effect: .name "uni_modes_C4" .target "performer" .chance 10000% .summon_count 1 .summon_can_spawn_loot false .summon_monsters unicorn_modeC4_A .summon_chances 1.0 .summon_ranks 4 .summon_does_roll_initiatives 1 .summon_rank_is_previous_monster_class false .summon_limits 1 .on_hit true .on_miss true .apply_once true .queue true .has_description false 
+effect: .name "uni_modes_C4" .target "performer" .chance 10000% .summon_count 1 .summon_can_spawn_loot false .summon_monsters unicorn_modeC4_A .summon_chances 1.0 .summon_ranks 4 .summon_does_roll_initiatives 1 .summon_rank_is_previous_monster_class false .summon_limits 1 .on_hit true .on_miss true .apply_once true .queue true .has_description false
 
 //d0的效果
-effect: .name "uni_modes_D0" .target "performer" .chance 10000% .summon_count 1 .summon_can_spawn_loot false .summon_monsters unicorn_modeD0_A  .summon_chances 1.0 .summon_ranks 4 .summon_does_roll_initiatives 1 .summon_rank_is_previous_monster_class false .summon_limits 1 .on_hit true .on_miss true .apply_once true .queue true .has_description false 
+effect: .name "uni_modes_D0" .target "performer" .chance 10000% .summon_count 1 .summon_can_spawn_loot false .summon_monsters unicorn_modeD0_A  .summon_chances 1.0 .summon_ranks 4 .summon_does_roll_initiatives 1 .summon_rank_is_previous_monster_class false .summon_limits 1 .on_hit true .on_miss true .apply_once true .queue true .has_description false
 //d1的效果
-effect: .name "uni_modes_D1" .target "performer" .chance 10000% .summon_count 1 .summon_can_spawn_loot false .summon_monsters unicorn_modeD1_A  .summon_chances 1.0 .summon_ranks 4 .summon_does_roll_initiatives 1 .summon_rank_is_previous_monster_class false .summon_limits 1 .on_hit true .on_miss true .apply_once true .queue true .has_description false 
+effect: .name "uni_modes_D1" .target "performer" .chance 10000% .summon_count 1 .summon_can_spawn_loot false .summon_monsters unicorn_modeD1_A  .summon_chances 1.0 .summon_ranks 4 .summon_does_roll_initiatives 1 .summon_rank_is_previous_monster_class false .summon_limits 1 .on_hit true .on_miss true .apply_once true .queue true .has_description false
 //d2的效果
-effect: .name "uni_modes_D2" .target "performer" .chance 10000% .summon_count 1 .summon_can_spawn_loot false .summon_monsters unicorn_modeD2_A  .summon_chances 1.0 .summon_ranks 4 .summon_does_roll_initiatives 1 .summon_rank_is_previous_monster_class false .summon_limits 1 .on_hit true .on_miss true .apply_once true .queue true .has_description false 
+effect: .name "uni_modes_D2" .target "performer" .chance 10000% .summon_count 1 .summon_can_spawn_loot false .summon_monsters unicorn_modeD2_A  .summon_chances 1.0 .summon_ranks 4 .summon_does_roll_initiatives 1 .summon_rank_is_previous_monster_class false .summon_limits 1 .on_hit true .on_miss true .apply_once true .queue true .has_description false
 //d3的效果
-effect: .name "uni_modes_D3" .target "performer" .chance 10000% .summon_count 1 .summon_can_spawn_loot false .summon_monsters unicorn_modeD3_A  .summon_chances 1.0 .summon_ranks 4 .summon_does_roll_initiatives 1 .summon_rank_is_previous_monster_class false .summon_limits 1 .on_hit true .on_miss true .apply_once true .queue true .has_description false 
+effect: .name "uni_modes_D3" .target "performer" .chance 10000% .summon_count 1 .summon_can_spawn_loot false .summon_monsters unicorn_modeD3_A  .summon_chances 1.0 .summon_ranks 4 .summon_does_roll_initiatives 1 .summon_rank_is_previous_monster_class false .summon_limits 1 .on_hit true .on_miss true .apply_once true .queue true .has_description false
 //d4的效果
-effect: .name "uni_modes_D4" .target "performer" .chance 10000% .summon_count 1 .summon_can_spawn_loot false .summon_monsters unicorn_modeD4_A  .summon_chances 1.0 .summon_ranks 4 .summon_does_roll_initiatives 1 .summon_rank_is_previous_monster_class false .summon_limits 1 .on_hit true .on_miss true .apply_once true .queue true .has_description false 
+effect: .name "uni_modes_D4" .target "performer" .chance 10000% .summon_count 1 .summon_can_spawn_loot false .summon_monsters unicorn_modeD4_A  .summon_chances 1.0 .summon_ranks 4 .summon_does_roll_initiatives 1 .summon_rank_is_previous_monster_class false .summon_limits 1 .on_hit true .on_miss true .apply_once true .queue true .has_description false
 
 //形态转换-size0的效果
 
-effect: .name "unicorn_modeC0_C1" .spawn_target_actor_base_class_id unicorn .target "target" .chance 10000% .set_mode unicornC1 .on_hit true .on_miss true .queue true .has_description false .apply_once true
+effect: .name "unicorn_modeC0_C1" .spawn_target_actor_base_class_id unicorn .target "target" .chance 10000% .set_mode unicornC1 .duration 2 .on_hit true .on_miss true .queue true .has_description false .apply_once true
 
-effect: .name "unicorn_modeC1_C2" .spawn_target_actor_base_class_id unicorn .target "target" .chance 10000% .set_mode unicornC2 .on_hit true .on_miss true .queue true .has_description false .apply_once true
-effect: .name "unicorn_modeC1_25C1" .spawn_target_actor_base_class_id unicorn .target "target" .chance 25% .set_mode unicornC0 .initiative_change 1 .summon_count 1 .summon_can_spawn_loot false .summon_monsters unicorn_heal8_A  .summon_chances 1.0 .summon_ranks 4 .summon_does_roll_initiatives 1 .summon_rank_is_previous_monster_class false .summon_limits 1 .on_hit true .on_miss true .queue true .has_description false .apply_once true
+effect: .name "unicorn_modeC1_C2" .spawn_target_actor_base_class_id unicorn .target "target" .chance 10000% .set_mode unicornC2 .duration 2 .on_hit true .on_miss true .queue true .has_description false .apply_once true
+effect: .name "unicorn_modeC1_25C1" .spawn_target_actor_base_class_id unicorn .target "target" .chance 25% .set_mode unicornC0 .initiative_change 1 .summon_count 1 .summon_can_spawn_loot false .summon_monsters unicorn_heal8_A  .summon_chances 1.0 .summon_ranks 4 .summon_does_roll_initiatives 1 .summon_rank_is_previous_monster_class false .summon_limits 1 .duration 2 .on_hit true .on_miss true .queue true .has_description false .apply_once true
 
-effect: .name "unicorn_modeC2_C2" .spawn_target_actor_base_class_id unicorn .target "target" .chance 10000% .set_mode unicornC3 .on_hit true .on_miss true .queue true .has_description false .apply_once true
-effect: .name "unicorn_modeC2_50C1" .spawn_target_actor_base_class_id unicorn .target "target" .chance 50% .set_mode unicornC0 .initiative_change 1 .summon_count 1 .summon_can_spawn_loot false .summon_monsters unicorn_heal8_A  .summon_chances 1.0 .summon_ranks 4 .summon_does_roll_initiatives 1 .summon_rank_is_previous_monster_class false .summon_limits 1 .on_hit true .on_miss true .queue true .has_description false .apply_once true
+effect: .name "unicorn_modeC2_C2" .spawn_target_actor_base_class_id unicorn .target "target" .chance 10000% .set_mode unicornC3 .duration 2 .on_hit true .on_miss true .queue true .has_description false .apply_once true
+effect: .name "unicorn_modeC2_50C1" .spawn_target_actor_base_class_id unicorn .target "target" .chance 50% .set_mode unicornC0 .initiative_change 1 .summon_count 1 .summon_can_spawn_loot false .summon_monsters unicorn_heal8_A  .summon_chances 1.0 .summon_ranks 4 .summon_does_roll_initiatives 1 .summon_rank_is_previous_monster_class false .summon_limits 1 .duration 2 .on_hit true .on_miss true .queue true .has_description false .apply_once true
 
-effect: .name "unicorn_modeC3_C2" .spawn_target_actor_base_class_id unicorn .target "target" .chance 10000% .set_mode unicornC4 .on_hit true .on_miss true .queue true .has_description false .apply_once true
-effect: .name "unicorn_modeC3_75C1" .spawn_target_actor_base_class_id unicorn .target "target" .chance 75% .set_mode unicornC0 .initiative_change 1 .summon_count 1 .summon_can_spawn_loot false .summon_monsters unicorn_heal8_A  .summon_chances 1.0 .summon_ranks 4 .summon_does_roll_initiatives 1 .summon_rank_is_previous_monster_class false .summon_limits 1 .on_hit true .on_miss true .queue true .has_description false .apply_once true
+effect: .name "unicorn_modeC3_C2" .spawn_target_actor_base_class_id unicorn .target "target" .chance 10000% .set_mode unicornC4 .duration 2 .on_hit true .on_miss true .queue true .has_description false .apply_once true
+effect: .name "unicorn_modeC3_75C1" .spawn_target_actor_base_class_id unicorn .target "target" .chance 75% .set_mode unicornC0 .initiative_change 1 .summon_count 1 .summon_can_spawn_loot false .summon_monsters unicorn_heal8_A  .summon_chances 1.0 .summon_ranks 4 .summon_does_roll_initiatives 1 .summon_rank_is_previous_monster_class false .summon_limits 1 .duration 2 .on_hit true .on_miss true .queue true .has_description false .apply_once true
 
-effect: .name "unicorn_modeC4_100C1" .spawn_target_actor_base_class_id unicorn .target "target" .chance 10000% .set_mode unicornC0 .initiative_change 1 .summon_count 1 .summon_can_spawn_loot false .summon_monsters unicorn_heal8_A  .summon_chances 1.0 .summon_ranks 4 .summon_does_roll_initiatives 1 .summon_rank_is_previous_monster_class false .summon_limits 1 .on_hit true .on_miss true .queue true .has_description false .apply_once true
+effect: .name "unicorn_modeC4_100C1" .spawn_target_actor_base_class_id unicorn .target "target" .chance 10000% .set_mode unicornC0 .initiative_change 1 .summon_count 1 .summon_can_spawn_loot false .summon_monsters unicorn_heal8_A  .summon_chances 1.0 .summon_ranks 4 .summon_does_roll_initiatives 1 .summon_rank_is_previous_monster_class false .summon_limits 1 .duration 2 .on_hit true .on_miss true .queue true .has_description false .apply_once true
 
-effect: .name "unicorn_modeD0_D1" .spawn_target_actor_base_class_id unicorn .target "target" .chance 10000% .set_mode unicornD1 .on_hit true .on_miss true .queue true .has_description false .apply_once true
+effect: .name "unicorn_modeD0_D1" .spawn_target_actor_base_class_id unicorn .target "target" .chance 10000% .set_mode unicornD1 .duration 2 .on_hit true .on_miss true .queue true .has_description false .apply_once true
 
-effect: .name "unicorn_modeD1_D2" .spawn_target_actor_base_class_id unicorn .target "target" .chance 10000% .set_mode unicornD2 .on_hit true .on_miss true .queue true .has_description false .apply_once true
-effect: .name "unicorn_modeD1_25D1" .spawn_target_actor_base_class_id unicorn .target "target" .chance 25% .set_mode unicornD0 .initiative_change 1 .summon_count 1 .summon_can_spawn_loot false .summon_monsters unicorn_heal8_A  .summon_chances 1.0 .summon_ranks 4 .summon_does_roll_initiatives 1 .summon_rank_is_previous_monster_class false .summon_limits 1 .on_hit true .on_miss true .queue true .has_description false .apply_once true
+effect: .name "unicorn_modeD1_D2" .spawn_target_actor_base_class_id unicorn .target "target" .chance 10000% .set_mode unicornD2 .duration 2 .on_hit true .on_miss true .queue true .has_description false .apply_once true
+effect: .name "unicorn_modeD1_25D1" .spawn_target_actor_base_class_id unicorn .target "target" .chance 25% .set_mode unicornD0 .initiative_change 1 .summon_count 1 .summon_can_spawn_loot false .summon_monsters unicorn_heal8_A  .summon_chances 1.0 .summon_ranks 4 .summon_does_roll_initiatives 1 .summon_rank_is_previous_monster_class false .summon_limits 1 .duration 2 .on_hit true .on_miss true .queue true .has_description false .apply_once true
 
-effect: .name "unicorn_modeD2_D2" .spawn_target_actor_base_class_id unicorn .target "target" .chance 10000% .set_mode unicornD3 .on_hit true .on_miss true .queue true .has_description false .apply_once true
-effect: .name "unicorn_modeD2_50D1" .spawn_target_actor_base_class_id unicorn .target "target" .chance 50% .set_mode unicornD0 .initiative_change 1 .summon_count 1 .summon_can_spawn_loot false .summon_monsters unicorn_heal8_A  .summon_chances 1.0 .summon_ranks 4 .summon_does_roll_initiatives 1 .summon_rank_is_previous_monster_class false .summon_limits 1 .on_hit true .on_miss true .queue true .has_description false .apply_once true
+effect: .name "unicorn_modeD2_D2" .spawn_target_actor_base_class_id unicorn .target "target" .chance 10000% .set_mode unicornD3 .duration 2 .on_hit true .on_miss true .queue true .has_description false .apply_once true
+effect: .name "unicorn_modeD2_50D1" .spawn_target_actor_base_class_id unicorn .target "target" .chance 50% .set_mode unicornD0 .initiative_change 1 .summon_count 1 .summon_can_spawn_loot false .summon_monsters unicorn_heal8_A  .summon_chances 1.0 .summon_ranks 4 .summon_does_roll_initiatives 1 .summon_rank_is_previous_monster_class false .summon_limits 1 .duration 2 .on_hit true .on_miss true .queue true .has_description false .apply_once true
 
-effect: .name "unicorn_modeD3_D2" .spawn_target_actor_base_class_id unicorn .target "target" .chance 10000% .set_mode unicornD4 .on_hit true .on_miss true .queue true .has_description false .apply_once true
-effect: .name "unicorn_modeD3_75D1" .spawn_target_actor_base_class_id unicorn .target "target" .chance 75% .set_mode unicornD0 .initiative_change 1 .summon_count 1 .summon_can_spawn_loot false .summon_monsters unicorn_heal8_A  .summon_chances 1.0 .summon_ranks 4 .summon_does_roll_initiatives 1 .summon_rank_is_previous_monster_class false .summon_limits 1 .on_hit true .on_miss true .queue true .has_description false .apply_once true
+effect: .name "unicorn_modeD3_D2" .spawn_target_actor_base_class_id unicorn .target "target" .chance 10000% .set_mode unicornD4 .duration 2 .on_hit true .on_miss true .queue true .has_description false .apply_once true
+effect: .name "unicorn_modeD3_75D1" .spawn_target_actor_base_class_id unicorn .target "target" .chance 75% .set_mode unicornD0 .initiative_change 1 .summon_count 1 .summon_can_spawn_loot false .summon_monsters unicorn_heal8_A  .summon_chances 1.0 .summon_ranks 4 .summon_does_roll_initiatives 1 .summon_rank_is_previous_monster_class false .summon_limits 1 .duration 2 .on_hit true .on_miss true .queue true .has_description false .apply_once true
 
-effect: .name "unicorn_modeD4_100D1" .spawn_target_actor_base_class_id unicorn .target "target" .chance 10000% .set_mode unicornD0 .initiative_change 1 .summon_count 1 .summon_can_spawn_loot false .summon_monsters unicorn_heal8_A  .summon_chances 1.0 .summon_ranks 4 .summon_does_roll_initiatives 1 .summon_rank_is_previous_monster_class false .summon_limits 1 .on_hit true .on_miss true .queue true .has_description false .apply_once true
+effect: .name "unicorn_modeD4_100D1" .spawn_target_actor_base_class_id unicorn .target "target" .chance 10000% .set_mode unicornD0 .initiative_change 1 .summon_count 1 .summon_can_spawn_loot false .summon_monsters unicorn_heal8_A  .summon_chances 1.0 .summon_ranks 4 .summon_does_roll_initiatives 1 .summon_rank_is_previous_monster_class false .summon_limits 1 .duration 2 .on_hit true .on_miss true .queue true .has_description false .apply_once true
 
 //size0的治疗效果
 
-effect: .name "uni_Heal8" .spawn_target_actor_base_class_id unicorn .target "target_group" .chance 10000% .heal_percent 0.08  .can_crit_heal false .on_hit true .on_miss true .apply_once true .queue true .has_description false 
- 
+effect: .name "uni_Heal8" .spawn_target_actor_base_class_id unicorn .target "target_group" .chance 10000% .heal_percent 0.08  .can_crit_heal false .duration 2 .on_hit true .on_miss true .apply_once true .queue true .has_description false
+
 //size0的自灭效果
 effect: .name "unicorn_modeC0_kill" .target "performer_group" .chance 100% .kill_enemy_types anti_loot_goblin .on_hit true .on_miss true .queue true .has_description false
 
@@ -138,7 +138,7 @@ effect: .name "unicorn_heal_kill" .target "performer" .chance 100% .kill_enemy_t
 
 //战斗结束治疗濒死队友
 effect: .name "uni_Heal35_death_2" .target "performer_group" .buff_ids "uni_HealPdown500_death_1" .chance 100% .duration 1  .buff_source_type bsrc_battle_modifier .on_hit true .on_miss true .apply_once true .queue false .has_description false
-effect: .name "uni_Heal35_death_1" .target "performer_group" .heal_percent 0.35 .chance 100%  .can_crit_heal false .on_hit true .on_miss true .apply_once true .queue false .has_description false 
+effect: .name "uni_Heal35_death_1" .target "performer_group" .heal_percent 0.35 .chance 100% .duration 2  .can_crit_heal false  .on_hit true .on_miss true .apply_once true .queue false .has_description false
 effect: .name "uni_Heal35_death_3" .target "performer_group" .buff_ids "uni_HealPdown500_death_2" .chance 100% .duration 1  .buff_source_type bsrc_battle_modifier .on_hit true .on_miss true .apply_once true .queue false .has_description false
 
 //小小的星之歌姬
@@ -236,27 +236,27 @@ effect: .name "unicorn_skill_tooltip_3_8" .chance 100% .target "performer" .buff
 effect: .name "unicorn_skill_tooltip_3_9" .chance 100% .target "performer" .buff_ids "unicorn_skill_tooltip_3_12" "unicorn_skill_tooltip_3_9" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
 effect: .name "unicorn_skill_tooltip_3_10" .chance 100% .target "performer" .buff_ids "unicorn_skill_tooltip_3_12" "unicorn_skill_tooltip_3_10" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
 
-effect: .name "@uni_cure_dot"  .curio_result_type "positive" .target "target" .chance 100% .cure 1 .unstun 1  .on_hit true .on_miss false .has_description false 
-effect: .name "@uni_turn_1_po"  .curio_result_type "positive" .target "target" .chance 100%  .buff_ids uni_spd_999_turn  .initiative_change 1 .on_hit true .on_miss false .has_description true 
-effect: .name "@uni_DMG3ATK20_1"  .curio_result_type "positive" .target "target" .chance 100% .buff_ids uni_dmg3_1 uni_dmg3_2 uni_atk20  .duration 1  .on_hit true .on_miss true .has_description false  
-effect: .name "@uni_DMG4ATK25_1"  .curio_result_type "positive" .target "target" .chance 100% .buff_ids uni_dmg4_1 uni_dmg4_2 uni_atk25  .duration 1  .on_hit true .on_miss true .has_description false  
-effect: .name "@uni_DMG5ATK30_1"  .curio_result_type "positive" .target "target" .chance 100% .buff_ids uni_dmg5_1 uni_dmg5_2 uni_atk30  .duration 1  .on_hit true .on_miss true .has_description false  
-effect: .name "@uni_DMG6ATK35_1"  .curio_result_type "positive" .target "target" .chance 100% .buff_ids uni_dmg6_1 uni_dmg6_2 uni_atk35  .duration 1  .on_hit true .on_miss true .has_description false  
-effect: .name "@uni_DMG7ATK40_1"  .curio_result_type "positive" .target "target" .chance 100% .buff_ids uni_dmg7_1 uni_dmg7_2 uni_atk40  .duration 1  .on_hit true .on_miss true .has_description false  
+effect: .name "@uni_cure_dot"  .curio_result_type "positive" .target "target" .chance 100% .cure 1 .unstun 1  .on_hit true .on_miss false .has_description false
+effect: .name "@uni_turn_1_po"  .curio_result_type "positive" .target "target" .chance 100%  .buff_ids uni_spd_999_turn  .initiative_change 1 .on_hit true .on_miss false .has_description true
+effect: .name "@uni_DMG3ATK20_1"  .curio_result_type "positive" .target "target" .chance 100% .buff_ids uni_dmg3_1 uni_dmg3_2 uni_atk20  .duration 1  .on_hit true .on_miss true .has_description false
+effect: .name "@uni_DMG4ATK25_1"  .curio_result_type "positive" .target "target" .chance 100% .buff_ids uni_dmg4_1 uni_dmg4_2 uni_atk25  .duration 1  .on_hit true .on_miss true .has_description false
+effect: .name "@uni_DMG5ATK30_1"  .curio_result_type "positive" .target "target" .chance 100% .buff_ids uni_dmg5_1 uni_dmg5_2 uni_atk30  .duration 1  .on_hit true .on_miss true .has_description false
+effect: .name "@uni_DMG6ATK35_1"  .curio_result_type "positive" .target "target" .chance 100% .buff_ids uni_dmg6_1 uni_dmg6_2 uni_atk35  .duration 1  .on_hit true .on_miss true .has_description false
+effect: .name "@uni_DMG7ATK40_1"  .curio_result_type "positive" .target "target" .chance 100% .buff_ids uni_dmg7_1 uni_dmg7_2 uni_atk40  .duration 1  .on_hit true .on_miss true .has_description false
 
-effect: .name "uni_Daze_CD" .target "performer" .chance 0%  .daze 1 .on_hit false .on_miss false  .has_description false 
-effect: .name "uni_NO_1" .target "performer" .chance 100% .buff_ids uni_daze_NO  .duration 4  .on_hit true .on_miss true .has_description false 
-effect: .name "uni_turn_2"  .curio_result_type "positive" .target "target" .chance 100% .initiative_change 2   .on_hit true .on_miss false .has_description true  
-effect: .name "uni_DMG3ATK20_1"  .curio_result_type "positive" .target "performer" .chance 100% .buff_ids uni_dmg3_1 uni_dmg3_2 uni_atk20  .duration 2  .on_hit true .on_miss true .has_description false  
-effect: .name "uni_DMG4ATK25_1"  .curio_result_type "positive" .target "performer" .chance 100% .buff_ids uni_dmg4_1 uni_dmg4_2 uni_atk25  .duration 2  .on_hit true .on_miss true .has_description false  
-effect: .name "uni_DMG5ATK30_1"  .curio_result_type "positive" .target "performer" .chance 100% .buff_ids uni_dmg5_1 uni_dmg5_2 uni_atk30  .duration 2  .on_hit true .on_miss true .has_description false  
-effect: .name "uni_DMG6ATK35_1"  .curio_result_type "positive" .target "performer" .chance 100% .buff_ids uni_dmg6_1 uni_dmg6_2 uni_atk35  .duration 2  .on_hit true .on_miss true .has_description false  
-effect: .name "uni_DMG7ATK40_1"  .curio_result_type "positive" .target "performer" .chance 100% .buff_ids uni_dmg7_1 uni_dmg7_2 uni_atk40  .duration 2  .on_hit true .on_miss true .has_description false  
+effect: .name "uni_Daze_CD" .target "performer" .chance 0%  .daze 1 .on_hit true .on_miss false  .has_description false
+effect: .name "uni_NO_1" .target "performer" .chance 100% .buff_ids uni_daze_NO  .duration 4  .on_hit true .on_miss true .has_description false
+effect: .name "uni_turn_2"  .curio_result_type "positive" .target "target" .chance 100% .initiative_change 2   .on_hit true .on_miss false .has_description true
+effect: .name "uni_DMG3ATK20_1"  .curio_result_type "positive" .target "performer" .chance 100% .buff_ids uni_dmg3_1 uni_dmg3_2 uni_atk20  .duration 2  .on_hit true .on_miss true .has_description false
+effect: .name "uni_DMG4ATK25_1"  .curio_result_type "positive" .target "performer" .chance 100% .buff_ids uni_dmg4_1 uni_dmg4_2 uni_atk25  .duration 2  .on_hit true .on_miss true .has_description false
+effect: .name "uni_DMG5ATK30_1"  .curio_result_type "positive" .target "performer" .chance 100% .buff_ids uni_dmg5_1 uni_dmg5_2 uni_atk30  .duration 2  .on_hit true .on_miss true .has_description false
+effect: .name "uni_DMG6ATK35_1"  .curio_result_type "positive" .target "performer" .chance 100% .buff_ids uni_dmg6_1 uni_dmg6_2 uni_atk35  .duration 2  .on_hit true .on_miss true .has_description false
+effect: .name "uni_DMG7ATK40_1"  .curio_result_type "positive" .target "performer" .chance 100% .buff_ids uni_dmg7_1 uni_dmg7_2 uni_atk40  .duration 2  .on_hit true .on_miss true .has_description false
 
-effect: .name "@uni_DMG1ATK10_1"  .curio_result_type "positive" .target "target" .chance 100% .buff_ids uni_dmg1_1 uni_dmg1_2 uni_atk10  .duration 2  .on_hit true .on_miss true .has_description false  
-effect: .name "@uni_DMG1ATK12_1"  .curio_result_type "positive" .target "target" .chance 100% .buff_ids uni_dmg1_1 uni_dmg1_2 uni_atk12  .duration 2  .on_hit true .on_miss true .has_description false  
-effect: .name "@uni_DMG2ATK15_1"  .curio_result_type "positive" .target "target" .chance 100% .buff_ids uni_dmg2_1 uni_dmg2_2 uni_atk15  .duration 2  .on_hit true .on_miss true .has_description false  
-effect: .name "@uni_DMG2ATK17_1"  .curio_result_type "positive" .target "target" .chance 100% .buff_ids uni_dmg2_1 uni_dmg2_2 uni_atk17  .duration 2  .on_hit true .on_miss true .has_description false  
+effect: .name "@uni_DMG1ATK10_1"  .curio_result_type "positive" .target "target" .chance 100% .buff_ids uni_dmg1_1 uni_dmg1_2 uni_atk10  .duration 2  .on_hit true .on_miss true .has_description false
+effect: .name "@uni_DMG1ATK12_1"  .curio_result_type "positive" .target "target" .chance 100% .buff_ids uni_dmg1_1 uni_dmg1_2 uni_atk12  .duration 2  .on_hit true .on_miss true .has_description false
+effect: .name "@uni_DMG2ATK15_1"  .curio_result_type "positive" .target "target" .chance 100% .buff_ids uni_dmg2_1 uni_dmg2_2 uni_atk15  .duration 2  .on_hit true .on_miss true .has_description false
+effect: .name "@uni_DMG2ATK17_1"  .curio_result_type "positive" .target "target" .chance 100% .buff_ids uni_dmg2_1 uni_dmg2_2 uni_atk17  .duration 2  .on_hit true .on_miss true .has_description false
 
 
 
@@ -330,8 +330,8 @@ effect: .name "unicorn_skill_tooltip_5_2" .chance 100% .target "performer" .buff
 effect: .name "unicorn_skill_tooltip_5_3" .chance 100% .target "performer" .buff_ids "unicorn_skill_tooltip_5_3" .on_hit true .on_miss true  .apply_once true .has_description false
 effect: .name "unicorn_skill_tooltip_5_4" .chance 100% .target "performer" .buff_ids "unicorn_skill_tooltip_5_4" .on_hit true .on_miss true .skill_instant true  .apply_once true .has_description true
 
-effect: .name "uni_health_dmg10"  .curio_result_type "positive" .target "performer"  .health_damage 10 .on_hit true .on_miss true .has_description false 
-effect: .name "uni_def15_crit30_1combat"  .curio_result_type "positive" .target "performer"   .buff_ids uni_def15_1combat uni_crit30_1combat .on_hit true .on_miss true .has_description false 
+effect: .name "uni_health_dmg10"  .curio_result_type "positive" .target "performer"  .health_damage 10 .on_hit true .on_miss true .has_description false
+effect: .name "uni_def15_crit30_1combat"  .curio_result_type "positive" .target "performer"   .buff_ids uni_def15_1combat uni_crit30_1combat .on_hit true .on_miss true .has_description false
 
 
 //护理时间
@@ -364,7 +364,7 @@ effect: .name "uni_HealPup300_HealAdowm80_hplow40_3"  .curio_result_type "positi
 effect: .name "uni_DOTres40_5"  .curio_result_type "positive" .target "performer_group" .chance 100% .buff_ids uni_bleedres40 uni_poisonres40 .duration 5  .on_hit true .on_miss true .apply_once true .has_description false
 
 effect: .name "uni_HealPup300"  .curio_result_type "positive" .target "performer" .chance 100% .buff_ids uni_HealPup300 .skill_instant true  .on_hit true .on_miss true .apply_once true .has_description false
-effect: .name "uni_DOTcure"  .target "performer_group" .chance 100% .cure 1   .on_hit true .on_miss false .has_description false 
+effect: .name "uni_DOTcure"  .target "performer_group" .chance 100% .cure 1   .on_hit true .on_miss false .has_description false
 
 effect: .name "uni_Heal1_1" .target "performer_group" .chance 100%  .heal 1 .on_hit true .on_miss true .apply_once true
 effect: .name "uni_Heal2_2" .target "performer_group" .chance 100%  .heal 2 .on_hit true .on_miss true .apply_once true
@@ -383,7 +383,7 @@ effect: .name "uni_DMG12DMGrec6ATK5_1"  .curio_result_type "positive" .target "p
 effect: .name "uni_DMG20DMGrec10ATK10_1"  .curio_result_type "positive" .target "performer_group" .chance 100% .buff_ids uni_dmg20_c_1 uni_dmg20_c_2 uni_DMGrec10 uni_atk10  .buff_source_type bsrc_town_event   .on_hit true .on_miss true .has_description false .apply_once true
 
 
-effect: .name "uni_turn_1_100"  .curio_result_type "positive" .target "performer" .chance 100% .initiative_change 1  .apply_once true   .on_hit true .on_miss true .has_description true 
+effect: .name "uni_turn_1_100"  .curio_result_type "positive" .target "performer" .chance 100% .initiative_change 1  .apply_once true   .on_hit true .on_miss true .has_description true
 
 
 //制空权 buff描述
@@ -455,7 +455,7 @@ effect: .name "unicorn_Trinket_stealth_15" .target "performer" .stealth 1 .durat
 //饰品套装
 
 //套装1
-effect: .name "unicorn_Trinket_bleed4_1" .target "performer" .chance 10000% .summon_count 1 .summon_can_spawn_loot false .summon_monsters unicorn_bleed4_A .summon_chances 1.0 .summon_ranks 4 .summon_does_roll_initiatives 1 .summon_rank_is_previous_monster_class false .summon_limits 1 .on_hit true .on_miss true .apply_once true .queue false .has_description false 
+effect: .name "unicorn_Trinket_bleed4_1" .target "performer" .chance 10000% .summon_count 1 .summon_can_spawn_loot false .summon_monsters unicorn_bleed4_A .summon_chances 1.0 .summon_ranks 4 .summon_does_roll_initiatives 1 .summon_rank_is_previous_monster_class false .summon_limits 1 .on_hit true .on_miss true .apply_once true .queue false .has_description false
 
 effect: .name "unicorn_Tri_bleed_deb10000" .target "performer" .buff_ids "uni_Tri_bleed10000" "uni_Tri_debuff10000" .skill_instant true .on_hit true .on_miss false .queue false .apply_once false .has_description false
 effect: .name "unicorn_Tri_bleed4_5" .target "target" .dotBleed 4 .duration 5 .chance -9835% .on_hit true .on_miss false .queue false .apply_once false .has_description false
@@ -465,7 +465,7 @@ effect: .name "unicorn_Tri_bleed_deb10000n" .target "performer" .buff_ids "uni_T
 effect: .name "unicorn_Trinket_bleed4_2"  .target "target_group" .chance 20000% .kill_enemy_types unicorn_type_bleed .on_hit true .on_miss true .queue true .has_description false
 
 //套装3
-effect: .name "unicorn_Trinket_heal_1" .target "performer" .chance 10000% .summon_count 1 .summon_can_spawn_loot false .summon_monsters unicorn_healB1_A .summon_chances 1.0 .summon_ranks 4 .summon_does_roll_initiatives 1 .summon_rank_is_previous_monster_class false .summon_limits 1 .on_hit true .on_miss true .apply_once true .queue false .has_description false 
+effect: .name "unicorn_Trinket_heal_1" .target "performer" .chance 10000% .summon_count 1 .summon_can_spawn_loot false .summon_monsters unicorn_healB1_A .summon_chances 1.0 .summon_ranks 4 .summon_does_roll_initiatives 1 .summon_rank_is_previous_monster_class false .summon_limits 1 .on_hit true .on_miss true .apply_once true .queue false .has_description false
 
 effect: .name "unicorn_debuff10000B1" .spawn_target_actor_base_class_id unicorn .target "target" .swap_source_and_target true .chance -5000% .buff_ids "uni_Tri_debuff10000B1" .duration 2 .on_hit true .on_miss false .queue false .apply_once true .has_description false
 effect: .name "unicorn_Trinket_resHeal15" .spawn_target_actor_base_class_id unicorn .target "target_group" .buff_ids "uni_Tri_heal15" .duration 4  .chance -5000% .on_hit true .on_miss false .queue false .apply_once true .has_description false

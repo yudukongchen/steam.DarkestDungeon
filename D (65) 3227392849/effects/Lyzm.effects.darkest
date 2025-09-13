@@ -1,25 +1,25 @@
-// ¹â»ÔÆïÊ¿-±ÓÓÓ-ÊØ»¤¶ÓÓÑ
+// ï¿½ï¿½ï¿½ï¿½ï¿½Ê¿-ï¿½ï¿½ï¿½ï¿½-ï¿½Ø»ï¿½ï¿½ï¿½ï¿½ï¿½
 effect: .name "biyou" .target"performer_group_other" .chance 100% .curio_result_type "positive" .guard 1.on_hit true  .on_miss true .duration 3.queue true
 
 effect: .name "biyou_qc" .target"performer_group_other" .chance 100% .curio_result_type "positive" .clearguarding 1.clearguarded 1.on_hit true .on_miss true .has_description false .queue false
 
-// target"target"  ¶ÔÄ¿±ê     target"target_group"  ¶ÔÄ¿±êÍÅÌå   target"performer"   ¶Ô×Ô¼º      target"performer_group"  ¶Ô×Ô¼ºÍÅÌå     target"performer_group_other"  ÆäËû¶ÓÓÑ
+// target"target"  ï¿½ï¿½Ä¿ï¿½ï¿½     target"target_group"  ï¿½ï¿½Ä¿ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½   target"performer"   ï¿½ï¿½ï¿½Ô¼ï¿½      target"performer_group"  ï¿½ï¿½ï¿½Ô¼ï¿½ï¿½ï¿½ï¿½ï¿½     target"performer_group_other"  ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 
-//¹â»ÔÆïÊ¿-¼Ó·ÀÓù
+//ï¿½ï¿½ï¿½ï¿½ï¿½Ê¿-ï¿½Ó·ï¿½ï¿½ï¿½
 effect: .name "lyzm Bulwark -1" .target "performer" .curio_result_type "positive" .chance 100% .duration 3 .combat_stat_buff 1 .protection_rating_add 10%	.on_hit true .on_miss true .queue true
 effect: .name "lyzm Bulwark -2" .target "performer" .curio_result_type "positive" .chance 100% .duration 3 .combat_stat_buff 1 .protection_rating_add 15%	.on_hit true .on_miss true .queue true
 effect: .name "lyzm Bulwark -3" .target "performer" .curio_result_type "positive" .chance 100% .duration 3 .combat_stat_buff 1 .protection_rating_add 18%	.on_hit true .on_miss true .queue true
 effect: .name "lyzm Bulwark -4" .target "performer" .curio_result_type "positive" .chance 100% .duration 3 .combat_stat_buff 1 .protection_rating_add 21%	.on_hit true .on_miss true .queue true
 effect: .name "lyzm Bulwark -5" .target "performer" .curio_result_type "positive" .chance 100% .duration 3 .combat_stat_buff 1 .protection_rating_add 25%	.on_hit true .on_miss true .queue true
 
-//¹â»ÔÆïÊ¿--ÍÅÌå¼õÑ¹
+//ï¿½ï¿½ï¿½ï¿½ï¿½Ê¿--ï¿½ï¿½ï¿½ï¿½ï¿½Ñ¹
 effect: .name "T-lyzm HealStress -3" .target "performer_group" .curio_result_type "positive" .chance 100% .healstress 3		.on_hit true .on_miss false .queue true
 effect: .name "T-lyzm HealStress -5" .target "performer_group" .curio_result_type "positive" .chance 100% .healstress 5		.on_hit true .on_miss false .queue true
 effect: .name "T-lyzm HealStress -7" .target "performer_group" .curio_result_type "positive" .chance 100% .healstress 7		.on_hit true .on_miss false .queue true
 effect: .name "T-lyzm HealStress -9" .target "performer_group" .curio_result_type "positive" .chance 100% .healstress 9		.on_hit true .on_miss false .queue true
 effect: .name "T-lyzm HealStress -10" .target "performer_group" .curio_result_type "positive" .chance 100% .healstress 10		.on_hit true .on_miss false .queue true
 
-//¹â»ÔÆïÊ¿--µ¥ÈË¼õÑ¹
+//ï¿½ï¿½ï¿½ï¿½ï¿½Ê¿--ï¿½ï¿½ï¿½Ë¼ï¿½Ñ¹
 effect: .name "lyzm HealStress -7" .target "target" .curio_result_type "positive" .chance 100%  .healstress 7	.on_hit true .on_miss false .queue true
 effect: .name "lyzm HealStress -9" .target "target" .curio_result_type "positive" .chance 100%  .healstress 9	.on_hit true .on_miss false .queue true
 effect: .name "lyzm HealStress -11" .target "target" .curio_result_type "positive" .chance 100% .healstress 11	.on_hit true .on_miss false .queue true
@@ -28,14 +28,14 @@ effect: .name "lyzm HealStress -16" .target "target" .curio_result_type "positiv
 
 effect: .name "lyzm HealStress -4" .target "target" .curio_result_type "positive" .chance 100% .healstress 4.on_hit true .on_miss false .queue true
 
-//¹â»ÔÆïÊ¿-¼ÓÉËº¦ºÍ±©»÷
+//ï¿½ï¿½ï¿½ï¿½ï¿½Ê¿-ï¿½ï¿½ï¿½Ëºï¿½ï¿½Í±ï¿½ï¿½ï¿½
 effect: .name " Damage -1".target "target" .chance 100%	.curio_result_type "positive"  .duration 3 .combat_stat_buff 1 .damage_low_multiply 10%  .damage_high_multiply 10% .combat_stat_buff 1 .crit_chance_add 6%	 .on_hit true .on_miss false.queue true
 effect: .name " Damage -2".target "target" .chance 100%	.curio_result_type "positive"  .duration 3 .combat_stat_buff 1 .damage_low_multiply 12%  .damage_high_multiply 12% .combat_stat_buff 1 .crit_chance_add 7%	 .on_hit true .on_miss false.queue true
 effect: .name " Damage -3".target "target" .chance 100%	.curio_result_type "positive"  .duration 3 .combat_stat_buff 1 .damage_low_multiply 15%  .damage_high_multiply 15% .combat_stat_buff 1 .crit_chance_add 8%	 .on_hit true .on_miss false.queue true
 effect: .name " Damage -4".target "target" .chance 100%	.curio_result_type "positive"  .duration 3 .combat_stat_buff 1 .damage_low_multiply 18%  .damage_high_multiply 18% .combat_stat_buff 1 .crit_chance_add 9%	 .on_hit true .on_miss false.queue true
 effect: .name " Damage -5".target "target" .chance 100%	.curio_result_type "positive"  .duration 3 .combat_stat_buff 1 .damage_low_multiply 20%  .damage_high_multiply 20% .combat_stat_buff 1 .crit_chance_add 10%	 .on_hit true .on_miss false.queue true
 
-//¹â»ÔÆïÊ¿-´Ý¿ÝÀ­Ðà-¶Ô¡¢Ñ£ÔÎµÍÉúÃüÖµ¡¢±»±ê¼ÇÄ¿±ê¡¢±©»÷ÐÞÕý¼Ó50%
+//ï¿½ï¿½ï¿½ï¿½ï¿½Ê¿-ï¿½Ý¿ï¿½ï¿½ï¿½ï¿½ï¿½-ï¿½Ô¡ï¿½Ñ£ï¿½Îµï¿½ï¿½ï¿½ï¿½ï¿½Öµï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ä¿ï¿½ê¡¢ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½50%
 effect: .name "chuikulaxiu" .target "target" .curio_result_type "positive" .chance 100% .duration 1.buff_ids chuikulaxiu-1  chuikulaxiu-2  chuikulaxiu-3  .on_hit true .on_miss false .can_apply_on_death true
 
 effect: .name "chuikulaxiu 1"	.target "performer" .chance 100%	.curio_result_type "positive" .keyStatus "stunned"	.combat_stat_buff 1	.crit_chance_add 25%	.on_hit true .on_miss false
@@ -50,58 +50,58 @@ effect: .name "chuikulaxiu tag3"	.target "performer" .chance 100%	.curio_result_
 effect: .name "chuikulaxiu tag4"	.target "performer" .chance 100%	.curio_result_type "positive" .keyStatus "tagged"	.combat_stat_buff 1	.crit_chance_add 40%	.on_hit true .on_miss false
 effect: .name "chuikulaxiu tag5"	.target "performer" .chance 100%	.curio_result_type "positive" .keyStatus "tagged"	.combat_stat_buff 1	.crit_chance_add 50%	.on_hit true .on_miss false
 
-//¹â»ÔÆïÊ¿-»÷ÍË3
+//ï¿½ï¿½ï¿½ï¿½ï¿½Ê¿-ï¿½ï¿½ï¿½ï¿½3
 effect: .name "qifei" .target "target" .push 3 .chance 100% .on_hit true .on_miss false .can_apply_on_death true
 
-//¹â»ÔÆïÊ¿-ÁÒÈÕ
+//ï¿½ï¿½ï¿½ï¿½ï¿½Ê¿-ï¿½ï¿½ï¿½ï¿½
 effect: .name "lieri" .target "target" .curio_result_type "negative" .chance 100% .duration 3.buff_ids lieri-1  lieri-2  lieri-3 .on_hit true .on_miss false.queue true              .has_description false
 
 
-//¹â»ÔÆïÊ¿-¸ÖÌúÁÒÑô×ÔÉí¸ºÃæ
+//ï¿½ï¿½ï¿½ï¿½ï¿½Ê¿-ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 effect: .name "andan" .target"performer" .curio_result_type "negative" .chance 100%.buff_ids andan1  .on_hit true .on_miss false.apply_once true                                    .has_description false
 
-//¹â»ÔÆïÊ¿-¸ÖÌúÁÒÑô×ÔÉíÕýÃæ
+//ï¿½ï¿½ï¿½ï¿½ï¿½Ê¿-ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 effect: .name "jidang" .target"performer" .curio_result_type "positive" .chance 100% .buff_ids  jidang2 jidangL  jidangH  .on_hit true .on_miss false .queue true.apply_once true   .has_description false
 
-//¹â»ÔÆïÊ¿-¸ÖÌúÁÒÑô×ÔÉíÕýÃæ2
+//ï¿½ï¿½ï¿½ï¿½ï¿½Ê¿-ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½2
 effect: .name "jidang2" .target"performer" .curio_result_type "positive" .chance 100% .buff_ids  jidang3  .on_hit true .on_miss false .queue true.apply_once true                   .has_description true
 
 
 
-//¹â»ÔÆïÊ¿-ÈÕ•N
+//ï¿½ï¿½ï¿½ï¿½ï¿½Ê¿-ï¿½Õ•N
 effect: .name "risheng" .target "target" .curio_result_type "positive" .chance 100% .duration 3.buff_ids risheng-2  risheng-1 .on_hit true .on_miss false.queue true                .has_description false
 
-//¹â»ÔÆïÊ¿-±©»÷»ñµÃÈÕ•N
+//ï¿½ï¿½ï¿½ï¿½ï¿½Ê¿-ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Õ•N
 effect: .name "on_crit_risheng" .target "performer" .curio_result_type "positive" .chance 100% .duration 2.buff_ids risheng-2  risheng-1 .on_hit true .on_miss false.queue true                .has_description false
 
-//¹â»ÔÆïÊ¿-·´»÷
+//ï¿½ï¿½ï¿½ï¿½ï¿½Ê¿-ï¿½ï¿½ï¿½ï¿½
 effect: .name "fanji" .target "target" .chance 100% .riposte 1 .on_hit true .on_miss false .can_apply_on_death true
 
-//¹â»ÔÆïÊ¿-¼õ¾«×¼¼õÉÁ±Ü
+//ï¿½ï¿½ï¿½ï¿½ï¿½Ê¿-ï¿½ï¿½ï¿½ï¿½×¼ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 effect: .name "jingzun-shanbi-5" .target "target" .curio_result_type "positive" .chance 100% .duration 3.combat_stat_buff 1 .defense_rating_add -5%.combat_stat_buff 1 .attack_rating_add -5% .on_hit true .on_miss false .queue true
 
-//¶ñÄõ·Ù»¯Ö®íø£¬Ô½É±Ô½Ç¿£¬ÉËº¦
-effect: .name "ENieFanHuaZhiMou-Kill" .chance 100% .target "performer" .buff_ids "ENieFanHuaZhiMou-L" "ENieFanHuaZhiMou-H".duration 1 .duration_type quest_end .on_miss false .on_hit true .has_description false  .buff_source_type bsrc_item 
+//ï¿½ï¿½ï¿½ï¿½ï¿½Ù»ï¿½Ö®ï¿½ï¿½ï¿½ï¿½Ô½É±Ô½Ç¿ï¿½ï¿½ï¿½Ëºï¿½
+effect: .name "ENieFanHuaZhiMou-Kill" .chance 100% .target "performer" .buff_ids "ENieFanHuaZhiMou-L" "ENieFanHuaZhiMou-H".duration 1 .duration_type quest_end .on_miss false .on_hit true .has_description false  .buff_source_type bsrc_item
 
-//ÃÔã¯·Ù½ýÖ®ÐÄ£¬Ô½É±Ô½Ç¿£¬¼õÉË
+//ï¿½ï¿½ã¯·Ù½ï¿½Ö®ï¿½Ä£ï¿½Ô½É±Ô½Ç¿ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 effect: .name "MiWangFenJinZhiXing-Kill" .chance 100% .target "performer" .buff_ids "MiWangFenJinZhiXing-2"  .duration 1 .duration_type quest_end .on_miss false .on_hit true .has_description false .buff_source_type bsrc_item
 
-//Á÷¹â¼¤±Ã£¬Ô½Õ½Ô½Ç¿£¬±©»÷ËÙ¶È´©¼×£¬¼õ·ÀÓù
-effect: .name "LiuGuangJiBengJiaJing-MZ" .chance 100% .target "performer" .buff_ids "LiuGuangJiBengJiaJing-1""LiuGuangJiBengJiaJing-2""LiuGuangJiBengJiaJing-3" .duration 1 .duration_type combat_end .on_miss false .on_hit true .has_description false .apply_once true .buff_source_type bsrc_item 
+//ï¿½ï¿½ï¿½â¼¤ï¿½Ã£ï¿½Ô½Õ½Ô½Ç¿ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ù¶È´ï¿½ï¿½×£ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
+effect: .name "LiuGuangJiBengJiaJing-MZ" .chance 100% .target "performer" .buff_ids "LiuGuangJiBengJiaJing-1""LiuGuangJiBengJiaJing-2""LiuGuangJiBengJiaJing-3" .duration 1 .duration_type combat_end .on_miss false .on_hit true .has_description false .apply_once true .buff_source_type bsrc_item
 
 
-//ÃÜ½£-µÆÏÂºÚ£¬»÷É±ÒþÉí£¬»Ø¸´£¬
+//ï¿½Ü½ï¿½-ï¿½ï¿½ï¿½ÂºÚ£ï¿½ï¿½ï¿½É±ï¿½ï¿½ï¿½ï¿½ï¿½Ø¸ï¿½ï¿½ï¿½
 effect: .name "MiJian-Kill" .chance 100% .target "performer" .duration 2  .stealth 1 .heal_percent 0.1  .on_miss false .on_hit true .has_description false.queue false
 
-//ÕÛÄ¥ÃÀµÂ
+//ï¿½ï¿½Ä¥ï¿½ï¿½ï¿½ï¿½
 effect: .name "LieRiZhuoXin-zm-speder" .target "target"                .curio_result_type "positive" .chance 100% .duration 2. buff_ids  "LieRiZhuoXin-zm-ef-sp"    .on_hit true .on_miss false .queue true
 effect: .name "LieRiZhuoXin-zm-yali-5"   .target "target"                .curio_result_type "negative" .chance 100% .stress 5	                                        .on_hit true .on_miss false	.queue true
-effect: .name "LieRiZhuoXin-zm-jian-yali-4"     .target "target"       .curio_result_type "positive" .chance 100%.healstress 4	                                    .on_hit true .on_miss false .queue true .apply_once true 
-effect: .name "LieRiZhuoXin-zm-jian-yali-20"    .target "target"       .curio_result_type "positive" .chance 100%.healstress 20	                                    .on_hit true .on_miss false .queue true .apply_once true 
-effect: .name "LieRiZhuoXin-zm-jian-yali-10"    .target "target"       .curio_result_type "positive" .chance 100%.healstress 10	                                    .on_hit true .on_miss false .queue true .apply_once true 
-effect: .name "LieRiZhuoXin-zm-yuhe-3"          .target "target"       .curio_result_type "positive" .chance 100%..dotHpHeal 3	 .duration 3                        .on_hit true .on_miss false .queue true .apply_once true 
+effect: .name "LieRiZhuoXin-zm-jian-yali-4"     .target "target"       .curio_result_type "positive" .chance 100%.healstress 4	                                    .on_hit true .on_miss false .queue true .apply_once true
+effect: .name "LieRiZhuoXin-zm-jian-yali-20"    .target "target"       .curio_result_type "positive" .chance 100%.healstress 20	                                    .on_hit true .on_miss false .queue true .apply_once true
+effect: .name "LieRiZhuoXin-zm-jian-yali-10"    .target "target"       .curio_result_type "positive" .chance 100%.healstress 10	                                    .on_hit true .on_miss false .queue true .apply_once true
+effect: .name "LieRiZhuoXin-zm-yuhe-3"          .target "target"       .curio_result_type "positive" .chance 100%..dotHpHeal 3	 .duration 3                        .on_hit true .on_miss false .queue true .apply_once true
 
-//»ñµÃ¹Öñ±
+//ï¿½ï¿½Ã¹ï¿½ï¿½
 effect: .name "LRZM_quirk_recall_quirks_LieRiZhuoXin"     .target "performer"   .chance 100% .disease  "LieRiZhuoXin"   .on_hit true .on_miss true .has_description false
 effect: .name "LRZM_quirk_recall_quirks_KongRiZheng"      .target "performer"   .chance 90%.tag 1 .disease  "KongRiZheng"    .on_hit true .on_miss true .has_description false
 effect: .name "LRZM_quirk_recall_quirks_LieYangZhiMou"    .target "performer"   .chance 22% .disease  "LieYangZhiMou"  .on_hit true .on_miss true .has_description false
@@ -110,22 +110,22 @@ effect: .name "LRZM_quirk_recall_quirks_JingShenLiuLi"    .target "performer"   
 effect: .name "LRZM_quirk_recall_quirks_MoLuNiNan"        .target "performer"   .chance 30% .disease  "MoLuNiNan"      .on_hit true .on_miss true .has_description false
 effect: .name "LRZM_quirk_recall_quirks_JinSeLiMing"      .target "performer"   .chance 22% .disease  "JinSeLiMing"    .on_hit true .on_miss true .has_description false
 
-//ËÀÍöÌØÐ§-¶ÓÓÑ·½
+//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ð§-ï¿½ï¿½ï¿½Ñ·ï¿½
 effect: .name "liulihuancai-1" .target "performer_group" .curio_result_type "positive" .chance 100% .duration 1.healstress 100 .on_hit true .on_miss true
-//ËÀÍöÌØÐ§-µÐÈË·½
+//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ð§-ï¿½ï¿½ï¿½Ë·ï¿½
 effect: .name "liulihuancai-2" .target "target_group"          .curio_result_type "negative" .chance 100% .duration 1.stun 2         .on_hit true .on_miss true
 
 
-//×Ô¶¨ÒåÎÄ±¾--Ê§°ÜÁË£¬ÎÞ·¨×Ô¶¨ÒåÏÔÊ¾ÊÇÔöÒæ»¹ÊÇ¼õÒæ£¬È«×Ô¶¨ÒåÌ«Âé·³Ð´ÁË¡£¡£¡£¡£¡£-----ÓÖ³ÉÁË£¬ÕÛµþÏÔÊ¾Ð§¹û£¬ÓÎÏ·×Ô¶¯¼òÐ´£¬ÎÒÕæË§
+//ï¿½Ô¶ï¿½ï¿½ï¿½ï¿½Ä±ï¿½--Ê§ï¿½ï¿½ï¿½Ë£ï¿½ï¿½Þ·ï¿½ï¿½Ô¶ï¿½ï¿½ï¿½ï¿½ï¿½Ê¾ï¿½ï¿½ï¿½ï¿½ï¿½æ»¹ï¿½Ç¼ï¿½ï¿½æ£¬È«ï¿½Ô¶ï¿½ï¿½ï¿½Ì«ï¿½é·³Ð´ï¿½Ë¡ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½-----ï¿½Ö³ï¿½ï¿½Ë£ï¿½ï¿½Ûµï¿½ï¿½ï¿½Ê¾Ð§ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ï·ï¿½Ô¶ï¿½ï¿½ï¿½Ð´ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ë§
 
-//ÈÕ•N
-effect: .name "risheng-tooltips" .target "target" .curio_result_type "positive" .chance 100% .duration 1.buff_ids Skill_Buff_risheng_Tooltip .on_hit false .on_miss false .queue true    .has_description true
+//ï¿½Õ•N
+effect: .name "risheng-tooltips" .target "target" .curio_result_type "positive" .chance 100% .duration 1.buff_ids Skill_Buff_risheng_Tooltip .on_hit true .on_miss false .queue true    .has_description true
 
-//¹â»ÔÆïÊ¿-ÁÒÈÕ
-effect: .name "lieri-tooltips" .target "target" .curio_result_type "negative" .chance 100% .duration 1.buff_ids Skill_Buff_lieri_Tooltip .on_hit false .on_miss false.queue true         .has_description true
+//ï¿½ï¿½ï¿½ï¿½ï¿½Ê¿-ï¿½ï¿½ï¿½ï¿½
+effect: .name "lieri-tooltips" .target "target" .curio_result_type "negative" .chance 100% .duration 1.buff_ids Skill_Buff_lieri_Tooltip .on_hit true .on_miss false.queue true         .has_description true
 
-//¹â»ÔÆïÊ¿-¸ÖÌúÁÒÑô×ÔÉí¸ºÃæ
-effect: .name "andan-tooltips" .target"performer" .curio_result_type "negative" .chance 100%.duration 1.buff_ids  Skill_andan_Tooltip .on_hit false .on_miss false.apply_once true                  .has_description true
+//ï¿½ï¿½ï¿½ï¿½ï¿½Ê¿-ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
+effect: .name "andan-tooltips" .target"performer" .curio_result_type "negative" .chance 100%.duration 1.buff_ids  Skill_andan_Tooltip .on_hit true .on_miss false.apply_once true                  .has_description true
 
-//¹â»ÔÆïÊ¿-¸ÖÌúÁÒÑô×ÔÉíÕýÃæ
-effect: .name "jidang-tooltips" .target"performer" .curio_result_type "positive" .chance 100%.duration 1 .buff_ids  Skill_jidang_Tooltip .on_hit false .on_miss false .queue true.apply_once true   .has_description true
+//ï¿½ï¿½ï¿½ï¿½ï¿½Ê¿-ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
+effect: .name "jidang-tooltips" .target"performer" .curio_result_type "positive" .chance 100%.duration 1 .buff_ids  Skill_jidang_Tooltip .on_hit true .on_miss false .queue true.apply_once true   .has_description true

@@ -8,8 +8,8 @@ effect: .name "N_CSD" .target "performer" .chance 100% .clear_debuff 1 .on_hit t
 effect: .name "N_CSS" .target "performer" .chance 100% .unstun 1 .on_hit true .apply_once true .on_miss true .has_description false
 effect: .name "N_C999" .target "performer" .curio_result_type "positive" .chance 100% .buff_ids Nikesi_SPD999 .duration 1 .on_hit true .on_miss true .apply_once true .has_description true .queue true
 
-effect: .name "Nikesi Bleed CD" .target "performer" .curio_result_type "negative" .chance 0%  .dotBleed 1 .duration 1 .on_hit false .on_miss false .can_apply_on_death true .has_description false
-effect: .name "Nikesi Dis Bleed" .target "performer" .chance 100% .buff_ids "Nikesi_DisBleed" .apply_once true .on_hit true .on_miss true .duration 5 .has_description false 
+effect: .name "Nikesi Bleed CD" .target "performer" .curio_result_type "negative" .chance 0%  .dotBleed 1 .duration 1 .on_hit true .on_miss false .can_apply_on_death true .has_description false
+effect: .name "Nikesi Dis Bleed" .target "performer" .chance 100% .buff_ids "Nikesi_DisBleed" .apply_once true .on_hit true .on_miss true .duration 5 .has_description false
 
 effect: .name "Nikesi SpawnBuff 1" .target "performer" .curio_result_type "positive" .chance 100% .buff_ids Nikesi_DMGRecRanged .duration 1 .buff_duration_type combat_end .on_hit true .on_miss true .queue true
 
@@ -267,7 +267,7 @@ effect: .name "NightAlpha Stealth 1"  .target "performer" .curio_result_type "po
 effect: .name "NightAlpha Hpdotheal 1" .target "performer_group" .chance 100% .dotHpHeal 1 .duration 2 .on_hit true .apply_once true .on_miss true .has_description false
 effect: .name "NightAlpha Stressheal 1" .target "performer_group"  .chance 100% .healstress 2 .on_hit true .on_miss true .apply_once true .has_description false
 
-effect: .name "NightAlpha Transfer Blight" .target "target" .curio_result_type "positive" .chance 100% .steal_buff_stat_type hp_dot_poison .swap_source_and_target true .on_hit true .on_miss false .queue true .has_description false 
+effect: .name "NightAlpha Transfer Blight" .target "target" .curio_result_type "positive" .chance 100% .steal_buff_stat_type hp_dot_poison .swap_source_and_target true .on_hit true .on_miss false .queue true .has_description false
 effect: .name "NightAlpha Transfer Bleed" .target "target" .curio_result_type "positive" .chance 100% .steal_buff_stat_type hp_dot_bleed .swap_source_and_target true .on_hit true .on_miss false .queue true .has_description false
 effect: .name "NightAlpha Tag Target" .target "target" .curio_result_type "negative" .chance 100% .tag 1 .duration 3 .on_hit true .on_miss false .has_description false
 
@@ -283,7 +283,7 @@ effect: .name "NightAlpha Turn Target 15" .target "target" .chance 15% .initiati
 effect: .name "NightAlpha 15 DMG Rec" .target "target" .curio_result_type "negative" .chance 160% .buff_ids "NightAlpha_DMGRec15" .on_hit true .on_miss false .duration 3 .has_description true
 effect: .name "NightAlpha 15 DMG" .target "target" .curio_result_type "positive" .chance 100% .buff_ids "DMGH15" "DMGL15" .on_hit true .on_miss false .duration 3 .has_description true
 
-effect: .name "NightAlpha Space" .target "performer" .curio_result_type "positive" .chance 100% .buff_ids "NightAlpha_DMGH5" "NightAlpha_DMGL5" .on_hit false .on_miss false .duration 1 .has_description false
+effect: .name "NightAlpha Space" .target "performer" .curio_result_type "positive" .chance 100% .buff_ids "NightAlpha_DMGH5" "NightAlpha_DMGL5" .on_hit true .on_miss false .duration 1 .has_description false
 
 effect: .name "NightAlpha healgroup 1" .target "performer_group" .chance 100% .heal 1 .on_hit true .on_miss false .apply_once false .has_description true
 effect: .name "NightAlpha Self Stressheal 5" .target "performer"  .chance 100% .healstress 5 .on_hit true .on_miss false .apply_once true .has_description true

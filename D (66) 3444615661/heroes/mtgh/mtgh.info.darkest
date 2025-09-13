@@ -13,125 +13,125 @@ armour: .name "mtgh_armour_2" .def 20% .prot 0 .hp 30 .spd 0 .upgradeRequirement
 armour: .name "mtgh_armour_3" .def 25% .prot 0 .hp 35 .spd 0 .upgradeRequirementCode 2
 armour: .name "mtgh_armour_4" .def 30% .prot 0 .hp 40 .spd 0 .upgradeRequirementCode 3
 
-//  ´ã¾«¶á´ä   mtgh_cjdc
-combat_skill: .id "mtgh_cjdc" .level 0 .type "ranged" .atk 90%  .dmg -85% .crit 2% .launch 43 .target 1234 .is_crit_valid True  .effect "skill_cjdc_ef_yh_1""beidong_sx_3" "beidong_tooltip_sx_3""skill_cjdc_ef_qhzm""mtgh Mode_2"                         "beidong_gm_FangSi".condensed_tooltip_effects_per_line 1.is_continue_turn true.valid_modes moshi_1  	 .required_performer_hp_range 0.10 1
-combat_skill: .id "mtgh_cjdc" .level 0 .effect "beidong_gm_qcst_1_tooltip""beidong_gm_tooltip""beidong_gm_zy_B_jysx""beidong_gm_zy_B""gmB_size0_zh""beidong_gm_jy_B""beidong_gm_qcst_1".valid_modes moshi_1.is_continue_turn true
+//  ï¿½ã¾«ï¿½ï¿½ï¿½   mtgh_cjdc
+combat_skill: .id "mtgh_cjdc" .level 0 .type "ranged" .atk 90% .dmg -85% .crit 2% .launch 43 .target 1234 .is_crit_valid True .effect "skill_cjdc_ef_yh_1" "beidong_sx_3" "beidong_tooltip_sx_3" "skill_cjdc_ef_qhzm" "mtgh Mode_2" "beidong_gm_zy_B_jysx" "beidong_gm_zy_B" "beidong_gm_FangSi" .condensed_tooltip_effects_per_line 1 .is_continue_turn true .valid_modes moshi_1 .required_performer_hp_range 0.10 1
+//combat_skill: .id "mtgh_cjdc" .level 0 .effect "beidong_gm_qcst_1_tooltip" "beidong_gm_tooltip" "beidong_gm_zy_B_jysx" "beidong_gm_zy_B" "gmB_size0_zh" "beidong_gm_jy_B" "beidong_gm_qcst_1".valid_modes moshi_1.is_continue_turn true
 
-combat_skill: .id "mtgh_cjdc" .level 1 .type "ranged" .atk 95%  .dmg -80% .crit 3% .launch 43 .target 1234 .is_crit_valid True  .effect "skill_cjdc_ef_yh_2""beidong_sx_4" "beidong_tooltip_sx_4""skill_cjdc_ef_qhzm""mtgh Mode_2"  "skill_jcfy_ef_huifu_1""beidong_gm_FangSi".condensed_tooltip_effects_per_line 1.is_continue_turn true.valid_modes moshi_1  	 .required_performer_hp_range 0.10 1
-combat_skill: .id "mtgh_cjdc" .level 1 .effect "beidong_gm_qcst_1_tooltip""beidong_gm_tooltip""beidong_gm_zy_B_jysx""beidong_gm_zy_B""gmB_size0_zh""beidong_gm_jy_B""beidong_gm_qcst_1".valid_modes moshi_1.is_continue_turn true
+combat_skill: .id "mtgh_cjdc" .level 1 .type "ranged" .atk 95% .dmg -80% .crit 3% .launch 43 .target 1234 .is_crit_valid True .effect "skill_cjdc_ef_yh_2" "beidong_sx_4" "beidong_tooltip_sx_4" "skill_cjdc_ef_qhzm" "mtgh Mode_2" "beidong_gm_zy_B_jysx" "beidong_gm_zy_B" "skill_jcfy_ef_huifu_1" "beidong_gm_FangSi" .condensed_tooltip_effects_per_line 1 .is_continue_turn true.valid_modes moshi_1 .required_performer_hp_range 0.10 1
+//combat_skill: .id "mtgh_cjdc" .level 1 .effect "beidong_gm_qcst_1_tooltip" "beidong_gm_tooltip" "beidong_gm_zy_B_jysx" "beidong_gm_zy_B" "gmB_size0_zh" "beidong_gm_jy_B" "beidong_gm_qcst_1".valid_modes moshi_1.is_continue_turn true
 
-combat_skill: .id "mtgh_cjdc" .level 2 .type "ranged" .atk 100% .dmg -75% .crit 5% .launch 43 .target 1234 .is_crit_valid True  .effect "skill_cjdc_ef_yh_3""beidong_sx_5" "beidong_tooltip_sx_5""skill_cjdc_ef_qhzm""mtgh Mode_2"  "skill_jcfy_ef_huifu_2""beidong_gm_FangSi".condensed_tooltip_effects_per_line 1.is_continue_turn true.valid_modes moshi_1  	 .required_performer_hp_range 0.10 1
-combat_skill: .id "mtgh_cjdc" .level 2 .effect "beidong_gm_qcst_1_tooltip""beidong_gm_tooltip""beidong_gm_zy_B_jysx""beidong_gm_zy_B""gmB_size0_zh""beidong_gm_jy_B""beidong_gm_qcst_1".valid_modes moshi_1.is_continue_turn true
+combat_skill: .id "mtgh_cjdc" .level 2 .type "ranged" .atk 100% .dmg -75% .crit 5% .launch 43 .target 1234 .is_crit_valid True .effect "skill_cjdc_ef_yh_3" "beidong_sx_5" "beidong_tooltip_sx_5" "skill_cjdc_ef_qhzm" "mtgh Mode_2" "beidong_gm_zy_B_jysx" "beidong_gm_zy_B" "skill_jcfy_ef_huifu_2" "beidong_gm_FangSi" .condensed_tooltip_effects_per_line 1 .is_continue_turn true.valid_modes moshi_1 .required_performer_hp_range 0.10 1
+//combat_skill: .id "mtgh_cjdc" .level 2 .effect "beidong_gm_qcst_1_tooltip" "beidong_gm_tooltip" "beidong_gm_zy_B_jysx" "beidong_gm_zy_B" "gmB_size0_zh" "beidong_gm_jy_B" "beidong_gm_qcst_1".valid_modes moshi_1.is_continue_turn true
 
-combat_skill: .id "mtgh_cjdc" .level 3 .type "ranged" .atk 105% .dmg -70% .crit 7% .launch 43 .target 1234 .is_crit_valid True  .effect "skill_cjdc_ef_yh_4""beidong_sx_6" "beidong_tooltip_sx_6""skill_cjdc_ef_qhzm""mtgh Mode_2"  "skill_jcfy_ef_huifu_3""beidong_gm_FangSi".condensed_tooltip_effects_per_line 1.is_continue_turn true.valid_modes moshi_1  	 .required_performer_hp_range 0.10 1
-combat_skill: .id "mtgh_cjdc" .level 3 .effect "beidong_gm_qcst_1_tooltip""beidong_gm_tooltip""beidong_gm_zy_B_jysx""beidong_gm_zy_B""gmB_size0_zh""beidong_gm_jy_B""beidong_gm_qcst_1".valid_modes moshi_1.is_continue_turn true
+combat_skill: .id "mtgh_cjdc" .level 3 .type "ranged" .atk 105% .dmg -70% .crit 7% .launch 43 .target 1234 .is_crit_valid True .effect "skill_cjdc_ef_yh_4" "beidong_sx_6" "beidong_tooltip_sx_6" "skill_cjdc_ef_qhzm" "mtgh Mode_2" "beidong_gm_zy_B_jysx" "beidong_gm_zy_B" "skill_jcfy_ef_huifu_3" "beidong_gm_FangSi" .condensed_tooltip_effects_per_line 1 .is_continue_turn true.valid_modes moshi_1 .required_performer_hp_range 0.10 1
+//combat_skill: .id "mtgh_cjdc" .level 3 .effect "beidong_gm_qcst_1_tooltip" "beidong_gm_tooltip" "beidong_gm_zy_B_jysx" "beidong_gm_zy_B" "gmB_size0_zh" "beidong_gm_jy_B" "beidong_gm_qcst_1".valid_modes moshi_1.is_continue_turn true
 
-combat_skill: .id "mtgh_cjdc" .level 4 .type "ranged" .atk 110% .dmg -65% .crit 9% .launch 43 .target 1234 .is_crit_valid True  .effect "skill_cjdc_ef_yh_5""beidong_sx_7" "beidong_tooltip_sx_7""skill_cjdc_ef_qhzm""mtgh Mode_2"  "skill_jcfy_ef_huifu_4""beidong_gm_FangSi".condensed_tooltip_effects_per_line 1.is_continue_turn true.valid_modes moshi_1  	 .required_performer_hp_range 0.10 1
-combat_skill: .id "mtgh_cjdc" .level 4 .effect "beidong_gm_qcst_1_tooltip""beidong_gm_tooltip""beidong_gm_zy_B_jysx""beidong_gm_zy_B""gmB_size0_zh""beidong_gm_jy_B""beidong_gm_qcst_1".valid_modes moshi_1.is_continue_turn true
+combat_skill: .id "mtgh_cjdc" .level 4 .type "ranged" .atk 110% .dmg -65% .crit 9% .launch 43 .target 1234 .is_crit_valid True .effect "skill_cjdc_ef_yh_5" "beidong_sx_7" "beidong_tooltip_sx_7" "skill_cjdc_ef_qhzm" "mtgh Mode_2" "beidong_gm_zy_B_jysx" "beidong_gm_zy_B" "skill_jcfy_ef_huifu_4" "beidong_gm_FangSi" .condensed_tooltip_effects_per_line 1 .is_continue_turn true.valid_modes moshi_1 .required_performer_hp_range 0.10 1
+//combat_skill: .id "mtgh_cjdc" .level 4 .effect "beidong_gm_qcst_1_tooltip" "beidong_gm_tooltip" "beidong_gm_zy_B_jysx" "beidong_gm_zy_B" "gmB_size0_zh" "beidong_gm_jy_B" "beidong_gm_qcst_1".valid_modes moshi_1.is_continue_turn true
 
 
-//  ¡ª¡ª¾«´ä¸³Óè   mtgh_cjdc_jcfy
-combat_skill: .id "mtgh_cjdc_jcfy" .level 0 .heal 3 6  .launch 1234 .target @1234  .is_crit_valid True  .effect "skill_jcfy_ef_ZY" "mtgh Mode_1""skill_cjdc_paisheng_tooltip_1" .valid_modes moshi_2  .condensed_tooltip_effects_per_line 1
+//  ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ä¸³ï¿½ï¿½   mtgh_cjdc_jcfy
+combat_skill: .id "mtgh_cjdc_jcfy" .level 0 .heal 3 6  .launch 1234 .target @1234  .is_crit_valid True  .effect "skill_jcfy_ef_ZY" "mtgh Mode_1" "skill_cjdc_paisheng_tooltip_1" .valid_modes moshi_2  .condensed_tooltip_effects_per_line 1
 
-//  ¡ª¡ª¾«´ä¼¤·¢  mtgh_cjdc_jcjf
-combat_skill: .id "mtgh_cjdc_jcjf" .level 0 .type "ranged" .launch 1234 .target @1234 .is_crit_valid false .effect "skill_jcjf_ef_xingdong_tooltip""skill_jcjf_ef_xingdong""mtgh Mode_1""skill_jcjf_ef_tool_JiaMiLuan""skill_jcjf_ef_4cd""skill_tooltip_ef_cd_4"                     "skill_cjdc_paisheng_tooltip_1".valid_modes moshi_2  .condensed_tooltip_effects_per_line 1 .self_target_valid false 
-combat_skill: .id "mtgh_cjdc_jcjf" .level 1 .type "ranged" .launch 1234 .target @1234 .is_crit_valid false .effect "skill_jcjf_ef_xingdong_tooltip""skill_jcjf_ef_xingdong""mtgh Mode_1""skill_jcjf_ef_tool_JiaMiLuan""skill_jcjf_ef_3cd""skill_tooltip_ef_cd_3""skill_jcjf_ef_s_s_1""skill_cjdc_paisheng_tooltip_1".valid_modes moshi_2  .condensed_tooltip_effects_per_line 1 .self_target_valid false 
-combat_skill: .id "mtgh_cjdc_jcjf" .level 2 .type "ranged" .launch 1234 .target @1234 .is_crit_valid false .effect "skill_jcjf_ef_xingdong_tooltip""skill_jcjf_ef_xingdong""mtgh Mode_1""skill_jcjf_ef_tool_JiaMiLuan""skill_jcjf_ef_3cd""skill_tooltip_ef_cd_3""skill_jcjf_ef_s_s_2""skill_cjdc_paisheng_tooltip_1".valid_modes moshi_2  .condensed_tooltip_effects_per_line 1 .self_target_valid false 
-combat_skill: .id "mtgh_cjdc_jcjf" .level 3 .type "ranged" .launch 1234 .target @1234 .is_crit_valid false .effect "skill_jcjf_ef_xingdong_tooltip""skill_jcjf_ef_xingdong""mtgh Mode_1""skill_jcjf_ef_tool_JiaMiLuan""skill_jcjf_ef_2cd""skill_tooltip_ef_cd_2""skill_jcjf_ef_s_s_3""skill_cjdc_paisheng_tooltip_1".valid_modes moshi_2  .condensed_tooltip_effects_per_line 1 .self_target_valid false 
-combat_skill: .id "mtgh_cjdc_jcjf" .level 4 .type "ranged" .launch 1234 .target @1234 .is_crit_valid false .effect "skill_jcjf_ef_xingdong_tooltip""skill_jcjf_ef_xingdong""mtgh Mode_1""skill_jcjf_ef_tool_JiaMiLuan""skill_jcjf_ef_2cd""skill_tooltip_ef_cd_2""skill_jcjf_ef_s_s_4""skill_cjdc_paisheng_tooltip_1".valid_modes moshi_2  .condensed_tooltip_effects_per_line 1 .self_target_valid false 
+//  ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ä¼¤ï¿½ï¿½  mtgh_cjdc_jcjf
+combat_skill: .id "mtgh_cjdc_jcjf" .level 0 .type "ranged" .launch 1234 .target @1234 .is_crit_valid false .effect "skill_jcjf_ef_xingdong_tooltip" "skill_jcjf_ef_xingdong" "mtgh Mode_1" "skill_jcjf_ef_tool_JiaMiLuan" "skill_jcjf_ef_4cd" "skill_tooltip_ef_cd_4"                     "skill_cjdc_paisheng_tooltip_1".valid_modes moshi_2  .condensed_tooltip_effects_per_line 1 .self_target_valid false
+combat_skill: .id "mtgh_cjdc_jcjf" .level 1 .type "ranged" .launch 1234 .target @1234 .is_crit_valid false .effect "skill_jcjf_ef_xingdong_tooltip" "skill_jcjf_ef_xingdong" "mtgh Mode_1" "skill_jcjf_ef_tool_JiaMiLuan" "skill_jcjf_ef_3cd" "skill_tooltip_ef_cd_3" "skill_jcjf_ef_s_s_1" "skill_cjdc_paisheng_tooltip_1".valid_modes moshi_2  .condensed_tooltip_effects_per_line 1 .self_target_valid false
+combat_skill: .id "mtgh_cjdc_jcjf" .level 2 .type "ranged" .launch 1234 .target @1234 .is_crit_valid false .effect "skill_jcjf_ef_xingdong_tooltip" "skill_jcjf_ef_xingdong" "mtgh Mode_1" "skill_jcjf_ef_tool_JiaMiLuan" "skill_jcjf_ef_3cd" "skill_tooltip_ef_cd_3" "skill_jcjf_ef_s_s_2" "skill_cjdc_paisheng_tooltip_1".valid_modes moshi_2  .condensed_tooltip_effects_per_line 1 .self_target_valid false
+combat_skill: .id "mtgh_cjdc_jcjf" .level 3 .type "ranged" .launch 1234 .target @1234 .is_crit_valid false .effect "skill_jcjf_ef_xingdong_tooltip" "skill_jcjf_ef_xingdong" "mtgh Mode_1" "skill_jcjf_ef_tool_JiaMiLuan" "skill_jcjf_ef_2cd" "skill_tooltip_ef_cd_2" "skill_jcjf_ef_s_s_3" "skill_cjdc_paisheng_tooltip_1".valid_modes moshi_2  .condensed_tooltip_effects_per_line 1 .self_target_valid false
+combat_skill: .id "mtgh_cjdc_jcjf" .level 4 .type "ranged" .launch 1234 .target @1234 .is_crit_valid false .effect "skill_jcjf_ef_xingdong_tooltip" "skill_jcjf_ef_xingdong" "mtgh Mode_1" "skill_jcjf_ef_tool_JiaMiLuan" "skill_jcjf_ef_2cd" "skill_tooltip_ef_cd_2" "skill_jcjf_ef_s_s_4" "skill_cjdc_paisheng_tooltip_1".valid_modes moshi_2  .condensed_tooltip_effects_per_line 1 .self_target_valid false
 
-// Îü»êÈ¡ÆÇ   mtgh_xhqp
-combat_skill: .id "mtgh_xhqp" .level 0 .type "ranged" .atk 90%  .dmg -85% .crit 2% .launch 43 .target 1234 .is_crit_valid True  .effect "beidong_gm_qcst_1_tooltip" "beidong_gm_tooltip""beidong_tooltip_sx_3""beidong_sx_3" "mtgh Mode_3".is_continue_turn true   .valid_modes moshi_1     .required_performer_hp_range 0.10 1
-combat_skill: .id "mtgh_xhqp" .level 0 .effect "beidong_gm_FangSi""beidong_gm_zy_B_jysx""beidong_gm_zy_B""gmB_size0_zh""beidong_gm_jy_B""beidong_gm_qcst_1"      . valid_modes moshi_1.is_continue_turn true	.condensed_tooltip_type true.condensed_tooltip_effects_per_line 1			
-combat_skill: .id "mtgh_xhqp" .level 0 .effect "skill_xhqp_ef_qhzm"                                                   "skill_xhqp_ef_-xunyuan_0"   . valid_modes moshi_1			
-																																																																						   
-combat_skill: .id "mtgh_xhqp" .level 1 .type "ranged" .atk 95%  .dmg -80% .crit 3% .launch 43 .target 1234 .is_crit_valid True  .effect "beidong_gm_qcst_1_tooltip" "skill_xhqp_ef_jianya_1""beidong_gm_tooltip""beidong_tooltip_sx_4""beidong_sx_4" "mtgh Mode_3".is_continue_turn true   .valid_modes moshi_1     .required_performer_hp_range 0.10 1
-combat_skill: .id "mtgh_xhqp" .level 1 .effect "beidong_gm_FangSi""beidong_gm_zy_B_jysx""beidong_gm_zy_B""gmB_size0_zh""beidong_gm_jy_B""beidong_gm_qcst_1"      . valid_modes moshi_1.is_continue_turn true    .condensed_tooltip_type true.condensed_tooltip_effects_per_line 1			 																					   
-combat_skill: .id "mtgh_xhqp" .level 1 .effect "skill_xhqp_ef_qhzm""skill_yhbp_ef_jianya_1""skill_hjpd_ef_stunlv_1"   "skill_xhqp_ef_-xunyuan_1"    . valid_modes moshi_1
-						
-combat_skill: .id "mtgh_xhqp" .level 2 .type "ranged" .atk 100% .dmg -75% .crit 5% .launch 43 .target 1234 .is_crit_valid True  .effect "beidong_gm_qcst_1_tooltip" "skill_xhqp_ef_jianya_2""beidong_gm_tooltip""beidong_tooltip_sx_5""beidong_sx_5""mtgh Mode_3" .is_continue_turn true   .valid_modes moshi_1     .required_performer_hp_range 0.10 1
-combat_skill: .id "mtgh_xhqp" .level 2 .effect "beidong_gm_FangSi""beidong_gm_zy_B_jysx""beidong_gm_zy_B""gmB_size0_zh""beidong_gm_jy_B""beidong_gm_qcst_1"      . valid_modes moshi_1.is_continue_turn true	 .condensed_tooltip_type true.condensed_tooltip_effects_per_line 1																										   
-combat_skill: .id "mtgh_xhqp" .level 2 .effect "skill_xhqp_ef_qhzm""skill_yhbp_ef_jianya_2""skill_hjpd_ef_stunlv_2"  "skill_xhqp_ef_-xunyuan_2"      . valid_modes moshi_1
-		
-combat_skill: .id "mtgh_xhqp" .level 3 .type "ranged" .atk 105% .dmg -70% .crit 7% .launch 43 .target 1234 .is_crit_valid True  .effect "beidong_gm_qcst_1_tooltip""skill_xhqp_ef_jianya_3""beidong_gm_tooltip""beidong_tooltip_sx_6""beidong_sx_6""mtgh Mode_3" .is_continue_turn true   .valid_modes moshi_1     .required_performer_hp_range 0.10 1
-combat_skill: .id "mtgh_xhqp" .level 3 .effect "beidong_gm_FangSi""beidong_gm_zy_B_jysx""beidong_gm_zy_B""gmB_size0_zh""beidong_gm_jy_B""beidong_gm_qcst_1"     . valid_modes moshi_1.is_continue_turn true	 .condensed_tooltip_type true.condensed_tooltip_effects_per_line 1																										   
-combat_skill: .id "mtgh_xhqp" .level 3 .effect "skill_xhqp_ef_qhzm""skill_yhbp_ef_jianya_3""skill_hjpd_ef_stunlv_3"   "skill_xhqp_ef_-xunyuan_3"    . valid_modes moshi_1
-																																																																								   
-combat_skill: .id "mtgh_xhqp" .level 4 .type "ranged" .atk 110% .dmg -65% .crit 9% .launch 43 .target 1234 .is_crit_valid True  .effect "beidong_gm_qcst_1_tooltip" "skill_xhqp_ef_jianya_4""beidong_gm_tooltip""beidong_tooltip_sx_7""beidong_sx_7" "mtgh Mode_3".is_continue_turn true   .valid_modes moshi_1     .required_performer_hp_range 0.10 1
-combat_skill: .id "mtgh_xhqp" .level 4 .effect "beidong_gm_FangSi""beidong_gm_zy_B_jysx""beidong_gm_zy_B""gmB_size0_zh""beidong_gm_jy_B""beidong_gm_qcst_1"     . valid_modes moshi_1.is_continue_turn true     .condensed_tooltip_type true.condensed_tooltip_effects_per_line 1
-combat_skill: .id "mtgh_xhqp" .level 4 .effect "skill_xhqp_ef_qhzm""skill_yhbp_ef_jianya_4""skill_hjpd_ef_stunlv_4"   "skill_xhqp_ef_-xunyuan_4"    . valid_modes moshi_1
+// ï¿½ï¿½ï¿½ï¿½È¡ï¿½ï¿½   mtgh_xhqp
+combat_skill: .id "mtgh_xhqp" .level 0 .type "ranged" .atk 90%  .dmg -85% .crit 2% .launch 43 .target 1234 .is_crit_valid True  .effect "beidong_gm_qcst_1_tooltip" "beidong_gm_tooltip" "beidong_tooltip_sx_3" "beidong_sx_3" "mtgh Mode_3".is_continue_turn true   .valid_modes moshi_1     .required_performer_hp_range 0.10 1
+combat_skill: .id "mtgh_xhqp" .level 0 .effect "beidong_gm_FangSi" "beidong_gm_zy_B_jysx" "beidong_gm_zy_B" "gmB_size0_zh" "beidong_gm_jy_B" "beidong_gm_qcst_1"      . valid_modes moshi_1.is_continue_turn true	.condensed_tooltip_type true.condensed_tooltip_effects_per_line 1
+combat_skill: .id "mtgh_xhqp" .level 0 .effect "skill_xhqp_ef_qhzm"                                                   "skill_xhqp_ef_-xunyuan_0"   . valid_modes moshi_1
 
-// ¡ª¡ªÓ¯»ê²¹ÆÇ   mtgh_xhqp_yhbp
-combat_skill: .id "mtgh_xhqp_yhbp" .level 0 .type "ranged"                           .launch 4321 .target @1234 .is_crit_valid false  .effect "skill_yhbp_ef_1""skill_yhbp_ef_jianya" "mtgh Mode_1""skill_xhqp_paisheng_tooltip_1".valid_modes moshi_3    .generation_guaranteed true.condensed_tooltip_effects_per_line 1
+combat_skill: .id "mtgh_xhqp" .level 1 .type "ranged" .atk 95%  .dmg -80% .crit 3% .launch 43 .target 1234 .is_crit_valid True  .effect "beidong_gm_qcst_1_tooltip" "skill_xhqp_ef_jianya_1" "beidong_gm_tooltip" "beidong_tooltip_sx_4" "beidong_sx_4" "mtgh Mode_3".is_continue_turn true   .valid_modes moshi_1     .required_performer_hp_range 0.10 1
+combat_skill: .id "mtgh_xhqp" .level 1 .effect "beidong_gm_FangSi" "beidong_gm_zy_B_jysx" "beidong_gm_zy_B" "gmB_size0_zh" "beidong_gm_jy_B" "beidong_gm_qcst_1"      . valid_modes moshi_1.is_continue_turn true    .condensed_tooltip_type true.condensed_tooltip_effects_per_line 1
+combat_skill: .id "mtgh_xhqp" .level 1 .effect "skill_xhqp_ef_qhzm" "skill_yhbp_ef_jianya_1" "skill_hjpd_ef_stunlv_1"   "skill_xhqp_ef_-xunyuan_1"    . valid_modes moshi_1
 
-// ¡ª¡ª»ê»÷ÆÇµ´   mtgh_xhqp_hjpd
-combat_skill: .id "mtgh_xhqp_hjpd" .level 0 .type "ranged" .atk 105%  .dmg -30% .crit 5%  .launch 43 .target 123 .is_crit_valid True  .effect "skill_hjpd_ef_stun_1"                  "mtgh Mode_1""skill_xhqp_paisheng_tooltip_1".valid_modes moshi_3    .generation_guaranteed true.condensed_tooltip_effects_per_line 1
+combat_skill: .id "mtgh_xhqp" .level 2 .type "ranged" .atk 100% .dmg -75% .crit 5% .launch 43 .target 1234 .is_crit_valid True  .effect "beidong_gm_qcst_1_tooltip" "skill_xhqp_ef_jianya_2" "beidong_gm_tooltip" "beidong_tooltip_sx_5" "beidong_sx_5" "mtgh Mode_3" .is_continue_turn true   .valid_modes moshi_1     .required_performer_hp_range 0.10 1
+combat_skill: .id "mtgh_xhqp" .level 2 .effect "beidong_gm_FangSi" "beidong_gm_zy_B_jysx" "beidong_gm_zy_B" "gmB_size0_zh" "beidong_gm_jy_B" "beidong_gm_qcst_1"      . valid_modes moshi_1.is_continue_turn true	 .condensed_tooltip_type true.condensed_tooltip_effects_per_line 1
+combat_skill: .id "mtgh_xhqp" .level 2 .effect "skill_xhqp_ef_qhzm" "skill_yhbp_ef_jianya_2" "skill_hjpd_ef_stunlv_2"  "skill_xhqp_ef_-xunyuan_2"      . valid_modes moshi_1
 
-// Ú¤Á÷ÂþÐü     mtgh_mlmx
-combat_skill: .id "mtgh_mlmx" .level 0 .type "ranged" .launch 432 .target @1234   .per_battle_limit 2.is_crit_valid false  .effect "skill_tooltip_ef_cd_4""skill_mlmx_ef_cd_4" "skill_mlmx_ef_gd""beidong_sx_3""beidong_tooltip_sx_3""skill_mlmx_ef_tool_JiaShouHu"  .valid_modes moshi_1  .condensed_tooltip_effects_per_line 1	 .required_performer_hp_range 0.10 1 
-combat_skill: .id "mtgh_mlmx" .level 1 .type "ranged" .launch 432 .target @1234   .per_battle_limit 2.is_crit_valid false  .effect "skill_tooltip_ef_cd_3""skill_mlmx_ef_cd_3" "skill_mlmx_ef_gd""beidong_sx_4""beidong_tooltip_sx_4""skill_mlmx_ef_tool_JiaShouHu"  .valid_modes moshi_1  .condensed_tooltip_effects_per_line 1	 .required_performer_hp_range 0.10 1  
-combat_skill: .id "mtgh_mlmx" .level 2 .type "ranged" .launch 432 .target @1234   .per_battle_limit 3.is_crit_valid false  .effect "skill_tooltip_ef_cd_3""skill_mlmx_ef_cd_3" "skill_mlmx_ef_gd""beidong_sx_5""beidong_tooltip_sx_5""skill_mlmx_ef_tool_JiaShouHu"  .valid_modes moshi_1  .condensed_tooltip_effects_per_line 1	 .required_performer_hp_range 0.10 1
-combat_skill: .id "mtgh_mlmx" .level 3 .type "ranged" .launch 432 .target @1234   .per_battle_limit 3.is_crit_valid false  .effect "skill_tooltip_ef_cd_2""skill_mlmx_ef_cd_2" "skill_mlmx_ef_gd""beidong_sx_6""beidong_tooltip_sx_6""skill_mlmx_ef_tool_JiaShouHu"  .valid_modes moshi_1  .condensed_tooltip_effects_per_line 1	 .required_performer_hp_range 0.10 1
-combat_skill: .id "mtgh_mlmx" .level 4 .type "ranged" .launch 432 .target @1234   .per_battle_limit 4.is_crit_valid false  .effect                                             "skill_mlmx_ef_gd""beidong_sx_7""beidong_tooltip_sx_7""skill_mlmx_ef_tool_JiaShouHu"  .valid_modes moshi_1  .condensed_tooltip_effects_per_line 1	 .required_performer_hp_range 0.10 1
+combat_skill: .id "mtgh_xhqp" .level 3 .type "ranged" .atk 105% .dmg -70% .crit 7% .launch 43 .target 1234 .is_crit_valid True  .effect "beidong_gm_qcst_1_tooltip" "skill_xhqp_ef_jianya_3" "beidong_gm_tooltip" "beidong_tooltip_sx_6" "beidong_sx_6" "mtgh Mode_3" .is_continue_turn true   .valid_modes moshi_1     .required_performer_hp_range 0.10 1
+combat_skill: .id "mtgh_xhqp" .level 3 .effect "beidong_gm_FangSi" "beidong_gm_zy_B_jysx" "beidong_gm_zy_B" "gmB_size0_zh" "beidong_gm_jy_B" "beidong_gm_qcst_1"     . valid_modes moshi_1.is_continue_turn true	 .condensed_tooltip_type true.condensed_tooltip_effects_per_line 1
+combat_skill: .id "mtgh_xhqp" .level 3 .effect "skill_xhqp_ef_qhzm" "skill_yhbp_ef_jianya_3" "skill_hjpd_ef_stunlv_3"   "skill_xhqp_ef_-xunyuan_3"    . valid_modes moshi_1
 
-//  ¾²Ä¬¸ßÒ÷   mtgh_jmgy
-combat_skill: .id "mtgh_jmgy" .level 0 .type "ranged" .launch 4321 .target @1234   .per_battle_limit 1.is_crit_valid false  .effect "beidong_sx_3""beidong_tooltip_sx_3""skill_jmgy_ef_tooltip""skill_tooltip_ef_cd_4".condensed_tooltip_effects_per_line 1.valid_modes moshi_1 .required_performer_hp_range 0.10 1  
-combat_skill: .id "mtgh_jmgy" .level 0 .effect "skill_jmgy_ef_jiekong""skill_jmgy_ef_jiemeihuo""skill_jmgy_ef_zy_0""skill_jmgy_ef_buff_0" "skill_jmgy_ef_cd_4"        . valid_modes moshi_1	
+combat_skill: .id "mtgh_xhqp" .level 4 .type "ranged" .atk 110% .dmg -65% .crit 9% .launch 43 .target 1234 .is_crit_valid True  .effect "beidong_gm_qcst_1_tooltip" "skill_xhqp_ef_jianya_4" "beidong_gm_tooltip" "beidong_tooltip_sx_7" "beidong_sx_7" "mtgh Mode_3".is_continue_turn true   .valid_modes moshi_1     .required_performer_hp_range 0.10 1
+combat_skill: .id "mtgh_xhqp" .level 4 .effect "beidong_gm_FangSi" "beidong_gm_zy_B_jysx" "beidong_gm_zy_B" "gmB_size0_zh" "beidong_gm_jy_B" "beidong_gm_qcst_1"     . valid_modes moshi_1.is_continue_turn true     .condensed_tooltip_type true.condensed_tooltip_effects_per_line 1
+combat_skill: .id "mtgh_xhqp" .level 4 .effect "skill_xhqp_ef_qhzm" "skill_yhbp_ef_jianya_4" "skill_hjpd_ef_stunlv_4"   "skill_xhqp_ef_-xunyuan_4"    . valid_modes moshi_1
 
-combat_skill: .id "mtgh_jmgy" .level 1 .type "ranged" .launch 4321 .target @1234   .per_battle_limit 2.is_crit_valid false  .effect "beidong_sx_4""beidong_tooltip_sx_4""skill_jmgy_ef_tooltip""skill_tooltip_ef_cd_3".condensed_tooltip_effects_per_line 1.valid_modes moshi_1 .required_performer_hp_range 0.10 1   
-combat_skill: .id "mtgh_jmgy" .level 1 .effect "skill_jmgy_ef_jiekong""skill_jmgy_ef_jiemeihuo""skill_jmgy_ef_zy_1""skill_jmgy_ef_buff_1" "skill_jmgy_ef_cd_3"        . valid_modes moshi_1	
+// ï¿½ï¿½ï¿½ï¿½Ó¯ï¿½ê²¹ï¿½ï¿½   mtgh_xhqp_yhbp
+combat_skill: .id "mtgh_xhqp_yhbp" .level 0 .type "ranged"                           .launch 4321 .target @1234 .is_crit_valid false  .effect "skill_yhbp_ef_1" "skill_yhbp_ef_jianya" "mtgh Mode_1" "skill_xhqp_paisheng_tooltip_1".valid_modes moshi_3    .generation_guaranteed true.condensed_tooltip_effects_per_line 1
 
-combat_skill: .id "mtgh_jmgy" .level 2 .type "ranged" .launch 4321 .target @1234   .per_battle_limit 3.is_crit_valid false  .effect "beidong_sx_5""beidong_tooltip_sx_5""skill_jmgy_ef_tooltip""skill_tooltip_ef_cd_3".condensed_tooltip_effects_per_line 1.valid_modes moshi_1 .required_performer_hp_range 0.10 1 
-combat_skill: .id "mtgh_jmgy" .level 2 .effect "skill_jmgy_ef_jiekong""skill_jmgy_ef_jiemeihuo""skill_jmgy_ef_zy_2""skill_jmgy_ef_buff_2" "skill_jmgy_ef_cd_3"        . valid_modes moshi_1	
+// ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Çµï¿½   mtgh_xhqp_hjpd
+combat_skill: .id "mtgh_xhqp_hjpd" .level 0 .type "ranged" .atk 105%  .dmg -30% .crit 5%  .launch 43 .target 123 .is_crit_valid True  .effect "skill_hjpd_ef_stun_1"                  "mtgh Mode_1" "skill_xhqp_paisheng_tooltip_1".valid_modes moshi_3    .generation_guaranteed true.condensed_tooltip_effects_per_line 1
 
-combat_skill: .id "mtgh_jmgy" .level 3 .type "ranged" .launch 4321 .target @1234   .per_battle_limit 4.is_crit_valid false  .effect "beidong_sx_6""beidong_tooltip_sx_6""skill_jmgy_ef_tooltip""skill_tooltip_ef_cd_2".condensed_tooltip_effects_per_line 1.valid_modes moshi_1 .required_performer_hp_range 0.10 1 
-combat_skill: .id "mtgh_jmgy" .level 3 .effect "skill_jmgy_ef_jiekong""skill_jmgy_ef_jiemeihuo""skill_jmgy_ef_zy_3""skill_jmgy_ef_buff_3" "skill_jmgy_ef_cd_2"        . valid_modes moshi_1	
+// Ú¤ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½     mtgh_mlmx
+combat_skill: .id "mtgh_mlmx" .level 0 .type "ranged" .launch 432 .target @1234   .per_battle_limit 2.is_crit_valid false  .effect "skill_tooltip_ef_cd_4" "skill_mlmx_ef_cd_4" "skill_mlmx_ef_gd" "beidong_sx_3" "beidong_tooltip_sx_3" "skill_mlmx_ef_tool_JiaShouHu"  .valid_modes moshi_1  .condensed_tooltip_effects_per_line 1	 .required_performer_hp_range 0.10 1
+combat_skill: .id "mtgh_mlmx" .level 1 .type "ranged" .launch 432 .target @1234   .per_battle_limit 2.is_crit_valid false  .effect "skill_tooltip_ef_cd_3" "skill_mlmx_ef_cd_3" "skill_mlmx_ef_gd" "beidong_sx_4" "beidong_tooltip_sx_4" "skill_mlmx_ef_tool_JiaShouHu"  .valid_modes moshi_1  .condensed_tooltip_effects_per_line 1	 .required_performer_hp_range 0.10 1
+combat_skill: .id "mtgh_mlmx" .level 2 .type "ranged" .launch 432 .target @1234   .per_battle_limit 3.is_crit_valid false  .effect "skill_tooltip_ef_cd_3" "skill_mlmx_ef_cd_3" "skill_mlmx_ef_gd" "beidong_sx_5" "beidong_tooltip_sx_5" "skill_mlmx_ef_tool_JiaShouHu"  .valid_modes moshi_1  .condensed_tooltip_effects_per_line 1	 .required_performer_hp_range 0.10 1
+combat_skill: .id "mtgh_mlmx" .level 3 .type "ranged" .launch 432 .target @1234   .per_battle_limit 3.is_crit_valid false  .effect "skill_tooltip_ef_cd_2" "skill_mlmx_ef_cd_2" "skill_mlmx_ef_gd" "beidong_sx_6" "beidong_tooltip_sx_6" "skill_mlmx_ef_tool_JiaShouHu"  .valid_modes moshi_1  .condensed_tooltip_effects_per_line 1	 .required_performer_hp_range 0.10 1
+combat_skill: .id "mtgh_mlmx" .level 4 .type "ranged" .launch 432 .target @1234   .per_battle_limit 4.is_crit_valid false  .effect                                             "skill_mlmx_ef_gd" "beidong_sx_7" "beidong_tooltip_sx_7" "skill_mlmx_ef_tool_JiaShouHu"  .valid_modes moshi_1  .condensed_tooltip_effects_per_line 1	 .required_performer_hp_range 0.10 1
 
-combat_skill: .id "mtgh_jmgy" .level 4 .type "ranged" .launch 4321 .target @1234   .per_battle_limit 5.is_crit_valid false  .effect "beidong_sx_7""beidong_tooltip_sx_7""skill_jmgy_ef_tooltip""skill_tooltip_ef_cd_2".condensed_tooltip_effects_per_line 1.valid_modes moshi_1 .required_performer_hp_range 0.10 1 
-combat_skill: .id "mtgh_jmgy" .level 4 .effect "skill_jmgy_ef_jiekong""skill_jmgy_ef_jiemeihuo""skill_jmgy_ef_zy_4""skill_jmgy_ef_buff_4" "skill_jmgy_ef_cd_2"        . valid_modes moshi_1	
+//  ï¿½ï¿½Ä¬ï¿½ï¿½ï¿½ï¿½   mtgh_jmgy
+combat_skill: .id "mtgh_jmgy" .level 0 .type "ranged" .launch 4321 .target @1234   .per_battle_limit 1.is_crit_valid false  .effect "beidong_sx_3" "beidong_tooltip_sx_3" "skill_jmgy_ef_tooltip" "skill_tooltip_ef_cd_4".condensed_tooltip_effects_per_line 1.valid_modes moshi_1 .required_performer_hp_range 0.10 1
+combat_skill: .id "mtgh_jmgy" .level 0 .effect "skill_jmgy_ef_jiekong" "skill_jmgy_ef_jiemeihuo" "skill_jmgy_ef_zy_0" "skill_jmgy_ef_buff_0" "skill_jmgy_ef_cd_4"        . valid_modes moshi_1
+
+combat_skill: .id "mtgh_jmgy" .level 1 .type "ranged" .launch 4321 .target @1234   .per_battle_limit 2.is_crit_valid false  .effect "beidong_sx_4" "beidong_tooltip_sx_4" "skill_jmgy_ef_tooltip" "skill_tooltip_ef_cd_3".condensed_tooltip_effects_per_line 1.valid_modes moshi_1 .required_performer_hp_range 0.10 1
+combat_skill: .id "mtgh_jmgy" .level 1 .effect "skill_jmgy_ef_jiekong" "skill_jmgy_ef_jiemeihuo" "skill_jmgy_ef_zy_1" "skill_jmgy_ef_buff_1" "skill_jmgy_ef_cd_3"        . valid_modes moshi_1
+
+combat_skill: .id "mtgh_jmgy" .level 2 .type "ranged" .launch 4321 .target @1234   .per_battle_limit 3.is_crit_valid false  .effect "beidong_sx_5" "beidong_tooltip_sx_5" "skill_jmgy_ef_tooltip" "skill_tooltip_ef_cd_3".condensed_tooltip_effects_per_line 1.valid_modes moshi_1 .required_performer_hp_range 0.10 1
+combat_skill: .id "mtgh_jmgy" .level 2 .effect "skill_jmgy_ef_jiekong" "skill_jmgy_ef_jiemeihuo" "skill_jmgy_ef_zy_2" "skill_jmgy_ef_buff_2" "skill_jmgy_ef_cd_3"        . valid_modes moshi_1
+
+combat_skill: .id "mtgh_jmgy" .level 3 .type "ranged" .launch 4321 .target @1234   .per_battle_limit 4.is_crit_valid false  .effect "beidong_sx_6" "beidong_tooltip_sx_6" "skill_jmgy_ef_tooltip" "skill_tooltip_ef_cd_2".condensed_tooltip_effects_per_line 1.valid_modes moshi_1 .required_performer_hp_range 0.10 1
+combat_skill: .id "mtgh_jmgy" .level 3 .effect "skill_jmgy_ef_jiekong" "skill_jmgy_ef_jiemeihuo" "skill_jmgy_ef_zy_3" "skill_jmgy_ef_buff_3" "skill_jmgy_ef_cd_2"        . valid_modes moshi_1
+
+combat_skill: .id "mtgh_jmgy" .level 4 .type "ranged" .launch 4321 .target @1234   .per_battle_limit 5.is_crit_valid false  .effect "beidong_sx_7" "beidong_tooltip_sx_7" "skill_jmgy_ef_tooltip" "skill_tooltip_ef_cd_2".condensed_tooltip_effects_per_line 1.valid_modes moshi_1 .required_performer_hp_range 0.10 1
+combat_skill: .id "mtgh_jmgy" .level 4 .effect "skill_jmgy_ef_jiekong" "skill_jmgy_ef_jiemeihuo" "skill_jmgy_ef_zy_4" "skill_jmgy_ef_buff_4" "skill_jmgy_ef_cd_2"        . valid_modes moshi_1
 
 
 
 combat_move_skill: .id "move" .level 0 .type "move" .move 2 2 .launch 4321.effect "mtgh Mode_1"
 
-//  Ú¤Ô´ÉäÁ÷  mtgh_mysl
-combat_skill: .id "mtgh_mysl" .level 0 .type "ranged" .atk 95%  .dmg -40% .crit 10%  .launch 43 .target ~34 .is_crit_valid True .ignore_stealth true  .effect "skill_mysl_ef_bj_lv1""beidong_sx_3""beidong_tooltip_sx_3" "beidong_mh"  "beidong_mh_tooltip""skill_mysl_ef_LiuXue_lv0""MTGH_quirk_recall_quirks_ShengPaiYi".condensed_tooltip_effects_per_line 1.required_performer_hp_range 0.10 1 .valid_modes moshi_1  
-combat_skill: .id "mtgh_mysl" .level 1 .type "ranged" .atk 100% .dmg -35% .crit 15%  .launch 43 .target ~34 .is_crit_valid True .ignore_stealth true  .effect "skill_mysl_ef_bj_lv2""beidong_sx_4""beidong_tooltip_sx_4" "beidong_mh_1""beidong_mh_tooltip_1""skill_mysl_ef_LiuXue_lv1""MTGH_quirk_recall_quirks_ShengPaiYi".condensed_tooltip_effects_per_line 1.required_performer_hp_range 0.10 1 .valid_modes moshi_1   
-combat_skill: .id "mtgh_mysl" .level 2 .type "ranged" .atk 105% .dmg -30% .crit 20%  .launch 43 .target ~34 .is_crit_valid True .ignore_stealth true  .effect "skill_mysl_ef_bj_lv3""beidong_sx_5""beidong_tooltip_sx_5" "beidong_mh_2""beidong_mh_tooltip_2""skill_mysl_ef_LiuXue_lv2""MTGH_quirk_recall_quirks_ShengPaiYi".condensed_tooltip_effects_per_line 1.required_performer_hp_range 0.10 1 .valid_modes moshi_1 
-combat_skill: .id "mtgh_mysl" .level 3 .type "ranged" .atk 110% .dmg -25% .crit 25%  .launch 43 .target ~34 .is_crit_valid True .ignore_stealth true  .effect "skill_mysl_ef_bj_lv4""beidong_sx_6""beidong_tooltip_sx_6" "beidong_mh_3""beidong_mh_tooltip_3""skill_mysl_ef_LiuXue_lv3""MTGH_quirk_recall_quirks_ShengPaiYi".condensed_tooltip_effects_per_line 1.required_performer_hp_range 0.10 1 .valid_modes moshi_1 
-combat_skill: .id "mtgh_mysl" .level 4 .type "ranged" .atk 115% .dmg -20% .crit 30%  .launch 43 .target ~34 .is_crit_valid True .ignore_stealth true  .effect "skill_mysl_ef_bj_lv5""beidong_sx_7""beidong_tooltip_sx_7" "beidong_mh_4""beidong_mh_tooltip_4""skill_mysl_ef_LiuXue_lv4""MTGH_quirk_recall_quirks_ShengPaiYi".condensed_tooltip_effects_per_line 1.required_performer_hp_range 0.10 1 .valid_modes moshi_1 
+//  Ú¤Ô´ï¿½ï¿½ï¿½ï¿½  mtgh_mysl
+combat_skill: .id "mtgh_mysl" .level 0 .type "ranged" .atk 95%  .dmg -40% .crit 10%  .launch 43 .target ~34 .is_crit_valid True .ignore_stealth true  .effect "skill_mysl_ef_bj_lv1" "beidong_sx_3" "beidong_tooltip_sx_3" "beidong_mh"  "beidong_mh_tooltip" "skill_mysl_ef_LiuXue_lv0" "MTGH_quirk_recall_quirks_ShengPaiYi" .condensed_tooltip_effects_per_line 1 .required_performer_hp_range 0.10 1 .valid_modes moshi_1
+combat_skill: .id "mtgh_mysl" .level 1 .type "ranged" .atk 100% .dmg -35% .crit 15%  .launch 43 .target ~34 .is_crit_valid True .ignore_stealth true  .effect "skill_mysl_ef_bj_lv2" "beidong_sx_4" "beidong_tooltip_sx_4" "beidong_mh_1" "beidong_mh_tooltip_1" "skill_mysl_ef_LiuXue_lv1" "MTGH_quirk_recall_quirks_ShengPaiYi" .condensed_tooltip_effects_per_line 1 .required_performer_hp_range 0.10 1 .valid_modes moshi_1
+combat_skill: .id "mtgh_mysl" .level 2 .type "ranged" .atk 105% .dmg -30% .crit 20%  .launch 43 .target ~34 .is_crit_valid True .ignore_stealth true  .effect "skill_mysl_ef_bj_lv3" "beidong_sx_5" "beidong_tooltip_sx_5" "beidong_mh_2" "beidong_mh_tooltip_2" "skill_mysl_ef_LiuXue_lv2" "MTGH_quirk_recall_quirks_ShengPaiYi" .condensed_tooltip_effects_per_line 1 .required_performer_hp_range 0.10 1 .valid_modes moshi_1
+combat_skill: .id "mtgh_mysl" .level 3 .type "ranged" .atk 110% .dmg -25% .crit 25%  .launch 43 .target ~34 .is_crit_valid True .ignore_stealth true  .effect "skill_mysl_ef_bj_lv4" "beidong_sx_6" "beidong_tooltip_sx_6" "beidong_mh_3" "beidong_mh_tooltip_3" "skill_mysl_ef_LiuXue_lv3" "MTGH_quirk_recall_quirks_ShengPaiYi" .condensed_tooltip_effects_per_line 1 .required_performer_hp_range 0.10 1 .valid_modes moshi_1
+combat_skill: .id "mtgh_mysl" .level 4 .type "ranged" .atk 115% .dmg -20% .crit 30%  .launch 43 .target ~34 .is_crit_valid True .ignore_stealth true  .effect "skill_mysl_ef_bj_lv5" "beidong_sx_7" "beidong_tooltip_sx_7" "beidong_mh_4" "beidong_mh_tooltip_4" "skill_mysl_ef_LiuXue_lv4" "MTGH_quirk_recall_quirks_ShengPaiYi" .condensed_tooltip_effects_per_line 1 .required_performer_hp_range 0.10 1 .valid_modes moshi_1
 
-//ÍòÎïÓÚÎÒð§ÒÀ   mtgh_wuywgy
-combat_skill: .id "mtgh_wuywgy" .level 0 .type "ranged" .atk 100% .dmg -100% .launch 432 .target ~1234 .is_crit_valid false  .effect "skill_wuywgy_ef_qhzm""beidong_gm_zy""gm_size0_zh_A""beidong_gm_jy""beidong_gm_qcst""skill_wuywgy_tooltip_0" 	.can_be_riposted true .valid_modes moshi_1 .condensed_tooltip_effects_per_line 1
-combat_skill: .id "mtgh_wuywgy" .level 0 .effect "MTGH_quirk_recall_quirks_SiQuTong""beidong_gm_tooltip"   .valid_modes moshi_1
+//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½   mtgh_wuywgy
+combat_skill: .id "mtgh_wuywgy" .level 0 .type "ranged" .atk 100% .dmg -100% .launch 432 .target ~1234 .is_crit_valid false  .effect "skill_wuywgy_ef_qhzm" "beidong_gm_zy" "gm_size0_zh_A" "beidong_gm_jy" "beidong_gm_qcst" "skill_wuywgy_tooltip_0" 	.can_be_riposted true .valid_modes moshi_1 .condensed_tooltip_effects_per_line 1
+combat_skill: .id "mtgh_wuywgy" .level 0 .effect "MTGH_quirk_recall_quirks_SiQuTong" "beidong_gm_tooltip"   .valid_modes moshi_1
 
-combat_skill: .id "mtgh_wuywgy" .level 1 .type "ranged" .atk 100% .dmg -100% .launch 432 .target ~1234 .is_crit_valid false  .effect "skill_wuywgy_ef_qhzm""beidong_gm_zy""gm_size0_zh_B""beidong_gm_jy""beidong_gm_qcst""skill_wuywgy_tooltip_1" 	.can_be_riposted true .valid_modes moshi_1  .condensed_tooltip_effects_per_line 1
-combat_skill: .id "mtgh_wuywgy" .level 1 .effect "MTGH_quirk_recall_quirks_SiQuTong""beidong_gm_tooltip"   .valid_modes moshi_1
+combat_skill: .id "mtgh_wuywgy" .level 1 .type "ranged" .atk 100% .dmg -100% .launch 432 .target ~1234 .is_crit_valid false  .effect "skill_wuywgy_ef_qhzm" "beidong_gm_zy" "gm_size0_zh_B" "beidong_gm_jy" "beidong_gm_qcst" "skill_wuywgy_tooltip_1" 	.can_be_riposted true .valid_modes moshi_1  .condensed_tooltip_effects_per_line 1
+combat_skill: .id "mtgh_wuywgy" .level 1 .effect "MTGH_quirk_recall_quirks_SiQuTong" "beidong_gm_tooltip"   .valid_modes moshi_1
 
-combat_skill: .id "mtgh_wuywgy" .level 2 .type "ranged" .atk 100% .dmg -100% .launch 432 .target ~1234 .is_crit_valid false  .effect "skill_wuywgy_ef_qhzm""beidong_gm_zy""gm_size0_zh_C""beidong_gm_jy""beidong_gm_qcst""skill_wuywgy_tooltip_2" 	.can_be_riposted true .valid_modes moshi_1  .condensed_tooltip_effects_per_line 1
-combat_skill: .id "mtgh_wuywgy" .level 2 .effect "MTGH_quirk_recall_quirks_SiQuTong""beidong_gm_tooltip"   .valid_modes moshi_1
+combat_skill: .id "mtgh_wuywgy" .level 2 .type "ranged" .atk 100% .dmg -100% .launch 432 .target ~1234 .is_crit_valid false  .effect "skill_wuywgy_ef_qhzm" "beidong_gm_zy" "gm_size0_zh_C" "beidong_gm_jy" "beidong_gm_qcst" "skill_wuywgy_tooltip_2" 	.can_be_riposted true .valid_modes moshi_1  .condensed_tooltip_effects_per_line 1
+combat_skill: .id "mtgh_wuywgy" .level 2 .effect "MTGH_quirk_recall_quirks_SiQuTong" "beidong_gm_tooltip"   .valid_modes moshi_1
 
-combat_skill: .id "mtgh_wuywgy" .level 3 .type "ranged" .atk 100% .dmg -100% .launch 432 .target ~1234 .is_crit_valid false  .effect "skill_wuywgy_ef_qhzm""beidong_gm_zy""gm_size0_zh_D""beidong_gm_jy""beidong_gm_qcst""skill_wuywgy_tooltip_3"	.can_be_riposted true .valid_modes moshi_1  .condensed_tooltip_effects_per_line 1
-combat_skill: .id "mtgh_wuywgy" .level 3 .effect "MTGH_quirk_recall_quirks_SiQuTong""beidong_gm_tooltip"   .valid_modes moshi_1
+combat_skill: .id "mtgh_wuywgy" .level 3 .type "ranged" .atk 100% .dmg -100% .launch 432 .target ~1234 .is_crit_valid false  .effect "skill_wuywgy_ef_qhzm" "beidong_gm_zy" "gm_size0_zh_D" "beidong_gm_jy" "beidong_gm_qcst" "skill_wuywgy_tooltip_3"	.can_be_riposted true .valid_modes moshi_1  .condensed_tooltip_effects_per_line 1
+combat_skill: .id "mtgh_wuywgy" .level 3 .effect "MTGH_quirk_recall_quirks_SiQuTong" "beidong_gm_tooltip"   .valid_modes moshi_1
 
-combat_skill: .id "mtgh_wuywgy" .level 4 .type "ranged" .atk 100% .dmg -100% .launch 432 .target ~1234 .is_crit_valid false  .effect "skill_wuywgy_ef_qhzm""beidong_gm_zy""gm_size0_zh_E""beidong_gm_jy""beidong_gm_qcst""skill_wuywgy_tooltip_4" 	.can_be_riposted true .valid_modes moshi_1  .condensed_tooltip_effects_per_line 1
-combat_skill: .id "mtgh_wuywgy" .level 4 .effect "MTGH_quirk_recall_quirks_SiQuTong""beidong_gm_tooltip"   .valid_modes moshi_1
+combat_skill: .id "mtgh_wuywgy" .level 4 .type "ranged" .atk 100% .dmg -100% .launch 432 .target ~1234 .is_crit_valid false  .effect "skill_wuywgy_ef_qhzm" "beidong_gm_zy" "gm_size0_zh_E" "beidong_gm_jy" "beidong_gm_qcst" "skill_wuywgy_tooltip_4" 	.can_be_riposted true .valid_modes moshi_1  .condensed_tooltip_effects_per_line 1
+combat_skill: .id "mtgh_wuywgy" .level 4 .effect "MTGH_quirk_recall_quirks_SiQuTong" "beidong_gm_tooltip"   .valid_modes moshi_1
 
-//ÍòÎïÓëÎÒÖÕÚ¤   mtgh_wuywzm
-combat_skill: .id "mtgh_wuywzm" .level 0 .type "ranged" .atk 100% .dmg 10%  .crit 5%  .launch 432 .target ~1234 .is_crit_valid True  .effect "skill_wuywzm_ef_sh_lv1""skill_wuywzm_ef_jld_lv1"   .condensed_tooltip_effects_per_line 1.required_performer_hp_range 0 50% .can_be_riposted true .valid_modes moshi_1 
-combat_skill: .id "mtgh_wuywzm" .level 0 .effect "skill_wuywzm_ef_tool_JiaFuShi""MTGH_quirk_recall_quirks_MingTanGuHun""beidong_mh_tooltip""beidong_mh""skill_wuywzm_ef_zqs"   .valid_modes moshi_1  
+//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ú¤   mtgh_wuywzm
+combat_skill: .id "mtgh_wuywzm" .level 0 .type "ranged" .atk 100% .dmg 10%  .crit 5%  .launch 432 .target ~1234 .is_crit_valid True  .effect "skill_wuywzm_ef_sh_lv1" "skill_wuywzm_ef_jld_lv1"   .condensed_tooltip_effects_per_line 1.required_performer_hp_range 0 50% .can_be_riposted true .valid_modes moshi_1
+combat_skill: .id "mtgh_wuywzm" .level 0 .effect "skill_wuywzm_ef_tool_JiaFuShi" "MTGH_quirk_recall_quirks_MingTanGuHun" "beidong_mh_tooltip" "beidong_mh" "skill_wuywzm_ef_zqs"   .valid_modes moshi_1
 
-combat_skill: .id "mtgh_wuywzm" .level 1 .type "ranged" .atk 105% .dmg 15%  .crit 10%  .launch 432 .target ~1234 .is_crit_valid True  .effect "skill_wuywzm_ef_sh_lv2""skill_wuywzm_ef_jld_lv2"	.condensed_tooltip_effects_per_line 1.required_performer_hp_range 0 50% .can_be_riposted true .valid_modes moshi_1  
-combat_skill: .id "mtgh_wuywzm" .level 1 .effect "skill_wuywzm_ef_tool_JiaFuShi""MTGH_quirk_recall_quirks_MingTanGuHun""beidong_mh_tooltip_1""beidong_mh_1""skill_wuywzm_ef_zqs"   .valid_modes moshi_1  
+combat_skill: .id "mtgh_wuywzm" .level 1 .type "ranged" .atk 105% .dmg 15%  .crit 10%  .launch 432 .target ~1234 .is_crit_valid True  .effect "skill_wuywzm_ef_sh_lv2" "skill_wuywzm_ef_jld_lv2"	.condensed_tooltip_effects_per_line 1.required_performer_hp_range 0 50% .can_be_riposted true .valid_modes moshi_1
+combat_skill: .id "mtgh_wuywzm" .level 1 .effect "skill_wuywzm_ef_tool_JiaFuShi" "MTGH_quirk_recall_quirks_MingTanGuHun" "beidong_mh_tooltip_1" "beidong_mh_1" "skill_wuywzm_ef_zqs"   .valid_modes moshi_1
 
-combat_skill: .id "mtgh_wuywzm" .level 2 .type "ranged" .atk 110% .dmg 20% .crit 15% .launch 432 .target ~1234 .is_crit_valid True  .effect "skill_wuywzm_ef_sh_lv3""skill_wuywzm_ef_jld_lv3"	.condensed_tooltip_effects_per_line 1.required_performer_hp_range 0 50% .can_be_riposted true .valid_modes moshi_1
-combat_skill: .id "mtgh_wuywzm" .level 2 .effect "skill_wuywzm_ef_tool_JiaFuShi""MTGH_quirk_recall_quirks_MingTanGuHun""beidong_mh_tooltip_2""beidong_mh_2""skill_wuywzm_ef_zqs"   .valid_modes moshi_1  
+combat_skill: .id "mtgh_wuywzm" .level 2 .type "ranged" .atk 110% .dmg 20% .crit 15% .launch 432 .target ~1234 .is_crit_valid True  .effect "skill_wuywzm_ef_sh_lv3" "skill_wuywzm_ef_jld_lv3"	.condensed_tooltip_effects_per_line 1.required_performer_hp_range 0 50% .can_be_riposted true .valid_modes moshi_1
+combat_skill: .id "mtgh_wuywzm" .level 2 .effect "skill_wuywzm_ef_tool_JiaFuShi" "MTGH_quirk_recall_quirks_MingTanGuHun" "beidong_mh_tooltip_2" "beidong_mh_2" "skill_wuywzm_ef_zqs"   .valid_modes moshi_1
 
-combat_skill: .id "mtgh_wuywzm" .level 3 .type "ranged" .atk 115% .dmg 25% .crit 20% .launch 432 .target ~1234 .is_crit_valid True  .effect "skill_wuywzm_ef_sh_lv4""skill_wuywzm_ef_jld_lv4"	.condensed_tooltip_effects_per_line 1.required_performer_hp_range 0 50% .can_be_riposted true .valid_modes moshi_1
-combat_skill: .id "mtgh_wuywzm" .level 3 .effect "skill_wuywzm_ef_tool_JiaFuShi""MTGH_quirk_recall_quirks_MingTanGuHun""beidong_mh_tooltip_3""beidong_mh_3""skill_wuywzm_ef_zqs"   .valid_modes moshi_1  
+combat_skill: .id "mtgh_wuywzm" .level 3 .type "ranged" .atk 115% .dmg 25% .crit 20% .launch 432 .target ~1234 .is_crit_valid True  .effect "skill_wuywzm_ef_sh_lv4" "skill_wuywzm_ef_jld_lv4"	.condensed_tooltip_effects_per_line 1.required_performer_hp_range 0 50% .can_be_riposted true .valid_modes moshi_1
+combat_skill: .id "mtgh_wuywzm" .level 3 .effect "skill_wuywzm_ef_tool_JiaFuShi" "MTGH_quirk_recall_quirks_MingTanGuHun" "beidong_mh_tooltip_3" "beidong_mh_3" "skill_wuywzm_ef_zqs"   .valid_modes moshi_1
 
-combat_skill: .id "mtgh_wuywzm" .level 4 .type "ranged" .atk 120% .dmg 30% .crit 25% .launch 432 .target ~1234 .is_crit_valid True  .effect "skill_wuywzm_ef_sh_lv5""skill_wuywzm_ef_jld_lv5"	.condensed_tooltip_effects_per_line 1.required_performer_hp_range 0 50% .can_be_riposted true .valid_modes moshi_1
-combat_skill: .id "mtgh_wuywzm" .level 4 .effect "skill_wuywzm_ef_tool_JiaFuShi""MTGH_quirk_recall_quirks_MingTanGuHun""beidong_mh_tooltip_4""beidong_mh_4""skill_wuywzm_ef_zqs"   .valid_modes moshi_1  
+combat_skill: .id "mtgh_wuywzm" .level 4 .type "ranged" .atk 120% .dmg 30% .crit 25% .launch 432 .target ~1234 .is_crit_valid True  .effect "skill_wuywzm_ef_sh_lv5" "skill_wuywzm_ef_jld_lv5"	.condensed_tooltip_effects_per_line 1.required_performer_hp_range 0 50% .can_be_riposted true .valid_modes moshi_1
+combat_skill: .id "mtgh_wuywzm" .level 4 .effect "skill_wuywzm_ef_tool_JiaFuShi" "MTGH_quirk_recall_quirks_MingTanGuHun" "beidong_mh_tooltip_4" "beidong_mh_4" "skill_wuywzm_ef_zqs"   .valid_modes moshi_1
 
 
 //Ä£Ê½
@@ -141,32 +141,32 @@ mode: .id moshi_3 .battle_complete_combat_skill_id move
 mode: .id moshi_tooltip .battle_complete_combat_skill_id move
 
 
-//ÇáÐÍ "light" ¡¢ÖØÐÍ "heavy"£¬ÒâÒå²»Ã÷ *
+//ï¿½ï¿½ï¿½ï¿½ "light" ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ "heavy"ï¿½ï¿½ï¿½ï¿½ï¿½å²»ï¿½ï¿½ *
 tag: .id "light"
-//ÎÞÐÅÑö "non-religious" ¡¢ÓÐÐÅÑö "religious"£¬ÓÃÓÚÔúÓª¼¼ÄÜ *
+//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ "non-religious" ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ "religious"ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Óªï¿½ï¿½ï¿½ï¿½ *
 tag: .id "non-religious"
-//Ö¸¶¨½¨Öþ¼Ó³É£¬ÓÃÓÚÇøÓò½¨Öþ *
+//Ö¸ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ó³É£ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ *
 tag: .id "library"
-//ÓÃÓÚ-Í¬¶Ó²»¼æÈÝ½ÇÉ«*
+//ï¿½ï¿½ï¿½ï¿½-Í¬ï¿½Ó²ï¿½ï¿½ï¿½ï¿½Ý½ï¿½É«*
 tag: .id "lonely-soul"
 
-//Í¬¶Ó²»¼æÈÝ½ÇÉ«*
+//Í¬ï¿½Ó²ï¿½ï¿½ï¿½ï¿½Ý½ï¿½É«*
 incompatible_party_member: .id lonely-soul_limit .hero_tag lonely-soul
 
-//ËÀÍöÌØÐ§-¶ÓÓÑ·½
+//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ð§-ï¿½ï¿½ï¿½Ñ·ï¿½
 death_reaction: .target_allies true .target_enemies false .effects "MingBao_WoFang"
-//ËÀÍöÌØÐ§-µÐÈË·½
+//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ð§-ï¿½ï¿½ï¿½Ë·ï¿½
 death_reaction: .target_allies false .target_enemies true .effects "MingBao_DiFang"
 
-//ËÀÃÅbuff
-deaths_door: .buffs MTGH_die_1 MTGH_die_2 MTGH_die_3  .recovery_buffs  .recovery_heart_attack_buffs heartattackACCDebuff heartattackDMGLowDebuff heartattackDMGHighDebuff heartattackSPDDebuff heartattackSRDebuff .enter_effects mtgh_XieXian_JianShang  MTGH_die_it  MTGH_quirk_recall_quirks_MingHanNingXin.enter_effect_round_cooldown 1
+//ï¿½ï¿½ï¿½ï¿½buff
+deaths_door: .buffs MTGH_die_1 MTGH_die_2 MTGH_die_3 .recovery_buffs mtgh_stealth_recovery mtgh_dmg_boost_recovery .recovery_heart_attack_buffs heartattackACCDebuff heartattackDMGLowDebuff heartattackDMGHighDebuff heartattackSPDDebuff heartattackSRDebuff .enter_effects mtgh_XieXian_JianShang  MTGH_die_it  MTGH_quirk_recall_quirks_MingHanNingXin.enter_effect_round_cooldown 1
 
-///·è¿ñÐÞ¸Ä
+///ï¿½ï¿½ï¿½ï¿½Þ¸ï¿½
 overstressed_modifier: .override_trait_type_ids MingHaiHuHuan .override_trait_type_chances 0.5
-///ÃÀµÂÐÞ¸Ä
+///ï¿½ï¿½ï¿½ï¿½ï¿½Þ¸ï¿½
 overstressed_modifier: .override_trait_type_ids YongHenGguDu  .override_trait_type_chances 0.5
 
-//ÑªÏßÐ§¹û
+//Ñªï¿½ï¿½Ð§ï¿½ï¿½
 //hp_reaction: .hp_ratio 1    .is_under true .effects "mtgh_XieXian"
 //hp_reaction: .hp_ratio 0.80 .is_under true .effects "mtgh_XieXian"
 //hp_reaction: .hp_ratio 0.60 .is_under true .effects "mtgh_XieXian"
@@ -174,17 +174,17 @@ overstressed_modifier: .override_trait_type_ids YongHenGguDu  .override_trait_ty
 //hp_reaction: .hp_ratio 0.20 .is_under true .effects "mtgh_XieXian"
 
 
-//¶ÓÎéÀïµÄÍÆ¼öÎ»ÖÃ*
+//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Æ¼ï¿½Î»ï¿½ï¿½*
 controlled: .target_rank 4
 
 
 
-//Ó¢ÐÛ±àºÅ£¬ÓÃÓÚ¼ÍÄî*
+//Ó¢ï¿½Û±ï¿½Å£ï¿½ï¿½ï¿½ï¿½Ú¼ï¿½ï¿½ï¿½*
 id_index: .index 2446
 
-//                 ±ØÈ»Ð´true                         ¿É¿ªÆôµÄÕ½¶·¼¼ÄÜÉÏÏÞ  *
+//                 ï¿½ï¿½È»Ð´true                         ï¿½É¿ï¿½ï¿½ï¿½ï¿½ï¿½Õ½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½  *
 skill_selection: .can_select_combat_skills true .number_of_selected_combat_skills_max 7
 
-//Ó¢ÐÛ³õÊ¼Éè¶¨  *
-//              ÊÇ·ñÆôÓÃ³õÊ¼»¯Éè¶¨          ³õÊ¼»Æñ±ÏÂÏÞ                       ³õÊ¼»Æñ±ÉÏÏÞ                     ³õÊ¼ºìñ±ÏÂÏÞ                      ³õÊ¼ºìñ±ÉÏÏÞ                     ³õÊ¼×¨ÊôÔúÓª¼¼ÄÜÊý                        ³õÊ¼¹«¹²ÔúÓª¼¼ÄÜÊý                 ³õÊ¼½âËø¼¼ÄÜÊý              Ó¢ÐÛÂí³µ´óË¢ÐÂÌá¹©Ó¢ÐÛÊýÁ¿  Ó¢ÐÛÂí³µË¢ÐÂ¸ÅÂÊ·Ý¶î                        
+//Ó¢ï¿½Û³ï¿½Ê¼ï¿½è¶¨  *
+//              ï¿½Ç·ï¿½ï¿½ï¿½ï¿½Ã³ï¿½Ê¼ï¿½ï¿½ï¿½è¶¨          ï¿½ï¿½Ê¼ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½                       ï¿½ï¿½Ê¼ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½                     ï¿½ï¿½Ê¼ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½                      ï¿½ï¿½Ê¼ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½                     ï¿½ï¿½Ê¼×¨ï¿½ï¿½ï¿½ï¿½Óªï¿½ï¿½ï¿½ï¿½ï¿½ï¿½                        ï¿½ï¿½Ê¼ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Óªï¿½ï¿½ï¿½ï¿½ï¿½ï¿½                 ï¿½ï¿½Ê¼ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½              Ó¢ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ë¢ï¿½ï¿½ï¿½á¹©Ó¢ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½  Ó¢ï¿½ï¿½ï¿½ï¿½Ë¢ï¿½Â¸ï¿½ï¿½Ê·Ý¶ï¿½
 generation: .is_generation_enabled true .number_of_positive_quirks_min 2 .number_of_positive_quirks_max 4 .number_of_negative_quirks_min 0 .number_of_negative_quirks_max 2 .number_of_class_specific_camping_skills 2 .number_of_shared_camping_skills 0 .number_of_random_combat_skills 11 .number_of_cards_in_deck 6 .card_chance 1.0   .town_event_dependency mtgh_YingXiongDengChang

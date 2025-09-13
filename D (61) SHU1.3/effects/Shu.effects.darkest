@@ -1,7 +1,7 @@
-	
+
 effect: .name "Shu DeathHeal" .target "performer" .curio_result_type "positive" .chance 100% .heal_percent 1	.on_hit true .on_miss true .queue false .has_description false .can_crit_heal false .apply_once true
 effect: .name "Shu DeathSteal" .target "performer" .curio_result_type "positive" .chance 100% .steal_buff_source_type bsrc_deathsdoor_recovery 1	.on_hit true .on_miss true .queue true .has_description false .can_crit_heal false .apply_once true
-effect: .name "Shu DeathStealth" .target "performer" .chance 10000% .stealth 1 .duration 2 .on_hit true .on_miss true 
+effect: .name "Shu DeathStealth" .target "performer" .chance 10000% .stealth 1 .duration 2 .on_hit true .on_miss true
 
 //--------------------------------------------------充能
 
@@ -126,7 +126,7 @@ effect: .name "Shu SK5 healA 53" .target "performer".chance 30% .heal 1 .on_hit 
 effect: .name "Shu SK5 healA 54" .target "performer".chance 30% .heal 1 .on_hit true .on_miss false .has_description false .apply_once true
 
 //--------------------------------------------------SK6
-effect: .name "Shu Sk6 atkbf 1" .curio_result_type "positive" .target "performer" .chance 100% .buff_ids RShu_Sk6_atk .on_hit true .on_miss false .has_description false .skill_instant true 
+effect: .name "Shu Sk6 atkbf 1" .curio_result_type "positive" .target "performer" .chance 100% .buff_ids RShu_Sk6_atk .on_hit true .on_miss false .has_description false .skill_instant true
 effect: .name "Shu Sk6 killcorpse" .target "target" .chance 100% .kill_enemy_types corpse .on_hit true .on_miss false .has_description false .apply_once true
 
 effect: .name "Shu SK6 healA 1" .target "performer_group" .chance 100% .healstress 3 .on_hit true .on_miss false .has_description false .apply_once false
@@ -168,8 +168,8 @@ effect: .name "Shu ClearPTB" .target "performer_group_other" .chance 100% .steal
 effect: .name "Shu ClearPPB" .target "performer" .chance 100% .steal_buff_source_type bsrc_deathsdoor_recovery_heart_attack .on_hit true .on_miss true .has_description false .apply_once true
 
 //SK7CD
-effect: .name "Shu Daze CD" .target "performer" .curio_result_type "negative" .chance 0%  .daze 1 .duration 1 .on_hit false .on_miss false .can_apply_on_death true .has_description false
-effect: .name "Shu Dis Daze" .target "performer" .chance 100% .buff_ids "Shu_DisDaze" .apply_once true .on_hit true .on_miss true .duration 1 .buff_duration_type quest_end .has_description false 
+effect: .name "Shu Daze CD" .target "performer" .curio_result_type "negative" .chance 0%  .daze 1 .duration 1 .on_hit true .on_miss false .can_apply_on_death true .has_description false
+effect: .name "Shu Dis Daze" .target "performer" .chance 100% .buff_ids "Shu_DisDaze" .apply_once true .on_hit true .on_miss true .duration 1 .buff_duration_type quest_end .has_description false
 
 //美德与折磨
 effect: .name "SHUBUGB_healeffect1" .target "target" .chance 100% .heal_percent 0.1 .on_hit true .on_miss true .has_description false .apply_once true

@@ -5,16 +5,16 @@
 effect: .name "deo_crit_effect" .target "performer"  .curio_result_type "positive" .chance 100% .combat_stat_buff 1 .protection_rating_add 0.1 .on_hit true .on_miss false .duration 4 .apply_once true
 //All
 effect: .name "Deo_Remove".target "performer"  .curio_result_type "positive" .chance 500% .steal_buff_source_type bsrc_flashback_result  .on_hit true .on_miss false  .unstealth 1 .has_description false
-effect: .name "Deo_false_remove".target "performer"  .curio_result_type "positive" .chance 500%  .buff_ids "Deo_false_remove" .on_hit true .skill instant true 
+effect: .name "Deo_false_remove".target "performer"  .curio_result_type "positive" .chance 500%  .buff_ids "Deo_false_remove" .on_hit true .skill instant true
 effect: .name "etherealness_c_self_false" .target "performer"  .chance 100% .on_hit true .on_miss true .queue false .skill instant true .buff_ids "etherealness_c_self_false"
 //etherealness_a
 effect: .name "switch_mode_etherealness_b_self" .target "performer" .set_mode etherealness_b .chance 100% .on_hit true .on_miss true .queue false .apply_once true .has_description false
 effect: .name "deovolente_self_stealth" .target "performer" .curio_result_type "positive" .chance 100% .stealth 1 .buff_ids "Deo_Less_weight" .on_hit true .on_miss true .duration 1 .buff_source_type bsrc_flashback_result .buff_duration_type combat_end .has_description false
-effect: .name "deo_tag_1" .target "target" .curio_result_type "negative" .chance 100% .tag 1 .buff_ids "Her_crit_1" "etherealness_des" .on_hit true .on_miss false .duration 3 
+effect: .name "deo_tag_1" .target "target" .curio_result_type "negative" .chance 100% .tag 1 .buff_ids "Her_crit_1" "etherealness_des" .on_hit true .on_miss false .duration 3
 effect: .name "deo_tag_2" .target "target" .curio_result_type "negative" .chance 120% .tag 1 .buff_ids "Her_crit_2" "etherealness_des" .on_hit true .on_miss false .duration 4
 effect: .name "deo_tag_3" .target "target" .curio_result_type "negative" .chance 140% .tag 1 .buff_ids "Her_crit_3" "etherealness_des" .on_hit true .on_miss false .duration 5
 effect: .name "Deo_dis_move" .target "performer" .curio_result_type "negative" .chance 500% .buff_ids "Deo_disable_move"  .on_hit true .on_miss true .duration 1 .has_description false
-effect: .name "Deo_des" .target "performer" .curio_result_type "positive" .chance 500% .buff_ids "etherealness_cooldown"  .on_hit true .on_miss true .duration 1 
+effect: .name "Deo_des" .target "performer" .curio_result_type "positive" .chance 500% .buff_ids "etherealness_cooldown"  .on_hit true .on_miss true .duration 1
 effect: .name "deo_push" .target "performer" .curio_result_type "negative" .chance 0% .push 1 .on_hit true .on_miss true  .has_description false
 
 //effect: .name "deo_ITAIDMGdown" .target "performer" .chance 500% .curio_result_type "negative" .buff_ids "lucia_ITAIDMGdownH" "lucia_ITAIDMGdownL" .duration 1 .on_hit true .on_miss true .apply_once true
@@ -27,11 +27,11 @@ effect: .name "Deo_clear_2" .target "target" .chance 100% .curio_result_type "po
 effect: .name "Deo_clear_3" .target "target" .chance 100% .curio_result_type "positive" .unstun 1 .clearDotStress 1 .healstress 10 .untag 1 .on_hit true .on_miss true .apply_once true .queue true
 effect: .name "Deo_guard_by_them" .target "target" .swap_source_and_target true .chance 100% .guard 1 .on_hit true .on_miss true .duration 1 .has_description false .queue true
 //dusk
-effect: .name "Deo_Crit_tagged_1" .target "performer" .chance 100% .curio_result_type "positive" .keyStatus "tagged" .combat_stat_buff 1 .crit_chance_add 10% .damage_low_multiply 50% .damage_high_multiply 50% .on_hit true .on_miss true 
-effect: .name "Deo_Crit_tagged_2" .target "performer" .chance 100% .curio_result_type "positive" .keyStatus "tagged" .combat_stat_buff 1 .crit_chance_add 10% .damage_low_multiply 65% .damage_high_multiply 65% .on_hit true .on_miss true 
-effect: .name "Deo_Crit_tagged_3" .target "performer" .chance 100% .curio_result_type "positive" .keyStatus "tagged" .combat_stat_buff 1 .crit_chance_add 15% .damage_low_multiply 80% .damage_high_multiply 80% .on_hit true .on_miss true 
-effect: .name "Deo_Crit_tagged_4" .target "performer" .chance 100% .curio_result_type "positive" .keyStatus "tagged" .combat_stat_buff 1 .crit_chance_add 15% .damage_low_multiply 95% .damage_high_multiply 95% .on_hit true .on_miss true 
-effect: .name "Deo_Crit_tagged_5" .target "performer" .chance 100% .curio_result_type "positive" .keyStatus "tagged" .combat_stat_buff 1 .crit_chance_add 20% .damage_low_multiply 110% .damage_high_multiply 110% .on_hit true .on_miss true 
+effect: .name "Deo_Crit_tagged_1" .target "performer" .chance 100% .curio_result_type "positive" .keyStatus "tagged" .combat_stat_buff 1 .crit_chance_add 10% .damage_low_multiply 50% .damage_high_multiply 50% .on_hit true .on_miss true
+effect: .name "Deo_Crit_tagged_2" .target "performer" .chance 100% .curio_result_type "positive" .keyStatus "tagged" .combat_stat_buff 1 .crit_chance_add 10% .damage_low_multiply 65% .damage_high_multiply 65% .on_hit true .on_miss true
+effect: .name "Deo_Crit_tagged_3" .target "performer" .chance 100% .curio_result_type "positive" .keyStatus "tagged" .combat_stat_buff 1 .crit_chance_add 15% .damage_low_multiply 80% .damage_high_multiply 80% .on_hit true .on_miss true
+effect: .name "Deo_Crit_tagged_4" .target "performer" .chance 100% .curio_result_type "positive" .keyStatus "tagged" .combat_stat_buff 1 .crit_chance_add 15% .damage_low_multiply 95% .damage_high_multiply 95% .on_hit true .on_miss true
+effect: .name "Deo_Crit_tagged_5" .target "performer" .chance 100% .curio_result_type "positive" .keyStatus "tagged" .combat_stat_buff 1 .crit_chance_add 20% .damage_low_multiply 110% .damage_high_multiply 110% .on_hit true .on_miss true
 effect: .name "Deo_Destealth" .target "performer" .chance 500% .unstealth 1  .on_hit true .on_miss true
 effect: .name "Deo_bleed_1" .target "target" .curio_result_type "negative" .chance 90% .dotBleed 1 .duration 3 .on_hit true .on_miss true
 effect: .name "Deo_bleed_2" .target "target" .curio_result_type "negative" .chance 105% .dotBleed 1 .duration 4 .on_hit true .on_miss true
@@ -76,7 +76,7 @@ effect: .name "Deo_tag_that_5_s"  .target "performer" .curio_result_type "negati
 effect: .name "Deo_cannot_guard"  .target "target" .curio_result_type "negative" .chance 500% .buff_ids "cannot_guarded" "cannot_guarding" .clear_guarding 1 .clearguarded 1 .duration 3 .apply_once true .on_hit true .on_miss false
 effect: .name "dawn_dis" .target "performer" .curio_result_type "positive" .chance 500% .buff_ids "dawn_disable_stun_5"  .on_hit true .on_miss true .duration 5 .has_description false
 effect: .name "dawn_des" .target "performer" .curio_result_type "positive" .chance 500% .buff_ids "dawn_cooldown" .on_hit true .on_miss true .skill instant true
-effect: .name "deo_stun" .target "target" .curio_result_type "negative" .chance 0% .stun 1 .skill instant true  .on_hit false .on_miss false .has_description false
+effect: .name "deo_stun" .target "target" .curio_result_type "negative" .chance 0% .stun 1 .skill instant true  .on_hit true .on_miss false .has_description false
 effect: .name "dawn_false_des" .target "performer" .curio_result_type "positive" .chance 500% .buff_ids "dawn_false_cooldawn" .on_hit true .on_miss true .duration 5 .has_description false
 //starfall
 effect: .name "Deo_star_bleed_1" .target "target" .curio_result_type "negative" .chance 100%  .dotBleed 2 .duration 3	.on_hit true .on_miss false .can_apply_on_death true
@@ -93,19 +93,19 @@ effect: .name "Deo_dmg_vs_bleed" .target "performer" .curio_result_type "positiv
 effect: .name "Deo_clear_body" .target "target_group" .curio_result_type "negative" .chance 100% .kill_enemy_types corpse	.on_hit true .on_miss false .can_apply_on_death true .queue true
 effect: .name "starfall_dis" .target "performer" .curio_result_type "positive" .chance 500% .buff_ids "starfall_disable_poison_3"  .on_hit true .on_miss true .duration 3 .has_description false
 effect: .name "starfall_des" .target "performer" .curio_result_type "positive" .chance 500% .buff_ids "starfall_cooldown" .on_hit true .on_miss true  .skill instant true
-effect: .name "deo_poison" .target "target" .curio_result_type "negative" .chance 0%  .dotPoison 1 .duration 1 .skill instant true .on_hit false .on_miss false .has_description false .queue true
+effect: .name "deo_poison" .target "target" .curio_result_type "negative" .chance 0%  .dotPoison 1 .duration 1 .skill instant true .on_hit true .on_miss false .has_description false .queue true
 effect: .name "starfall_false_des" .target "performer" .curio_result_type "positive" .chance 500% .buff_ids "starfall_false_cooldown" .on_hit true .on_miss true .duration 3 .has_description false
 //wine_of_arrogance
-effect: .name "Deo_self_heal_p" .target "performer" .chance 100%	.curio_result_type "positive" .heal_percent 75%  .healstress 10 .on_hit true .on_miss false 
+effect: .name "Deo_self_heal_p" .target "performer" .chance 100%	.curio_result_type "positive" .heal_percent 75%  .healstress 10 .on_hit true .on_miss false
 effect: .name "Deo_target_tag" .target "target" .chance 200%	.curio_result_type "negative" .duration 1 .buff_ids "Deo_crit_received" .combat_stat_buff 1 .crit_chance_add 3% .damage_low_multiply -15%  .damage_high_multiply -15% .on_hit true .on_miss false .buff_duration_type combat_end
 effect: .name "Deo_dmg_L".target "performer" .chance 100%	.curio_result_type "positive" .duration 1 .buff_ids "Deo_dmg_L" .on_hit true .on_miss false .buff_duration_type quest_end .buff_source_type bsrc_item
 effect: .name "Deo_dmg_H".target "performer" .chance 100%	.curio_result_type "positive" .duration 1 .buff_ids "Deo_dmg_H" .on_hit true .on_miss false .buff_duration_type quest_end .buff_source_type bsrc_item
 effect: .name "Deo_Wine_Crit".target "performer" .chance 100%	.curio_result_type "positive" .duration 1 .buff_ids "Deo_Wine_Crit" .on_hit true .on_miss false .buff_duration_type quest_end .buff_source_type bsrc_item
-effect: .name "Deo_atk_vs_bleed" .target "performer" .chance 100% .keyStatus "bleeding"	.curio_result_type "positive" .combat_stat_buff 1 .attack_rating_add 499% .on_hit true .on_miss false 
+effect: .name "Deo_atk_vs_bleed" .target "performer" .chance 100% .keyStatus "bleeding"	.curio_result_type "positive" .combat_stat_buff 1 .attack_rating_add 499% .on_hit true .on_miss false
 //ephemeral_echo
 effect: .name "Deo_rip_L_dmg".target "performer" .curio_result_type "positive" .chance 100% .riposte 1 .riposte_on_hit_chance_add 100% .riposte_on_miss_chance_add 100% .apply_once true .duration 2 .on_hit true .on_miss true .damage_low_multiply -0.2  .damage_high_multiply -0.2  .crit_chance_add 0%
 effect: .name "Deo_rip_H_dmg".target "performer" .chance 100%	.curio_result_type "positive" .buff_ids "Deo_rip_combat_L" "Deo_rip_combat_H" .on_hit true .on_miss true .duration 1 .buff_duration_type combat_end
-effect: .name "switch_mode_etherealness_a_self_rip" .target "performer" .set_mode etherealness_a .chance 100% .on_hit true .on_miss false .queue false 
+effect: .name "switch_mode_etherealness_a_self_rip" .target "performer" .set_mode etherealness_a .chance 100% .on_hit true .on_miss false .queue false
 effect: .name "Deo_Remove_rip" .target "performer" .curio_result_type "positive" .chance 500% .steal_buff_source_type bsrc_flashback_result  .on_hit true .on_miss false  .unstealth 1 .clear_riposte 1
 effect: .name "Deo_eph_pro" .target "performer" .curio_result_type "positive" .chance 500%   .on_hit true .on_miss false  .combat_stat_buff 1 .protection_rating_add 33% .duration 2
 effect: .name "Deo_untrue_title" .target "performer" .curio_result_type "positive" .chance 500%  .skill instant true .on_hit true .on_miss true  .buff_ids "Deo_untrue_title"
@@ -119,6 +119,6 @@ effect: .name "Deo_quirk_5"  .target "performer" .curio_result_type "positive" .
 effect: .name "Deo_mark_self" .target "performer" .curio_result_type "negative" .chance 100% .tag 1	.on_hit true .on_miss false .queue true
 effect: .name "Deo_action" .chance 100%  .on_hit true .on_miss true .apply_once false .target performer .buff_ids "Deo+1action" .has_description false
 effect: .name "Deo_trait_dmg" .target "target" .curio_result_type "positive" .chance 100% .combat_stat_buff 1 .damage_high_multiply 10% .damage_low_multiply 10% .crit_chance_add 10%	.on_hit true .on_miss true	.queue true .buff_duration_type combat_end .duration 1
-effect: .name "Deo_trait_heal" .target "target_group" .curio_result_type "positive" .chance 100% .healstress 10 	.on_hit true .on_miss true	.queue true 
+effect: .name "Deo_trait_heal" .target "target_group" .curio_result_type "positive" .chance 100% .healstress 10 	.on_hit true .on_miss true	.queue true
 effect: .name "heal_self_marks" .target "target" .curio_result_type "positive" .chance 100% .heal 10	.on_hit true .on_miss true	.queue true
 effect: .name "BarkStres_deo" .target "target" .curio_result_type "positive" .chance 100% .stress 5	.on_hit true .on_miss true	.queue true
