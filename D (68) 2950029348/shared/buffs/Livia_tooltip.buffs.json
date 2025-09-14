@@ -1,0 +1,5530 @@
+{
+   "buffs":
+   [
+	  {
+         "id" : "SK1_Livia_BFTT1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK1_Livia1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK1_Livia_BFTT1_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK1_Livia1_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK1_Livia_BFTT1_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK1_Livia1_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK1_Livia_BFTT1_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK1_Livia1_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK1_Livia_BFTT1_4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK1_Livia1_4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK1_Livia_BFTT2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK1_Livia2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK1_Livia_BFTT2_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK1_Livia2_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK1_Livia_BFTT2_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK1_Livia2_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK1_Livia_BFTT2_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK1_Livia2_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK1_Livia_BFTT2_4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK1_Livia2_4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK1_Livia_BFTT3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK1_Livia3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK1_Livia_BFTT3_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK1_Livia3_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK1_Livia_BFTT3_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK1_Livia3_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK1_Livia_BFTT3_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK1_Livia3_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK1_Livia_BFTT3_4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK1_Livia3_4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK1_Livia_BFTT4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK1_Livia4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK1_Livia_BFTT4_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK1_Livia4_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK1_Livia_BFTT4_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK1_Livia4_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK1_Livia_BFTT4_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK1_Livia4_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK1_Livia_BFTT4_4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK1_Livia4_4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK1_Livia_BFTT5",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK1_Livia5",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK1_Livia_BFTT5_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK1_Livia5_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK1_Livia_BFTT5_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK1_Livia5_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK1_Livia_BFTT5_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK1_Livia5_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK1_Livia_BFTT5_4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK1_Livia5_4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK2_Livia_BFTT1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK2_Livia1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK2_Livia_BFTT1_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK2_Livia1_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK2_Livia_BFTT1_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK2_Livia1_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK2_Livia_BFTT1_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK2_Livia1_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK2_Livia_BFTT1_4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK2_Livia1_4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK2_Livia_BFTT2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK2_Livia2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK2_Livia_BFTT2_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK2_Livia2_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK2_Livia_BFTT2_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK2_Livia2_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK2_Livia_BFTT2_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK2_Livia2_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK2_Livia_BFTT2_4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK2_Livia2_4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK2_Livia_BFTT3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK2_Livia3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK2_Livia_BFTT3_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK2_Livia3_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK2_Livia_BFTT3_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK2_Livia3_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK2_Livia_BFTT3_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK2_Livia3_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK2_Livia_BFTT3_4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK2_Livia3_4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK2_Livia_BFTT4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK2_Livia4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK2_Livia_BFTT4_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK2_Livia4_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK2_Livia_BFTT4_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK2_Livia4_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK2_Livia_BFTT4_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK2_Livia4_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK2_Livia_BFTT4_4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK2_Livia4_4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK2_Livia_BFTT5",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK2_Livia5",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK2_Livia_BFTT5_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK2_Livia5_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK2_Livia_BFTT5_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK2_Livia5_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK2_Livia_BFTT5_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK2_Livia5_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK2_Livia_BFTT5_4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK2_Livia5_4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK3_Livia_BFTT1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK3_Livia1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK3_Livia_BFTT1_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK3_Livia1_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK3_Livia_BFTT1_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK3_Livia1_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK3_Livia_BFTT1_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK3_Livia1_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK3_Livia_BFTT1_4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK3_Livia1_4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK3_Livia_BFTT2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK3_Livia2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK3_Livia_BFTT2_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK3_Livia2_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK3_Livia_BFTT2_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK3_Livia2_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK3_Livia_BFTT2_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK3_Livia2_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK3_Livia_BFTT2_4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK3_Livia2_4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK3_Livia_BFTT3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK3_Livia3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK3_Livia_BFTT3_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK3_Livia3_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK3_Livia_BFTT3_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK3_Livia3_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK3_Livia_BFTT3_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK3_Livia3_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK3_Livia_BFTT3_4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK3_Livia3_4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK3_Livia_BFTT4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK3_Livia4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK3_Livia_BFTT4_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK3_Livia4_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK3_Livia_BFTT4_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK3_Livia4_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK3_Livia_BFTT4_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK3_Livia4_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK3_Livia_BFTT4_4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK3_Livia4_4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK3_Livia_BFTT5",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK3_Livia5",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK3_Livia_BFTT5_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK3_Livia5_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK3_Livia_BFTT5_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK3_Livia5_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK3_Livia_BFTT5_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK3_Livia5_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK3_Livia_BFTT5_4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK3_Livia5_4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK4_Livia_BFTT1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK4_Livia1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK4_Livia_BFTT1_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK4_Livia1_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK4_Livia_BFTT1_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK4_Livia1_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK4_Livia_BFTT1_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK4_Livia1_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK4_Livia_BFTT1_4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK4_Livia1_4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK4_Livia_BFTT2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK4_Livia2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK4_Livia_BFTT2_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK4_Livia2_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK4_Livia_BFTT2_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK4_Livia2_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK4_Livia_BFTT2_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK4_Livia2_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK4_Livia_BFTT2_4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK4_Livia2_4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK4_Livia_BFTT3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK4_Livia3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK4_Livia_BFTT3_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK4_Livia3_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK4_Livia_BFTT3_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK4_Livia3_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK4_Livia_BFTT3_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK4_Livia3_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK4_Livia_BFTT3_4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK4_Livia3_4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK4_Livia_BFTT4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK4_Livia4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK4_Livia_BFTT4_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK4_Livia4_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK4_Livia_BFTT4_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK4_Livia4_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK4_Livia_BFTT4_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK4_Livia4_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK4_Livia_BFTT4_4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK4_Livia4_4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK4_Livia_BFTT5",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK4_Livia5",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK4_Livia_BFTT5_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK4_Livia5_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK4_Livia_BFTT5_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK4_Livia5_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK4_Livia_BFTT5_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK4_Livia5_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK4_Livia_BFTT5_4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK4_Livia5_4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK5_Livia_BFTT1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK5_Livia1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK5_Livia_BFTT1_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK5_Livia1_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK5_Livia_BFTT1_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK5_Livia1_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK5_Livia_BFTT1_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK5_Livia1_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK5_Livia_BFTT1_4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK5_Livia1_4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK5_Livia_BFTT2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK5_Livia2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK5_Livia_BFTT2_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK5_Livia2_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK5_Livia_BFTT2_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK5_Livia2_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK5_Livia_BFTT2_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK5_Livia2_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK5_Livia_BFTT2_4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK5_Livia2_4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK5_Livia_BFTT3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK5_Livia3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK5_Livia_BFTT3_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK5_Livia3_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK5_Livia_BFTT3_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK5_Livia3_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK5_Livia_BFTT3_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK5_Livia3_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK5_Livia_BFTT3_4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK5_Livia3_4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK5_Livia_BFTT4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK5_Livia4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK5_Livia_BFTT4_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK5_Livia4_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK5_Livia_BFTT4_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK5_Livia4_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK5_Livia_BFTT4_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK5_Livia4_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK5_Livia_BFTT4_4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK5_Livia4_4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK5_Livia_BFTT5",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK5_Livia5",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK5_Livia_BFTT5_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK5_Livia5_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK5_Livia_BFTT5_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK5_Livia5_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK5_Livia_BFTT5_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK5_Livia5_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK5_Livia_BFTT5_4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK5_Livia5_4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK6_Livia_BFTT1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK6_Livia1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK6_Livia_BFTT1_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK6_Livia1_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK6_Livia_BFTT1_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK6_Livia1_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK6_Livia_BFTT1_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK6_Livia1_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK6_Livia_BFTT1_4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK6_Livia1_4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK6_Livia_BFTT2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK6_Livia2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK6_Livia_BFTT2_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK6_Livia2_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK6_Livia_BFTT2_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK6_Livia2_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK6_Livia_BFTT2_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK6_Livia2_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK6_Livia_BFTT2_4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK6_Livia2_4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK6_Livia_BFTT3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK6_Livia3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK6_Livia_BFTT3_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK6_Livia3_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK6_Livia_BFTT3_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK6_Livia3_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK6_Livia_BFTT3_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK6_Livia3_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK6_Livia_BFTT3_4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK6_Livia3_4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK6_Livia_BFTT4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK6_Livia4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK6_Livia_BFTT4_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK6_Livia4_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK6_Livia_BFTT4_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK6_Livia4_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK6_Livia_BFTT4_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK6_Livia4_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK6_Livia_BFTT4_4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK6_Livia4_4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK6_Livia_BFTT5",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK6_Livia5",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK6_Livia_BFTT5_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK6_Livia5_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK6_Livia_BFTT5_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK6_Livia5_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK6_Livia_BFTT5_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK6_Livia5_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK6_Livia_BFTT5_4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK6_Livia5_4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK7_Livia_BFTT1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK7_Livia1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK7_Livia_BFTT1_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK7_Livia1_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK7_Livia_BFTT1_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK7_Livia1_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK7_Livia_BFTT1_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK7_Livia1_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK7_Livia_BFTT1_4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK7_Livia1_4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK7_Livia_BFTT2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK7_Livia2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK7_Livia_BFTT2_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK7_Livia2_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK7_Livia_BFTT2_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK7_Livia2_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK7_Livia_BFTT2_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK7_Livia2_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK7_Livia_BFTT2_4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK7_Livia2_4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK7_Livia_BFTT3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK7_Livia3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK7_Livia_BFTT3_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK7_Livia3_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK7_Livia_BFTT3_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK7_Livia3_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK7_Livia_BFTT3_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK7_Livia3_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK7_Livia_BFTT3_4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK7_Livia3_4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK7_Livia_BFTT4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK7_Livia4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK7_Livia_BFTT4_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK7_Livia4_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK7_Livia_BFTT4_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK7_Livia4_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK7_Livia_BFTT4_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK7_Livia4_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK7_Livia_BFTT4_4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK7_Livia4_4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK7_Livia_BFTT5",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK7_Livia5",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK7_Livia_BFTT5_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK7_Livia5_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK7_Livia_BFTT5_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK7_Livia5_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK7_Livia_BFTT5_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK7_Livia5_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK7_Livia_BFTT5_4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK7_Livia5_4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK8_Livia_BFTT1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK8_Livia1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK8_Livia_BFTT1_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK8_Livia1_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK8_Livia_BFTT1_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK8_Livia1_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK8_Livia_BFTT1_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK8_Livia1_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK8_Livia_BFTT1_4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK8_Livia1_4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK8_Livia_BFTT2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK8_Livia2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK8_Livia_BFTT2_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK8_Livia2_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK8_Livia_BFTT2_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK8_Livia2_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK8_Livia_BFTT2_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK8_Livia2_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK8_Livia_BFTT2_4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK8_Livia2_4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK8_Livia_BFTT3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK8_Livia3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK8_Livia_BFTT3_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK8_Livia3_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK8_Livia_BFTT3_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK8_Livia3_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK8_Livia_BFTT3_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK8_Livia3_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK8_Livia_BFTT3_4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK8_Livia3_4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK8_Livia_BFTT4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK8_Livia4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK8_Livia_BFTT4_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK8_Livia4_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK8_Livia_BFTT4_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK8_Livia4_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK8_Livia_BFTT4_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK8_Livia4_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK8_Livia_BFTT4_4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK8_Livia4_4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK8_Livia_BFTT5",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK8_Livia5",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK8_Livia_BFTT5_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK8_Livia5_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK8_Livia_BFTT5_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK8_Livia5_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK8_Livia_BFTT5_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK8_Livia5_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK8_Livia_BFTT5_4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK8_Livia5_4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK9_Livia_BFTT1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK9_Livia1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK9_Livia_BFTT1_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK9_Livia1_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK9_Livia_BFTT1_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK9_Livia1_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK9_Livia_BFTT1_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK9_Livia1_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK9_Livia_BFTT1_4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK9_Livia1_4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK9_Livia_BFTT2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK9_Livia2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK9_Livia_BFTT2_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK9_Livia2_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK9_Livia_BFTT2_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK9_Livia2_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK9_Livia_BFTT2_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK9_Livia2_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK9_Livia_BFTT2_4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK9_Livia2_4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK9_Livia_BFTT3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK9_Livia3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK9_Livia_BFTT3_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK9_Livia3_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK9_Livia_BFTT3_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK9_Livia3_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK9_Livia_BFTT3_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK9_Livia3_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK9_Livia_BFTT3_4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK9_Livia3_4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK9_Livia_BFTT4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK9_Livia4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK9_Livia_BFTT4_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK9_Livia4_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK9_Livia_BFTT4_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK9_Livia4_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK9_Livia_BFTT4_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK9_Livia4_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK9_Livia_BFTT4_4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK9_Livia4_4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK9_Livia_BFTT5",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK9_Livia5",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK9_Livia_BFTT5_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK9_Livia5_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK9_Livia_BFTT5_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK9_Livia5_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK9_Livia_BFTT5_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK9_Livia5_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK9_Livia_BFTT5_4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK9_Livia5_4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK10_Livia_BFTT1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK10_Livia1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK10_Livia_BFTT1_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK10_Livia1_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK10_Livia_BFTT1_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK10_Livia1_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK10_Livia_BFTT1_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK10_Livia1_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK10_Livia_BFTT1_4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK10_Livia1_4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK10_Livia_BFTT2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK10_Livia2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK10_Livia_BFTT2_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK10_Livia2_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK10_Livia_BFTT2_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK10_Livia2_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK10_Livia_BFTT2_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK10_Livia2_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK10_Livia_BFTT2_4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK10_Livia2_4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK10_Livia_BFTT3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK10_Livia3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK10_Livia_BFTT3_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK10_Livia3_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK10_Livia_BFTT3_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK10_Livia3_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK10_Livia_BFTT3_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK10_Livia3_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK10_Livia_BFTT3_4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK10_Livia3_4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK10_Livia_BFTT4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK10_Livia4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK10_Livia_BFTT4_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK10_Livia4_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK10_Livia_BFTT4_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK10_Livia4_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK10_Livia_BFTT4_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK10_Livia4_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK10_Livia_BFTT4_4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK10_Livia4_4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK10_Livia_BFTT5",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK10_Livia5",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK10_Livia_BFTT5_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK10_Livia5_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK10_Livia_BFTT5_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK10_Livia5_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK10_Livia_BFTT5_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK10_Livia5_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK10_Livia_BFTT5_4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK10_Livia5_4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK11_Livia_BFTT1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK11_Livia1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK11_Livia_BFTT1_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK11_Livia1_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK11_Livia_BFTT1_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK11_Livia1_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK11_Livia_BFTT1_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK11_Livia1_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK11_Livia_BFTT1_4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK11_Livia1_4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK11_Livia_BFTT2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK11_Livia2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK11_Livia_BFTT2_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK11_Livia2_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK11_Livia_BFTT2_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK11_Livia2_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK11_Livia_BFTT2_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK11_Livia2_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK11_Livia_BFTT2_4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK11_Livia2_4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK11_Livia_BFTT3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK11_Livia3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK11_Livia_BFTT3_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK11_Livia3_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK11_Livia_BFTT3_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK11_Livia3_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK11_Livia_BFTT3_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK11_Livia3_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK11_Livia_BFTT3_4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK11_Livia3_4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK11_Livia_BFTT4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK11_Livia4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK11_Livia_BFTT4_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK11_Livia4_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK11_Livia_BFTT4_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK11_Livia4_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK11_Livia_BFTT4_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK11_Livia4_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK11_Livia_BFTT4_4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK11_Livia4_4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK11_Livia_BFTT5",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK11_Livia5",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK11_Livia_BFTT5_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK11_Livia5_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK11_Livia_BFTT5_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK11_Livia5_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK11_Livia_BFTT5_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK11_Livia5_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK11_Livia_BFTT5_4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK11_Livia5_4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK12_Livia_BFTT1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK12_Livia1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK12_Livia_BFTT1_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK12_Livia1_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK12_Livia_BFTT1_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK12_Livia1_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK12_Livia_BFTT1_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK12_Livia1_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK12_Livia_BFTT1_4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK12_Livia1_4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK12_Livia_BFTT2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK12_Livia2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK12_Livia_BFTT2_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK12_Livia2_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK12_Livia_BFTT2_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK12_Livia2_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK12_Livia_BFTT2_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK12_Livia2_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK12_Livia_BFTT2_4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK12_Livia2_4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK12_Livia_BFTT3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK12_Livia3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK12_Livia_BFTT3_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK12_Livia3_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK12_Livia_BFTT3_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK12_Livia3_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK12_Livia_BFTT3_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK12_Livia3_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK12_Livia_BFTT3_4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK12_Livia3_4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK12_Livia_BFTT4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK12_Livia4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK12_Livia_BFTT4_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK12_Livia4_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK12_Livia_BFTT4_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK12_Livia4_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK12_Livia_BFTT4_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK12_Livia4_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK12_Livia_BFTT4_4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK12_Livia4_4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK12_Livia_BFTT5",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK12_Livia5",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK12_Livia_BFTT5_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK12_Livia5_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK12_Livia_BFTT5_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK12_Livia5_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK12_Livia_BFTT5_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK12_Livia5_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK12_Livia_BFTT5_4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK12_Livia5_4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK13_Livia_BFTT1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK13_Livia1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK13_Livia_BFTT1_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK13_Livia1_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK13_Livia_BFTT1_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK13_Livia1_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK13_Livia_BFTT1_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK13_Livia1_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK13_Livia_BFTT1_4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK13_Livia1_4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK13_Livia_BFTT2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK13_Livia2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK13_Livia_BFTT2_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK13_Livia2_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK13_Livia_BFTT2_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK13_Livia2_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK13_Livia_BFTT2_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK13_Livia2_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK13_Livia_BFTT2_4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK13_Livia2_4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK13_Livia_BFTT3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK13_Livia3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK13_Livia_BFTT3_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK13_Livia3_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK13_Livia_BFTT3_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK13_Livia3_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK13_Livia_BFTT3_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK13_Livia3_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK13_Livia_BFTT3_4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK13_Livia3_4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK13_Livia_BFTT4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK13_Livia4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK13_Livia_BFTT4_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK13_Livia4_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK13_Livia_BFTT4_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK13_Livia4_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK13_Livia_BFTT4_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK13_Livia4_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK13_Livia_BFTT4_4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK13_Livia4_4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK13_Livia_BFTT5",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK13_Livia5",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK13_Livia_BFTT5_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK13_Livia5_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK13_Livia_BFTT5_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK13_Livia5_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK13_Livia_BFTT5_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK13_Livia5_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK13_Livia_BFTT5_4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK13_Livia5_4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK14_Livia_BFTT1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK14_Livia1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK14_Livia_BFTT1_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK14_Livia1_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK14_Livia_BFTT1_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK14_Livia1_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK14_Livia_BFTT1_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK14_Livia1_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK14_Livia_BFTT1_4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK14_Livia1_4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK14_Livia_BFTT2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK14_Livia2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK14_Livia_BFTT2_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK14_Livia2_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK14_Livia_BFTT2_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK14_Livia2_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK14_Livia_BFTT2_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK14_Livia2_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK14_Livia_BFTT2_4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK14_Livia2_4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK14_Livia_BFTT3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK14_Livia3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK14_Livia_BFTT3_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK14_Livia3_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK14_Livia_BFTT3_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK14_Livia3_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK14_Livia_BFTT3_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK14_Livia3_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK14_Livia_BFTT3_4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK14_Livia3_4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK14_Livia_BFTT4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK14_Livia4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK14_Livia_BFTT4_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK14_Livia4_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK14_Livia_BFTT4_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK14_Livia4_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK14_Livia_BFTT4_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK14_Livia4_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK14_Livia_BFTT4_4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK14_Livia4_4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK14_Livia_BFTT5",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK14_Livia5",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK14_Livia_BFTT5_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK14_Livia5_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK14_Livia_BFTT5_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK14_Livia5_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK14_Livia_BFTT5_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK14_Livia5_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK14_Livia_BFTT5_4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK14_Livia5_4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK15_Livia_BFTT1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK15_Livia1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK15_Livia_BFTT1_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK15_Livia1_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK15_Livia_BFTT1_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK15_Livia1_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK15_Livia_BFTT1_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK15_Livia1_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK15_Livia_BFTT1_4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK15_Livia1_4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK15_Livia_BFTT2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK15_Livia2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK15_Livia_BFTT2_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK15_Livia2_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK15_Livia_BFTT2_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK15_Livia2_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK15_Livia_BFTT2_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK15_Livia2_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK15_Livia_BFTT2_4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK15_Livia2_4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK15_Livia_BFTT3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK15_Livia3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK15_Livia_BFTT3_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK15_Livia3_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK15_Livia_BFTT3_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK15_Livia3_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK15_Livia_BFTT3_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK15_Livia3_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK15_Livia_BFTT3_4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK15_Livia3_4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK15_Livia_BFTT4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK15_Livia4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK15_Livia_BFTT4_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK15_Livia4_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK15_Livia_BFTT4_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK15_Livia4_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK15_Livia_BFTT4_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK15_Livia4_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK15_Livia_BFTT4_4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK15_Livia4_4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK15_Livia_BFTT5",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK15_Livia5",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK15_Livia_BFTT5_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK15_Livia5_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK15_Livia_BFTT5_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK15_Livia5_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK15_Livia_BFTT5_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK15_Livia5_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK15_Livia_BFTT5_4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK15_Livia5_4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK16_Livia_BFTT1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK16_Livia1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK16_Livia_BFTT1_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK16_Livia1_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK16_Livia_BFTT1_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK16_Livia1_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK16_Livia_BFTT1_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK16_Livia1_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK16_Livia_BFTT1_4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK16_Livia1_4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK16_Livia_BFTT2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK16_Livia2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK16_Livia_BFTT2_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK16_Livia2_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK16_Livia_BFTT2_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK16_Livia2_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK16_Livia_BFTT2_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK16_Livia2_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK16_Livia_BFTT2_4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK16_Livia2_4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK16_Livia_BFTT3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK16_Livia3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK16_Livia_BFTT3_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK16_Livia3_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK16_Livia_BFTT3_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK16_Livia3_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK16_Livia_BFTT3_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK16_Livia3_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK16_Livia_BFTT3_4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK16_Livia3_4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK16_Livia_BFTT4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK16_Livia4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK16_Livia_BFTT4_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK16_Livia4_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK16_Livia_BFTT4_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK16_Livia4_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK16_Livia_BFTT4_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK16_Livia4_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK16_Livia_BFTT4_4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK16_Livia4_4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK16_Livia_BFTT5",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK16_Livia5",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK16_Livia_BFTT5_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK16_Livia5_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK16_Livia_BFTT5_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK16_Livia5_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK16_Livia_BFTT5_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK16_Livia5_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK16_Livia_BFTT5_4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK16_Livia5_4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK17_Livia_BFTT1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK17_Livia1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK17_Livia_BFTT1_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK17_Livia1_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK17_Livia_BFTT1_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK17_Livia1_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK17_Livia_BFTT1_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK17_Livia1_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK17_Livia_BFTT1_4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK17_Livia1_4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK17_Livia_BFTT2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK17_Livia2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK17_Livia_BFTT2_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK17_Livia2_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK17_Livia_BFTT2_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK17_Livia2_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK17_Livia_BFTT2_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK17_Livia2_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK17_Livia_BFTT2_4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK17_Livia2_4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK17_Livia_BFTT3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK17_Livia3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK17_Livia_BFTT3_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK17_Livia3_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK17_Livia_BFTT3_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK17_Livia3_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK17_Livia_BFTT3_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK17_Livia3_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK17_Livia_BFTT3_4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK17_Livia3_4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK17_Livia_BFTT4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK17_Livia4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK17_Livia_BFTT4_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK17_Livia4_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK17_Livia_BFTT4_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK17_Livia4_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK17_Livia_BFTT4_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK17_Livia4_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK17_Livia_BFTT4_4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK17_Livia4_4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK17_Livia_BFTT5",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK17_Livia5",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK17_Livia_BFTT5_1",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK17_Livia5_1",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK17_Livia_BFTT5_2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK17_Livia5_2",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK17_Livia_BFTT5_3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK17_Livia5_3",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "SK17_Livia_BFTT5_4",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "SK17_Livia5_4",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      }
+   ]
+}

@@ -1,0 +1,1494 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>	
+
+	<language id="english">
+	
+    <entry id="hero_class_name_Livia"><![CDATA[Livia]]></entry>
+	
+	<entry id="str_inventory_title_estateLivia_Stw"><![CDATA[{colour_start|Reality}Everfrost Snowflake{colour_end}]]></entry>
+	<entry id="str_inventory_description_estateLivia_Stw"><![CDATA[Cure {colour_start|bleed}Bleed{colour_end}/{colour_start|blight}Blight{colour_end}
+	{colour_start|healhp}Heal{colour_end} 30% Max Hp
+	-100% {colour_start|bleed}DeathDoor{colour_end} Resistance
+	{colour_start|G1}(Combat End){colour_end}]]></entry>
+	
+	<entry id="str_skill_mode_info_Livia_A"><![CDATA[]]></entry>
+	<entry id="str_skill_mode_info_Livia_B"><![CDATA[]]></entry>
+	
+	<entry id="buff_rule_data_tooltip_tooltip"><![CDATA[]]></entry>
+	
+	<!-- <怪癖>// -->
+	
+	<entry id="str_quirk_name_Livia_Quirk1"><![CDATA[Little Secretary]]></entry>
+	<entry id="str_quirk_description_Livia_Quirk1"><![CDATA[+20% {colour_start|scouting}Scout{colour_end}Chance]]></entry>
+	
+	<!-- <怪癖触发 （已弃用）>// -->
+	
+	<!-- <工会描述>// -->
+	<entry id="action_verbose_body_guild_Livia"><![CDATA[Livia fights with her swordcane, and can stand as either a vanguard or healer. Compare to direct combat she is better versed at supporting her teammates, or healing them in order to keep them going. Under certain conditions, Livia can also use her abilities to control and change the flow of the battle.]]></entry>
+	<!-- <铁匠铺描述>// -->
+	<entry id="action_verbose_body_blacksmith_Livia"><![CDATA[Not everyone have the strength to wield heavy armors. Especially for a girl from another world with "Special Power", a dress with gracefulness and minute protection is all her need acting as a second in command. Do not underestimate the power of a swordcane neither, it is a modernized armor piercer. ]]></entry>
+	<!-- <营地描述>// -->
+	<entry id="action_verbose_body_camping_trainer_Livia"><![CDATA[Livia's faith drives all her actions, albeit still lacking, it is the only path to a capable leader. All who knows her will eventually begin to understand, this little girl has unwavering conviction. Only... Sometimes that formidable willpower became equally as strong at limiting her choices... ]]></entry>
+	
+	
+	
+	
+	<!-- <buff标签名字>// -->
+	<entry id="buff_rule_data_tooltip_Livia_Skill_1"><![CDATA[Stinging Steps]]></entry>
+	<entry id="buff_rule_data_tooltip_Livia_Skill_2"><![CDATA[Verse of Resistance]]></entry>
+	<entry id="buff_rule_data_tooltip_Livia_Skill_3"><![CDATA[Verse of Healing]]></entry>
+	<entry id="buff_rule_data_tooltip_Livia_Skill_4"><![CDATA[Verse of Lionheart]]></entry>
+	<entry id="buff_rule_data_tooltip_Livia_Skill_5"><![CDATA[Ultimate Waltz]]></entry>
+	<entry id="buff_rule_data_tooltip_Livia_Skill_6"><![CDATA[Overture]]></entry>
+	<entry id="buff_rule_data_tooltip_Livia_Skill_7"><![CDATA[Intuitive Steps]]></entry>
+	
+	<!-- <技能栏名字>// -->
+	<entry id="combat_skill_name_Livia_Livia_Skill_1"><![CDATA[Stinging Steps]]></entry>
+	<entry id="combat_skill_name_Livia_Livia_Skill_2"><![CDATA[Verse of Resistance]]></entry>
+	<entry id="combat_skill_name_Livia_Livia_Skill_3"><![CDATA[Verse of Healing]]></entry>
+	<entry id="combat_skill_name_Livia_Livia_Skill_4"><![CDATA[Verse of Lionheart]]></entry>
+	<entry id="combat_skill_name_Livia_Livia_Skill_5"><![CDATA[Ultimate Waltz]]></entry>
+	<entry id="combat_skill_name_Livia_Livia_Skill_6"><![CDATA[Overture]]></entry>
+	<entry id="combat_skill_name_Livia_Livia_Skill_7"><![CDATA[Intuitive Steps]]></entry>
+	
+    <entry id="combat_skill_name_Livia_move"><![CDATA[Move]]></entry>
+	
+	<!-- <铁匠铺升级名字>// -->
+	<entry id="upgrade_tree_name_Livia.Livia_Skill_1"><![CDATA[Stinging Steps]]></entry>
+	<entry id="upgrade_tree_name_Livia.Livia_Skill_2"><![CDATA[Verse of Resistance]]></entry>
+	<entry id="upgrade_tree_name_Livia.Livia_Skill_3"><![CDATA[Verse of Healing]]></entry>
+	<entry id="upgrade_tree_name_Livia.Livia_Skill_4"><![CDATA[Verse of Lionheart]]></entry>
+	<entry id="upgrade_tree_name_Livia.Livia_Skill_5"><![CDATA[Ultimate Waltz]]></entry>
+	<entry id="upgrade_tree_name_Livia.Livia_Skill_6"><![CDATA[Overture]]></entry>
+	<entry id="upgrade_tree_name_Livia.Livia_Skill_7"><![CDATA[Intuitive Steps]]></entry>
+	
+	<!-- <武器护甲名字>// -->
+	<entry id="Livia_weapon_0"><![CDATA[Broken Cane and Blade]]></entry>
+	<entry id="Livia_weapon_1"><![CDATA[Ebony Swordcane]]></entry>
+	<entry id="Livia_weapon_2"><![CDATA[Refined Swordcane]]></entry>
+	<entry id="Livia_weapon_3"><![CDATA[Exquisite Swordcane]]></entry>
+	<entry id="Livia_weapon_4"><![CDATA[「Black · White」]]></entry>
+	<entry id="upgrade_tree_name_Livia.weapon"><![CDATA[Swordcane]]></entry>
+	<entry id="Livia_armour_0"><![CDATA[Shabby Dress]]></entry>
+	<entry id="Livia_armour_1"><![CDATA[Dancing Dress]]></entry>
+	<entry id="Livia_armour_2"><![CDATA[Gorgeous Dress]]></entry>
+	<entry id="Livia_armour_3"><![CDATA[Elegant Dress]]></entry>
+	<entry id="Livia_armour_4"><![CDATA[「Opus」]]></entry>
+	<entry id="upgrade_tree_name_Livia.armour"><![CDATA[Dress]]></entry>
+	
+	<!-- <技能自定义描述>// -->
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_LiviaDes1"><![CDATA[{colour_start|bleed}备用{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_LiviaDes2"><![CDATA[{colour_start|bleed}备用{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_LiviaDes3"><![CDATA[{colour_start|bleed}备用{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_LiviaDes4"><![CDATA[{colour_start|bleed}备用{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_LiviaDes5"><![CDATA[{colour_start|bleed}备用{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_LiviaDes6"><![CDATA[{colour_start|bleed}备用{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_LiviaDes7"><![CDATA[{colour_start|bleed}备用{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_LiviaDes8"><![CDATA[{colour_start|bleed}备用{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_LiviaDes9"><![CDATA[{colour_start|bleed}备用{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_LiviaDes10"><![CDATA[{colour_start|bleed}备用{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_LiviaDes11"><![CDATA[{colour_start|bleed}备用{colour_end}]]></entry>
+	
+	<entry id="buff_stat_tooltip_disable_combat_skill_attribute_daze"><![CDATA[disable{colour_start|notable}Daze{colour_end}Skill]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_SK1_Livia1"><![CDATA[{colour_start|stun}Stun{colour_end} {colour_start|G1}(100%%Chance){colour_end}]]></entry>
+	
+	<!-- <饰品名>// -->
+	<entry id="str_inventory_title_trinketLivia_1"><![CDATA[Unremarkable Whetstone]]></entry>
+	<entry id="str_inventory_title_trinketLivia_2"><![CDATA[Popular Literature]]></entry>
+	<entry id="str_inventory_title_trinketLivia_3"><![CDATA[Lost Music chapter]]></entry>
+	<entry id="str_inventory_title_trinketLivia_4"><![CDATA[Maiden's Diary]]></entry>
+	<entry id="str_inventory_title_trinketLivia_5"><![CDATA[Pitch Dark Wings]]></entry>
+	<entry id="str_inventory_title_trinketLivia_6"><![CDATA[First Kiss]]></entry>
+	<entry id="str_inventory_title_trinketLivia_7"><![CDATA[Hallow's Eve]]></entry>
+	<entry id="str_inventory_title_trinketLivia_8"><![CDATA[Most Precious Reminisence]]></entry>
+	
+	
+	
+	<!-- <饰品自定义描述>// -->
+	<entry id="buff_stat_tooltip_upgrade_discount_Livia_1"><![CDATA[]]></entry>
+
+	<entry id="str_inventory_set_title_Livia_Set_0"><![CDATA[
+	{colour_start|bleed}"Am I really... ready for that day..."{colour_end}]]></entry>
+	
+	<entry id="trinket_rarity_Livia_World"><![CDATA[Token]]></entry>	
+    
+	<!-- <事件>// -->
+	<entry id="town_event_title_First_Livia"><![CDATA[Traveler from a Shattered World]]></entry>
+	<entry id="town_event_description_First_Livia"><![CDATA[Livia comes from a faraway snowfield, she had lost her memories in an accident. Now, she travels around the world in hope to find the once lost self:
+	"Everything is intertwined. To understand your tears is to understand the sky."]]></entry>	
+	<!-- <英文翻译：Everything is intertwined. To understand your tears is to understand the sky>// -->
+	
+	<!-- <扎营技能名>// -->
+	<entry id="camping_skill_name_Livia_1"><![CDATA[Lovely Bento]]></entry>
+	<entry id="camping_skill_name_Livia_2"><![CDATA[Late Night Coffee]]></entry>
+	<entry id="camping_skill_name_Livia_3"><![CDATA[Lookout]]></entry>
+	<entry id="camping_skill_name_Livia_4"><![CDATA[Everfrost Snowflake]]></entry>
+	
+	<!-- <扎营技能描述>// -->
+	<entry id="camping_skill_effect_loot_Livia_campskill_1_tooltip"><![CDATA[Gain 1 {colour_start|Reality}Everfrost Snowflake{colour_end}]]></entry>
+	
+	<!-- <官方原版通用三扎营："鼓舞"、"处理伤口"、"打气谈话">// -->
+    <entry id="Livia+str_bark_encourage"><![CDATA[]]></entry>
+    <entry id="Livia+str_bark_encourage"><![CDATA[]]></entry>
+    <entry id="Livia+str_bark_encourage"><![CDATA[]]></entry>
+    <entry id="Livia+str_bark_first_aid"><![CDATA[]]></entry>
+    <entry id="Livia+str_bark_first_aid"><![CDATA[]]></entry>
+    <entry id="Livia+str_bark_first_aid"><![CDATA[]]></entry>
+    <entry id="Livia+str_bark_pep_talk"><![CDATA[]]></entry>
+    <entry id="Livia+str_bark_pep_talk"><![CDATA[]]></entry>
+    <entry id="Livia+str_bark_pep_talk"><![CDATA[]]></entry>
+	<!-- <英雄具体专属扎营台词>// -->
+	<!-- <格式：str_bark_接具体扎营ID，注意不需要添加英雄ID前缀>// -->
+    <entry id="str_bark_Livia_1"><![CDATA[Wish to share?]]></entry>
+    <entry id="str_bark_Livia_1"><![CDATA[Come, sit. Around the fire.]]></entry>
+	<entry id="str_bark_Livia_1"><![CDATA[Don't be shy, take more.]]></entry>	
+	<entry id="str_bark_Livia_1"><![CDATA[My Lord……]]></entry>	
+	
+    <entry id="str_bark_Livia_2"><![CDATA[Caffine, helps concentrating]]></entry>
+    <entry id="str_bark_Livia_2"><![CDATA[Look after yourself, even in this world...]]></entry>
+
+    <entry id="str_bark_Livia_3"><![CDATA[Go to sleep, I'm not tired yet.]]></entry>
+    <entry id="str_bark_Livia_3"><![CDATA[Hmm? It's still early.]]></entry>
+	<entry id="str_bark_Livia_3"><![CDATA[Of course. I will handle it.]]></entry>
+	
+    <entry id="str_bark_Livia_4"><![CDATA[I come from a snowfield.]]></entry>
+	<entry id="str_bark_Livia_4"><![CDATA[Do you like snow?]]></entry>
+	<entry id="str_bark_Livia_4"><![CDATA[Forget me not.]]></entry>
+	
+	<!-- <夜袭台词0~3>// -->
+	<!-- <注意！夜袭台词不遵循常规的同条多行写法，而是必须0123逐条>// -->
+    <entry id="Livia+str_night_ambush_bark_0"><![CDATA[I am with you!]]></entry>
+    <entry id="Livia+str_night_ambush_bark_1"><![CDATA[The dawn is near.]]></entry>
+    <entry id="Livia+str_night_ambush_bark_2"><![CDATA[This snowflake shall melt slower.]]></entry>
+    <entry id="Livia+str_night_ambush_bark_3"><![CDATA[Time to wake up, my Lord.]]></entry>
+		
+	<!-- <以下为哈姆雷特小镇台词>// -->
+	<!-- <确认进入酒馆>// -->
+    <entry id="Livia+str_bar_committed"><![CDATA[Mild, please.]]></entry>
+    <entry id="Livia+str_bar_committed"><![CDATA[Find me the quietest seat please.]]></entry>
+	<!-- <确认进入赌场>// -->
+    <entry id="Livia+str_gambling_committed"><![CDATA[Gains and losses... Just like life.]]></entry>
+	<entry id="Livia+str_gambling_committed"><![CDATA[I should try everything as a secretary.]]></entry>
+	<!-- <确认进入妓院>// -->
+    <entry id="Livia+str_brothel_committed"><![CDATA[What... is this place?]]></entry>
+    <entry id="Livia+str_brothel_committed"><![CDATA[Will you stay by my side, My Lord?]]></entry>
+	<!-- <确认进入冥想>// -->
+    <entry id="Livia+str_meditation_committed"><![CDATA[I don't like this place, but I do need some rest.]]></entry>
+    <entry id="Livia+str_meditation_committed"><![CDATA[This place... Stirs somnolence...]]></entry>
+	<!-- <确认进入祈祷>// -->
+    <entry id="Livia+str_prayer_committed"><![CDATA[Praying is like tossing a coin of fate, hoping for better.]]></entry>
+    <entry id="Livia+str_prayer_committed"><![CDATA[I will go.]]></entry>
+	<!-- <确认进入鞭挞>// -->
+    <entry id="Livia+str_flagellation_committed"><![CDATA[Yes……Hmm!?]]></entry>
+    <entry id="Livia+str_flagellation_committed"><![CDATA[Do I have to try this?]]></entry>
+	<!-- <确认进入病房(怪癖治疗)>// -->
+    <entry id="Livia+str_treatment_committed"><![CDATA[I won't do that again!]]></entry>
+    <entry id="Livia+str_treatment_committed"><![CDATA[I will do my best to cooperate.]]></entry>
+	<!-- <确认进入病房(疾病治疗)>// -->
+    <entry id="Livia+str_disease_treatment_committed"><![CDATA[*cough*... This is strange.]]></entry>
+	
+	<!-- <注意！下述城镇活动受限写法并非内定，而是本质为怪癖概念下的原版怪癖对应受限拒绝台词，故自定义活动受限怪癖应具体对应更改条目的怪癖ID部分>// -->
+	<!-- <注意！自定义活动受限怪癖需要通过修改对应城镇建筑代码实现，与所有修改城镇建筑代码的mod冲突，故强烈不建议使用>// -->
+	<!-- <注意！因上述方法强烈不推荐，通常通过info下的活动受限直接编写城镇活动受限，此时无法使用下述具体怪癖城镇活动受限写法，而是直接使用str_override_invalid_rejection的通用拒绝台词>// -->
+	
+	<!-- <alcoholism怪癖：当自身仅能进入酒馆而尝试进入其他活动时>// -->
+    <entry id="Livia+str_alcoholism_gambling_rejection"><![CDATA[Liquor only hurts oneself, much better than gambling.]]></entry>
+    <entry id="Livia+str_alcoholism_brothel_rejection"><![CDATA[Listen to me, I just want alcohol.]]></entry>
+    <entry id="Livia+str_alcoholism_meditation_rejection"><![CDATA[Never! I wish to drink all night!]]></entry>
+    <entry id="Livia+str_alcoholism_prayer_rejection"><![CDATA[Why waste my time on imaginary matters.]]></entry>
+    <entry id="Livia+str_alcoholism_flagellation_rejection"><![CDATA[Blood can't intoxicate me, not this...]]></entry>
+	<!-- <gambler怪癖：当自身仅能进入赌场而尝试进入其他活动时>// -->
+    <entry id="Livia+str_gambler_bar_rejection"><![CDATA[A game keeps one's mind sharp, that's important to me.]]></entry>
+    <entry id="Livia+str_gambler_brothel_rejection"><![CDATA[I'm not the type of person you think...]]></entry>
+    <entry id="Livia+str_gambler_meditation_rejection"><![CDATA[I need something to keep my mind active.]]></entry>
+    <entry id="Livia+str_gambler_prayer_rejection"><![CDATA[Praying won't find what we lost.]]></entry>
+    <entry id="Livia+str_gambler_flagellation_rejection"><![CDATA[Violence can't calm me. Not at all.]]></entry>
+	<!-- <love_interest怪癖：当自身仅能进入妓院而尝试进入其他活动时>// -->
+    <entry id="Livia+str_love_interest_gambling_rejection"><![CDATA[I'd hope you would spend money on something meaningful.]]></entry>
+    <entry id="Livia+str_love_interest_bar_rejection"><![CDATA[I wish to talk to someone, not paralyze myself with chemicals.]]></entry>
+    <entry id="Livia+str_love_interest_meditation_rejection"><![CDATA[You never did listen to your secretary, did you?]]></entry>
+    <entry id="Livia+str_love_interest_prayer_rejection"><![CDATA[You think a statue can help me sleep better tonight?]]></entry>
+    <entry id="Livia+str_love_interest_flagellation_rejection"><![CDATA[Sorry, but you must be joking?]]></entry>
+	<!-- <enlightened怪癖：当自身仅能进入冥想而尝试进入其他活动时>// -->
+    <entry id="Livia+str_enlightened_bar_rejection"><![CDATA[This place is too clamorous.]]></entry>
+    <entry id="Livia+str_enlightened_gambling_rejection"><![CDATA[Didn't I say, I want a place to quite down?]]></entry>
+    <entry id="Livia+str_enlightened_brothel_rejection"><![CDATA[Thank you. No.]]></entry>
+    <entry id="Livia+str_enlightened_prayer_rejection"><![CDATA[Too many acolytes here, I only need the room outside.]]></entry>
+    <entry id="Livia+str_enlightened_flagellation_rejection"><![CDATA[You wish to scar my back?]]></entry>
+	<!-- <god_fearing怪癖：当自身仅能进入祈祷而尝试进入其他活动时>// -->
+    <entry id="Livia+str_god_fearing_bar_rejection"><![CDATA[The noise here doesn't have anything to do with my past.]]></entry>
+    <entry id="Livia+str_god_fearing_gambling_rejection"><![CDATA[Coins won't recover my memory.]]></entry>
+    <entry id="Livia+str_god_fearing_brothel_rejection"><![CDATA[They have their pasts, I do not... I wish not to be here.]]></entry>
+    <entry id="Livia+str_god_fearing_meditation_rejection"><![CDATA[I want to enter that room in the back.]]></entry>
+    <entry id="Livia+str_god_fearing_flagellation_rejection"><![CDATA[I don't have that kind of interest...]]></entry>
+	<!-- <flagellant怪癖：当自身仅能进入鞭挞而尝试进入其他活动时>// -->
+    <entry id="Livia+str_flagellant_gambling_rejection"><![CDATA[Let's go to the Church, alright?]]></entry>
+    <entry id="Livia+str_flagellant_bar_rejection"><![CDATA[Alcohol is too weak for me now.]]></entry>
+    <entry id="Livia+str_flagellant_meditation_rejection"><![CDATA[Downstair, let me find the more special sevice here.]]></entry>
+    <entry id="Livia+str_flagellant_prayer_rejection"><![CDATA[Deeper, I can already smell the blood.]]></entry>
+    <entry id="Livia+str_flagellant_brothel_rejection"><![CDATA[They can't understand what I want.]]></entry>
+	
+	<!-- <resolution怪癖：当自身禁止进入酒馆而仍然尝试进入该活动时>// -->
+    <entry id="Livia+str_resolution_bar_rejection"><![CDATA[Yes, fine.]]></entry>
+    <entry id="Livia+str_resolution_bar_rejection"><![CDATA[But I am the Lord's guest, his assistance!]]></entry>
+	<!-- <known_cheat怪癖：当自身禁止进入赌场而仍然尝试进入该活动时>// -->
+    <entry id="Livia+str_known_cheat_gambling_rejection"><![CDATA[I? Why? I never...]]></entry>
+    <entry id="Livia+str_known_cheat_gambling_rejection"><![CDATA[Those were just rumors.]]></entry>
+	<!-- <deviant_tastes怪癖：当自身禁止进入妓院而仍然尝试进入该活动时>// -->
+    <entry id="Livia+str_deviant_tastes_brothel_rejection"><![CDATA[I... Sorry...]]></entry>
+    <entry id="Livia+str_deviant_tastes_brothel_rejection"><![CDATA[I can't?]]></entry>
+	<!-- <unquiet_mind怪癖：当自身禁止进入冥想而仍然尝试进入该活动时>// -->
+    <entry id="Livia+str_unquiet_mind_meditation_rejection"><![CDATA[So many images from the past in my head.]]></entry>
+    <entry id="Livia+str_unquiet_mind_meditation_rejection"><![CDATA[A voice is soaring! Did you hear that!?]]></entry>
+	<!-- <witness怪癖：当自身禁止进入祈祷而仍然尝试进入该活动时(注意！本条怪癖与下一条同为禁止祈祷，但怪癖及原由完全不同，本条为目击古神)>// -->
+    <entry id="Livia+str_witness_prayer_rejection"><![CDATA[It was a snowfield, but different.]]></entry>
+    <entry id="Livia+str_witness_prayer_rejection"><![CDATA[Listen to me!]]></entry>
+	<!-- <faithless怪癖：当自身禁止进入祈祷而仍然尝试进入该活动时(注意！本条怪癖与上一条同为禁止祈祷，但怪癖及原由完全不同，本条为不信神明)>// -->
+    <entry id="Livia+str_faithless_prayer_rejection"><![CDATA[*dry laughters*]]></entry>
+    <entry id="Livia+str_faithless_prayer_rejection"><![CDATA[This place unnerves me.]]></entry>
+	<!-- <faithless怪癖：当自身禁止进入鞭挞而仍然尝试进入该活动时(注意！本条怪癖与上一条为同一怪癖，但针对的禁止活动不同)>// -->
+    <entry id="Livia+str_faithless_flagellation_rejection"><![CDATA[What's the meaning of this? Drink my own blood?]]></entry>
+    <entry id="Livia+str_faithless_flagellation_rejection"><![CDATA[Blood? For who?]]></entry>
+	
+	<!-- <通用活动受限拒绝台词(注意！当info下直接编写活动受限时需使用本条，否则部分受限台词会采用上述怪癖部分，导致文不对题)>// -->
+    <entry id="Livia+str_override_invalid_rejection"><![CDATA[]]></entry>
+    <entry id="Livia+str_override_invalid_rejection"><![CDATA[]]></entry>
+	
+	<!-- <下述内容为英雄于城镇界面右侧列表闲置时的弹出式台词>// -->
+	<!-- <城镇闲置台词：自身在酒馆时>// -->
+    <entry id="Livia+str_roster_list_bar_bark"><![CDATA[Ha...*clinking*]]></entry>
+	<!-- <城镇闲置台词：自身在赌场时>// -->
+    <entry id="Livia+str_roster_list_gambling_bark"><![CDATA[What's the next number? Let me guess.]]></entry>
+	<!-- <城镇闲置台词：自身在妓院时>// -->
+    <entry id="Livia+str_roster_list_brothel_bark"><![CDATA[Please, be gentle]]></entry>
+	<!-- <城镇闲置台词：自身在冥想时>// -->
+    <entry id="Livia+str_roster_list_meditation_bark"><![CDATA[...]]></entry>
+	<!-- <城镇闲置台词：自身在祈祷时>// -->
+    <entry id="Livia+str_roster_list_prayer_bark"><![CDATA[Will you reveal my past?]]></entry>
+	<!-- <城镇闲置台词：自身在鞭策时>// -->
+    <entry id="Livia+str_roster_list_flagellation_bark"><![CDATA[Ummmm...]]></entry>
+	<!-- <城镇闲置台词：自身在病房时(怪癖治疗)>// -->
+    <entry id="Livia+str_roster_list_treatment_bark"><![CDATA[Yes, I got it, I got it!]]></entry>
+	<!-- <城镇闲置台词：自身在病房时(疾病治疗)>// -->
+	<entry id="Livia+str_roster_list_disease_treatment_bark"><![CDATA[They can't be poisonous can they? I'm getting dizzy.]]></entry>
+	
+	<!-- <城镇闲置台词：自身低压力>// -->
+    <entry id="Livia+str_roster_list_low_stress_bark"><![CDATA[This is the report for the day.]]></entry>
+	<!-- <城镇闲置台词：自身中压力>// -->
+    <entry id="Livia+str_roster_list_medium_stress_bark"><![CDATA[I can keep working.]]></entry>
+	<!-- <城镇闲置台词：自身高压力>// -->
+    <entry id="Livia+str_roster_list_high_stress_bark"><![CDATA[Arrangement for tomorrow? I haven't even finished today's log.]]></entry>
+    <entry id="Livia+str_roster_list_high_stress_bark"><![CDATA[Where did I put those financial records... Did I not write them yet?]]></entry>
+	
+	<!-- <城镇闲置台词：自身曾经前往过暗黑地牢区域(自DD本归来，该英雄已目睹真相，且不再计入兵营英雄数量上限)>// -->
+    <entry id="Livia+str_roster_list_darkest_dungeon_survivor_bark"><![CDATA[I am already conscious of this place's history.]]></entry>
+	
+	<!-- <马车闲置台词(招募列表台词)>// -->
+    <entry id="Livia+str_stagecoach_idle"><![CDATA[Livia. Greetings from a traveler.]]></entry>
+	
+	<!-- <兵营满员台词(招募列表台词)>// -->
+	<entry id="Livia+str_stagecoach_roster_full_rejection"><![CDATA[Looks like this place isn't in need of me.]]></entry>
+	
+	<!-- <地图出发界面台词：选定的副本难度与英雄等级差距过大>// -->
+	<entry id="Livia+str_quest_too_hard"><![CDATA[Apologies, that is not a task I can liably finish.]]></entry>
+	<entry id="Livia+str_quest_too_easy"><![CDATA[As a Lord, I'd hope you could arrange your troops more wisely.]]></entry>
+	
+	<!-- <地图出发界面台词：英雄互斥>// -->
+	<!-- <注意！英雄互斥于info下定义，并非只能实现自身互斥，亦可实现已知不同英雄互斥，且可设定多种互斥，下述ainz_limit为互斥ID举例>// -->
+	<entry id="str_incompatible_party_Livia_limit"><![CDATA[Art thou the past I lost?]]></entry>
+	
+	<entry id="str_incompatible_party_member_Livia_limit"><![CDATA[Art thou the past I lost?]]></entry>
+	
+	<!-- <以下为副本台词(探索及战斗)>// -->
+	<!-- <战斗台词：自身暴击>// -->
+    <entry id="Livia+str_critbyhero"><![CDATA[Heeya!]]></entry>
+    <entry id="Livia+str_critbyhero"><![CDATA[I wish not for you to suffer.]]></entry>
+    <entry id="Livia+str_critbyhero"><![CDATA[I had to.]]></entry>
+    <entry id="Livia+str_critbyhero"><![CDATA[A rest note for your past!]]></entry>
+    <entry id="Livia+str_critbyhero"><![CDATA[To snowflakes.]]></entry>
+    <entry id="Livia+str_critbyhero"><![CDATA[Echo!]]></entry>
+	<!-- <战斗台词：被击退(包括自身和友方造成的击退)>// -->
+    <entry id="Livia+str_combat_knockback"><![CDATA[...]]></entry>
+	<!-- <探索台词：开始移动>// -->
+    <entry id="Livia+str_bark_startmoving"><![CDATA[Onward.]]></entry>
+    <entry id="Livia+str_bark_startmoving"><![CDATA[Good. Tread carefully.]]></entry>
+    <entry id="Livia+str_bark_startmoving"><![CDATA[I remember the way.]]></entry>
+    <!-- <探索台词：停止移动>// -->
+    <entry id="Livia+str_bark_stopmoving"><![CDATA[Need a rest?]]></entry>
+    <entry id="Livia+str_bark_stopmoving"><![CDATA[Give me a moment, I will mark our path.]]></entry>
+	<!-- <探索台词：后退移动>// -->
+    <entry id="Livia+str_bark_backingup"><![CDATA[What did we lost?]]></entry>
+    <entry id="Livia+str_bark_backingup"><![CDATA[A composed choice.]]></entry>
+	<!-- <探索台词：触发陷阱>// -->
+    <entry id="Livia+str_comment_trap_triggered"><![CDATA[Eaah...!]]></entry>
+    <entry id="Livia+str_comment_trap_triggered"><![CDATA[Come no closer!]]></entry>
+	<!-- <探索及战斗台词：自身压力提升>// -->
+    <entry id="Livia+str_bark_increasingstress"><![CDATA[*Deep breath*]]></entry>
+    <entry id="Livia+str_bark_increasingstress"><![CDATA[...]]></entry>
+	<!-- <战斗台词：自身承受重伤>// -->
+    <entry id="Livia+str_bark_bigwound"><![CDATA[Have I... Done enough?]]></entry>
+    <entry id="Livia+str_bark_bigwound"><![CDATA[Don't worry about me.]]></entry>
+	<!-- <战斗台词：友方承受重伤>// -->
+    <entry id="Livia+str_bark_bigwound_ally"><![CDATA[Do not panic, it's not over yet.]]></entry>
+    <entry id="Livia+str_bark_bigwound_ally"><![CDATA[Watch where they are!]]></entry>
+	<!-- <战斗台词：自身死门>// -->
+    <entry id="Livia+str_bark_deathsdoor"><![CDATA[*panting*]]></entry>
+    <entry id="Livia+str_bark_deathsdoor"><![CDATA[I can't give up yet.]]></entry>
+	<!-- <战斗台词：自身心衰(注意官方原版是存在单独且非折磨的心衰台词，意味不明)>// -->
+	<entry id="Livia+str_heart_attack"><![CDATA[]]></entry>
+	<entry id="Livia+str_heart_attack"><![CDATA[]]></entry>
+	<!-- <战斗台词：友方死门>// -->
+    <entry id="Livia+str_bark_deathsdoor_ally"><![CDATA[Calm down, stand your ground.]]></entry>
+    <entry id="Livia+str_bark_deathsdoor_ally"><![CDATA[Let me think.]]></entry>
+	<!-- <战斗台词：自身脱离死门>// -->
+    <entry id="Livia+str_bark_deathsdoorsurvive"><![CDATA[Not until I found my past...]]></entry>
+    <entry id="Livia+str_bark_deathsdoorsurvive"><![CDATA[They won't past me!]]></entry>
+	<!-- <战斗台词：友方脱离死门>// -->
+    <entry id="Livia+str_bark_deathsdoorsurvive_ally"><![CDATA[Just a little more.]]></entry>
+    <entry id="Livia+str_bark_deathsdoorsurvive_ally"><![CDATA[]]></entry>
+	<!-- <战斗台词：自身腐蚀生效>// -->
+    <entry id="Livia+str_bark_poisondot"><![CDATA[...I can take it.]]></entry>
+	<!-- <战斗台词：自身流血生效>// -->
+    <entry id="Livia+str_bark_bleeddot"><![CDATA[It's... bleeding...]]></entry>
+	<!-- <战斗台词：自身愈合生效>// -->
+	<entry id="Livia+str_bark_hp_heal_dot"><![CDATA[]]></entry>
+	<!-- <战斗台词：拖延时间导致增援触发警告>// -->
+    <entry id="Livia+str_combat_wastingtime"><![CDATA[More enemies are near!]]></entry>
+    <entry id="Livia+str_combat_wastingtime"><![CDATA[We have to end the fight now.]]></entry>
+		
+	<!-- <亮度降低台词>// -->
+    <entry id="Livia+str_bark_torch_0"><![CDATA[Watch your back.]]></entry>
+    <entry id="Livia+str_bark_torch_0"><![CDATA[I can still see.]]></entry>
+	
+	<entry id="Livia+str_bark_torch_1"><![CDATA[I can hear the disturbances in the dark...]]></entry>
+    <entry id="Livia+str_bark_torch_1"><![CDATA[Is this better? I have no objection.]]></entry>
+	
+	<entry id="Livia+str_bark_torch_2"><![CDATA[It's pitch dark.]]></entry>
+    <entry id="Livia+str_bark_torch_2"><![CDATA[Stand by my side if you are afraid.]]></entry>
+	
+	<entry id="Livia+str_bark_torch0"><![CDATA[]]></entry>
+    <entry id="Livia+str_bark_torch0"><![CDATA[]]></entry>
+		
+	<!-- <奇物互动台词>// -->
+	<!-- <奇物互动正面结果>// -->
+    <entry id="Livia+str_bark_curiogood"><![CDATA[I did it!]]></entry>
+    <entry id="Livia+str_bark_curiogood"><![CDATA[Hmm, not bad.]]></entry>
+	<!-- <奇物互动负面结果>// -->
+    <entry id="Livia+str_bark_curiobad"><![CDATA[I was careless.]]></entry>
+    <entry id="Livia+str_bark_curiobad"><![CDATA[I will do better next time.]]></entry>
+	<!-- <奇物互动无事发生>// -->
+    <entry id="Livia+str_bark_curiomeh"><![CDATA[Nothing special here.]]></entry>
+    <entry id="Livia+str_bark_curiomeh"><![CDATA[Nothing.]]></entry>
+		
+	<!-- <以下为扎营台词>// -->
+	<!-- <队伍平均压力糟糕(压力高)>// -->
+    <entry id="Livia+str_bark_stress_partyhigh"><![CDATA[Let's rest a little longer.]]></entry>
+    <entry id="Livia+str_bark_stress_partyhigh"><![CDATA[Might I suggest longer break?]]></entry>
+	<!-- <队伍平均压力良好(压力低)>// -->
+    <entry id="Livia+str_bark_stress_partylow"><![CDATA[My Lord, I made dinner for you.]]></entry>
+    <entry id="Livia+str_bark_stress_partylow"><![CDATA[This expedition, hmm, at least should be successful.]]></entry>
+	<!-- <队伍平均血量糟糕(血量低)>// -->
+    <entry id="Livia+str_bark_hp_partylow"><![CDATA[More wounded to care.]]></entry>
+    <entry id="Livia+str_bark_hp_partylow"><![CDATA[Please, form a line if you are wounded.]]></entry>
+	<!-- <队伍平均血量良好(血量高)>// -->
+    <entry id="Livia+str_bark_hp_partyhigh"><![CDATA[Wonderful, a little repose would do.]]></entry>
+    <entry id="Livia+str_bark_hp_partyhigh"><![CDATA[I have extra water, if anyone needs some.]]></entry>
+
+	<!-- <自身压力糟糕(压力高)>// -->
+    <entry id="Livia+str_bark_stress_selfhigh"><![CDATA[Leave me for a while, ok?]]></entry>
+	<!-- <自身压力良好(压力低)>// -->
+    <entry id="Livia+str_bark_stress_selflow"><![CDATA[I can talk a little longer.]]></entry>
+	<!-- <自身血量糟糕(血量低)>// -->
+    <entry id="Livia+str_bark_hp_selflow"><![CDATA[Yes, I can carry on. ]]></entry>
+	<!-- <自身血量良好(血量高)>// -->
+    <entry id="Livia+str_bark_hp_selfhigh"><![CDATA[What do we need for emergency tomorrow, Bandage or herbs?]]></entry>
+
+	<!-- <队伍状态糟糕>// -->
+    <entry id="Livia+str_bark_party_poor_condition"><![CDATA[Might I suggest longer break?]]></entry>
+    <entry id="Livia+str_bark_party_poor_condition"><![CDATA[Let's rest a little longer.]]></entry>
+	<!-- <队伍状态良好>// -->
+    <entry id="Livia+str_bark_party_great_condition"><![CDATA[Wonderful, a little repose would do.]]></entry>
+    <entry id="Livia+str_bark_party_great_condition"><![CDATA[This expedition, hmm, at least should be successful.]]></entry>
+	
+	<!-- <营火储备不足>// -->
+    <entry id="Livia+str_bark_firewood_low"><![CDATA[This is the last portion for camping.]]></entry>
+	<!-- <营火储备富余>// -->
+    <entry id="Livia+str_bark_firewood_high"><![CDATA[I've counted our supplies, we still have enough for another night.]]></entry>
+    <entry id="Livia+str_bark_firewood_high"><![CDATA[]]></entry>
+	
+	<!-- <食物储备不足>// -->
+    <entry id="Livia+str_bark_provisions_low"><![CDATA[My Lord, but I must remind you, we don't have much food left. ]]></entry>
+    <entry id="Livia+str_bark_provisions_low"><![CDATA[Please take a look at our food rationing.]]></entry>
+	
+	<!-- <食物储备富余>// -->
+    <entry id="Livia+str_bark_provisions_high"><![CDATA[We can be generous, food keeps morale high.]]></entry>
+    <entry id="Livia+str_bark_provisions_high"><![CDATA[]]></entry>
+	
+	<!-- <扎营友谊聊天(扎营收尾时)>// -->
+    <entry id="Livia+str_bark_companionship"><![CDATA[Rest early everyone, you too, My Lord.]]></entry>
+
+	<!-- <折磨>// -->
+	<entry id="str_affliction_name_Livia_Affliction"><![CDATA[Desperate]]></entry>
+	
+	<!-- <美德>// -->
+	<entry id="str_virtue_name_Livia_Virtued"><![CDATA[]]></entry>
+
+	<!-- <以下为美德/折磨的"行为"台词，不按美德/折磨进行分类排列，而是按行为本身进行分类排列，具体填写时注意明确对应何种美德/折磨>// -->
+	<!-- <注意！通过对美德/折磨行为的迂回，能够实现与行为的设计本意完全不同的需求，此时台词另行考虑，此迂回通常用于自定义美德/折磨而非原版>// -->
+	<!-- <注意！下文不包括COM新增折磨"折射"，通常无需特别修改，如若需要则使用文末的"折射"模板进行归纳>// -->
+	
+	<!-- <combat_start_turn_act_outs 以下美德/折磨行为触发于自身回合开始>// -->
+	
+	<!-- <进入折磨时所说的话>// -->
+	<entry id="str_afflicted_Livia_Affliction"><![CDATA[Hmpf, that's it? It's all you have?]]></entry>	
+	<!-- <折磨行为台词：乱动>// -->
+	<entry id="Livia+str_random_command_Livia_Affliction"><![CDATA[I can do it myself, easy tatics like that.]]></entry>
+	<entry id="Livia+str_random_command_Livia_Affliction"><![CDATA[So be it.]]></entry>	
+	<!-- <挨打后自身降压>// -->
+	<entry id="str_comment_self_hit_Livia_Affliction"><![CDATA[This isn't enough to let me forget what I have.]]></entry>
+	<!-- <拒绝治疗>// -->
+	<entry id="str_block_heal_Livia_Affliction"><![CDATA[I can handle it.]]></entry>
+	<entry id="str_block_heal_Livia_Affliction"><![CDATA[You should trust me, My Lord.]]></entry>
+	<!-- <拒绝使用物品>// -->
+	<entry id="str_block_item_Livia_Affliction"><![CDATA[No. You don't need to waste them now.]]></entry>
+	
+	<!-- <因心衰死亡>// -->
+	<entry id="Livia+str_heart_attack_Livia_Affliction"><![CDATA[But I should have grasped that ray of light...?]]></entry>
+	
+	<!-- <营地时的骚话>// -->
+	<entry id="Livia+str_bark_stress_camp_Livia_Affliction"><![CDATA[Next time, maybe I'd like a new team.]]></entry>
+	<entry id="Livia+str_bark_stress_camp_Livia_Affliction"><![CDATA[You would call your commands competent this time? My Lord?]]></entry>
+	
+	<!-- <折磨，队列中对话>// -->
+	<entry id="str_roster_list_Livia_Affliction_bark"><![CDATA[Please do not disturb me.]]></entry>
+	<entry id="str_roster_list_Livia_Affliction_bark"><![CDATA[No, not now!]]></entry>
+	
+	<!-- <技能反馈台词：理论上所有怪物技能均可进行反馈，但目前官方仅包含以下部分>// -->
+	<!-- <技能反馈台词：死灵法师：基本技能>// -->
+    <entry id="▲▲▲+str_monster_attack_unholy_smite"><![CDATA[Cold! A chill different from ice and snow...]]></entry>
+    <entry id="▲▲▲+str_monster_attack_unholy_judgement"><![CDATA[Undead of the past, you shan't shake my will.]]></entry>
+    <entry id="▲▲▲+str_monster_attack_unholy_curse"><![CDATA[So as it is: everyone's end.]]></entry>
+	<!-- <技能反馈台词：塞壬：心控施展、心控返回>// -->
+    <entry id="▲▲▲+str_control_before_turn_siren"><![CDATA[Wait! Don't leave me!]]></entry>
+    <entry id="▲▲▲+str_control_return_siren"><![CDATA[What did I saw? Was that memories of the past?]]></entry>
+	<!-- <技能反馈台词：溺水船员：勾锚生效中、美德阻挡勾锚>// -->
+	<!-- <注意！任何自定义美德均需要额外添加对应的美德阻挡勾锚台词>// -->
+    <entry id="▲▲▲+str_prisoner_damage_drowned_anchored"><![CDATA[Such tight shackles...]]></entry>
+    <entry id="▲▲▲+str_prisoner_damage_drowned_anchored"><![CDATA[Help me, My Lord!]]></entry>
+	<!-- <技能反馈台词：先知：落石预标记>// -->
+    <entry id="▲▲▲+str_monster_attack_prophet_mark"><![CDATA[Nothing is predeterminant.]]></entry>
+    <entry id="▲▲▲+str_monster_attack_prophet_mark"><![CDATA[It cannot stop us, even if it falls!]]></entry>
+    <entry id="▲▲▲+str_monster_attack_prophet_mark"><![CDATA[Hmm... So it's here now.]]></entry>
+	<!-- <技能反馈台词：大炮：点火成功>// -->
+    <entry id="▲▲▲+str_monster_attack_light_fuse"><![CDATA[It's firing! Take cover!]]></entry>
+    <entry id="▲▲▲+str_monster_attack_light_fuse"><![CDATA[My Lord, please take cover!]]></entry>
+    <entry id="▲▲▲+str_monster_attack_light_fuse"><![CDATA[Can we get away...]]></entry>
+	<!-- <技能反馈台词：猪王：暴怒预警(攻击威尔伯时)>// -->
+    <entry id="▲▲▲+str_monster_attack_obliterate_enraged"><![CDATA[I don't think that's a good idea My Lord.]]></entry>
+    <entry id="▲▲▲+str_monster_attack_obliterate_enraged"><![CDATA[What are you doing?]]></entry>
+    <entry id="▲▲▲+str_monster_attack_obliterate_enraged"><![CDATA[As long as you are prepared...]]></entry>
+	<!-- <技能反馈台词：巫婆：英雄处于锅中>// -->
+    <entry id="▲▲▲+str_prisoner_damage_cauldron_full"><![CDATA[My Lord!]]></entry>
+    <entry id="▲▲▲+str_prisoner_damage_cauldron_full"><![CDATA[Leave me, focus on the enemy first!]]></entry>
+    <entry id="▲▲▲+str_prisoner_damage_cauldron_full"><![CDATA[*Bubbling*]]></entry>
+	<!-- <技能反馈台词：先祖：点名剧情杀>// -->
+    <entry id="▲▲▲+str_monster_user_selected_targets_kill_pill"><![CDATA[Take care of yourself, alright? ......I'v naught to complain.]]></entry>	
+	
+	</language>
+
+	<language id="schinese">
+	
+    <entry id="hero_class_name_Livia"><![CDATA[莉薇娅]]></entry>
+	
+	<entry id="str_inventory_title_estateLivia_Stw"><![CDATA[{colour_start|Reality}永冻雪花{colour_end}]]></entry>
+	<entry id="str_inventory_description_estateLivia_Stw"><![CDATA[清除{colour_start|bleed}流血{colour_end}/{colour_start|blight}腐蚀{colour_end}
+	{colour_start|healhp}治疗{colour_end}30%最大生命
+	-100% {colour_start|bleed}濒死{colour_end}抗性
+	{colour_start|G1}(持续1场战斗){colour_end}]]></entry>
+	
+	<entry id="str_skill_mode_info_Livia_A"><![CDATA[]]></entry>
+	<entry id="str_skill_mode_info_Livia_B"><![CDATA[]]></entry>
+	
+	<entry id="buff_rule_data_tooltip_tooltip"><![CDATA[]]></entry>
+	
+	<!-- <怪癖>// -->
+	
+	<entry id="str_quirk_name_Livia_Quirk1"><![CDATA[小秘书]]></entry>
+	<entry id="str_quirk_description_Livia_Quirk1"><![CDATA[+20% {colour_start|scouting}侦查{colour_end}概率]]></entry>
+	
+	<!-- <怪癖触发 （已弃用）>// -->
+	
+	<!-- <工会描述>// -->
+	<entry id="action_verbose_body_guild_Livia"><![CDATA[莉薇娅使用自己的剑杖作战，可以在需要的时候在队伍中担任前锋或者治疗者。相比于战斗，她更擅长于辅助队友或者进行治疗以保障队伍的续航能力。或者在一些特殊情况下，莉薇娅也能够使用自己的能力控制和改变战场。]]></entry>
+	<!-- <铁匠铺描述>// -->
+	<entry id="action_verbose_body_blacksmith_Livia"><![CDATA[不是所有人都有足够的力气配备厚实的护甲装备，尤其对于一个会使用“超能力”的异界女孩来说，一件兼顾美观和少量防护力的裙装就是就任副官职位的她最适合的选择。可不要小看了剑杖的威力，这得算是一种近代化的破甲剑。]]></entry>
+	<!-- <营地描述>// -->
+	<entry id="action_verbose_body_camping_trainer_Livia"><![CDATA[莉薇娅的信仰支撑着她的行动，即使稍显稚嫩但这就是成为一个合格领袖的必经之路。任何熟识她的人都会逐渐理解，这个女孩有着坚定的信念，只不过……这种强大的意志偶尔会变成束缚行动的锁链。]]></entry>
+	
+	
+	
+	
+	<!-- <buff标签名字>// -->
+	<entry id="buff_rule_data_tooltip_Livia_Skill_1"><![CDATA[刺击舞步]]></entry>
+	<entry id="buff_rule_data_tooltip_Livia_Skill_2"><![CDATA[抵抗乐章]]></entry>
+	<entry id="buff_rule_data_tooltip_Livia_Skill_3"><![CDATA[治愈乐章]]></entry>
+	<entry id="buff_rule_data_tooltip_Livia_Skill_4"><![CDATA[狮心乐章]]></entry>
+	<entry id="buff_rule_data_tooltip_Livia_Skill_5"><![CDATA[终焉圆舞曲]]></entry>
+	<entry id="buff_rule_data_tooltip_Livia_Skill_6"><![CDATA[演出开始]]></entry>
+	<entry id="buff_rule_data_tooltip_Livia_Skill_7"><![CDATA[见切舞步]]></entry>
+	
+	<!-- <技能栏名字>// -->
+	<entry id="combat_skill_name_Livia_Livia_Skill_1"><![CDATA[刺击舞步]]></entry>
+	<entry id="combat_skill_name_Livia_Livia_Skill_2"><![CDATA[抵抗乐章]]></entry>
+	<entry id="combat_skill_name_Livia_Livia_Skill_3"><![CDATA[治愈乐章]]></entry>
+	<entry id="combat_skill_name_Livia_Livia_Skill_4"><![CDATA[狮心乐章]]></entry>
+	<entry id="combat_skill_name_Livia_Livia_Skill_5"><![CDATA[终焉圆舞曲]]></entry>
+	<entry id="combat_skill_name_Livia_Livia_Skill_6"><![CDATA[演出开始]]></entry>
+	<entry id="combat_skill_name_Livia_Livia_Skill_7"><![CDATA[见切舞步]]></entry>
+	
+    <entry id="combat_skill_name_Livia_move"><![CDATA[移动]]></entry>
+	
+	<!-- <铁匠铺升级名字>// -->
+	<entry id="upgrade_tree_name_Livia.Livia_Skill_1"><![CDATA[刺击舞步]]></entry>
+	<entry id="upgrade_tree_name_Livia.Livia_Skill_2"><![CDATA[抵抗乐章]]></entry>
+	<entry id="upgrade_tree_name_Livia.Livia_Skill_3"><![CDATA[治愈乐章]]></entry>
+	<entry id="upgrade_tree_name_Livia.Livia_Skill_4"><![CDATA[狮心乐章]]></entry>
+	<entry id="upgrade_tree_name_Livia.Livia_Skill_5"><![CDATA[终焉圆舞曲]]></entry>
+	<entry id="upgrade_tree_name_Livia.Livia_Skill_6"><![CDATA[演出开始]]></entry>
+	<entry id="upgrade_tree_name_Livia.Livia_Skill_7"><![CDATA[见切舞步]]></entry>
+	
+	<!-- <武器护甲名字>// -->
+	<entry id="Livia_weapon_0"><![CDATA[破烂的木杖与断剑]]></entry>
+	<entry id="Livia_weapon_1"><![CDATA[乌木杖中剑]]></entry>
+	<entry id="Livia_weapon_2"><![CDATA[精致杖中剑]]></entry>
+	<entry id="Livia_weapon_3"><![CDATA[华丽杖中剑]]></entry>
+	<entry id="Livia_weapon_4"><![CDATA[「黑 · 白」]]></entry>
+	<entry id="upgrade_tree_name_Livia.weapon"><![CDATA[杖中剑]]></entry>
+	<entry id="Livia_armour_0"><![CDATA[破旧的连衣裙]]></entry>
+	<entry id="Livia_armour_1"><![CDATA[连衣裙]]></entry>
+	<entry id="Livia_armour_2"><![CDATA[精致连衣裙]]></entry>
+	<entry id="Livia_armour_3"><![CDATA[定制连衣裙]]></entry>
+	<entry id="Livia_armour_4"><![CDATA[「乐章」]]></entry>
+	<entry id="upgrade_tree_name_Livia.armour"><![CDATA[连衣裙]]></entry>
+	
+	<!-- <技能自定义描述>// -->
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_LiviaDes1"><![CDATA[{colour_start|bleed}备用{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_LiviaDes2"><![CDATA[{colour_start|bleed}备用{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_LiviaDes3"><![CDATA[{colour_start|bleed}备用{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_LiviaDes4"><![CDATA[{colour_start|bleed}备用{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_LiviaDes5"><![CDATA[{colour_start|bleed}备用{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_LiviaDes6"><![CDATA[{colour_start|bleed}备用{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_LiviaDes7"><![CDATA[{colour_start|bleed}备用{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_LiviaDes8"><![CDATA[{colour_start|bleed}备用{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_LiviaDes9"><![CDATA[{colour_start|bleed}备用{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_LiviaDes10"><![CDATA[{colour_start|bleed}备用{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_LiviaDes11"><![CDATA[{colour_start|bleed}备用{colour_end}]]></entry>
+	
+	<entry id="buff_stat_tooltip_disable_combat_skill_attribute_daze"><![CDATA[禁用{colour_start|notable}迷乱{colour_end}技能]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_SK1_Livia1"><![CDATA[{colour_start|stun}眩晕{colour_end} {colour_start|G1}(100%%概率){colour_end}]]></entry>
+	
+	<!-- <饰品名>// -->
+	<entry id="str_inventory_title_trinketLivia_1"><![CDATA[平凡的磨刀石]]></entry>
+	<entry id="str_inventory_title_trinketLivia_2"><![CDATA[流行文学读本]]></entry>
+	<entry id="str_inventory_title_trinketLivia_3"><![CDATA[乐章残页]]></entry>
+	<entry id="str_inventory_title_trinketLivia_4"><![CDATA[少女的日记]]></entry>
+	<entry id="str_inventory_title_trinketLivia_5"><![CDATA[漆黑之翼]]></entry>
+	<entry id="str_inventory_title_trinketLivia_6"><![CDATA[初吻]]></entry>
+	<entry id="str_inventory_title_trinketLivia_7"><![CDATA[圣夜]]></entry>
+	<entry id="str_inventory_title_trinketLivia_8"><![CDATA[最珍贵的回忆]]></entry>
+	
+	
+	
+	<!-- <饰品自定义描述>// -->
+	<entry id="buff_stat_tooltip_upgrade_discount_Livia_1"><![CDATA[]]></entry>
+
+	<entry id="str_inventory_set_title_Livia_Set_0"><![CDATA[
+	{colour_start|bleed}“我真的……准备好面对那一天了么……”{colour_end}]]></entry>
+	
+	<entry id="trinket_rarity_Livia_World"><![CDATA[信物]]></entry>	
+    
+	<!-- <事件>// -->
+	<entry id="town_event_title_First_Livia"><![CDATA[自破碎世界的旅者]]></entry>
+	<entry id="town_event_description_First_Livia"><![CDATA[莉薇娅来自遥远的雪原，她在一次意外中失去了记忆。如今她游历四方，试图找回曾经完整的自己：
+	“万物彼此交织。理解了你的心伤，也就领悟了世界。”]]></entry>	
+	<!-- <英文翻译：Everything is intertwined. To understand your tears is to understand the sky>// -->
+	
+	<!-- <扎营技能名>// -->
+	<entry id="camping_skill_name_Livia_1"><![CDATA[爱心便当]]></entry>
+	<entry id="camping_skill_name_Livia_2"><![CDATA[熬夜咖啡]]></entry>
+	<entry id="camping_skill_name_Livia_3"><![CDATA[守望]]></entry>
+	<entry id="camping_skill_name_Livia_4"><![CDATA[永冻雪花]]></entry>
+	
+	<!-- <扎营技能描述>// -->
+	<entry id="camping_skill_effect_loot_Livia_campskill_1_tooltip"><![CDATA[获得一个{colour_start|Reality}永冻雪花{colour_end}]]></entry>
+	
+	<!-- <官方原版通用三扎营："鼓舞"、"处理伤口"、"打气谈话">// -->
+    <entry id="Livia+str_bark_encourage"><![CDATA[]]></entry>
+    <entry id="Livia+str_bark_encourage"><![CDATA[]]></entry>
+    <entry id="Livia+str_bark_encourage"><![CDATA[]]></entry>
+    <entry id="Livia+str_bark_first_aid"><![CDATA[]]></entry>
+    <entry id="Livia+str_bark_first_aid"><![CDATA[]]></entry>
+    <entry id="Livia+str_bark_first_aid"><![CDATA[]]></entry>
+    <entry id="Livia+str_bark_pep_talk"><![CDATA[]]></entry>
+    <entry id="Livia+str_bark_pep_talk"><![CDATA[]]></entry>
+    <entry id="Livia+str_bark_pep_talk"><![CDATA[]]></entry>
+	<!-- <英雄具体专属扎营台词>// -->
+	<!-- <格式：str_bark_接具体扎营ID，注意不需要添加英雄ID前缀>// -->
+    <entry id="str_bark_Livia_1"><![CDATA[要来一起享用吗？]]></entry>
+    <entry id="str_bark_Livia_1"><![CDATA[来坐下，围绕着火焰一起]]></entry>
+	<entry id="str_bark_Livia_1"><![CDATA[不要客气，多吃一些]]></entry>	
+	<entry id="str_bark_Livia_1"><![CDATA[领主……]]></entry>	
+	
+    <entry id="str_bark_Livia_2"><![CDATA[咖啡因，有助于保持注意力集中]]></entry>
+    <entry id="str_bark_Livia_2"><![CDATA[即使置身这样的世界，也要照顾好自己]]></entry>
+
+    <entry id="str_bark_Livia_3"><![CDATA[去睡吧，我还不累]]></entry>
+    <entry id="str_bark_Livia_3"><![CDATA[嗯？现在还早]]></entry>
+	<entry id="str_bark_Livia_3"><![CDATA[好的，交给我就好]]></entry>
+	
+    <entry id="str_bark_Livia_4"><![CDATA[我来自雪原]]></entry>
+	<entry id="str_bark_Livia_4"><![CDATA[你喜欢雪吗？]]></entry>
+	<entry id="str_bark_Livia_4"><![CDATA[请不要忘记我]]></entry>
+	
+	<!-- <夜袭台词0~3>// -->
+	<!-- <注意！夜袭台词不遵循常规的同条多行写法，而是必须0123逐条>// -->
+    <entry id="Livia+str_night_ambush_bark_0"><![CDATA[我会在你身边的！]]></entry>
+    <entry id="Livia+str_night_ambush_bark_1"><![CDATA[黎明即将到来]]></entry>
+    <entry id="Livia+str_night_ambush_bark_2"><![CDATA[让雪花融化的更慢一些]]></entry>
+    <entry id="Livia+str_night_ambush_bark_3"><![CDATA[该起床了，领主]]></entry>
+		
+	<!-- <以下为哈姆雷特小镇台词>// -->
+	<!-- <确认进入酒馆>// -->
+    <entry id="Livia+str_bar_committed"><![CDATA[清淡一些的，谢谢您]]></entry>
+    <entry id="Livia+str_bar_committed"><![CDATA[请给我找个最安静的位置]]></entry>
+	<!-- <确认进入赌场>// -->
+    <entry id="Livia+str_gambling_committed"><![CDATA[人生如此，时而获得时而失去]]></entry>
+	<entry id="Livia+str_gambling_committed"><![CDATA[作为秘书必须什么都要尝试一下呢]]></entry>
+	<!-- <确认进入妓院>// -->
+    <entry id="Livia+str_brothel_committed"><![CDATA[这里？这是什么地方]]></entry>
+    <entry id="Livia+str_brothel_committed"><![CDATA[领主，你可以陪陪我吗？]]></entry>
+	<!-- <确认进入冥想>// -->
+    <entry id="Livia+str_meditation_committed"><![CDATA[我不喜欢这里，但我确实需要休息]]></entry>
+    <entry id="Livia+str_meditation_committed"><![CDATA[令人心生倦意]]></entry>
+	<!-- <确认进入祈祷>// -->
+    <entry id="Livia+str_prayer_committed"><![CDATA[祈祷就像抛出命运的硬币，仰仗自己更好]]></entry>
+    <entry id="Livia+str_prayer_committed"><![CDATA[我会去的]]></entry>
+	<!-- <确认进入鞭挞>// -->
+    <entry id="Livia+str_flagellation_committed"><![CDATA[嗯……嗯？！]]></entry>
+    <entry id="Livia+str_flagellation_committed"><![CDATA[我必须尝试这个吗？]]></entry>
+	<!-- <确认进入病房(怪癖治疗)>// -->
+    <entry id="Livia+str_treatment_committed"><![CDATA[我保证不再那么做了！]]></entry>
+    <entry id="Livia+str_treatment_committed"><![CDATA[我会尽力配合]]></entry>
+	<!-- <确认进入病房(疾病治疗)>// -->
+    <entry id="Livia+str_disease_treatment_committed"><![CDATA[咳……这真奇怪]]></entry>
+	
+	<!-- <注意！下述城镇活动受限写法并非内定，而是本质为怪癖概念下的原版怪癖对应受限拒绝台词，故自定义活动受限怪癖应具体对应更改条目的怪癖ID部分>// -->
+	<!-- <注意！自定义活动受限怪癖需要通过修改对应城镇建筑代码实现，与所有修改城镇建筑代码的mod冲突，故强烈不建议使用>// -->
+	<!-- <注意！因上述方法强烈不推荐，通常通过info下的活动受限直接编写城镇活动受限，此时无法使用下述具体怪癖城镇活动受限写法，而是直接使用str_override_invalid_rejection的通用拒绝台词>// -->
+	
+	<!-- <alcoholism怪癖：当自身仅能进入酒馆而尝试进入其他活动时>// -->
+    <entry id="Livia+str_alcoholism_gambling_rejection"><![CDATA[酒只伤害自己，远胜过赌博]]></entry>
+    <entry id="Livia+str_alcoholism_brothel_rejection"><![CDATA[听我说，我只需要酒精就好]]></entry>
+    <entry id="Livia+str_alcoholism_meditation_rejection"><![CDATA[绝不！我要彻夜畅饮！]]></entry>
+    <entry id="Livia+str_alcoholism_prayer_rejection"><![CDATA[为什么要让我在虚构的东西上浪费时间]]></entry>
+    <entry id="Livia+str_alcoholism_flagellation_rejection"><![CDATA[血液无法令我沉醉，这个不行……]]></entry>
+	<!-- <gambler怪癖：当自身仅能进入赌场而尝试进入其他活动时>// -->
+    <entry id="Livia+str_gambler_bar_rejection"><![CDATA[赛场能让人保持清醒的头脑，这对我至关重要]]></entry>
+    <entry id="Livia+str_gambler_brothel_rejection"><![CDATA[我可不是您想的那种人……]]></entry>
+    <entry id="Livia+str_gambler_meditation_rejection"><![CDATA[我需要一些能让自己思维活跃的活动]]></entry>
+    <entry id="Livia+str_gambler_prayer_rejection"><![CDATA[祈祷不会令我们失而复得]]></entry>
+    <entry id="Livia+str_gambler_flagellation_rejection"><![CDATA[暴力可不会令我安静下来]]></entry>
+	<!-- <love_interest怪癖：当自身仅能进入妓院而尝试进入其他活动时>// -->
+    <entry id="Livia+str_love_interest_gambling_rejection"><![CDATA[我希望您能把钱用在更有意义的地方]]></entry>
+    <entry id="Livia+str_love_interest_bar_rejection"><![CDATA[我想找个人聊聊，而不是用化学品麻痹自己]]></entry>
+    <entry id="Livia+str_love_interest_meditation_rejection"><![CDATA[您从来不听自己的秘书说过什么，对吗？]]></entry>
+    <entry id="Livia+str_love_interest_prayer_rejection"><![CDATA[您认为雕像可以赐予我一夜安眠吗？]]></entry>
+    <entry id="Livia+str_love_interest_flagellation_rejection"><![CDATA[对不起，您是在跟我开玩笑吗？]]></entry>
+	<!-- <enlightened怪癖：当自身仅能进入冥想而尝试进入其他活动时>// -->
+    <entry id="Livia+str_enlightened_bar_rejection"><![CDATA[这里太嘈杂了]]></entry>
+    <entry id="Livia+str_enlightened_gambling_rejection"><![CDATA[我有没有说过，我想要一个能安静下来的地方？]]></entry>
+    <entry id="Livia+str_enlightened_brothel_rejection"><![CDATA[谢谢您的关心，我不想去]]></entry>
+    <entry id="Livia+str_enlightened_prayer_rejection"><![CDATA[这里的信徒太多了，外面的房间就好]]></entry>
+    <entry id="Livia+str_enlightened_flagellation_rejection"><![CDATA[您想要在我的背后留下痕迹吗？]]></entry>
+	<!-- <god_fearing怪癖：当自身仅能进入祈祷而尝试进入其他活动时>// -->
+    <entry id="Livia+str_god_fearing_bar_rejection"><![CDATA[这里的吵闹与我的过去无关]]></entry>
+    <entry id="Livia+str_god_fearing_gambling_rejection"><![CDATA[金钱不会唤醒我的记忆]]></entry>
+    <entry id="Livia+str_god_fearing_brothel_rejection"><![CDATA[他们有自己的过去，但我没有，我不想呆在这]]></entry>
+    <entry id="Livia+str_god_fearing_meditation_rejection"><![CDATA[我想进入更深的那个房间]]></entry>
+    <entry id="Livia+str_god_fearing_flagellation_rejection"><![CDATA[我没有这种爱好……]]></entry>
+	<!-- <flagellant怪癖：当自身仅能进入鞭挞而尝试进入其他活动时>// -->
+    <entry id="Livia+str_flagellant_gambling_rejection"><![CDATA[我们去教堂，好吗？]]></entry>
+    <entry id="Livia+str_flagellant_bar_rejection"><![CDATA[酒对于现在的我来说还是太清淡了些]]></entry>
+    <entry id="Livia+str_flagellant_meditation_rejection"><![CDATA[下楼，让我去寻找这里更独特的服务]]></entry>
+    <entry id="Livia+str_flagellant_prayer_rejection"><![CDATA[继续深入，我已经闻到血液的气味了]]></entry>
+    <entry id="Livia+str_flagellant_brothel_rejection"><![CDATA[他们是不会理解我想要什么的]]></entry>
+	
+	<!-- <resolution怪癖：当自身禁止进入酒馆而仍然尝试进入该活动时>// -->
+    <entry id="Livia+str_resolution_bar_rejection"><![CDATA[好吧，好]]></entry>
+    <entry id="Livia+str_resolution_bar_rejection"><![CDATA[但我是领主的客人，领主的助手！]]></entry>
+	<!-- <known_cheat怪癖：当自身禁止进入赌场而仍然尝试进入该活动时>// -->
+    <entry id="Livia+str_known_cheat_gambling_rejection"><![CDATA[我？为什么？我没有……]]></entry>
+    <entry id="Livia+str_known_cheat_gambling_rejection"><![CDATA[那都是传言]]></entry>
+	<!-- <deviant_tastes怪癖：当自身禁止进入妓院而仍然尝试进入该活动时>// -->
+    <entry id="Livia+str_deviant_tastes_brothel_rejection"><![CDATA[我……对不起……]]></entry>
+    <entry id="Livia+str_deviant_tastes_brothel_rejection"><![CDATA[不行吗？]]></entry>
+	<!-- <unquiet_mind怪癖：当自身禁止进入冥想而仍然尝试进入该活动时>// -->
+    <entry id="Livia+str_unquiet_mind_meditation_rejection"><![CDATA[我的脑中有无数过去的景象]]></entry>
+    <entry id="Livia+str_unquiet_mind_meditation_rejection"><![CDATA[有个声音在盘旋，你听见了吗]]></entry>
+	<!-- <witness怪癖：当自身禁止进入祈祷而仍然尝试进入该活动时(注意！本条怪癖与下一条同为禁止祈祷，但怪癖及原由完全不同，本条为目击古神)>// -->
+    <entry id="Livia+str_witness_prayer_rejection"><![CDATA[那似乎是一片雪原，但又完全不同]]></entry>
+    <entry id="Livia+str_witness_prayer_rejection"><![CDATA[你听我说！]]></entry>
+	<!-- <faithless怪癖：当自身禁止进入祈祷而仍然尝试进入该活动时(注意！本条怪癖与上一条同为禁止祈祷，但怪癖及原由完全不同，本条为不信神明)>// -->
+    <entry id="Livia+str_faithless_prayer_rejection"><![CDATA[*苦笑*]]></entry>
+    <entry id="Livia+str_faithless_prayer_rejection"><![CDATA[这里令我心烦意乱]]></entry>
+	<!-- <faithless怪癖：当自身禁止进入鞭挞而仍然尝试进入该活动时(注意！本条怪癖与上一条为同一怪癖，但针对的禁止活动不同)>// -->
+    <entry id="Livia+str_faithless_flagellation_rejection"><![CDATA[这又有什么用？啜饮自己的鲜血吗？]]></entry>
+    <entry id="Livia+str_faithless_flagellation_rejection"><![CDATA[鲜血？为了上供给谁？]]></entry>
+	
+	<!-- <通用活动受限拒绝台词(注意！当info下直接编写活动受限时需使用本条，否则部分受限台词会采用上述怪癖部分，导致文不对题)>// -->
+    <entry id="Livia+str_override_invalid_rejection"><![CDATA[]]></entry>
+    <entry id="Livia+str_override_invalid_rejection"><![CDATA[]]></entry>
+	
+	<!-- <下述内容为英雄于城镇界面右侧列表闲置时的弹出式台词>// -->
+	<!-- <城镇闲置台词：自身在酒馆时>// -->
+    <entry id="Livia+str_roster_list_bar_bark"><![CDATA[哈……*酒杯碰撞*]]></entry>
+	<!-- <城镇闲置台词：自身在赌场时>// -->
+    <entry id="Livia+str_roster_list_gambling_bark"><![CDATA[接下来是哪一个数字呢？让我想想]]></entry>
+	<!-- <城镇闲置台词：自身在妓院时>// -->
+    <entry id="Livia+str_roster_list_brothel_bark"><![CDATA[请，轻柔一些]]></entry>
+	<!-- <城镇闲置台词：自身在冥想时>// -->
+    <entry id="Livia+str_roster_list_meditation_bark"><![CDATA[……]]></entry>
+	<!-- <城镇闲置台词：自身在祈祷时>// -->
+    <entry id="Livia+str_roster_list_prayer_bark"><![CDATA[你能揭示我的过去吗？]]></entry>
+	<!-- <城镇闲置台词：自身在鞭策时>// -->
+    <entry id="Livia+str_roster_list_flagellation_bark"><![CDATA[呜……]]></entry>
+	<!-- <城镇闲置台词：自身在病房时(怪癖治疗)>// -->
+    <entry id="Livia+str_roster_list_treatment_bark"><![CDATA[是，我知道了，我知道了！]]></entry>
+	<!-- <城镇闲置台词：自身在病房时(疾病治疗)>// -->
+	<entry id="Livia+str_roster_list_disease_treatment_bark"><![CDATA[它们没有毒吧？我感觉好晕]]></entry>
+	
+	<!-- <城镇闲置台词：自身低压力>// -->
+    <entry id="Livia+str_roster_list_low_stress_bark"><![CDATA[这是今天的报告]]></entry>
+	<!-- <城镇闲置台词：自身中压力>// -->
+    <entry id="Livia+str_roster_list_medium_stress_bark"><![CDATA[我还可以继续工作]]></entry>
+	<!-- <城镇闲置台词：自身高压力>// -->
+    <entry id="Livia+str_roster_list_high_stress_bark"><![CDATA[明天也有安排吗？我还没有写完日志]]></entry>
+    <entry id="Livia+str_roster_list_high_stress_bark"><![CDATA[我把财务报告放在哪里了……难道是没有写吗？]]></entry>
+	
+	<!-- <城镇闲置台词：自身曾经前往过暗黑地牢区域(自DD本归来，该英雄已目睹真相，且不再计入兵营英雄数量上限)>// -->
+    <entry id="Livia+str_roster_list_darkest_dungeon_survivor_bark"><![CDATA[我已知晓这里的过去]]></entry>
+	
+	<!-- <马车闲置台词(招募列表台词)>// -->
+    <entry id="Livia+str_stagecoach_idle"><![CDATA[莉薇娅，一位旅者向你问候]]></entry>
+	
+	<!-- <兵营满员台词(招募列表台词)>// -->
+	<entry id="Livia+str_stagecoach_roster_full_rejection"><![CDATA[看起来这里并不缺我一个]]></entry>
+	
+	<!-- <地图出发界面台词：选定的副本难度与英雄等级差距过大>// -->
+	<entry id="Livia+str_quest_too_hard"><![CDATA[对不起，这不是我能轻松完成的任务]]></entry>
+	<entry id="Livia+str_quest_too_easy"><![CDATA[作为领主您应该合理地调遣人手]]></entry>
+	
+	<!-- <地图出发界面台词：英雄互斥>// -->
+	<!-- <注意！英雄互斥于info下定义，并非只能实现自身互斥，亦可实现已知不同英雄互斥，且可设定多种互斥，下述ainz_limit为互斥ID举例>// -->
+	<entry id="str_incompatible_party_Livia_limit"><![CDATA[你是我失去的过去吗？]]></entry>
+	
+	<entry id="str_incompatible_party_member_Livia_limit"><![CDATA[你是我失去的过去吗？]]></entry>
+	
+	<!-- <以下为副本台词(探索及战斗)>// -->
+	<!-- <战斗台词：自身暴击>// -->
+    <entry id="Livia+str_critbyhero"><![CDATA[嘿！]]></entry>
+    <entry id="Livia+str_critbyhero"><![CDATA[希望不会让你有太多痛苦]]></entry>
+    <entry id="Livia+str_critbyhero"><![CDATA[我必须如此]]></entry>
+    <entry id="Livia+str_critbyhero"><![CDATA[为你画下过去的休止符！]]></entry>
+    <entry id="Livia+str_critbyhero"><![CDATA[化作雪花]]></entry>
+    <entry id="Livia+str_critbyhero"><![CDATA[响彻吧！]]></entry>
+	<!-- <战斗台词：被击退(包括自身和友方造成的击退)>// -->
+    <entry id="Livia+str_combat_knockback"><![CDATA[…]]></entry>
+	<!-- <探索台词：开始移动>// -->
+    <entry id="Livia+str_bark_startmoving"><![CDATA[一路前进]]></entry>
+    <entry id="Livia+str_bark_startmoving"><![CDATA[很好，小心谨慎地探索]]></entry>
+    <entry id="Livia+str_bark_startmoving"><![CDATA[我记得路的]]></entry>
+    <!-- <探索台词：停止移动>// -->
+    <entry id="Livia+str_bark_stopmoving"><![CDATA[要暂时歇脚？]]></entry>
+    <entry id="Livia+str_bark_stopmoving"><![CDATA[给我点时间，让我记录路线]]></entry>
+	<!-- <探索台词：后退移动>// -->
+    <entry id="Livia+str_bark_backingup"><![CDATA[我们遗漏了什么？]]></entry>
+    <entry id="Livia+str_bark_backingup"><![CDATA[冷静的选择]]></entry>
+	<!-- <探索台词：触发陷阱>// -->
+    <entry id="Livia+str_comment_trap_triggered"><![CDATA[呀！]]></entry>
+    <entry id="Livia+str_comment_trap_triggered"><![CDATA[请不要靠近！]]></entry>
+	<!-- <探索及战斗台词：自身压力提升>// -->
+    <entry id="Livia+str_bark_increasingstress"><![CDATA[*深呼吸*]]></entry>
+    <entry id="Livia+str_bark_increasingstress"><![CDATA[……]]></entry>
+	<!-- <战斗台词：自身承受重伤>// -->
+    <entry id="Livia+str_bark_bigwound"><![CDATA[我…做的够好了吗？]]></entry>
+    <entry id="Livia+str_bark_bigwound"><![CDATA[请不要担心我]]></entry>
+	<!-- <战斗台词：友方承受重伤>// -->
+    <entry id="Livia+str_bark_bigwound_ally"><![CDATA[不要慌张，还没有结束]]></entry>
+    <entry id="Livia+str_bark_bigwound_ally"><![CDATA[注意观察敌人的位置！]]></entry>
+	<!-- <战斗台词：自身死门>// -->
+    <entry id="Livia+str_bark_deathsdoor"><![CDATA[*喘息*]]></entry>
+    <entry id="Livia+str_bark_deathsdoor"><![CDATA[我还不能放弃]]></entry>
+	<!-- <战斗台词：自身心衰(注意官方原版是存在单独且非折磨的心衰台词，意味不明)>// -->
+	<entry id="Livia+str_heart_attack"><![CDATA[]]></entry>
+	<entry id="Livia+str_heart_attack"><![CDATA[]]></entry>
+	<!-- <战斗台词：友方死门>// -->
+    <entry id="Livia+str_bark_deathsdoor_ally"><![CDATA[冷静下来，维持队列]]></entry>
+    <entry id="Livia+str_bark_deathsdoor_ally"><![CDATA[让我来想想办法]]></entry>
+	<!-- <战斗台词：自身脱离死门>// -->
+    <entry id="Livia+str_bark_deathsdoorsurvive"><![CDATA[在找到我的过去之前……]]></entry>
+    <entry id="Livia+str_bark_deathsdoorsurvive"><![CDATA[休想越过防线！]]></entry>
+	<!-- <战斗台词：友方脱离死门>// -->
+    <entry id="Livia+str_bark_deathsdoorsurvive_ally"><![CDATA[再坚持一下]]></entry>
+    <entry id="Livia+str_bark_deathsdoorsurvive_ally"><![CDATA[]]></entry>
+	<!-- <战斗台词：自身腐蚀生效>// -->
+    <entry id="Livia+str_bark_poisondot"><![CDATA[…我可以忍受]]></entry>
+	<!-- <战斗台词：自身流血生效>// -->
+    <entry id="Livia+str_bark_bleeddot"><![CDATA[伤口…在滴血]]></entry>
+	<!-- <战斗台词：自身愈合生效>// -->
+	<entry id="Livia+str_bark_hp_heal_dot"><![CDATA[]]></entry>
+	<!-- <战斗台词：拖延时间导致增援触发警告>// -->
+    <entry id="Livia+str_combat_wastingtime"><![CDATA[更多敌人在接近了！]]></entry>
+    <entry id="Livia+str_combat_wastingtime"><![CDATA[我们必须尽快结束战斗]]></entry>
+		
+	<!-- <亮度降低台词>// -->
+    <entry id="Livia+str_bark_torch_0"><![CDATA[要注意周围]]></entry>
+    <entry id="Livia+str_bark_torch_0"><![CDATA[勉强可以看清]]></entry>
+	
+	<entry id="Livia+str_bark_torch_1"><![CDATA[能听见黑暗中的吵闹声……]]></entry>
+    <entry id="Livia+str_bark_torch_1"><![CDATA[这样更好吗？我没问题]]></entry>
+	
+	<entry id="Livia+str_bark_torch_2"><![CDATA[周围一片漆黑]]></entry>
+    <entry id="Livia+str_bark_torch_2"><![CDATA[如果害怕的话可以到我身边来]]></entry>
+	
+	<entry id="Livia+str_bark_torch0"><![CDATA[]]></entry>
+    <entry id="Livia+str_bark_torch0"><![CDATA[]]></entry>
+		
+	<!-- <奇物互动台词>// -->
+	<!-- <奇物互动正面结果>// -->
+    <entry id="Livia+str_bark_curiogood"><![CDATA[我做到了！]]></entry>
+    <entry id="Livia+str_bark_curiogood"><![CDATA[嗯，还不错]]></entry>
+	<!-- <奇物互动负面结果>// -->
+    <entry id="Livia+str_bark_curiobad"><![CDATA[这是我的疏忽]]></entry>
+    <entry id="Livia+str_bark_curiobad"><![CDATA[下一次会做的更好]]></entry>
+	<!-- <奇物互动无事发生>// -->
+    <entry id="Livia+str_bark_curiomeh"><![CDATA[这里没什么特别的]]></entry>
+    <entry id="Livia+str_bark_curiomeh"><![CDATA[什么都没有]]></entry>
+		
+	<!-- <以下为扎营台词>// -->
+	<!-- <队伍平均压力糟糕(压力高)>// -->
+    <entry id="Livia+str_bark_stress_partyhigh"><![CDATA[再多休息一会儿吧]]></entry>
+    <entry id="Livia+str_bark_stress_partyhigh"><![CDATA[要不要考虑多休息一阵子？]]></entry>
+	<!-- <队伍平均压力良好(压力低)>// -->
+    <entry id="Livia+str_bark_stress_partylow"><![CDATA[领主，我为您准备了晚餐]]></entry>
+    <entry id="Livia+str_bark_stress_partylow"><![CDATA[这次旅行，嗯，应该会顺利]]></entry>
+	<!-- <队伍平均血量糟糕(血量低)>// -->
+    <entry id="Livia+str_bark_hp_partylow"><![CDATA[有很多伤员要照顾]]></entry>
+    <entry id="Livia+str_bark_hp_partylow"><![CDATA[请伤者在我面前排队]]></entry>
+	<!-- <队伍平均血量良好(血量高)>// -->
+    <entry id="Livia+str_bark_hp_partyhigh"><![CDATA[太好了，可以松一口气]]></entry>
+    <entry id="Livia+str_bark_hp_partyhigh"><![CDATA[这里有多余的淡水，有人需要吗]]></entry>
+
+	<!-- <自身压力糟糕(压力高)>// -->
+    <entry id="Livia+str_bark_stress_selfhigh"><![CDATA[请让我一个人静静，好吗？]]></entry>
+	<!-- <自身压力良好(压力低)>// -->
+    <entry id="Livia+str_bark_stress_selflow"><![CDATA[我可以陪您再多聊会天]]></entry>
+	<!-- <自身血量糟糕(血量低)>// -->
+    <entry id="Livia+str_bark_hp_selflow"><![CDATA[嗯，我还可以坚持]]></entry>
+	<!-- <自身血量良好(血量高)>// -->
+    <entry id="Livia+str_bark_hp_selfhigh"><![CDATA[明天应该准备什么应急品，绷带还是草药？]]></entry>
+
+	<!-- <队伍状态糟糕>// -->
+    <entry id="Livia+str_bark_party_poor_condition"><![CDATA[要不要考虑多休息一阵子？]]></entry>
+    <entry id="Livia+str_bark_party_poor_condition"><![CDATA[再多休息一会儿吧]]></entry>
+	<!-- <队伍状态良好>// -->
+    <entry id="Livia+str_bark_party_great_condition"><![CDATA[太好了，可以松一口气]]></entry>
+    <entry id="Livia+str_bark_party_great_condition"><![CDATA[这次旅行，嗯，应该会顺利]]></entry>
+	
+	<!-- <营火储备不足>// -->
+    <entry id="Livia+str_bark_firewood_low"><![CDATA[这是队伍中最后一份营地补给]]></entry>
+	<!-- <营火储备富余>// -->
+    <entry id="Livia+str_bark_firewood_high"><![CDATA[我清点了补给，我们还有足够过夜的资源]]></entry>
+    <entry id="Livia+str_bark_firewood_high"><![CDATA[]]></entry>
+	
+	<!-- <食物储备不足>// -->
+    <entry id="Livia+str_bark_provisions_low"><![CDATA[领主，我必须提醒您，食物已经不多了]]></entry>
+    <entry id="Livia+str_bark_provisions_low"><![CDATA[请关注一下食物的配给]]></entry>
+	
+	<!-- <食物储备富余>// -->
+    <entry id="Livia+str_bark_provisions_high"><![CDATA[我们可以不用太节约，让食物维持士气]]></entry>
+    <entry id="Livia+str_bark_provisions_high"><![CDATA[]]></entry>
+	
+	<!-- <扎营友谊聊天(扎营收尾时)>// -->
+    <entry id="Livia+str_bark_companionship"><![CDATA[早些休息吧，各位，还有领主也是]]></entry>
+
+	<!-- <折磨>// -->
+	<entry id="str_affliction_name_Livia_Affliction"><![CDATA[绝望]]></entry>
+	
+	<!-- <美德>// -->
+	<entry id="str_virtue_name_Livia_Virtued"><![CDATA[]]></entry>
+
+	<!-- <以下为美德/折磨的"行为"台词，不按美德/折磨进行分类排列，而是按行为本身进行分类排列，具体填写时注意明确对应何种美德/折磨>// -->
+	<!-- <注意！通过对美德/折磨行为的迂回，能够实现与行为的设计本意完全不同的需求，此时台词另行考虑，此迂回通常用于自定义美德/折磨而非原版>// -->
+	<!-- <注意！下文不包括COM新增折磨"折射"，通常无需特别修改，如若需要则使用文末的"折射"模板进行归纳>// -->
+	
+	<!-- <combat_start_turn_act_outs 以下美德/折磨行为触发于自身回合开始>// -->
+	
+	<!-- <进入折磨时所说的话>// -->
+	<entry id="str_afflicted_Livia_Affliction"><![CDATA[呵呵，是这样吗，仅仅如此？]]></entry>	
+	<!-- <折磨行为台词：乱动>// -->
+	<entry id="Livia+str_random_command_Livia_Affliction"><![CDATA[这些简单的战术，我也可以自己执行]]></entry>
+	<entry id="Livia+str_random_command_Livia_Affliction"><![CDATA[就这样吧]]></entry>	
+	<!-- <挨打后自身降压>// -->
+	<entry id="str_comment_self_hit_Livia_Affliction"><![CDATA[这可不够让我忘记往事]]></entry>
+	<!-- <拒绝治疗>// -->
+	<entry id="str_block_heal_Livia_Affliction"><![CDATA[我能应付这个局面]]></entry>
+	<entry id="str_block_heal_Livia_Affliction"><![CDATA[领主，你可以相信我]]></entry>
+	<!-- <拒绝使用物品>// -->
+	<entry id="str_block_item_Livia_Affliction"><![CDATA[不，你不需要在现在浪费它们]]></entry>
+	
+	<!-- <因心衰死亡>// -->
+	<entry id="Livia+str_heart_attack_Livia_Affliction"><![CDATA[我应该抓住了那束光啊……？]]></entry>
+	
+	<!-- <营地时的骚话>// -->
+	<entry id="Livia+str_bark_stress_camp_Livia_Affliction"><![CDATA[也许下次我会想换一些队友]]></entry>
+	<entry id="Livia+str_bark_stress_camp_Livia_Affliction"><![CDATA[领主，你觉得你这次的指挥合格吗？]]></entry>
+	
+	<!-- <折磨，队列中对话>// -->
+	<entry id="str_roster_list_Livia_Affliction_bark"><![CDATA[请不要来打扰我]]></entry>
+	<entry id="str_roster_list_Livia_Affliction_bark"><![CDATA[不行，现在不行！]]></entry>
+	
+	<!-- <技能反馈台词：理论上所有怪物技能均可进行反馈，但目前官方仅包含以下部分>// -->
+	<!-- <技能反馈台词：死灵法师：基本技能>// -->
+    <entry id="▲▲▲+str_monster_attack_unholy_smite"><![CDATA[好冷！是与冰雪不同的恶寒]]></entry>
+    <entry id="▲▲▲+str_monster_attack_unholy_judgement"><![CDATA[过去的亡灵，你休想动摇我的意志]]></entry>
+    <entry id="▲▲▲+str_monster_attack_unholy_curse"><![CDATA[如果这就是所有人的结局，那正合情合理]]></entry>
+	<!-- <技能反馈台词：塞壬：心控施展、心控返回>// -->
+    <entry id="▲▲▲+str_control_before_turn_siren"><![CDATA[等等，不要离开我！]]></entry>
+    <entry id="▲▲▲+str_control_return_siren"><![CDATA[我看到了什么？那是过去的记忆吗？]]></entry>
+	<!-- <技能反馈台词：溺水船员：勾锚生效中、美德阻挡勾锚>// -->
+	<!-- <注意！任何自定义美德均需要额外添加对应的美德阻挡勾锚台词>// -->
+    <entry id="▲▲▲+str_prisoner_damage_drowned_anchored"><![CDATA[这锁链好紧……]]></entry>
+    <entry id="▲▲▲+str_prisoner_damage_drowned_anchored"><![CDATA[请帮帮我，领主！]]></entry>
+	<!-- <技能反馈台词：先知：落石预标记>// -->
+    <entry id="▲▲▲+str_monster_attack_prophet_mark"><![CDATA[没有什么是必然的]]></entry>
+    <entry id="▲▲▲+str_monster_attack_prophet_mark"><![CDATA[即使它落下，也不能阻挡我们]]></entry>
+    <entry id="▲▲▲+str_monster_attack_prophet_mark"><![CDATA[嗯……轮到这里了吗]]></entry>
+	<!-- <技能反馈台词：大炮：点火成功>// -->
+    <entry id="▲▲▲+str_monster_attack_light_fuse"><![CDATA[要开火了！大家注意掩蔽]]></entry>
+    <entry id="▲▲▲+str_monster_attack_light_fuse"><![CDATA[领主，请躲好！]]></entry>
+    <entry id="▲▲▲+str_monster_attack_light_fuse"><![CDATA[能躲开吗……]]></entry>
+	<!-- <技能反馈台词：猪王：暴怒预警(攻击威尔伯时)>// -->
+    <entry id="▲▲▲+str_monster_attack_obliterate_enraged"><![CDATA[领主，我觉得这不是一个好主意]]></entry>
+    <entry id="▲▲▲+str_monster_attack_obliterate_enraged"><![CDATA[您在做什么？]]></entry>
+    <entry id="▲▲▲+str_monster_attack_obliterate_enraged"><![CDATA[如果您做好准备了的话……]]></entry>
+	<!-- <技能反馈台词：巫婆：英雄处于锅中>// -->
+    <entry id="▲▲▲+str_prisoner_damage_cauldron_full"><![CDATA[领主！]]></entry>
+    <entry id="▲▲▲+str_prisoner_damage_cauldron_full"><![CDATA[别过来，先对付敌人！]]></entry>
+    <entry id="▲▲▲+str_prisoner_damage_cauldron_full"><![CDATA[*咕噜咕噜*]]></entry>
+	<!-- <技能反馈台词：先祖：点名剧情杀>// -->
+    <entry id="▲▲▲+str_monster_user_selected_targets_kill_pill"><![CDATA[记得照顾好自己，好吗？……我没有怨言]]></entry>	
+	
+	</language>
+	
+	<language id="tchinese">
+	
+    <entry id="hero_class_name_Livia"><![CDATA[莉薇娅]]></entry>
+	
+	<entry id="str_inventory_title_estateLivia_Stw"><![CDATA[{colour_start|Reality}永冻雪花{colour_end}]]></entry>
+	<entry id="str_inventory_description_estateLivia_Stw"><![CDATA[清除{colour_start|bleed}流血{colour_end}/{colour_start|blight}腐蚀{colour_end}
+	{colour_start|healhp}治疗{colour_end}30%最大生命
+	-100% {colour_start|bleed}濒死{colour_end}抗性
+	{colour_start|G1}(持续1场战斗){colour_end}]]></entry>
+	
+	<entry id="str_skill_mode_info_Livia_A"><![CDATA[]]></entry>
+	<entry id="str_skill_mode_info_Livia_B"><![CDATA[]]></entry>
+	
+	<entry id="buff_rule_data_tooltip_tooltip"><![CDATA[]]></entry>
+	
+	<!-- <怪癖>// -->
+	
+	<entry id="str_quirk_name_Livia_Quirk1"><![CDATA[小秘书]]></entry>
+	<entry id="str_quirk_description_Livia_Quirk1"><![CDATA[+20% {colour_start|scouting}侦查{colour_end}概率]]></entry>
+	
+	<!-- <怪癖触发 （已弃用）>// -->
+	
+	<!-- <工会描述>// -->
+	<entry id="action_verbose_body_guild_Livia"><![CDATA[莉薇娅使用自己的剑杖作战，可以在需要的时候在队伍中担任前锋或者治疗者。相比于战斗，她更擅长于辅助队友或者进行治疗以保障队伍的续航能力。或者在一些特殊情况下，莉薇娅也能够使用自己的能力控制和改变战场。]]></entry>
+	<!-- <铁匠铺描述>// -->
+	<entry id="action_verbose_body_blacksmith_Livia"><![CDATA[不是所有人都有足够的力气配备厚实的护甲装备，尤其对于一个会使用“超能力”的异界女孩来说，一件兼顾美观和少量防护力的裙装就是就任副官职位的她最适合的选择。可不要小看了剑杖的威力，这得算是一种近代化的破甲剑。]]></entry>
+	<!-- <营地描述>// -->
+	<entry id="action_verbose_body_camping_trainer_Livia"><![CDATA[莉薇娅的信仰支撑着她的行动，即使稍显稚嫩但这就是成为一个合格领袖的必经之路。任何熟识她的人都会逐渐理解，这个女孩有着坚定的信念，只不过……这种强大的意志偶尔会变成束缚行动的锁链。]]></entry>
+	
+	
+	
+	
+	<!-- <buff标签名字>// -->
+	<entry id="buff_rule_data_tooltip_Livia_Skill_1"><![CDATA[刺击舞步]]></entry>
+	<entry id="buff_rule_data_tooltip_Livia_Skill_2"><![CDATA[抵抗乐章]]></entry>
+	<entry id="buff_rule_data_tooltip_Livia_Skill_3"><![CDATA[治愈乐章]]></entry>
+	<entry id="buff_rule_data_tooltip_Livia_Skill_4"><![CDATA[狮心乐章]]></entry>
+	<entry id="buff_rule_data_tooltip_Livia_Skill_5"><![CDATA[终焉圆舞曲]]></entry>
+	<entry id="buff_rule_data_tooltip_Livia_Skill_6"><![CDATA[演出开始]]></entry>
+	<entry id="buff_rule_data_tooltip_Livia_Skill_7"><![CDATA[见切舞步]]></entry>
+	
+	<!-- <技能栏名字>// -->
+	<entry id="combat_skill_name_Livia_Livia_Skill_1"><![CDATA[刺击舞步]]></entry>
+	<entry id="combat_skill_name_Livia_Livia_Skill_2"><![CDATA[抵抗乐章]]></entry>
+	<entry id="combat_skill_name_Livia_Livia_Skill_3"><![CDATA[治愈乐章]]></entry>
+	<entry id="combat_skill_name_Livia_Livia_Skill_4"><![CDATA[狮心乐章]]></entry>
+	<entry id="combat_skill_name_Livia_Livia_Skill_5"><![CDATA[终焉圆舞曲]]></entry>
+	<entry id="combat_skill_name_Livia_Livia_Skill_6"><![CDATA[演出开始]]></entry>
+	<entry id="combat_skill_name_Livia_Livia_Skill_7"><![CDATA[见切舞步]]></entry>
+	
+    <entry id="combat_skill_name_Livia_move"><![CDATA[移动]]></entry>
+	
+	<!-- <铁匠铺升级名字>// -->
+	<entry id="upgrade_tree_name_Livia.Livia_Skill_1"><![CDATA[刺击舞步]]></entry>
+	<entry id="upgrade_tree_name_Livia.Livia_Skill_2"><![CDATA[抵抗乐章]]></entry>
+	<entry id="upgrade_tree_name_Livia.Livia_Skill_3"><![CDATA[治愈乐章]]></entry>
+	<entry id="upgrade_tree_name_Livia.Livia_Skill_4"><![CDATA[狮心乐章]]></entry>
+	<entry id="upgrade_tree_name_Livia.Livia_Skill_5"><![CDATA[终焉圆舞曲]]></entry>
+	<entry id="upgrade_tree_name_Livia.Livia_Skill_6"><![CDATA[演出开始]]></entry>
+	<entry id="upgrade_tree_name_Livia.Livia_Skill_7"><![CDATA[见切舞步]]></entry>
+	
+	<!-- <武器护甲名字>// -->
+	<entry id="Livia_weapon_0"><![CDATA[破烂的木杖与断剑]]></entry>
+	<entry id="Livia_weapon_1"><![CDATA[乌木杖中剑]]></entry>
+	<entry id="Livia_weapon_2"><![CDATA[精致杖中剑]]></entry>
+	<entry id="Livia_weapon_3"><![CDATA[华丽杖中剑]]></entry>
+	<entry id="Livia_weapon_4"><![CDATA[「黑 · 白」]]></entry>
+	<entry id="upgrade_tree_name_Livia.weapon"><![CDATA[杖中剑]]></entry>
+	<entry id="Livia_armour_0"><![CDATA[破旧的连衣裙]]></entry>
+	<entry id="Livia_armour_1"><![CDATA[连衣裙]]></entry>
+	<entry id="Livia_armour_2"><![CDATA[精致连衣裙]]></entry>
+	<entry id="Livia_armour_3"><![CDATA[定制连衣裙]]></entry>
+	<entry id="Livia_armour_4"><![CDATA[「乐章」]]></entry>
+	<entry id="upgrade_tree_name_Livia.armour"><![CDATA[连衣裙]]></entry>
+	
+	<!-- <技能自定义描述>// -->
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_LiviaDes1"><![CDATA[{colour_start|bleed}备用{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_LiviaDes2"><![CDATA[{colour_start|bleed}备用{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_LiviaDes3"><![CDATA[{colour_start|bleed}备用{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_LiviaDes4"><![CDATA[{colour_start|bleed}备用{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_LiviaDes5"><![CDATA[{colour_start|bleed}备用{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_LiviaDes6"><![CDATA[{colour_start|bleed}备用{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_LiviaDes7"><![CDATA[{colour_start|bleed}备用{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_LiviaDes8"><![CDATA[{colour_start|bleed}备用{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_LiviaDes9"><![CDATA[{colour_start|bleed}备用{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_LiviaDes10"><![CDATA[{colour_start|bleed}备用{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_LiviaDes11"><![CDATA[{colour_start|bleed}备用{colour_end}]]></entry>
+	
+	<entry id="buff_stat_tooltip_disable_combat_skill_attribute_daze"><![CDATA[禁用{colour_start|notable}迷乱{colour_end}技能]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_SK1_Livia1"><![CDATA[{colour_start|stun}眩晕{colour_end} {colour_start|G1}(100%%概率){colour_end}]]></entry>
+	
+	<!-- <饰品名>// -->
+	<entry id="str_inventory_title_trinketLivia_1"><![CDATA[平凡的磨刀石]]></entry>
+	<entry id="str_inventory_title_trinketLivia_2"><![CDATA[流行文学读本]]></entry>
+	<entry id="str_inventory_title_trinketLivia_3"><![CDATA[乐章残页]]></entry>
+	<entry id="str_inventory_title_trinketLivia_4"><![CDATA[少女的日记]]></entry>
+	<entry id="str_inventory_title_trinketLivia_5"><![CDATA[漆黑之翼]]></entry>
+	<entry id="str_inventory_title_trinketLivia_6"><![CDATA[初吻]]></entry>
+	<entry id="str_inventory_title_trinketLivia_7"><![CDATA[圣夜]]></entry>
+	<entry id="str_inventory_title_trinketLivia_8"><![CDATA[最珍贵的回忆]]></entry>
+	
+	
+	
+	<!-- <饰品自定义描述>// -->
+	<entry id="buff_stat_tooltip_upgrade_discount_Livia_1"><![CDATA[]]></entry>
+
+	<entry id="str_inventory_set_title_Livia_Set_0"><![CDATA[
+	{colour_start|bleed}“我真的……准备好面对那一天了么……”{colour_end}]]></entry>
+	
+	<entry id="trinket_rarity_Livia_World"><![CDATA[信物]]></entry>	
+    
+	<!-- <事件>// -->
+	<entry id="town_event_title_First_Livia"><![CDATA[自破碎世界的旅者]]></entry>
+	<entry id="town_event_description_First_Livia"><![CDATA[莉薇娅来自遥远的雪原，她在一次意外中失去了记忆。如今她游历四方，试图找回曾经完整的自己：
+	“万物彼此交织。理解了你的心伤，也就领悟了世界。”]]></entry>	
+	<!-- <英文翻译：Everything is intertwined. To understand your tears is to understand the sky>// -->
+	
+	<!-- <扎营技能名>// -->
+	<entry id="camping_skill_name_Livia_1"><![CDATA[爱心便当]]></entry>
+	<entry id="camping_skill_name_Livia_2"><![CDATA[熬夜咖啡]]></entry>
+	<entry id="camping_skill_name_Livia_3"><![CDATA[守望]]></entry>
+	<entry id="camping_skill_name_Livia_4"><![CDATA[永冻雪花]]></entry>
+	
+	<!-- <扎营技能描述>// -->
+	<entry id="camping_skill_effect_loot_Livia_campskill_1_tooltip"><![CDATA[获得一个{colour_start|Reality}永冻雪花{colour_end}]]></entry>
+	
+	<!-- <官方原版通用三扎营："鼓舞"、"处理伤口"、"打气谈话">// -->
+    <entry id="Livia+str_bark_encourage"><![CDATA[]]></entry>
+    <entry id="Livia+str_bark_encourage"><![CDATA[]]></entry>
+    <entry id="Livia+str_bark_encourage"><![CDATA[]]></entry>
+    <entry id="Livia+str_bark_first_aid"><![CDATA[]]></entry>
+    <entry id="Livia+str_bark_first_aid"><![CDATA[]]></entry>
+    <entry id="Livia+str_bark_first_aid"><![CDATA[]]></entry>
+    <entry id="Livia+str_bark_pep_talk"><![CDATA[]]></entry>
+    <entry id="Livia+str_bark_pep_talk"><![CDATA[]]></entry>
+    <entry id="Livia+str_bark_pep_talk"><![CDATA[]]></entry>
+	<!-- <英雄具体专属扎营台词>// -->
+	<!-- <格式：str_bark_接具体扎营ID，注意不需要添加英雄ID前缀>// -->
+    <entry id="str_bark_Livia_1"><![CDATA[要来一起享用吗？]]></entry>
+    <entry id="str_bark_Livia_1"><![CDATA[来坐下，围绕着火焰一起]]></entry>
+	<entry id="str_bark_Livia_1"><![CDATA[不要客气，多吃一些]]></entry>	
+	<entry id="str_bark_Livia_1"><![CDATA[领主……]]></entry>	
+	
+    <entry id="str_bark_Livia_2"><![CDATA[咖啡因，有助于保持注意力集中]]></entry>
+    <entry id="str_bark_Livia_2"><![CDATA[即使置身这样的世界，也要照顾好自己]]></entry>
+
+    <entry id="str_bark_Livia_3"><![CDATA[去睡吧，我还不累]]></entry>
+    <entry id="str_bark_Livia_3"><![CDATA[嗯？现在还早]]></entry>
+	<entry id="str_bark_Livia_3"><![CDATA[好的，交给我就好]]></entry>
+	
+    <entry id="str_bark_Livia_4"><![CDATA[我来自雪原]]></entry>
+	<entry id="str_bark_Livia_4"><![CDATA[你喜欢雪吗？]]></entry>
+	<entry id="str_bark_Livia_4"><![CDATA[请不要忘记我]]></entry>
+	
+	<!-- <夜袭台词0~3>// -->
+	<!-- <注意！夜袭台词不遵循常规的同条多行写法，而是必须0123逐条>// -->
+    <entry id="Livia+str_night_ambush_bark_0"><![CDATA[我会在你身边的！]]></entry>
+    <entry id="Livia+str_night_ambush_bark_1"><![CDATA[黎明即将到来]]></entry>
+    <entry id="Livia+str_night_ambush_bark_2"><![CDATA[让雪花融化的更慢一些]]></entry>
+    <entry id="Livia+str_night_ambush_bark_3"><![CDATA[该起床了，领主]]></entry>
+		
+	<!-- <以下为哈姆雷特小镇台词>// -->
+	<!-- <确认进入酒馆>// -->
+    <entry id="Livia+str_bar_committed"><![CDATA[清淡一些的，谢谢您]]></entry>
+    <entry id="Livia+str_bar_committed"><![CDATA[请给我找个最安静的位置]]></entry>
+	<!-- <确认进入赌场>// -->
+    <entry id="Livia+str_gambling_committed"><![CDATA[人生如此，时而获得时而失去]]></entry>
+	<entry id="Livia+str_gambling_committed"><![CDATA[作为秘书必须什么都要尝试一下呢]]></entry>
+	<!-- <确认进入妓院>// -->
+    <entry id="Livia+str_brothel_committed"><![CDATA[这里？这是什么地方]]></entry>
+    <entry id="Livia+str_brothel_committed"><![CDATA[领主，你可以陪陪我吗？]]></entry>
+	<!-- <确认进入冥想>// -->
+    <entry id="Livia+str_meditation_committed"><![CDATA[我不喜欢这里，但我确实需要休息]]></entry>
+    <entry id="Livia+str_meditation_committed"><![CDATA[令人心生倦意]]></entry>
+	<!-- <确认进入祈祷>// -->
+    <entry id="Livia+str_prayer_committed"><![CDATA[祈祷就像抛出命运的硬币，仰仗自己更好]]></entry>
+    <entry id="Livia+str_prayer_committed"><![CDATA[我会去的]]></entry>
+	<!-- <确认进入鞭挞>// -->
+    <entry id="Livia+str_flagellation_committed"><![CDATA[嗯……嗯？！]]></entry>
+    <entry id="Livia+str_flagellation_committed"><![CDATA[我必须尝试这个吗？]]></entry>
+	<!-- <确认进入病房(怪癖治疗)>// -->
+    <entry id="Livia+str_treatment_committed"><![CDATA[我保证不再那么做了！]]></entry>
+    <entry id="Livia+str_treatment_committed"><![CDATA[我会尽力配合]]></entry>
+	<!-- <确认进入病房(疾病治疗)>// -->
+    <entry id="Livia+str_disease_treatment_committed"><![CDATA[咳……这真奇怪]]></entry>
+	
+	<!-- <注意！下述城镇活动受限写法并非内定，而是本质为怪癖概念下的原版怪癖对应受限拒绝台词，故自定义活动受限怪癖应具体对应更改条目的怪癖ID部分>// -->
+	<!-- <注意！自定义活动受限怪癖需要通过修改对应城镇建筑代码实现，与所有修改城镇建筑代码的mod冲突，故强烈不建议使用>// -->
+	<!-- <注意！因上述方法强烈不推荐，通常通过info下的活动受限直接编写城镇活动受限，此时无法使用下述具体怪癖城镇活动受限写法，而是直接使用str_override_invalid_rejection的通用拒绝台词>// -->
+	
+	<!-- <alcoholism怪癖：当自身仅能进入酒馆而尝试进入其他活动时>// -->
+    <entry id="Livia+str_alcoholism_gambling_rejection"><![CDATA[酒只伤害自己，远胜过赌博]]></entry>
+    <entry id="Livia+str_alcoholism_brothel_rejection"><![CDATA[听我说，我只需要酒精就好]]></entry>
+    <entry id="Livia+str_alcoholism_meditation_rejection"><![CDATA[绝不！我要彻夜畅饮！]]></entry>
+    <entry id="Livia+str_alcoholism_prayer_rejection"><![CDATA[为什么要让我在虚构的东西上浪费时间]]></entry>
+    <entry id="Livia+str_alcoholism_flagellation_rejection"><![CDATA[血液无法令我沉醉，这个不行……]]></entry>
+	<!-- <gambler怪癖：当自身仅能进入赌场而尝试进入其他活动时>// -->
+    <entry id="Livia+str_gambler_bar_rejection"><![CDATA[赛场能让人保持清醒的头脑，这对我至关重要]]></entry>
+    <entry id="Livia+str_gambler_brothel_rejection"><![CDATA[我可不是您想的那种人……]]></entry>
+    <entry id="Livia+str_gambler_meditation_rejection"><![CDATA[我需要一些能让自己思维活跃的活动]]></entry>
+    <entry id="Livia+str_gambler_prayer_rejection"><![CDATA[祈祷不会令我们失而复得]]></entry>
+    <entry id="Livia+str_gambler_flagellation_rejection"><![CDATA[暴力可不会令我安静下来]]></entry>
+	<!-- <love_interest怪癖：当自身仅能进入妓院而尝试进入其他活动时>// -->
+    <entry id="Livia+str_love_interest_gambling_rejection"><![CDATA[我希望您能把钱用在更有意义的地方]]></entry>
+    <entry id="Livia+str_love_interest_bar_rejection"><![CDATA[我想找个人聊聊，而不是用化学品麻痹自己]]></entry>
+    <entry id="Livia+str_love_interest_meditation_rejection"><![CDATA[您从来不听自己的秘书说过什么，对吗？]]></entry>
+    <entry id="Livia+str_love_interest_prayer_rejection"><![CDATA[您认为雕像可以赐予我一夜安眠吗？]]></entry>
+    <entry id="Livia+str_love_interest_flagellation_rejection"><![CDATA[对不起，您是在跟我开玩笑吗？]]></entry>
+	<!-- <enlightened怪癖：当自身仅能进入冥想而尝试进入其他活动时>// -->
+    <entry id="Livia+str_enlightened_bar_rejection"><![CDATA[这里太嘈杂了]]></entry>
+    <entry id="Livia+str_enlightened_gambling_rejection"><![CDATA[我有没有说过，我想要一个能安静下来的地方？]]></entry>
+    <entry id="Livia+str_enlightened_brothel_rejection"><![CDATA[谢谢您的关心，我不想去]]></entry>
+    <entry id="Livia+str_enlightened_prayer_rejection"><![CDATA[这里的信徒太多了，外面的房间就好]]></entry>
+    <entry id="Livia+str_enlightened_flagellation_rejection"><![CDATA[您想要在我的背后留下痕迹吗？]]></entry>
+	<!-- <god_fearing怪癖：当自身仅能进入祈祷而尝试进入其他活动时>// -->
+    <entry id="Livia+str_god_fearing_bar_rejection"><![CDATA[这里的吵闹与我的过去无关]]></entry>
+    <entry id="Livia+str_god_fearing_gambling_rejection"><![CDATA[金钱不会唤醒我的记忆]]></entry>
+    <entry id="Livia+str_god_fearing_brothel_rejection"><![CDATA[他们有自己的过去，但我没有，我不想呆在这]]></entry>
+    <entry id="Livia+str_god_fearing_meditation_rejection"><![CDATA[我想进入更深的那个房间]]></entry>
+    <entry id="Livia+str_god_fearing_flagellation_rejection"><![CDATA[我没有这种爱好……]]></entry>
+	<!-- <flagellant怪癖：当自身仅能进入鞭挞而尝试进入其他活动时>// -->
+    <entry id="Livia+str_flagellant_gambling_rejection"><![CDATA[我们去教堂，好吗？]]></entry>
+    <entry id="Livia+str_flagellant_bar_rejection"><![CDATA[酒对于现在的我来说还是太清淡了些]]></entry>
+    <entry id="Livia+str_flagellant_meditation_rejection"><![CDATA[下楼，让我去寻找这里更独特的服务]]></entry>
+    <entry id="Livia+str_flagellant_prayer_rejection"><![CDATA[继续深入，我已经闻到血液的气味了]]></entry>
+    <entry id="Livia+str_flagellant_brothel_rejection"><![CDATA[他们是不会理解我想要什么的]]></entry>
+	
+	<!-- <resolution怪癖：当自身禁止进入酒馆而仍然尝试进入该活动时>// -->
+    <entry id="Livia+str_resolution_bar_rejection"><![CDATA[好吧，好]]></entry>
+    <entry id="Livia+str_resolution_bar_rejection"><![CDATA[但我是领主的客人，领主的助手！]]></entry>
+	<!-- <known_cheat怪癖：当自身禁止进入赌场而仍然尝试进入该活动时>// -->
+    <entry id="Livia+str_known_cheat_gambling_rejection"><![CDATA[我？为什么？我没有……]]></entry>
+    <entry id="Livia+str_known_cheat_gambling_rejection"><![CDATA[那都是传言]]></entry>
+	<!-- <deviant_tastes怪癖：当自身禁止进入妓院而仍然尝试进入该活动时>// -->
+    <entry id="Livia+str_deviant_tastes_brothel_rejection"><![CDATA[我……对不起……]]></entry>
+    <entry id="Livia+str_deviant_tastes_brothel_rejection"><![CDATA[不行吗？]]></entry>
+	<!-- <unquiet_mind怪癖：当自身禁止进入冥想而仍然尝试进入该活动时>// -->
+    <entry id="Livia+str_unquiet_mind_meditation_rejection"><![CDATA[我的脑中有无数过去的景象]]></entry>
+    <entry id="Livia+str_unquiet_mind_meditation_rejection"><![CDATA[有个声音在盘旋，你听见了吗]]></entry>
+	<!-- <witness怪癖：当自身禁止进入祈祷而仍然尝试进入该活动时(注意！本条怪癖与下一条同为禁止祈祷，但怪癖及原由完全不同，本条为目击古神)>// -->
+    <entry id="Livia+str_witness_prayer_rejection"><![CDATA[那似乎是一片雪原，但又完全不同]]></entry>
+    <entry id="Livia+str_witness_prayer_rejection"><![CDATA[你听我说！]]></entry>
+	<!-- <faithless怪癖：当自身禁止进入祈祷而仍然尝试进入该活动时(注意！本条怪癖与上一条同为禁止祈祷，但怪癖及原由完全不同，本条为不信神明)>// -->
+    <entry id="Livia+str_faithless_prayer_rejection"><![CDATA[*苦笑*]]></entry>
+    <entry id="Livia+str_faithless_prayer_rejection"><![CDATA[这里令我心烦意乱]]></entry>
+	<!-- <faithless怪癖：当自身禁止进入鞭挞而仍然尝试进入该活动时(注意！本条怪癖与上一条为同一怪癖，但针对的禁止活动不同)>// -->
+    <entry id="Livia+str_faithless_flagellation_rejection"><![CDATA[这又有什么用？啜饮自己的鲜血吗？]]></entry>
+    <entry id="Livia+str_faithless_flagellation_rejection"><![CDATA[鲜血？为了上供给谁？]]></entry>
+	
+	<!-- <通用活动受限拒绝台词(注意！当info下直接编写活动受限时需使用本条，否则部分受限台词会采用上述怪癖部分，导致文不对题)>// -->
+    <entry id="Livia+str_override_invalid_rejection"><![CDATA[]]></entry>
+    <entry id="Livia+str_override_invalid_rejection"><![CDATA[]]></entry>
+	
+	<!-- <下述内容为英雄于城镇界面右侧列表闲置时的弹出式台词>// -->
+	<!-- <城镇闲置台词：自身在酒馆时>// -->
+    <entry id="Livia+str_roster_list_bar_bark"><![CDATA[哈……*酒杯碰撞*]]></entry>
+	<!-- <城镇闲置台词：自身在赌场时>// -->
+    <entry id="Livia+str_roster_list_gambling_bark"><![CDATA[接下来是哪一个数字呢？让我想想]]></entry>
+	<!-- <城镇闲置台词：自身在妓院时>// -->
+    <entry id="Livia+str_roster_list_brothel_bark"><![CDATA[请，轻柔一些]]></entry>
+	<!-- <城镇闲置台词：自身在冥想时>// -->
+    <entry id="Livia+str_roster_list_meditation_bark"><![CDATA[……]]></entry>
+	<!-- <城镇闲置台词：自身在祈祷时>// -->
+    <entry id="Livia+str_roster_list_prayer_bark"><![CDATA[你能揭示我的过去吗？]]></entry>
+	<!-- <城镇闲置台词：自身在鞭策时>// -->
+    <entry id="Livia+str_roster_list_flagellation_bark"><![CDATA[呜……]]></entry>
+	<!-- <城镇闲置台词：自身在病房时(怪癖治疗)>// -->
+    <entry id="Livia+str_roster_list_treatment_bark"><![CDATA[是，我知道了，我知道了！]]></entry>
+	<!-- <城镇闲置台词：自身在病房时(疾病治疗)>// -->
+	<entry id="Livia+str_roster_list_disease_treatment_bark"><![CDATA[它们没有毒吧？我感觉好晕]]></entry>
+	
+	<!-- <城镇闲置台词：自身低压力>// -->
+    <entry id="Livia+str_roster_list_low_stress_bark"><![CDATA[这是今天的报告]]></entry>
+	<!-- <城镇闲置台词：自身中压力>// -->
+    <entry id="Livia+str_roster_list_medium_stress_bark"><![CDATA[我还可以继续工作]]></entry>
+	<!-- <城镇闲置台词：自身高压力>// -->
+    <entry id="Livia+str_roster_list_high_stress_bark"><![CDATA[明天也有安排吗？我还没有写完日志]]></entry>
+    <entry id="Livia+str_roster_list_high_stress_bark"><![CDATA[我把财务报告放在哪里了……难道是没有写吗？]]></entry>
+	
+	<!-- <城镇闲置台词：自身曾经前往过暗黑地牢区域(自DD本归来，该英雄已目睹真相，且不再计入兵营英雄数量上限)>// -->
+    <entry id="Livia+str_roster_list_darkest_dungeon_survivor_bark"><![CDATA[我已知晓这里的过去]]></entry>
+	
+	<!-- <马车闲置台词(招募列表台词)>// -->
+    <entry id="Livia+str_stagecoach_idle"><![CDATA[莉薇娅，一位旅者向你问候]]></entry>
+	
+	<!-- <兵营满员台词(招募列表台词)>// -->
+	<entry id="Livia+str_stagecoach_roster_full_rejection"><![CDATA[看起来这里并不缺我一个]]></entry>
+	
+	<!-- <地图出发界面台词：选定的副本难度与英雄等级差距过大>// -->
+	<entry id="Livia+str_quest_too_hard"><![CDATA[对不起，这不是我能轻松完成的任务]]></entry>
+	<entry id="Livia+str_quest_too_easy"><![CDATA[作为领主您应该合理地调遣人手]]></entry>
+	
+	<!-- <地图出发界面台词：英雄互斥>// -->
+	<!-- <注意！英雄互斥于info下定义，并非只能实现自身互斥，亦可实现已知不同英雄互斥，且可设定多种互斥，下述ainz_limit为互斥ID举例>// -->
+	<entry id="str_incompatible_party_Livia_limit"><![CDATA[你是我失去的过去吗？]]></entry>
+	
+	<entry id="str_incompatible_party_member_Livia_limit"><![CDATA[你是我失去的过去吗？]]></entry>
+	
+	<!-- <以下为副本台词(探索及战斗)>// -->
+	<!-- <战斗台词：自身暴击>// -->
+    <entry id="Livia+str_critbyhero"><![CDATA[嘿！]]></entry>
+    <entry id="Livia+str_critbyhero"><![CDATA[希望不会让你有太多痛苦]]></entry>
+    <entry id="Livia+str_critbyhero"><![CDATA[我必须如此]]></entry>
+    <entry id="Livia+str_critbyhero"><![CDATA[为你画下过去的休止符！]]></entry>
+    <entry id="Livia+str_critbyhero"><![CDATA[化作雪花]]></entry>
+    <entry id="Livia+str_critbyhero"><![CDATA[响彻吧！]]></entry>
+	<!-- <战斗台词：被击退(包括自身和友方造成的击退)>// -->
+    <entry id="Livia+str_combat_knockback"><![CDATA[…]]></entry>
+	<!-- <探索台词：开始移动>// -->
+    <entry id="Livia+str_bark_startmoving"><![CDATA[一路前进]]></entry>
+    <entry id="Livia+str_bark_startmoving"><![CDATA[很好，小心谨慎地探索]]></entry>
+    <entry id="Livia+str_bark_startmoving"><![CDATA[我记得路的]]></entry>
+    <!-- <探索台词：停止移动>// -->
+    <entry id="Livia+str_bark_stopmoving"><![CDATA[要暂时歇脚？]]></entry>
+    <entry id="Livia+str_bark_stopmoving"><![CDATA[给我点时间，让我记录路线]]></entry>
+	<!-- <探索台词：后退移动>// -->
+    <entry id="Livia+str_bark_backingup"><![CDATA[我们遗漏了什么？]]></entry>
+    <entry id="Livia+str_bark_backingup"><![CDATA[冷静的选择]]></entry>
+	<!-- <探索台词：触发陷阱>// -->
+    <entry id="Livia+str_comment_trap_triggered"><![CDATA[呀！]]></entry>
+    <entry id="Livia+str_comment_trap_triggered"><![CDATA[请不要靠近！]]></entry>
+	<!-- <探索及战斗台词：自身压力提升>// -->
+    <entry id="Livia+str_bark_increasingstress"><![CDATA[*深呼吸*]]></entry>
+    <entry id="Livia+str_bark_increasingstress"><![CDATA[……]]></entry>
+	<!-- <战斗台词：自身承受重伤>// -->
+    <entry id="Livia+str_bark_bigwound"><![CDATA[我…做的够好了吗？]]></entry>
+    <entry id="Livia+str_bark_bigwound"><![CDATA[请不要担心我]]></entry>
+	<!-- <战斗台词：友方承受重伤>// -->
+    <entry id="Livia+str_bark_bigwound_ally"><![CDATA[不要慌张，还没有结束]]></entry>
+    <entry id="Livia+str_bark_bigwound_ally"><![CDATA[注意观察敌人的位置！]]></entry>
+	<!-- <战斗台词：自身死门>// -->
+    <entry id="Livia+str_bark_deathsdoor"><![CDATA[*喘息*]]></entry>
+    <entry id="Livia+str_bark_deathsdoor"><![CDATA[我还不能放弃]]></entry>
+	<!-- <战斗台词：自身心衰(注意官方原版是存在单独且非折磨的心衰台词，意味不明)>// -->
+	<entry id="Livia+str_heart_attack"><![CDATA[]]></entry>
+	<entry id="Livia+str_heart_attack"><![CDATA[]]></entry>
+	<!-- <战斗台词：友方死门>// -->
+    <entry id="Livia+str_bark_deathsdoor_ally"><![CDATA[冷静下来，维持队列]]></entry>
+    <entry id="Livia+str_bark_deathsdoor_ally"><![CDATA[让我来想想办法]]></entry>
+	<!-- <战斗台词：自身脱离死门>// -->
+    <entry id="Livia+str_bark_deathsdoorsurvive"><![CDATA[在找到我的过去之前……]]></entry>
+    <entry id="Livia+str_bark_deathsdoorsurvive"><![CDATA[休想越过防线！]]></entry>
+	<!-- <战斗台词：友方脱离死门>// -->
+    <entry id="Livia+str_bark_deathsdoorsurvive_ally"><![CDATA[再坚持一下]]></entry>
+    <entry id="Livia+str_bark_deathsdoorsurvive_ally"><![CDATA[]]></entry>
+	<!-- <战斗台词：自身腐蚀生效>// -->
+    <entry id="Livia+str_bark_poisondot"><![CDATA[…我可以忍受]]></entry>
+	<!-- <战斗台词：自身流血生效>// -->
+    <entry id="Livia+str_bark_bleeddot"><![CDATA[伤口…在滴血]]></entry>
+	<!-- <战斗台词：自身愈合生效>// -->
+	<entry id="Livia+str_bark_hp_heal_dot"><![CDATA[]]></entry>
+	<!-- <战斗台词：拖延时间导致增援触发警告>// -->
+    <entry id="Livia+str_combat_wastingtime"><![CDATA[更多敌人在接近了！]]></entry>
+    <entry id="Livia+str_combat_wastingtime"><![CDATA[我们必须尽快结束战斗]]></entry>
+		
+	<!-- <亮度降低台词>// -->
+    <entry id="Livia+str_bark_torch_0"><![CDATA[要注意周围]]></entry>
+    <entry id="Livia+str_bark_torch_0"><![CDATA[勉强可以看清]]></entry>
+	
+	<entry id="Livia+str_bark_torch_1"><![CDATA[能听见黑暗中的吵闹声……]]></entry>
+    <entry id="Livia+str_bark_torch_1"><![CDATA[这样更好吗？我没问题]]></entry>
+	
+	<entry id="Livia+str_bark_torch_2"><![CDATA[周围一片漆黑]]></entry>
+    <entry id="Livia+str_bark_torch_2"><![CDATA[如果害怕的话可以到我身边来]]></entry>
+	
+	<entry id="Livia+str_bark_torch0"><![CDATA[]]></entry>
+    <entry id="Livia+str_bark_torch0"><![CDATA[]]></entry>
+		
+	<!-- <奇物互动台词>// -->
+	<!-- <奇物互动正面结果>// -->
+    <entry id="Livia+str_bark_curiogood"><![CDATA[我做到了！]]></entry>
+    <entry id="Livia+str_bark_curiogood"><![CDATA[嗯，还不错]]></entry>
+	<!-- <奇物互动负面结果>// -->
+    <entry id="Livia+str_bark_curiobad"><![CDATA[这是我的疏忽]]></entry>
+    <entry id="Livia+str_bark_curiobad"><![CDATA[下一次会做的更好]]></entry>
+	<!-- <奇物互动无事发生>// -->
+    <entry id="Livia+str_bark_curiomeh"><![CDATA[这里没什么特别的]]></entry>
+    <entry id="Livia+str_bark_curiomeh"><![CDATA[什么都没有]]></entry>
+		
+	<!-- <以下为扎营台词>// -->
+	<!-- <队伍平均压力糟糕(压力高)>// -->
+    <entry id="Livia+str_bark_stress_partyhigh"><![CDATA[再多休息一会儿吧]]></entry>
+    <entry id="Livia+str_bark_stress_partyhigh"><![CDATA[要不要考虑多休息一阵子？]]></entry>
+	<!-- <队伍平均压力良好(压力低)>// -->
+    <entry id="Livia+str_bark_stress_partylow"><![CDATA[领主，我为您准备了晚餐]]></entry>
+    <entry id="Livia+str_bark_stress_partylow"><![CDATA[这次旅行，嗯，应该会顺利]]></entry>
+	<!-- <队伍平均血量糟糕(血量低)>// -->
+    <entry id="Livia+str_bark_hp_partylow"><![CDATA[有很多伤员要照顾]]></entry>
+    <entry id="Livia+str_bark_hp_partylow"><![CDATA[请伤者在我面前排队]]></entry>
+	<!-- <队伍平均血量良好(血量高)>// -->
+    <entry id="Livia+str_bark_hp_partyhigh"><![CDATA[太好了，可以松一口气]]></entry>
+    <entry id="Livia+str_bark_hp_partyhigh"><![CDATA[这里有多余的淡水，有人需要吗]]></entry>
+
+	<!-- <自身压力糟糕(压力高)>// -->
+    <entry id="Livia+str_bark_stress_selfhigh"><![CDATA[请让我一个人静静，好吗？]]></entry>
+	<!-- <自身压力良好(压力低)>// -->
+    <entry id="Livia+str_bark_stress_selflow"><![CDATA[我可以陪您再多聊会天]]></entry>
+	<!-- <自身血量糟糕(血量低)>// -->
+    <entry id="Livia+str_bark_hp_selflow"><![CDATA[嗯，我还可以坚持]]></entry>
+	<!-- <自身血量良好(血量高)>// -->
+    <entry id="Livia+str_bark_hp_selfhigh"><![CDATA[明天应该准备什么应急品，绷带还是草药？]]></entry>
+
+	<!-- <队伍状态糟糕>// -->
+    <entry id="Livia+str_bark_party_poor_condition"><![CDATA[要不要考虑多休息一阵子？]]></entry>
+    <entry id="Livia+str_bark_party_poor_condition"><![CDATA[再多休息一会儿吧]]></entry>
+	<!-- <队伍状态良好>// -->
+    <entry id="Livia+str_bark_party_great_condition"><![CDATA[太好了，可以松一口气]]></entry>
+    <entry id="Livia+str_bark_party_great_condition"><![CDATA[这次旅行，嗯，应该会顺利]]></entry>
+	
+	<!-- <营火储备不足>// -->
+    <entry id="Livia+str_bark_firewood_low"><![CDATA[这是队伍中最后一份营地补给]]></entry>
+	<!-- <营火储备富余>// -->
+    <entry id="Livia+str_bark_firewood_high"><![CDATA[我清点了补给，我们还有足够过夜的资源]]></entry>
+    <entry id="Livia+str_bark_firewood_high"><![CDATA[]]></entry>
+	
+	<!-- <食物储备不足>// -->
+    <entry id="Livia+str_bark_provisions_low"><![CDATA[领主，我必须提醒您，食物已经不多了]]></entry>
+    <entry id="Livia+str_bark_provisions_low"><![CDATA[请关注一下食物的配给]]></entry>
+	
+	<!-- <食物储备富余>// -->
+    <entry id="Livia+str_bark_provisions_high"><![CDATA[我们可以不用太节约，让食物维持士气]]></entry>
+    <entry id="Livia+str_bark_provisions_high"><![CDATA[]]></entry>
+	
+	<!-- <扎营友谊聊天(扎营收尾时)>// -->
+    <entry id="Livia+str_bark_companionship"><![CDATA[早些休息吧，各位，还有领主也是]]></entry>
+
+	<!-- <折磨>// -->
+	<entry id="str_affliction_name_Livia_Affliction"><![CDATA[绝望]]></entry>
+	
+	<!-- <美德>// -->
+	<entry id="str_virtue_name_Livia_Virtued"><![CDATA[]]></entry>
+
+	<!-- <以下为美德/折磨的"行为"台词，不按美德/折磨进行分类排列，而是按行为本身进行分类排列，具体填写时注意明确对应何种美德/折磨>// -->
+	<!-- <注意！通过对美德/折磨行为的迂回，能够实现与行为的设计本意完全不同的需求，此时台词另行考虑，此迂回通常用于自定义美德/折磨而非原版>// -->
+	<!-- <注意！下文不包括COM新增折磨"折射"，通常无需特别修改，如若需要则使用文末的"折射"模板进行归纳>// -->
+	
+	<!-- <combat_start_turn_act_outs 以下美德/折磨行为触发于自身回合开始>// -->
+	
+	<!-- <进入折磨时所说的话>// -->
+	<entry id="str_afflicted_Livia_Affliction"><![CDATA[呵呵，是这样吗，仅仅如此？]]></entry>	
+	<!-- <折磨行为台词：乱动>// -->
+	<entry id="Livia+str_random_command_Livia_Affliction"><![CDATA[这些简单的战术，我也可以自己执行]]></entry>
+	<entry id="Livia+str_random_command_Livia_Affliction"><![CDATA[就这样吧]]></entry>	
+	<!-- <挨打后自身降压>// -->
+	<entry id="str_comment_self_hit_Livia_Affliction"><![CDATA[这可不够让我忘记往事]]></entry>
+	<!-- <拒绝治疗>// -->
+	<entry id="str_block_heal_Livia_Affliction"><![CDATA[我能应付这个局面]]></entry>
+	<entry id="str_block_heal_Livia_Affliction"><![CDATA[领主，你可以相信我]]></entry>
+	<!-- <拒绝使用物品>// -->
+	<entry id="str_block_item_Livia_Affliction"><![CDATA[不，你不需要在现在浪费它们]]></entry>
+	
+	<!-- <因心衰死亡>// -->
+	<entry id="Livia+str_heart_attack_Livia_Affliction"><![CDATA[我应该抓住了那束光啊……？]]></entry>
+	
+	<!-- <营地时的骚话>// -->
+	<entry id="Livia+str_bark_stress_camp_Livia_Affliction"><![CDATA[也许下次我会想换一些队友]]></entry>
+	<entry id="Livia+str_bark_stress_camp_Livia_Affliction"><![CDATA[领主，你觉得你这次的指挥合格吗？]]></entry>
+	
+	<!-- <折磨，队列中对话>// -->
+	<entry id="str_roster_list_Livia_Affliction_bark"><![CDATA[请不要来打扰我]]></entry>
+	<entry id="str_roster_list_Livia_Affliction_bark"><![CDATA[不行，现在不行！]]></entry>
+	
+	<!-- <技能反馈台词：理论上所有怪物技能均可进行反馈，但目前官方仅包含以下部分>// -->
+	<!-- <技能反馈台词：死灵法师：基本技能>// -->
+    <entry id="▲▲▲+str_monster_attack_unholy_smite"><![CDATA[好冷！是与冰雪不同的恶寒]]></entry>
+    <entry id="▲▲▲+str_monster_attack_unholy_judgement"><![CDATA[过去的亡灵，你休想动摇我的意志]]></entry>
+    <entry id="▲▲▲+str_monster_attack_unholy_curse"><![CDATA[如果这就是所有人的结局，那正合情合理]]></entry>
+	<!-- <技能反馈台词：塞壬：心控施展、心控返回>// -->
+    <entry id="▲▲▲+str_control_before_turn_siren"><![CDATA[等等，不要离开我！]]></entry>
+    <entry id="▲▲▲+str_control_return_siren"><![CDATA[我看到了什么？那是过去的记忆吗？]]></entry>
+	<!-- <技能反馈台词：溺水船员：勾锚生效中、美德阻挡勾锚>// -->
+	<!-- <注意！任何自定义美德均需要额外添加对应的美德阻挡勾锚台词>// -->
+    <entry id="▲▲▲+str_prisoner_damage_drowned_anchored"><![CDATA[这锁链好紧……]]></entry>
+    <entry id="▲▲▲+str_prisoner_damage_drowned_anchored"><![CDATA[请帮帮我，领主！]]></entry>
+	<!-- <技能反馈台词：先知：落石预标记>// -->
+    <entry id="▲▲▲+str_monster_attack_prophet_mark"><![CDATA[没有什么是必然的]]></entry>
+    <entry id="▲▲▲+str_monster_attack_prophet_mark"><![CDATA[即使它落下，也不能阻挡我们]]></entry>
+    <entry id="▲▲▲+str_monster_attack_prophet_mark"><![CDATA[嗯……轮到这里了吗]]></entry>
+	<!-- <技能反馈台词：大炮：点火成功>// -->
+    <entry id="▲▲▲+str_monster_attack_light_fuse"><![CDATA[要开火了！大家注意掩蔽]]></entry>
+    <entry id="▲▲▲+str_monster_attack_light_fuse"><![CDATA[领主，请躲好！]]></entry>
+    <entry id="▲▲▲+str_monster_attack_light_fuse"><![CDATA[能躲开吗……]]></entry>
+	<!-- <技能反馈台词：猪王：暴怒预警(攻击威尔伯时)>// -->
+    <entry id="▲▲▲+str_monster_attack_obliterate_enraged"><![CDATA[领主，我觉得这不是一个好主意]]></entry>
+    <entry id="▲▲▲+str_monster_attack_obliterate_enraged"><![CDATA[您在做什么？]]></entry>
+    <entry id="▲▲▲+str_monster_attack_obliterate_enraged"><![CDATA[如果您做好准备了的话……]]></entry>
+	<!-- <技能反馈台词：巫婆：英雄处于锅中>// -->
+    <entry id="▲▲▲+str_prisoner_damage_cauldron_full"><![CDATA[领主！]]></entry>
+    <entry id="▲▲▲+str_prisoner_damage_cauldron_full"><![CDATA[别过来，先对付敌人！]]></entry>
+    <entry id="▲▲▲+str_prisoner_damage_cauldron_full"><![CDATA[*咕噜咕噜*]]></entry>
+	<!-- <技能反馈台词：先祖：点名剧情杀>// -->
+    <entry id="▲▲▲+str_monster_user_selected_targets_kill_pill"><![CDATA[记得照顾好自己，好吗？……我没有怨言]]></entry>	
+	
+	</language>
+</root>

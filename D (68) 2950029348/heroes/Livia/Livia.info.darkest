@@ -1,0 +1,90 @@
+resistances: .stun 50% .poison 40% .bleed 10% .disease 50% .move 30% .debuff 40% .death_blow 67% .trap 20%
+
+crit: .effects "Livia On Crit"
+
+weapon: .name "Livia_weapon_0" .atk 0% .dmg 5 6 .crit 1% .spd 7
+weapon: .name "Livia_weapon_1" .atk 0% .dmg 6 8 .crit 2% .spd 8 .upgradeRequirementCode 0
+weapon: .name "Livia_weapon_2" .atk 0% .dmg 8 10 .crit 3% .spd 9 .upgradeRequirementCode 1
+weapon: .name "Livia_weapon_3" .atk 0% .dmg 9 12 .crit 4% .spd 10 .upgradeRequirementCode 2
+weapon: .name "Livia_weapon_4" .atk 0% .dmg 11 14 .crit 5% .spd 11 .upgradeRequirementCode 3
+armour: .name "Livia_armour_0" .def 6% .prot 0 .hp 20 .spd 0
+armour: .name "Livia_armour_1" .def 10% .prot 0 .hp 25 .spd 0 .upgradeRequirementCode 0
+armour: .name "Livia_armour_2" .def 14% .prot 0 .hp 30 .spd 0 .upgradeRequirementCode 1
+armour: .name "Livia_armour_3" .def 18% .prot 0 .hp 35 .spd 0 .upgradeRequirementCode 2
+armour: .name "Livia_armour_4" .def 22% .prot 0 .hp 40 .spd 0 .upgradeRequirementCode 3
+
+//SK1 SK1_Livia_tooltip1
+combat_skill: .id "Livia_Skill_1" .level 0 .type "melee" .atk 90% .dmg 0% .crit 2% .launch 12 .target 123 .is_crit_valid True .ignore_guard true .effect "Livia SK1 SelfBuff 1" "Livia_HasQuirk1" .generation_guaranteed true
+combat_skill: .id "Livia_Skill_1" .level 1 .type "melee" .atk 95% .dmg 0% .crit 3% .launch 12 .target 123 .is_crit_valid True .ignore_guard true .effect "Livia SK1 SelfBuff 1" "Livia_HasQuirk1"
+combat_skill: .id "Livia_Skill_1" .level 2 .type "melee" .atk 100% .dmg 0% .crit 4% .launch 12 .target 123 .is_crit_valid True .ignore_guard true .effect "Livia SK1 SelfBuff 1" "Livia_HasQuirk1"
+combat_skill: .id "Livia_Skill_1" .level 3 .type "melee" .atk 105% .dmg 5% .crit 5% .launch 12 .target 123 .is_crit_valid True .ignore_guard true .effect "Livia SK1 SelfBuff 1" "Livia_HasQuirk1"
+combat_skill: .id "Livia_Skill_1" .level 4 .type "melee" .atk 110% .dmg 5% .crit 6% .launch 12 .target 123 .is_crit_valid True .ignore_guard true .effect "Livia SK1 SelfBuff 1" "Livia SK1 SelfBuff 2" "Livia_HasQuirk1"
+
+//SK2
+combat_skill: .id "Livia_Skill_2" .level 0 .launch 23 .target @~1234 .is_crit_valid True .effect "Livia SK2 Clear Marked" "Livia SK2 Buff 1"
+combat_skill: .id "Livia_Skill_2" .level 1 .launch 23 .target @~1234 .is_crit_valid True .effect "Livia SK2 Clear Marked" "Livia SK2 Buff 2"
+combat_skill: .id "Livia_Skill_2" .level 2 .launch 23 .target @~1234 .is_crit_valid True .effect "Livia SK2 Clear Marked" "Livia SK2 Buff 3"
+combat_skill: .id "Livia_Skill_2" .level 3 .launch 23 .target @~1234 .is_crit_valid True .effect "Livia SK2 Clear Marked" "Livia SK2 Buff 4"
+combat_skill: .id "Livia_Skill_2" .level 4 .launch 23 .target @~1234 .is_crit_valid True .effect "Livia SK2 Clear Marked" "Livia SK2 Buff 5"
+
+//SK3
+combat_skill: .id "Livia_Skill_3" .level 0 .launch 34 .target @1234 .heal 2 3 .is_crit_valid True .effect
+combat_skill: .id "Livia_Skill_3" .level 1 .launch 34 .target @1234 .heal 3 4 .is_crit_valid True .effect "Livia SK3 Dothpheal 1"
+combat_skill: .id "Livia_Skill_3" .level 2 .launch 34 .target @1234 .heal 3 4 .is_crit_valid True .effect "Livia SK3 Dothpheal A"
+combat_skill: .id "Livia_Skill_3" .level 3 .launch 34 .target @1234 .heal 4 5 .is_crit_valid True .effect "Livia SK3 Dothpheal 2"
+combat_skill: .id "Livia_Skill_3" .level 4 .launch 34 .target @1234 .heal 5 6 .is_crit_valid True .effect "Livia SK3 Dothpheal 3" "Livia SK3 Cure"
+
+//SK4
+combat_skill: .id "Livia_Skill_4" .level 0 .launch 1234 .target @1234 .is_crit_valid True .per_battle_limit 3 .effect "Livia SK4 Buff 1"
+combat_skill: .id "Livia_Skill_4" .level 1 .launch 1234 .target @1234 .is_crit_valid True .per_battle_limit 3 .effect "Livia SK4 Buff 2"
+combat_skill: .id "Livia_Skill_4" .level 2 .launch 1234 .target @1234 .is_crit_valid True .per_battle_limit 3 .effect "Livia SK4 Buff 3"
+combat_skill: .id "Livia_Skill_4" .level 3 .launch 1234 .target @1234 .is_crit_valid True .per_battle_limit 3 .effect "Livia SK4 Buff 4"
+combat_skill: .id "Livia_Skill_4" .level 4 .launch 1234 .target @1234 .is_crit_valid True .per_battle_limit 3 .effect "Livia SK4 Buff 5"
+
+//SK5
+combat_skill: .id "Livia_Skill_5" .level 0 .type "melee" .atk 100% .dmg -65% .crit 3% .launch 12 .target ~1234 .move 1 0 .ignore_protection true .is_crit_valid True .effect "Livia SK5 Clear Corpses"
+combat_skill: .id "Livia_Skill_5" .level 1 .type "melee" .atk 105% .dmg -65% .crit 4% .launch 12 .target ~1234 .move 1 0 .ignore_protection true .is_crit_valid True .effect "Livia SK5 Clear Corpses"
+combat_skill: .id "Livia_Skill_5" .level 2 .type "melee" .atk 110% .dmg -65% .crit 5% .launch 12 .target ~1234 .move 1 0 .ignore_protection true .is_crit_valid True .effect "Livia SK5 Clear Corpses"
+combat_skill: .id "Livia_Skill_5" .level 3 .type "melee" .atk 115% .dmg -65% .crit 6% .launch 12 .target ~1234 .move 1 0 .ignore_protection true .is_crit_valid True .effect "Livia SK5 Clear Corpses"
+combat_skill: .id "Livia_Skill_5" .level 4 .type "melee" .atk 120% .dmg -65% .crit 7% .launch 12 .target ~1234 .move 1 0 .ignore_protection true .is_crit_valid True .effect "Livia SK5 Clear Corpses"
+
+//SK6
+combat_skill: .id "Livia_Skill_6" .level 0 .type "melee" .atk 90% .dmg -80% .crit 3% .launch 23 .target ~12 .move 0 1 .ignore_protection true .is_crit_valid True .effect "Livia SK6 Stun 1" "Livia SK6 DeBuff 1"
+combat_skill: .id "Livia_Skill_6" .level 1 .type "melee" .atk 95% .dmg -80% .crit 4% .launch 23 .target ~12 .move 0 1 .ignore_protection true .is_crit_valid True .effect "Livia SK6 Stun 2" "Livia SK6 DeBuff 2"
+combat_skill: .id "Livia_Skill_6" .level 2 .type "melee" .atk 100% .dmg -80% .crit 5% .launch 23 .target ~12 .move 0 1 .ignore_protection true .is_crit_valid True .effect "Livia SK6 Stun 3" "Livia SK6 DeBuff 3"
+combat_skill: .id "Livia_Skill_6" .level 3 .type "melee" .atk 105% .dmg -80% .crit 6% .launch 23 .target ~12 .move 0 1 .ignore_protection true .is_crit_valid True .effect "Livia SK6 Stun 4" "Livia SK6 DeBuff 4"
+combat_skill: .id "Livia_Skill_6" .level 4 .type "melee" .atk 110% .dmg -80% .crit 7% .launch 23 .target ~12 .move 0 1 .ignore_protection true .is_crit_valid True .effect "Livia SK6 Stun 5" "Livia SK6 DeBuff 5"
+
+//SK7
+combat_skill: .id "Livia_Skill_7" .level 0 .launch 1234 .target @ .is_crit_valid True .effect "Livia SK7 Riposte 1"
+combat_skill: .id "Livia_Skill_7" .level 1 .launch 1234 .target @ .is_crit_valid True .effect "Livia SK7 Riposte 2"
+combat_skill: .id "Livia_Skill_7" .level 2 .launch 1234 .target @ .is_crit_valid True .effect "Livia SK7 Riposte 3"
+combat_skill: .id "Livia_Skill_7" .level 3 .launch 1234 .target @ .is_crit_valid True .effect "Livia SK7 Riposte 4"
+combat_skill: .id "Livia_Skill_7" .level 4 .launch 1234 .target @ .is_crit_valid True .effect "Livia SK7 Riposte 5"
+
+//Rip
+riposte_skill: .id "riposte1" .level 0 .type "melee" .atk 90% .dmg 0% .crit 0% .launch 1234 .target 1234 .is_crit_valid True .effect
+
+combat_move_skill: .id "move" .level 0 .type "move" .move 1 1 .launch 4321 .effect 
+
+tag: .id "light"
+tag: .id "religious"
+tag: .id "outsiders_bonfire"
+
+//extra_battle_loot: .code "Livia_Bing" .count 1
+
+//免疫疾病
+//quirk_modifier: .incompatible_class_ids bad_humours creeping_cough hemophilia the_runs wasting_sickness tetanus rabies syphilis stomach_cramp bulimic lethargy spotted_fever vertigo vampiric_spirits ennui the_ague hysterical_blindness scurvy the_worries the_fits tapeworm the_red_plague the_black_plague sky_taint grey_rot
+
+overstressed_modifier: .override_trait_type_ids Livia_Affliction .override_trait_type_chances 1
+
+incompatible_party_member: .id Livia_limit .hero_tag Livia
+
+deaths_door: .buffs deathsdoorACCDebuff deathsdoorDMGLowDebuff deathsdoorDMGHighDebuff deathsdoorSPDDebuff deathsdoorSRDebuff .recovery_buffs mortalityACCDebuff mortalityDMGLowDebuff mortalityDMGHighDebuff mortalitySPDDebuff mortalitySRDebuff .recovery_heart_attack_buffs heartattackACCDebuff heartattackDMGLowDebuff heartattackDMGHighDebuff heartattackSPDDebuff heartattackSRDebuff 
+//死门触发
+//.enter_effects "Livia DeathStealth" "Livia DeathSteal" .enter_effect_round_cooldown 9999
+
+controlled: .target_rank 4
+id_index: .index 10
+skill_selection: .can_select_combat_skills true .number_of_selected_combat_skills_max 4
+generation: .is_generation_enabled true .number_of_positive_quirks_min 1 .number_of_positive_quirks_max 2 .number_of_negative_quirks_min 1 .number_of_negative_quirks_max 2 .number_of_class_specific_camping_skills 0 .number_of_random_combat_skills 7 .number_of_cards_in_deck 6 .card_chance 1.0

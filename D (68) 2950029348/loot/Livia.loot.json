@@ -1,0 +1,122 @@
+{
+   "loot_tables" :
+   [
+      {
+         "id" : "Livia_Bing",
+         "difficulty" : 0,
+         "dungeon" : "",
+         "entries" :
+         [
+			{ "type" : "nothing", "chances" : 90, "data" : { }}
+         ]
+      },
+	  {
+         "id" : "Livia_campskill_1_tooltip",
+         "difficulty" : 0,
+         "dungeon" : "",
+         "entries" :
+         [
+			{ "type" : "item", "chances" : 1, "data" : { "type" : "estate", "id" : "Livia_Stw", "amount" : 1 }}
+         ]
+      },
+	  {
+         "id" : "Livia_campskill_2_tooltip",
+         "difficulty" : 0,
+         "dungeon" : "",
+         "entries" :
+         [
+            { "type" : "nothing", "chances" : 0, "data" : { }}
+         ]
+      },
+	  {
+         "id" : "Livia_campskill_3_tooltip",
+         "difficulty" : 0,
+         "dungeon" : "",
+         "entries" :
+         [
+            { "type" : "nothing", "chances" : 0, "data" : { }}
+         ]
+      },
+      {
+         "id" : "Livia_campskill_4_tooltip",
+         "difficulty" : 0,
+         "dungeon" : "",
+         "entries" :
+         [
+            { "type" : "nothing", "chances" : 0, "data" : { }}
+         ]
+      },
+	  {
+         "id" : "Livia_campskill_5_tooltip",
+         "difficulty" : 0,
+         "dungeon" : "",
+         "entries" :
+         [
+            { "type" : "nothing", "chances" : 0, "data" : { }}
+         ]
+      },
+	  {
+         "id" : "Livia_campskill_6_tooltip",
+         "difficulty" : 0,
+         "dungeon" : "",
+         "entries" :
+         [
+            { "type" : "nothing", "chances" : 0, "data" : { }}
+         ]
+      },
+	  {
+         "id" : "Livia_campskill_7_tooltip",
+         "difficulty" : 0,
+         "dungeon" : "",
+         "entries" :
+         [
+            { "type" : "nothing", "chances" : 0, "data" : { }}
+         ]
+      },
+	  {
+         "id" : "Livia_campskill_8_tooltip",
+         "difficulty" : 0,
+         "dungeon" : "",
+         "entries" :
+         [
+            { "type" : "nothing", "chances" : 0, "data" : { }}
+         ]
+      },
+	  {
+         "id" : "Livia_campskill_9_tooltip",
+         "difficulty" : 0,
+         "dungeon" : "",
+         "entries" :
+         [
+            { "type" : "nothing", "chances" : 0, "data" : { }}
+         ]
+      },
+	  {
+         "id" : "Livia_campskill_10_tooltip",
+         "difficulty" : 0,
+         "dungeon" : "",
+         "entries" :
+         [
+            { "type" : "nothing", "chances" : 0, "data" : { }}
+         ]
+      },
+	  {
+         "id" : "Livia_campskill_11_tooltip",
+         "difficulty" : 0,
+         "dungeon" : "",
+         "entries" :
+         [
+            { "type" : "nothing", "chances" : 0, "data" : { }}
+         ]
+      },
+	  {
+         "id" : "Livia_campskill_12_tooltip",
+         "difficulty" : 0,
+         "dungeon" : "",
+         "entries" :
+         [
+            { "type" : "nothing", "chances" : 0, "data" : { }}
+         ]
+      }
+   ]
+}

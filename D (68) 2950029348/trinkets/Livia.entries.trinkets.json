@@ -1,0 +1,164 @@
+{
+   "entries":
+   [
+     {
+         "id" : "Livia_1",
+         "buffs" : 
+         [
+		  "Livia_DMGH5",
+		  "Livia_DMGL5",
+		  "Livia_SPD1"
+         ],
+         "hero_class_requirements":
+         [
+		 "Livia"
+         ],
+		 "rarity" : "very_common",
+         "visual_rarity" : "very_common",
+         "price" : 3000,
+         "limit" : 1,
+         "origin_dungeon" : ""
+      },
+	  {
+         "id" : "Livia_2",
+         "buffs" : 
+         [
+		  "Livia_SPD5",
+		  "Livia_DMGHL10",
+		  "Livia_DMGLL10"
+         ],
+         "hero_class_requirements":
+         [
+		 "Livia"
+         ],
+		 "rarity" : "common",
+         "visual_rarity" : "common",
+         "price" : 7500,
+         "limit" : 1,
+         "origin_dungeon" : ""
+      },
+	  {
+         "id" : "Livia_3",
+         "buffs" : 
+         [
+		  "Livia_StressL15",
+		  "Livia_CRIT3"
+         ],
+         "hero_class_requirements":
+         [
+		 "Livia"
+         ],
+		 "rarity" : "uncommon",
+         "visual_rarity" : "uncommon",
+         "price" : 10000,
+         "limit" : 1,
+         "origin_dungeon" : ""
+      },
+	  {
+         "id" : "Livia_4",
+         "buffs" : 
+         [
+		  "Livia_MaxHP10",
+		  "Livia_SPD2",
+		  "Livia_ACC5"
+         ],
+         "hero_class_requirements":
+         [
+		 "Livia"
+         ],
+		 "rarity" : "rare",
+         "visual_rarity" : "rare",
+         "price" : 15000,
+         "origin_dungeon" : ""
+      },
+	  {
+         "id" : "Livia_5",
+         "buffs" : 
+         [
+		 "Livia_SPD3",
+		 "Livia_STUN25",
+		 "Livia_Heal10"
+         ],
+         "hero_class_requirements":
+         [
+		 "Livia"
+         ],
+		 "rarity" : "very_rare",
+         "visual_rarity" : "very_rare",
+         "price" : 25000,
+         "limit" : 1,
+         "origin_dungeon" : ""
+      },
+	  {
+         "id" : "Livia_6",
+         "buffs" : 
+         [
+		  "Livia_DMGH10LightAbove25",
+		  "Livia_DMGL10LightAbove25",
+		  "Livia_DEF5LightBelow10"
+         ],
+         "hero_class_requirements":
+         [
+		 "Livia"
+         ],
+		 "set_id" : "Livia_Set_0",
+		 "rarity" : "crimson_court",
+         "visual_rarity" : "crimson_court",
+         "price" : 50000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "attack_skill_additional_effects": 
+		  [
+		  "Livia Tri HealStress 1"
+		  ]
+      },
+	  {
+         "id" : "Livia_7",
+         "buffs" : 
+         [
+		  "Livia_ACC10LightAbove25",
+		  "Livia_SPD5LightBelow10"
+         ],
+         "hero_class_requirements":
+         [
+		 "Livia"
+         ],
+		 "set_id" : "Livia_Set_0",
+		 "rarity" : "crimson_court",
+         "visual_rarity" : "crimson_court",
+         "price" : 50000,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "friendly_skill_additional_effects": 
+		  [
+		  "Livia Tri HealStress 1"
+		  ]
+      },
+	  {
+         "id" : "Livia_8",
+         "buffs" : 
+         [
+		  "Livia_SPD5",
+		  "Livia_ACC5",
+		  "Livia_DMGH10",
+		  "Livia_DMGL10",
+		  "Livia_CRIT10",
+		  "Livia_Stress15",
+		  "Livia_NOGUARD"
+         ],
+         "hero_class_requirements":
+         [
+		 "Livia"
+         ],
+		 "rarity" : "comet",
+         "visual_rarity" : "comet",
+         "shard" : 160,
+         "limit" : 1,
+         "origin_dungeon" : "",
+		 "attack_skill_additional_effects": 
+		  [
+		  "Livia Tri Stress 1"
+		  ]
+      }
+   ]
+}

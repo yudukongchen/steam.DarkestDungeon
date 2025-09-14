@@ -1,0 +1,37 @@
+{
+   "quirks":
+   [
+	  {
+         "id" : "Livia_Quirk1",
+         "show_explicit_buff_description" : false,
+         "show_flavor_description" : true,
+         "show_explicit_curio_tag_description" : false,
+		 "analytics_enabled" : false,
+		 "is_explicit_buff_description_valid_in_character_sheet" : false,
+         "is_flavor_description_valid_in_tray_icon" : false,
+		 "show_explicit_curio_tag_description" : false,
+         "random_chance" : 0.0,
+         "is_positive" : true,
+         "is_disease" : false,
+         "classification" : "physical",
+         "incompatible_quirks" : 
+         [
+		    
+		 ],
+         "curio_tag" : "",
+         "curio_tag_chance" : 0.0,
+         "keep_loot" : false,
+         "buffs" : 
+         [
+		 "Livia_Scout20"
+		 ],
+		  "tags":
+         [
+         ],
+         "can_modify_in_activity" : false,
+		 "can_remove_with_camping_skill" : false,
+         "can_be_replaced_by_new_quirk" : false,
+		 "slot_size" : 1
+      }
+   ]
+}

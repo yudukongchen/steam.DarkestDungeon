@@ -1,0 +1,25 @@
+commonfx: .deathfx death_medium
+
+weapon: .name "antiquarian_weapon_0" .icon "eqp_weapon_0.png"
+weapon: .name "antiquarian_weapon_1" .icon "eqp_weapon_1.png"
+weapon: .name "antiquarian_weapon_2" .icon "eqp_weapon_2.png"
+weapon: .name "antiquarian_weapon_3" .icon "eqp_weapon_3.png"
+weapon: .name "antiquarian_weapon_4" .icon "eqp_weapon_4.png"
+
+armour: .name "antiquarian_armour_0" .icon "eqp_armour_0.png"
+armour: .name "antiquarian_armour_1" .icon "eqp_armour_1.png"
+armour: .name "antiquarian_armour_2" .icon "eqp_armour_2.png"
+armour: .name "antiquarian_armour_3" .icon "eqp_armour_3.png"
+armour: .name "antiquarian_armour_4" .icon "eqp_armour_4.png"
+
+combat_skill: .id "kris_stab" .icon "one" .anim "attack_web" .fx "flashpowder" .targchestfx "flashing_daggers_target"
+combat_skill: .id "festering_vapours" .icon "two" .anim "attack_melee" .fx "bite" .targchestfx "bite_target" .area_pos_offset 0 20 .target_area_pos_offset 0 20
+combat_skill: .id "cower" .icon "three" .anim "attack_web" .fx "flashpowder" .targfx "disorienting_blast_target"
+combat_skill: .id "flashpowder" .icon "four" .anim "attack_web" .fx "festering_vapours" .targfx "emboldening_vapours_target"
+combat_skill: .id "fortifying_vapours" .icon "five" .anim "attack_melee" .fx "flashpowder" .targfx "noxious_blast_target"
+combat_skill: .id "invigorating_vapours" .icon "six" .anim "attack_melee" .fx "invigorating_vapours" .targfx "invigorating_vapours_target"
+combat_skill: .id "protect_me" .icon "seven" .anim "defend" .fx "flashpowder" .targfx "flashpowder_target"
+
+combat_move_skill: .id "move" .icon "generic_move" .anim "idle"
+
+act_out_display: .attack_friendly_anim "attack_melee" .attack_friendly_fx "kris_stab" .attack_friendly_targchestfx "blood_splatter" .attack_friendly_sfx "/char/ally/antiquarian_kris_stab"
