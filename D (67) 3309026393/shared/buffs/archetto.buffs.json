@@ -1,0 +1,332 @@
+{
+  "buffs": [
+    {
+      "id": "archetto_K1_high_dmg_up",
+      "stat_type": "combat_stat_multiply",
+      "stat_sub_type": "damage_high",
+      "amount": 0.75,
+      "is_clear_debuff_valid": false,
+      "remove_if_not_active": false,
+      "rule_type": "skill",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": "archetto_K1"
+      }
+    },
+
+
+    {
+      "id": "archetto_K1_low_dmg_up",
+      "stat_type": "combat_stat_multiply",
+      "stat_sub_type": "damage_low",
+      "amount": 0.75,
+      "is_clear_debuff_valid": false,
+      "remove_if_not_active": false,
+      "rule_type": "skill",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": "archetto_K1"
+      }
+    },
+
+
+    {
+      "id": "archetto_spd_up",
+      "stat_type": "combat_stat_add",
+      "stat_sub_type": "speed_rating",
+      "amount": 2,
+      "is_clear_debuff_valid": false,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+
+    {
+      "id": "archetto_K4_stress_down_1",
+      "stat_type": "stress_dmg_received_percent",
+      "stat_sub_type": "",
+      "amount": -0.1,
+      "is_clear_debuff_valid": false,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "archetto_K4_stress_down_2",
+      "stat_type": "stress_dmg_received_percent",
+      "stat_sub_type": "",
+      "amount": -0.13,
+      "is_clear_debuff_valid": false,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "archetto_K4_stress_down_3",
+      "stat_type": "stress_dmg_received_percent",
+      "stat_sub_type": "",
+      "amount": -0.16,
+      "is_clear_debuff_valid": false,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "archetto_K4_stress_down_4",
+      "stat_type": "stress_dmg_received_percent",
+      "stat_sub_type": "",
+      "amount": -0.20,
+      "is_clear_debuff_valid": false,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "archetto_K4_stress_down_5",
+      "stat_type": "stress_dmg_received_percent",
+      "stat_sub_type": "",
+      "amount": -0.25,
+      "is_clear_debuff_valid": false,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "archetto_K4_stress_down_",
+      "stat_type": "stress_dmg_received_percent",
+      "stat_sub_type": "",
+      "amount": -0.1,
+      "is_clear_debuff_valid": false,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+
+    {
+      "id": "archetto_camping_low_dmg_up",
+      "stat_type": "combat_stat_multiply",
+      "stat_sub_type": "damage_low",
+      "amount": 0.1,
+      "duration_type": "combat_end",
+      "duration": 4,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "archetto_camping_high_dmg_up",
+      "stat_type": "combat_stat_multiply",
+      "stat_sub_type": "damage_high",
+      "amount": 0.1,
+      "duration_type": "combat_end",
+      "duration": 4,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "archetto_camping_atk_up",
+      "stat_type": "combat_stat_add",
+      "stat_sub_type": "attack_rating",
+      "amount": 0.1,
+      "duration_type": "combat_end",
+      "duration": 4,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+
+
+
+
+
+
+
+
+
+
+
+
+
+    {
+      "id": "archetto_CD_3_xianzhi",
+      "stat_type": "disable_combat_skill_attribute",
+      "stat_sub_type": "guard",
+      "amount": 1,
+      "duration": 4,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "has_description": false,
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "archetto_CD_3_1",
+      "stat_type": "upgrade_discount",
+      "stat_sub_type": "archetto_CD_3_1",
+      "amount": 1,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "archetto_K3_1",
+      "stat_type": "upgrade_discount",
+      "stat_sub_type": "archetto_K3_1",
+      "amount": 1,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    {
+      "id": "archetto_more_action_0_1",
+      "stat_type": "upgrade_discount",
+      "stat_sub_type": "archetto_more_action_0",
+      "amount": 1,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "archetto_more_action_10_1",
+      "stat_type": "upgrade_discount",
+      "stat_sub_type": "archetto_more_action_10",
+      "amount": 1,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "archetto_more_action_20_1",
+      "stat_type": "upgrade_discount",
+      "stat_sub_type": "archetto_more_action_20",
+      "amount": 1,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "archetto_more_action_25_1",
+      "stat_type": "upgrade_discount",
+      "stat_sub_type": "archetto_more_action_25",
+      "amount": 1,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "archetto_more_action_30_1",
+      "stat_type": "upgrade_discount",
+      "stat_sub_type": "archetto_more_action_30",
+      "amount": 1,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "archetto_more_action_50_1",
+      "stat_type": "upgrade_discount",
+      "stat_sub_type": "archetto_more_action_50",
+      "amount": 1,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    }
+
+  ]
+}

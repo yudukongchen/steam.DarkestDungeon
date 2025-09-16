@@ -1,0 +1,438 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>	
+	<language id="english"></language>
+	<language id="schinese">
+	
+    <entry id="hero_class_name_archetto"><![CDATA[Archetto]]></entry>
+		
+	<entry id="str_inventory_title_estatesharpshooter_Stw"><![CDATA[]]></entry>
+	<entry id="str_inventory_description_estatesharpshooter_Stw"><![CDATA[]]></entry>
+	
+	<entry id="str_skill_mode_info_sharpshooter_A"><![CDATA[]]></entry>
+	<entry id="str_skill_mode_info_sharpshooter_B"><![CDATA[]]></entry>
+	
+	<entry id="buff_rule_data_tooltip_tooltip"><![CDATA[]]></entry>
+	<!-- <怪癖>// -->
+
+	<!-- <专属疾病>// -->
+
+	<!-- <工会描述>// -->
+	<entry id="action_verbose_body_guild_archetto">
+		<![CDATA[空弦小姐掌握着三种特殊箭矢的使用方法，她的弓也是经过精巧改良的特殊制品。
+其中自然有兰登修道院某些弓手前辈的指点，也有那位年轻的兰登主教不正经的建议，最后甚至做出了“可以弹射”这种乍一看已经脱离箭矢范畴的武器。不过，无论是何种武器，其应用都离不开空弦高超的射击技巧。而这源自于空弦童年的冬天，她的父亲会带着她前往白雪皑皑的山脉，教她如何狩猎，如何拉弓，如何掌握箭矢的方向。]]></entry>
+	<!-- <铁匠铺描述>// -->
+	<entry id="action_verbose_body_blacksmith_archetto"><![CDATA[作为拉特兰久负盛名的修道院之一，兰登修道院非常重视修士们的健康与身体素质管理。事实上，在进行本次入职体检之前，空弦小姐还提供了前五年里每一年的体检报告以供医学参考。除了身高方面的问题值得空弦小姐额外留意之外，其余一切正常。]]></entry>
+	<!-- <营地描述>// -->
+	<entry id="action_verbose_body_camping_trainer_archetto">
+		<![CDATA[空弦小姐很多时候看起来更像一个商人。
+这当然不是贬义，但比起清扫荒漠废土、驱逐变异源石虫等一系列任务，空弦小姐明显更热衷于在各个角度寻找商机，她随身携带的除了特制的弓矢外，还有数十种兰登修道院的广告传单。要不是从送葬人先生那里听说过一些修道院的逸闻，大家恐怕都会把兰登修道院想象成一家快要倒闭的皮包公司吧......
+听空弦小姐说，她的姐妹们如今分散在大地各处，尝试为兰登修道院寻求出路，但只有空弦小姐在游历了龙门、叙拉古和萨尔贡后依旧没有什么收获。个人的力量是单薄的，必须选择可信任的合作对象，正是抱着这样的想法，空弦小姐才来到此谋求合作的。
+“为什么先祖会资助一个修道院？不过啤酒和面包真的都很好吃。”]]></entry>
+	
+	
+		
+	
+	<!-- <buff标签名字>// -->
+	<entry id="buff_rule_data_tooltip_archetto_K1"><![CDATA[箭矢·散逸]]></entry>
+	<entry id="buff_rule_data_tooltip_archetto_K2"><![CDATA[箭矢·追猎]]></entry>
+	<entry id="buff_rule_data_tooltip_archetto_K3"><![CDATA[箭矢·暴风]]></entry>
+	<entry id="buff_rule_data_tooltip_archetto_K4"><![CDATA[铁弦]]></entry>
+	<entry id="buff_rule_data_tooltip_archetto_K5"><![CDATA[兰登战术]]></entry>
+	<entry id="buff_rule_data_tooltip_archetto_K6"><![CDATA[战地祈祷]]></entry>
+	<entry id="buff_rule_data_tooltip_archetto_K7"><![CDATA[Crystallize]]></entry>
+
+
+		<!-- <技能栏名字>// -->
+	<entry id="combat_skill_name_archetto_archetto_K1"><![CDATA[箭矢·散逸]]></entry>
+	<entry id="combat_skill_name_archetto_archetto_K2"><![CDATA[箭矢·追猎]]></entry>
+	<entry id="combat_skill_name_archetto_archetto_K3"><![CDATA[箭矢·暴风]]></entry>
+	<entry id="combat_skill_name_archetto_archetto_K4"><![CDATA[铁弦]]></entry>
+	<entry id="combat_skill_name_archetto_archetto_K5"><![CDATA[兰登战术]]></entry>
+	<entry id="combat_skill_name_archetto_archetto_K6"><![CDATA[战地祈祷]]></entry>
+	<entry id="combat_skill_name_archetto_archetto_K7"><![CDATA[Crystallize]]></entry>
+
+
+		<entry id="combat_skill_name_archetto_move"><![CDATA[移动]]></entry>
+	
+	<!-- <工会升级名字>// -->
+	<entry id="upgrade_tree_name_archetto.archetto_K1"><![CDATA[箭矢·散逸]]></entry>
+	<entry id="upgrade_tree_name_archetto.archetto_K2"><![CDATA[箭矢·追猎]]></entry>
+	<entry id="upgrade_tree_name_archetto.archetto_K3"><![CDATA[箭矢·暴风]]></entry>
+	<entry id="upgrade_tree_name_archetto.archetto_K4"><![CDATA[铁弦]]></entry>
+	<entry id="upgrade_tree_name_archetto.archetto_K5"><![CDATA[兰登战术]]></entry>
+	<entry id="upgrade_tree_name_archetto.archetto_K6"><![CDATA[战地祈祷]]></entry>
+	<entry id="upgrade_tree_name_archetto.archetto_K7"><![CDATA[Crystallize]]></entry>
+
+
+		<!-- <武器护甲名字>// -->
+	<entry id="archetto_weapon_0"><![CDATA[生锈的复合弓]]></entry>
+	<entry id="archetto_weapon_1"><![CDATA[陈旧的复合弓]]></entry>
+	<entry id="archetto_weapon_2"><![CDATA[制式的复合弓]]></entry>
+	<entry id="archetto_weapon_3"><![CDATA[精良复合弓]]></entry>
+	<entry id="archetto_weapon_4"><![CDATA[专属复合弓]]></entry>
+	<entry id="upgrade_tree_name_archetto.weapon"><![CDATA[专属复合弓]]></entry>
+	<entry id="archetto_armour_0"><![CDATA[破损的修士服]]></entry>
+	<entry id="archetto_armour_1"><![CDATA[陈旧的修士服]]></entry>
+	<entry id="archetto_armour_2"><![CDATA[民用制式修士服]]></entry>
+	<entry id="archetto_armour_3"><![CDATA[精良修士服]]></entry>
+	<entry id="archetto_armour_4"><![CDATA[专属修士服]]></entry>
+	<entry id="upgrade_tree_name_archetto.armour"><![CDATA[兰登修士服]]></entry>
+	
+	<!-- <技能自定义描述>// -->
+
+		<entry id="buff_stat_tooltip_upgrade_discount_archetto_CD_3_1">
+			<![CDATA[箭矢·暴风-冷却中]]>
+		</entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_archetto_K3_1"><![CDATA[{colour_start|yellow}CD：3回合{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_archetto_more_action_0"><![CDATA[暴击有20%%几率获得{colour_start|guard}额外回合{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_archetto_more_action_10"><![CDATA[行动有10%%几率获得{colour_start|guard}额外回合{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_archetto_more_action_20"><![CDATA[行动有20%%几率获得{colour_start|guard}额外回合{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_archetto_more_action_25"><![CDATA[行动有25%%几率获得{colour_start|guard}额外回合{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_archetto_more_action_30"><![CDATA[行动有30%%几率获得{colour_start|guard}额外回合{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_archetto_more_action_50"><![CDATA[行动有50%%几率获得{colour_start|guard}额外回合{colour_end}]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_archettoDes5"><![CDATA[]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_archettoDes6"><![CDATA[]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_archettoDes7"><![CDATA[]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_archettoDes8"><![CDATA[]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_archettoDes9"><![CDATA[]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_archettoDes10"><![CDATA[]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_archettoDes11"><![CDATA[]]></entry>
+	
+	<entry id="buff_stat_tooltip_disable_combat_skill_attribute_daze"><![CDATA[]]></entry>
+	
+	<entry id="buff_stat_tooltip_upgrade_discount_SK1_archetto1"><![CDATA[]]></entry>
+	
+	<!-- <饰品名>// -->
+	<entry id="str_inventory_title_trinketarchetto_Yesterday_Once_More"><![CDATA[旧日重现]]></entry>
+	<entry id="str_inventory_title_trinketarchetto_Seeds_of_Tomorrow"><![CDATA[“明天的种子”]]></entry>	
+	<entry id="str_inventory_title_trinketarchetto_commemoration_badge"><![CDATA[一枚修道院限定纪念徽章]]></entry>
+	<entry id="str_inventory_title_trinketarchetto_arrow_1"><![CDATA[箭矢·裂风]]></entry>
+	<entry id="str_inventory_title_trinketarchetto_arrow_2"><![CDATA[箭矢·破风]]></entry>
+	<entry id="str_inventory_title_trinketarchetto_arrow_3"><![CDATA[箭矢·御风]]></entry>
+	<entry id="str_inventory_set_title_two_arrow"><![CDATA[同时携带两种{colour_start|red}箭矢{colour_end}:]]></entry>
+
+	<!-- <饰品稀有度>// -->
+	<entry id="trinket_rarity_commemoration"><![CDATA[{colour_start|red}修道院{colour_end}]]></entry>
+	<entry id="trinket_rarity_arrow"><![CDATA[{colour_start|red}箭矢{colour_end}
+	箭有三种选择，而敌人有三种苦难]]></entry>
+
+	<!-- <事件>// -->
+	<entry id="town_event_title_zhaomu_archetto"><![CDATA[“这是开始，也是结束”]]></entry>
+	<entry id="town_event_description_zhaomu_archetto"><![CDATA[在霓虹声浪之中，在灯火阑珊的内心深处，她还是那个坚定执着的她。]]></entry>
+	<entry id="town_event_title_shengji_archetto"><![CDATA[“约会邀请”]]></entry>
+	<entry id="town_event_description_shengji_archetto"><![CDATA[Archetto在任务后邀请你一起分享瘤奶面包和啤酒......
+	“博士，考不考虑和修道院签订商业合同?”]]></entry>		
+	
+	<!-- <扎营技能名>// -->
+	<entry id="camping_skill_name_archettoZ1"><![CDATA[加油打气]]></entry>
+	<entry id="camping_skill_name_archettoZ2"><![CDATA[祈祷]]></entry>
+	<entry id="camping_skill_name_archettoZ3"><![CDATA[黑矢]]></entry>
+	<entry id="camping_skill_name_archettoZ4"><![CDATA[虔诚筹款]]></entry>
+
+	<!-- <扎营技能描述>// -->
+		<entry id="camping_skill_effect_loot_archetto_loot_A1">
+		<![CDATA[获得一个{colour_start|red}修道院{colour_end}或{colour_start|red}箭矢{colour_end}饰品
+		“本来是要花钱买的，不过这一次就当友情赠送啦！”]]></entry>
+	
+	<!-- <扎营台词>// -->
+    <entry id="archetto+str_bark_archettoZ1"><![CDATA[加油！加油！]]></entry>
+    <entry id="archetto+str_bark_archettoZ2"><![CDATA[开春时，我们会去修剪那些藤蔓，在傍晚打开地窖取酒，在夕阳倒映在杯中的时刻一口饮尽]]></entry>
+	<entry id="archetto+str_bark_archettoZ3"><![CDATA[离开修道院后，我才意识到我的箭不仅可以捍卫教廷，还可以帮助那么多遭受不公的感染者]]></entry>
+    <entry id="archetto+str_bark_archettoZ4"><![CDATA[本来是要花钱买的，不过这一次就当友情赠送啦！]]></entry>
+	
+	<!-- <夜袭台词0~3>// -->
+	<!-- <注意！夜袭台词不遵循常规的同条多行写法，而是必须0123逐条>// -->
+    <entry id="archetto+str_night_ambush_bark_0"><![CDATA[发现敌人！]]></entry>
+    <entry id="archetto+str_night_ambush_bark_1"><![CDATA[我已经找到猎物了！]]></entry>
+    <entry id="archetto+str_night_ambush_bark_2"><![CDATA[愿修道院钟声长鸣]]></entry>
+    <entry id="archetto+str_night_ambush_bark_3"><![CDATA[快起床，有东西正在靠近！]]></entry>
+		
+	<!-- <折磨台词>// -->
+	<entry id="archetto+str_afflicted_fearful"><![CDATA[血...不不...这真的会死的！]]></entry>
+	<entry id="archetto+str_afflicted_paranoid"><![CDATA[你们在密谋着什么！]]></entry>
+	<entry id="archetto+str_afflicted_masochistic"><![CDATA[用血洗刷我的信仰吧！]]></entry>
+	<entry id="archetto+str_afflicted_abusive"><![CDATA[跟着你们果然没好处！]]></entry>
+	<entry id="archetto+str_afflicted_selfish"><![CDATA[这些东西属于修道院！]]></entry>
+	<entry id="archetto+str_afflicted_depressed"><![CDATA[这片大地的苦难远不止如此......]]></entry>
+	<entry id="archetto+str_afflicted_irrational"><![CDATA[我能听到小鸟的歌唱与蠢驴的嘶鸣！]]></entry>
+		
+	<!-- <折磨台词>// -->
+	<entry id="archetto+str_virtued_stalwart"><![CDATA[这点程度不足以击败我！]]></entry>
+	<entry id="archetto+str_virtued_courageous"><![CDATA[同志们，轮到我们反击了！]]></entry>
+	<entry id="archetto+str_virtued_focused"><![CDATA[我发现弱点了！]]></entry>
+	<entry id="archetto+str_virtued_powerful"><![CDATA[他们无路可逃！]]></entry>
+	<entry id="archetto+str_virtued_vigorous"><![CDATA[箭有三种选择，而敌人有三种苦难！]]></entry>
+	<entry id="archetto+str_stress_heal_self_stalwart"><![CDATA[圣光，赐予我力量！]]></entry>
+	<entry id="archetto+str_stress_heal_party_courageous"><![CDATA[伙计们，现在还不是倒下的时刻！]]></entry>
+	<entry id="archetto+str_buff_random_party_member_focused"><![CDATA[你我兄弟齐上，焉有一合之将！]]></entry>
+	<entry id="archetto+str_buff_party_powerful"><![CDATA[钟声为我们响起！]]></entry>
+	<entry id="archetto+str_heal_self_vigorous"><![CDATA[我听见了远方为胜利而奏的钟声！]]></entry>
+		
+	<!-- <以下为哈姆雷特小镇台词>// -->
+	<!-- <确认进入冥想>// -->
+    <entry id="archetto+str_meditation_committed"><![CDATA[好像听见了钟声......嗯，错觉吧。]]></entry>
+	<!-- <确认进入病房(怪癖治疗)>// -->
+    <entry id="archetto+str_treatment_committed"><![CDATA[这里也太压抑了，完全没有修道院那么阳光嘛！]]></entry>
+	<!-- <确认进入病房(疾病治疗)>// -->
+    <entry id="archetto+str_disease_treatment_committed"><![CDATA[这里也太压抑了，完全没有修道院那么阳光嘛！]]></entry>
+	
+	<!-- <注意！下述城镇活动受限写法并非内定，而是本质为怪癖概念下的原版怪癖对应受限拒绝台词，故自定义活动受限怪癖应具体对应更改条目的怪癖ID部分>// -->
+	<!-- <注意！自定义活动受限怪癖需要通过修改对应城镇建筑代码实现，与所有修改城镇建筑代码的mod冲突，故强烈不建议使用>// -->
+	<!-- <注意！因上述方法强烈不推荐，通常通过info下的活动受限直接编写城镇活动受限，此时无法使用下述具体怪癖城镇活动受限写法，而是直接使用str_override_invalid_rejection的通用拒绝台词>// -->
+	<!-- <通用活动受限拒绝台词(注意！当info下直接编写活动受限时需使用本条，否则部分受限台词会采用上述怪癖部分，导致文不对题)>// -->
+    <entry id="archetto+str_override_invalid_rejection"><![CDATA[比起祷告，我们更愿意拿起武器去捍卫拉特兰......]]></entry>
+	<!-- <下述内容为英雄于城镇界面右侧列表闲置时的弹出式台词>// -->
+	<!-- <城镇闲置台词：自身在冥想时>// -->
+    <entry id="archetto+str_roster_list_meditation_bark"><![CDATA[好像听见了钟声......嗯，错觉吧。]]></entry>
+	<!-- <城镇闲置台词：自身在病房时(怪癖治疗)>// -->
+    <entry id="archetto+str_roster_list_treatment_bark"><![CDATA[这里也太压抑了，完全没有修道院那么阳光嘛！]]></entry>
+	<!-- <城镇闲置台词：自身在病房时(疾病治疗)>// -->
+	<entry id="archetto+str_roster_list_disease_treatment_bark"><![CDATA[这里也太压抑了，完全没有修道院那么阳光嘛！]]></entry>
+	
+	<!-- <城镇闲置台词：自身低压力>// -->
+    <entry id="archetto+str_roster_list_low_stress_bark"><![CDATA[博士，你考虑过增添一些...实用风格的装饰物？比如修道院酿酒桶之类的...]]></entry>
+	<!-- <城镇闲置台词：自身中压力>// -->
+    <entry id="archetto+str_roster_list_medium_stress_bark"><![CDATA[博士对啤酒或者面包有兴趣吗？]]></entry>
+	<!-- <城镇闲置台词：自身高压力>// -->
+    <entry id="archetto+str_roster_list_high_stress_bark"><![CDATA[愿主保佑，博士]]></entry>
+
+	
+	<!-- <城镇闲置台词：自身曾经前往过暗黑地牢区域(自DD本归来，该英雄已目睹真相，且不再计入兵营英雄数量上限)>// -->
+    <entry id="archetto+str_roster_list_darkest_dungeon_survivor_bark"><![CDATA[高墙之外的战斗......原来是这么残酷的吗？]]></entry>
+	
+    <!-- <地图出发界面台词：选定的副本难度与英雄等级差距过大>// -->
+	<entry id="archetto+str_quest_too_hard"><![CDATA[不，这对于我太难了]]></entry>
+	<entry id="archetto+str_quest_too_easy"><![CDATA[只有在更危险的环境才能锻炼我]]></entry>
+	
+	<!-- <地图出发界面台词：英雄互斥>// -->
+	<!-- <注意！英雄互斥于info下定义，并非只能实现自身互斥，亦可实现已知不同英雄互斥，且可设定多种互斥，下述ainz_limit为互斥ID举例>// -->
+	<entry id="str_incompatible_party_member_archetto_limit"><![CDATA[只有我来指挥，也许会更简练一些，我会尽力的。]]></entry>
+	
+	<!-- <以下为副本台词(探索及战斗)>// -->
+	<!-- <战斗台词：自身暴击>// -->
+    <entry id="archetto+str_critbyhero"><![CDATA[福音，停留于指尖......]]></entry>
+	<!-- <战斗台词：被击退(包括自身和友方造成的击退)>// -->
+    <entry id="archetto+str_combat_knockback"><![CDATA[呃，好强的一击]]></entry>
+	<!-- <探索台词：开始移动>// -->
+    <entry id="archetto+str_bark_startmoving"><![CDATA[箭已上弦]]></entry>
+    <!-- <探索台词：停止移动>// -->
+    <entry id="archetto+str_bark_stopmoving"><![CDATA[请下令]]></entry>
+	<!-- <探索台词：后退移动>// -->
+    <entry id="archetto+str_bark_backingup"><![CDATA[要用哪支箭？]]></entry>
+	<!-- <探索台词：触发陷阱>// -->
+    <entry id="archetto+str_comment_trap_triggered"><![CDATA[......请给我补救的机会，这是我个人的失误，绝不代表修道院的水准！]]></entry>
+	<!-- <探索及战斗台词：自身压力提升>// -->
+    <entry id="archetto+str_bark_increasingstress"><![CDATA[愿主保佑]]></entry>
+	<!-- <战斗台词：自身承受重伤>// -->
+    <entry id="archetto+str_bark_bigwound"><![CDATA[......请给我补救的机会，这是我个人的失误，绝不代表修道院的水准！]]></entry>
+	<!-- <战斗台词：友方承受重伤>// -->
+    <entry id="archetto+str_bark_bigwound_ally"><![CDATA[但是......他们......唉......]]></entry>
+	<!-- <战斗台词：自身死门>// -->
+    <entry id="archetto+str_bark_deathsdoor"><![CDATA[......请给我补救的机会，这是我个人的失误，绝不代表修道院的水准！]]></entry>
+	<!-- <战斗台词：自身心衰(注意官方原版是存在单独且非折磨的心衰台词，意味不明)>// -->
+	<entry id="archetto+str_heart_attack"><![CDATA[...]]></entry>
+	<!-- <战斗台词：友方死门>// -->
+    <entry id="archetto+str_bark_deathsdoor_ally"><![CDATA[愿修道院钟声长鸣]]></entry>
+	<!-- <战斗台词：自身脱离死门>// -->
+    <entry id="archetto+str_bark_deathsdoorsurvive"><![CDATA[嗯，毕竟我参与了战斗嘛。这下总不会还有人以为，兰登修道院只是拉特兰的花架子了吧？]]></entry>
+	<!-- <战斗台词：友方脱离死门>// -->
+    <entry id="archetto+str_bark_deathsdoorsurvive_ally"><![CDATA[太好了！]]></entry>
+	<!-- <战斗台词：自身腐蚀生效>// -->
+    <entry id="archetto+str_bark_poisondot"><![CDATA[我的箭将刺穿你的喉咙]]></entry>
+	<!-- <战斗台词：自身流血生效>// -->
+    <entry id="archetto+str_bark_bleeddot"><![CDATA[弦有三种选择，而敌人有三种苦难]]></entry>
+	<!-- <战斗台词：自身愈合生效>// -->
+	<entry id="archetto+str_bark_hp_heal_dot"><![CDATA[感受弓弦的震动......]]></entry>
+	<!-- <战斗台词：拖延时间导致增援触发警告>// -->
+    <entry id="archetto+str_combat_wastingtime"><![CDATA[他们的增援要来了]]></entry>
+		
+	<!-- <亮度降低台词>// -->
+    <entry id="archetto+str_bark_torch_0"><![CDATA[越来越黑了]]></entry>
+
+	
+	<entry id="archetto+str_bark_torch_1"><![CDATA[唔，怎么了？]]></entry>
+	
+	<entry id="archetto+str_bark_torch_2"><![CDATA[黑暗中的敌人好像会更强大]]></entry>
+	
+	<entry id="archetto+str_bark_torch0"><![CDATA[天黑了]]></entry>
+		
+	<!-- <奇物互动台词>// -->
+	<!-- <奇物互动正面结果>// -->
+    <entry id="archetto+str_bark_curiogood"><![CDATA[好耶！]]></entry>
+	<!-- <奇物互动负面结果>// -->
+    <entry id="archetto+str_bark_curiobad"><![CDATA[高墙之外的战斗......原来是这么残酷的吗？]]></entry>
+	<!-- <奇物互动无事发生>// -->
+    <entry id="archetto+str_bark_curiomeh"><![CDATA[什么...什么都没有]]></entry>
+		
+	<!-- <以下为扎营台词>// -->
+	<!-- <队伍平均压力糟糕(压力高)>// -->
+    <entry id="archetto+str_bark_stress_partyhigh"><![CDATA[愿修道院钟声长鸣]]></entry>
+	<!-- <队伍平均压力良好(压力低)>// -->
+    <entry id="archetto+str_bark_stress_partylow"><![CDATA[“愿修道院钟声长鸣”，这是对胜利的祷告，虽然已经赢了就是啦。]]></entry>
+	<!-- <队伍平均血量糟糕(血量低)>// -->
+    <entry id="archetto+str_bark_hp_partylow"><![CDATA[情况不太好啊]]></entry>
+	<!-- <队伍平均血量良好(血量高)>// -->
+    <entry id="archetto+str_bark_hp_partyhigh"><![CDATA[来些啤酒和面包吗？]]></entry>
+
+	<!-- <自身压力糟糕(压力高)>// -->
+    <entry id="archetto+str_bark_stress_selfhigh"><![CDATA[我感到有一点窒息]]></entry>
+	<!-- <自身压力良好(压力低)>// -->
+    <entry id="archetto+str_bark_stress_selflow"><![CDATA[箭已上弦]]></entry>
+	<!-- <自身血量糟糕(血量低)>// -->
+    <entry id="archetto+str_bark_hp_selflow"><![CDATA[我会尽力的]]></entry>
+	<!-- <自身血量良好(血量高)>// -->
+    <entry id="archetto+str_bark_hp_selfhigh"><![CDATA[请下令]]></entry>
+
+	<!-- <队伍状态糟糕>// -->
+    <entry id="archetto+str_bark_party_poor_condition"><![CDATA[心怀信仰而捍卫他人的正义，也是被主所允许的吧]]></entry>
+	<!-- <队伍状态良好>// -->
+    <entry id="archetto+str_bark_party_great_condition"><![CDATA[罗德岛将会见识到兰登修道院出色的战术素养~]]></entry>
+	
+	<!-- <营火储备不足>// -->
+    <entry id="archetto+str_bark_firewood_low"><![CDATA[我们已经没几次休息机会了]]></entry>
+	<!-- <营火储备富余>// -->
+    <entry id="archetto+str_bark_firewood_high"><![CDATA[我们还有足够的休息机会]]></entry>
+	<!-- <食物储备不足>// -->
+    <entry id="archetto+str_bark_provisions_low"><![CDATA[啊，没有面包了吗]]></entry>
+	<!-- <食物储备富余>// -->
+    <entry id="archetto+str_bark_provisions_high"><![CDATA[真想把松软的面包和芳香的啤酒推广到全泰拉啊，收入就能......！]]></entry>
+	<!-- <扎营友谊聊天(扎营收尾时)>// -->
+    <entry id="archetto+str_bark_companionship"><![CDATA[出发，前进！]]></entry>
+	<!-- <技能反馈台词：理论上所有怪物技能均可进行反馈，但目前官方仅包含以下部分>// -->
+	<!-- <技能反馈台词：死灵法师：基本技能>// -->
+    <entry id="archetto+str_monster_attack_unholy_smite"><![CDATA[后排角色为什么要使用这种招数？]]></entry>
+    <entry id="archetto+str_monster_attack_unholy_judgement"><![CDATA[你在看什么！我要给你开洞！]]></entry>
+    <entry id="archetto+str_monster_attack_unholy_curse"><![CDATA[有一种奇怪的感觉！]]></entry>
+	<!-- <技能反馈台词：塞壬：心控施展、心控返回>// -->
+    <entry id="archetto+str_control_before_turn_siren"><![CDATA[啊！]]></entry>
+    <entry id="archetto+str_control_return_siren"><![CDATA[刚刚发生什么了？]]></entry>
+	<!-- <技能反馈台词：先知：落石预标记>// -->
+    <entry id="archetto+str_monster_attack_prophet_mark"><![CDATA[落石注意！]]></entry>
+	<!-- <技能反馈台词：大炮：点火成功>// -->
+    <entry id="archetto+str_monster_attack_light_fuse"><![CDATA[寻找掩体！]]></entry>
+	<!-- <技能反馈台词：猪王：暴怒预警(攻击威尔伯时)>// -->
+    <entry id="archetto+str_monster_attack_obliterate_enraged"><![CDATA[它在保护那头小猪！]]></entry>
+	<!-- <技能反馈台词：巫婆：英雄处于锅中>// -->
+    <entry id="archetto+str_prisoner_damage_cauldron_full"><![CDATA[好烫！]]></entry>
+	<!-- <技能反馈台词：先祖：点名剧情杀>// -->
+    <entry id="archetto+str_monster_user_selected_targets_kill_pill"><![CDATA[没关系没关系，大家不会在意的]]></entry>
+		<!-- <以下为CC相关技能反馈台词>// -->
+	<!-- <CC猩红诅咒相关台词通常无需特别指定，此处不再赘述，如有需求详见文末CC模板>// -->
+	<!-- <CC技能反馈台词：被乱位(注意区分乱位和拉前/击退)>// -->
+    <entry id="archetto+str_bark_shuffled"><![CDATA[唔...竟然能够干扰仪器]]></entry>
+	<!-- <CC技能反馈台词：持续乱位(dot型每回合乱位)>// -->
+    <entry id="archetto+str_bark_shuffledot"><![CDATA[我无法瞄准！]]></entry>
+	<!-- <CC技能反馈台词：女伯爵：寄生蛋ActorDot进入第一阶段>// -->
+    <entry id="archetto+egg_increment_bark_1"><![CDATA[咿，好恶心的东西]]></entry>
+	<!-- <CC技能反馈台词：女伯爵：寄生蛋ActorDot进入第二阶段>// -->
+    <entry id="archetto+egg_increment_bark_2"><![CDATA[它竟然在变大，怎么去掉它啊！]]></entry>
+	<!-- <CC技能反馈台词：女伯爵：寄生蛋ActorDot进入第三阶段>// -->
+    <entry id="archetto+egg_increment_bark_3"><![CDATA[我感觉到力量在流失]]></entry>
+	<!-- <CC技能反馈台词：狂信者：英雄位于火刑柱>// -->
+    <entry id="archetto+str_prisoner_damage_pyre_full"><![CDATA[唔...好热啊]]></entry>
+	<!-- <CC新增机制台词：监狱进门呼救、监狱营救感谢>// -->
+    <entry id="archetto+str_prisoner_help_me"><![CDATA[你们是外来人？救援队？]]></entry>
+    <entry id="archetto+str_prisoner_rescue_thanks"><![CDATA[感谢各位，我会去小镇报道的]]></entry>
+	<!-- <以下为COM相关机制新增台词>// -->
+	<!-- <无尽本：刷新波次>// -->
+    <entry id="archetto+str_wave_spawn_mash"><![CDATA[还有吗？箭矢充足]]></entry>
+	<!-- <无尽本：抵达房间>// -->
+    <entry id="archetto+str_wave_curio_room"><![CDATA[短暂的休息]]></entry>
+	<!-- <无尽本：时空转移：荒野>// -->
+    <entry id="archetto+str_wave_dungeon_weald"><![CDATA[这里到处都是蘑菇]]></entry>
+	<!-- <无尽本：时空转移：兽窟>// -->
+    <entry id="archetto+str_wave_dungeon_warrens"><![CDATA[它们的叫声令人厌烦]]></entry>
+	<!-- <无尽本：时空转移：遗迹>// -->
+    <entry id="archetto+str_wave_dungeon_crypts"><![CDATA[我的箭会撕碎你们！]]></entry>
+	<!-- <无尽本：时空转移：海湾>// -->
+    <entry id="archetto+str_wave_dungeon_cove"><![CDATA[箭矢好像要受潮了...]]></entry>
+	<!-- <无尽本：时空转移：极暗地牢>// -->
+    <entry id="archetto+str_wave_dungeon_darkestdungeon"><![CDATA[archetto讨厌这种极其压抑的气氛]]></entry>
+	<!-- <无尽本：时空转移：小镇>// -->
+    <entry id="archetto+str_wave_dungeon_town"><![CDATA[这是，小镇？]]></entry>
+	<!-- <无尽本：副本开始>// -->
+    <entry id="archetto+str_wave_dungeon_farm"><![CDATA[箭已上弦，随时可以战斗！]]></entry>
+	<!-- <无尽本：农场主收割：英雄已装备米尔德里德的坠饰>// -->
+    <entry id="archetto+str_boss_miller_sadness"><![CDATA[拉弓，瞄准，放手]]></entry>
+		<!-- <备注：自定义美德/折磨的行为模板，基于官方TEST>// -->
+	<!-- <以下archettotraits指代具体自定义美德/折磨的Trait ID>// -->
+	<!-- <注意！此模板包含部分从未出现于官方原版的行为模式，即它们已被官方弃用，如"强制撤退"、"自主使用道具">// -->
+	<!-- <注意！未包含于此模板的其他行为模式不成立，如"队伍治疗"行为并不存在，但此类需求可通过其他行为通过迂回模拟>// -->
+	<!-- <注意！编写attack_friendly时需要视不同的发起者英雄，在美德/折磨内指定不同effect>// -->
+
+	
+	<!-- <combat_start_turn_act_outs回合前表演>// -->
+	<!-- <压力说话>// -->
+	<entry id="archetto+str_bark_stress_archettotraits"><![CDATA[高墙之外的战斗......原来是这么残酷的吗？]]></entry>
+	<!-- <自主前进>// -->		
+   	<entry id="archetto+str_change_pos_fwd_archettotraits"><![CDATA[不要挡着我的视野]]></entry>
+	<!-- <自主退后>// -->	
+   	<entry id="archetto+str_change_pos_back_archettotraits"><![CDATA[退后，保持观察]]></entry>
+	<!-- <跳过回合>// -->	
+	<entry id="archetto+str_ignore_command_archettotraits"><![CDATA[停火！]]></entry>
+	<!-- <随意行动>// -->	
+    <entry id="archetto+str_random_command_archettotraits"><![CDATA[我知道该做什么]]></entry>
+	<!-- <痛击友军>// -->	
+    <entry id="archetto+str_attack_friendly_archettotraits"><![CDATA[你要再努力一点！]]></entry>
+	<!-- <攻击自身>// -->	
+    <entry id="archetto+str_attack_self_archettotraits"><![CDATA[哈，哈，哈好疼啊]]></entry>
+	<!-- <标记自身>// -->	
+    <entry id="archetto+str_mark_self_archettotraits"><![CDATA[放开我的队友！]]></entry>
+	<!-- <自身减压>// -->	
+    <entry id="archetto+str_stress_heal_self_archettotraits"><![CDATA[绝不屈服！]]></entry>
+	<!-- <队伍减压>// -->	
+    <entry id="archetto+str_stress_heal_party_archettotraits"><![CDATA[振作起来！]]></entry>
+	<!-- <随机友方增益>// -->	
+    <entry id="archetto+str_buff_random_party_member_archettotraits"><![CDATA[还不是放弃的时候！]]></entry>
+	<!-- <队伍增益>// -->	
+    <entry id="archetto+str_buff_party_archettotraits"><![CDATA[我们绝对，绝对会击败它们！]]></entry>
+	<!-- <自身治疗>// -->	
+    <entry id="archetto+str_heal_self_archettotraits"><![CDATA[萨尼铁塔！]]></entry>
+	<!-- <自身愈合>// -->		
+    <entry id="archetto+str_consume_item_archettotraits"><![CDATA[萨尼铁塔！]]></entry>
+	
+	<!-- <reaction_act_outs回合内动作>// -->
+	<!-- <阻止移动>// -->	
+    <entry id="archetto+str_block_move_archettotraits"><![CDATA[不要打乱队形]]></entry>
+	<!-- <阻止治疗技能>// -->		
+    <entry id="archetto+str_block_heal_archettotraits"><![CDATA[普通的治疗无法修复这个伤口]]></entry>
+	<!-- <阻止增益技能>// -->		
+    <entry id="archetto+str_block_buff_archettotraits"><![CDATA[我很好，给其他人用吧]]></entry>
+	<!-- <阻止使用道具>// -->	
+    <entry id="archetto+str_block_item_archettotraits"><![CDATA[不要浪费在我身上！]]></entry>
+	<!-- <阻止撤退>// -->	
+    <entry id="archetto+str_block_combat_retreat_archettotraits"><![CDATA[......请给我补救的机会，这是我个人的失误，绝不代表修道院的水准！]]></entry>
+	<!-- <自身受击>// -->
+    <entry id="archetto+str_comment_self_hit_archettotraits"><![CDATA[唔！]]></entry>
+	<!-- <自身闪避>// -->		
+    <entry id="archetto+str_comment_self_missed_archettotraits"><![CDATA[接下来，我的回合！]]></entry>
+	<!-- <友方受击>// -->		
+    <entry id="archetto+str_comment_ally_hit_archettotraits"><![CDATA[注意躲避！]]></entry>
+	<!-- <友方闪避>// -->		
+    <entry id="archetto+str_comment_ally_missed_archettotraits"><![CDATA[漂亮！]]></entry>
+	<!-- <友方攻击命中>// -->	
+    <entry id="archetto+str_comment_ally_attack_hit_archettotraits"><![CDATA[命中！继续攻击！]]></entry>
+	<!-- <友方攻击失误>// -->	
+	<entry id="archetto+str_comment_ally_attack_missed_archettotraits"><![CDATA[没关系，下次会命中的]]></entry>
+	<!-- <探索移动>// -->	
+	<entry id="archetto+str_comment_move_archettotraits"><![CDATA[哼~哼~哼]]></entry>
+	<!-- <奇物互动>// -->		
+	<entry id="archetto+str_comment_curio_interaction_archettotraits"><![CDATA[让我看看有什么能带回修道院]]></entry>
+	<!-- <触发陷阱>// -->	
+	<entry id="archetto+str_comment_trap_triggered_archettotraits"><![CDATA[有陷进！]]></entry>
+	<!-- <阻止水手勾矛>// -->	
+	<entry id="archetto+str_block_effect_archettotraits"><![CDATA[你不该如此草率！]]></entry>
+	<!-- <阻止自身进食>// -->	
+	<entry id="archetto+str_block_camping_meal_archettotraits"><![CDATA[暂时不需要进食！]]></entry>
+	<!-- <阻止自身接受扎营技能（自身使用）>// -->		
+	<entry id="archetto+str_block_camping_skill_performer_archettotraits"><![CDATA[我不需要这些]]></entry>
+	<!-- <阻止自身接受扎营技能（目标为自身）>// -->	
+	<entry id="archetto+str_block_camping_skill_target_archettotraits"><![CDATA[给别人用吧]]></entry>
+	<!-- <扎营台词>// -->
+    <entry id="archetto+str_bark_stress_camp_archettotraits"><![CDATA[愿钟声长鸣]]></entry>
+	<!-- <心衰台词>// -->
+	<entry id="archetto+str_heart_attack_archettotraits"><![CDATA[我感到...很困...]]></entry>
+		<!-- <怪癖台词>// -->
+
+	</language>
+</root>

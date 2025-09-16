@@ -1,0 +1,23 @@
+effect: .name "archetto_arrow_1_stun" .target "target" .curio_result_type "negative" .chance -20% .stun 1	.on_hit true .on_miss false .queue true
+
+
+
+//"archetto_hit_bleed"
+effect: .name "archetto_hit_bleed" .target "target" .curio_result_type "negative" .chance 200%  .dotBleed 2 .duration 3 .buff_ids "archetto_arrow_2_bleed_prot_down" .on_hit true .on_miss false .can_apply_on_death true
+
+effect: .name "archetto_arrow_2_K3_bleed" .target "target" .curio_result_type "negative" .chance -100% .dotBleed 10 .duration 3	.on_hit true .on_miss false .can_apply_on_death true
+effect: .name "archetto_arrow_2_K3_bleed_up" .target "performer" .chance 100% .combat_stat_buff 1 .buff_ids "archetto_arrow_2_K3_bleed_chance_up" .duration 1 .apply_once true .on_hit true .on_miss false
+
+//暴风加伤
+effect: .name "archetto_arrow_3_K3_high_dmg_up" .target "performer" .chance 200% .buff_ids "archetto_K3_high_dmg_up" .apply_once true .duration 8  .on_hit true  .on_miss true 
+effect: .name "archetto_arrow_3_K3_low_dmg_up" .target "performer" .chance 200% .buff_ids "archetto_K3_low_dmg_up" .apply_once true .duration 8  .on_hit true  .on_miss true 
+effect: .name "archetto_arrow_3_K3_crit_up" .target "performer" .chance 200% .buff_ids "archetto_K3_crit_up" .apply_once true .duration 8 .on_hit true  .on_miss true 
+
+effect: .name "archetto_arrow_3_K3_forward" .target "performer"  .pull 3 .chance 500% .on_hit true .on_miss false
+
+effect: .name "archetto_arrow_3_K3_Weakness" .target "performer" .chance 100% .combat_stat_buff 1 .defense_rating_add -25% .speed_rating_add -3 .apply_once true .duration 2 .buff_is_clear_debuff_valid false .on_hit true .on_miss false .queue true
+
+
+
+
+

@@ -1,0 +1,162 @@
+//对邪秽加伤
+effect: .name "archetto_Unholy_Killer_30" .target "performer" .chance 100% .curio_result_type "positive" .monsterType "unholy" .combat_stat_buff 1 .damage_low_multiply 30%	.damage_high_multiply 30%	.on_hit true .on_miss false
+
+//流血加伤
+effect: .name "archetto_bleeding_K1_1".target "performer" .chance 100%	.curio_result_type "positive" .keyStatus "bleeding" .duration 3 .combat_stat_buff 1 .damage_low_multiply 15%  .damage_high_multiply 15% .on_hit true .on_miss false
+
+
+//标记加伤
+effect: .name "archetto_tag_K1_1".target "performer" .chance 100%	.curio_result_type "positive" .keyStatus "tagged" .duration 3 .combat_stat_buff 1 .damage_low_multiply 30%  .damage_high_multiply 30% .crit_chance_add 10%	 .on_hit true .on_miss false
+effect: .name "archetto_tag_K1_2".target "performer" .chance 100%	.curio_result_type "positive" .keyStatus "tagged" .duration 3 .combat_stat_buff 1 .damage_low_multiply 40%  .damage_high_multiply 40% .crit_chance_add 10%	 .on_hit true .on_miss false
+effect: .name "archetto_tag_K1_3".target "performer" .chance 100%	.curio_result_type "positive" .keyStatus "tagged" .duration 3 .combat_stat_buff 1 .damage_low_multiply 50%  .damage_high_multiply 50% .crit_chance_add 10%	 .on_hit true .on_miss false
+effect: .name "archetto_tag_K1_4".target "performer" .chance 100%	.curio_result_type "positive" .keyStatus "tagged" .duration 3 .combat_stat_buff 1 .damage_low_multiply 60%  .damage_high_multiply 60% .crit_chance_add 10%	 .on_hit true .on_miss false
+effect: .name "archetto_tag_K1_5".target "performer" .chance 100%	.curio_result_type "positive" .keyStatus "tagged" .duration 3 .combat_stat_buff 1 .damage_low_multiply 70%  .damage_high_multiply 70% .crit_chance_add 10%	 .on_hit true .on_miss false
+
+effect: .name "archetto_sniper_0".target "performer" .chance 100%	.curio_result_type "positive" .keyStatus "tagged" .duration 3 .combat_stat_buff 1 .damage_low_multiply 60%  .damage_high_multiply 60% .crit_chance_add 10%	 .on_hit true .on_miss false
+effect: .name "archetto_sniper_2".target "performer" .chance 100%	.curio_result_type "positive" .keyStatus "tagged" .duration 3 .combat_stat_buff 1 .damage_low_multiply 70%  .damage_high_multiply 70% .crit_chance_add 12%	 .on_hit true .on_miss false
+effect: .name "archetto_sniper_3".target "performer" .chance 100%	.curio_result_type "positive" .keyStatus "tagged" .duration 3 .combat_stat_buff 1 .damage_low_multiply 80%  .damage_high_multiply 80% .crit_chance_add 14%	 .on_hit true .on_miss false
+effect: .name "archetto_sniper_4".target "performer" .chance 100%	.curio_result_type "positive" .keyStatus "tagged" .duration 3 .combat_stat_buff 1 .damage_low_multiply 90%  .damage_high_multiply 90% .crit_chance_add 16%	 .on_hit true .on_miss false
+effect: .name "archetto_sniper_5".target "performer" .chance 100%	.curio_result_type "positive" .keyStatus "tagged" .duration 3 .combat_stat_buff 1 .damage_low_multiply 110%  .damage_high_multiply 110% .crit_chance_add 20%	 .on_hit true .on_miss false
+
+// 额外行动 
+effect: .name "archetto_more_action_0" .target "performer" .chance 0% .initiative_change 1 .apply_once true .on_hit true .on_miss true
+effect: .name "archetto_more_action_10" .target "performer" .chance 10% .initiative_change 1 .apply_once true .on_hit true .on_miss true
+effect: .name "archetto_more_action_20" .target "performer" .chance 25% .initiative_change 1 .apply_once true .on_hit true .on_miss true
+effect: .name "archetto_more_action_25" .target "performer" .chance 25% .initiative_change 1 .apply_once true .on_hit true .on_miss true
+effect: .name "archetto_more_action_30" .target "performer" .chance 30% .initiative_change 1 .apply_once true .on_hit true .on_miss true
+effect: .name "archetto_more_action_50" .target "performer" .chance 50% .initiative_change 1 .apply_once true .on_hit true .on_miss true
+// 额外行动文本
+effect: .name "archetto_more_action_0_1" .target "performer" .chance 100% .buff_ids "archetto_more_action_0_1" .duration 1 .apply_once true .on_hit true .on_miss true
+effect: .name "archetto_more_action_10_1" .target "performer" .chance 100% .buff_ids "archetto_more_action_10_1" .duration 1 .apply_once true .on_hit true .on_miss true
+effect: .name "archetto_more_action_20_1" .target "performer" .chance 100% .buff_ids "archetto_more_action_20_1" .duration 1 .apply_once true .on_hit true .on_miss true
+effect: .name "archetto_more_action_25_1" .target "performer" .chance 100% .buff_ids "archetto_more_action_25_1" .duration 1 .apply_once true .on_hit true .on_miss true
+effect: .name "archetto_more_action_30_1" .target "performer" .chance 100% .buff_ids "archetto_more_action_30_1" .duration 1 .apply_once true .on_hit true .on_miss true
+effect: .name "archetto_more_action_50_1" .target "performer" .chance 100% .buff_ids "archetto_more_action_50_1" .duration 1 .apply_once true .on_hit true .on_miss true
+
+//流血
+effect: .name "archetto_bleed_1" .target "target" .curio_result_type "negative" .chance 110%  .dotBleed 1 .duration 3	.on_hit true .on_miss false .can_apply_on_death true
+effect: .name "archetto_bleed_2" .target "target" .curio_result_type "negative" .chance 120%  .dotBleed 1 .duration 3	.on_hit true .on_miss false .can_apply_on_death true
+effect: .name "archetto_bleed_3" .target "target" .curio_result_type "negative" .chance 130%  .dotBleed 2 .duration 3	.on_hit true .on_miss false .can_apply_on_death true
+effect: .name "archetto_bleed_4" .target "target" .curio_result_type "negative" .chance 140%  .dotBleed 2 .duration 3	.on_hit true .on_miss false .can_apply_on_death true
+effect: .name "archetto_bleed_5" .target "target" .curio_result_type "negative" .chance 150%  .dotBleed 3 .duration 3	.on_hit true .on_miss false .can_apply_on_death true
+
+// 敌方减速度
+effect: .name "archetto_spd_down_1" .target "target" .curio_result_type "negative" .chance 110%  .combat_stat_buff 1 .speed_rating_add -2 .duration 3 .on_hit true .on_miss false
+effect: .name "archetto_spd_down_2" .target "target" .curio_result_type "negative" .chance 120%  .combat_stat_buff 1 .speed_rating_add -3 .duration 3 .on_hit true .on_miss false
+effect: .name "archetto_spd_down_3" .target "target" .curio_result_type "negative" .chance 130%  .combat_stat_buff 1 .speed_rating_add -4 .duration 3 .on_hit true .on_miss false
+effect: .name "archetto_spd_down_4" .target "target" .curio_result_type "negative" .chance 140%  .combat_stat_buff 1 .speed_rating_add -5 .duration 3 .on_hit true .on_miss false
+effect: .name "archetto_spd_down_5" .target "target" .curio_result_type "negative" .chance 150%  .combat_stat_buff 1 .speed_rating_add -6 .duration 3 .on_hit true .on_miss false
+
+// 敌方减防御
+effect: .name "archetto_prot_down_1" .target "target" .curio_result_type "negative" .chance 110%  .combat_stat_buff 1 .protection_rating_add -20% .duration 3 .on_hit true .on_miss false
+effect: .name "archetto_prot_down_2" .target "target" .curio_result_type "negative" .chance 120%  .combat_stat_buff 1 .protection_rating_add -22% .duration 3 .on_hit true .on_miss false
+effect: .name "archetto_prot_down_3" .target "target" .curio_result_type "negative" .chance 130%  .combat_stat_buff 1 .protection_rating_add -24% .duration 3 .on_hit true .on_miss false
+effect: .name "archetto_prot_down_4" .target "target" .curio_result_type "negative" .chance 140%  .combat_stat_buff 1 .protection_rating_add -27% .duration 3 .on_hit true .on_miss false
+effect: .name "archetto_prot_down_5" .target "target" .curio_result_type "negative" .chance 150%  .combat_stat_buff 1 .protection_rating_add -30% .duration 3 .on_hit true .on_miss false 
+
+// 敌方减精准
+effect: .name "archetto_atk_down_1" .target "target" .curio_result_type "negative" .chance 100%  .combat_stat_buff 1 .attack_rating_add -10% .duration 3 .apply_once ture .on_hit true .on_miss false
+effect: .name "archetto_atk_down_2" .target "target" .curio_result_type "negative" .chance 110%  .combat_stat_buff 1 .attack_rating_add -10% .duration 3 .apply_once ture .on_hit true .on_miss false
+effect: .name "archetto_atk_down_3" .target "target" .curio_result_type "negative" .chance 120%  .combat_stat_buff 1 .attack_rating_add -12% .duration 3 .apply_once ture .on_hit true .on_miss false
+effect: .name "archetto_atk_down_4" .target "target" .curio_result_type "negative" .chance 130%  .combat_stat_buff 1 .attack_rating_add -12% .duration 3 .apply_once ture .on_hit true .on_miss false
+effect: .name "archetto_atk_down_5" .target "target" .curio_result_type "negative" .chance 140%  .combat_stat_buff 1 .attack_rating_add -15% .duration 3 .apply_once ture .on_hit true .on_miss false 
+
+// 敌方减闪避
+effect: .name "archetto_def_down_1" .target "target" .curio_result_type "negative" .chance 110% .combat_stat_buff 1 .defense_rating_add -10% .duration 3 .apply_once ture .on_hit true .on_miss false 
+effect: .name "archetto_def_down_2" .target "target" .curio_result_type "negative" .chance 120% .combat_stat_buff 1 .defense_rating_add -12% .duration 3 .apply_once ture .on_hit true .on_miss false 
+effect: .name "archetto_def_down_3" .target "target" .curio_result_type "negative" .chance 130% .combat_stat_buff 1 .defense_rating_add -15% .duration 3 .apply_once ture .on_hit true .on_miss false 
+effect: .name "archetto_def_down_4" .target "target" .curio_result_type "negative" .chance 140% .combat_stat_buff 1 .defense_rating_add -17% .duration 3 .apply_once ture.on_hit true .on_miss false 
+effect: .name "archetto_def_down_5" .target "target" .curio_result_type "negative" .chance 150% .combat_stat_buff 1 .defense_rating_add -20% .duration 3 .apply_once ture .on_hit true .on_miss false 
+
+//标记目标
+effect: .name "archetto_target".target "target" .curio_result_type "positive" .chance 200%	.tag 1  .duration 3	.on_hit true .on_miss false
+
+//散逸加伤
+effect: .name "Y_archetto_K1_high_dmg_up" .target "performer" .chance 200% .buff_ids "archetto_K1_high_dmg_up" .duration 4 .apply_once ture .on_hit true  .on_miss true 
+effect: .name "Y_archetto_K1_low_dmg_up" .target "performer" .chance 200% .buff_ids "archetto_K1_low_dmg_up" .duration 4 .apply_once ture .on_hit true  .on_miss true 
+
+//自己加攻击
+effect: .name "archetto_dmg_up_1" .target "performer" .curio_result_type "positive" .chance 100%  .combat_stat_buff 1 .damage_low_multiply 25% .damage_high_multiply 25% .apply_once ture	.on_hit true .on_miss true 
+effect: .name "archetto_dmg_up_2" .target "performer" .curio_result_type "positive" .chance 100%  .combat_stat_buff 1 .damage_low_multiply 27% .damage_high_multiply 27% .apply_once ture	.on_hit true .on_miss true 
+effect: .name "archetto_dmg_up_3" .target "performer" .curio_result_type "positive" .chance 100%  .combat_stat_buff 1 .damage_low_multiply 30% .damage_high_multiply 30% .apply_once ture	.on_hit true .on_miss true 
+effect: .name "archetto_dmg_up_4" .target "performer" .curio_result_type "positive" .chance 100%  .combat_stat_buff 1 .damage_low_multiply 33% .damage_high_multiply 33% .apply_once ture	.on_hit true .on_miss true 
+effect: .name "archetto_dmg_up_5" .target "performer" .curio_result_type "positive" .chance 100%  .combat_stat_buff 1 .damage_low_multiply 35% .damage_high_multiply 35%  .apply_once ture  .on_hit true .on_miss true
+
+//自己加速度
+effect: .name "archetto_spd_up_K3" .target "performer" .curio_result_type "positive" .chance 100%  .combat_stat_buff 1 .speed_rating_add 2 .duration 3 .on_hit true .on_miss true
+//蛇盾 .health_damage_blocks 1(蛇盾)
+effect: .name "archetto_health_damage_blocks" .target "performer" .curio_result_type "positive" .chance 100%  .health_damage_blocks 1 .on_hit true .on_miss true
+
+// 自己加精准
+effect: .name "archetto_atk_up_K3" .target "performer" .curio_result_type "positive" .chance 100%  .combat_stat_buff 1 .attack_rating_add 10%  .apply_once ture .on_hit true .on_miss true
+// 自己加暴击
+effect: .name "archetto_crit_up_K3" .target "performer" .curio_result_type "positive" .chance 100%  .combat_stat_buff 1 .crit_chance_add 10% .apply_once ture  .on_hit true .on_miss true
+// 自己加闪避
+effect: .name "archetto_def_up_K4" .target "performer" .curio_result_type "positive" .chance 100%  .combat_stat_buff 1 .defense_rating_add 10%  .apply_once ture .on_hit true .on_miss true
+// 自己加防御
+effect: .name "archetto_prot_up_K4" .target "performer" .curio_result_type "positive" .chance 100%  .combat_stat_buff 1 .protection_rating_add 15% .apply_once ture  .on_hit true .on_miss true 
+// 自己减压力伤害
+effect: .name "archetto_stress_down_K4_1" .target "performer" .curio_result_type "positive" .chance 100%  .buff_ids "archetto_K4_stress_down_1"  .apply_once ture  .on_hit true .on_miss true
+effect: .name "archetto_stress_down_K4_2" .target "performer" .curio_result_type "positive" .chance 100%  .buff_ids "archetto_K4_stress_down_2"  .apply_once ture  .on_hit true .on_miss true
+effect: .name "archetto_stress_down_K4_3" .target "performer" .curio_result_type "positive" .chance 100%  .buff_ids "archetto_K4_stress_down_3"  .apply_once ture  .on_hit true .on_miss true
+effect: .name "archetto_stress_down_K4_4" .target "performer" .curio_result_type "positive" .chance 100%  .buff_ids "archetto_K4_stress_down_4"  .apply_once ture  .on_hit true .on_miss true
+effect: .name "archetto_stress_down_K4_5" .target "performer" .curio_result_type "positive" .chance 100%  .buff_ids "archetto_K4_stress_down_5"  .apply_once ture  .on_hit true .on_miss true
+
+
+
+//减压
+effect: .name "archetto_healstress_1" .target "target" .curio_result_type "positive" .chance 100%  .healstress 7	.on_hit true .on_miss false .queue true
+effect: .name "archetto_healstress_2" .target "target" .curio_result_type "positive" .chance 100%  .healstress 8	.on_hit true .on_miss false .queue true
+effect: .name "archetto_healstress_3" .target "target" .curio_result_type "positive" .chance 100%  .healstress 10	.on_hit true .on_miss false .queue true
+effect: .name "archetto_healstress_4" .target "target" .curio_result_type "positive" .chance 100%  .healstress 12	.on_hit true .on_miss false .queue true
+effect: .name "archetto_healstress_5" .target "target" .curio_result_type "positive" .chance 100%  .healstress 14	.on_hit true .on_miss false .queue true
+//治疗
+effect: .name "archetto_heal_1" .target "target" .curio_result_type "positive" .chance 100% .heal 2 2 	.on_hit true .on_miss false .queue true
+effect: .name "archetto_heal_2" .target "target" .curio_result_type "positive" .chance 100% .heal 2 2 	.on_hit true .on_miss false .queue true
+effect: .name "archetto_heal_3" .target "target" .curio_result_type "positive" .chance 100% .heal 3 3 	.on_hit true .on_miss false .queue true
+effect: .name "archetto_heal_4" .target "target" .curio_result_type "positive" .chance 100% .heal 3 3 	.on_hit true .on_miss false .queue true
+effect: .name "archetto_heal_5" .target "target" .curio_result_type "positive" .chance 100% .heal 4 4 	.on_hit true .on_miss false .queue true
+
+//暴风CD
+effect: .name "archetto_CD_guard" .target "performer" .curio_result_type "negative" .chance 0%  .guard 1 .has_description false .on_hit true .on_miss true
+effect: .name "archetto_CD_3" .target "performer"  .chance 100% .duration 4 .buff_ids "archetto_CD_3_xianzhi" .has_description false .on_hit true .on_miss true
+effect: .name "archetto_K3_1" .target "performer" .chance 0% .duration 1 .buff_ids "archetto_K3_1" .on_hit true .on_miss true
+effect: .name "archetto_CD_3_T" .target "performer" .chance 100% .duration 4 .buff_ids "archetto_CD_3_1" .has_description false .on_hit true .on_miss true
+
+//Crystallize
+//群体加精准
+effect: .name "archetto_atk_up_K7_1" .target "target" .curio_result_type "positive" .chance 100%  .combat_stat_buff 1 .attack_rating_add 2% .duration 4 .apply_once false .on_hit true .on_miss true
+effect: .name "archetto_atk_up_K7_2" .target "target" .curio_result_type "positive" .chance 100%  .combat_stat_buff 1 .attack_rating_add 3% .duration 4 .apply_once false .on_hit true .on_miss true
+effect: .name "archetto_atk_up_K7_3" .target "target" .curio_result_type "positive" .chance 100%  .combat_stat_buff 1 .attack_rating_add 4% .duration 4 .apply_once false .on_hit true .on_miss true
+effect: .name "archetto_atk_up_K7_4" .target "target" .curio_result_type "positive" .chance 100%  .combat_stat_buff 1 .attack_rating_add 5% .duration 4 .apply_once false .on_hit true .on_miss true
+effect: .name "archetto_atk_up_K7_5" .target "target" .curio_result_type "positive" .chance 100%  .combat_stat_buff 1 .attack_rating_add 7% .duration 4 .apply_once false .on_hit true .on_miss true
+
+//群体加攻击
+effect: .name "archetto_dmg_up_K7_1" .target "target" .curio_result_type "positive" .chance 100%  .combat_stat_buff 1 .damage_low_multiply 10% .damage_high_multiply 10% .duration 4 .apply_once false .on_hit true .on_miss true
+effect: .name "archetto_dmg_up_K7_2" .target "target" .curio_result_type "positive" .chance 100%  .combat_stat_buff 1 .damage_low_multiply 11% .damage_high_multiply 11% .duration 4 .apply_once false .on_hit true .on_miss true
+effect: .name "archetto_dmg_up_K7_3" .target "target" .curio_result_type "positive" .chance 100%  .combat_stat_buff 1 .damage_low_multiply 12% .damage_high_multiply 12% .duration 4 .apply_once false .on_hit true .on_miss true
+effect: .name "archetto_dmg_up_K7_4" .target "target" .curio_result_type "positive" .chance 100%  .combat_stat_buff 1 .damage_low_multiply 13% .damage_high_multiply 13% .duration 4 .apply_once false .on_hit true .on_miss true
+effect: .name "archetto_dmg_up_K7_5" .target "target" .curio_result_type "positive" .chance 100%  .combat_stat_buff 1 .damage_low_multiply 15% .damage_high_multiply 15% .duration 4 .apply_once false .on_hit true .on_miss true
+
+effect: .name "archetto_hot_K7_1" .target "target" .curio_result_type "positive" .chance 100%  .combat_stat_buff 1 .dotHpHeal 1 .duration 3 .apply_once false .on_hit true .on_miss true
+effect: .name "archetto_hot_K7_2" .target "target" .curio_result_type "positive" .chance 100%  .combat_stat_buff 1 .dotHpHeal 1 .duration 4 .apply_once false .on_hit true .on_miss true
+effect: .name "archetto_hot_K7_3" .target "target" .curio_result_type "positive" .chance 100%  .combat_stat_buff 1 .dotHpHeal 2 .duration 3 .apply_once false .on_hit true .on_miss true
+effect: .name "archetto_hot_K7_4" .target "target" .curio_result_type "positive" .chance 100%  .combat_stat_buff 1 .dotHpHeal 2 .duration 3 .apply_once false .on_hit true .on_miss true
+effect: .name "archetto_hot_K7_5" .target "target" .curio_result_type "positive" .chance 100%  .combat_stat_buff 1 .dotHpHeal 2 .duration 4 .apply_once false .on_hit true .on_miss true
+
+effect: .name "archetto_stress_up_K7" .target "performer" .curio_result_type "negative" .chance 100% .stress 10 .apply_once true .on_hit true .on_miss true
+
+
+
+//群体加暴击
+effect: .name "archetto_crit_up_K5" .target "performer_group" .curio_result_type "positive" .chance 100%  .combat_stat_buff 1 .crit_chance_add 3% .duration 1 .on_hit true .on_miss true .duration 1 .buff_duration_type combat_end
+//群体加速度
+effect: .name "archetto_spd_up_K5" .target "performer_group" .curio_result_type "positive" .chance 100%  .combat_stat_buff 1 .speed_rating_add 2 .duration 1 .on_hit true .on_miss true .duration 1 .buff_duration_type combat_end
+
+//effect: .name "archetto_kill_more_action" .target "target" .chance 100% .actor_dot "after_turn_attack_kill" .initiative_change 1 .on_hit true .on_miss false
+
+effect: .name "archetto_K3_bleed_prot_down_1" .target "target" .chance 110% .curio_result_type "negative" .buff_ids "archetto_arrow_2_bleed_prot_down" .duration 3 .apply_once false .has_description false .on_hit true .on_miss false .queue true
+effect: .name "archetto_K3_bleed_prot_down_2" .target "target" .chance 120% .curio_result_type "negative" .buff_ids "archetto_arrow_2_bleed_prot_down" .duration 3 .apply_once false .has_description false .on_hit true .on_miss false .queue true
+effect: .name "archetto_K3_bleed_prot_down_3" .target "target" .chance 130% .curio_result_type "negative" .buff_ids "archetto_arrow_2_bleed_prot_down" .duration 3 .apply_once false .has_description false .on_hit true .on_miss false .queue true
+effect: .name "archetto_K3_bleed_prot_down_4" .target "target" .chance 140% .curio_result_type "negative" .buff_ids "archetto_arrow_2_bleed_prot_down" .duration 3 .apply_once false .has_description false .on_hit true .on_miss false .queue true
+effect: .name "archetto_K3_bleed_prot_down_5" .target "target" .chance 150% .curio_result_type "negative" .buff_ids "archetto_arrow_2_bleed_prot_down" .duration 3 .apply_once false .has_description false .on_hit true .on_miss false .queue true

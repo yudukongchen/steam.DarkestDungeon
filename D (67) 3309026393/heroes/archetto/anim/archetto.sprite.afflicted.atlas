@@ -1,0 +1,27 @@
+
+archetto.sprite.afflicted.png
+size: 1584,958
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+afflicted
+  rotate: true
+  xy: 2, 2
+  size: 954, 1014
+  orig: 954, 1014
+  offset: 0, 0
+  index: -1
+background
+  rotate: true
+  xy: 1018, 286
+  size: 670, 564
+  orig: 670, 564
+  offset: 0, 0
+  index: -1
+crown
+  rotate: false
+  xy: 1018, 137
+  size: 185, 147
+  orig: 185, 147
+  offset: 0, 0
+  index: -1

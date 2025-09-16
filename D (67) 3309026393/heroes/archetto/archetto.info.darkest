@@ -1,0 +1,85 @@
+//抗性 t
+resistances: .stun 40% .poison 40% .bleed 40% .disease 40% .move 40% .debuff 40% .death_blow 60% .trap 90%
+//暴击效果 f
+crit: .effects "on_crit_dmgmarked"
+//装备
+weapon: .name "archetto_weapon_0" .atk 2% .dmg 5 8 .crit 5% .spd 7
+weapon: .name "archetto_weapon_1" .atk 5% .dmg 6 10 .crit 7% .spd 7 .upgradeRequirementCode 0
+weapon: .name "archetto_weapon_2" .atk 8% .dmg 7 11 .crit 8% .spd 8 .upgradeRequirementCode 1
+weapon: .name "archetto_weapon_3" .atk 12% .dmg 8 13 .crit 9% .spd 8 .upgradeRequirementCode 2
+weapon: .name "archetto_weapon_4" .atk 15% .dmg 9 14 .crit 10% .spd 9 .upgradeRequirementCode 3
+armour: .name "archetto_armour_0" .def 0% .prot 0% .hp 20 .spd 0
+armour: .name "archetto_armour_1" .def 3% .prot 0% .hp 22 .spd 0 .upgradeRequirementCode 0
+armour: .name "archetto_armour_2" .def 7% .prot 0% .hp 24 .spd 1 .upgradeRequirementCode 1
+armour: .name "archetto_armour_3" .def 11% .prot 0% .hp 26 .spd 1 .upgradeRequirementCode 2
+armour: .name "archetto_armour_4" .def 15% .prot 0% .hp 28 .spd 1 .upgradeRequirementCode 3
+
+//散逸
+combat_skill: .id "archetto_K1" .level 0 .type "ranged" .atk 105% .dmg 0% .crit 2% .launch 43 .target 1234 .is_crit_valid True  .effect "archetto_Unholy_Killer_30" "archetto_bleeding_K1_1" "archetto_tag_K1_1".generation_guaranteed true
+combat_skill: .id "archetto_K1" .level 1 .type "ranged" .atk 110% .dmg 0% .crit 4% .launch 43 .target 1234 .is_crit_valid True  .effect "archetto_Unholy_Killer_30" "archetto_bleeding_K1_1" "archetto_tag_K1_2"
+combat_skill: .id "archetto_K1" .level 2 .type "ranged" .atk 115% .dmg 0% .crit 6% .launch 43 .target 1234 .is_crit_valid True  .effect "archetto_Unholy_Killer_30" "archetto_bleeding_K1_1" "archetto_tag_K1_3"
+combat_skill: .id "archetto_K1" .level 3 .type "ranged" .atk 120% .dmg 0% .crit 8% .launch 43 .target 1234 .is_crit_valid True  .effect "archetto_Unholy_Killer_30" "archetto_bleeding_K1_1" "archetto_tag_K1_4"
+combat_skill: .id "archetto_K1" .level 4 .type "ranged" .atk 125% .dmg 0% .crit 10% .launch 43 .target 1234 .is_crit_valid True  .effect "archetto_Unholy_Killer_30" "archetto_bleeding_K1_1" "archetto_tag_K1_5"
+
+//追猎
+combat_skill: .id "archetto_K2" .level 0 .type "ranged" .atk 105% .dmg -55% .crit -5% .launch 43 .target ~1234 .is_crit_valid True  .effect "archetto_bleed_1"
+combat_skill: .id "archetto_K2" .level 1 .type "ranged" .atk 110% .dmg -54% .crit -4% .launch 43 .target ~1234 .is_crit_valid True  .effect "archetto_bleed_2"
+combat_skill: .id "archetto_K2" .level 2 .type "ranged" .atk 115% .dmg -53% .crit -3% .launch 43 .target ~1234 .is_crit_valid True  .effect "archetto_bleed_3"
+combat_skill: .id "archetto_K2" .level 3 .type "ranged" .atk 120% .dmg -52% .crit -2% .launch 43 .target ~1234 .is_crit_valid True  .effect "archetto_bleed_4"
+combat_skill: .id "archetto_K2" .level 4 .type "ranged" .atk 125% .dmg -50% .crit -1% .launch 43 .target ~1234 .is_crit_valid True  .effect "archetto_bleed_5"
+
+//暴风
+combat_skill: .id "archetto_K3" .level 0 .type "melee" .per_battle_limit 2 .atk 100% .dmg -20% .crit 0% .launch 432 .target ~1234 .is_crit_valid True .ignore_stealth true .effect "archetto_CD_guard" "archetto_CD_3" "archetto_prot_down_1" "archetto_K3_1" "archetto_CD_3_T"
+combat_skill: .id "archetto_K3" .level 1 .type "melee" .per_battle_limit 2 .atk 105% .dmg -18% .crit 2% .launch 432 .target ~1234 .is_crit_valid True .ignore_stealth true .effect "archetto_CD_guard" "archetto_CD_3" "archetto_prot_down_2" "archetto_K3_1" "archetto_CD_3_T"
+combat_skill: .id "archetto_K3" .level 2 .type "melee" .per_battle_limit 2 .atk 110% .dmg -16% .crit 4% .launch 432 .target ~1234 .is_crit_valid True .ignore_stealth true .effect "archetto_CD_guard" "archetto_CD_3" "archetto_prot_down_3" "archetto_K3_1" "archetto_CD_3_T"
+combat_skill: .id "archetto_K3" .level 3 .type "melee" .per_battle_limit 2 .atk 115% .dmg -13% .crit 6% .launch 432 .target ~1234 .is_crit_valid True .ignore_stealth true .effect "archetto_CD_guard" "archetto_CD_3" "archetto_prot_down_4" "archetto_K3_1" "archetto_CD_3_T"
+combat_skill: .id "archetto_K3" .level 4 .type "melee" .per_battle_limit 3 .atk 120% .dmg -10% .crit 8% .launch 432 .target ~1234 .is_crit_valid True .ignore_stealth true .effect "archetto_CD_guard" "archetto_CD_3" "archetto_prot_down_5" "archetto_K3_1" "archetto_CD_3_T"
+
+
+//铁弦
+combat_skill: .id "archetto_K4" .level 0 .type "melee" .launch 21 .target .move 2 0 .is_crit_valid True  .effect "archetto_health_damage_blocks" "archetto_stress_down_K4_1" .is_stall_invalidating false
+combat_skill: .id "archetto_K4" .level 1 .type "melee" .launch 21 .target .move 2 0 .is_crit_valid True  .effect "archetto_health_damage_blocks" "archetto_stress_down_K4_2" .is_stall_invalidating false
+combat_skill: .id "archetto_K4" .level 2 .type "melee" .launch 21 .target .move 2 0 .is_crit_valid True  .effect "archetto_health_damage_blocks" "archetto_stress_down_K4_3" .is_stall_invalidating false
+combat_skill: .id "archetto_K4" .level 3 .type "melee" .launch 21 .target .move 2 0 .is_crit_valid True  .effect "archetto_health_damage_blocks" "archetto_stress_down_K4_4" .is_stall_invalidating false
+combat_skill: .id "archetto_K4" .level 4 .type "melee" .launch 21 .target .move 2 0 .is_crit_valid True  .effect "archetto_health_damage_blocks" "archetto_stress_down_K4_5" .is_stall_invalidating false
+
+//兰登战术
+combat_skill: .id "archetto_K5" .level 0 .type "ranged" .atk 200% .dmg -100% .crit -10% .launch 4321 .target 1234 .is_crit_valid True  .effect "archetto_target" "archetto_spd_down_1" "archetto_def_down_1" "archetto_more_action_20" "archetto_more_action_20_1" "archetto_arrow_1_stun" .is_stall_invalidating false
+combat_skill: .id "archetto_K5" .level 1 .type "ranged" .atk 105% .dmg -100% .crit -10% .launch 4321 .target 1234 .is_crit_valid True  .effect "archetto_target" "archetto_spd_down_2" "archetto_def_down_2" "archetto_more_action_20" "archetto_more_action_20_1" "archetto_arrow_1_stun" .is_stall_invalidating false
+combat_skill: .id "archetto_K5" .level 2 .type "ranged" .atk 105% .dmg -100% .crit -10% .launch 4321 .target 1234 .is_crit_valid True  .effect "archetto_target" "archetto_spd_down_3" "archetto_def_down_3" "archetto_more_action_20" "archetto_more_action_20_1" "archetto_arrow_1_stun" .is_stall_invalidating false
+combat_skill: .id "archetto_K5" .level 3 .type "ranged" .atk 105% .dmg -100% .crit -10% .launch 4321 .target 1234 .is_crit_valid True  .effect "archetto_target" "archetto_spd_down_4" "archetto_def_down_4" "archetto_more_action_20" "archetto_more_action_20_1" "archetto_arrow_1_stun" .is_stall_invalidating false
+combat_skill: .id "archetto_K5" .level 4 .type "ranged" .atk 105% .dmg -100% .crit -10% .launch 4321 .target 1234 .is_crit_valid True  .effect "archetto_target" "archetto_spd_down_5" "archetto_def_down_5" "archetto_more_action_25" "archetto_more_action_25_1" "archetto_arrow_1_stun" .is_stall_invalidating false
+
+//战斗祈祷
+combat_skill: .id "archetto_K6" .level 0 .type "melee" .launch 1234 .target @1234  .effect "archetto_healstress_1" "archetto_heal_1" .is_stall_invalidating false
+combat_skill: .id "archetto_K6" .level 1 .type "melee" .launch 1234 .target @1234  .effect "archetto_healstress_2" "archetto_heal_2" .is_stall_invalidating false
+combat_skill: .id "archetto_K6" .level 2 .type "melee" .launch 1234 .target @1234  .effect "archetto_healstress_3" "archetto_heal_3" .is_stall_invalidating false
+combat_skill: .id "archetto_K6" .level 3 .type "melee" .launch 1234 .target @1234  .effect "archetto_healstress_4" "archetto_heal_4" .is_stall_invalidating false
+combat_skill: .id "archetto_K6" .level 4 .type "melee" .launch 1234 .target @1234  .effect "archetto_healstress_5" "archetto_heal_5" .is_stall_invalidating false
+
+//Crystallize
+combat_skill: .id "archetto_K7" .level 0 .type "melee" .launch 1234 .target @~1234  .effect "archetto_atk_up_K7_1" "archetto_dmg_up_K7_1" "archetto_hot_K7_1" "archetto_stress_up_K7" .is_stall_invalidating false
+combat_skill: .id "archetto_K7" .level 1 .type "melee" .launch 1234 .target @~1234  .effect "archetto_atk_up_K7_2" "archetto_dmg_up_K7_2" "archetto_hot_K7_2" "archetto_stress_up_K7" .is_stall_invalidating false
+combat_skill: .id "archetto_K7" .level 2 .type "melee" .launch 1234 .target @~1234  .effect "archetto_atk_up_K7_3" "archetto_dmg_up_K7_3" "archetto_hot_K7_3" "archetto_stress_up_K7" .is_stall_invalidating false
+combat_skill: .id "archetto_K7" .level 3 .type "melee" .launch 1234 .target @~1234  .effect "archetto_atk_up_K7_4" "archetto_dmg_up_K7_4" "archetto_hot_K7_4" "archetto_stress_up_K7" .is_stall_invalidating false
+combat_skill: .id "archetto_K7" .level 4 .type "melee" .launch 1234 .target @~1234  .effect "archetto_atk_up_K7_5" "archetto_dmg_up_K7_5" "archetto_hot_K7_5" "archetto_stress_up_K7" .is_stall_invalidating false
+
+
+combat_move_skill: .id "move" .level 0 .type "move" .move 1 3 .launch 4321
+
+tag: .id "heavy"
+tag: .id "religious"
+tag: .id "training_ring"
+tag: .id "archetto"
+
+//同队不兼容角色
+incompatible_party_member: .id archetto_limit .hero_tag archetto
+//ffffff
+//overstressed_modifier: .override_trait_type_ids DaRiLingKong-md .override_trait_type_chances 0.3
+
+
+deaths_door: .buffs deathsdoorACCDebuff deathsdoorDMGLowDebuff deathsdoorDMGHighDebuff deathsdoorSPDDebuff deathsdoorSRDebuff .recovery_buffs mortalityACCDebuff mortalityDMGLowDebuff mortalityDMGHighDebuff mortalitySPDDebuff mortalitySRDebuff .recovery_heart_attack_buffs heartattackACCDebuff heartattackDMGLowDebuff heartattackDMGHighDebuff heartattackSPDDebuff heartattackSRDebuff
+controlled: .target_rank 4
+id_index: .index 156
+skill_selection: .can_select_combat_skills true .number_of_selected_combat_skills_max 4
+generation: .is_generation_enabled true .number_of_positive_quirks_min 1 .number_of_positive_quirks_max 2 .number_of_negative_quirks_min 1 .number_of_negative_quirks_max 2 .number_of_class_specific_camping_skills 2 .number_of_shared_camping_skills 1 .number_of_random_combat_skills 6 .number_of_cards_in_deck 6 .card_chance 1.0

@@ -1,0 +1,498 @@
+{
+  "buffs": [
+    {
+      "id": "archetto_bleed_up",
+      "stat_type": "bleed_chance",
+      "stat_sub_type": "",
+      "amount": 0.3,
+      "is_clear_debuff_valid": false,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "archetto_debuff_up",
+      "stat_type": "debuff_chance",
+      "stat_sub_type": "",
+      "amount": 0.3,
+      "is_clear_debuff_valid": false,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+
+    {
+      "id": "archetto_4position_stress",
+      "stat_type": "stress_dmg_received_percent",
+      "stat_sub_type": "",
+      "amount": -0.2,
+      "is_clear_debuff_valid": false,
+      "remove_if_not_active": false,
+      "rule_type": "in_rank",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 3,
+        "string": ""
+      }
+    },
+
+    {
+      "id": "archetto_4position_dmg_low",
+      "stat_type": "combat_stat_multiply",
+      "stat_sub_type": "damage_low",
+      "amount": 0.2,
+      "is_clear_debuff_valid": false,
+      "remove_if_not_active": false,
+      "rule_type": "in_rank",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 3,
+        "string": ""
+      }
+    },
+
+    {
+      "id": "archetto_4position_dmg_high",
+      "stat_type": "combat_stat_multiply",
+      "stat_sub_type": "damage_high",
+      "amount": 0.2,
+      "is_clear_debuff_valid": false,
+      "remove_if_not_active": false,
+      "rule_type": "in_rank",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 3,
+        "string": ""
+      }
+    },
+
+    {
+      "id": "archetto_4position_atk",
+      "stat_type": "combat_stat_add",
+      "stat_sub_type": "attack_rating",
+      "amount": 0.1,
+      "is_clear_debuff_valid": false,
+      "remove_if_not_active": false,
+      "rule_type": "in_rank",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 3,
+        "string": ""
+      }
+    },
+
+    {
+      "id": "archetto_4position_crit",
+      "stat_type": "combat_stat_add",
+      "stat_sub_type": "crit_chance",
+      "amount": 0.05,
+      "is_clear_debuff_valid": false,
+      "remove_if_not_active": false,
+      "rule_type": "in_rank",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 3,
+        "string": ""
+      }
+    },
+
+    {
+      "id": "archetto_commemoration_badge_food",
+      "stat_type": "food_consumption_percent",
+      "stat_sub_type": "",
+      "amount": -1,
+      "is_clear_debuff_valid": false,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+
+    {
+      "id": "archetto_commemoration_badge_zhecha",
+      "stat_type": "scouting_chance",
+      "stat_sub_type": "",
+      "amount": 0.2,
+      "is_clear_debuff_valid": false,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    {
+      "id": "archetto_arrow_1_ignore_protection",
+      "stat_type": "ignore_protection",
+      "stat_sub_type": "",
+      "amount": 0.2,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "archetto_arrow_1_tag_dmg_low",
+      "stat_type": "combat_stat_multiply",
+      "stat_sub_type": "damage_low",
+      "amount": 0.3,
+      "remove_if_not_active": false,
+      "rule_type": "actorStatus",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": "tagged"
+      }
+    },
+    {
+      "id": "archetto_arrow_1_tag_dmg_high",
+      "stat_type": "combat_stat_multiply",
+      "stat_sub_type": "damage_high",
+      "amount": 0.3,
+      "remove_if_not_active": false,
+      "rule_type": "actorStatus",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": "tagged"
+      }
+    },
+    {
+      "id": "archetto_arrow_1_tag_crit_up",
+      "stat_type": "combat_stat_add",
+      "stat_sub_type": "crit_chance",
+      "amount": 0.1,
+      "remove_if_not_active": false,
+      "rule_type": "actorStatus",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": "tagged"
+      }
+    },
+    {
+      "id": "archetto_arrow_1_K5_stun_up",
+      "stat_type": "stun_chance",
+      "stat_sub_type": "",
+      "amount": 1.7,
+      "remove_if_not_active": false,
+      "rule_type": "skill",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": "archetto_K5"
+      }
+    },
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    {
+      "id": "archetto_arrow_2_K2_bleed",
+      "stat_type": "hp_dot_bleed",
+      "stat_sub_type": "",
+      "amount": 10,
+      "duration_type": "round",
+      "duration": 3,
+      "remove_if_not_active": true,
+      "rule_type": "actorStatus",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": "bleeding"
+      }
+    },
+    {
+      "id": "archetto_arrow_2_K2_bleed_up",
+      "stat_type": "hp_dot_bleed_amount_percent",
+      "stat_sub_type": "",
+      "amount": 0.3,
+      "is_clear_debuff_valid": false,
+      "remove_if_not_active": false,
+      "rule_type": "skill",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": "archetto_K2"
+      }
+    },
+    {
+      "id": "archetto_arrow_2_bleed_prot_down",
+      "stat_type": "resistance",
+      "stat_sub_type": "bleed",
+      "amount": -0.2,
+      "duration_type": "round",
+      "duration": 3,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "archetto_arrow_K2_dmg_low",
+      "stat_type": "combat_stat_multiply",
+      "stat_sub_type": "damage_low",
+      "amount": -0.2,
+      "is_clear_debuff_valid": false,
+      "remove_if_not_active": false,
+      "rule_type": "skill",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": "archetto_K2"
+      }
+    },
+    {
+      "id": "archetto_arrow_K2_dmg_high",
+      "stat_type": "combat_stat_multiply",
+      "stat_sub_type": "damage_high",
+      "amount": -0.2,
+      "is_clear_debuff_valid": false,
+      "remove_if_not_active": false,
+      "rule_type": "skill",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": "archetto_K2"
+      }
+    },
+    {
+      "id": "archetto_arrow_K3_dmg_low",
+      "stat_type": "combat_stat_multiply",
+      "stat_sub_type": "damage_low",
+      "amount": -0.5,
+      "is_clear_debuff_valid": false,
+      "remove_if_not_active": false,
+      "rule_type": "skill",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": "archetto_K3"
+      }
+    },
+    {
+      "id": "archetto_arrow_K3_dmg_high",
+      "stat_type": "combat_stat_multiply",
+      "stat_sub_type": "damage_high",
+      "amount": -0.5,
+      "is_clear_debuff_valid": false,
+      "remove_if_not_active": false,
+      "rule_type": "skill",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": "archetto_K3"
+      }
+    },
+    {
+      "id": "archetto_arrow_2_K3_bleed_chance_up",
+      "stat_type": "bleed_chance",
+      "stat_sub_type": "",
+      "amount": 10,
+      "remove_if_not_active": false,
+      "rule_type": "actorStatus",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": "bleeding"
+      }
+    },
+
+
+
+
+
+
+
+
+
+
+
+
+    {
+      "id": "archetto_arrow_3_heal_up",
+      "stat_type": "hp_heal_percent",
+      "stat_sub_type": "",
+      "amount": 0.3,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "archetto_arrow_3_heal_stress_up",
+      "stat_type": "stress_heal_percent",
+      "stat_sub_type": "",
+      "amount": 0.3,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "archetto_arrow_3_K7_recevied_stress_down",
+      "stat_type": "stress_dmg_received_percent",
+      "stat_sub_type": "",
+      "amount": -1,
+      "remove_if_not_active": false,
+      "rule_type": "skill",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": "archetto_K7"
+      }
+    },
+    {
+      "id": "archetto_K3_high_dmg_up",
+      "stat_type": "combat_stat_multiply",
+      "stat_sub_type": "damage_high",
+      "amount": 0.3,
+      "is_clear_debuff_valid": false,
+      "remove_if_not_active": false,
+      "rule_type": "skill",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": "archetto_K3"
+      }
+    },
+    {
+      "id": "archetto_K3_low_dmg_up",
+      "stat_type": "combat_stat_multiply",
+      "stat_sub_type": "damage_low",
+      "amount": 0.3,
+      "is_clear_debuff_valid": false,
+      "remove_if_not_active": false,
+      "rule_type": "skill",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": "archetto_K3"
+      }
+    },
+    {
+      "id": "archetto_K3_crit_up",
+      "stat_type": "combat_stat_add",
+      "stat_sub_type": "crit_chance",
+      "amount": 0.05,
+      "is_clear_debuff_valid": false,
+      "remove_if_not_active": false,
+      "rule_type": "skill",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": "archetto_K3"
+      }
+    },
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    {
+      "id": "archetto_bleed_down",
+      "stat_type": "bleed_chance",
+      "stat_sub_type": "",
+      "amount": -2,
+      "is_clear_debuff_valid": false,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "archetto_set_low_dmg_down",
+      "stat_type": "combat_stat_multiply",
+      "stat_sub_type": "damage_low",
+      "amount": -2,
+      "is_clear_debuff_valid": false,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    },
+    {
+      "id": "archetto_set_high_dmg_down",
+      "stat_type": "combat_stat_multiply",
+      "stat_sub_type": "damage_high",
+      "amount": -2,
+      "is_clear_debuff_valid": false,
+      "remove_if_not_active": false,
+      "rule_type": "always",
+      "is_false_rule": false,
+      "rule_data": {
+        "float": 0,
+        "string": ""
+      }
+    }
+  ]
+}

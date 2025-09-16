@@ -1,0 +1,56 @@
+{
+    "events": [
+        {
+            "id": "zhaomu_archetto",
+            "base_chance": 1000.0,
+            "per_not_rolled_additional_chance": 1000.0,
+            "cooldown": 8,
+            "is_unique" : true,
+            "priority":"higher",            
+            "requirements": {
+                "minimum_week": 2,
+                "dead_heroes": 0,
+                "hero_level_counts": [ ],
+                "upgrades_purchased": [ ],
+                "trinket_storage_count": 0
+            },
+            "town_ambience_paramater_ids": [ ],
+            "tone": "neutral",
+            "sprite": "",
+            "sprite_attachment": "",
+            "data": [
+                {
+                    "type": "bonus_recruit",
+                    "string_data": "archetto",
+                    "number_data": 1.0
+                }
+            ]
+        },
+		{
+            "id": "shengji_archetto",
+            "base_chance": 100.0,
+            "per_not_rolled_additional_chance": 50.0,
+            "cooldown": 5,
+            "is_unique" : true,
+            "priority":"higher",            
+            "requirements": {
+                "minimum_week": 5,
+                "dead_heroes": 0,
+                "hero_level_counts": [ ],
+                "upgrades_purchased": [ ],
+                "trinket_storage_count": 0
+            },
+            "town_ambience_paramater_ids": [ ],
+            "tone": "neutral",
+            "sprite": "",
+            "sprite_attachment": "",
+            "data": [
+                {
+                    "type": "idle_resolve_level",
+                    "string_data": "archetto",
+                    "number_data": 1.0
+                }
+            ]
+        }
+    ]
+}

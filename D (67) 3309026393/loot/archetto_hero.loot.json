@@ -1,0 +1,27 @@
+{
+   "loot_tables" :
+   [
+	  {
+         "id" : "archetto_loot_A1",
+         "difficulty" : 0,
+         "dungeon" : "",
+      "entries": [
+        {
+          "type": "nothing",
+          "chances": 0,
+          "data": {}
+        },
+        {
+          "type": "trinket",
+          "chances": 50,
+          "data": { "rarity": "commemoration" }
+        },
+        {
+          "type": "trinket",
+          "chances": 50,
+          "data": { "rarity": "arrow" }
+        }
+      ]
+      }
+   ]
+}

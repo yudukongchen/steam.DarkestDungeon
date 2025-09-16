@@ -1,0 +1,27 @@
+
+archetto.sprite.heroic.png
+size: 2062,1157
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+background
+  rotate: true
+  xy: 1496, 487
+  size: 668, 564
+  orig: 668, 564
+  offset: 0, 0
+  index: -1
+halo
+  rotate: false
+  xy: 1496, 336
+  size: 155, 149
+  orig: 155, 149
+  offset: 0, 0
+  index: -1
+heroic
+  rotate: false
+  xy: 2, 2
+  size: 1492, 1153
+  orig: 1492, 1153
+  offset: 0, 0
+  index: -1

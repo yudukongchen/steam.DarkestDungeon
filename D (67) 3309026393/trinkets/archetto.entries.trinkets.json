@@ -1,0 +1,141 @@
+{
+  "entries": [
+    {
+      "id": "archetto_Seeds_of_Tomorrow",
+      "buffs": [
+        "archetto_spd_up",
+        "archetto_4position_dmg_low",
+        "archetto_4position_dmg_high",
+        "archetto_4position_atk",
+        "archetto_4position_crit",
+        "archetto_4position_stress"
+      ],
+      "hero_class_requirements": [
+        "archetto"
+      ],
+      "rarity": "commemoration",
+      "price": 7500,
+      "limit": 1,
+      "origin_dungeon": ""
+    },
+
+    {
+      "id": "archetto_Yesterday_Once_More",
+      "buffs": [
+        "archetto_bleed_up",
+        "archetto_debuff_up",
+        "archetto_more_action_10_1"
+      ],
+      "hero_class_requirements": [
+        "archetto"
+      ],
+      "rarity": "commemoration",
+      "price": 7500,
+      "limit": 1,
+      "origin_dungeon": "",
+      "attack_skill_additional_effects": [
+        "archetto_more_action_10"
+      ],
+      "friendly_skill_additional_effects": [
+        "archetto_more_action_10"
+      ]
+    },
+
+    {
+      "id": "archetto_commemoration_badge",
+      "buffs": [
+        "archetto_commemoration_badge_food",
+        "archetto_commemoration_badge_zhecha"
+      ],
+      "hero_class_requirements": [
+      ],
+      "rarity": "commemoration",
+      "price": 7500,
+      "limit": 0,
+      "origin_dungeon": ""
+    },
+
+
+
+
+
+    {
+      "id": "archetto_arrow_1",
+      "buffs": [
+        "archetto_arrow_1_ignore_protection",
+        "archetto_arrow_1_tag_dmg_low",
+        "archetto_arrow_1_tag_dmg_high",
+        "archetto_arrow_1_tag_crit_up",
+        "archetto_arrow_1_K5_stun_up"
+      ],
+      "hero_class_requirements": [
+        "archetto"
+      ],
+      "set_id": "two_arrow",
+      "rarity": "arrow",
+      "price": 7500,
+      "limit": 1,
+      "origin_dungeon": "",
+      "melee_attack_skill_additional_effects": [
+        "archetto_target"
+      ]
+    },
+    {
+      "id": "archetto_arrow_2",
+      "buffs": [
+        "archetto_arrow_K2_dmg_low",
+        "archetto_arrow_K2_dmg_high",
+        "archetto_arrow_K3_dmg_low",
+        "archetto_arrow_K3_dmg_high"
+      ],
+      "hero_class_requirements": [
+        "archetto"
+      ],
+      "set_id": "two_arrow",
+      "rarity": "arrow",
+      "price": 7500,
+      "limit": 1,
+      "origin_dungeon": "",
+      "attack_skill_additional_effects": [
+        "archetto_hit_bleed"
+      ],
+      "melee_attack_skill_additional_effects": [
+        "archetto_arrow_2_K3_bleed",
+        "archetto_arrow_2_K3_bleed_up"
+      ]
+    },
+
+
+    {
+      "id": "archetto_arrow_3",
+      "buffs": [
+        "archetto_arrow_3_heal_up",
+        "archetto_arrow_3_heal_stress_up",
+        "archetto_arrow_K3_dmg_low",
+        "archetto_arrow_K3_dmg_high",
+        "archetto_arrow_3_K7_recevied_stress_down"
+      ],
+      "hero_class_requirements": [
+        "archetto"
+      ],
+      "set_id": "two_arrow",
+      "rarity": "arrow",
+      "price": 7500,
+      "limit": 1,
+      "origin_dungeon": "",
+      "attack_skill_additional_effects": [
+        "archetto_arrow_3_K3_high_dmg_up",
+        "archetto_arrow_3_K3_low_dmg_up"
+      ],
+      "friendly_skill_additional_effects": [
+        "archetto_arrow_3_K3_high_dmg_up",
+        "archetto_arrow_3_K3_low_dmg_up",
+        "archetto_arrow_3_K3_crit_up"
+      ],
+      "melee_attack_skill_additional_effects": [
+        "archetto_arrow_3_K3_forward",
+        "archetto_arrow_3_K3_Weakness"
+      ]
+    }
+  ]
+}
